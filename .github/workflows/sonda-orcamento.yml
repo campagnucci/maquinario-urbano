@@ -37,6 +37,9 @@ jobs:
                               elif "apiDefinition" in j:
                                   print("    META", json.dumps({x:j[x] for x in j if x not in ("apiDefinition","description")}, ensure_ascii=False)[:2500])
                                   dj=json.loads(j["apiDefinition"]); print("    PATHS", list(dj.get("paths",{}).keys()))
+                                  for k in ("/orgaos","/despesas","/empenhos"):
+                                      print("    DET", k, json.dumps(dj["paths"][k], ensure_ascii=False)[:2000])
+                                  print("    TOP", json.dumps({x:dj[x] for x in dj if x!="paths"}, ensure_ascii=False)[:3000])
                               else: print("    keys", list(j.keys())[:30], str(j.get("operations"))[:1500])
                           except Exception as e: print("    nao json", b2[:200])
           PY
