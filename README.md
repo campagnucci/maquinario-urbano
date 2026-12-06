@@ -14,7 +14,7 @@ GitHub Actions (todo dia, 7h)
        ├─ filtro.py   config/palavras-chave.txt
        └─ classificar.py   Claude (saída estruturada: relevante, etiquetas, relevância, resumo, justificativa)
   └─ grava data/itens/<fonte>/<id>.json e faz commit
-  └─ abre uma issue "revisar" com os itens de relevância alta
+  └─ abre uma issue "revisar" com os itens de relevância alta e média
   └─ site/build.py gera _site/ e publica no GitHub Pages
 ```
 
@@ -28,6 +28,7 @@ GitHub Actions (todo dia, 7h)
 | `config/site.json` | nome, domínio, link da newsletter, janela do radar |
 | `config/destaque.json` | destaque editorial da semana na home |
 | `data/itens/` | um JSON por item coletado (histórico auditável no Git) |
+| `scripts/fila_revisao.py` | monta a issue diária de revisão |
 | `data/estado.json` | última coleta de cada fonte e status |
 | `site/` | gerador do site estático, CSS e JS |
 | `tests/` | testes com respostas reais das APIs gravadas em `tests/fixtures/` |

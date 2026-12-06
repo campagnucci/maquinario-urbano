@@ -81,7 +81,7 @@ def repeneirar() -> int:
 
 
 def classificar_pendentes() -> list[str]:
-    """Classifica itens sem classificação. Devolve ids que vieram com relevância alta."""
+    """Classifica itens sem classificação. Devolve ids relevantes de relevância alta ou média (fila de revisão)."""
     if not classificar.disponivel():
         log.info("sem ANTHROPIC_API_KEY: classificação por IA pulada")
         return []
@@ -96,7 +96,7 @@ def classificar_pendentes() -> list[str]:
         feitos += 1
         it["classificacao"] = c
         gravar_json(caminho_item(it["id"], it["fonte"]), it)
-        if c["relevante"] and c["relevancia"] == "alta":
+        if c["relevante"] and c["relevancia"] in ("alta", "média"):
             altas.append(it["id"])
     log.info("classificados %d de %d pendentes", feitos, len(pendentes))
     if pendentes and not feitos:
@@ -141,8 +141,8 @@ def main(argv: list[str] | None = None) -> int:
     repeneirar()
     altas = [] if args.sem_ia else classificar_pendentes()
     gravar_json(ESTADO, estado)
-    gravar_json(DADOS / "novos-alta.json", altas)
-    log.info("feito. novos itens de relevância alta: %d", len(altas))
+    gravar_json(DADOS / "novos-revisar.json", altas)
+    log.info("feito. novos itens para revisão (alta e média): %d", len(altas))
     return 1 if falhas and len(falhas) == len(args.fontes.split(",")) else 0
 
 

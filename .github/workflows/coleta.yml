@@ -69,29 +69,11 @@ jobs:
             git push
           fi
 
-      - name: Abrir fila de revisão (itens de relevância alta)
+      - name: Abrir fila de revisão (relevância alta e média)
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          python - <<'PY'
-          import json, os, subprocess
-          ids = json.load(open("data/novos-alta.json"))
-          if not ids:
-              raise SystemExit(0)
-          linhas = []
-          for i in ids:
-              fonte = "camara" if i.startswith("cmsp") else "pncp"
-              it = json.load(open(f"data/itens/{fonte}/{i}.json"))
-              c = it["classificacao"]
-              linhas.append(f"- [ ] **{it['referencia']}**: {it['titulo'][:160]}\n  {c['resumo']}\n  [ficha](https://maquinariourbano.tec.br/item/{i}.html) · [fonte]({it['url_fonte']}) · arquivo `data/itens/{fonte}/{i}.json`")
-          corpo = ("Itens novos que a classificação automática marcou como relevância alta.\n"
-                   "Para confirmar e liberar o destaque na home, mude `\"revisado\": false` para `true` no arquivo do item. "
-                   "Para corrigir, edite `relevancia`, `etiquetas` ou `resumo` no mesmo arquivo.\n\n" + "\n".join(linhas))
-          titulo = f"revisar: {len(ids)} item(ns) de relevância alta"
-          subprocess.run(["gh", "label", "create", "revisar", "--color", "E0115F", "--force"], check=False)
-          subprocess.run(["gh", "issue", "create", "--title", titulo, "--body", corpo, "--label", "revisar"], check=True)
-          PY
+        run: python scripts/fila_revisao.py
 
   publicar:
     needs: coleta
