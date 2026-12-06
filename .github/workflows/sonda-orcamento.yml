@@ -16,7 +16,9 @@ jobs:
           B="https://gateway.apilib.prefeitura.sp.gov.br/sf/sof/v4/"
           tok=os.environ.get("SOF_TOKEN","")
           print("token presente:", bool(tok), len(tok))
+          import time
           def get(ep, **p):
+              time.sleep(int(os.environ.get("PAUSA","12")))
               url=B+ep+"?"+urllib.parse.urlencode(p)
               req=urllib.request.Request(url, headers={"Authorization":"Bearer "+tok,"Accept":"application/json"})
               try:
@@ -33,8 +35,8 @@ jobs:
               if ls:
                   for x in ls[0][:n]: print(json.dumps(x, ensure_ascii=False))
                   return ls[0]
-          o=show("orgaos 2026", get("orgaos", anoExercicio=2026), 0)
-          for x in (o or []): print(" ", x)
+          show("despesas 2026/11 orgao 23", get("despesas", anoDotacao=2026, mesDotacao=11, codOrgao=23), 3)
+          show("despesas 2026/11 orgao 23 de novo", get("despesas", anoDotacao=2026, mesDotacao=11, codOrgao=23), 1)
           show("empresas 2026", get("empresas", anoExercicio=2026), 10)
           show("subFuncoes 126", get("subFuncoes", anoExercicio=2026, codSubFuncao=126))
           for mes in (12, 11, 10):
@@ -50,4 +52,3 @@ jobs:
           show("elementos 2026", get("elementos", anoExercicio=2026, codElemento=40), 3)
           show("despesas 2015/12 subfunção 126", get("despesas", anoDotacao=2015, mesDotacao=12, codSubFuncao=126), 1)
           PY
-# rerun 2
