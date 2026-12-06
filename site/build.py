@@ -622,7 +622,7 @@ def indice_analises(lista: list, por_id: dict, variante: str = "a") -> str:
     if not lista:
         corpo = '<section class="col-principal"><h1 class="titulo-pagina">Análises</h1><p class="vazio">Os primeiros textos chegam em breve.</p></section>'
         return pagina("análises", corpo, nivel=n, atual="analises")
-    apres = "Leituras sobre o que aparece no Radar: o que muda, para quem e o que merece atenção."
+    apres = "Leituras curtas e críticas sobre o que aparece no Radar: o que muda, para quem e por que prestar atenção."
     if variante == "a":
         topo, resto = lista[0], lista[1:]
         itens_topo = "".join(item_mini(por_id[i], n) for i in topo.itens[:3] if i in por_id)
@@ -796,7 +796,7 @@ def home_variante(v: str, *, dias, pls, n_compras, soma, altas, cont, cont_rel, 
         f'<a class="pilar" href="{h}"><b>{t}</b><span>{d}</span></a>'
         for h, t, d in [
             ("#radar", "Radar", "Tudo o que entrou nos últimos dias, separado por robôs e classificado por relevância."),
-            ("analises/index.html", "Análises", "Leitura humana: o que muda, para quem e o que merece atenção."),
+            ("analises/index.html", "Análises", "Leituras curtas e críticas: o que muda, para quem e por que prestar atenção."),
             ("orcamento.html", "Orçamento", "Quanto a cidade gasta com tecnologia, ano a ano."),
         ]
     )
