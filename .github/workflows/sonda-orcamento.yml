@@ -18,19 +18,24 @@ jobs:
                       return r.status, r.read()
               except Exception as e:
                   return getattr(e,"code",None), (e.read() if hasattr(e,"read") else str(e).encode())
-          for path in ["/api/am/devportal/v2/apis?query=sof","/api/am/devportal/v3/apis?query=sof","/api/am/store/v1/apis?query=sof","/api/am/store/v0.14/apis?query=sof","/api/am/store/v1.0/apis?query=sof"]:
+          for path in ["/api/am/store/v0.14/apis?query=sof"]:
               st, b = get(H+path); print("==", path, st, b[:300])
               if st==200:
                   try: d=json.loads(b)
                   except: continue
                   for a in d.get("list",[]):
                       print("  API", a.get("id"), a.get("name"), a.get("context"), a.get("version"))
-                      for sw in [f"{H}{path.split('/apis')[0]}/apis/{a['id']}/swagger", f"{H}{path.split('/apis')[0]}/apis/{a['id']}"]:
+                      for sw in [f"{H}{path.split('/apis')[0]}/apis/{a['id']}"]:
                           st2,b2=get(sw); print("   ", sw, st2)
                           try:
                               j=json.loads(b2)
-                              if "paths" in j: print("    PATHS", list(j["paths"].keys()))
+                              if "paths" in j:
+                                  print("    PATHS", list(j["paths"].keys()))
+                                  for k in ("/orgaos","/despesas","/empenhos"):
+                                      print("    DET", k, json.dumps(j["paths"][k], ensure_ascii=False)[:1500])
+                                  print("    TOP", json.dumps({x:j[x] for x in j if x!="paths"}, ensure_ascii=False)[:2500])
                               elif "apiDefinition" in j:
+                                  print("    META", json.dumps({x:j[x] for x in j if x not in ("apiDefinition","description")}, ensure_ascii=False)[:2500])
                                   dj=json.loads(j["apiDefinition"]); print("    PATHS", list(dj.get("paths",{}).keys()))
                               else: print("    keys", list(j.keys())[:30], str(j.get("operations"))[:1500])
                           except Exception as e: print("    nao json", b2[:200])
