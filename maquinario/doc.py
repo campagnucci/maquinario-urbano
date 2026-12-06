@@ -29,7 +29,18 @@ TIPOS_IGNORADOS = tuple(normalizar(t) for t in (
     "Abono", "Evolução Funcional", "Readaptação", "Exoneração", "Nomeação", "Designação", "Substituição",
     "Apostila", "Frequência", "Despacho de Edificações", "GeoInfra", "Despacho de Poda", "Auto de Infração",
     "Decisão Tributária", "Notificação Orientativa", "Intimação", "[TCM] Intimação", "SIMPROC",
+    "Comunique-se", "Extrato de Termo de Doação", "Despacho deferido", "Despacho indeferido", "Despacho Documental",
+    "Despacho Autorizatório-Ação Judicial", "Despacho - Torno sem Efeito", "Penalidade", "Notificação",
 ))
+
+# Termos da peneira que, no Diário Oficial, aparecem quase sempre por acaso: "processo eletrônico" é o rodapé de
+# todo documento do SEI, e "vigilância" vem de vigilância sanitária ou de contratos de vigilantes. Câmeras e
+# monitoramento continuam pegos por termos próprios (camera*, videomonitoramento, Smart Sampa etc.).
+TERMOS_IGNORADOS = {"processo eletronico", "vigilancia", "assinatura eletronica"}
+
+
+def ajustar_termos(termos: list[str]) -> list[str]:
+    return [t for t in termos if normalizar(t) not in TERMOS_IGNORADOS]
 
 
 def ignorado(tipo: str) -> bool:
@@ -190,12 +201,26 @@ def _tipo_limpo(tipo: str) -> str:
     return (tipo or "").strip() or "Publicação"
 
 
+_RX_ROTULO = re.compile(r"^(assunto|objeto|ementa|s[ií]ntese)[^:]{0,40}:\s*(.+)$", re.I)
+_RX_GENERICA = re.compile(
+    r"^(processo|sei\b|interessad|despacho\s*:?$|extrato|documento|n[uú]mero|dados d|s[ií]ntese|data\b|"
+    r"[a-z]{2,6}/[a-z/]+$)", re.I)
+
+
 def _titulo(texto: str, tipo: str) -> str:
-    for linha in (texto or "").splitlines():
-        linha = linha.strip()
-        if len(linha) >= 12:
+    """Escolhe uma linha que diga do que se trata: 'Assunto:'/'Objeto:', ou a primeira linha não genérica."""
+    linhas = [l.strip() for l in (texto or "").splitlines() if l.strip()]
+    for rotulo in ("objeto", "ementa", "assunto", "s[ií]ntese"):
+        for i, linha in enumerate(linhas[:20]):
+            m = _RX_ROTULO.match(linha)
+            if m and re.match(rotulo, m.group(1), re.I) and len(m.group(2)) >= 12:
+                return m.group(2)[:300]
+            if re.fullmatch(rf"{rotulo}[^:]{{0,40}}:?", linha, re.I) and i + 1 < len(linhas):
+                return linhas[i + 1][:300]
+    for linha in linhas[:15]:
+        if len(linha) >= 25 and not _RX_GENERICA.match(linha):
             return linha[:300]
-    return tipo
+    return linhas[0][:300] if linhas else tipo
 
 
 def para_item(pub: dict, dia: date, edicao: str | None) -> dict | None:

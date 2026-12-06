@@ -2,7 +2,7 @@ name: sonda DOC-SP (temporário)
 on:
   push:
     branches: [claude/project-thread-1a7h5u]
-    paths: [".github/workflows/sonda-doc.yml", "maquinario/doc.py"]
+    paths: [".github/workflows/sonda-doc.yml", "maquinario/**"]
 jobs:
   sonda:
     runs-on: ubuntu-latest
@@ -12,13 +12,11 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -q -r requirements.txt
       - name: coletar 3 e 4/12 sem IA
-        if: false
         run: |
           rm -rf data/itens/doc
           /usr/bin/time -v python -m maquinario.pipeline --fontes doc --sem-ia --desde 2026-12-03 --ate 2026-12-04 2>&1 | grep -v "^\s" | tail -20
           /usr/bin/time -v python -m maquinario.pipeline --fontes doc --sem-ia --desde 2026-12-03 --ate 2026-12-04 2>&1 | grep "Maximum resident\|Elapsed"
       - name: estatísticas
-        if: false
         run: |
           python - <<'PY'
           import json, glob, collections
@@ -28,44 +26,7 @@ jobs:
           print("por termo:", collections.Counter(t for i in its for t in i["filtro"]["termos"]).most_common(40))
           print("orgaos:", collections.Counter(i["orgao_autor"] for i in its).most_common(15))
           print("tamanho medio texto:", sum(len(i["texto"]) for i in its)//max(1,len(its)))
-          for i in its[:25]:
-              print("---", i["id"], "|", i["referencia"], "|", i["titulo"][:150], "|", i["filtro"]["termos"], "|", i["url_fonte"][:90])
+          for i in sorted(its, key=lambda i: i["subtipo"]):
+              print("---", i["id"], "|", i["referencia"], "|", i["titulo"][:150], "|", i["filtro"]["termos"], "|", i["url_fonte"][:60])
           PY
-      - name: fixture
-        run: |
-          python - <<'PY'
-          import base64, gzip, re
-          from datetime import date
-          from maquinario import doc, filtro
-          p = doc.baixar(date(2026,12,4))
-          sel = re.search(r'<select id="selectEdicoes".*?</select>', p, re.S).group(0)
-          q = doc.baixar(date(2026,12,4), "15071")
-          i = q.find("diarioaberto-conteudo")
-          q = q[i:]
-          cab = list(re.finditer(r'<h1 class="veiculoSecao">.*?</h1>|<h2 class="orgao".*?</h2>|<h3 class="unidade">.*?</h3>', q, re.S))
-          arts = list(re.finditer(r'<article class="publicacao">.*?</article>', q, re.S))
-          pubs = doc.ler_publicacoes(q)
-          print("arts", len(arts), "pubs", len(pubs))
-          escolha = list(range(4))
-          for k, pb in enumerate(pubs):
-              if len(escolha) >= 16: break
-              if k in escolha or k >= len(arts): continue
-              if doc.ignorado(pb["tipo"]): 
-                  if pb["tipo"].startswith("Férias") and len([e for e in escolha if pubs[e]["tipo"].startswith("Férias")]) < 1: escolha.append(k)
-                  continue
-              if filtro.passa({"titulo": "", "texto": pb["texto"], "subtipo": pb["tipo"]}): escolha.append(k)
-          partes = []
-          for k in sorted(escolha):
-              ini = arts[k].start()
-              hs = {}
-              for c in cab:
-                  if c.start() < ini: hs[c.group(0)[:3]] = c.group(0)
-              partes.append("".join(hs.get(t, "") for t in ("<h1", "<h2", "<h3")) + arts[k].group(0))
-          for k in sorted(escolha):
-              pb = pubs[k]; print("##", pb["tipo"], "|", pb["orgao"], "|", pb["texto"][:700].replace("\n", " // "))
-          trecho = '<html><body><span class="edicaotitulo">Ano 71 / 312 ª Edição</span>' + sel + '<div class="publicacoes diarioaberto-conteudo">' + "".join(partes) + "</div></body></html>"
-          trecho = re.sub(r'src="data:[^"]{200,}"', 'src=""', trecho)
-          b = base64.b64encode(gzip.compress(trecho.encode())).decode()
-          print("FIXTURE_LEN", len(trecho), len(b))
-          print("FIXTURE_B64_START"); print(b); print("FIXTURE_B64_END")
-          PY
+          python site/build.py | tail -3; ls _site | head; ls _site/item | grep -c doc-

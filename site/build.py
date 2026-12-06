@@ -30,7 +30,9 @@ URL_CORRECOES = SITE.get("correcoes_url") or (f"https://github.com/{REPO}/issues
 FONTES = {
     "camara": ("câmara municipal", "tag-camara", "Câmara Municipal de São Paulo (SPLegis)"),
     "pncp": ("compras", "tag-pncp", "Portal Nacional de Contratações Públicas (PNCP)"),
+    "doc": ("diário oficial", "tag-doc", "Diário Oficial da Cidade de São Paulo"),
 }
+SECOES = {"camara": "projetos de lei", "pncp": "compras e contratos", "doc": "diário oficial"}
 FASES = ["protocolo", "comissões", "1ª votação", "2ª votação", "sanção ou veto"]
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
 
@@ -172,13 +174,14 @@ def pagina(titulo: str, corpo: str, *, nivel: str = "", atual: str = "", descric
 {link("index.html", "radar", "radar")}
 {link("arquivo.html?fonte=camara", "projetos de lei", "camara")}
 {link("arquivo.html?fonte=pncp", "compras e contratos", "pncp")}
+{link("arquivo.html?fonte=doc", "diário oficial", "doc")}
 {link("temas.html", "temas", "temas")}
 {link("arquivo.html", "arquivo", "arquivo")}
 {link("sobre.html", "sobre e método", "sobre")}
 {btn_news}
 </nav>
 </div>
-<div class="faixa"><div class="wrap"><span>atualizado diariamente às 7h · fontes: câmara municipal de são paulo, pncp</span><span>{e(atualizado)}</span></div></div>
+<div class="faixa"><div class="wrap"><span>atualizado diariamente às 7h · fontes: câmara municipal de são paulo, pncp, diário oficial da cidade</span><span>{e(atualizado)}</span></div></div>
 </header>
 <main id="conteudo" class="wrap">
 {corpo}
@@ -186,7 +189,7 @@ def pagina(titulo: str, corpo: str, *, nivel: str = "", atual: str = "", descric
 <footer class="rodape">
 <div class="wrap">
 <div><span class="nome">{e(nome)}</span><span>{e(tagline)}.</span></div>
-<div><b>fontes monitoradas</b><span>Câmara Municipal de São Paulo (SPLegis)</span><span>Portal Nacional de Contratações Públicas</span><span>em breve: ALESP e Diário Oficial da Cidade</span></div>
+<div><b>fontes monitoradas</b><span>Câmara Municipal de São Paulo (SPLegis)</span><span>Portal Nacional de Contratações Públicas</span><span>Diário Oficial da Cidade de São Paulo</span><span>em breve: ALESP</span></div>
 <div><b>método</b><span>Resumos marcados como automáticos são gerados por IA e revisados por amostragem. Todo item leva à fonte oficial.</span><a href="{nivel}sobre.html">como classificamos · correções</a><a href="{nivel}feed.xml">rss</a></div>
 </div>
 </footer>
@@ -264,7 +267,7 @@ def home(itens: list[dict]) -> str:
     else:
         h_rot = "observatório"
         h_tit = "Descubra projetos de lei, contratos e decisões que moldam as tecnologias em São Paulo."
-        h_fina = "Todo dia, robôs leem a Câmara Municipal e as compras públicas da cidade, separam o que é tecnologia e trazem para cá, sempre com link para a fonte oficial. O site está em construção, e em breve também trará análises."
+        h_fina = "Todo dia, robôs leem a Câmara Municipal, o Diário Oficial e as compras públicas da cidade, separam o que é tecnologia e trazem para cá, sempre com link para a fonte oficial. O site está em construção, e em breve também trará análises."
         acoes = '<a class="btn" href="#radar">ver o radar</a><a class="btn btn-escuro" href="sobre.html">como funciona</a>'
 
     cont = Counter(it["fonte"] for it in radar)
@@ -373,7 +376,7 @@ def ficha(it: dict, todos: list[dict]) -> str:
     rel, rel_cls = classe_rel(it)
     c = it.get("classificacao") or {}
     tags_tema = "".join(f'<span class="tag tag-noite">{e(t)}</span>' for t in etiquetas(it))
-    secao = "projetos de lei" if it["fonte"] == "camara" else "compras e contratos"
+    secao = SECOES[it["fonte"]]
 
     if c:
         selo = "resumo automático, revisado" if c.get("revisado") else "resumo automático, ainda não revisado"
@@ -402,6 +405,8 @@ def ficha(it: dict, todos: list[dict]) -> str:
 <div class="fases" aria-label="fase estimada: {e(FASES[f - 1])}">{fases}</div>
 <ol class="eventos">{evs_html}</ol>
 <p class="mono">A fase é estimada a partir do texto dos eventos e pode ter atraso em relação à Câmara.</p></section>"""
+    elif it.get("texto") and it["fonte"] == "doc":
+        tram = f'<section class="bloco" aria-labelledby="obj"><h2 id="obj">Texto da publicação</h2><p class="texto-integral">{e(it["texto"])}</p></section>'
     elif it.get("texto"):
         tram = f'<section class="bloco" aria-labelledby="obj"><h2 id="obj">Objeto da contratação</h2><p class="texto-integral">{e(it["texto"])}</p></section>'
 
@@ -431,6 +436,13 @@ def ficha(it: dict, todos: list[dict]) -> str:
         botoes = f'<a class="btn" href="{e(it["url_fonte"])}">consultar no SPLegis ↗</a>'
         if it.get("url_pdf"):
             botoes += f'<a class="btn btn-contorno" href="{e(it["url_pdf"])}">texto integral (PDF)</a>'
+    elif it["fonte"] == "doc":
+        dl = [
+            ("Órgão", it.get("orgao_autor") or "—"), ("Unidade", it.get("unidade") or "—"), ("Tipo", it.get("subtipo")),
+            ("Publicado em", f"{dmy(it.get('data'))}" + (f" · {it['edicao']}" if it.get("edicao") else "")),
+            ("Documento", it.get("documento")), ("Coletado em", f"{dmy(it.get('coletado_em'))}, via DOC-SP"),
+        ]
+        botoes = f'<a class="btn" href="{e(it["url_fonte"])}">ver no Diário Oficial ↗</a>'
     else:
         dl = [
             ("Órgão", it.get("orgao_autor")), ("Modalidade", it.get("subtipo")),
@@ -477,6 +489,7 @@ def sobre() -> str:
 <ul>
 <li><strong>Câmara Municipal de São Paulo:</strong> web service público SPLegis, consultado todos os dias (projetos apresentados e eventos de tramitação).</li>
 <li><strong>Compras públicas:</strong> API de consultas do Portal Nacional de Contratações Públicas (PNCP), filtrada pelo município de São Paulo e por órgãos municipais.</li>
+<li><strong>Diário Oficial da Cidade:</strong> edição online do dia no portal da Prefeitura (diariooficial.prefeitura.sp.gov.br), lida publicação por publicação. Tipos rotineiros de gestão de pessoal, licenciamento de obras e tributos são descartados antes da peneira.</li>
 <li><strong>Em breve:</strong> Assembleia Legislativa (ALESP) e Diário Oficial da Cidade.</li>
 </ul>
 <h2>Como o filtro funciona</h2>

@@ -29,14 +29,17 @@ class Classificacao(BaseModel):
 
 
 SISTEMA = f"""Você é editor do "maquinário urbano", um observatório independente de políticas de tecnologia em São Paulo.
-Receberá um item coletado de uma fonte oficial (projeto de lei da Câmara Municipal ou contratação publicada no PNCP)
+Receberá um item coletado de uma fonte oficial (projeto de lei da Câmara Municipal, contratação publicada no PNCP
+ou publicação do Diário Oficial da Cidade: portaria, decreto, despacho, extrato de contrato, edital etc.)
 que passou numa peneira de palavras-chave. Decida se ele realmente interessa ao observatório.
 
 É relevante quando trata de: vigilância e câmeras, reconhecimento facial, dados pessoais e privacidade, inteligência
 artificial e algoritmos, governo digital e serviços online, conectividade e Wi-Fi, sistemas e software do poder público,
 compras de TI, plataformas digitais e trabalho por aplicativo, tecnologia na educação ou na saúde, transparência e dados abertos.
 Não é relevante quando a palavra-chave aparece por acaso (ex.: "sistema viário", "portal de entrada", "radar" de trânsito
-sem componente de dados, homenagens, denominação de logradouros, compras de material comum sem componente tecnológico).
+sem componente de dados, homenagens, denominação de logradouros, compras de material comum sem componente tecnológico,
+e, no Diário Oficial, atos de rotina como diárias, afastamentos, doações de móveis a escolas, vigilância sanitária ou
+epidemiológica, vigilância patrimonial com vigilantes e despachos de processos individuais).
 
 Relevância:
 - alta: muda regras, cria ou amplia vigilância ou tratamento de dados da população, contrato grande (acima de R$ 10 milhões)
@@ -49,9 +52,16 @@ Escreva o resumo para quem não é especialista, sem repetir o título, em no m�
 Se o item não for relevante, devolva relevante=false, relevância "baixa", etiquetas vazias e um resumo curto mesmo assim."""
 
 
+NOMES_FONTE = {
+    "camara": "Câmara Municipal de São Paulo",
+    "pncp": "PNCP (compras públicas)",
+    "doc": "Diário Oficial da Cidade de São Paulo",
+}
+
+
 def _descrever(item: dict) -> str:
     partes = [
-        f"Fonte: {'Câmara Municipal de São Paulo' if item['fonte'] == 'camara' else 'PNCP (compras públicas)'}",
+        f"Fonte: {NOMES_FONTE.get(item['fonte'], item['fonte'])}",
         f"Tipo: {item.get('subtipo')}",
         f"Referência: {item.get('referencia')}",
         f"Órgão ou autoria: {item.get('orgao_autor') or 'não informado'}",

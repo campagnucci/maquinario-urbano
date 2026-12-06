@@ -39,6 +39,13 @@ def janela(estado: dict, fonte: str, desde: date | None, ate: date | None) -> tu
     return fim - timedelta(days=JANELA_INICIAL_FONTE.get(fonte, JANELA_INICIAL)), fim
 
 
+def peneira(item: dict) -> list[str]:
+    """Termos da peneira que bateram; cada fonte pode descartar termos que nela aparecem por acaso."""
+    termos = filtro.passa(item)
+    ajuste = getattr(FONTES.get(item.get("fonte")), "ajustar_termos", None)
+    return ajuste(termos) if ajuste else termos
+
+
 def coletar_fonte(nome: str, inicio: date, fim: date) -> dict:
     mod = FONTES[nome]
     brutos = mod.coletar(inicio, fim)
@@ -47,7 +54,7 @@ def coletar_fonte(nome: str, inicio: date, fim: date) -> dict:
         destino = caminho_item(bruto["id"], nome)
         antigo = ler_json(destino)
         if antigo is None:
-            termos = filtro.passa(bruto)
+            termos = peneira(bruto)
             if not termos:
                 continue
             if nome == "camara":
@@ -70,7 +77,7 @@ def repeneirar() -> int:
     for it in carregar_itens():
         if it.get("classificacao") or it.get("comentario"):
             continue
-        termos = filtro.passa(it)
+        termos = peneira(it)
         arq = caminho_item(it["id"], it["fonte"])
         if not termos:
             arq.unlink()
