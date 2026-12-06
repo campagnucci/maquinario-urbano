@@ -7,44 +7,46 @@ jobs:
   sonda:
     runs-on: ubuntu-latest
     steps:
-      - name: API SOF v4 sem token (espera 401 se viva)
+      - name: API SOF v4 com token
+        env:
+          SOF_TOKEN: ${{ secrets.SOF_TOKEN }}
         run: |
-          for u in "https://gateway.apilib.prefeitura.sp.gov.br/sf/sof/v4/orgaos?anoExercicio=2026" "https://apilib.prefeitura.sp.gov.br/store/vitrine" "https://gatewayapi.prefeitura.sp.gov.br/financas/orcamento/sof/v3.0.1/orgaos?anoExercicio=2026"; do
-            echo "== $u"; curl -s -m 30 -o r.txt -w "%{http_code} %{content_type}\n" "$u" || true; head -c 400 r.txt; echo; done
-      - name: Base de execução 2026 (CSV, sem token)
-        run: |
-          curl -sL -m 300 -o exec.csv -w "%{http_code} %{size_download} bytes\n" "https://prefeitura.sp.gov.br/cidade/secretarias/upload/seplan/arquivos/Exercicio_2026/basedadosexecucao_2026.csv"
-          file exec.csv; wc -l exec.csv
           python3 - <<'PY'
-          import csv, io, collections
-          raw=open('exec.csv','rb').read()
-          for enc in ('utf-8-sig','latin-1'):
-              try: txt=raw.decode(enc); break
-              except: pass
-          sep=';' if txt[:2000].count(';')>txt[:2000].count(',') else ','
-          rows=list(csv.DictReader(io.StringIO(txt),delimiter=sep))
-          print('enc',enc,'sep',sep,'linhas',len(rows)); print('colunas',list(rows[0].keys()))
-          print('extracao', rows[0].get('DataExtracao'), rows[0].get('DataFinal'))
-          def num(v):
-              v=(v or '0').strip()
-              if ',' in v: v=v.replace('.','').replace(',','.')
-              try: return float(v)
-              except: return 0.0
-          F=['Vl_Orcado_Ano','Vl_Orcado_Atualizado','Vl_EmpenhadoLiquido','Vl_Liquidado','Vl_Pago']
-          def agg(key, filt):
-              d=collections.defaultdict(lambda:[0.0]*5)
-              for r in rows:
-                  if filt(r):
-                      for i,f in enumerate(F): d[key(r)][i]+=num(r.get(f))
-              for k,v in sorted(d.items(), key=lambda x:-x[1][1])[:25]:
-                  print(f"  {k[:90]:90} ini={v[0]/1e6:10.1f} atu={v[1]/1e6:10.1f} emp={v[2]/1e6:10.1f} liq={v[3]/1e6:10.1f} pago={v[4]/1e6:10.1f}")
-          print('\nTOTAL PREFEITURA'); agg(lambda r:'total', lambda r:True)
-          print('\nÓRGÃOS (todos, top25)'); agg(lambda r:f"{r['Cd_Orgao']} {r['Sigla_Orgao']} {r['Ds_Orgao']}", lambda r:True)
-          print('\nSUBFUNÇÃO 126 TI por órgão'); agg(lambda r:f"{r['Cd_Orgao']} {r['Sigla_Orgao']}", lambda r:r['Cd_SubFuncao'].strip()=='126')
-          print('\nSUBFUNÇÃO 126 por ação'); agg(lambda r:f"{r['Sigla_Orgao']} {r['ProjetoAtividade']} {r['Ds_Projeto_Atividade']}", lambda r:r['Cd_SubFuncao'].strip()=='126')
-          print('\nELEMENTO 40 (serviços de TIC PJ) por órgão'); agg(lambda r:f"{r['Cd_Orgao']} {r['Sigla_Orgao']}", lambda r:r['Cd_Elemento'].strip() in ('40','33904000') or 'Tecnologia da Informa' in r.get('Ds_Despesa',''))
-          print('\nÓRGÃOS com Inova/Tecnolog no nome'); agg(lambda r:f"{r['Sigla_Orgao']} {r['Ds_Unidade']} | {r['ProjetoAtividade']} {r['Ds_Projeto_Atividade']}", lambda r:any(s in r['Ds_Orgao'] for s in ('Inova','Tecnolog')))
-          print('\nAÇÕES com palavras de tecnologia'); import re
-          agg(lambda r:f"{r['Sigla_Orgao']} {r['ProjetoAtividade']} {r['Ds_Projeto_Atividade']}", lambda r:re.search(r'(?i)tecnolog|inform[aá]|digital|sistemas|dados|conectiv|wi-?fi|inova|c[aâ]mera|monitoramento',r['Ds_Projeto_Atividade']))
-          print('\nexemplo linha'); print(rows[100])
+          import json, os, urllib.request, urllib.parse, urllib.error
+          B="https://gateway.apilib.prefeitura.sp.gov.br/sf/sof/v4/"
+          tok=os.environ.get("SOF_TOKEN","")
+          print("token presente:", bool(tok), len(tok))
+          def get(ep, **p):
+              url=B+ep+"?"+urllib.parse.urlencode(p)
+              req=urllib.request.Request(url, headers={"Authorization":"Bearer "+tok,"Accept":"application/json"})
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as r: return json.loads(r.read().decode("utf-8-sig"))
+              except urllib.error.HTTPError as e:
+                  print("HTTP", e.code, ep, p, e.read()[:300]); return None
+          def show(t, d, n=3):
+              print("\n=====", t)
+              if d is None: return
+              print("metadados", d.get("metadados"))
+              ls=[v for k,v in d.items() if isinstance(v,list)]
+              ks=[k for k,v in d.items() if isinstance(v,list)]
+              print("listas", ks)
+              if ls:
+                  for x in ls[0][:n]: print(json.dumps(x, ensure_ascii=False))
+                  return ls[0]
+          o=show("orgaos 2026", get("orgaos", anoExercicio=2026), 0)
+          for x in (o or []): print(" ", x)
+          show("empresas 2026", get("empresas", anoExercicio=2026), 10)
+          show("subFuncoes 126", get("subFuncoes", anoExercicio=2026, codSubFuncao=126))
+          for mes in (12, 11, 10):
+              d=get("despesas", anoDotacao=2026, mesDotacao=mes, codSubFuncao=126)
+              if d and (d.get("metadados") or {}).get("txtStatus")=="OK":
+                  print("mês com dados:", mes); show(f"despesas 2026/{mes} subfunção 126", d, 3); break
+              else: print("mes", mes, d and d.get("metadados"))
+          show("despesas 2025/12 subfunção 126 p1", get("despesas", anoDotacao=2025, mesDotacao=12, codSubFuncao=126), 2)
+          show("credores Prodam", get("credores", txtRazaoSocial="PRODAM"), 5)
+          show("despesasCredor 2026 Prodam", get("despesasCredor", anoExercicio=2026, mesEmpenho=10, numCpfCnpj="43076702000161"), 5)
+          show("empenhos 2026 Prodam", get("empenhos", anoEmpenho=2026, mesEmpenho=10, numCpfCnpj="43076702000161"), 3)
+          show("projetosAtividades 2026", get("projetosAtividades", anoExercicio=2026), 3)
+          show("elementos 2026", get("elementos", anoExercicio=2026, codElemento=40), 3)
+          show("despesas 2015/12 subfunção 126", get("despesas", anoDotacao=2015, mesDotacao=12, codSubFuncao=126), 1)
           PY
