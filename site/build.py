@@ -250,12 +250,10 @@ def home(itens: list[dict]) -> str:
     soma = sum(it.get("valor") or 0 for it in compras)
     altas = sum(1 for it in semana if (it.get("classificacao") or {}).get("relevancia") == "alta")
 
-    # Destaque: editorial (config/destaque.json) > item alto já revisado > apresentação do observatório.
+    # Destaque: editorial (config/destaque.json, com item_id ou título) > apresentação do observatório.
     alvo = None
     if DESTAQUE.get("item_id"):
         alvo = next((it for it in itens if it["id"] == DESTAQUE["item_id"]), None)
-    if not alvo and not DESTAQUE.get("titulo"):
-        alvo = next((it for it in itens if (it.get("classificacao") or {}).get("relevancia") == "alta" and it["classificacao"].get("revisado")), None)
     if DESTAQUE.get("titulo"):
         h_rot, h_tit, h_fina = DESTAQUE.get("rotulo", "destaque da semana"), DESTAQUE["titulo"], DESTAQUE.get("linha_fina", "")
         acoes = f'<a class="btn" href="{e(DESTAQUE.get("link") or "#radar")}">{e(DESTAQUE.get("link_rotulo") or "ler a análise")}</a>'
@@ -266,8 +264,8 @@ def home(itens: list[dict]) -> str:
         acoes = f'<a class="btn" href="{url_item(alvo)}">ver a ficha</a><a class="btn btn-escuro" href="{e(alvo["url_fonte"])}">ver na fonte oficial ↗</a>'
     else:
         h_rot = "observatório"
-        h_tit = "Leis, contratos e sistemas que programam São Paulo, num lugar só."
-        h_fina = "Todo dia, robôs leem a Câmara Municipal e as compras públicas da cidade, separam o que é tecnologia e trazem para cá, sempre com link para a fonte oficial."
+        h_tit = "Descubra projetos de lei, contratos e decisões que moldam as tecnologias em São Paulo."
+        h_fina = "Todo dia, robôs leem a Câmara Municipal e as compras públicas da cidade, separam o que é tecnologia e trazem para cá, sempre com link para a fonte oficial. O site está em construção, e em breve também trará análises."
         acoes = '<a class="btn" href="#radar">ver o radar</a><a class="btn btn-escuro" href="sobre.html">como funciona</a>'
 
     cont = Counter(it["fonte"] for it in radar)

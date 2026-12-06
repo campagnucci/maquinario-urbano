@@ -35,7 +35,7 @@ GitHub Actions (todo dia, 7h)
 
 ## Tarefas editoriais
 
-- **Confirmar um item de relevância alta:** no arquivo `data/itens/.../<id>.json`, troque `"revisado": false` por `true`. Só itens revisados viram destaque automático na home.
+- **Confirmar um item de relevância alta:** no arquivo `data/itens/.../<id>.json`, troque `"revisado": false` por `true`. O destaque da home é editorial: preencha `config/destaque.json` (título próprio ou `item_id` de uma ficha).
 - **Corrigir a classificação:** edite `relevancia`, `etiquetas` ou `resumo` dentro de `classificacao`. Para tirar um item do ar, use `"relevante": false`.
 - **Escrever "nossa leitura":** acrescente ao item `"comentario": {"texto": "...", "autoria": "...", "data": "2026-12-10", "link": "https://..."}`.
 - **Destaque da semana:** preencha `config/destaque.json` (título, linha fina e link para o texto no Ghost).
