@@ -256,6 +256,10 @@ select.filtro { padding-right: 32px; }
 .abertura h1 { margin: 0 0 14px; font-size: clamp(36px, 5vw, 60px); line-height: 1.02; letter-spacing: -0.03em; font-weight: 900; }
 .abertura p { margin: 0; font-size: 18px; color: var(--tinta-2); max-width: 640px; }
 /* portas de entrada da página inicial */
+.pilares { display: flex; flex-direction: column; gap: 10px; }
+.pilar { display: flex; flex-direction: column; gap: 2px; background: var(--superficie); border-radius: 16px; padding: 14px 18px; box-shadow: var(--sombra); border-left: 6px solid var(--azul); }
+.pilar b { font-size: 17px; }
+.pilar span { font-size: 14px; color: var(--tinta-2); }
 .indice { display: flex; flex-direction: column; border-top: 2px solid var(--tinta); }
 .indice-linha { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 16px; align-items: center; padding: 18px 4px; border-bottom: 1px solid var(--borda); }
 .indice-num { font-family: var(--mono); font-size: 28px; color: var(--azul); }

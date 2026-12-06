@@ -822,7 +822,11 @@ def bloco_pilares(n_radar: int, dias: int) -> str:
         ("orcamento.html", "Orçamento", reais(ti, curto=True) if ti else "—", f"orçados para TI em {orc.get('ano', hoje_sp().year)}",
          "Quanto a cidade gasta com tecnologia, ano a ano."),
     ]
-    v = os.environ.get("VARIANTE_PILARES", "a")
+    v = os.environ.get("VARIANTE_PILARES", "cartoes")
+    if v == "cartoes":
+        return '<div class="pilares">' + "".join(
+            f'<a class="pilar" href="{h}"><b>{t}</b><span>{d}</span></a>' for h, t, _, _, d in secoes
+        ) + "</div>"
     if v == "b":
         cel = "".join(
             f'<a class="porta" href="{h}"><span class="porta-nome">{t} →</span><b>{e(n)}</b><span class="porta-rot">{e(r)}</span></a>'
