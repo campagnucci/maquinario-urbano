@@ -10,8 +10,22 @@
   var selRel = document.querySelector('[data-filtro-rel]');
   var busca = document.querySelector('[data-filtro-busca]');
   var luzes = Array.prototype.slice.call(document.querySelectorAll('[data-filtro-semaforo]'));
+  var verTodos = document.querySelector('[data-filtro-rel-todos]');
+  var relev = document.querySelector('[data-padrao]');
+  var padrao = relev ? relev.dataset.padrao.split(',').filter(Boolean) : [];
   var params = new URLSearchParams(location.search);
-  var estado = { fonte: params.get('fonte') || 'todas', tema: params.get('tema') || '', rels: (params.get('rel') || '').split(',').filter(Boolean), q: '' };
+  // ?rel=alta,média escolhe níveis; ?rel=todos mostra tudo; sem ?rel= vale o padrão do radar (alta e média).
+  var relUrl = params.get('rel');
+  var rels = relUrl === null ? padrao.slice() : relUrl.split(',').filter(function (k) { return k && k !== 'todos'; });
+  var estado = { fonte: params.get('fonte') || 'todas', tema: params.get('tema') || '', rels: rels, q: '' };
+
+  function iguais(a, b) { return a.length === b.length && a.every(function (k) { return b.indexOf(k) >= 0; }); }
+  function gravarRel() {
+    var u = new URL(location.href);
+    if (iguais(estado.rels, padrao)) u.searchParams.delete('rel');
+    else u.searchParams.set('rel', estado.rels.length ? estado.rels.join(',') : 'todos');
+    history.replaceState(null, '', u);
+  }
 
   function normal(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
 
@@ -27,6 +41,7 @@
     });
     botoes.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.filtroFonte === estado.fonte ? 'true' : 'false'); });
     luzes.forEach(function (b) { b.setAttribute('aria-pressed', estado.rels.indexOf(b.dataset.filtroSemaforo) >= 0 ? 'true' : 'false'); });
+    if (verTodos) verTodos.hidden = !estado.rels.length;
     if (vazio) vazio.hidden = n > 0;
     if (contagem) contagem.textContent = n + (n === 1 ? ' item' : ' itens');
   }
@@ -45,12 +60,11 @@
     b.addEventListener('click', function () {
       var k = b.dataset.filtroSemaforo, i = estado.rels.indexOf(k);
       if (i >= 0) estado.rels.splice(i, 1); else estado.rels.push(k);
-      var u = new URL(location.href);
-      if (estado.rels.length) u.searchParams.set('rel', estado.rels.join(',')); else u.searchParams.delete('rel');
-      history.replaceState(null, '', u);
+      gravarRel();
       aplicar();
     });
   });
+  if (verTodos) verTodos.addEventListener('click', function () { estado.rels = []; gravarRel(); aplicar(); });
   if (selTema) { selTema.value = estado.tema; selTema.addEventListener('change', function () { estado.tema = selTema.value; aplicar(); }); }
   if (selRel) { selRel.value = estado.rels[0] || ''; selRel.addEventListener('change', function () { estado.rels = selRel.value ? [selRel.value] : []; aplicar(); }); }
   if (busca) busca.addEventListener('input', function () { estado.q = busca.value; aplicar(); });

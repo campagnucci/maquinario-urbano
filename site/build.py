@@ -255,9 +255,12 @@ def semaforo(contagem: Counter) -> str:
         f'<span class="relev-sep" aria-hidden="true"></span><button type="button" class="ponto ponto-pendente" data-filtro-semaforo="pendente" aria-pressed="false">'
         f'<span>sem classificação</span> <small>{pend}</small></button>' if pend else ""
     )
+    # Começa com alta e média marcadas; se não houver nenhuma das duas no período, começa mostrando tudo.
+    padrao = ",".join(k for k in ("alta", "média") if contagem.get(k))
+    todos = '<button type="button" class="ponto ponto-todos" data-filtro-rel-todos hidden>ver todos</button>'
     return (
-        f'<div class="relev" role="group" aria-label="Filtrar por relevância (dá para marcar mais de um nível)">'
-        f'<span class="relev-rotulo">relevância</span>{bts}{extra}</div>'
+        f'<div class="relev" role="group" aria-label="Filtrar por relevância (dá para marcar mais de um nível)" data-padrao="{e(padrao)}">'
+        f'<span class="relev-rotulo">relevância</span>{bts}{todos}{extra}</div>'
     )
 
 
