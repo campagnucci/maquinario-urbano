@@ -15,13 +15,16 @@ import os
 import sys
 from datetime import date, timedelta
 
-from . import camara, classificar, filtro, pncp
+from . import camara, classificar, doc, filtro, pncp
 from .common import DADOS, ESTADO, ErroColeta, agora_sp, caminho_item, carregar_itens, gravar_json, hoje_sp, ler_json, log
 
-FONTES = {"camara": camara, "pncp": pncp}
+FONTES = {"camara": camara, "pncp": pncp, "doc": doc}
 JANELA_INICIAL = int(os.environ.get("JANELA_INICIAL_DIAS", "30"))
-# O PNCP é mais lento e volumoso: na primeira coleta, olha uma janela menor.
-JANELA_INICIAL_FONTE = {"pncp": int(os.environ.get("JANELA_INICIAL_PNCP", "7"))}
+# O PNCP e o Diário Oficial são volumosos: na primeira coleta, olham uma janela menor.
+JANELA_INICIAL_FONTE = {
+    "pncp": int(os.environ.get("JANELA_INICIAL_PNCP", "7")),
+    "doc": int(os.environ.get("JANELA_INICIAL_DOC", "7")),
+}
 MAX_CLASSIFICAR = int(os.environ.get("MAX_CLASSIFICAR", "400"))
 
 
@@ -36,6 +39,13 @@ def janela(estado: dict, fonte: str, desde: date | None, ate: date | None) -> tu
     return fim - timedelta(days=JANELA_INICIAL_FONTE.get(fonte, JANELA_INICIAL)), fim
 
 
+def peneira(item: dict) -> list[str]:
+    """Termos da peneira que bateram; cada fonte pode descartar termos que nela aparecem por acaso."""
+    termos = filtro.passa(item)
+    ajuste = getattr(FONTES.get(item.get("fonte")), "ajustar_termos", None)
+    return ajuste(termos) if ajuste else termos
+
+
 def coletar_fonte(nome: str, inicio: date, fim: date) -> dict:
     mod = FONTES[nome]
     brutos = mod.coletar(inicio, fim)
@@ -44,7 +54,7 @@ def coletar_fonte(nome: str, inicio: date, fim: date) -> dict:
         destino = caminho_item(bruto["id"], nome)
         antigo = ler_json(destino)
         if antigo is None:
-            termos = filtro.passa(bruto)
+            termos = peneira(bruto)
             if not termos:
                 continue
             if nome == "camara":
@@ -67,7 +77,7 @@ def repeneirar() -> int:
     for it in carregar_itens():
         if it.get("classificacao") or it.get("comentario"):
             continue
-        termos = filtro.passa(it)
+        termos = peneira(it)
         arq = caminho_item(it["id"], it["fonte"])
         if not termos:
             arq.unlink()
@@ -130,7 +140,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--desde", type=date.fromisoformat)
     ap.add_argument("--ate", type=date.fromisoformat)
-    ap.add_argument("--fontes", default="camara,pncp")
+    ap.add_argument("--fontes", default="camara,pncp,doc")
     ap.add_argument("--sem-ia", action="store_true", help="não chama o modelo de linguagem")
     ap.add_argument("--so-classificar", action="store_true")
     args = ap.parse_args(argv)

@@ -19,7 +19,7 @@ def main(ids: list[str]) -> int:
         return 0
     grupos = {"alta": [], "média": []}
     for i in ids:
-        fonte = "camara" if i.startswith("cmsp") else "pncp"
+        fonte = "camara" if i.startswith("cmsp") else "doc" if i.startswith("doc-") else "pncp"
         it = json.loads((RAIZ / "data" / "itens" / fonte / f"{i}.json").read_text())
         c = it["classificacao"]
         grupos.setdefault(c["relevancia"], []).append(

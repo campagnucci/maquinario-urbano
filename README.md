@@ -2,7 +2,7 @@
 
 observatório de tecnologias em são paulo · [maquinariourbano.tec.br](https://maquinariourbano.tec.br)
 
-Robôs coletam todos os dias os projetos de lei da Câmara Municipal de São Paulo e as contratações publicadas no PNCP, uma peneira de palavras-chave separa o que pode ser tecnologia, um modelo de linguagem classifica e resume, e um site estático publica o Radar e uma ficha por item.
+Robôs coletam todos os dias os projetos de lei da Câmara Municipal de São Paulo, as contratações publicadas no PNCP e as publicações do Diário Oficial da Cidade, uma peneira de palavras-chave separa o que pode ser tecnologia, um modelo de linguagem classifica e resume, e um site estático publica o Radar e uma ficha por item.
 
 ## Como funciona
 
@@ -11,6 +11,7 @@ GitHub Actions (todo dia, 7h)
   └─ maquinario/pipeline.py
        ├─ camara.py   SPLegis: ProjetosPorAnoJSON + MateriasEventosJSON + ProjetoResumoJSON
        ├─ pncp.py     API de consultas: /v1/contratacoes/publicacao (município 3550308, esfera municipal)
+       ├─ doc.py      Diário Oficial da Cidade: edição online do dia (diariooficial.prefeitura.sp.gov.br, raspagem do HTML)
        ├─ filtro.py   config/palavras-chave.txt
        └─ classificar.py   Claude (saída estruturada: relevante, etiquetas, relevância, resumo, justificativa)
   └─ grava data/itens/<fonte>/<id>.json e faz commit
@@ -24,6 +25,7 @@ GitHub Actions (todo dia, 7h)
 |---|---|
 | `maquinario/` | coletores, peneira, classificação e a rotina diária |
 | `config/palavras-chave.txt` | lista de termos da peneira (edite à vontade) |
+| `maquinario/doc.py` | no topo, `TIPOS_IGNORADOS` e `TERMOS_IGNORADOS`: tipos de publicação e termos que o Diário Oficial descarta antes da classificação |
 | `config/taxonomia.json` | etiquetas de tema permitidas |
 | `config/site.json` | nome, domínio, link da newsletter, janela do radar |
 | `config/destaque.json` | destaque editorial da semana na home |
@@ -51,12 +53,18 @@ ANTHROPIC_API_KEY=... python -m maquinario.pipeline --so-classificar
 python site/build.py && python -m http.server -d _site
 ```
 
-Variáveis: `ANTHROPIC_API_KEY` (classificação), `MODELO_LLM` (padrão `claude-haiku-5-5`), `PNCP_ESFERAS` (padrão `M`; use `M,E` para incluir órgãos estaduais na capital), `JANELA_INICIAL_DIAS` (padrão 30), `MAX_CLASSIFICAR` (padrão 400 por execução).
+Variáveis: `ANTHROPIC_API_KEY` (classificação), `MODELO_LLM` (padrão `claude-haiku-5-5`), `PNCP_ESFERAS` (padrão `M`; use `M,E` para incluir órgãos estaduais na capital), `JANELA_INICIAL_DIAS` (padrão 30), `JANELA_INICIAL_DOC` (padrão 7), `MAX_CLASSIFICAR` (padrão 400 por execução).
+
+## Diário Oficial da Cidade
+
+Não há API pública do DOC-SP. O coletor baixa a "edição online" de cada dia (`md_epubli_controlador.php?acao=edicao_consultar&dta=DD/MM/AAAA`), uma página única com todas as publicações (cerca de 3 mil num dia útil, ~60 MB), e lê cada `<article class="publicacao">` com seção, órgão, unidade, tipo, número do documento SEI, link permanente e texto. Edições extras do mesmo dia também são lidas. O Querido Diário cobre a capital só até março de 2025, quando a Prefeitura trocou de sistema.
+
+Cerca de 40% das publicações são de tipos rotineiros (férias, licenças, edificações, tributos, doações a escolas etc.) e são descartadas antes da peneira; do restante, uns 70 a 100 itens por dia útil passam nas palavras-chave e vão para a classificação.
 
 ## Se um portal bloquear o GitHub
 
-Os runners do GitHub ficam fora do Brasil. Se a Câmara ou o PNCP passarem a recusar as conexões, o passo de coleta mostra o erro e o site continua no ar com os dados anteriores. Plano B: rodar a mesma rotina no droplet, com um cron que faz `git pull`, `python -m maquinario.pipeline` e `git push`; o Actions segue só publicando.
+Os runners do GitHub ficam fora do Brasil. Se a Câmara, o PNCP ou o Diário Oficial passarem a recusar as conexões, o passo de coleta mostra o erro e o site continua no ar com os dados anteriores. Plano B: rodar a mesma rotina no droplet, com um cron que faz `git pull`, `python -m maquinario.pipeline` e `git push`; o Actions segue só publicando.
 
 ## Fase 2
 
-ALESP (XML diário) e Diário Oficial da Cidade (raspagem), newsletter no Ghost, alertas por Telegram.
+ALESP (XML diário), newsletter no Ghost, alertas por Telegram.
