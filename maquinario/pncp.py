@@ -100,6 +100,7 @@ def coletar(inicio: date, fim: date) -> list[dict]:
     itens: dict[str, dict] = {}
     falhas = 0
     for cod, nome in MODALIDADES.items():
+        log.info("pncp: modalidade %s (%s)", cod, nome)
         try:
             for pagina in _paginas(cod, inicio, fim):
                 for c in pagina:
@@ -111,6 +112,8 @@ def coletar(inicio: date, fim: date) -> list[dict]:
         except ErroColeta as e:
             falhas += 1
             log.warning("pncp: modalidade %s (%s) falhou: %s", cod, nome, e)
+            if "indisponível" in str(e):
+                raise ErroColeta(f"pncp: servidor indisponível ({e})") from e
     if falhas == len(MODALIDADES):
         raise ErroColeta("pncp: todas as modalidades falharam")
     log.info("pncp: %d contratações no período", len(itens))

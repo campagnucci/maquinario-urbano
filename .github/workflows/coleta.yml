@@ -39,6 +39,7 @@ jobs:
         run: python -m unittest discover -s tests
 
       - name: Coletar, filtrar e classificar
+        timeout-minutes: 30
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           MODELO_LLM: ${{ vars.MODELO_LLM }}

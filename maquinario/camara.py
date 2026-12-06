@@ -109,6 +109,7 @@ def coletar(inicio: date, fim: date) -> list[dict]:
     # 2) Eventos de tramitação de cada dia.
     n_eventos = 0
     for dia in dias(inicio, fim):
+        log.info("câmara: eventos de %s", dia)
         registros = http_json(f"{BASE}/MateriasEventosJSON", {"dataPesquisa": dia.isoformat()}) or []
         for r in registros:
             sigla = str(_campo(r, "sigla") or "").upper()

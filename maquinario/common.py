@@ -29,8 +29,17 @@ class ErroColeta(Exception):
     """Falha de rede ou de formato ao falar com uma fonte."""
 
 
-def http_json(url: str, params: dict[str, Any] | None = None, *, tentativas: int = 4, timeout: int = 60) -> Any:
+# Disjuntor por servidor: depois de 2 falhas definitivas seguidas, desiste do servidor nesta execução
+# (evita uma coleta de horas quando um portal bloqueia os runners do GitHub).
+_falhas_host: dict[str, int] = {}
+LIMITE_FALHAS_HOST = 2
+
+
+def http_json(url: str, params: dict[str, Any] | None = None, *, tentativas: int = 3, timeout: int = 45) -> Any:
     """GET que devolve JSON decodificado; `None` para respostas vazias (HTTP 204)."""
+    host = urllib.parse.urlsplit(url).netloc
+    if _falhas_host.get(host, 0) >= LIMITE_FALHAS_HOST:
+        raise ErroColeta(f"{host} indisponível nesta execução (falhas seguidas)")
     if params:
         url = f"{url}?{urllib.parse.urlencode(params)}"
     ultimo_erro: Exception | None = None
@@ -39,19 +48,23 @@ def http_json(url: str, params: dict[str, Any] | None = None, *, tentativas: int
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 corpo = resp.read()
+                _falhas_host[host] = 0
                 if resp.status == 204 or not corpo.strip():
                     return None
                 return json.loads(corpo.decode("utf-8-sig"))
         except urllib.error.HTTPError as e:
             # 4xx que não seja 429 não melhora com nova tentativa
             if 400 <= e.code < 500 and e.code != 429:
+                _falhas_host[host] = 0
                 raise ErroColeta(f"HTTP {e.code} em {url}") from e
             ultimo_erro = e
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ConnectionError) as e:
             ultimo_erro = e
-        espera = 2 ** n * 3
-        log.warning("falha em %s (%s); nova tentativa em %ss", url, ultimo_erro, espera)
-        time.sleep(espera)
+        if n + 1 < tentativas:
+            espera = 2 ** n * 3
+            log.warning("falha em %s (%s); nova tentativa em %ss", url, ultimo_erro, espera)
+            time.sleep(espera)
+    _falhas_host[host] = _falhas_host.get(host, 0) + 1
     raise ErroColeta(f"desisti de {url}: {ultimo_erro}")
 
 
