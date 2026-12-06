@@ -1,0 +1,108 @@
+"""Utilidades compartilhadas: HTTP com novas tentativas, leitura e escrita de JSON, datas."""
+
+from __future__ import annotations
+
+import json
+import logging
+import time
+import unicodedata
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any
+
+RAIZ = Path(__file__).resolve().parent.parent
+DADOS = RAIZ / "data"
+ITENS = DADOS / "itens"
+CONFIG = RAIZ / "config"
+ESTADO = DADOS / "estado.json"
+
+FUSO_SP = timezone(timedelta(hours=-3))
+USER_AGENT = "maquinario-urbano/0.1 (+https://maquinariourbano.tec.br/sobre.html)"
+
+log = logging.getLogger("maquinario")
+
+
+class ErroColeta(Exception):
+    """Falha de rede ou de formato ao falar com uma fonte."""
+
+
+def http_json(url: str, params: dict[str, Any] | None = None, *, tentativas: int = 4, timeout: int = 60) -> Any:
+    """GET que devolve JSON decodificado; `None` para respostas vazias (HTTP 204)."""
+    if params:
+        url = f"{url}?{urllib.parse.urlencode(params)}"
+    ultimo_erro: Exception | None = None
+    for n in range(tentativas):
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                corpo = resp.read()
+                if resp.status == 204 or not corpo.strip():
+                    return None
+                return json.loads(corpo.decode("utf-8-sig"))
+        except urllib.error.HTTPError as e:
+            # 4xx que não seja 429 não melhora com nova tentativa
+            if 400 <= e.code < 500 and e.code != 429:
+                raise ErroColeta(f"HTTP {e.code} em {url}") from e
+            ultimo_erro = e
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ConnectionError) as e:
+            ultimo_erro = e
+        espera = 2 ** n * 3
+        log.warning("falha em %s (%s); nova tentativa em %ss", url, ultimo_erro, espera)
+        time.sleep(espera)
+    raise ErroColeta(f"desisti de {url}: {ultimo_erro}")
+
+
+def ler_json(caminho: Path, padrao: Any = None) -> Any:
+    if not caminho.exists():
+        return padrao
+    return json.loads(caminho.read_text(encoding="utf-8"))
+
+
+def gravar_json(caminho: Path, dados: Any) -> None:
+    caminho.parent.mkdir(parents=True, exist_ok=True)
+    texto = json.dumps(dados, ensure_ascii=False, indent=2, sort_keys=True)
+    caminho.write_text(texto + "\n", encoding="utf-8")
+
+
+def agora_sp() -> datetime:
+    return datetime.now(FUSO_SP)
+
+
+def hoje_sp() -> date:
+    return agora_sp().date()
+
+
+def dias(inicio: date, fim: date):
+    d = inicio
+    while d <= fim:
+        yield d
+        d += timedelta(days=1)
+
+
+def normalizar(texto: str) -> str:
+    """Caixa baixa e sem acentos, para comparar palavras-chave."""
+    sem_acento = unicodedata.normalize("NFKD", texto or "")
+    sem_acento = "".join(c for c in sem_acento if not unicodedata.combining(c))
+    return " ".join(sem_acento.lower().split())
+
+
+def data_iso(valor: str | None) -> str | None:
+    """Recorta '2026-12-03T18:39:00' para '2026-12-03'."""
+    if not valor:
+        return None
+    return str(valor)[:10]
+
+
+def caminho_item(item_id: str, fonte: str) -> Path:
+    seguro = "".join(c if c.isalnum() or c in "-_" else "-" for c in item_id)
+    return ITENS / fonte / f"{seguro}.json"
+
+
+def carregar_itens() -> list[dict]:
+    itens = []
+    for arq in sorted(ITENS.glob("*/*.json")):
+        itens.append(json.loads(arq.read_text(encoding="utf-8")))
+    return itens

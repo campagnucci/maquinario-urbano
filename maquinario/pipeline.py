@@ -1,0 +1,119 @@
+"""Rotina diária: coleta -> peneira -> classificação -> grava JSON em data/itens/.
+
+Uso:
+    python -m maquinario.pipeline                 # janela automática desde a última coleta
+    python -m maquinario.pipeline --desde 2026-11-01 --ate 2026-11-30
+    python -m maquinario.pipeline --fontes camara --sem-ia
+    python -m maquinario.pipeline --so-classificar  # só classifica pendentes
+"""
+
+from __future__ import annotations
+
+import argparse
+import logging
+import os
+import sys
+from datetime import date, timedelta
+
+from . import camara, classificar, filtro, pncp
+from .common import DADOS, ESTADO, ErroColeta, agora_sp, caminho_item, carregar_itens, gravar_json, hoje_sp, ler_json, log
+
+FONTES = {"camara": camara, "pncp": pncp}
+JANELA_INICIAL = int(os.environ.get("JANELA_INICIAL_DIAS", "30"))
+MAX_CLASSIFICAR = int(os.environ.get("MAX_CLASSIFICAR", "400"))
+
+
+def janela(estado: dict, fonte: str, desde: date | None, ate: date | None) -> tuple[date, date]:
+    fim = ate or hoje_sp()
+    if desde:
+        return desde, fim
+    ultima = (estado.get(fonte) or {}).get("ultima_coleta")
+    if ultima:
+        # Um dia de sobreposição para pegar publicações tardias.
+        return date.fromisoformat(ultima) - timedelta(days=1), fim
+    return fim - timedelta(days=JANELA_INICIAL), fim
+
+
+def coletar_fonte(nome: str, inicio: date, fim: date) -> dict:
+    mod = FONTES[nome]
+    brutos = mod.coletar(inicio, fim)
+    novos = atualizados = 0
+    for bruto in brutos:
+        destino = caminho_item(bruto["id"], nome)
+        antigo = ler_json(destino)
+        if antigo is None:
+            termos = filtro.passa(bruto)
+            if not termos:
+                continue
+            if nome == "camara":
+                try:
+                    bruto = camara.completar(bruto)
+                except ErroColeta as e:
+                    log.warning("não completei %s: %s", bruto["id"], e)
+            bruto["filtro"] = {"termos": termos}
+            bruto["classificacao"] = None
+            novos += 1
+        else:
+            atualizados += 1
+        gravar_json(destino, mod.mesclar(antigo, bruto))
+    return {"coletados": len(brutos), "novos": novos, "atualizados": atualizados}
+
+
+def classificar_pendentes() -> list[str]:
+    """Classifica itens sem classificação. Devolve ids que vieram com relevância alta."""
+    if not classificar.disponivel():
+        log.info("sem ANTHROPIC_API_KEY: classificação por IA pulada")
+        return []
+    pendentes = [it for it in carregar_itens() if not it.get("classificacao")]
+    pendentes.sort(key=lambda it: it.get("data") or "", reverse=True)
+    altas = []
+    for it in pendentes[:MAX_CLASSIFICAR]:
+        c = classificar.classificar(it)
+        if c is None:
+            continue
+        it["classificacao"] = c
+        gravar_json(caminho_item(it["id"], it["fonte"]), it)
+        if c["relevante"] and c["relevancia"] == "alta":
+            altas.append(it["id"])
+    log.info("classificados %d de %d pendentes", min(len(pendentes), MAX_CLASSIFICAR), len(pendentes))
+    return altas
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--desde", type=date.fromisoformat)
+    ap.add_argument("--ate", type=date.fromisoformat)
+    ap.add_argument("--fontes", default="camara,pncp")
+    ap.add_argument("--sem-ia", action="store_true", help="não chama o modelo de linguagem")
+    ap.add_argument("--so-classificar", action="store_true")
+    args = ap.parse_args(argv)
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+
+    estado = ler_json(ESTADO, {}) or {}
+    falhas = []
+    if not args.so_classificar:
+        for nome in [f.strip() for f in args.fontes.split(",") if f.strip()]:
+            inicio, fim = janela(estado, nome, args.desde, args.ate)
+            log.info("%s: coletando de %s a %s", nome, inicio, fim)
+            registro = {"ultima_execucao": agora_sp().isoformat(timespec="seconds"), "janela": [inicio.isoformat(), fim.isoformat()]}
+            try:
+                registro.update(coletar_fonte(nome, inicio, fim))
+                registro.update(status="ok", ultima_coleta=fim.isoformat(), erro=None)
+                if registro["coletados"] == 0 and fim.weekday() < 5:
+                    print(f"::warning title={nome}::nenhum item coletado num dia útil; confira se a fonte mudou ou bloqueou o acesso")
+            except ErroColeta as e:
+                log.error("%s falhou: %s", nome, e)
+                print(f"::error title={nome}::{e}")
+                registro.update(status="erro", erro=str(e), ultima_coleta=(estado.get(nome) or {}).get("ultima_coleta"))
+                falhas.append(nome)
+            estado[nome] = registro
+
+    altas = [] if args.sem_ia else classificar_pendentes()
+    gravar_json(ESTADO, estado)
+    gravar_json(DADOS / "novos-alta.json", altas)
+    log.info("feito. novos itens de relevância alta: %d", len(altas))
+    return 1 if falhas and len(falhas) == len(args.fontes.split(",")) else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,522 @@
+"""Gera o site estático em _site/ a partir de data/itens/*.json.
+
+Uso: python site/build.py [--saida _site]
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import shutil
+import sys
+from collections import Counter
+from datetime import date, datetime, timedelta
+from email.utils import format_datetime
+from html import escape
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RAIZ))
+
+from maquinario.common import CONFIG, ESTADO, FUSO_SP, carregar_itens, hoje_sp, ler_json  # noqa: E402
+
+SITE = ler_json(CONFIG / "site.json", {})
+DESTAQUE = ler_json(CONFIG / "destaque.json", {})
+ETIQUETAS = ler_json(CONFIG / "taxonomia.json", {}).get("etiquetas", [])
+REPO = os.environ.get("GITHUB_REPOSITORY", "")
+URL_CORRECOES = SITE.get("correcoes_url") or (f"https://github.com/{REPO}/issues/new?labels=correção" if REPO else "")
+
+FONTES = {
+    "camara": ("câmara municipal", "tag-camara", "Câmara Municipal de São Paulo (SPLegis)"),
+    "pncp": ("compras", "tag-pncp", "Portal Nacional de Contratações Públicas (PNCP)"),
+}
+FASES = ["protocolo", "comissões", "1ª votação", "2ª votação", "sanção ou veto"]
+MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
+
+LOGO = (
+    '<svg width="{t}" height="{t}" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="16" fill="#2B5BFF"/>'
+    '<circle cx="24" cy="24" r="9" fill="none" stroke="#FFC400" stroke-width="3.5"/>'
+    '<path d="M24 8v6M24 34v6M8 24h6M34 24h6M12.7 12.7l4.2 4.2M31.1 31.1l4.2 4.2M12.7 35.3l4.2-4.2M31.1 16.9l4.2-4.2" '
+    'stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/></svg>'
+)
+FAVICON = "data:image/svg+xml," + LOGO.format(t=48).replace('"', "'").replace("#", "%23").replace("<", "%3C").replace(">", "%3E")
+
+
+# ---------- formatação ----------
+
+def e(v) -> str:
+    return escape(str(v if v is not None else ""), quote=True)
+
+
+def dmy(iso: str | None) -> str:
+    if not iso:
+        return "sem data"
+    try:
+        d = date.fromisoformat(iso[:10])
+    except ValueError:
+        return iso
+    return d.strftime("%d/%m/%Y")
+
+
+def dm(iso: str | None) -> str:
+    return dmy(iso)[:5] if iso else "—"
+
+
+def reais(v: float | None, curto: bool = False) -> str:
+    if v is None:
+        return "não informado"
+    if curto and v >= 1_000_000_000:
+        return f"R$ {v / 1e9:.1f} bi".replace(".", ",")
+    if curto and v >= 1_000_000:
+        return f"R$ {v / 1e6:.1f} mi".replace(".", ",")
+    if curto and v >= 1_000:
+        return f"R$ {v / 1e3:.0f} mil"
+    s = f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+    return f"R$ {s}"
+
+
+def classe_rel(it: dict) -> tuple[str, str]:
+    c = it.get("classificacao")
+    if not c:
+        return "não classificado", "tag-pendente"
+    r = c.get("relevancia", "baixa")
+    return f"relevância {r}", {"alta": "tag-alta", "média": "tag-media"}.get(r, "tag-baixa")
+
+
+def titulo(it: dict) -> str:
+    """Título para exibição, sem o 'e dá outras providências' de praxe."""
+    import re
+    t = (it.get("titulo") or "").strip()
+    return re.sub(r",?\s*e d[aá] outras provid[eê]ncias\.?$", ".", t, flags=re.I).replace("..", ".")
+
+
+def resumo(it: dict) -> str:
+    c = it.get("classificacao") or {}
+    if c.get("resumo"):
+        return c["resumo"]
+    t = (it.get("texto") or "").strip()
+    return (t[:220] + "…") if len(t) > 220 else t
+
+
+def etiquetas(it: dict) -> list[str]:
+    return (it.get("classificacao") or {}).get("etiquetas") or []
+
+
+def url_item(it: dict, nivel: str = "") -> str:
+    return f"{nivel}item/{it['id']}.html"
+
+
+def slug_tema(t: str) -> str:
+    from maquinario.common import normalizar
+    return "-".join("".join(c if c.isalnum() else " " for c in normalizar(t)).split())
+
+
+# ---------- moldura ----------
+
+def pagina(titulo: str, corpo: str, *, nivel: str = "", atual: str = "", descricao: str = "", extra_head: str = "") -> str:
+    nome, tagline = SITE.get("nome", "maquinário urbano"), SITE.get("tagline", "")
+    estado = ler_json(ESTADO, {}) or {}
+    datas = [v.get("ultima_execucao") for v in estado.values() if isinstance(v, dict) and v.get("ultima_execucao")]
+    atualizado = ""
+    if datas:
+        u = datetime.fromisoformat(max(datas)).astimezone(FUSO_SP)
+        atualizado = f"última coleta: {u.strftime('%d/%m/%Y às %Hh%M')}"
+
+    def link(href, rotulo, chave):
+        cur = ' aria-current="page"' if chave == atual else ""
+        return f'<a href="{nivel}{href}"{cur}>{rotulo}</a>'
+
+    news = SITE.get("newsletter_url")
+    btn_news = f'<a class="btn" href="{e(news)}">assinar a newsletter</a>' if news else ""
+    titulo_full = f"{titulo} · {nome}" if titulo != nome else f"{nome} · {tagline}"
+    return f"""<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(titulo_full)}</title>
+<meta name="description" content="{e(descricao or tagline)}">
+<link rel="icon" href="{FAVICON}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&amp;family=Roboto+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{nivel}estilo.css">
+<link rel="alternate" type="application/rss+xml" title="{e(nome)}" href="{nivel}feed.xml">
+{extra_head}
+</head>
+<body>
+<a class="pular" href="#conteudo">pular para o conteúdo</a>
+<header class="topo">
+<div class="wrap">
+<a class="marca" href="{nivel}index.html">{LOGO.format(t=48)}<span><span class="marca-nome">{e(nome)}</span><span class="marca-tag">{e(tagline)}</span></span></a>
+<nav class="nav" aria-label="Principal">
+{link("index.html", "radar", "radar")}
+{link("arquivo.html?fonte=camara", "projetos de lei", "camara")}
+{link("arquivo.html?fonte=pncp", "compras e contratos", "pncp")}
+{link("temas.html", "temas", "temas")}
+{link("arquivo.html", "arquivo", "arquivo")}
+{link("sobre.html", "sobre e método", "sobre")}
+{btn_news}
+</nav>
+</div>
+<div class="faixa"><div class="wrap"><span>atualizado diariamente às 7h · fontes: câmara municipal de são paulo, pncp</span><span>{e(atualizado)}</span></div></div>
+</header>
+<main id="conteudo" class="wrap">
+{corpo}
+</main>
+<footer class="rodape">
+<div class="wrap">
+<div><span class="nome">{e(nome)}</span><span>{e(tagline)}.</span></div>
+<div><b>fontes monitoradas</b><span>Câmara Municipal de São Paulo (SPLegis)</span><span>Portal Nacional de Contratações Públicas</span><span>em breve: ALESP e Diário Oficial da Cidade</span></div>
+<div><b>método</b><span>Resumos marcados como automáticos são gerados por IA e revisados por amostragem. Todo item leva à fonte oficial.</span><a href="{nivel}sobre.html">como classificamos · correções</a><a href="{nivel}feed.xml">rss</a></div>
+</div>
+</footer>
+<script src="{nivel}filtros.js" defer></script>
+</body>
+</html>
+"""
+
+
+# ---------- componentes ----------
+
+def cartao_item(it: dict, nivel: str = "") -> str:
+    rot, cls = FONTES[it["fonte"]][:2]
+    rel, rel_cls = classe_rel(it)
+    tags = "".join(f'<span class="tag tag-sm tag-tema">{e(t)}</span>' for t in etiquetas(it))
+    c = it.get("classificacao") or {}
+    data_rel = c.get("relevancia", "pendente") if c else "pendente"
+    valor = f" · {reais(it['valor'], curto=True)}" if it.get("valor") else ""
+    return f"""<a class="item" href="{url_item(it, nivel)}" data-fonte="{it['fonte']}" data-rel="{e(data_rel)}" data-temas="{e('|'.join(slug_tema(t) for t in etiquetas(it)))}" data-busca="{e((it.get('titulo','') + ' ' + (it.get('orgao_autor') or '') + ' ' + it.get('referencia','')).lower())}">
+<div class="item-meta"><span class="tag {cls}">{e(rot)}</span><span class="mono">{dm(it.get('data'))}</span></div>
+<div class="item-corpo">
+<span class="mono">{e(it.get('referencia'))}</span>
+<span class="item-titulo">{e(titulo(it))}</span>
+<span class="item-resumo">{e(resumo(it))}</span>
+<span class="item-tags"><span class="tag tag-sm {rel_cls}">{e(rel)}</span>{tags}<span>· {e(it.get('status'))}{e(valor)}</span></span>
+</div>
+</a>"""
+
+
+def trilho(fase: int | None) -> str:
+    f = fase or 1
+    return "".join(f'<span class="{"on" if i < f else ""}"></span>' for i in range(5))
+
+
+def botoes_fonte(contagem: Counter) -> str:
+    bts = [("todas", "todas as fontes")] + [(k, v[0]) for k, v in FONTES.items() if contagem.get(k)]
+    return "".join(
+        f'<button type="button" class="filtro" data-filtro-fonte="{k}" aria-pressed="{"true" if k == "todas" else "false"}">{e(r)}</button>'
+        for k, r in bts
+    )
+
+
+# ---------- páginas ----------
+
+def visiveis(itens: list[dict]) -> list[dict]:
+    """Itens que vão ao ar: classificados como relevantes ou ainda não classificados."""
+    vis = [it for it in itens if (it.get("classificacao") or {}).get("relevante", True)]
+    return sorted(vis, key=lambda it: (it.get("data") or "", it["id"]), reverse=True)
+
+
+def home(itens: list[dict]) -> str:
+    hoje = hoje_sp()
+    dias = int(SITE.get("dias_radar", 7))
+    corte = (hoje - timedelta(days=dias)).isoformat()
+    radar = [it for it in itens if (it.get("data") or "") >= corte]
+    segunda = (hoje - timedelta(days=hoje.weekday())).isoformat()
+    semana = [it for it in itens if (it.get("data") or "") >= segunda]
+    pls = sum(1 for it in semana if it["fonte"] == "camara")
+    compras = [it for it in semana if it["fonte"] == "pncp"]
+    soma = sum(it.get("valor") or 0 for it in compras)
+    altas = sum(1 for it in semana if (it.get("classificacao") or {}).get("relevancia") == "alta")
+
+    # Destaque: editorial (config/destaque.json) > item alto já revisado > apresentação do observatório.
+    alvo = None
+    if DESTAQUE.get("item_id"):
+        alvo = next((it for it in itens if it["id"] == DESTAQUE["item_id"]), None)
+    if not alvo and not DESTAQUE.get("titulo"):
+        alvo = next((it for it in itens if (it.get("classificacao") or {}).get("relevancia") == "alta" and it["classificacao"].get("revisado")), None)
+    if DESTAQUE.get("titulo"):
+        h_rot, h_tit, h_fina = DESTAQUE.get("rotulo", "destaque da semana"), DESTAQUE["titulo"], DESTAQUE.get("linha_fina", "")
+        acoes = f'<a class="btn" href="{e(DESTAQUE.get("link") or "#radar")}">{e(DESTAQUE.get("link_rotulo") or "ler a análise")}</a>'
+        if alvo:
+            acoes += f'<a class="btn btn-escuro" href="{url_item(alvo)}">ver a ficha</a>'
+    elif alvo:
+        h_rot, h_tit, h_fina = "destaque da semana · " + FONTES[alvo["fonte"]][0], titulo(alvo), resumo(alvo)
+        acoes = f'<a class="btn" href="{url_item(alvo)}">ver a ficha</a><a class="btn btn-escuro" href="{e(alvo["url_fonte"])}">ver na fonte oficial ↗</a>'
+    else:
+        h_rot = "observatório"
+        h_tit = "Leis, contratos e sistemas que programam São Paulo, num lugar só."
+        h_fina = "Todo dia, robôs leem a Câmara Municipal e as compras públicas da cidade, separam o que é tecnologia e trazem para cá, sempre com link para a fonte oficial."
+        acoes = '<a class="btn" href="#radar">ver o radar</a><a class="btn btn-escuro" href="sobre.html">como funciona</a>'
+
+    cont = Counter(it["fonte"] for it in radar)
+    lista = "\n".join(cartao_item(it) for it in radar[:60]) or (
+        '<p class="vazio">Nada novo nos últimos dias. Veja o <a href="arquivo.html">arquivo completo</a>.</p>'
+    )
+
+    vigiados = [it for it in itens if it["fonte"] == "camara" and (it.get("classificacao") or {}).get("relevancia") == "alta"]
+    vigiados.sort(key=lambda it: (it.get("eventos") or [{}])[-1].get("data") or it.get("data") or "", reverse=True)
+    vig_html = "".join(
+        f'<a class="vigiado" href="{url_item(it)}"><span class="mono">{e(it["referencia"])} · CMSP</span><b>{e(titulo(it)[:140])}</b>'
+        f'<span class="trilho" aria-label="tramitação: {e(FASES[(it.get("fase") or 1) - 1])} ({it.get("fase") or 1} de 5)">{trilho(it.get("fase"))}</span>'
+        f'<span class="mono">fase atual: {e(FASES[(it.get("fase") or 1) - 1])}</span></a>'
+        for it in vigiados[:4]
+    ) or '<p class="muted" style="margin:0;font-size:14px">Os projetos de relevância alta aparecem aqui com a fase de tramitação.</p>'
+
+    temas = "".join(f'<a href="arquivo.html?tema={slug_tema(t)}">{e(t)}</a>' for t in ETIQUETAS)
+    news = SITE.get("newsletter_url")
+    news_html = (
+        f'<a class="btn" href="{e(news)}" style="align-self:flex-start">assinar</a>' if news
+        else '<span class="tag tag-neutra" style="align-self:flex-start">em breve</span>'
+    )
+
+    corpo = f"""
+<section class="destaque" aria-labelledby="destaque">
+<div class="hero">
+<span class="tag">{e(h_rot)}</span>
+<h1 id="destaque"{' class="longo"' if len(h_tit) > 90 else ''}>{e(h_tit)}</h1>
+<p>{e(h_fina)}</p>
+<div class="acoes">{acoes}</div>
+</div>
+<div class="cartao semana">
+<h2>Nesta semana</h2>
+<div class="numeros">
+<div class="numero"><b>{pls}</b><span>projetos de lei no radar</span></div>
+<div class="numero"><b>{len(compras)}</b><span>compras de tecnologia</span></div>
+<div class="numero"><b>{reais(soma, curto=True) if soma else "R$ 0"}</b><span>em contratações publicadas</span></div>
+<div class="numero"><b>{altas}</b><span>itens de relevância alta</span></div>
+</div>
+<p>Contagem automática dos itens classificados como tecnologia desde segunda-feira.</p>
+</div>
+</section>
+
+<div class="colunas">
+<section class="col-principal" aria-labelledby="radar">
+<div class="titulo-secao"><h2 id="radar">Radar</h2><span>O que entrou nos últimos {dias} dias</span></div>
+<div class="filtros" role="group" aria-label="Filtrar por fonte">{botoes_fonte(cont)}</div>
+<div class="lista" data-lista>{lista}</div>
+<p class="vazio" data-vazio hidden>Nenhum item desta fonte no período.</p>
+<a class="btn btn-contorno" href="arquivo.html" style="align-self:flex-start">ver tudo no arquivo</a>
+</section>
+
+<aside class="col-lateral">
+<section class="painel" aria-labelledby="tram"><h2 id="tram">PLs que estamos acompanhando</h2>{vig_html}</section>
+<section class="painel" aria-labelledby="temas"><h2 id="temas">Temas</h2><div class="temas">{temas}</div></section>
+<section class="cartao news painel" id="newsletter" aria-labelledby="nl">
+<h2 id="nl">A semana do maquinário, toda sexta no seu e-mail</h2>
+<p>Os projetos, atos e contratos que importam, com contexto.</p>
+{news_html}
+<span style="font-size:12px">Também por <a href="feed.xml" style="color:var(--azul)">RSS</a>.</span>
+</section>
+</aside>
+</div>
+"""
+    return pagina(SITE.get("nome", "maquinário urbano"), corpo, atual="radar")
+
+
+def arquivo(itens: list[dict]) -> str:
+    cont = Counter(it["fonte"] for it in itens)
+    opcoes_tema = "".join(f'<option value="{slug_tema(t)}">{e(t)}</option>' for t in ETIQUETAS)
+    lista = "\n".join(cartao_item(it) for it in itens)
+    corpo = f"""
+<section class="col-principal" aria-labelledby="arq">
+<div class="titulo-secao"><h1 class="titulo-pagina" id="arq">Arquivo</h1><span data-contagem>{len(itens)} itens</span></div>
+<div class="filtros" role="group" aria-label="Filtrar">
+{botoes_fonte(cont)}
+<label class="pular" for="f-tema">tema</label>
+<select id="f-tema" class="filtro" data-filtro-tema><option value="">todos os temas</option>{opcoes_tema}</select>
+<label class="pular" for="f-rel">relevância</label>
+<select id="f-rel" class="filtro" data-filtro-rel><option value="">qualquer relevância</option><option value="alta">relevância alta</option><option value="média">relevância média</option><option value="baixa">relevância baixa</option><option value="pendente">não classificado</option></select>
+<label class="pular" for="f-busca">buscar</label>
+<input id="f-busca" class="filtro" type="search" placeholder="buscar por palavra, órgão ou número" data-filtro-busca style="flex:1 1 240px">
+</div>
+<div class="lista" data-lista>{lista}</div>
+<p class="vazio" data-vazio hidden>Nenhum item com esses filtros.</p>
+</section>
+"""
+    return pagina("arquivo", corpo, atual="arquivo")
+
+
+def temas(itens: list[dict]) -> str:
+    cont = Counter(t for it in itens for t in etiquetas(it))
+    blocos = "".join(
+        f'<a class="painel" href="arquivo.html?tema={slug_tema(t)}"><h2>{e(t)}</h2><span class="muted">{cont.get(t, 0)} itens</span></a>'
+        for t in ETIQUETAS
+    )
+    corpo = f"""<section class="col-principal"><h1 class="titulo-pagina">Temas</h1>
+<p class="muted" style="margin:0">Cada item pode ter mais de uma etiqueta. Clique para ver tudo de um tema.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px">{blocos}</div></section>"""
+    return pagina("temas", corpo, atual="temas")
+
+
+def ficha(it: dict, todos: list[dict]) -> str:
+    n = "../"
+    rot, cls, nome_fonte = FONTES[it["fonte"]]
+    rel, rel_cls = classe_rel(it)
+    c = it.get("classificacao") or {}
+    tags_tema = "".join(f'<span class="tag tag-noite">{e(t)}</span>' for t in etiquetas(it))
+    secao = "projetos de lei" if it["fonte"] == "camara" else "compras e contratos"
+
+    if c:
+        selo = "resumo automático, revisado" if c.get("revisado") else "resumo automático, ainda não revisado"
+        bloco_resumo = f"""<section class="bloco" aria-labelledby="resumo">
+<div class="bloco-cab"><h2 id="resumo">Em resumo</h2><span class="tag tag-neutra">{e(selo)}</span></div>
+<p class="resumo">{e(c.get('resumo'))}</p>
+<p class="porque"><strong>Por que está no radar:</strong> {e(c.get('justificativa'))}</p>
+</section>"""
+    else:
+        bloco_resumo = f"""<section class="bloco" aria-labelledby="resumo">
+<div class="bloco-cab"><h2 id="resumo">Em resumo</h2><span class="tag tag-neutra">aguardando classificação</span></div>
+<p class="muted">Este item passou na peneira de palavras-chave ({e(', '.join((it.get('filtro') or {}).get('termos', [])[:6]))}) e ainda não foi lido pela classificação automática.</p>
+</section>"""
+
+    tram = ""
+    if it["fonte"] == "camara":
+        f = it.get("fase") or 1
+        fases = "".join(
+            f'<div class="{"on" if i < f else ""}"><span class="barra"></span><span class="nome">{e(nome)}</span></div>' for i, nome in enumerate(FASES)
+        )
+        evs = list(reversed(it.get("eventos") or []))[:12]
+        evs_html = "".join(
+            f'<li><span class="ponto"></span><span><span class="mono">{dmy(ev.get("data"))}</span><br>{e(ev.get("descricao"))}</span></li>' for ev in evs
+        ) or '<li><span class="ponto"></span><span>Nenhum evento de tramitação registrado desde que o projeto entrou no radar.</span></li>'
+        tram = f"""<section class="bloco" aria-labelledby="tramit"><h2 id="tramit">Tramitação</h2>
+<div class="fases" aria-label="fase estimada: {e(FASES[f - 1])}">{fases}</div>
+<ol class="eventos">{evs_html}</ol>
+<p class="mono">A fase é estimada a partir do texto dos eventos e pode ter atraso em relação à Câmara.</p></section>"""
+    elif it.get("texto"):
+        tram = f'<section class="bloco" aria-labelledby="obj"><h2 id="obj">Objeto da contratação</h2><p class="texto-integral">{e(it["texto"])}</p></section>'
+
+    leitura = ""
+    com = it.get("comentario")
+    if com and com.get("texto"):
+        leitura = f"""<section class="bloco leitura" aria-labelledby="coment"><h2 id="coment">Nossa leitura</h2>
+<span class="muted" style="font-size:13px">comentário editorial · por {e(com.get('autoria', 'redação'))} · {dmy(com.get('data'))}</span>
+<p>{e(com['texto'])}</p>{f'<a class="btn" href="{e(com["link"])}" style="align-self:flex-start">ler a análise completa</a>' if com.get('link') else ''}</section>"""
+
+    minhas = set(etiquetas(it))
+    rel_itens = [o for o in todos if o["id"] != it["id"] and minhas & set(etiquetas(o))][:3]
+    relacionados = ""
+    if rel_itens:
+        linhas = "".join(
+            f'<a class="item" style="grid-template-columns:auto 1fr;align-items:center" href="{o["id"]}.html"><span class="tag {FONTES[o["fonte"]][1]}">{e(FONTES[o["fonte"]][0])}</span><span style="font-weight:500">{e(titulo(o)[:160])}</span></a>'
+            for o in rel_itens
+        )
+        relacionados = f'<section style="display:flex;flex-direction:column;gap:12px" aria-labelledby="rel"><h2 id="rel" style="margin:0;font-size:20px;font-weight:500">Relacionados</h2>{linhas}</section>'
+
+    if it["fonte"] == "camara":
+        dl = [
+            ("Casa", "Câmara Municipal de São Paulo"), ("Tipo", it.get("subtipo")), ("Número", it.get("referencia")),
+            ("Autoria", it.get("orgao_autor") or "não informada"), ("Apresentado em", dmy(it.get("data"))),
+            ("Situação", it.get("status")), ("Coletado em", f"{dmy(it.get('coletado_em'))}, via SPLegis"),
+        ]
+        botoes = f'<a class="btn" href="{e(it["url_fonte"])}">consultar no SPLegis ↗</a>'
+        if it.get("url_pdf"):
+            botoes += f'<a class="btn btn-contorno" href="{e(it["url_pdf"])}">texto integral (PDF)</a>'
+    else:
+        dl = [
+            ("Órgão", it.get("orgao_autor")), ("Modalidade", it.get("subtipo")),
+            (f"Valor {it.get('valor_tipo', 'estimado')}", reais(it.get("valor"))), ("Situação", it.get("status")),
+            ("Publicado em", dmy(it.get("data"))), ("Abertura de propostas", dmy(it.get("abertura_propostas")) if it.get("abertura_propostas") else "—"),
+            ("Processo", it.get("processo") or "—"), ("Controle PNCP", it.get("numero_controle_pncp")),
+            ("Coletado em", f"{dmy(it.get('coletado_em'))}, via PNCP"),
+        ]
+        botoes = f'<a class="btn" href="{e(it["url_fonte"])}">ver no PNCP ↗</a>'
+        if it.get("url_origem"):
+            botoes += f'<a class="btn btn-contorno" href="{e(it["url_origem"])}">sistema de origem ↗</a>'
+    dl_html = "".join(f"<dt>{e(k)}</dt><dd>{e(v)}</dd>" for k, v in dl)
+    correcao = f'<a class="btn btn-contorno" href="{e(URL_CORRECOES)}" style="align-self:flex-start;background:#fff">sugerir correção</a>' if URL_CORRECOES else ""
+
+    corpo = f"""
+<nav class="trilha" aria-label="Trilha"><a href="../index.html">radar</a><span>/</span><a href="../arquivo.html?fonte={it['fonte']}">{secao}</a><span>/</span><span>{e(it.get('referencia'))}</span></nav>
+<div class="ficha-topo">
+<div class="tags"><span class="tag {cls}">{e(rot)}</span><span class="tag {rel_cls}">{e(rel)}</span>{tags_tema}</div>
+<span class="mono">{e(it.get('referencia'))}</span>
+<h1>{e(titulo(it))}</h1>
+</div>
+<div class="colunas">
+<div class="col-principal" style="gap:24px">{bloco_resumo}{tram}{leitura}{relacionados}</div>
+<aside class="col-lateral" style="gap:20px">
+<section class="bloco ficha-tecnica" aria-labelledby="dados"><h2 id="dados" style="font-size:18px">Ficha técnica</h2><dl>{dl_html}</dl>{botoes}</section>
+<section class="erro-box"><b style="font-size:16px">Encontrou um erro?</b><span>Resumos automáticos podem errar. Avise e corrigimos com registro público da correção.</span>{correcao}</section>
+</aside>
+</div>"""
+    return pagina(it.get("referencia", "ficha"), corpo, nivel=n, atual=it["fonte"], descricao=resumo(it)[:200])
+
+
+def sobre() -> str:
+    termos_url = f"https://github.com/{REPO}/blob/main/config/palavras-chave.txt" if REPO else ""
+    corpo = f"""<article class="prosa">
+<h1 class="titulo-pagina">Sobre e método</h1>
+<p>O <strong>maquinário urbano</strong> é um observatório de políticas de tecnologia em São Paulo. Acompanhamos projetos de lei, atos e contratações que tratam de vigilância, dados pessoais, inteligência artificial, governo digital, conectividade e compras de TI na cidade.</p>
+<h2>De onde vêm os dados</h2>
+<ul>
+<li><strong>Câmara Municipal de São Paulo:</strong> web service público SPLegis, consultado todos os dias (projetos apresentados e eventos de tramitação).</li>
+<li><strong>Compras públicas:</strong> API de consultas do Portal Nacional de Contratações Públicas (PNCP), filtrada pelo município de São Paulo e por órgãos municipais.</li>
+<li><strong>Em breve:</strong> Assembleia Legislativa (ALESP) e Diário Oficial da Cidade.</li>
+</ul>
+<h2>Como o filtro funciona</h2>
+<p>Primeiro, uma peneira de palavras-chave {f'(<a href="{termos_url}" style="color:var(--azul)">lista pública</a>)' if termos_url else ''} separa tudo que pode ser tecnologia. Depois, um modelo de linguagem lê cada item, decide se ele é de fato relevante, atribui temas e uma relevância (alta, média ou baixa) e escreve um resumo de duas linhas.</p>
+<p>Todo resumo automático aparece marcado como tal. Itens de relevância alta passam por revisão humana antes de ganhar destaque na página inicial. Uma amostra dos itens descartados é revisada à mão todo mês, para achar falsos negativos.</p>
+<h2>Limites conhecidos</h2>
+<ul>
+<li>O filtro pode deixar passar itens importantes que não usam as palavras esperadas.</li>
+<li>A fase de tramitação é estimada pelo texto dos eventos da Câmara e pode atrasar.</li>
+<li>Valores de compras são os estimados na publicação, ou homologados quando disponíveis.</li>
+</ul>
+<h2>Correções</h2>
+<p>Encontrou um erro? {f'<a href="{e(URL_CORRECOES)}" style="color:var(--azul)">Abra uma correção</a>.' if URL_CORRECOES else 'Escreva para a redação.'} Toda correção fica registrada publicamente no histórico do repositório.</p>
+<p>Os dados coletados ficam disponíveis em <a href="dados/itens.json" style="color:var(--azul)">dados/itens.json</a>.</p>
+</article>"""
+    return pagina("sobre e método", corpo, atual="sobre")
+
+
+def feed(itens: list[dict]) -> str:
+    base = SITE.get("url", "").rstrip("/")
+    entradas = []
+    for it in itens[:50]:
+        d = it.get("data") or date.today().isoformat()
+        pub = format_datetime(datetime.fromisoformat(d[:10]).replace(hour=7, tzinfo=FUSO_SP))
+        entradas.append(
+            f"<item><title>{e(it['referencia'])}: {e(titulo(it)[:200])}</title><link>{base}/{url_item(it)}</link>"
+            f"<guid>{base}/{url_item(it)}</guid><pubDate>{pub}</pubDate><description>{e(resumo(it))}</description></item>"
+        )
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>{e(SITE.get('nome'))}</title><link>{base}/</link><description>{e(SITE.get('tagline'))}</description><language>pt-br</language>
+{''.join(entradas)}
+</channel></rss>
+"""
+
+
+def construir(saida: Path) -> int:
+    if saida.exists():
+        shutil.rmtree(saida)
+    (saida / "item").mkdir(parents=True)
+    todos = carregar_itens()
+    itens = visiveis(todos)
+
+    shutil.copy(RAIZ / "site" / "static" / "estilo.css", saida / "estilo.css")
+    shutil.copy(RAIZ / "site" / "static" / "filtros.js", saida / "filtros.js")
+    (saida / "index.html").write_text(home(itens), encoding="utf-8")
+    (saida / "arquivo.html").write_text(arquivo(itens), encoding="utf-8")
+    (saida / "temas.html").write_text(temas(itens), encoding="utf-8")
+    (saida / "sobre.html").write_text(sobre(), encoding="utf-8")
+    (saida / "feed.xml").write_text(feed(itens), encoding="utf-8")
+    for it in itens:
+        (saida / "item" / f"{it['id']}.html").write_text(ficha(it, itens), encoding="utf-8")
+    (saida / "404.html").write_text(pagina("página não encontrada", '<section class="prosa"><h1 class="titulo-pagina">Página não encontrada</h1><p><a href="/" style="color:var(--azul)">Voltar ao radar</a></p></section>', nivel="/"), encoding="utf-8")
+    (saida / "dados").mkdir()
+    (saida / "dados" / "itens.json").write_text(json.dumps(itens, ensure_ascii=False), encoding="utf-8")
+    if SITE.get("dominio"):
+        (saida / "CNAME").write_text(SITE["dominio"] + "\n", encoding="utf-8")
+    (saida / ".nojekyll").write_text("", encoding="utf-8")
+    print(f"site gerado em {saida}: {len(itens)} itens visíveis de {len(todos)} coletados")
+    return 0
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--saida", default=str(RAIZ / "_site"))
+    sys.exit(construir(Path(ap.parse_args().saida)))

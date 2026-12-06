@@ -1,0 +1,120 @@
+# Peneira por palavras-chave. Um termo por linha; linhas com # são comentários.
+# A comparação ignora acentos e maiúsculas e exige palavra inteira.
+# Seja generosa: um falso positivo custa só uma chamada barata ao modelo.
+# Sufixo * aceita qualquer terminação (ex.: algoritm* pega algoritmo, algoritmos, algorítmica).
+
+# tecnologia em geral
+tecnologia*
+tecnologic*
+software*
+aplicativo*
+app
+apps
+plataforma digital
+plataformas digitais
+sistema de informacao
+sistemas de informacao
+sistema informatizado
+informatica
+informatizacao
+digital
+digitais
+digitalizacao
+inovacao
+TIC
+TI
+hardware
+computador*
+licenca de uso
+licencas de uso
+licenciamento de software
+desenvolvimento de sistema*
+fabrica de software
+suporte tecnico
+manutencao de sistema*
+datacenter
+data center
+nuvem
+computacao em nuvem
+servidor*
+cibernetic*
+ciberseguranca
+seguranca da informacao
+Prodam
+
+# dados e privacidade
+dados pessoais
+protecao de dados
+LGPD
+dados abertos
+base de dados
+banco de dados
+privacidade
+transparencia ativa
+
+# inteligência artificial
+inteligencia artificial
+IA
+algoritm*
+aprendizado de maquina
+automatizad*
+chatbot*
+
+# vigilância e segurança
+camera*
+videomonitoramento
+monitoramento eletronico
+reconhecimento facial
+biometri*
+Smart Sampa
+cercamento eletronico
+leitura de placa*
+drone*
+radar*
+vigilancia
+
+# conectividade e infraestrutura
+wi-fi
+wifi
+internet
+conectividade
+fibra otica
+banda larga
+5G
+telecomunica*
+antena*
+rede de dados
+internet das coisas
+IoT
+sensor*
+cidade inteligente
+cidades inteligentes
+smart city
+
+# governo digital e serviços
+governo digital
+servico digital
+servicos digitais
+portal
+assinatura eletronica
+processo eletronico
+SEI
+atendimento eletronico
+telemedicina
+teleconsulta
+prontuario eletronico
+ensino remoto
+educacao digital
+tablet*
+chromebook*
+notebook*
+
+# plataformas, mobilidade e trabalho
+aplicativo de transporte
+aplicativo de entrega
+entregador*
+motorista de aplicativo
+economia de plataforma
+patinete*
+bilhete unico
+bilhetagem eletronica
