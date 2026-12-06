@@ -1,0 +1,50 @@
+name: sonda orçamento (temporário)
+on:
+  push:
+    branches: [claude/project-thread-qnniuo]
+    paths: [".github/workflows/sonda-orcamento.yml"]
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    steps:
+      - name: API SOF v4 sem token (espera 401 se viva)
+        run: |
+          for u in "https://gateway.apilib.prefeitura.sp.gov.br/sf/sof/v4/orgaos?anoExercicio=2026" "https://apilib.prefeitura.sp.gov.br/store/vitrine" "https://gatewayapi.prefeitura.sp.gov.br/financas/orcamento/sof/v3.0.1/orgaos?anoExercicio=2026"; do
+            echo "== $u"; curl -s -m 30 -o r.txt -w "%{http_code} %{content_type}\n" "$u" || true; head -c 400 r.txt; echo; done
+      - name: Base de execução 2026 (CSV, sem token)
+        run: |
+          curl -sL -m 300 -o exec.csv -w "%{http_code} %{size_download} bytes\n" "https://prefeitura.sp.gov.br/cidade/secretarias/upload/seplan/arquivos/Exercicio_2026/basedadosexecucao_2026.csv"
+          file exec.csv; wc -l exec.csv
+          python3 - <<'PY'
+          import csv, io, collections
+          raw=open('exec.csv','rb').read()
+          for enc in ('utf-8-sig','latin-1'):
+              try: txt=raw.decode(enc); break
+              except: pass
+          sep=';' if txt[:2000].count(';')>txt[:2000].count(',') else ','
+          rows=list(csv.DictReader(io.StringIO(txt),delimiter=sep))
+          print('enc',enc,'sep',sep,'linhas',len(rows)); print('colunas',list(rows[0].keys()))
+          print('extracao', rows[0].get('DataExtracao'), rows[0].get('DataFinal'))
+          def num(v):
+              v=(v or '0').strip()
+              if ',' in v: v=v.replace('.','').replace(',','.')
+              try: return float(v)
+              except: return 0.0
+          F=['Vl_Orcado_Ano','Vl_Orcado_Atualizado','Vl_EmpenhadoLiquido','Vl_Liquidado','Vl_Pago']
+          def agg(key, filt):
+              d=collections.defaultdict(lambda:[0.0]*5)
+              for r in rows:
+                  if filt(r):
+                      for i,f in enumerate(F): d[key(r)][i]+=num(r.get(f))
+              for k,v in sorted(d.items(), key=lambda x:-x[1][1])[:25]:
+                  print(f"  {k[:90]:90} ini={v[0]/1e6:10.1f} atu={v[1]/1e6:10.1f} emp={v[2]/1e6:10.1f} liq={v[3]/1e6:10.1f} pago={v[4]/1e6:10.1f}")
+          print('\nTOTAL PREFEITURA'); agg(lambda r:'total', lambda r:True)
+          print('\nÓRGÃOS (todos, top25)'); agg(lambda r:f"{r['Cd_Orgao']} {r['Sigla_Orgao']} {r['Ds_Orgao']}", lambda r:True)
+          print('\nSUBFUNÇÃO 126 TI por órgão'); agg(lambda r:f"{r['Cd_Orgao']} {r['Sigla_Orgao']}", lambda r:r['Cd_SubFuncao'].strip()=='126')
+          print('\nSUBFUNÇÃO 126 por ação'); agg(lambda r:f"{r['Sigla_Orgao']} {r['ProjetoAtividade']} {r['Ds_Projeto_Atividade']}", lambda r:r['Cd_SubFuncao'].strip()=='126')
+          print('\nELEMENTO 40 (serviços de TIC PJ) por órgão'); agg(lambda r:f"{r['Cd_Orgao']} {r['Sigla_Orgao']}", lambda r:r['Cd_Elemento'].strip() in ('40','33904000') or 'Tecnologia da Informa' in r.get('Ds_Despesa',''))
+          print('\nÓRGÃOS com Inova/Tecnolog no nome'); agg(lambda r:f"{r['Sigla_Orgao']} {r['Ds_Unidade']} | {r['ProjetoAtividade']} {r['Ds_Projeto_Atividade']}", lambda r:any(s in r['Ds_Orgao'] for s in ('Inova','Tecnolog')))
+          print('\nAÇÕES com palavras de tecnologia'); import re
+          agg(lambda r:f"{r['Sigla_Orgao']} {r['ProjetoAtividade']} {r['Ds_Projeto_Atividade']}", lambda r:re.search(r'(?i)tecnolog|inform[aá]|digital|sistemas|dados|conectiv|wi-?fi|inova|c[aâ]mera|monitoramento',r['Ds_Projeto_Atividade']))
+          print('\nexemplo linha'); print(rows[100])
+          PY
