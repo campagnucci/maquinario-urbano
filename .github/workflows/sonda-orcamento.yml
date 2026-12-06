@@ -50,3 +50,4 @@ jobs:
           show("elementos 2026", get("elementos", anoExercicio=2026, codElemento=40), 3)
           show("despesas 2015/12 subfunção 126", get("despesas", anoDotacao=2015, mesDotacao=12, codSubFuncao=126), 1)
           PY
+# rerun 2
