@@ -233,6 +233,25 @@ def botoes_fonte(contagem: Counter) -> str:
     )
 
 
+def semaforo(contagem: Counter) -> str:
+    """Filtro de relevância do radar: uma bolinha por nível, nas cores das etiquetas. Aceita mais de um nível."""
+    niveis = [("alta", "alta"), ("média", "media"), ("baixa", "baixa")]
+    bts = "".join(
+        f'<button type="button" class="ponto ponto-{c}" data-filtro-semaforo="{e(k)}" aria-pressed="false"'
+        f'{" disabled" if not contagem.get(k) else ""}><i aria-hidden="true"></i>{e(k)} <small>{contagem.get(k, 0)}</small></button>'
+        for k, c in niveis
+    )
+    pend = contagem.get("pendente", 0)
+    extra = (
+        f'<span class="relev-sep" aria-hidden="true"></span><button type="button" class="ponto ponto-pendente" data-filtro-semaforo="pendente" aria-pressed="false">'
+        f'<span>sem classificação</span> <small>{pend}</small></button>' if pend else ""
+    )
+    return (
+        f'<div class="relev" role="group" aria-label="Filtrar por relevância (dá para marcar mais de um nível)">'
+        f'<span class="relev-rotulo">relevância</span>{bts}{extra}</div>'
+    )
+
+
 # ---------- páginas ----------
 
 def visiveis(itens: list[dict]) -> list[dict]:
@@ -271,8 +290,13 @@ def home(itens: list[dict]) -> str:
         h_fina = "Todo dia, robôs leem a Câmara Municipal, o Diário Oficial e as compras públicas da cidade, separam o que é tecnologia e trazem para cá, sempre com link para a fonte oficial. O site está em construção, e em breve também trará análises."
         acoes = '<a class="btn" href="#radar">ver o radar</a><a class="btn btn-escuro" href="sobre.html">como funciona</a>'
 
+    radar = radar[:60]
     cont = Counter(it["fonte"] for it in radar)
-    lista = "\n".join(cartao_item(it) for it in radar[:60]) or (
+    cont_rel = Counter(
+        ((it.get("classificacao") or {}).get("relevancia", "pendente") if it.get("classificacao") else "pendente")
+        for it in radar
+    )
+    lista = "\n".join(cartao_item(it) for it in radar) or (
         '<p class="vazio">Nada novo nos últimos dias. Veja o <a href="arquivo.html">arquivo completo</a>.</p>'
     )
 
@@ -315,9 +339,12 @@ def home(itens: list[dict]) -> str:
 <div class="colunas">
 <section class="col-principal" aria-labelledby="radar">
 <div class="titulo-secao"><h2 id="radar">Radar</h2><span>O que entrou nos últimos {dias} dias</span></div>
+<div class="filtros-radar">
 <div class="filtros" role="group" aria-label="Filtrar por fonte">{botoes_fonte(cont)}</div>
+{semaforo(cont_rel) if radar else ""}
+</div>
 <div class="lista" data-lista>{lista}</div>
-<p class="vazio" data-vazio hidden>Nenhum item desta fonte no período.</p>
+<p class="vazio" data-vazio hidden>Nenhum item com esses filtros no período.</p>
 <a class="btn btn-contorno" href="arquivo.html" style="align-self:flex-start">ver tudo no arquivo</a>
 </section>
 
