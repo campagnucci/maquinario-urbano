@@ -34,9 +34,10 @@ TIPOS_IGNORADOS = tuple(normalizar(t) for t in (
 ))
 
 # Termos da peneira que, no Diário Oficial, aparecem quase sempre por acaso: "processo eletrônico" é o rodapé de
-# todo documento do SEI, e "vigilância" vem de vigilância sanitária ou de contratos de vigilantes. Câmeras e
-# monitoramento continuam pegos por termos próprios (camera*, videomonitoramento, Smart Sampa etc.).
-TERMOS_IGNORADOS = {"processo eletronico", "vigilancia", "assinatura eletronica"}
+# todo documento do SEI, "vigilância" vem de vigilância sanitária ou de contratos de vigilantes, "internet" vem de
+# "edital disponível na internet" e "banco de dados" do modelo de despacho disciplinar da GCM. Câmeras, conectividade
+# e monitoramento continuam pegos por termos próprios (camera*, wi-fi, banda larga, videomonitoramento etc.).
+TERMOS_IGNORADOS = {"processo eletronico", "vigilancia", "assinatura eletronica", "internet", "banco de dados"}
 
 
 def ajustar_termos(termos: list[str]) -> list[str]:

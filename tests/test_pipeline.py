@@ -73,7 +73,7 @@ class TestDoc(unittest.TestCase):
         self.assertTrue(doc.ignorado("Férias"))
         self.assertFalse(doc.ignorado("Portaria"))
         # "processo eletrônico" é rodapé do SEI e não conta como termo no Diário Oficial
-        self.assertEqual(doc.ajustar_termos(["processo eletronico", "internet"]), ["internet"])
+        self.assertEqual(doc.ajustar_termos(["processo eletronico", "wi-fi"]), ["wi-fi"])
 
     def test_titulo(self):
         self.assertEqual(doc._titulo("Número do Contrato\n123/2026\nObjeto do contrato\nSuporte de software", "X"), "Suporte de software")
