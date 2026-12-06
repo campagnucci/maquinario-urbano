@@ -9,7 +9,7 @@
     ],
     "justificativa": "Trata de compartilhamento de dados pessoais (CPF) entre órgãos públicos por meio de uma compra de TI, embora o valor seja pequeno e o alcance limitado.",
     "modelo": "claude-haiku-5-5",
-    "relevancia": "média",
+    "relevancia": "alta",
     "relevante": true,
     "resumo": "O Tribunal de Contas do Município contratou uma plataforma em blockchain para compartilhar dados de CPF, CNPJ e Simples Nacional vindos da Receita Federal. A contratação custa cerca de R$ 182 mil e envolve dados cadastrais de pessoas físicas.",
     "revisado": false
