@@ -255,10 +255,32 @@ select.filtro { padding-right: 32px; }
 .abertura { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 32px; align-items: end; }
 .abertura h1 { margin: 0 0 14px; font-size: clamp(36px, 5vw, 60px); line-height: 1.02; letter-spacing: -0.03em; font-weight: 900; }
 .abertura p { margin: 0; font-size: 18px; color: var(--tinta-2); max-width: 640px; }
-.pilares { display: flex; flex-direction: column; gap: 10px; }
-.pilar { display: flex; flex-direction: column; gap: 2px; background: var(--superficie); border-radius: 16px; padding: 14px 18px; box-shadow: var(--sombra); border-left: 6px solid var(--azul); }
-.pilar b { font-size: 17px; }
-.pilar span { font-size: 14px; color: var(--tinta-2); }
+/* portas de entrada da página inicial */
+.indice { display: flex; flex-direction: column; border-top: 2px solid var(--tinta); }
+.indice-linha { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 16px; align-items: center; padding: 18px 4px; border-bottom: 1px solid var(--borda); }
+.indice-num { font-family: var(--mono); font-size: 28px; color: var(--azul); }
+.indice-txt { display: flex; flex-direction: column; gap: 2px; }
+.indice-txt b { font-size: 22px; font-weight: 900; letter-spacing: -0.01em; }
+.indice-txt span { font-size: 14px; color: var(--tinta-2); }
+.indice-seta { font-size: 22px; color: var(--tinta-2); transition: transform .15s; }
+.indice-linha:hover .indice-seta { color: var(--azul); transform: translateX(4px); }
+.portas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: var(--noite); border-radius: 28px; overflow: hidden; }
+.porta { display: flex; flex-direction: column; gap: 6px; padding: 28px 22px; color: #fff; border-left: 1px solid var(--noite-borda); }
+.porta:first-child { border-left: 0; }
+.porta:hover { background: #1E2440; color: #fff; }
+.porta-nome { font-family: var(--mono); font-size: 13px; color: #A9BBF5; text-transform: lowercase; }
+.porta b { font-size: clamp(26px, 2.5vw, 34px); font-weight: 900; letter-spacing: -0.02em; line-height: 1.05; white-space: nowrap; }
+.porta-rot { font-size: 14px; color: var(--noite-texto); }
+.trajeto { display: flex; flex-direction: column; gap: 14px; }
+.trajeto ol { list-style: none; margin: 0; padding: 0; position: relative; display: flex; flex-direction: column; gap: 22px; }
+.trajeto ol::before { content: ""; position: absolute; left: 11px; top: 14px; bottom: 14px; width: 4px; border-radius: 4px; background: var(--noite); }
+.trajeto a { display: flex; gap: 18px; align-items: flex-start; position: relative; }
+.passo-ponto { flex: none; width: 26px; height: 26px; border-radius: 999px; background: var(--azul); border: 5px solid var(--noite); margin-top: 2px; }
+.trajeto a:hover .passo-ponto { background: #fff; }
+.passo-txt { display: flex; flex-direction: column; gap: 2px; }
+.passo-txt b { font-size: 22px; font-weight: 900; }
+.passo-txt span { font-size: 15px; color: var(--tinta-2); }
+@media (max-width: 560px) { .portas { grid-template-columns: 1fr; } .porta { border-left: 0; border-top: 1px solid var(--noite-borda); } .porta:first-child { border-top: 0; } }
 .tres-colunas { display: grid; grid-template-columns: 280px minmax(0, 1fr) 300px; gap: 28px; align-items: start; }
 .col-analises { display: flex; flex-direction: column; gap: 12px; }
 .col-analises .titulo-secao h2 { font-size: 34px; }

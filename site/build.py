@@ -792,14 +792,7 @@ def home_variante(v: str, *, dias, pls, n_compras, soma, altas, cont, cont_rel, 
 {f'<section class="painel" aria-labelledby="outras"><h2 id="outras">Outras análises</h2>{outras}</section>' if outras else ''}{vig}{news}</aside></div>"""
 
     # v == "3": três colunas, como um jornal: análises | radar | semana
-    pilares = "".join(
-        f'<a class="pilar" href="{h}"><b>{t}</b><span>{d}</span></a>'
-        for h, t, d in [
-            ("#radar", "Radar", "Tudo o que entrou nos últimos dias, separado por robôs e classificado por relevância."),
-            ("analises/index.html", "Análises", "Leituras curtas e críticas: o que muda, para quem e por que prestar atenção."),
-            ("orcamento.html", "Orçamento", "Quanto a cidade gasta com tecnologia, ano a ano."),
-        ]
-    )
+    pilares = bloco_pilares(len(radar), dias)
     col_an = "".join(
         f'<a class="analise-coluna{" primeira" if i == 0 else ""}" href="{url_analise(a)}"><span class="mono">{dmy(a.data)}</span>'
         f'<span class="analise-titulo">{e(a.titulo)}</span>{f"<span class=analise-fina>{e(a.linha_fina)}</span>" if i == 0 and a.linha_fina else ""}</a>'
@@ -815,6 +808,38 @@ def home_variante(v: str, *, dias, pls, n_compras, soma, altas, cont, cont_rel, 
 {radar_sec}
 <aside class="col-lateral">{semana}{vig}{news}</aside>
 </div>"""
+
+
+def bloco_pilares(n_radar: int, dias: int) -> str:
+    """As três portas de entrada do site. VARIANTE_PILARES escolhe o desenho (prévia)."""
+    orc = ler_json(RAIZ / "data" / "orcamento" / f"{hoje_sp().year}.json", {}) or {}
+    ti = ((orc.get("totais") or {}).get("ti") or {}).get("orcado_atualizado")
+    secoes = [
+        ("#radar", "Radar", f"{n_radar}", f"itens nos últimos {dias} dias",
+         "O que entrou na Câmara, no Diário Oficial e nas compras, separado por robôs e classificado por relevância."),
+        ("analises/index.html", "Análises", f"{len(ANALISES)}", "leituras publicadas" if len(ANALISES) != 1 else "leitura publicada",
+         "Leituras curtas e críticas: o que muda, para quem e por que prestar atenção."),
+        ("orcamento.html", "Orçamento", reais(ti, curto=True) if ti else "—", f"orçados para TI em {orc.get('ano', hoje_sp().year)}",
+         "Quanto a cidade gasta com tecnologia, ano a ano."),
+    ]
+    v = os.environ.get("VARIANTE_PILARES", "a")
+    if v == "b":
+        cel = "".join(
+            f'<a class="porta" href="{h}"><span class="porta-nome">{t} →</span><b>{e(n)}</b><span class="porta-rot">{e(r)}</span></a>'
+            for h, t, n, r, _ in secoes
+        )
+        return f'<nav class="portas" aria-label="Seções">{cel}</nav>'
+    if v == "c":
+        passos = "".join(
+            f'<li><a href="{h}"><span class="passo-ponto" aria-hidden="true"></span><span class="passo-txt"><b>{t}</b><span>{d}</span></span></a></li>'
+            for h, t, _, _, d in secoes
+        )
+        return f'<nav class="trajeto" aria-label="Seções"><span class="mono">como ler o maquinário</span><ol>{passos}</ol></nav>'
+    linhas = "".join(
+        f'<a class="indice-linha" href="{h}"><span class="indice-num">0{i}</span><span class="indice-txt"><b>{t}</b><span>{d}</span></span><span class="indice-seta" aria-hidden="true">→</span></a>'
+        for i, (h, t, _, _, d) in enumerate(secoes, 1)
+    )
+    return f'<nav class="indice" aria-label="Seções">{linhas}</nav>'
 
 
 def sobre() -> str:
