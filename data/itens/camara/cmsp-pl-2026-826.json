@@ -3,7 +3,18 @@
     "SILVÃO LEITE"
   ],
   "chave_splegis": "566297",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:44:56-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Trata de telemedicina e tecnologia aplicada à saúde pelo poder público municipal, com efeito real mas limitado ao atendimento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A proposta cria regras para instalar Unidades Digitais de Saúde na rede municipal, onde o atendimento por telemedicina passa a ter espaço próprio. Ela vale para o serviço público de saúde da cidade de São Paulo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2026-11-11",
   "eventos": [

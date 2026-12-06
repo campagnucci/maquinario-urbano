@@ -2,7 +2,19 @@
   "autores": [
     "DRA. SANDRA TADEU"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:45:56-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Regula o uso de espaço público por plataformas de transporte por aplicativo, com efeito real mas limitado sobre a cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria pontos temporários para carros de aplicativos como Uber e 99 pegarem e deixarem passageiros perto de grandes eventos. A ideia é organizar o trânsito e evitar confusão nessas horas de maior movimento.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2024-05-28",
   "eventos": [

@@ -2,7 +2,16 @@
   "autores": [
     "GILBERTO NASCIMENTO"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:45:45-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata de fiscalização ambiental pela guarda municipal, sem componente de tecnologia, dados ou vigilância digital, por isso fica fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto dá à Guarda Civil Metropolitana Ambiental poder para multar e mandar parar obras ou ações que degradem áreas de proteção ambiental e de vegetação nativa, por até 60 dias. Trata de fiscalização ambiental, sem uso de tecnologia nem de dados pessoais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2025-05-13",
   "eventos": [

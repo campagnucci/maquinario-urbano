@@ -2,7 +2,19 @@
   "autores": [
     "ZOE MARTÍNEZ"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:45:52-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Um projeto que regula câmeras de vigilância e o compartilhamento de imagens da população afeta diretamente privacidade e segurança pública.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto trata de como câmeras de segurança podem ser instaladas na cidade e de como as imagens gravadas podem ser compartilhadas. Isso mexe diretamente com a vigilância da população e com quem tem acesso às gravações.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2025-04-02",
   "eventos": [

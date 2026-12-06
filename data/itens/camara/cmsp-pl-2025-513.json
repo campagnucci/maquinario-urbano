@@ -2,7 +2,20 @@
   "autores": [
     "ANA CAROLINA OLIVEIRA"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:45:46-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "saúde digital",
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Propõe coleta biométrica de recém-nascidos e mães em serviços públicos de saúde, o que trata de dados pessoais sensíveis e cria novo tratamento de dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria a coleta de impressões digitais e outros dados biométricos de bebês e mães em maternidades públicas da cidade, para vinculá-los por meio de um sistema chamado INFANT.ID. Isso envolve dados sensíveis de recém-nascidos e pode ser usado para identificação e controle.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2025-05-08",
   "eventos": [

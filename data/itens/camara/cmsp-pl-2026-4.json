@@ -2,7 +2,19 @@
   "autores": [
     "CRIS MONTEIRO"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:45:16-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Altera a lei do Smart Sampa para ampliar o uso das câmeras da cidade, o que envolve vigilância e tratamento de dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe usar as câmeras do Smart Sampa para ajudar a investigar flanelinhas que cobram por vagas de rua de forma irregular. Na prática, amplia o uso das imagens de vigilância da cidade para um fim específico.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2026-02-03",
   "eventos": [

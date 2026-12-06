@@ -1,28 +1,28 @@
 {
   "camara": {
-    "atualizados": 0,
-    "coletados": 1158,
+    "atualizados": 1,
+    "coletados": 86,
     "erro": null,
     "janela": [
-      "2026-11-05",
+      "2026-12-04",
       "2026-12-05"
     ],
-    "novos": 53,
+    "novos": 0,
     "status": "ok",
     "ultima_coleta": "2026-12-05",
-    "ultima_execucao": "2026-12-05T21:56:09-03:00"
+    "ultima_execucao": "2026-12-05T22:36:50-03:00"
   },
   "pncp": {
-    "atualizados": 0,
-    "coletados": 208,
+    "atualizados": 2,
+    "coletados": 38,
     "erro": null,
     "janela": [
-      "2026-11-28",
+      "2026-12-04",
       "2026-12-05"
     ],
-    "novos": 31,
+    "novos": 0,
     "status": "ok",
     "ultima_coleta": "2026-12-05",
-    "ultima_execucao": "2026-12-05T21:57:42-03:00"
+    "ultima_execucao": "2026-12-05T22:37:05-03:00"
   }
 }

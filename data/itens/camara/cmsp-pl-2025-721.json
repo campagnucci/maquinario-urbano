@@ -3,7 +3,19 @@
     "SANSÃO PEREIRA",
     "SILVÃO LEITE"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:45:41-03:00",
+    "etiquetas": [
+      "educação",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É uma política pública de tecnologia com efeito real, ainda que limitado, sobre o acesso digital de idosos na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe cursos gratuitos e presenciais para ensinar idosos a usar tecnologia, oferecidos pela Secretaria de Desenvolvimento Econômico e Trabalho. A ideia é reduzir a exclusão digital dessa parte da população.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2025-06-24",
   "eventos": [

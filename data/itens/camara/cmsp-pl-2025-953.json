@@ -2,7 +2,19 @@
   "autores": [
     "ANDRÉ SOUZA"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:45:27-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de conectividade pública municipal e de regras de proteção online que podem envolver filtragem e tratamento de dados de crianças.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que o Município de São Paulo adote mecanismos de proteção para crianças na internet nas redes Wi-Fi públicas da cidade. A ideia é filtrar conteúdos e proteger os menores enquanto navegam em locais públicos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2025-08-20",
   "eventos": [

@@ -3,8 +3,20 @@
     "JAIR TATTO"
   ],
   "chave_splegis": "566133",
-  "classificacao": null,
-  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "classificacao": {
+    "em": "2026-12-05T22:44:58-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de regras da prefeitura sobre o ambiente digital e a proteção de dados e da exposição de menores, tema central para o observatório.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria um programa municipal para proteger crianças e adolescentes na internet. A proposta trata de como a prefeitura pode atuar para reduzir riscos online para esse público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-05T22:37:05-03:00",
   "data": "2026-11-10",
   "eventos": [
     {

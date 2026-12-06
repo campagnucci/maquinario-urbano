@@ -1,7 +1,18 @@
 {
   "abertura_propostas": "2026-12-04T08:00:00",
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:44:25-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de equipamentos e software de gestão de TI com valor moderado e impacto limitado sobre a população, por isso entra no radar com baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo vai contratar uma empresa para alugar impressoras, copiadoras, plotters e scanners para a Secretaria de Infraestrutura Urbana e Obras, incluindo manutenção e um sistema para controlar o uso. O valor estimado é de cerca de R$ 3,3 milhões.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T22:02:07-03:00",
   "data": "2026-12-03",
   "encerramento_propostas": "2026-12-22T11:00:00",

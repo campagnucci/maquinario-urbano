@@ -2,7 +2,19 @@
   "autores": [
     "RUTE COSTA"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:45:23-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Trata de regra para trabalho por plataformas digitais de transporte, com efeito real sobre motoristas e passageiros, embora de alcance limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que motoristas de aplicativo de transporte em São Paulo tenham identificação visível no veículo. A medida busca dar mais segurança a passageiros e registrar quem está dirigindo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2025-09-24",
   "eventos": [

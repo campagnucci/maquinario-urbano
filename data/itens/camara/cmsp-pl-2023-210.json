@@ -4,7 +4,18 @@
     "THAMMY MIRANDA",
     "NUNES PEIXEIRO"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:45:57-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de política de conectividade pública na cidade, com efeito real para moradores de comunidades, embora o alcance dependa dos detalhes do texto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que moradores de comunidades da cidade tenham acesso gratuito à internet. A medida trata de ampliar a conexão em áreas onde o serviço costuma ser mais caro ou escasso.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2023-05-03",
   "eventos": [

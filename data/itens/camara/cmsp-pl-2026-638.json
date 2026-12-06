@@ -2,7 +2,16 @@
   "autores": [
     "SILVINHO LEITE"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:45:03-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata de infraestrutura de lazer e acessibilidade, sem componente de tecnologia, dados ou vigilância, por isso fica fora do radar do observatório.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Propõe criar e adaptar espaços de brincar inclusivos e sensoriais em parques, praças e outras áreas públicas da cidade. A ideia é atender crianças com deficiência, autismo e outras condições que exigem recursos de acessibilidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2026-08-11",
   "eventos": [

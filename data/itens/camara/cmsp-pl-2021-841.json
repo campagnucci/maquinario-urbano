@@ -3,7 +3,16 @@
     "MARLON LUZ",
     "MARCELO MESSIAS"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:46:02-03:00",
+    "etiquetas": [],
+    "justificativa": "O nome sugere algo digital, mas o texto não traz nenhum componente tecnológico, de dados ou de compras de TI que justifique o acompanhamento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Autoriza a prefeitura a criar um programa ligado à agência municipal de desenvolvimento. O texto não explica o que o programa faria, então não dá para saber se envolve tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2021-12-09",
   "eventos": [

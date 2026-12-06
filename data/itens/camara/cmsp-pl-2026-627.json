@@ -2,7 +2,18 @@
   "autores": [
     "SILVINHO LEITE"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:45:01-03:00",
+    "etiquetas": [
+      "mobilidade e apps"
+    ],
+    "justificativa": "Cria obrigação de tecnologia embarcada em toda a frota de ônibus municipais, com efeito real mas limitado e foco em acessibilidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que os ônibus municipais tenham sistema de som que anuncia informações aos passageiros, para ajudar pessoas com deficiência visual a se locomover com mais autonomia. A medida trata de equipamento de acessibilidade, sem coleta de dados pessoais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2026-08-11",
   "eventos": [

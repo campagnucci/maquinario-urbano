@@ -2,7 +2,19 @@
   "autores": [
     "KEIT LIMA"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:45:25-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de trabalho por aplicativo e de um serviço público digitalizado de denúncia, com efeito real mas limitado sobre a categoria.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe um canal municipal para denúncias de violência contra entregadores e motoristas de aplicativo, operado pela Secretaria de Desenvolvimento Econômico e Trabalho. A medida cria um serviço público de acolhimento e encaminhamento dessas denúncias.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2025-09-10",
   "eventos": [

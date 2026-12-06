@@ -2,7 +2,19 @@
   "autores": [
     "ADILSON AMADEU"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:46:04-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Tangencial: trata de infraestrutura de telecomunicações e da circulação de veículos, mas sem efeito direto sobre vigilância, dados ou serviços digitais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "Propõe isentar do rodízio de veículos na cidade os carros de empresas que instalam e mantêm redes e equipamentos de telecomunicações. A mudança é pontual e não altera a forma como dados ou tecnologias são usados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2020-09-08",
   "eventos": [

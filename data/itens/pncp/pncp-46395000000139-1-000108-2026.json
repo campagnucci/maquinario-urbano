@@ -1,7 +1,19 @@
 {
   "abertura_propostas": "2026-12-03T08:30:00",
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:44:38-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra pública de equipamento digital de comunicação, tangencial ao observatório, com valor não informado e sem impacto direto sobre dados ou direitos da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo quer alugar 111 rádios digitais para comunicação entre equipes, incluindo manutenção e suporte. É uma compra de tecnologia com impacto operacional limitado e sem coleta de dados da população.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T22:01:41-03:00",
   "data": "2026-12-02",
   "encerramento_propostas": "2026-12-17T10:30:00",

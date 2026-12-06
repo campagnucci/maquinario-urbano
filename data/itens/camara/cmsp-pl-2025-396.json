@@ -2,7 +2,19 @@
   "autores": [
     "PROFESSOR TONINHO VESPOLI"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:45:51-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "saúde digital"
+    ],
+    "justificativa": "Trata de conectividade pública e de infraestrutura digital na rede municipal de saúde, com efeito real, embora limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a prefeitura a oferecer internet Wi-Fi gratuita nas unidades de saúde da cidade, como UBSs, AMAs, UPAs e hospitais. A medida pode facilitar o acesso da população a serviços digitais durante o atendimento.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2025-04-10",
   "eventos": [

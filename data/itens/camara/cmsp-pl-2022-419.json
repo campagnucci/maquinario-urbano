@@ -9,7 +9,19 @@
     "ELAINE DO QUILOMBO PERIFÉRICO",
     "KEIT LIMA"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:45:59-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "O projeto muda regras sobre vigilância biométrica e tratamento de dados pessoais dos cidadãos, com impacto direto em direitos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe limitar o uso de reconhecimento facial pela prefeitura e outros órgãos municipais de São Paulo. A medida busca proteger a população de vigilância e identificação indevida de pessoas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2022-06-28",
   "eventos": [

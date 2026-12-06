@@ -2,7 +2,20 @@
   "autores": [
     "RUBINHO NUNES"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:45:50-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "educação",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria uma nova obrigação de vigilância por câmeras em escolas públicas municipais, o que gera tratamento de imagens de servidores e possivelmente de alunos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga professores e demais profissionais de ensino das escolas municipais públicas a usar câmeras no corpo durante o trabalho. A medida amplia a vigilância sobre quem trabalha nas escolas e levanta dúvidas sobre o armazenamento das imagens.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2025-04-22",
   "eventos": [

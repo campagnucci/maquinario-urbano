@@ -2,7 +2,16 @@
   "autores": [
     "ADRILLES JORGE"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:45:13-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata apenas de homenagem em calendário de eventos, sem componente tecnológico ou de políticas digitais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que inclui uma nova data comemorativa, o Dia da Gestão de Inovação e Negócios no Enoturismo, no calendário oficial da cidade. Não cria regras sobre tecnologia, dados ou serviços públicos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2026-03-04",
   "eventos": [

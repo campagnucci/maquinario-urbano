@@ -1,7 +1,16 @@
 {
   "abertura_propostas": null,
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:44:40-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma inscrição de baixo valor em evento de capacitação, sem componente de tecnologia adquirida ou regra nova para a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A prefeitura vai pagar R$ 1.500 para cinco servidores da COEGE participarem de um evento online de gestão de projetos. Trata-se de uma inscrição de rotina, sem compra de tecnologia nem mudança de política.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T22:10:01-03:00",
   "data": "2026-12-02",
   "encerramento_propostas": null,

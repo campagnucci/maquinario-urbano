@@ -1,7 +1,19 @@
 {
   "abertura_propostas": "2026-12-02T08:00:00",
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:44:55-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra de TI do poder público paulistano, mas tem caráter de manutenção rotineira, sem indicação de valor alto nem de mudança em dados ou vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Câmara Municipal de São Paulo vai contratar uma empresa para cuidar da rede de computadores e internet do prédio, incluindo manutenção, instalação e troca de peças. O texto não informa o valor do contrato, o que indica uma compra de rotina.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T22:01:10-03:00",
   "data": "2026-12-01",
   "encerramento_propostas": "2026-12-16T11:00:00",

@@ -1,7 +1,19 @@
 {
   "abertura_propostas": null,
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:44:31-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compartilhamento de dados pessoais (CPF) entre órgãos públicos por meio de uma compra de TI, embora o valor seja pequeno e o alcance limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou uma plataforma em blockchain para compartilhar dados de CPF, CNPJ e Simples Nacional vindos da Receita Federal. A contratação custa cerca de R$ 182 mil e envolve dados cadastrais de pessoas físicas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T22:10:27-03:00",
   "data": "2026-12-03",
   "encerramento_propostas": null,

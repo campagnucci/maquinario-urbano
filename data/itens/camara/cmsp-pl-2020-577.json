@@ -2,7 +2,19 @@
   "autores": [
     "ELISEU GABRIEL"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:46:05-03:00",
+    "etiquetas": [
+      "educação",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de conectividade pública para alunos da rede municipal, com efeito real sobre a educação, mas de alcance limitado e ainda sem detalhamento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que a Prefeitura ofereça internet gratuita aos alunos do ensino fundamental e médio da rede municipal, tratando o acesso como necessário para estudar. O texto autoriza o Executivo a criar o programa, sem detalhar custos ou prazos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2020-09-08",
   "eventos": [

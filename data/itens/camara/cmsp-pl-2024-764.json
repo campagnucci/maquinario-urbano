@@ -2,7 +2,18 @@
   "autores": [
     "SANSÃO PEREIRA"
   ],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-05T22:45:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata diretamente da conectividade gratuita oferecida pelo poder público na cidade, com efeito real, porém limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe mudar a lei que criou o Wi-Fi gratuito em prédios e espaços públicos de São Paulo. O texto indica ajustes no programa, mas o alcance exato das mudanças aparece só no projeto completo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2024-11-06",
   "eventos": [
