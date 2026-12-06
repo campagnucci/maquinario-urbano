@@ -202,5 +202,7 @@ select.filtro { padding-right: 32px; }
 .ponto-pendente { font-size: 13px; }
 .ponto-pendente span { text-decoration: underline dotted; text-underline-offset: 3px; }
 .ponto-pendente[aria-pressed="true"] span { text-decoration: none; }
+.ponto-todos { font-size: 13px; color: var(--azul); }
+.ponto-todos[hidden] { display: none; }
 .relev-sep { width: 1px; height: 18px; background: var(--borda); margin: 0 6px; }
 @media (max-width: 560px) { .relev-sep { display: none; } }
