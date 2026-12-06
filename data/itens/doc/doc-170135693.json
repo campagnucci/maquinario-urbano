@@ -8,7 +8,7 @@
     ],
     "justificativa": "É um contrato de tecnologia de alto valor (acima de R$ 10 milhões) que mantém sistemas usados pelo poder público, embora o texto não detalhe quais dados ou serviços esses sistemas tratam.",
     "modelo": "claude-haiku-5-5",
-    "relevancia": "alta",
+    "relevancia": "baixa",
     "relevante": true,
     "resumo": "A Secretaria do Verde e do Meio Ambiente contratou a Prodam por cerca de R$ 14,6 milhões para manter e atualizar os sistemas de informática do órgão por 12 meses. O contrato vai de dezembro de 2026 a dezembro de 2027.",
     "revisado": false
