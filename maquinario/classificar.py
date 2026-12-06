@@ -15,7 +15,8 @@ from pydantic import BaseModel, Field
 
 from .common import CONFIG, agora_sp, log
 
-MODELO = os.environ.get("MODELO_LLM", "claude-haiku-5-5")
+# `or` (e não default do get): no Actions, uma variável não definida chega como string vazia.
+MODELO = os.environ.get("MODELO_LLM") or "claude-haiku-5-5"
 ETIQUETAS = json.loads((CONFIG / "taxonomia.json").read_text(encoding="utf-8"))["etiquetas"]
 
 

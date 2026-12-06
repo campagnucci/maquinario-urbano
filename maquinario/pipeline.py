@@ -88,15 +88,19 @@ def classificar_pendentes() -> list[str]:
     pendentes = [it for it in carregar_itens() if not it.get("classificacao")]
     pendentes.sort(key=lambda it: it.get("data") or "", reverse=True)
     altas = []
+    feitos = 0
     for it in pendentes[:MAX_CLASSIFICAR]:
         c = classificar.classificar(it)
         if c is None:
             continue
+        feitos += 1
         it["classificacao"] = c
         gravar_json(caminho_item(it["id"], it["fonte"]), it)
         if c["relevante"] and c["relevancia"] == "alta":
             altas.append(it["id"])
-    log.info("classificados %d de %d pendentes", min(len(pendentes), MAX_CLASSIFICAR), len(pendentes))
+    log.info("classificados %d de %d pendentes", feitos, len(pendentes))
+    if pendentes and not feitos:
+        print("::error title=classificação::nenhum item classificado; veja os avisos da API acima")
     return altas
 
 
