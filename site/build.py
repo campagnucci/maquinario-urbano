@@ -820,7 +820,7 @@ def bloco_pilares(n_radar: int, dias: int) -> str:
         ("analises/index.html", "Análises", f"{len(ANALISES)}", "leituras publicadas" if len(ANALISES) != 1 else "leitura publicada",
          "Leituras curtas e críticas: o que pode mudar, para quem e por que prestar atenção."),
         ("orcamento.html", "Orçamento", reais(ti, curto=True) if ti else "—", f"orçados para TI em {orc.get('ano', hoje_sp().year)}",
-         "Quanto a cidade gasta com tecnologia, ano a ano."),
+         "Quanto, como e com quem a cidade está gastando com tecnologia (em construção)."),
     ]
     v = os.environ.get("VARIANTE_PILARES", "cartoes")
     if v == "cartoes":
