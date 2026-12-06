@@ -10,9 +10,8 @@
   var selRel = document.querySelector('[data-filtro-rel]');
   var busca = document.querySelector('[data-filtro-busca]');
   var luzes = Array.prototype.slice.call(document.querySelectorAll('[data-filtro-semaforo]'));
-  var semaforo = document.querySelector('.semaforo');
   var params = new URLSearchParams(location.search);
-  var estado = { fonte: params.get('fonte') || 'todas', tema: params.get('tema') || '', rel: params.get('rel') || '', q: '' };
+  var estado = { fonte: params.get('fonte') || 'todas', tema: params.get('tema') || '', rels: (params.get('rel') || '').split(',').filter(Boolean), q: '' };
 
   function normal(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
 
@@ -21,14 +20,13 @@
     itens.forEach(function (el) {
       var ok = (estado.fonte === 'todas' || el.dataset.fonte === estado.fonte) &&
         (!estado.tema || (el.dataset.temas || '').split('|').indexOf(estado.tema) >= 0) &&
-        (!estado.rel || el.dataset.rel === estado.rel) &&
+        (!estado.rels.length || estado.rels.indexOf(el.dataset.rel) >= 0) &&
         (!q || normal(el.dataset.busca).indexOf(q) >= 0);
       el.hidden = !ok;
       if (ok) n++;
     });
     botoes.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.filtroFonte === estado.fonte ? 'true' : 'false'); });
-    luzes.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.filtroSemaforo === estado.rel ? 'true' : 'false'); });
-    if (semaforo) semaforo.classList.toggle('escolhido', !!estado.rel);
+    luzes.forEach(function (b) { b.setAttribute('aria-pressed', estado.rels.indexOf(b.dataset.filtroSemaforo) >= 0 ? 'true' : 'false'); });
     if (vazio) vazio.hidden = n > 0;
     if (contagem) contagem.textContent = n + (n === 1 ? ' item' : ' itens');
   }
@@ -42,18 +40,19 @@
       aplicar();
     });
   });
-  // Semáforo: acende só a luz escolhida; clicar de novo nela volta a mostrar todas.
+  // Relevância no radar: cada bolinha liga e desliga um nível; nenhuma marcada mostra tudo.
   luzes.forEach(function (b) {
     b.addEventListener('click', function () {
-      estado.rel = estado.rel === b.dataset.filtroSemaforo ? '' : b.dataset.filtroSemaforo;
+      var k = b.dataset.filtroSemaforo, i = estado.rels.indexOf(k);
+      if (i >= 0) estado.rels.splice(i, 1); else estado.rels.push(k);
       var u = new URL(location.href);
-      if (estado.rel) u.searchParams.set('rel', estado.rel); else u.searchParams.delete('rel');
+      if (estado.rels.length) u.searchParams.set('rel', estado.rels.join(',')); else u.searchParams.delete('rel');
       history.replaceState(null, '', u);
       aplicar();
     });
   });
   if (selTema) { selTema.value = estado.tema; selTema.addEventListener('change', function () { estado.tema = selTema.value; aplicar(); }); }
-  if (selRel) { selRel.value = estado.rel; selRel.addEventListener('change', function () { estado.rel = selRel.value; aplicar(); }); }
+  if (selRel) { selRel.value = estado.rels[0] || ''; selRel.addEventListener('change', function () { estado.rels = selRel.value ? [selRel.value] : []; aplicar(); }); }
   if (busca) busca.addEventListener('input', function () { estado.q = busca.value; aplicar(); });
 
   // Destaca o item de menu certo quando o arquivo é aberto com ?fonte=

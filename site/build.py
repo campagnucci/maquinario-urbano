@@ -234,22 +234,21 @@ def botoes_fonte(contagem: Counter) -> str:
 
 
 def semaforo(contagem: Counter) -> str:
-    """Chave de relevância em forma de semáforo: uma lâmpada por nível, nas cores das etiquetas."""
-    luzes = [("alta", "alta"), ("média", "média"), ("baixa", "baixa")]
+    """Filtro de relevância do radar: uma bolinha por nível, nas cores das etiquetas. Aceita mais de um nível."""
+    niveis = [("alta", "alta"), ("média", "media"), ("baixa", "baixa")]
     bts = "".join(
-        f'<button type="button" class="luz luz-{"media" if k == "média" else k}" data-filtro-semaforo="{e(k)}" aria-pressed="false"'
-        f'{" disabled" if not contagem.get(k) else ""} aria-label="relevância {e(r)}: {contagem.get(k, 0)}">'
-        f'<i aria-hidden="true"></i><span>{e(r)}</span><b>{contagem.get(k, 0)}</b></button>'
-        for k, r in luzes
+        f'<button type="button" class="ponto ponto-{c}" data-filtro-semaforo="{e(k)}" aria-pressed="false"'
+        f'{" disabled" if not contagem.get(k) else ""}><i aria-hidden="true"></i>{e(k)} <small>{contagem.get(k, 0)}</small></button>'
+        for k, c in niveis
     )
     pend = contagem.get("pendente", 0)
     extra = (
-        f'<button type="button" class="filtro luz-pendente" data-filtro-semaforo="pendente" aria-pressed="false">'
-        f'sem classificação <b>{pend}</b></button>' if pend else ""
+        f'<span class="relev-sep" aria-hidden="true"></span><button type="button" class="ponto ponto-pendente" data-filtro-semaforo="pendente" aria-pressed="false">'
+        f'<span>sem classificação</span> <small>{pend}</small></button>' if pend else ""
     )
     return (
-        f'<div class="semaforo-linha" role="group" aria-label="Filtrar por relevância">'
-        f'<span class="semaforo-rotulo">relevância</span><div class="semaforo">{bts}</div>{extra}</div>'
+        f'<div class="relev" role="group" aria-label="Filtrar por relevância (dá para marcar mais de um nível)">'
+        f'<span class="relev-rotulo">relevância</span>{bts}{extra}</div>'
     )
 
 

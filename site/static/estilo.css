@@ -185,23 +185,22 @@ select.filtro { padding-right: 32px; }
 .orc-tab th, .orc-tabela th { font-weight: 500; color: var(--tinta-2); font-size: 13px; }
 @media (max-width: 700px) { .orc-linha { grid-template-columns: 1fr; gap: 4px; } }
 
-/* semáforo de relevância (radar): as luzes usam as cores das etiquetas de relevância */
-.filtros-radar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
-.semaforo-linha { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-.semaforo-rotulo { font-size: 13px; color: var(--tinta-2); text-transform: lowercase; }
-.semaforo { display: inline-flex; gap: 2px; padding: 4px; border-radius: 999px; background: var(--noite); }
-.luz { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 12px 0 8px; border: 0; border-radius: 999px; background: transparent; color: var(--noite-texto); font-size: 13px; font-weight: 500; text-transform: lowercase; }
-.luz i { width: 16px; height: 16px; border-radius: 999px; background: var(--cor-luz); box-shadow: 0 0 8px var(--cor-luz); transition: opacity .15s, box-shadow .15s; }
-.luz b, .luz-pendente b { font-family: var(--mono); font-size: 11px; font-weight: 400; opacity: .8; }
-.luz-alta { --cor-luz: #E0115F; }
-.luz-media { --cor-luz: #FFC400; }
-.luz-baixa { --cor-luz: #E6E8EF; }
-.luz:hover { color: #fff; }
-.semaforo.escolhido .luz i { opacity: .25; box-shadow: none; }
-.semaforo.escolhido .luz { color: var(--noite-borda); }
-.semaforo .luz[aria-pressed="true"] { background: rgba(255,255,255,0.1); color: #fff; }
-.semaforo .luz[aria-pressed="true"] i { opacity: 1; box-shadow: 0 0 0 3px rgba(255,255,255,0.15), 0 0 12px var(--cor-luz); }
-.luz:disabled { cursor: default; }
-.luz:disabled i { opacity: .2; box-shadow: none; }
-.luz-pendente { min-height: 36px; font-size: 13px; }
-.luz-pendente[aria-pressed="true"] { border-color: var(--tinta-2); background: #E6E8EF; color: var(--tinta); }
+/* filtro de relevância (radar): bolinhas nas cores das etiquetas de relevância; cheia = marcada */
+.filtros-radar { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.relev { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 14px; }
+.relev-rotulo { font-size: 13px; color: var(--tinta-2); margin-right: 6px; }
+.ponto { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 0 10px; border: 0; border-radius: 8px; background: none; color: var(--tinta-2); text-transform: lowercase; }
+.ponto i { width: 12px; height: 12px; border-radius: 999px; border: 2px solid var(--cor); }
+.ponto small { font-family: var(--mono); font-size: 11px; color: var(--tinta-2); }
+.ponto:hover { background: var(--superficie-2); color: var(--tinta); }
+.ponto[aria-pressed="true"] { background: var(--superficie-2); color: var(--tinta); font-weight: 500; }
+.ponto[aria-pressed="true"] i { background: var(--cor); }
+.ponto:disabled { opacity: .4; cursor: default; background: none; }
+.ponto-alta { --cor: #E0115F; }
+.ponto-media { --cor: #FFC400; }
+.ponto-baixa { --cor: #B8BDCC; }
+.ponto-pendente { font-size: 13px; }
+.ponto-pendente span { text-decoration: underline dotted; text-underline-offset: 3px; }
+.ponto-pendente[aria-pressed="true"] span { text-decoration: none; }
+.relev-sep { width: 1px; height: 18px; background: var(--borda); margin: 0 6px; }
+@media (max-width: 560px) { .relev-sep { display: none; } }
