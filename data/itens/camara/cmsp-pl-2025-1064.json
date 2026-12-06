@@ -1,0 +1,53 @@
+{
+  "autores": [
+    "DR. MILTON FERREIRA",
+    "CELSO GIANNAZI"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2025-09-10",
+  "eventos": [
+    {
+      "data": "2026-12-02T14:00:00",
+      "descricao": "Matéria PL 1064/2025: tramitação interna - CCJ/Secretaria (SGP12)/Adiado"
+    },
+    {
+      "data": "2026-12-02T17:06:14",
+      "descricao": "Matéria PL 1064/2025: tramitação interna - CCJ/Secretaria (SGP12)/Adiado"
+    },
+    {
+      "data": "2026-12-02T17:06:14",
+      "descricao": "Matéria PL 1064/2025: tramitação interna - CCJ/Secretaria (SGP12)/Adiado - PRAZO VENCIDO. ADIADO POR 1 REUNIÃO NA 23ª R.O. EM 02/12/2026 (JANAINA PASCHOAL)."
+    },
+    {
+      "data": "2026-12-02T17:06:15",
+      "descricao": "Matéria PL 1064/2025:"
+    },
+    {
+      "data": "2026-12-02T17:06:33",
+      "descricao": "Matéria PL 1064/2025: tramitação interna - CCJ/Presidente da Comissão/Redesignar Relator"
+    },
+    {
+      "data": "2026-12-02T17:11:11",
+      "descricao": "Matéria PL 1064/2025: tramitação interna - CCJ/Relator(a)/Estudo para manifestação do relator"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "servidor*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2025-1064",
+  "orgao_autor": "Dr. Milton Ferreira, Celso Giannazi",
+  "referencia": "PL 1064/2025",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a garantia de escalas presenciais diferenciadas para servidores públicos municipais com deficiência no âmbito da Administração Pública Direta, Indireta, Autárquica e Fundacional do Município de São Paulo, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a garantia de escalas presenciais diferenciadas para servidores públicos municipais com deficiência no âmbito da Administração Pública Direta, Indireta, Autárquica e Fundacional do Município de São Paulo, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL1064-2025.pdf",
+  "valor": null
+}

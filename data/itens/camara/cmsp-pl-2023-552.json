@@ -1,0 +1,37 @@
+{
+  "autores": [
+    "PROFESSOR TONINHO VESPOLI",
+    "SILVINHO LEITE"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2023-09-27",
+  "eventos": [
+    {
+      "data": "2026-11-09T16:59:19",
+      "descricao": "Matéria PL 552/2023: tramitada da área FIN para a área SGP21."
+    },
+    {
+      "data": "2026-11-12T18:33:00",
+      "descricao": "Matéria PL 552/2023: recebida na área SGP21 (enviada da área FIN)."
+    }
+  ],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "servidor*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2023-552",
+  "orgao_autor": "Professor Toninho Vespoli, Silvinho Leite",
+  "referencia": "PL 552/2023",
+  "status": "protocolo",
+  "subtipo": "Projeto de Lei",
+  "texto": "Acrescenta o § 3º ao Art. 175 do CAPÍTULO VI da Lei nº nº 8.989, de 29 de outubro de 1979 (Estatuto do Servidor Municipal), para dispor sobre alocação à servidora pública em situação de assédio sexual, moral, violência doméstica e familiar ou qualquer situação que impute vulnerabilidade ou risco de vida, garantindo alocação em outra unidade para prestação de serviço, a fim de resguardar sua integridade física e psicológica.",
+  "tipo": "pl",
+  "titulo": "Acrescenta o § 3º ao Art. 175 do CAPÍTULO VI da Lei nº nº 8.989, de 29 de outubro de 1979 (Estatuto do Servidor Municipal), para dispor sobre alocação à servidora pública em situação de assédio sexual, moral, violência doméstica e familiar ou qualquer situação que impute vulnerabilidade ou risco de vida, garantindo alocação em outra unidade para prestação de serviço, a fim de resguardar sua integridade física e psicológica.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0552-2023.pdf",
+  "valor": null
+}

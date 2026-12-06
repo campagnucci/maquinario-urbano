@@ -1,0 +1,38 @@
+{
+  "autores": [
+    "AMANDA PASCHOAL"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2025-10-14",
+  "eventos": [
+    {
+      "data": "2026-11-05T12:35:01",
+      "descricao": "Matéria PL 1223/2025: tramitada da área CCJ para a área SGP21."
+    },
+    {
+      "data": "2026-11-06T17:56:00",
+      "descricao": "Matéria PL 1223/2025: recebida na área SGP21 (enviada da área CCJ)."
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "plataformas digitais",
+      "digitais",
+      "entregador*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2025-1223",
+  "orgao_autor": "Amanda Paschoal",
+  "referencia": "PL 1223/2025",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a não obrigatoriedade de acesso de entregadores, vinculados a empresas, plataformas digitais de intermediação de serviços ou prestadores autônomos às áreas internas de condomínios residenciais e comerciais no Município de São Paulo.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a não obrigatoriedade de acesso de entregadores, vinculados a empresas, plataformas digitais de intermediação de serviços ou prestadores autônomos às áreas internas de condomínios residenciais e comerciais no Município de São Paulo.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL1223-2025.pdf",
+  "valor": null
+}

@@ -1,0 +1,44 @@
+{
+  "autores": [
+    "SIMONE GANEM"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2026-02-03",
+  "eventos": [
+    {
+      "data": "2026-11-05T12:34:17",
+      "descricao": "Matéria PL 59/2026: tramitada da área CCJ para a área URB."
+    },
+    {
+      "data": "2026-11-12T17:51:00",
+      "descricao": "Matéria PL 59/2026: tramitação interna - URB/Presidente da Comissão/Designar Relator"
+    },
+    {
+      "data": "2026-11-12T17:51:00",
+      "descricao": "Matéria PL 59/2026: recebida na área URB (enviada da área CCJ)."
+    },
+    {
+      "data": "2026-12-03T18:31:00",
+      "descricao": "Matéria PL 59/2026: tramitada da área URB para a área SGP12.  Obs: Aprovado em reunião conjunta em 02/12/2026."
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2026-59",
+  "orgao_autor": "Simone Ganem",
+  "referencia": "PL 59/2026",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui campanha de conscientização sobre o zoosadismo digital.",
+  "tipo": "pl",
+  "titulo": "Institui campanha de conscientização sobre o zoosadismo digital.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0059-2026.pdf",
+  "valor": null
+}

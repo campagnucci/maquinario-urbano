@@ -1,0 +1,35 @@
+{
+  "abertura_propostas": "2026-12-04T08:30:00",
+  "autores": [],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T22:02:30-03:00",
+  "data": "2026-12-03",
+  "encerramento_propostas": "2026-12-18T10:30:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licenciamento de software",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-46395000000139-1-000110-2026",
+  "numero_controle_pncp": "46395000000139-1-000110/2026",
+  "orgao_autor": "PMSP - SECRETARIA DO GOVERNO MUNICIPAL",
+  "orgao_cnpj": "46395000000139",
+  "processo": "6011.2026/0002709-6",
+  "referencia": "Pregão - Eletrônico 237/2026 · PMSP - SECRETARIA DO GOVERNO MUNICIPAL",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Pregão - Eletrônico",
+  "texto": "Contratação de empresa especializada para prestação de serviços de licenciamento de software na modalidade SaaS (Software as a Service), incluindo suporte técnico e garantia da solução de 100 (cem) licenças do Canva Enterprise, conforme condições e exigências estabelecidas no Termo de Referência\nQualquer divergência entre as especificações contidas no Aviso de dispensa eletrônica e as constantes no CATMAT/CATSER do COMPRASNET prevalecerá para todos os efeitos as do Edital do pregão eletrônico",
+  "tipo": "compra",
+  "titulo": "Contratação de empresa especializada para prestação de serviços de licenciamento de software na modalidade SaaS (Software as a Service), incluindo suporte técnico e garantia da solução de 100 (cem) licenças do Canva Enterprise, conforme condições e exigências estabelecidas no Termo de Referência",
+  "url_fonte": "https://pncp.gov.br/app/editais/46395000000139/2026/110",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92505605002372026",
+  "url_pdf": null,
+  "valor": 0.0,
+  "valor_tipo": "estimado"
+}

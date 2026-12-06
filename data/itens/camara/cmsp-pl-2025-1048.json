@@ -1,0 +1,32 @@
+{
+  "autores": [
+    "MARCELO MESSIAS"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2025-09-10",
+  "eventos": [
+    {
+      "data": "2026-11-26T16:09:41",
+      "descricao": "Matéria PL 1048/2025: tramitação interna - FIN/Relator(a)/Estudo para manifestação do relator"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2025-1048",
+  "orgao_autor": "Marcelo Messias",
+  "referencia": "PL 1048/2025",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Inclui no Calendário Oficial de Eventos do Município de São Paulo a realização da “Agrotech Expo – Feira Internacional da Tecnologia do Agronegócio”, realizada anualmente na cidade, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Inclui no Calendário Oficial de Eventos do Município de São Paulo a realização da “Agrotech Expo – Feira Internacional da Tecnologia do Agronegócio”, realizada anualmente na cidade, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL1048-2025.pdf",
+  "valor": null
+}

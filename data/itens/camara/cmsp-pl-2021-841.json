@@ -1,0 +1,45 @@
+{
+  "autores": [
+    "MARLON LUZ",
+    "MARCELO MESSIAS"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2021-12-09",
+  "eventos": [
+    {
+      "data": "2026-11-06T16:39:16",
+      "descricao": "Matéria PL 841/2021: tramitação interna - CCJ/Secretaria (SGP12)/Publicar Parecer"
+    },
+    {
+      "data": "2026-11-09T16:00:39",
+      "descricao": "Matéria PL 841/2021: tramitação interna - CCJ/Presidente da Comissão/Assinar Certidão de Votação"
+    },
+    {
+      "data": "2026-11-10T15:09:30",
+      "descricao": "Matéria PL 841/2021: tramitada da área CCJ para a área SGP2."
+    },
+    {
+      "data": "2026-11-12T14:53:00",
+      "descricao": "Matéria PL 841/2021: recebida na área SGP2 (enviada da área CCJ)."
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2021-841",
+  "orgao_autor": "Marlon Luz, Marcelo Messias",
+  "referencia": "PL 841/2021",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Autoriza o poder Executivo a criar o programa \"LUZ DIGITAL\" instituído no âmbito da Agência São Paulo de Desenvolvimento - ADE SAMPA",
+  "tipo": "pl",
+  "titulo": "Autoriza o poder Executivo a criar o programa \"LUZ DIGITAL\" instituído no âmbito da Agência São Paulo de Desenvolvimento - ADE SAMPA",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0841-2021.pdf",
+  "valor": null
+}

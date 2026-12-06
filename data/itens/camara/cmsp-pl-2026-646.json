@@ -1,0 +1,32 @@
+{
+  "autores": [
+    "KEIT LIMA"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2026-08-11",
+  "eventos": [
+    {
+      "data": "2026-12-04T19:58:32",
+      "descricao": "Matéria PL 646/2026: tramitação interna - CCJ/Procuradoria/Elaborar Minuta de Relatório"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "servidor*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2026-646",
+  "orgao_autor": "Keit Lima",
+  "referencia": "PL 646/2026",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre o abono de faltas do servidor público municipal, pai, mãe ou responsável legal por criança ou adolescente em tratamento de saúde continuado, para fins de acompanhamento de consultas, terapias, exames e procedimentos médicos, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre o abono de faltas do servidor público municipal, pai, mãe ou responsável legal por criança ou adolescente em tratamento de saúde continuado, para fins de acompanhamento de consultas, terapias, exames e procedimentos médicos, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0646-2026.pdf",
+  "valor": null
+}

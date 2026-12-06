@@ -1,0 +1,48 @@
+{
+  "autores": [
+    "ANA CAROLINA OLIVEIRA"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2025-08-06",
+  "eventos": [
+    {
+      "data": "2026-11-05T12:34:56",
+      "descricao": "Matéria PL 833/2025: tramitada da área CCJ para a área ADM."
+    },
+    {
+      "data": "2026-11-11T13:40:00",
+      "descricao": "Matéria PL 833/2025: tramitação interna - ADM/Presidente da Comissão/Designar Relator"
+    },
+    {
+      "data": "2026-11-11T13:40:00",
+      "descricao": "Matéria PL 833/2025: recebida na área ADM (enviada da área CCJ)."
+    },
+    {
+      "data": "2026-12-02T10:30:59",
+      "descricao": "Matéria PL 833/2025: tramitação interna - ADM/Consultoria (SGP.53)/Para análise"
+    },
+    {
+      "data": "2026-12-02T17:47:20",
+      "descricao": "Matéria PL 833/2025: tramitação interna - ADM/Relator(a)/Estudo para manifestação do relator"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "digitais"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2025-833",
+  "orgao_autor": "Ana Carolina Oliveira",
+  "referencia": "PL 833/2025",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui a Campanha Municipal de enfrentamento à Pedofilia, cyberbullying e ao Tráfico de Crianças e Adolescentes em ambientes digitais e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Institui a Campanha Municipal de enfrentamento à Pedofilia, cyberbullying e ao Tráfico de Crianças e Adolescentes em ambientes digitais e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0833-2025.pdf",
+  "valor": null
+}

@@ -1,0 +1,38 @@
+{
+  "autores": [
+    "SANSÃO PEREIRA",
+    "SILVÃO LEITE"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2025-06-24",
+  "eventos": [
+    {
+      "data": "2026-11-26T16:12:46",
+      "descricao": "Matéria PL 721/2025: tramitação interna - FIN/Relator(a)/Estudo para manifestação do relator"
+    },
+    {
+      "data": "2026-11-27T16:46:36",
+      "descricao": "Matéria PL 721/2025: tramitação interna - FIN/Consultoria (CTEO.1)/Elaborar Minuta de Relatório"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digital"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2025-721",
+  "orgao_autor": "Sansão Pereira, Silvão Leite",
+  "referencia": "PL 721/2025",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a oferta gratuita de cursos presenciais de capacitação em tecnologia e inclusão digital para idosos no município de São Paulo, por meio da Secretaria Municipal de Desenvolvimento Econômico e Trabalho – SMDET, e dá outras providências",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a oferta gratuita de cursos presenciais de capacitação em tecnologia e inclusão digital para idosos no município de São Paulo, por meio da Secretaria Municipal de Desenvolvimento Econômico e Trabalho – SMDET, e dá outras providências",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0721-2025.pdf",
+  "valor": null
+}

@@ -1,0 +1,33 @@
+{
+  "abertura_propostas": null,
+  "autores": [],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T22:10:27-03:00",
+  "data": "2026-12-03",
+  "encerramento_propostas": null,
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-50176270000126-1-000115-2026",
+  "numero_controle_pncp": "50176270000126-1-000115/2026",
+  "orgao_autor": "ESP-TRIBUNAL DE CONTAS DO MUN. DE SAO PAULO",
+  "orgao_cnpj": "50176270000126",
+  "processo": "008075/2026",
+  "referencia": "Inexigibilidade 349/2026 · ESP-TRIBUNAL DE CONTAS DO MUN. DE SAO PAULO",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Inexigibilidade",
+  "texto": "Contratação de serviço especializado de tecnologia da informação para disponibilização, por meio de plataforma de compartilhamento de bases de dados em rede blockchain permissionada (b-Cadastros), dos dados cadastrais de pessoas físicas (CPF), pessoas jurídicas (CNPJ) e do Simples Nacional (SN), no âmbito do acordo de cooperação técnica celebrado entre o TCMSP e a Receita Federal do Brasil (RFB).",
+  "tipo": "compra",
+  "titulo": "Contratação de serviço especializado de tecnologia da informação para disponibilização, por meio de plataforma de compartilhamento de bases de dados em rede blockchain permissionada (b-Cadastros), dos dados cadastrais de pessoas físicas (CPF), pessoas jurídicas (CNPJ) e do Simples Nacional (SN), no ",
+  "url_fonte": "https://pncp.gov.br/app/editais/50176270000126/2026/115",
+  "url_origem": null,
+  "url_pdf": null,
+  "valor": 181974.3,
+  "valor_tipo": "homologado"
+}

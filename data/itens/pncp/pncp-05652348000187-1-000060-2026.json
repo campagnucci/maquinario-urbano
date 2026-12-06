@@ -1,0 +1,33 @@
+{
+  "abertura_propostas": "2026-12-04T12:00:00",
+  "autores": [],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T22:06:04-03:00",
+  "data": "2026-12-03",
+  "encerramento_propostas": "2026-12-10T08:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "SEI"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-05652348000187-1-000060-2026",
+  "numero_controle_pncp": "05652348000187-1-000060/2026",
+  "orgao_autor": "PMSP - SUBPREFEITURA SANTANA/TUCURUVI",
+  "orgao_cnpj": "05652348000187",
+  "processo": "6052.2026/0005521-2",
+  "referencia": "Dispensa 59/2026 · PMSP - SUBPREFEITURA SANTANA/TUCURUVI",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Dispensa",
+  "texto": "Contratação de empresa de engenharia para 2ª Fase da construção de calçada da Av. Mal. Eurico Gaspar Dutra, com materiais de 1ª linha (altura do nº 1099, CEP 02239-010, Santana/Tucuruvi, São Paulo/SP).\nA primeira fase da intervenção foi realizada no âmbito do Processo SEI nº 6052.2024/0003712-1, com período de execução de 19/09/2024 a 31/10/2024.\nEsclarece-se que a presente contratação contempla trecho distinto, localizado na altura do nº 1099, com planejamento independente e execução prevista em exercício orçamentário posterior. Dessa forma, trata-se de intervenção autônoma, não configurando fracionamento de despesa, nos termos do art. 75, § 1º, da Lei Federal nº 14.133/2021.",
+  "tipo": "compra",
+  "titulo": "Contratação de empresa de engenharia para 2ª Fase da construção de calçada da Av. Mal. Eurico Gaspar Dutra, com materiais de 1ª linha (altura do nº 1099, CEP 02239-010, Santana/Tucuruvi, São Paulo/SP).",
+  "url_fonte": "https://pncp.gov.br/app/editais/05652348000187/2026/60",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92508806000592026",
+  "url_pdf": null,
+  "valor": 123937.94,
+  "valor_tipo": "estimado"
+}

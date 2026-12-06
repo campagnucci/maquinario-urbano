@@ -1,0 +1,40 @@
+{
+  "autores": [
+    "ELISEU GABRIEL"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2020-09-08",
+  "eventos": [
+    {
+      "data": "2026-11-13T15:42:32",
+      "descricao": "Matéria PL 577/2020: tramitação interna - CCJ/Secretaria (SGP12)/Adiado"
+    },
+    {
+      "data": "2026-11-13T15:42:32",
+      "descricao": "Matéria PL 577/2020: tramitação interna - CCJ/Secretaria (SGP12)/Adiado - PRAZO VENCIDO. ADIADO SINE DIE NA 19ª R.O. EM 04/11/2026 (SANDRA SANTANA)."
+    },
+    {
+      "data": "2026-11-13T15:42:33",
+      "descricao": "Matéria PL 577/2020:"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "internet"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2020-577",
+  "orgao_autor": "Eliseu Gabriel",
+  "referencia": "PL 577/2020",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "AUTORIZA O EXECUTIVO A INSTITUIR A INTERNET GRATUITA COMO INSUMO INDISPENSÁVEL AO DESENVOLVIMENTO DO PROCESSO DE ENSINOAPRENDIZAGEM AOS ALUNOS MATRICULADOS NO ENSINO FUNDAMENTAL E MÉDIO DA REDE MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "AUTORIZA O EXECUTIVO A INSTITUIR A INTERNET GRATUITA COMO INSUMO INDISPENSÁVEL AO DESENVOLVIMENTO DO PROCESSO DE ENSINOAPRENDIZAGEM AOS ALUNOS MATRICULADOS NO ENSINO FUNDAMENTAL E MÉDIO DA REDE MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0577-2020.pdf",
+  "valor": null
+}

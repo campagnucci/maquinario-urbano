@@ -1,0 +1,33 @@
+{
+  "abertura_propostas": null,
+  "autores": [],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T22:10:01-03:00",
+  "data": "2026-12-03",
+  "encerramento_propostas": null,
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "SEI"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-49269251000165-1-000061-2026",
+  "numero_controle_pncp": "49269251000165-1-000061/2026",
+  "orgao_autor": "PMSP - SEGES - COORD GESTÃO BENS E SERVIÇOS",
+  "orgao_cnpj": "49269251000165",
+  "processo": "6013.2026/0008117-2",
+  "referencia": "Inexigibilidade 235/2026 · PMSP - SEGES - COORD GESTÃO BENS E SERVIÇOS",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Inexigibilidade",
+  "texto": "ação de serviços de recebimento, conservação, guarda, estadia e alienação de bens móveis inservíveis de propriedade da Prefeitura do Município de São Paulo bem como a arrumação dos lotes, divulgação, visitação, realização do leilão, prestação de contas e entrega dos bens, recebidos a qualquer título, por meio de licitação na modalidade de leilão público.\nContrato derivado do Edital de Credenciamento de leiloeiros nº 02/SEGES/2025 (Processo SEI 6013.2024/0008535-2)",
+  "tipo": "compra",
+  "titulo": "ação de serviços de recebimento, conservação, guarda, estadia e alienação de bens móveis inservíveis de propriedade da Prefeitura do Município de São Paulo bem como a arrumação dos lotes, divulgação, visitação, realização do leilão, prestação de contas e entrega dos bens, recebidos a qualquer título",
+  "url_fonte": "https://pncp.gov.br/app/editais/49269251000165/2026/61",
+  "url_origem": null,
+  "url_pdf": null,
+  "valor": 0.0,
+  "valor_tipo": "estimado"
+}

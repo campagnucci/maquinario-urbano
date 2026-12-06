@@ -1,0 +1,40 @@
+{
+  "autores": [
+    "ISAC FÉLIX"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2025-08-06",
+  "eventos": [
+    {
+      "data": "2026-11-15T13:56:40",
+      "descricao": "Matéria PL 787/2025: tramitação interna - CCJ/Secretaria (SGP12)/Adiado"
+    },
+    {
+      "data": "2026-11-15T13:56:40",
+      "descricao": "Matéria PL 787/2025: tramitação interna - CCJ/Secretaria (SGP12)/Adiado - PRAZO VENCIDO. ADIADO SINE DIE NA 19ª R.O. EM 04/11/2026 (LUCAS PAVANATO)."
+    },
+    {
+      "data": "2026-11-15T13:56:41",
+      "descricao": "Matéria PL 787/2025:"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2025-787",
+  "orgao_autor": "Isac Félix",
+  "referencia": "PL 787/2025",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Autoriza o Poder Executivo a implantar e ampliar o uso de tecnologias de monitoramento inteligente e integração de dados para a prevenção e repressão de crimes no município de São Paulo, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Autoriza o Poder Executivo a implantar e ampliar o uso de tecnologias de monitoramento inteligente e integração de dados para a prevenção e repressão de crimes no município de São Paulo, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0787-2025.pdf",
+  "valor": null
+}

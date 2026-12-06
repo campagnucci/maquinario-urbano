@@ -1,0 +1,34 @@
+{
+  "abertura_propostas": null,
+  "autores": [],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T22:10:01-03:00",
+  "data": "2026-12-02",
+  "encerramento_propostas": null,
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital",
+      "servidor*"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-49269251000165-1-000060-2026",
+  "numero_controle_pncp": "49269251000165-1-000060/2026",
+  "orgao_autor": "PMSP - SEGES - COORD GESTÃO BENS E SERVIÇOS",
+  "orgao_cnpj": "49269251000165",
+  "processo": "6013.2026/0008602-6",
+  "referencia": "Inexigibilidade 226/2026 · PMSP - SEGES - COORD GESTÃO BENS E SERVIÇOS",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Inexigibilidade",
+  "texto": "Aquisição de 05 (cinco) inscrições destinadas à participação de servidores públicos municipais lotados na COEGE no evento “PMI São Paulo Digital Summit 2026”, a ser realizado nos dias 4 e 5 de dezembro de 2026, em formato 100% online.",
+  "tipo": "compra",
+  "titulo": "Aquisição de 05 (cinco) inscrições destinadas à participação de servidores públicos municipais lotados na COEGE no evento “PMI São Paulo Digital Summit 2026”, a ser realizado nos dias 4 e 5 de dezembro de 2026, em formato 100% online.",
+  "url_fonte": "https://pncp.gov.br/app/editais/49269251000165/2026/60",
+  "url_origem": null,
+  "url_pdf": null,
+  "valor": 1500.0,
+  "valor_tipo": "homologado"
+}

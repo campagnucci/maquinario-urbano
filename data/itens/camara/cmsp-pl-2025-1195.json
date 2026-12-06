@@ -1,0 +1,44 @@
+{
+  "autores": [
+    "CELSO GIANNAZI"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2025-10-07",
+  "eventos": [
+    {
+      "data": "2026-12-02T14:00:00",
+      "descricao": "Matéria PL 1195/2025: tramitação interna - CCJ/Secretaria (SGP12)/Adiado"
+    },
+    {
+      "data": "2026-12-02T16:53:29",
+      "descricao": "Matéria PL 1195/2025: tramitação interna - CCJ/Secretaria (SGP12)/Adiado"
+    },
+    {
+      "data": "2026-12-02T16:53:29",
+      "descricao": "Matéria PL 1195/2025: tramitação interna - CCJ/Secretaria (SGP12)/Adiado - PRAZO VENCIDO. ADIADO SINE DIE NA 23ª R.O. EM 02/12/2026 (SANDRA SANTANA)."
+    },
+    {
+      "data": "2026-12-02T16:53:31",
+      "descricao": "Matéria PL 1195/2025:"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "servidor*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2025-1195",
+  "orgao_autor": "Celso Giannazi",
+  "referencia": "PL 1195/2025",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a aplicação da “trava” nos valores de lançamento do Imposto Predial e Territorial Urbano – IPTU de imóveis de propriedade de servidores públicos municipais.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a aplicação da “trava” nos valores de lançamento do Imposto Predial e Territorial Urbano – IPTU de imóveis de propriedade de servidores públicos municipais.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL1195-2025.pdf",
+  "valor": null
+}

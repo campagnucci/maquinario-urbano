@@ -1,0 +1,36 @@
+{
+  "autores": [
+    "DRA. SANDRA TADEU"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2024-05-28",
+  "eventos": [
+    {
+      "data": "2026-11-05T17:53:38",
+      "descricao": "Matéria PL 348/2024: tramitação interna - URB/Relator(a)/Estudo para manifestação do relator"
+    },
+    {
+      "data": "2026-11-12T17:57:53",
+      "descricao": "Matéria PL 348/2024: tramitação interna - URB/Consultoria (SGP.51)/Elaborar Minuta de Relatório"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2024-348",
+  "orgao_autor": "Dra. Sandra Tadeu",
+  "referencia": "PL 348/2024",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre o estabelecimento de bolsões temporários para embarque e desembarque de passageiros para veículos automotores utilizados no serviço de transporte individual de passageiros por aplicativos nos arredores dos grandes eventos e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre o estabelecimento de bolsões temporários para embarque e desembarque de passageiros para veículos automotores utilizados no serviço de transporte individual de passageiros por aplicativos nos arredores dos grandes eventos e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0348-2024.pdf",
+  "valor": null
+}

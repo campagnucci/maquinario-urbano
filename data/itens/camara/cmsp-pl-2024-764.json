@@ -1,0 +1,40 @@
+{
+  "autores": [
+    "SANSÃO PEREIRA"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2024-11-06",
+  "eventos": [
+    {
+      "data": "2026-11-06T14:39:55",
+      "descricao": "Matéria PL 764/2024: tramitada da área ADM para a área FIN."
+    },
+    {
+      "data": "2026-11-09T18:30:00",
+      "descricao": "Matéria PL 764/2024: tramitação interna - FIN/Presidente da Comissão/Designar Relator"
+    },
+    {
+      "data": "2026-11-09T18:30:00",
+      "descricao": "Matéria PL 764/2024: recebida na área FIN (enviada da área ADM)."
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "wi-fi"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2024-764",
+  "orgao_autor": "Sansão Pereira",
+  "referencia": "PL 764/2024",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Altera a Lei Municipal n° 16.685, de 10 de julho de 2017, que Dispõe sobre o Programa Wi-Fi Livre Sampa, gratuito, em todos os espaços e prédios públicos municipais e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Altera a Lei Municipal n° 16.685, de 10 de julho de 2017, que Dispõe sobre o Programa Wi-Fi Livre Sampa, gratuito, em todos os espaços e prédios públicos municipais e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0764-2024.pdf",
+  "valor": null
+}

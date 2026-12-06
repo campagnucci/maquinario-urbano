@@ -1,0 +1,38 @@
+{
+  "autores": [
+    "JANAÍNA LIMA",
+    "THAMMY MIRANDA",
+    "NUNES PEIXEIRO"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2023-05-03",
+  "eventos": [
+    {
+      "data": "2026-12-02T10:17:19",
+      "descricao": "Matéria PL 210/2023: tramitação interna - ADM/Consultoria (SGP.53)/Para análise"
+    },
+    {
+      "data": "2026-12-02T15:08:10",
+      "descricao": "Matéria PL 210/2023: tramitação interna - ADM/Relator(a)/Estudo para manifestação do relator"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "internet"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2023-210",
+  "orgao_autor": "Janaína Lima, Thammy Miranda, Nunes Peixeiro",
+  "referencia": "PL 210/2023",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a disponibilidade de acesso gratuito à internet nas comunidades no município de São Paulo.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a disponibilidade de acesso gratuito à internet nas comunidades no município de São Paulo.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0210-2023.pdf",
+  "valor": null
+}

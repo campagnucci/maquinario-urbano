@@ -1,0 +1,40 @@
+{
+  "autores": [
+    "ADILSON AMADEU"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2020-09-08",
+  "eventos": [
+    {
+      "data": "2026-11-13T15:41:56",
+      "descricao": "Matéria PL 553/2020: tramitação interna - CCJ/Secretaria (SGP12)/Adiado"
+    },
+    {
+      "data": "2026-11-13T15:41:56",
+      "descricao": "Matéria PL 553/2020: tramitação interna - CCJ/Secretaria (SGP12)/Adiado - PRAZO VENCIDO. ADIADO SINE DIE NA 19ª R.O. EM 04/11/2026 (SANDRA SANTANA)."
+    },
+    {
+      "data": "2026-11-13T15:41:57",
+      "descricao": "Matéria PL 553/2020:"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "telecomunica*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2020-553",
+  "orgao_autor": "Adilson Amadeu",
+  "referencia": "PL 553/2020",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "ACRESCE INCISO VII AO ARTIGO 2º DA LEI 12.490, DE 03 DE OUTUBRO DE 1997, PARA EXCLUIR VEÍCULOS PRIVADOS VINCULADOS À IMPLANTAÇÃO, INSTALAÇÃO E MANUTENÇÃO DE REDES E EQUIPAMENTOS DE INFRAESTRUTURA DE TELECOMUNICAÇÕES, À RESTRIÇÃO DE CIRCULAÇÃO NO RODÍZIO, E DA' OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "ACRESCE INCISO VII AO ARTIGO 2º DA LEI 12.490, DE 03 DE OUTUBRO DE 1997, PARA EXCLUIR VEÍCULOS PRIVADOS VINCULADOS À IMPLANTAÇÃO, INSTALAÇÃO E MANUTENÇÃO DE REDES E EQUIPAMENTOS DE INFRAESTRUTURA DE TELECOMUNICAÇÕES, À RESTRIÇÃO DE CIRCULAÇÃO NO RODÍZIO, E DA' OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0553-2020.pdf",
+  "valor": null
+}

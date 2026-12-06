@@ -1,0 +1,36 @@
+{
+  "autores": [
+    "RUTE COSTA"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2025-09-24",
+  "eventos": [
+    {
+      "data": "2026-11-24T16:15:58",
+      "descricao": "Matéria PL 1135/2025: tramitação interna - FIN/Consultoria (CTEO.1)/Elaborar Minuta de Relatório"
+    },
+    {
+      "data": "2026-11-26T21:41:08",
+      "descricao": "Matéria PL 1135/2025: tramitação interna - FIN/Relator(a)/Assinar Relatório"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2025-1135",
+  "orgao_autor": "Rute Costa",
+  "referencia": "PL 1135/2025",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a obrigatoriedade de identificação visível dos motoristas em veículos de transporte por aplicativo no município de São Paulo e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a obrigatoriedade de identificação visível dos motoristas em veículos de transporte por aplicativo no município de São Paulo e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL1135-2025.pdf",
+  "valor": null
+}

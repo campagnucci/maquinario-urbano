@@ -1,0 +1,32 @@
+{
+  "autores": [
+    "PROFESSOR TONINHO VESPOLI"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2026-11-05",
+  "eventos": [
+    {
+      "data": "2026-11-05T14:16:48",
+      "descricao": "Matéria PL 333/2022: tramitação interna - FIN/Consultoria (CTEO.1)/Elaborar Minuta de Relatório"
+    }
+  ],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "servidor*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2022-333",
+  "orgao_autor": "Professor Toninho Vespoli",
+  "referencia": "PL 333/2022",
+  "status": "protocolo",
+  "subtipo": "Projeto de Lei",
+  "texto": "Considera como licença por acidente de trabalho/doença profissional, na forma do artigo 160 da Lei 8989/79, o período de afastamento para tratamento da saúde do servidor da Guarda Civil Metropolitana em razão de infecção por COVID19, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Considera como licença por acidente de trabalho/doença profissional, na forma do artigo 160 da Lei 8989/79, o período de afastamento para tratamento da saúde do servidor da Guarda Civil Metropolitana em razão de infecção por COVID19, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0333-2022.pdf",
+  "valor": null
+}

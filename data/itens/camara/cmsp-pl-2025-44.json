@@ -1,0 +1,40 @@
+{
+  "autores": [
+    "ZOE MARTÍNEZ"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2025-04-02",
+  "eventos": [
+    {
+      "data": "2026-11-15T13:49:42",
+      "descricao": "Matéria PL 44/2025: tramitação interna - CCJ/Secretaria (SGP12)/Adiado"
+    },
+    {
+      "data": "2026-11-15T13:49:42",
+      "descricao": "Matéria PL 44/2025: tramitação interna - CCJ/Secretaria (SGP12)/Adiado - PRAZO VENCIDO. COM INFORMAÇÕES DO EXECUTIVO. ADIADO SINE DIE NA 19ª R.O. EM 04/11/2026 (LUCAS PAVANATO)."
+    },
+    {
+      "data": "2026-11-15T13:49:43",
+      "descricao": "Matéria PL 44/2025:"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "camera*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2025-44",
+  "orgao_autor": "Zoe Martínez",
+  "referencia": "PL 44/2025",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a instalação e o compartilhamento de imagens de câmeras de segurança no âmbito do Município de São \r\nPaulo e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a instalação e o compartilhamento de imagens de câmeras de segurança no âmbito do Município de São \r\nPaulo e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0044-2025.pdf",
+  "valor": null
+}

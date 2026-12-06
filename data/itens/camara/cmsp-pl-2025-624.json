@@ -1,0 +1,40 @@
+{
+  "autores": [
+    "PROFESSORA SILVIA FERRARO"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2025-06-03",
+  "eventos": [
+    {
+      "data": "2026-11-13T16:09:09",
+      "descricao": "Matéria PL 624/2025: tramitação interna - CCJ/Secretaria (SGP12)/Adiado"
+    },
+    {
+      "data": "2026-11-13T16:09:09",
+      "descricao": "Matéria PL 624/2025: tramitação interna - CCJ/Secretaria (SGP12)/Adiado - PRAZO VENCIDO. ADIADO SINE DIE NA 19ª R.O. EM 04/11/2026 (SANDRA SANTANA)."
+    },
+    {
+      "data": "2026-11-13T16:09:10",
+      "descricao": "Matéria PL 624/2025:"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "servidor*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2025-624",
+  "orgao_autor": "Professora Silvia Ferraro",
+  "referencia": "PL 624/2025",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a vedação da obrigatoriedade de participação de servidores públicos municipais em cursos, treinamentos ou capacitações fora do local de trabalho sem sua expressa anuência.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a vedação da obrigatoriedade de participação de servidores públicos municipais em cursos, treinamentos ou capacitações fora do local de trabalho sem sua expressa anuência.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0624-2025.pdf",
+  "valor": null
+}

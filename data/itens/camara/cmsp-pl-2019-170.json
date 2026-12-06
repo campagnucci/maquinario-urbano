@@ -1,0 +1,40 @@
+{
+  "autores": [
+    "CELSO GIANNAZI"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2019-03-21",
+  "eventos": [
+    {
+      "data": "2026-11-13T15:39:57",
+      "descricao": "Matéria PL 170/2019: tramitação interna - CCJ/Secretaria (SGP12)/Adiado"
+    },
+    {
+      "data": "2026-11-13T15:39:57",
+      "descricao": "Matéria PL 170/2019: tramitação interna - CCJ/Secretaria (SGP12)/Adiado - PRAZO VENCIDO. ADIADO SINE DIE NA 19ª R.O. EM 04/11/2026 (SANDRA SANTANA)."
+    },
+    {
+      "data": "2026-11-13T15:39:58",
+      "descricao": "Matéria PL 170/2019:"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "servidor*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2019-170",
+  "orgao_autor": "Celso Giannazi",
+  "referencia": "PL 170/2019",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "“AMPLIA O PRAZO DAS LICENÇAS MATERNIDADE E PATERNIDADE DOS SERVIDORES PÚBLICOS MUNICIPAIS COM FILHAS(OS) PORTADORAS(ES) DE DEFICIÊNCIA.",
+  "tipo": "pl",
+  "titulo": "“AMPLIA O PRAZO DAS LICENÇAS MATERNIDADE E PATERNIDADE DOS SERVIDORES PÚBLICOS MUNICIPAIS COM FILHAS(OS) PORTADORAS(ES) DE DEFICIÊNCIA.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0170-2019.pdf",
+  "valor": null
+}

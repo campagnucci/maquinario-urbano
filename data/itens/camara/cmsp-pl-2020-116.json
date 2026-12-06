@@ -1,0 +1,33 @@
+{
+  "autores": [
+    "ANTONIO DONATO",
+    "PROFESSOR TONINHO VESPOLI"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2020-03-10",
+  "eventos": [
+    {
+      "data": "2026-11-05T14:10:38",
+      "descricao": "Matéria PL 116/2020: tramitação interna - FIN/Consultoria (CTEO.1)/Elaborar Minuta de Relatório"
+    }
+  ],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "servidor*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2020-116",
+  "orgao_autor": "Antonio Donato, Professor Toninho Vespoli",
+  "referencia": "PL 116/2020",
+  "status": "protocolo",
+  "subtipo": "Projeto de Lei",
+  "texto": "ALTERA O ARTIGO 17 DA LEI MUNICIPAL Nº 13.861, DE 29 DE JUNHO DE 2004 QUE DISPÕE SOBRE A CONCESSÃO DE VANTAGENS AOS SERVIDORES MUNICIPAIS E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "ALTERA O ARTIGO 17 DA LEI MUNICIPAL Nº 13.861, DE 29 DE JUNHO DE 2004 QUE DISPÕE SOBRE A CONCESSÃO DE VANTAGENS AOS SERVIDORES MUNICIPAIS E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0116-2020.pdf",
+  "valor": null
+}

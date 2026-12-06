@@ -1,0 +1,40 @@
+{
+  "autores": [
+    "SARGENTO NANTES"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2026-04-28",
+  "eventos": [
+    {
+      "data": "2026-11-05T12:34:30",
+      "descricao": "Matéria PL 317/2026: tramitada da área CCJ para a área URB."
+    },
+    {
+      "data": "2026-11-12T17:34:00",
+      "descricao": "Matéria PL 317/2026: tramitação interna - URB/Presidente da Comissão/Designar Relator"
+    },
+    {
+      "data": "2026-11-12T17:34:00",
+      "descricao": "Matéria PL 317/2026: recebida na área URB (enviada da área CCJ)."
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2026-317",
+  "orgao_autor": "Sargento Nantes",
+  "referencia": "PL 317/2026",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui o Programa Cultura de Proteção Animal e Segurança Digital na Rede Municipal de Ensino de São Paulo e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Institui o Programa Cultura de Proteção Animal e Segurança Digital na Rede Municipal de Ensino de São Paulo e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0317-2026.pdf",
+  "valor": null
+}

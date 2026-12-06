@@ -1,0 +1,34 @@
+{
+  "abertura_propostas": "2026-12-02T08:00:00",
+  "autores": [],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T22:04:55-03:00",
+  "data": "2026-12-01",
+  "encerramento_propostas": "2026-12-08T08:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "camera*",
+      "drone*"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-05510098000140-1-000048-2026",
+  "numero_controle_pncp": "05510098000140-1-000048/2026",
+  "orgao_autor": "PMSP - SUBPREFEITURA M'BOI MIRIM",
+  "orgao_cnpj": "05510098000140",
+  "processo": "6045.2026/0004088-8",
+  "referencia": "Dispensa 58/2026 · PMSP - SUBPREFEITURA M'BOI MIRIM",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Dispensa",
+  "texto": "DRONE DE CATEGORIA CONSUMER, COM CÂMERA DE ALTA RESOLUÇÃO, SISTEMA DE TRANSMISSÃO DE LONGO ALCANCE, KIT COMPLETO DE ACESSÓRIOS E BATERIAS DE LONGA DURAÇÃO CATEGORIA \"MINI\" DE ALTO DESEMPENHO\nConforme termo de referência -",
+  "tipo": "compra",
+  "titulo": "DRONE DE CATEGORIA CONSUMER, COM CÂMERA DE ALTA RESOLUÇÃO, SISTEMA DE TRANSMISSÃO DE LONGO ALCANCE, KIT COMPLETO DE ACESSÓRIOS E BATERIAS DE LONGA DURAÇÃO CATEGORIA \"MINI\" DE ALTO DESEMPENHO",
+  "url_fonte": "https://pncp.gov.br/app/editais/05510098000140/2026/48",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92508106000582026",
+  "url_pdf": null,
+  "valor": 10600.55,
+  "valor_tipo": "estimado"
+}

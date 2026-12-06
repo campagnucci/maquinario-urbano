@@ -1,1 +1,28 @@
-{}
+{
+  "camara": {
+    "atualizados": 0,
+    "coletados": 1158,
+    "erro": null,
+    "janela": [
+      "2026-11-05",
+      "2026-12-05"
+    ],
+    "novos": 53,
+    "status": "ok",
+    "ultima_coleta": "2026-12-05",
+    "ultima_execucao": "2026-12-05T21:56:09-03:00"
+  },
+  "pncp": {
+    "atualizados": 0,
+    "coletados": 208,
+    "erro": null,
+    "janela": [
+      "2026-11-28",
+      "2026-12-05"
+    ],
+    "novos": 31,
+    "status": "ok",
+    "ultima_coleta": "2026-12-05",
+    "ultima_execucao": "2026-12-05T21:57:42-03:00"
+  }
+}

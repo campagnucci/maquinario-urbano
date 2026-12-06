@@ -1,0 +1,41 @@
+{
+  "autores": [
+    "ANA CAROLINA OLIVEIRA"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2025-05-08",
+  "eventos": [
+    {
+      "data": "2026-12-02T10:17:19",
+      "descricao": "Matéria PL 513/2025: tramitação interna - ADM/Consultoria (SGP.53)/Para análise"
+    },
+    {
+      "data": "2026-12-02T12:34:25",
+      "descricao": "Matéria PL 513/2025: tramitação interna - ADM/Relator(a)/Estudo para manifestação do relator"
+    },
+    {
+      "data": "2026-12-03T18:28:00",
+      "descricao": "Matéria PL 513/2025: tramitada da área ADM para a área SGP12.  Obs: Aprovado em reunião conjunta em 02/12/2026."
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "biometri*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2025-513",
+  "orgao_autor": "Ana Carolina Oliveira",
+  "referencia": "PL 513/2025",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a implantação de tecnologia de coleta biométrica em maternidades públicas do Município de São Paulo, com uso de sistema INFANT.ID, para vinculação da biometria dos recém-nascidos, às das mães, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a implantação de tecnologia de coleta biométrica em maternidades públicas do Município de São Paulo, com uso de sistema INFANT.ID, para vinculação da biometria dos recém-nascidos, às das mães, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0513-2025.pdf",
+  "valor": null
+}

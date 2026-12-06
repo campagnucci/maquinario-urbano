@@ -1,0 +1,65 @@
+{
+  "autores": [
+    "PROFESSOR TONINHO VESPOLI"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2025-04-10",
+  "eventos": [
+    {
+      "data": "2026-11-05T13:44:14",
+      "descricao": "Matéria PL 396/2025: tramitação interna - FIN/Secretaria (SGP12)/Em Condição de Pauta"
+    },
+    {
+      "data": "2026-11-17T17:19:25",
+      "descricao": "Matéria PL 396/2025: tramitação interna - FIN/Secretaria (SGP12)/Em Condição de Pauta"
+    },
+    {
+      "data": "2026-11-17T17:19:25",
+      "descricao": "Matéria PL 396/2025: tramitação interna - FIN/Secretaria (SGP12)/Em Condição de Pauta - PRAZO DE VISTAS VENCIDO."
+    },
+    {
+      "data": "2026-11-17T17:19:26",
+      "descricao": "Matéria PL 396/2025:"
+    },
+    {
+      "data": "2026-11-25T11:30:00",
+      "descricao": "Matéria PL 396/2025: tramitação interna - FIN/Secretaria (SGP12)/Deliberado"
+    },
+    {
+      "data": "2026-11-25T14:14:37",
+      "descricao": "Matéria PL 396/2025: tramitação interna - FIN/Secretaria (SGP12)/Publicar Parecer"
+    },
+    {
+      "data": "2026-11-25T14:31:29",
+      "descricao": "Matéria PL 396/2025: tramitação interna - FIN/Presidente da Comissão/Assinar Certidão de Votação"
+    },
+    {
+      "data": "2026-11-27T14:34:09",
+      "descricao": "Matéria PL 396/2025: tramitada da área FIN para a área SGP21."
+    },
+    {
+      "data": "2026-11-27T18:01:00",
+      "descricao": "Matéria PL 396/2025: recebida na área SGP21 (enviada da área FIN)."
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "wi-fi",
+      "internet"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2025-396",
+  "orgao_autor": "Professor Toninho Vespoli",
+  "referencia": "PL 396/2025",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a disponibilização de acesso gratuito à internet via rede WI-FI nas Unidades Básicas de Saúde (UBSs), Assistências Médicas Ambulatoriais (AMAs), Hospitais municipais, Centros de Atenção Psicossocial (CAPS), Unidades de Pronto Atendimento (UPAs) e Demais unidades de atendimento da rede  municipal de saúde de São Paulo, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a disponibilização de acesso gratuito à internet via rede WI-FI nas Unidades Básicas de Saúde (UBSs), Assistências Médicas Ambulatoriais (AMAs), Hospitais municipais, Centros de Atenção Psicossocial (CAPS), Unidades de Pronto Atendimento (UPAs) e Demais unidades de atendimento da rede  municipal de saúde de São Paulo, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0396-2025.pdf",
+  "valor": null
+}

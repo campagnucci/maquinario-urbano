@@ -1,0 +1,32 @@
+{
+  "autores": [
+    "JAIR TATTO"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2022-04-13",
+  "eventos": [
+    {
+      "data": "2026-11-24T15:40:34",
+      "descricao": "Matéria PL 264/2022: tramitação interna - FIN/Consultoria (CTEO.1)/Elaborar Minuta de Relatório"
+    }
+  ],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "servidor*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2022-264",
+  "orgao_autor": "Jair Tatto",
+  "referencia": "PL 264/2022",
+  "status": "protocolo",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui diretrizes para o apoio médico e psicológico aos servidores da Defesa Civil Municipal, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Institui diretrizes para o apoio médico e psicológico aos servidores da Defesa Civil Municipal, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0264-2022.pdf",
+  "valor": null
+}

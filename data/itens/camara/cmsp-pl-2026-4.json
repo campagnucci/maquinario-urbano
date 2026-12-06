@@ -1,0 +1,44 @@
+{
+  "autores": [
+    "CRIS MONTEIRO"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2026-02-03",
+  "eventos": [
+    {
+      "data": "2026-11-11T14:00:00",
+      "descricao": "Matéria PL 4/2026: tramitação interna - CCJ/Secretaria (SGP12)/Adiado"
+    },
+    {
+      "data": "2026-11-16T18:52:02",
+      "descricao": "Matéria PL 4/2026: tramitação interna - CCJ/Relator(a)/Assinar Declinação da Relatoria"
+    },
+    {
+      "data": "2026-11-16T18:52:03",
+      "descricao": "Matéria PL 4/2026: tramitação interna - CCJ/Presidente da Comissão/Designar Relator"
+    },
+    {
+      "data": "2026-11-18T10:58:48",
+      "descricao": "Matéria PL 4/2026: tramitação interna - CCJ/Relator(a)/Estudo para manifestação do relator"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "Smart Sampa"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2026-4",
+  "orgao_autor": "Cris Monteiro",
+  "referencia": "PL 4/2026",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Altera a Lei nº 16.816, de 2 de Fevereiro de 2018 para dispor sobre o uso do Programa Smart Sampa como instrumento de apoio à investigação de práticas irregulares relacionadas à atuação de guardadores de carros (“flanelinhas”) no Município de São Paulo, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Altera a Lei nº 16.816, de 2 de Fevereiro de 2018 para dispor sobre o uso do Programa Smart Sampa como instrumento de apoio à investigação de práticas irregulares relacionadas à atuação de guardadores de carros (“flanelinhas”) no Município de São Paulo, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0004-2026.pdf",
+  "valor": null
+}

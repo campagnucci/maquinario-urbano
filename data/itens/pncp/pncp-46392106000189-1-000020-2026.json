@@ -1,0 +1,34 @@
+{
+  "abertura_propostas": "2026-12-02T14:00:00",
+  "autores": [],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T22:01:41-03:00",
+  "data": "2026-12-02",
+  "encerramento_propostas": "2026-12-16T10:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-46392106000189-1-000020-2026",
+  "numero_controle_pncp": "46392106000189-1-000020/2026",
+  "orgao_autor": "PMSP - SECRETARIA MUNICIPAL DE HABILITAÇÃO",
+  "orgao_cnpj": "46392106000189",
+  "processo": "6014.2026/0005307-7",
+  "referencia": "Pregão - Eletrônico 21/2026 · PMSP - SECRETARIA MUNICIPAL DE HABILITAÇÃO",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Pregão - Eletrônico",
+  "texto": "Contratação de empresa especializada para prestação de serviços de locação de 10 (dez) nobreaks, incluindo fornecimento, instalação, configuração, suporte técnico, monitoramento e manutenção preventiva e corretiva, destinados à infraestrutura de tecnologia da informação da Secretaria Municipal de Habitação – SEHAB de acordo com as especificações previstas no Termo de Referência.\nSenhores licitantes,\nSolicitamos que observem atentamente as disposições do Termo de Referência, a fim de compreender integralmente o objeto da contratação, suas especificações técnicas, condições e exigências, devendo apresentar suas propostas em estrita conformidade com os requisitos estabelecidos.",
+  "tipo": "compra",
+  "titulo": "Contratação de empresa especializada para prestação de serviços de locação de 10 (dez) nobreaks, incluindo fornecimento, instalação, configuração, suporte técnico, monitoramento e manutenção preventiva e corretiva, destinados à infraestrutura de tecnologia da informação da Secretaria Municipal de Ha",
+  "url_fonte": "https://pncp.gov.br/app/editais/46392106000189/2026/20",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92505705000212026",
+  "url_pdf": null,
+  "valor": 265500.0,
+  "valor_tipo": "estimado"
+}

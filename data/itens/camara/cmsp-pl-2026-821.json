@@ -1,0 +1,121 @@
+{
+  "autores": [
+    "MESA DA CAMARA MUNICIPAL DE SAO PAULO"
+  ],
+  "chave_splegis": "566223",
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2026-11-10",
+  "eventos": [
+    {
+      "data": "2026-11-10T16:11:00",
+      "descricao": "Matéria PL 821/2026: tramitada da área SGP22 para a área SGP42.  Obs: Matéria dada como lida na Sessão Ordinária.."
+    },
+    {
+      "data": "2026-11-10T17:11:00",
+      "descricao": "Matéria PL 821/2026: recebida na área SGP42 (enviada da área SGP22)."
+    },
+    {
+      "data": "2026-11-10T18:39:00",
+      "descricao": "Matéria PL 821/2026: tramitada da área SGP42 para a área PROC-CMSP.  Motivo: Pesquisa e análise prévia."
+    },
+    {
+      "data": "2026-11-11T11:00:00",
+      "descricao": "Matéria PL 821/2026: recebida na área PROC-CMSP (enviada da área SGP42)."
+    },
+    {
+      "data": "2026-11-11T19:28:58",
+      "descricao": "Matéria PL 821/2026: tramitada da área PROC-CMSP para a área PRESID.  Motivo: Comissões designadas."
+    },
+    {
+      "data": "2026-11-11T19:29:00",
+      "descricao": "Matéria PL 821/2026: tramitada da área PRESID para a área PROC-CMSP.  Motivo: Pesquisa e análise prévia."
+    },
+    {
+      "data": "2026-11-13T13:27:00",
+      "descricao": "Matéria PL 821/2026: tramitada da área PROC-CMSP para a área CCJ.  Motivo: Para apreciação pelas Comissões."
+    },
+    {
+      "data": "2026-11-13T14:18:00",
+      "descricao": "Matéria PL 821/2026: tramitação interna - CCJ/Presidente da Comissão/Designar Relator"
+    },
+    {
+      "data": "2026-11-13T14:18:00",
+      "descricao": "Matéria PL 821/2026: recebida na área CCJ (enviada da área PROC-CMSP)."
+    },
+    {
+      "data": "2026-11-16T15:21:20",
+      "descricao": "Matéria PL 821/2026: tramitação interna - CCJ/Procuradoria/Para análise e envio ao(à) relator(a)"
+    },
+    {
+      "data": "2026-11-16T15:23:15",
+      "descricao": "Matéria PL 821/2026: tramitação interna - CCJ/Procuradoria/Para análise e envio ao(à) relator(a)"
+    },
+    {
+      "data": "2026-11-16T16:21:21",
+      "descricao": "Matéria PL 821/2026: tramitação interna - CCJ/Procuradoria/Aguardando Manifestação do(a) Relator(a)"
+    },
+    {
+      "data": "2026-11-16T16:21:21",
+      "descricao": "Matéria PL 821/2026: tramitação interna - CCJ/Relator(a)/Estudo para manifestação do relator"
+    },
+    {
+      "data": "2026-11-16T16:50:39",
+      "descricao": "Matéria PL 821/2026: tramitação interna - CCJ/Secretaria (SGP12)/Em Condição de Pauta"
+    },
+    {
+      "data": "2026-11-18T14:00:00",
+      "descricao": "Matéria PL 821/2026: tramitação interna - CCJ/Secretaria (SGP12)/Deliberado"
+    },
+    {
+      "data": "2026-11-18T16:17:17",
+      "descricao": "Matéria PL 821/2026: tramitação interna - CCJ/Secretaria (SGP12)/Publicar Parecer"
+    },
+    {
+      "data": "2026-11-18T16:39:39",
+      "descricao": "Matéria PL 821/2026: tramitação interna - CCJ/Presidente da Comissão/Assinar Certidão de Votação"
+    },
+    {
+      "data": "2026-11-23T15:13:09",
+      "descricao": "Matéria PL 821/2026: tramitada da área CCJ para a área ADM."
+    },
+    {
+      "data": "2026-11-23T18:14:00",
+      "descricao": "Matéria PL 821/2026: tramitação interna - ADM/Presidente da Comissão/Designar Relator"
+    },
+    {
+      "data": "2026-11-23T18:14:00",
+      "descricao": "Matéria PL 821/2026: recebida na área ADM (enviada da área CCJ)."
+    },
+    {
+      "data": "2026-12-02T10:30:59",
+      "descricao": "Matéria PL 821/2026: tramitação interna - ADM/Consultoria (SGP.53)/Para análise"
+    },
+    {
+      "data": "2026-12-04T17:01:52",
+      "descricao": "Matéria PL 821/2026: tramitação interna - ADM/Relator(a)/Estudo para manifestação do relator"
+    },
+    {
+      "data": "2026-12-04T18:59:09",
+      "descricao": "Matéria PL 821/2026: tramitação interna - ADM/Consultoria (SGP.53)/Elaborar Minuta de Relatório"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "servidor*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2026-821",
+  "orgao_autor": "Mesa Da Camara Municipal De Sao Paulo",
+  "referencia": "PL 821/2026",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Reconhece o direito dos servidores da Câmara Municipal de São Paulo ao pagamento retroativo de vantagens funcionais decorrentes da contagem de tempo de serviço assegurada pela Lei Complementar Federal nº 226, de 12 de janeiro de 2026.",
+  "tipo": "pl",
+  "titulo": "Reconhece o direito dos servidores da Câmara Municipal de São Paulo ao pagamento retroativo de vantagens funcionais decorrentes da contagem de tempo de serviço assegurada pela Lei Complementar Federal nº 226, de 12 de janeiro de 2026.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0821-2026.pdf",
+  "valor": null
+}

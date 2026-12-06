@@ -1,0 +1,41 @@
+{
+  "autores": [
+    "RUTE COSTA"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2025-05-20",
+  "eventos": [
+    {
+      "data": "2026-11-10T15:45:24",
+      "descricao": "Matéria PL 556/2025: tramitação interna - EDUC/Consultoria (SGP.52)/Elaborar Minuta de Relatório"
+    },
+    {
+      "data": "2026-11-11T19:23:11",
+      "descricao": "Matéria PL 556/2025: tramitação interna - EDUC/Relator(a)/Assinar Relatório"
+    },
+    {
+      "data": "2026-11-17T10:20:28",
+      "descricao": "Matéria PL 556/2025: tramitação interna - EDUC/Secretaria (SGP12)/Em Condição de Pauta"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "wi-fi",
+      "internet"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2025-556",
+  "orgao_autor": "Rute Costa",
+  "referencia": "PL 556/2025",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a implementação de filtros de internet nas redes wi-fi públicas das escolas e espaços públicos municipais e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a implementação de filtros de internet nas redes wi-fi públicas das escolas e espaços públicos municipais e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0556-2025.pdf",
+  "valor": null
+}

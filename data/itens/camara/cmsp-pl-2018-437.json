@@ -1,0 +1,41 @@
+{
+  "autores": [
+    "JAIR TATTO"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2018-08-28",
+  "eventos": [
+    {
+      "data": "2026-11-15T13:02:08",
+      "descricao": "Matéria PL 437/2018: tramitação interna - CCJ/Secretaria (SGP12)/Adiado"
+    },
+    {
+      "data": "2026-11-15T13:02:08",
+      "descricao": "Matéria PL 437/2018: tramitação interna - CCJ/Secretaria (SGP12)/Adiado - PRAZO VENCIDO. ADIADO SINE DIE NA 19ª R.O. EM 04/11/2026 (LUNA ZARATTINI)."
+    },
+    {
+      "data": "2026-11-15T13:02:09",
+      "descricao": "Matéria PL 437/2018:"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "inovacao"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2018-437",
+  "orgao_autor": "Jair Tatto",
+  "referencia": "PL 437/2018",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISCIPLINA INCENTIVOS, DISPÕE SOBRE SISTEMAS E MECANISMOS INTEGRANTES DA ATIVIDADE TECNOLÓGICA E INOVATIVA NO MUNICÍPIO DE SÃO PAULO; E CRIA O FUNDO MUNICIPAL DE INOVAÇÃO.",
+  "tipo": "pl",
+  "titulo": "DISCIPLINA INCENTIVOS, DISPÕE SOBRE SISTEMAS E MECANISMOS INTEGRANTES DA ATIVIDADE TECNOLÓGICA E INOVATIVA NO MUNICÍPIO DE SÃO PAULO; E CRIA O FUNDO MUNICIPAL DE INOVAÇÃO.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0437-2018.pdf",
+  "valor": null
+}

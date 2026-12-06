@@ -1,0 +1,40 @@
+{
+  "autores": [
+    "GILBERTO NASCIMENTO"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2025-05-13",
+  "eventos": [
+    {
+      "data": "2026-11-15T13:54:36",
+      "descricao": "Matéria PL 530/2025: tramitação interna - CCJ/Secretaria (SGP12)/Adiado"
+    },
+    {
+      "data": "2026-11-15T13:54:36",
+      "descricao": "Matéria PL 530/2025: tramitação interna - CCJ/Secretaria (SGP12)/Adiado - PRAZO VENCIDO. ADIADO SINE DIE NA 19ª R.O. EM 04/11/2026 (LUCAS PAVANATO)."
+    },
+    {
+      "data": "2026-11-15T13:54:37",
+      "descricao": "Matéria PL 530/2025:"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "app"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2025-530",
+  "orgao_autor": "Gilberto Nascimento",
+  "referencia": "PL 530/2025",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Autoriza a Guarda Civil Metropolitana Ambiental do município de São Paulo a autuar e determinar a imediata suspensão ou paralisação de ações voltadas à degradação ambiental em Áreas de Proteção Ambiental (APA), Áreas de Preservação Permanente (APP) e demais áreas de vegetação nativa, pelo prazo de 60 dias ou até a apresentação da liberação das autoridades competentes, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Autoriza a Guarda Civil Metropolitana Ambiental do município de São Paulo a autuar e determinar a imediata suspensão ou paralisação de ações voltadas à degradação ambiental em Áreas de Proteção Ambiental (APA), Áreas de Preservação Permanente (APP) e demais áreas de vegetação nativa, pelo prazo de 60 dias ou até a apresentação da liberação das autoridades competentes, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0530-2025.pdf",
+  "valor": null
+}

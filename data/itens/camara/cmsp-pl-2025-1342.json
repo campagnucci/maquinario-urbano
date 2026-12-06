@@ -1,0 +1,32 @@
+{
+  "autores": [
+    "LUCAS PAVANATO"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2025-10-29",
+  "eventos": [
+    {
+      "data": "2026-12-02T14:00:00",
+      "descricao": "Matéria PL 1342/2025: tramitação interna - CCJ/Secretaria (SGP12)/Adiado"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "servidor*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2025-1342",
+  "orgao_autor": "Lucas Pavanato",
+  "referencia": "PL 1342/2025",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Cria programa de incentivo a capacitação física dos servidores da Guarda Civil Metropolitana e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Cria programa de incentivo a capacitação física dos servidores da Guarda Civil Metropolitana e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL1342-2025.pdf",
+  "valor": null
+}

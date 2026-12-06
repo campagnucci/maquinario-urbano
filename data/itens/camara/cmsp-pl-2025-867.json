@@ -1,0 +1,36 @@
+{
+  "autores": [
+    "SANSÃO PEREIRA"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2025-08-06",
+  "eventos": [
+    {
+      "data": "2026-11-24T16:14:31",
+      "descricao": "Matéria PL 867/2025: tramitação interna - FIN/Consultoria (CTEO.1)/Elaborar Minuta de Relatório"
+    },
+    {
+      "data": "2026-11-26T21:46:10",
+      "descricao": "Matéria PL 867/2025: tramitação interna - FIN/Relator(a)/Assinar Relatório"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2025-867",
+  "orgao_autor": "Sansão Pereira",
+  "referencia": "PL 867/2025",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui o Programa SP TURTECH – Turismo e Tecnologia para São Paulo, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Institui o Programa SP TURTECH – Turismo e Tecnologia para São Paulo, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0867-2025.pdf",
+  "valor": null
+}

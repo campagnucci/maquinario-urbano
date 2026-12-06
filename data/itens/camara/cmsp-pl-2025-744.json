@@ -1,0 +1,40 @@
+{
+  "autores": [
+    "GABRIEL ABREU"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2025-06-26",
+  "eventos": [
+    {
+      "data": "2026-11-05T12:57:15",
+      "descricao": "Matéria PL 744/2025: tramitada da área ECON para a área FIN."
+    },
+    {
+      "data": "2026-11-09T18:27:00",
+      "descricao": "Matéria PL 744/2025: tramitação interna - FIN/Presidente da Comissão/Designar Relator"
+    },
+    {
+      "data": "2026-11-09T18:27:00",
+      "descricao": "Matéria PL 744/2025: recebida na área FIN (enviada da área ECON)."
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "camera*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2025-744",
+  "orgao_autor": "Gabriel Abreu",
+  "referencia": "PL 744/2025",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Obriga os pet shops e estabelecimentos que trabalham com estética animal a disponibilizarem área de visualização para os tutores e a instalarem câmeras de segurança internas com armazenamento de imagens",
+  "tipo": "pl",
+  "titulo": "Obriga os pet shops e estabelecimentos que trabalham com estética animal a disponibilizarem área de visualização para os tutores e a instalarem câmeras de segurança internas com armazenamento de imagens",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0744-2025.pdf",
+  "valor": null
+}

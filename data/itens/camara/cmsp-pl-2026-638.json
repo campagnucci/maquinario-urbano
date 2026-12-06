@@ -1,0 +1,32 @@
+{
+  "autores": [
+    "SILVINHO LEITE"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2026-08-11",
+  "eventos": [
+    {
+      "data": "2026-11-24T15:39:57",
+      "descricao": "Matéria PL 638/2026: tramitada da área CCJ para a área TRAMITAÇÃO ENCERRADA.  Motivo: APENSADO."
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2026-638",
+  "orgao_autor": "Silvinho Leite",
+  "referencia": "PL 638/2026",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a implantação e a adequação progressiva de espaços de brincar inclusivos e sensoriais em parques, praças e demais áreas públicas municipais, com a finalidade de promover a acessibilidade, a inclusão, a convivência comunitária e o desenvolvimento integral de crianças com deficiência, Transtorno do Espectro Autista – TEA, transtornos do neurodesenvolvimento e outras condições que demandem recursos de acessibilidade, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a implantação e a adequação progressiva de espaços de brincar inclusivos e sensoriais em parques, praças e demais áreas públicas municipais, com a finalidade de promover a acessibilidade, a inclusão, a convivência comunitária e o desenvolvimento integral de crianças com deficiência, Transtorno do Espectro Autista – TEA, transtornos do neurodesenvolvimento e outras condições que demandem recursos de acessibilidade, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0638-2026.pdf",
+  "valor": null
+}

@@ -1,0 +1,54 @@
+{
+  "autores": [
+    "DR. MILTON FERREIRA",
+    "AMANDA VETTORAZZO",
+    "SILVINHO LEITE"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2026-06-16",
+  "eventos": [
+    {
+      "data": "2026-11-05T12:34:35",
+      "descricao": "Matéria PL 422/2026: tramitada da área CCJ para a área ADM."
+    },
+    {
+      "data": "2026-11-11T13:32:00",
+      "descricao": "Matéria PL 422/2026: tramitação interna - ADM/Presidente da Comissão/Designar Relator"
+    },
+    {
+      "data": "2026-11-11T13:32:00",
+      "descricao": "Matéria PL 422/2026: recebida na área ADM (enviada da área CCJ)."
+    },
+    {
+      "data": "2026-12-02T10:17:19",
+      "descricao": "Matéria PL 422/2026: tramitação interna - ADM/Consultoria (SGP.53)/Para análise"
+    },
+    {
+      "data": "2026-12-02T15:16:05",
+      "descricao": "Matéria PL 422/2026: tramitação interna - ADM/Relator(a)/Estudo para manifestação do relator"
+    },
+    {
+      "data": "2026-12-03T18:28:00",
+      "descricao": "Matéria PL 422/2026: tramitada da área ADM para a área SGP12.  Obs: Aprovado em reunião conjunta em 02/12/2026."
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "Smart Sampa"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2026-422",
+  "orgao_autor": "Dr. Milton Ferreira, Amanda Vettorazzo, Silvinho Leite",
+  "referencia": "PL 422/2026",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Autoriza o Poder Executivo a instituir o Programa SMART SAMPA MÓVEL, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Autoriza o Poder Executivo a instituir o Programa SMART SAMPA MÓVEL, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0422-2026.pdf",
+  "valor": null
+}

@@ -1,0 +1,40 @@
+{
+  "autores": [
+    "RUBINHO NUNES"
+  ],
+  "classificacao": null,
+  "coletado_em": "2026-12-05T21:57:18-03:00",
+  "data": "2025-04-22",
+  "eventos": [
+    {
+      "data": "2026-11-15T13:40:49",
+      "descricao": "Matéria PL 455/2025: tramitação interna - CCJ/Secretaria (SGP12)/Adiado"
+    },
+    {
+      "data": "2026-11-15T13:40:49",
+      "descricao": "Matéria PL 455/2025: tramitação interna - CCJ/Secretaria (SGP12)/Adiado - PRAZO VENCIDO. ADIADO SINE DIE NA 19ª R.O. EM 04/11/2026 (SANSÃO PEREIRA)."
+    },
+    {
+      "data": "2026-11-15T13:40:50",
+      "descricao": "Matéria PL 455/2025:"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "camera*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2025-455",
+  "orgao_autor": "Rubinho Nunes",
+  "referencia": "PL 455/2025",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Altera a Lei nº 11.229, de 26 de junho de 1992, para determinar que professores e profissionais de ensino da rede pública municipal utilizem câmeras corporais e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Altera a Lei nº 11.229, de 26 de junho de 1992, para determinar que professores e profissionais de ensino da rede pública municipal utilizem câmeras corporais e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0455-2025.pdf",
+  "valor": null
+}
