@@ -1,6 +1,6 @@
 # maquinário urbano
 
-observatório de políticas de tecnologia em são paulo · [maquinariourbano.tec.br](https://maquinariourbano.tec.br)
+observatório de tecnologias em são paulo · [maquinariourbano.tec.br](https://maquinariourbano.tec.br)
 
 Robôs coletam todos os dias os projetos de lei da Câmara Municipal de São Paulo e as contratações publicadas no PNCP, uma peneira de palavras-chave separa o que pode ser tecnologia, um modelo de linguagem classifica e resume, e um site estático publica o Radar e uma ficha por item.
 
