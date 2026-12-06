@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T15:40:27-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ato administrativo individual de rotina sobre benefício habitacional, sem componente de tecnologia, dados em escala ou vigilância, por isso fica fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho da Secretaria de Habitação que concede auxílio aluguel de R$ 400 a uma munícipe e a inclui na fila de demanda por moradia definitiva. Trata de um caso individual, sem tecnologia envolvida.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169757769",

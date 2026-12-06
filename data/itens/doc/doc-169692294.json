@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T15:39:30-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de cancelamento de saldos orçamentários de um contrato de telefonia fixa encerrado, sem componente de vigilância, dados ou inovação tecnológica.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Procuradoria Geral do Município cancelou saldos de empenho de um contrato de telefonia fixa já encerrado com a Telefônica. São valores pequenos e um ato administrativo de rotina.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169692294",

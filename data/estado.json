@@ -5,20 +5,34 @@
     "erro": null,
     "janela": [
       "2026-12-04",
-      "2026-12-05"
+      "2026-12-06"
     ],
     "novos": 0,
     "status": "ok",
-    "ultima_coleta": "2026-12-05",
-    "ultima_execucao": "2026-12-05T22:36:50-03:00"
+    "ultima_coleta": "2026-12-06",
+    "ultima_execucao": "2026-12-06T15:30:35-03:00"
+  },
+  "doc": {
+    "atualizados": 466,
+    "coletados": 5645,
+    "erro": null,
+    "janela": [
+      "2026-11-29",
+      "2026-12-06"
+    ],
+    "novos": 0,
+    "status": "ok",
+    "ultima_coleta": "2026-12-06",
+    "ultima_execucao": "2026-12-06T15:38:37-03:00"
   },
   "orcamento": {
+    "chamadas": 205,
     "erro": null,
-    "fonte": "csv",
+    "fonte": "api",
     "referencia": "2026-12",
     "status": "ok",
     "ultima_coleta": "2026-12-06",
-    "ultima_execucao": "2026-12-06T01:43:15-03:00"
+    "ultima_execucao": "2026-12-06T15:41:45-03:00"
   },
   "pncp": {
     "atualizados": 2,
@@ -26,11 +40,11 @@
     "erro": null,
     "janela": [
       "2026-12-04",
-      "2026-12-05"
+      "2026-12-06"
     ],
     "novos": 0,
     "status": "ok",
-    "ultima_coleta": "2026-12-05",
-    "ultima_execucao": "2026-12-05T22:37:05-03:00"
+    "ultima_coleta": "2026-12-06",
+    "ultima_execucao": "2026-12-06T15:30:50-03:00"
   }
 }

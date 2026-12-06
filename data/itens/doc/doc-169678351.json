@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T15:39:15-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de premiação cultural de rotina, sem componente de vigilância, dados, IA, compras de TI ou serviços digitais, então a palavra-chave apareceu por acaso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho da Secretaria de Cultura que nega recursos e homologa a lista de selecionados de um edital de premiação para projetos culturais de artistas e grupos que circulam pela cidade. Não trata de tecnologia nem de dados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169678351",

@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T15:40:33-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de processo disciplinar individual de servidores, sem componente de tecnologia, vigilância de dados ou política pública, e a palavra-chave apareceu por acaso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Intimação de guardas civis metropolitanos para depoimento em processo disciplinar interno, marcado para 2 de dezembro de 2026. Trata-se de procedimento administrativo individual, sem relação com tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169764258",

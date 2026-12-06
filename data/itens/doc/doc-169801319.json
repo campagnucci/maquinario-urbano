@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T15:41:43-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de compra de peça comum de climatização, com valor baixo e sem componente tecnológico relevante para o observatório.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria Municipal de Saúde autorizou a compra direta de um compressor de ar-condicionado de 24.000 BTUs por R$ 1.139,99 para uma unidade de saúde da zona sudeste. É uma aquisição pequena e comum, sem componente de tecnologia de dados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169801319",

@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T15:40:23-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de compra de material comum de fotografia para uso interno, sem componente tecnológico relevante de vigilância, dados ou sistemas do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Procuradoria Geral do Município abriu uma dispensa eletrônica para comprar uma câmera fotográfica digital compacta. O equipamento será usado em vistorias de desapropriações, sem função de vigilância ou tratamento de dados da população.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169756249",

@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T15:41:28-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Contrato de TI acima de R$ 10 milhões para sistemas do poder público, feito sem licitação.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Secretaria do Verde contratou direto a Prodam, empresa de tecnologia da prefeitura, por cerca de R$ 14,6 milhões por ano para manter e desenvolver sistemas de TI. O contrato dispensa licitação e depende da verificação de documentos fiscais antes do empenho.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169792722",

@@ -1,6 +1,17 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T15:39:29-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI (serviço de impressão gerenciada acompanhado pela CTIC), mas se trata de renovação de rotina com valor abaixo de R$ 10 milhões, com impacto limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde aprovou a renovação por 12 meses de um contrato de impressoras térmicas para as unidades de saúde, com reajuste de 3,59%. O valor global previsto é de cerca de R$ 5,8 milhões, e a empresa contratada ainda precisa comprovar regularidade fiscal.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169691915",

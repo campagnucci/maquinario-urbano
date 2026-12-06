@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T15:40:48-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de repasse para evento esportivo e de rotina administrativa do Diário Oficial, sem tema de tecnologia ou dados pessoais, por isso fica fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Subprefeitura de São Mateus republicou um despacho que autoriza repasse de R$ 350 mil, vindo de emenda parlamentar, para a Confederação Brasileira de Jiu Jitsu realizar uma copa esportiva. O texto trata de esporte e não tem componente de tecnologia, dados ou vigilância.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169781584",

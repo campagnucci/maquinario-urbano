@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T15:40:03-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave aparece apenas pelo uso da plataforma Teams para a reunião híbrida, o que é uso administrativo corriqueiro e não tem relação com políticas de tecnologia do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Convocação de plenária do Conselho Municipal de Assistência Social para 1º de dezembro de 2026, com pauta sobre inscrições de entidades socioassistenciais. O texto trata de rotina administrativa do conselho, sem componente de tecnologia, dados pessoais ou plataformas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169734552",

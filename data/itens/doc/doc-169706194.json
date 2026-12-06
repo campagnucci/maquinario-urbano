@@ -1,6 +1,17 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T15:39:39-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI pelo poder público, porém de valor pequeno e sem efeito direto sobre dados ou direitos da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Pessoa com Deficiência contratou por dispensa de licitação, por cerca de R$ 37 mil, equipamentos de informática para a nova Casa Mãe Paulistana na Zona Sul. É uma compra pequena, mas envolve equipamentos de tecnologia pagos com dinheiro público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169706194",

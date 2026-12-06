@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T15:39:46-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma renovação administrativa de compra de medicamentos comuns, sem tecnologia, dados ou vigilância envolvidos, então a palavra-chave apareceu por acaso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria Municipal de Saúde prorrogou por mais 12 meses contratos de compra de medicamentos e soluções hospitalares. Trata-se de renovação de rotina de fornecimento, sem componente tecnológico.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169715672",

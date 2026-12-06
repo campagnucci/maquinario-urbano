@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T15:41:10-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "saúde digital"
+    ],
+    "justificativa": "Trata de compra de TI da Secretaria da Saúde que controla acessos a sistemas, mas se trata de renovação de rotina abaixo de R$ 10 milhões, com impacto limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde renovou por 12 meses, a partir de 27/11/2026, um contrato com a empresa SafeWeb para manter os sistemas de acesso e as contas de usuários e credenciais de integração. O valor estimado é de R$ 7,98 milhões.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169789360",

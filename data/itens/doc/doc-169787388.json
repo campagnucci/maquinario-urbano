@@ -1,6 +1,17 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T15:41:02-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Envolve gasto público com serviços de TI prestados pela Prodam, mas se trata de uma compensação por atraso de pagamento, sem efeito direto sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda reconheceu uma dívida de R$ 992 mil com a Prodam, a empresa de tecnologia da prefeitura, por atrasos nos pagamentos de serviços entre 2019 e 2020. É um ajuste financeiro de rotina, sem mudança de regras.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169787388",

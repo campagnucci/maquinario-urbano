@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T15:39:56-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ato de rotina de recrutamento de pessoal docente, sem componente de tecnologia, dados ou vigilância, e a palavra-chave que a trouxe para a peneira aparece apenas por acaso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Convocação de uma candidata aprovada em processo seletivo para professora temporária na DRE Butantã, com lista de documentos e regras de contratação. Não trata de tecnologia nem de políticas digitais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169724634",

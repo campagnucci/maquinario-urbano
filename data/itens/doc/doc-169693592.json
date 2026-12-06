@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T15:39:32-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho administrativo de rotina sobre saldos financeiros de um contrato encerrado, sem componente de política de tecnologia nem de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Procuradoria Geral do Município autorizou o cancelamento de saldos de empenho de um contrato de telefonia fixa já encerrado com a Telefônica. Trata-se de ajuste orçamentário de rotina, sem mudança de regras ou de uso de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169693592",

@@ -1,6 +1,17 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T15:41:33-03:00",
+    "etiquetas": [
+      "ia e algoritmos"
+    ],
+    "justificativa": "Só um dos eventos da agenda toca em tecnologia pública (a frente sobre IA), e ele é uma reunião de instalação, não uma norma ou compra, por isso a relevância é baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A agenda de eventos da Câmara Municipal para 30 de novembro de 2026 traz, entre exposições e palestras, a instalação de uma frente parlamentar para estudar os impactos da inteligência artificial. Trata-se de um espaço de discussão, sem efeito imediato sobre regras ou serviços.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169794174",
