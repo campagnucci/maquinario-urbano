@@ -35,10 +35,9 @@ FASES = ["protocolo", "comissões", "1ª votação", "2ª votação", "sanção 
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
 
 LOGO = (
-    '<svg width="{t}" height="{t}" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="16" fill="#2B5BFF"/>'
-    '<circle cx="24" cy="24" r="9" fill="none" stroke="#FFC400" stroke-width="3.5"/>'
-    '<path d="M24 8v6M24 34v6M8 24h6M34 24h6M12.7 12.7l4.2 4.2M31.1 31.1l4.2 4.2M12.7 35.3l4.2-4.2M31.1 16.9l4.2-4.2" '
-    'stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/></svg>'
+    '<svg width="{t}" height="{t}" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#FFC400"/>'
+    '<g fill="none" stroke="#14182B" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 36V14h24v22M24 14v15"/></g>'
+    '<g fill="#E0115F"><circle cx="12" cy="36" r="3.4"/><circle cx="24" cy="29.5" r="3.4"/><circle cx="36" cy="36" r="3.4"/></g></svg>'
 )
 FAVICON = "data:image/svg+xml," + LOGO.format(t=48).replace('"', "'").replace("#", "%23").replace("<", "%3C").replace(">", "%3E")
 
@@ -522,6 +521,7 @@ def construir(saida: Path) -> int:
 
     shutil.copy(RAIZ / "site" / "static" / "estilo.css", saida / "estilo.css")
     shutil.copy(RAIZ / "site" / "static" / "filtros.js", saida / "filtros.js")
+    shutil.copy(RAIZ / "site" / "static" / "logo.svg", saida / "logo.svg")
     (saida / "index.html").write_text(home(itens), encoding="utf-8")
     (saida / "arquivo.html").write_text(arquivo(itens), encoding="utf-8")
     (saida / "temas.html").write_text(temas(itens), encoding="utf-8")
