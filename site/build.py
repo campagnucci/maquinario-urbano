@@ -732,7 +732,7 @@ def feed_analises(lista: list, por_id: dict) -> str:
 
 PROPOSITO_TIT = "Quem está programando São Paulo?"
 PROPOSITO_TXT = ("Câmeras, algoritmos, contratos de nuvem: muitas decisões sobre tecnologia na cidade passam longe dos olhos de quem mora nela. "
-                 "O maquinário urbano lê todo dia a Câmara Municipal, o Diário Oficial e as compras públicas, separa o que é tecnologia e explica o que muda.")
+                 "O maquinário urbano lê todo dia a Câmara Municipal, o Diário Oficial e as compras públicas, separa o que é tecnologia e mostra o que está em jogo.")
 
 
 def home_variante(v: str, *, dias, pls, n_compras, soma, altas, cont, cont_rel, lista, radar, vig_html, temas, news_html, itens) -> str:
