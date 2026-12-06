@@ -9,6 +9,8 @@
   var selTema = document.querySelector('[data-filtro-tema]');
   var selRel = document.querySelector('[data-filtro-rel]');
   var busca = document.querySelector('[data-filtro-busca]');
+  var luzes = Array.prototype.slice.call(document.querySelectorAll('[data-filtro-semaforo]'));
+  var semaforo = document.querySelector('.semaforo');
   var params = new URLSearchParams(location.search);
   var estado = { fonte: params.get('fonte') || 'todas', tema: params.get('tema') || '', rel: params.get('rel') || '', q: '' };
 
@@ -25,6 +27,8 @@
       if (ok) n++;
     });
     botoes.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.filtroFonte === estado.fonte ? 'true' : 'false'); });
+    luzes.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.filtroSemaforo === estado.rel ? 'true' : 'false'); });
+    if (semaforo) semaforo.classList.toggle('escolhido', !!estado.rel);
     if (vazio) vazio.hidden = n > 0;
     if (contagem) contagem.textContent = n + (n === 1 ? ' item' : ' itens');
   }
@@ -34,6 +38,16 @@
       estado.fonte = b.dataset.filtroFonte;
       var u = new URL(location.href);
       if (estado.fonte === 'todas') u.searchParams.delete('fonte'); else u.searchParams.set('fonte', estado.fonte);
+      history.replaceState(null, '', u);
+      aplicar();
+    });
+  });
+  // Semáforo: acende só a luz escolhida; clicar de novo nela volta a mostrar todas.
+  luzes.forEach(function (b) {
+    b.addEventListener('click', function () {
+      estado.rel = estado.rel === b.dataset.filtroSemaforo ? '' : b.dataset.filtroSemaforo;
+      var u = new URL(location.href);
+      if (estado.rel) u.searchParams.set('rel', estado.rel); else u.searchParams.delete('rel');
       history.replaceState(null, '', u);
       aplicar();
     });
