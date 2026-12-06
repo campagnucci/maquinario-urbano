@@ -256,6 +256,19 @@ select.filtro { padding-right: 32px; }
 .abertura h1 { margin: 0 0 14px; font-size: clamp(36px, 5vw, 60px); line-height: 1.02; letter-spacing: -0.03em; font-weight: 900; }
 .abertura p { margin: 0; font-size: 18px; color: var(--tinta-2); max-width: 640px; }
 /* portas de entrada da página inicial */
+.pilares-ic { display: flex; flex-direction: column; gap: 22px; }
+.pilar-ic { display: flex; gap: 18px; align-items: center; }
+.pilar-ic .ic { flex: none; transition: transform .15s; }
+.pilar-ic:hover .ic { transform: rotate(-6deg); }
+.pilar-ic-txt { display: flex; flex-direction: column; gap: 2px; }
+.pilar-ic-txt b { font-size: 22px; font-weight: 900; letter-spacing: -0.01em; }
+.pilar-ic-txt span { font-size: 15px; color: var(--tinta-2); }
+.ic-bloco .ic-fundo { fill: var(--noite); }
+.ic-bloco .ic-traco { stroke: #fff; }
+.ic-bloco .ic-ponto { fill: var(--azul); }
+.ic-linha .ic-fundo { fill: var(--superficie); stroke: var(--noite); stroke-width: 2.5; }
+.ic-linha .ic-traco { stroke: var(--noite); }
+.ic-linha .ic-ponto { fill: var(--azul); }
 .pilares { display: flex; flex-direction: column; gap: 10px; }
 .pilar { display: flex; flex-direction: column; gap: 2px; background: var(--superficie); border-radius: 16px; padding: 14px 18px; box-shadow: var(--sombra); border-left: 6px solid var(--azul); }
 .pilar b { font-size: 17px; }

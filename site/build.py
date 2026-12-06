@@ -810,6 +810,22 @@ def home_variante(v: str, *, dias, pls, n_compras, soma, altas, cont, cont_rel, 
 </div>"""
 
 
+# Ícones das seções no traço do logo: quadrado arredondado, linhas grossas com pontas redondas e pontos nas extremidades.
+_IC = '<svg class="ic {{cls}}" width="56" height="56" viewBox="0 0 48 48" aria-hidden="true"><rect class="ic-fundo" width="48" height="48" rx="14"/>' \
+      '<g class="ic-traco" fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">{tracos}</g><g class="ic-ponto">{pontos}</g></svg>'
+ICONES = {
+    # radar: tela redonda com o ponteiro de varredura e um ponto captado
+    "Radar": _IC.format(tracos='<circle cx="24" cy="24" r="13"/><path d="M24 24l8-8"/>',
+                        pontos='<circle cx="24" cy="24" r="2.6"/><circle cx="17" cy="29" r="3.2"/>'),
+    # análises: um olho (olhar crítico) com a pupila como ponto
+    "Análises": _IC.format(tracos='<path d="M9 24c4-7 9-10 15-10s11 3 15 10c-4 7-9 10-15 10S13 31 9 24z"/>',
+                           pontos='<circle cx="24" cy="24" r="4.2"/>'),
+    # orçamento: três barras de alturas diferentes, cada uma com um ponto no topo
+    "Orçamento": _IC.format(tracos='<path d="M14 36V26M24 36V14M34 36V21"/>',
+                            pontos='<circle cx="14" cy="26" r="3.4"/><circle cx="24" cy="14" r="3.4"/><circle cx="34" cy="21" r="3.4"/>'),
+}
+
+
 def bloco_pilares(n_radar: int, dias: int) -> str:
     """As três portas de entrada do site. VARIANTE_PILARES escolhe o desenho (prévia)."""
     orc = ler_json(RAIZ / "data" / "orcamento" / f"{hoje_sp().year}.json", {}) or {}
@@ -823,6 +839,12 @@ def bloco_pilares(n_radar: int, dias: int) -> str:
          "Quanto, como e com quem a cidade está gastando com tecnologia (em construção)."),
     ]
     v = os.environ.get("VARIANTE_PILARES", "cartoes")
+    if v in ("icones", "icones-linha"):
+        cel = "".join(
+            f'<a class="pilar-ic" href="{h}">{ICONES[t].format(cls="ic-" + ("linha" if v == "icones-linha" else "bloco"))}'
+            f'<span class="pilar-ic-txt"><b>{t}</b><span>{d}</span></span></a>' for h, t, _, _, d in secoes
+        )
+        return f'<nav class="pilares-ic" aria-label="Seções">{cel}</nav>'
     if v == "cartoes":
         return '<div class="pilares">' + "".join(
             f'<a class="pilar" href="{h}"><b>{t}</b><span>{d}</span></a>' for h, t, _, _, d in secoes
