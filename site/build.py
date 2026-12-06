@@ -671,7 +671,7 @@ def pagina_analise(a, lista: list, por_id: dict) -> str:
     outras_html = "".join(
         f'<a class="mini" href="{o.slug}.html"><span class="mono">{dmy(o.data)}</span><span class="mini-titulo">{e(o.titulo)}</span></a>' for o in outras
     )
-    rasc = '<span class="tag tag-media">rascunho</span>' if a.rascunho else ""
+    rasc = '<span class="tag tag-neutra">rascunho</span>' if a.rascunho else ""
     corpo = f"""
 <nav class="trilha" aria-label="Trilha"><a href="index.html">análises</a><span>/</span><span>{dmy(a.data)}</span></nav>
 <header class="ficha-topo analise-topo">

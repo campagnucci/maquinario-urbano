@@ -235,7 +235,7 @@ select.filtro { padding-right: 32px; }
 .texto-analise h2 { font-size: 26px; font-weight: 900; letter-spacing: -0.01em; margin: 18px 0 12px; }
 .texto-analise h3 { font-size: 20px; margin: 14px 0 8px; }
 .texto-analise a:not(.item) { color: var(--azul); text-decoration: underline; text-underline-offset: 3px; }
-.texto-analise blockquote { margin: 8px 0 22px; padding: 4px 0 4px 20px; border-left: 6px solid #FFC400; font-size: 22px; font-weight: 500; line-height: 1.4; }
+.texto-analise blockquote { margin: 8px 0 22px; padding: 4px 0 4px 20px; border-left: 6px solid var(--azul); font-size: 22px; font-weight: 500; line-height: 1.4; }
 .texto-analise blockquote p { margin: 0; }
 .texto-analise .item { margin: 6px 0 22px; max-width: none; background: var(--superficie-2); box-shadow: none; font-size: 15px; line-height: 1.5; }
 .texto-analise .item:hover { outline: 2px solid var(--azul); }
@@ -249,7 +249,7 @@ select.filtro { padding-right: 32px; }
 /* página inicial: propostas */
 .ver-mais { color: var(--azul); font-size: 14px; font-weight: 500; }
 .faixa-analises { display: flex; flex-direction: column; gap: 16px; }
-.proposito-faixa { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; background: var(--superficie); border-left: 6px solid #FFC400; border-radius: 20px; padding: 20px 24px; box-shadow: var(--sombra); margin-bottom: -24px; }
+.proposito-faixa { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; background: var(--superficie); border-left: 6px solid var(--azul); border-radius: 20px; padding: 20px 24px; box-shadow: var(--sombra); margin-bottom: -24px; }
 .proposito-faixa div { flex: 1 1 600px; font-size: 16px; color: var(--tinta-2); }
 .proposito-faixa b { color: var(--tinta); font-size: 18px; font-weight: 900; }
 .abertura { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 32px; align-items: end; }
@@ -257,8 +257,6 @@ select.filtro { padding-right: 32px; }
 .abertura p { margin: 0; font-size: 18px; color: var(--tinta-2); max-width: 640px; }
 .pilares { display: flex; flex-direction: column; gap: 10px; }
 .pilar { display: flex; flex-direction: column; gap: 2px; background: var(--superficie); border-radius: 16px; padding: 14px 18px; box-shadow: var(--sombra); border-left: 6px solid var(--azul); }
-.pilar:nth-child(2) { border-left-color: #E0115F; }
-.pilar:nth-child(3) { border-left-color: #FFC400; }
 .pilar b { font-size: 17px; }
 .pilar span { font-size: 14px; color: var(--tinta-2); }
 .tres-colunas { display: grid; grid-template-columns: 280px minmax(0, 1fr) 300px; gap: 28px; align-items: start; }
