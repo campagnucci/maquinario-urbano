@@ -15,13 +15,16 @@ import os
 import sys
 from datetime import date, timedelta
 
-from . import camara, classificar, filtro, pncp
+from . import camara, classificar, doc, filtro, pncp
 from .common import DADOS, ESTADO, ErroColeta, agora_sp, caminho_item, carregar_itens, gravar_json, hoje_sp, ler_json, log
 
-FONTES = {"camara": camara, "pncp": pncp}
+FONTES = {"camara": camara, "pncp": pncp, "doc": doc}
 JANELA_INICIAL = int(os.environ.get("JANELA_INICIAL_DIAS", "30"))
-# O PNCP é mais lento e volumoso: na primeira coleta, olha uma janela menor.
-JANELA_INICIAL_FONTE = {"pncp": int(os.environ.get("JANELA_INICIAL_PNCP", "7"))}
+# O PNCP e o Diário Oficial são volumosos: na primeira coleta, olham uma janela menor.
+JANELA_INICIAL_FONTE = {
+    "pncp": int(os.environ.get("JANELA_INICIAL_PNCP", "7")),
+    "doc": int(os.environ.get("JANELA_INICIAL_DOC", "7")),
+}
 MAX_CLASSIFICAR = int(os.environ.get("MAX_CLASSIFICAR", "400"))
 
 
@@ -130,7 +133,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--desde", type=date.fromisoformat)
     ap.add_argument("--ate", type=date.fromisoformat)
-    ap.add_argument("--fontes", default="camara,pncp")
+    ap.add_argument("--fontes", default="camara,pncp,doc")
     ap.add_argument("--sem-ia", action="store_true", help="não chama o modelo de linguagem")
     ap.add_argument("--so-classificar", action="store_true")
     args = ap.parse_args(argv)

@@ -2,21 +2,50 @@ name: sonda DOC-SP (temporário)
 on:
   push:
     branches: [claude/project-thread-1a7h5u]
-    paths: [".github/workflows/sonda-doc.yml"]
+    paths: [".github/workflows/sonda-doc.yml", "maquinario/doc.py"]
 jobs:
   sonda:
     runs-on: ubuntu-latest
     steps:
-      - name: baixar
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - name: coletar 3 e 4/12 sem IA
         run: |
-          set +e
-          B=https://diariooficial.prefeitura.sp.gov.br/md_epubli_controlador.php
-          C="-sSL -m 180 -A Mozilla/5.0 -b cj -c cj"
-          conta() { echo "$1: $(wc -c < $2) bytes, artigos=$(grep -o 'class="publicacao"' $2 | wc -l), edicoes=$(grep -o '<option value="[0-9]*"[^>]*>[^<]*' $2 | tr '\n' ' ')"; grep -o 'edicaotitulo">[^<]*' $2; }
-          curl $C -w "%{http_code} %{time_total}s\n" -o a.html "$B?acao=diario_aberto&formato=A&numEdicao=15071"; conta diario_aberto a.html
-          curl $C -w "%{http_code} %{time_total}s\n" -o b.html "$B?acao=edicao_consultar&formato=A&numEdicao=15071"; conta edicao_num b.html
-          curl $C -w "%{http_code} %{time_total}s\n" -o c.html "$B?acao=edicao_consultar&dta=03%2F12%2F2026"; conta dia03 c.html
-          curl $C -w "%{http_code} %{time_total}s\n" -o d.html -d "hdnDtaEdicao=04%2F12%2F2026&hdnTipoEdicao=C&hdnBolEdicaoGerada=false&hdnIdEdicao=15071" "$B?acao=edicao_consultar"; conta post d.html
-          echo "=== estrutura c.html"; iconv -f latin1 -t utf8 c.html | grep -o '<h1 class="veiculoSecao">[^<]*\|<h2 class="orgao"[^>]*>[^<]*\|<h4 class="tipoDocumento"><span>[^<]*' | sort | uniq -c | sort -rn | head -60
-          echo "=== artigo exemplo"; iconv -f latin1 -t utf8 c.html | grep -o '<article class="publicacao">.\{0,3000\}' | sed -n '5p;40p' | sed 's/<[^>]*>/ /g' | tr -s ' ' | cut -c1-1500
-          echo "=== js"; iconv -f latin1 -t utf8 c.html | grep -o 'numEdicao[^"]\{0,80\}\|acao=[a-z_]*' | sort -u | head -40
+          rm -rf data/itens/doc
+          /usr/bin/time -v python -m maquinario.pipeline --fontes doc --sem-ia --desde 2026-12-03 --ate 2026-12-04 2>&1 | grep -v "^\s" | tail -20
+          /usr/bin/time -v python -m maquinario.pipeline --fontes doc --sem-ia --desde 2026-12-03 --ate 2026-12-04 2>&1 | grep "Maximum resident\|Elapsed"
+      - name: estatísticas
+        run: |
+          python - <<'PY'
+          import json, glob, collections
+          its=[json.load(open(f)) for f in glob.glob("data/itens/doc/*.json")]
+          print("itens que passaram na peneira:", len(its))
+          print("por tipo:", collections.Counter(i["subtipo"] for i in its).most_common(40))
+          print("por termo:", collections.Counter(t for i in its for t in i["filtro"]["termos"]).most_common(40))
+          print("orgaos:", collections.Counter(i["orgao_autor"] for i in its).most_common(15))
+          print("tamanho medio texto:", sum(len(i["texto"]) for i in its)//max(1,len(its)))
+          for i in its[:25]:
+              print("---", i["id"], "|", i["referencia"], "|", i["titulo"][:150], "|", i["filtro"]["termos"], "|", i["url_fonte"][:90])
+          PY
+      - name: fixture
+        run: |
+          python - <<'PY'
+          import base64, gzip, re
+          from datetime import date
+          from maquinario import doc
+          p = doc.baixar(date(2026,12,4))
+          sel = re.search(r'<select id="selectEdicoes".*?</select>', p, re.S)
+          print("select:", sel.group(0) if sel else None)
+          print("titulo:", doc.numero_edicao(p))
+          i = p.find("diarioaberto-conteudo")
+          fim = i
+          for _ in range(12):
+              fim = p.find("</article>", fim + 1)
+          trecho = p[:p.find("<body")] [:0] + '<html><body><span class="edicaotitulo">Ano 71 / 313 ª Edição</span>' + (sel.group(0) if sel else "") + '<div class="publicacoes ' + p[i:fim + 10] + "</div></body></html>"
+          trecho = re.sub(r'src="data:[^"]{200,}"', 'src=""', trecho)
+          b = base64.b64encode(gzip.compress(trecho.encode())).decode()
+          print("FIXTURE_LEN", len(trecho), len(b))
+          print("FIXTURE_B64_START"); print(b); print("FIXTURE_B64_END")
+          PY
