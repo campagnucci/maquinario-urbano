@@ -61,6 +61,25 @@ def coletar_fonte(nome: str, inicio: date, fim: date) -> dict:
     return {"coletados": len(brutos), "novos": novos, "atualizados": atualizados}
 
 
+def repeneirar() -> int:
+    """Remove itens ainda não classificados que deixaram de passar na peneira (após mudar a lista de termos)."""
+    removidos = 0
+    for it in carregar_itens():
+        if it.get("classificacao") or it.get("comentario"):
+            continue
+        termos = filtro.passa(it)
+        arq = caminho_item(it["id"], it["fonte"])
+        if not termos:
+            arq.unlink()
+            removidos += 1
+        elif termos != (it.get("filtro") or {}).get("termos"):
+            it["filtro"] = {"termos": termos}
+            gravar_json(arq, it)
+    if removidos:
+        log.info("peneira: %d itens não classificados removidos após mudança nos termos", removidos)
+    return removidos
+
+
 def classificar_pendentes() -> list[str]:
     """Classifica itens sem classificação. Devolve ids que vieram com relevância alta."""
     if not classificar.disponivel():
@@ -115,6 +134,7 @@ def main(argv: list[str] | None = None) -> int:
                 falhas.append(nome)
             estado[nome] = registro
 
+    repeneirar()
     altas = [] if args.sem_ia else classificar_pendentes()
     gravar_json(ESTADO, estado)
     gravar_json(DADOS / "novos-alta.json", altas)

@@ -26,7 +26,7 @@ jobs:
   coleta:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -39,7 +39,7 @@ jobs:
         run: python -m unittest discover -s tests
 
       - name: Coletar, filtrar e classificar
-        timeout-minutes: 30
+        timeout-minutes: 45
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           MODELO_LLM: ${{ vars.MODELO_LLM }}

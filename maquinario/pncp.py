@@ -36,7 +36,7 @@ MODALIDADES = {
 # M = municipal, E = estadual, F = federal. Use PNCP_ESFERAS=M,E para incluir órgãos estaduais na capital.
 # Orçamento de tempo da coleta (a API do PNCP costuma ser lenta). Ao estourar, a coleta fica "parcial"
 # e a próxima execução retoma da mesma data.
-MAX_MINUTOS = float(os.environ.get("PNCP_MAX_MINUTOS", "15"))
+MAX_MINUTOS = float(os.environ.get("PNCP_MAX_MINUTOS", "25"))
 parcial = False
 
 ESFERAS = set((os.environ.get("PNCP_ESFERAS") or "M").upper().split(","))
