@@ -176,6 +176,7 @@ def pagina(titulo: str, corpo: str, *, nivel: str = "", atual: str = "", descric
 {link("arquivo.html?fonte=pncp", "compras e contratos", "pncp")}
 {link("arquivo.html?fonte=doc", "diário oficial", "doc")}
 {link("temas.html", "temas", "temas")}
+{link("orcamento.html", "orçamento", "orcamento") if (RAIZ / "data" / "orcamento").exists() else ""}
 {link("arquivo.html", "arquivo", "arquivo")}
 {link("sobre.html", "sobre e método", "sobre")}
 {btn_news}
@@ -545,6 +546,8 @@ def construir(saida: Path) -> int:
     (saida / "404.html").write_text(pagina("página não encontrada", '<section class="prosa"><h1 class="titulo-pagina">Página não encontrada</h1><p><a href="/" style="color:var(--azul)">Voltar ao radar</a></p></section>', nivel="/"), encoding="utf-8")
     (saida / "dados").mkdir()
     (saida / "dados" / "itens.json").write_text(json.dumps(itens, ensure_ascii=False), encoding="utf-8")
+    import orcamento  # site/orcamento.py
+    orcamento.construir(pagina, RAIZ / "data" / "orcamento", saida)
     if SITE.get("dominio"):
         (saida / "CNAME").write_text(SITE["dominio"] + "\n", encoding="utf-8")
     (saida / ".nojekyll").write_text("", encoding="utf-8")
