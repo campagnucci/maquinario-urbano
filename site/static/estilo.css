@@ -212,11 +212,13 @@ select.filtro { padding-right: 32px; }
 .mini { display: flex; flex-direction: column; gap: 6px; background: var(--superficie-2); border-radius: 16px; padding: 12px 14px; }
 .mini-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .mini-titulo { font-weight: 500; font-size: 14px; line-height: 1.35; }
-.analises-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
-.analise-cartao { display: flex; flex-direction: column; gap: 10px; background: var(--superficie); border-radius: 24px; padding: 24px; box-shadow: var(--sombra); }
-.analise-cartao { border-top: 6px solid var(--azul); }
+.analise-linha { display: flex; flex-direction: column; gap: 10px; background: var(--superficie); border-radius: 24px; padding: 24px; box-shadow: var(--sombra); }
 .analise-titulo { font-weight: 900; font-size: 22px; line-height: 1.2; letter-spacing: -0.01em; }
 .analise-fina { font-size: 15px; color: var(--tinta-2); }
+.analise-linha { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 16px; padding: 22px 24px; }
+.analise-linha .analise-data { padding-top: 6px; }
+.analise-corpo { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.analise-linha .analise-titulo { font-size: 24px; }
 .analise-ler { color: var(--azul); font-weight: 500; font-size: 14px; margin-top: auto; }
 .analise-topo .tags a.tag:hover { color: #fff; border-color: #fff; }
 .analise-linha-fina { margin: 0; font-size: 19px; color: var(--noite-texto); max-width: 820px; }
@@ -235,7 +237,7 @@ select.filtro { padding-right: 32px; }
 .leitura-link b { font-size: 18px; line-height: 1.3; }
 .leitura-link span:not(.mono):not(.analise-ler) { font-size: 14px; color: var(--tinta-2); }
 @media (max-width: 760px) { .analise-lateral { position: static; } }
-@media (max-width: 560px) { .texto-analise { padding: 24px 20px; font-size: 17px; } }
+@media (max-width: 560px) { .analise-linha { grid-template-columns: 1fr; gap: 6px; } .texto-analise { padding: 24px 20px; font-size: 17px; } }
 
 /* página inicial */
 .ver-mais { color: var(--azul); font-size: 14px; font-weight: 500; }

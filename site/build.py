@@ -549,36 +549,33 @@ def caixa_news(nivel: str) -> str:
 
 
 def cartao_analise(a, por_id: dict, nivel: str) -> str:
-    itens = [por_id[i] for i in a.itens if i in por_id]
+    """Linha da lista de análises: data à esquerda; título, linha fina, temas e quantos itens do Radar o texto lê."""
+    n_radar = sum(1 for i in a.itens if i in por_id)
     temas = "".join(f'<span class="tag tag-sm tag-tema">{e(t)}</span>' for t in a.temas)
-    n_itens = f'<span class="mono">lê {len(itens)} {"item" if len(itens) == 1 else "itens"} do radar</span>' if itens else ""
-    return f"""<a class="analise-cartao" href="{url_analise(a, nivel)}"><span class="mono">{dmy(a.data)}</span>
-<span class="analise-titulo">{e(a.titulo)}</span>{f'<span class="analise-fina">{e(a.linha_fina)}</span>' if a.linha_fina else ''}
-<span class="item-tags">{temas}{n_itens}</span></a>"""
+    n_itens = f'<span class="mono">lê {n_radar} {"item" if n_radar == 1 else "itens"} do radar</span>' if n_radar else ""
+    return f"""<a class="analise-linha" href="{url_analise(a, nivel)}">
+<span class="mono analise-data">{dmy(a.data)}</span>
+<span class="analise-corpo"><span class="analise-titulo">{e(a.titulo)}</span>
+{f'<span class="analise-fina">{e(a.linha_fina)}</span>' if a.linha_fina else ''}
+<span class="item-tags">{temas}{n_itens}</span></span></a>"""
 
 
 def indice_analises(lista: list, por_id: dict) -> str:
-    """Índice: a análise mais recente em destaque, com os itens do Radar que ela comenta; as demais em cartões."""
+    """Índice: lista com data à esquerda; newsletter e temas na lateral."""
     n = "../"
-    if not lista:
-        corpo = '<section class="col-principal"><h1 class="titulo-pagina">Análises</h1><p class="vazio">Os primeiros textos chegam em breve.</p></section>'
-        return pagina("análises", corpo, nivel=n, atual="analises")
     apres = "Leituras curtas e críticas sobre o que aparece no Radar: o que pode mudar, para quem e por que prestar atenção."
-    topo, resto = lista[0], lista[1:]
-    itens_topo = "".join(item_mini(por_id[i], n) for i in topo.itens[:3] if i in por_id)
-    lateral = (f'<div class="cartao semana"><h2>Itens do Radar nesta análise</h2><div class="minis">{itens_topo}</div></div>'
-               if itens_topo else f'<div class="cartao semana">{caixa_news(n)}</div>')
+    linhas = "".join(cartao_analise(a, por_id, n) for a in lista) or '<p class="vazio">Os primeiros textos chegam em breve.</p>'
+    total = f"{len(lista)} {'texto' if len(lista) == 1 else 'textos'}" if lista else ""
     corpo = f"""
-<div class="titulo-secao"><h1 class="titulo-pagina">Análises</h1><span>{e(apres)}</span></div>
-<section class="destaque">
-<div class="hero"><span class="tag">análise mais recente</span>
-<h1{' class="longo"' if len(topo.titulo) > 90 else ''}><a href="{url_analise(topo, n)}" style="color:inherit">{e(topo.titulo)}</a></h1>
-<p>{e(topo.linha_fina)}</p><span class="mono" style="color:var(--noite-texto)">{assinatura(topo)}</span>
-<div class="acoes"><a class="btn" href="{url_analise(topo, n)}">ler a análise</a></div></div>
-{lateral}
+<div class="colunas">
+<section class="col-principal" aria-labelledby="an">
+<div class="titulo-secao"><h1 class="titulo-pagina" id="an">Análises</h1><span>{total}</span></div>
+<p class="muted" style="margin:0;font-size:17px;max-width:680px">{e(apres)}</p>
+<div class="lista">{linhas}</div>
 </section>
-{f'<section class="analises-grade" aria-label="Outras análises">{"".join(cartao_analise(a, por_id, n) for a in resto)}</section>' if resto else ''}
-{caixa_news(n) if itens_topo else ''}"""
+<aside class="col-lateral">{caixa_news(n)}
+<section class="painel" aria-labelledby="temas-an"><h2 id="temas-an">Temas</h2><div class="temas">{''.join(f'<a href="{n}arquivo.html?tema={slug_tema(t)}">{e(t)}</a>' for t in ETIQUETAS)}</div></section>
+</aside></div>"""
     return pagina("análises", corpo, nivel=n, atual="analises", descricao=apres)
 
 
