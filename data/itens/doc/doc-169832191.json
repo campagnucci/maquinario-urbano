@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:36:31-03:00",
+    "etiquetas": [],
+    "justificativa": "A ata discute organização de serviços de saúde sem qualquer componente tecnológico, dados pessoais ou compra de sistemas, então não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Ata de reunião do Subcomitê de Saúde sobre atendimento de saúde da mulher e de saúde mental para pessoas em situação de rua, com respostas de equipes da Secretaria da Saúde. O texto não trata de tecnologia, dados ou sistemas digitais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169832191",

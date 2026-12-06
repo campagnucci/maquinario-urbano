@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:37:04-03:00",
+    "etiquetas": [],
+    "justificativa": "Ato de rotina que designa um servidor para tratativas de sistemas, sem criar regra, contratar tecnologia ou tratar dados da população, por isso tangencial ao radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria da Fazenda designou um auditor fiscal para conversar com a SMUL e a Prodam sobre a integração de dois sistemas digitais da prefeitura. Trata-se de uma designação de rotina de um servidor, sem nova regra nem compra.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169851196",

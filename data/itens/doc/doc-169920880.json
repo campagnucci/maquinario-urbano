@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:25:11-03:00",
+    "etiquetas": [],
+    "justificativa": "Ato de rotina financeira (diárias e prestação de contas de servidor individual), que se enquadra nas exclusões do observatório e não trata de tecnologia nem de políticas de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho que aprova a prestação de contas de diárias de um servidor da Secretaria da Pessoa com Deficiência, no valor de R$ 1.795,50. Trata-se de ato de rotina administrativa, sem relação com tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "169920880",

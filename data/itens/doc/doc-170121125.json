@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:26:34-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma errata administrativa de compra com mão de obra, sem componente tecnológico, vigilância ou tratamento de dados identificável no texto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Subprefeitura Vila Mariana corrigiu partes de um edital de pregão eletrônico para contratação de serviços com mão de obra. As mudanças são de texto e de planilhas de custos, e a sessão pública continua marcada para 08/12/2026.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170121125",

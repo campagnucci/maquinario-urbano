@@ -1,6 +1,17 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:34:15-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Entra no radar apenas pelo componente de equipamentos e controladores de acesso, mas o núcleo do objeto é vigilância patrimonial com pessoal, e o valor não foi informado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Freguesia/Brasilândia vai contratar uma empresa para operar a portaria e controlar a entrada de pessoas, com fornecimento de equipamentos e controladores de acesso. A licitação é um pregão eletrônico marcado para 16/12/2026.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169986655",

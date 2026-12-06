@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:36:12-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Compra pública de equipamento com câmera, o que pode ser usado para vigilância aérea, mas o valor é baixo e o efeito é limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura de M'Boi Mirim vai comprar, por dispensa eletrônica, um drone com câmera de alta resolução e transmissão de longo alcance, com valor estimado de R$ 10.600. O equipamento tem capacidade de filmagem, mas a compra é pequena e não muda regras.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169817899",

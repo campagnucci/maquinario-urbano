@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:28:18-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É uma compra de software para a infraestrutura de sistemas da prefeitura, então entra no radar de compras de TI, embora o valor e o alcance não estejam informados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prodam, empresa de tecnologia da Prefeitura de São Paulo, abriu licitação para contratar por 36 meses um software que automatiza e controla a execução de tarefas de processamento de dados em computadores. O valor do contrato não aparece no aviso.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170185706",
@@ -18,13 +30,17 @@
   "fonte": "doc",
   "id": "doc-170185706",
   "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "original": {
+    "texto": "Dados da Licitação\nNúmero\n11.001/2026\nRegistro de preço\nNão\nTipo\nMenor preço\nNatureza\nServiços comuns\nDescrição da natureza\nSOLUÇÃO DE SOFTWARE PARA GERENCIAMENTO WORKLOAD\nObjeto da licitação\nCONTRATAÇÃO DE FORNECIMENTO DE SOLUÇÃO DE SOFTWARE PARA GERENCIAMENTO, AUTOMAÇÃO E CONTROLE DA CARGA DE PRODUÇÃO (WORKLOAD AUTOMATION - WLA), NA MODALIDADE DE LICENCIAMENTO POR SUBSCRIÇÃO, PARA INSTALAÇÃO E OPERAÇÃO EM AMBIENTE DISTRIBUÍDO (BAIXA PLATAFORMA), PELO PERÍODO DE 36 MESES.\nProcesso\n11.001/2026\nLocal de execução\nSão Paulo - SP\nData da sessão\n18/12/2026\nHora do sessão\n10:00\nData da Publicação\n04/12/2026\nTexto do despacho\nAVISO DE ABERTURA PREGÃO ELETRÔNICO Nº 11.001/2026 (COMPRAS.GOV 02/2027) - SEI Nº 7010.2026/0010127-7 - CONTRATAÇÃO DE FORNECIMENTO DE SOLUÇÃO DE SOFTWARE PARA GERENCIAMENTO, AUTOMAÇÃO E CONTROLE DA CARGA DE PRODUÇÃO (WORKLOAD AUTOMATION - WLA), NA MODALIDADE DE LICENCIAMENTO POR SUBSCRIÇÃO, PARA INSTALAÇÃO E OPERAÇÃO EM AMBIENTE DISTRIBUÍDO (BAIXA PLATAFORMA), PELO PERÍODO DE 36 MESES. O Pregoeiro designado informa que SE ENCONTRA ABERTO na EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S.A. o processo em referência. O encaminhamento da Proposta de Preços deverá ser feito a partir da divulgação até às 10 horas do dia 18/12/2026, no site http://www.gov.br/compras/pt-br, sendo a sessão de abertura das propostas às 10 horas do mesmo dia.\nArquivo (Número do documento SEI)\n170123021",
+    "titulo": "CONTRATAÇÃO DE FORNECIMENTO DE SOLUÇÃO DE SOFTWARE PARA GERENCIAMENTO, AUTOMAÇÃO E CONTROLE DA CARGA DE PRODUÇÃO (WORKLOAD AUTOMATION - WLA), NA MODALIDADE DE LICENCIAMENTO POR SUBSCRIÇÃO, PARA INSTALAÇÃO E OPERAÇÃO EM AMBIENTE DISTRIBUÍDO (BAIXA PLATAFORMA), PELO PERÍODO DE 36 MESES."
+  },
   "referencia": "Abertura (NP) · doc. 170185706 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
   "secao": "Negócios",
   "status": "Publicado",
   "subtipo": "Abertura (NP)",
   "texto": "Dados da Licitação\nNúmero\n11.001/2026\nRegistro de preço\nNão\nTipo\nMenor preço\nNatureza\nServiços comuns\nDescrição da natureza\nSOLUÇÃO DE SOFTWARE PARA GERENCIAMENTO WORKLOAD\nObjeto da licitação\nCONTRATAÇÃO DE FORNECIMENTO DE SOLUÇÃO DE SOFTWARE PARA GERENCIAMENTO, AUTOMAÇÃO E CONTROLE DA CARGA DE PRODUÇÃO (WORKLOAD AUTOMATION - WLA), NA MODALIDADE DE LICENCIAMENTO POR SUBSCRIÇÃO, PARA INSTALAÇÃO E OPERAÇÃO EM AMBIENTE DISTRIBUÍDO (BAIXA PLATAFORMA), PELO PERÍODO DE 36 MESES.\nProcesso\n11.001/2026\nLocal de execução\nSão Paulo - SP\nData da sessão\n18/12/2026\nHora do sessão\n10:00\nData da Publicação\n04/12/2026\nTexto do despacho\nAVISO DE ABERTURA PREGÃO ELETRÔNICO Nº 11.001/2026 (COMPRAS.GOV 02/2027) - SEI Nº 7010.2026/0010127-7 - CONTRATAÇÃO DE FORNECIMENTO DE SOLUÇÃO DE SOFTWARE PARA GERENCIAMENTO, AUTOMAÇÃO E CONTROLE DA CARGA DE PRODUÇÃO (WORKLOAD AUTOMATION - WLA), NA MODALIDADE DE LICENCIAMENTO POR SUBSCRIÇÃO, PARA INSTALAÇÃO E OPERAÇÃO EM AMBIENTE DISTRIBUÍDO (BAIXA PLATAFORMA), PELO PERÍODO DE 36 MESES. O Pregoeiro designado informa que SE ENCONTRA ABERTO na EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S.A. o processo em referência. O encaminhamento da Proposta de Preços deverá ser feito a partir da divulgação até às 10 horas do dia 18/12/2026, no site http://www.gov.br/compras/pt-br, sendo a sessão de abertura das propostas às 10 horas do mesmo dia.\nArquivo (Número do documento SEI)\n170123021",
   "tipo": "ato",
-  "titulo": "CONTRATAÇÃO DE FORNECIMENTO DE SOLUÇÃO DE SOFTWARE PARA GERENCIAMENTO, AUTOMAÇÃO E CONTROLE DA CARGA DE PRODUÇÃO (WORKLOAD AUTOMATION - WLA), NA MODALIDADE DE LICENCIAMENTO POR SUBSCRIÇÃO, PARA INSTALAÇÃO E OPERAÇÃO EM AMBIENTE DISTRIBUÍDO (BAIXA PLATAFORMA), PELO PERÍODO DE 36 MESES.",
+  "titulo": "Contratação de fornecimento de solução de software para gerenciamento, automação e controle da carga de produção (Workload Automation - WLA), na modalidade de licenciamento por subscrição, para instalação e operação em ambiente distribuído (baixa plataforma), pelo período de 36 meses.",
   "unidade": "Núcleo de Licitações",
   "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?gImd7j9-hN1uvhG36NQ1lFRsMEEqbMHKIcZdo-Qpobo4-akTWyTsJA5zsI-vtwJe5RbmEIQSFMIOCPiN5k5H9WR1oHRy8Pwoy8TZRKz1iDog9htBay7vsIND9VDrBlTr",
   "url_pdf": null,

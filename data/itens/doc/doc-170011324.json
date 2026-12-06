@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:29:21-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma convocação burocrática sobre assinaturas e paginação de plantas de um imóvel, sem política, compra ou uso de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria de Cultura pediu à empresa V.TAL, de redes de telecomunicações, que corrija documentos de um pedido de regularização de um imóvel na Rua do Gasômetro. Trata-se de um trâmite administrativo sobre patrimônio histórico, sem uso de tecnologia pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "170011324",

@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:28:54-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata de convênio esportivo sem componente digital, vigilância, dados ou compra de TI, por isso fica fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria de Esportes autorizou um repasse de R$ 300 mil ao Instituto Toca do Coelho para aulas gratuitas de judô, jiu-jitsu e taekwondo para 180 crianças e adolescentes. O dinheiro vem de emenda parlamentar, e não há uso de tecnologia envolvido.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "169875295",

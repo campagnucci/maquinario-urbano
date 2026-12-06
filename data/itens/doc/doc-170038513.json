@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:29:57-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Licitação de câmeras e monitoramento eletrônico pela prefeitura, com efeito real sobre a vigilância de frequentadores, mas limitada a equipamentos esportivos e de valor abaixo de R$ 10 milhões.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura vai contratar uma empresa para instalar, operar e monitorar câmeras de segurança nos equipamentos esportivos municipais. O contrato está estimado em cerca de R$ 6,9 milhões e a disputa caminha para a fase final.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "170038513",

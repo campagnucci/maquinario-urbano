@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:29:42-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de compra de serviços de impressão comum, sem componente de dados, vigilância ou tecnologia relevante, além de ser apenas um aviso de revogação de rotina.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Prodam revogou uma licitação para contratar impressão de documentos por 12 meses. A empresa desistiu porque as negociações fracassaram e nenhuma proposta cabia no orçamento.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "170032575",

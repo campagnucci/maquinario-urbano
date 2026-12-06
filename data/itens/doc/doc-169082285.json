@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:38:14-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de processo individual sobre penalidade contratual, sem componente tecnológico relevante para o observatório.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria Municipal de Saúde aplicou multa de R$ 2.949,45 a uma empresa fornecedora por descumprimento de contrato. O despacho trata de um procedimento administrativo individual de cobrança, sem mudança em tecnologia ou dados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169082285",

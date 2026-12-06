@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:33:21-03:00",
+    "etiquetas": [],
+    "justificativa": "É compra comum de impressão de largo formato, sem componente de vigilância, dados pessoais ou tecnologia relevante, e o valor é pequeno e de renovação de rotina.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Procuradoria Geral do Município renovou por mais 12 meses um contrato de aluguel e manutenção de impressora plotter para o Departamento de Defesa do Meio Ambiente, com reajuste de preço. O valor mensal ficou em R$ 1.439,30.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169957589",

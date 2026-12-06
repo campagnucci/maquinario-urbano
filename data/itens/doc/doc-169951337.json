@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:33:12-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É uma compra de TI do poder público, mas se trata de renovação de rotina com valor abaixo de R$ 10 milhões e sem mudança de regras ou de tratamento de dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Inovação e Tecnologia prorrogou por mais um período e reajustou um contrato de suporte técnico de informática, pago por chamado, que mantém sistemas e unidades do Descomplica SP funcionando. O valor anual deste termo é de cerca de R$ 2,6 milhões.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169951337",

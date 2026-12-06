@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:37:18-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "compras de ti"
+    ],
+    "justificativa": "É um contrato acima de R$ 10 milhões que integra tecnologia de exames de imagem ao sistema de gestão hospitalar, o que envolve dados de saúde de pacientes.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Prefeitura, pelo Hospital do Servidor Público Municipal, ajustou um contrato de cerca de R$ 25 milhões para exames de imagem com sistemas digitais ligados ao sistema de gestão do hospital. O aditivo acrescenta e retira itens, com mudança líquida pequena no valor.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169869390",

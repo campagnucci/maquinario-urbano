@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:37:58-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de análise de amostras de material hospitalar sem componente tecnológico digital, sendo uma palavra-chave que apareceu por acaso no contexto de compras comuns.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria da Saúde vai analisar amostras de agulhas para anestesia e biópsia enviadas por empresas vencedoras de um pregão. É um procedimento de rotina de compra de material médico comum.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169887226",

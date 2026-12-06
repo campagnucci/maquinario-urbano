@@ -1,6 +1,19 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:38:46-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "transparência e dados abertos",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de credenciamento de plataforma de transporte por app, com exigência de compartilhamento de dados operacionais e recomendação de transparência sobre patinetes, mas com efeito limitado e sem contrato de grande valor.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A prefeitura aprovou o credenciamento da empresa Greemov para operar um aplicativo de transporte individual de passageiros, mas ela só poderá começar depois de compartilhar seus dados operacionais com a cidade. A reunião também tratou de uma recomendação do Ministério Público para divulgar periodicamente indicadores públicos sobre os patinetes elétricos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169636081",

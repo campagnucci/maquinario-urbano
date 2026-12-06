@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:25:15-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de processo individual de reembolso, sem política, compra ou uso de tecnologia pelo poder público que afete a cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Autoriza o pagamento de um reembolso de R$ 1.970,36 a um servidor, vindo do Programa de Aperfeiçoamento Tecnológico da Procuradoria. Trata-se de ato administrativo individual, sem efeito sobre tecnologia para a população.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "169961821",

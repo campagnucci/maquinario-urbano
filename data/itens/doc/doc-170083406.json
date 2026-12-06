@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:25:53-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata-se do cancelamento de um contrato de grande valor para conectividade pública, o que afeta diretamente o acesso da população à internet em comunidades.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Prefeitura cancelou cerca de R$ 20,8 milhões que estavam reservados para um programa de Wi-Fi público em comunidades, com 5 mil pontos de acesso previstos. O despacho encerra o repasse ao Instituto Conhecer Brasil, responsável pelo projeto.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170083406",

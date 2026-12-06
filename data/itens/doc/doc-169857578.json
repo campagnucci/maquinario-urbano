@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:37:05-03:00",
+    "etiquetas": [],
+    "justificativa": "É compra de material médico-hospitalar comum, sem componente tecnológico relevante de dados, vigilância ou software, e o valor é pequeno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O Hospital do Servidor Público Municipal contratou a empresa Biostock para fornecer reagente de laboratório para exame de hemoglobina glicada, com um analisador emprestado. O contrato vale cerca de R$ 222 mil por 12 meses.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169857578",

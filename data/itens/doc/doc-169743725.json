@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:35:28-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma correção de data em renovação de contrato de rotina, e o texto não descreve nenhum componente tecnológico do serviço contratado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria Municipal de Habitação corrigiu a data de início da prorrogação por 12 meses de um contrato com a empresa DOC Tecnologia. A mudança troca 2025 por 2026 e não altera valores nem o objeto.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169743725",

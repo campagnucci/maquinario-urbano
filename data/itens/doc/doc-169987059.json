@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:34:19-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "compras de ti"
+    ],
+    "justificativa": "Financiamento público de porte com finalidade declarada de investir em tecnologia e serviços digitais, embora o texto não detalhe quais sistemas serão contratados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo autorizou um empréstimo de R$ 100 milhões com o Banco do Brasil. O dinheiro será usado em inovação, tecnologia e projetos de saúde, e outros R$ 440 milhões dependem de nova autorização.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169987059",

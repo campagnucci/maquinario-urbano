@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:33:29-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de processo individual de cadastro imobiliário, sem política pública, compra de tecnologia ou tratamento de dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho da Secretaria da Fazenda que aceita um pedido de ajuste no desenho cartográfico de um imóvel no mapa digital da cidade. Trata de um caso individual de cadastro, sem mudança de regra ou uso de tecnologia pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169962478",

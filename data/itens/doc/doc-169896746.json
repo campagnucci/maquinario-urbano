@@ -1,6 +1,17 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:31:57-03:00",
+    "etiquetas": [
+      "educação"
+    ],
+    "justificativa": "Trata de tecnologia na educação, mas é uma seleção local de pessoal sem mudança de regra, vigilância ou compra relevante.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Educação abriu inscrições para o cargo de Professor Orientador de Educação Digital em uma escola do Butantã. A função apoia o uso de computadores e internet nas aulas da unidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169896746",

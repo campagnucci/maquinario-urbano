@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:28:15-03:00",
+    "etiquetas": [],
+    "justificativa": "É um apostilamento de reajuste de contrato de impressão comum, sem componente de dados, software ou vigilância, e com valor provavelmente pequeno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Procuradoria Geral do Município atualizou o valor de um contrato de impressão em formato grande, feito por uma plotter no departamento de meio ambiente. Trata-se apenas de reajuste de preço de um serviço comum de impressão.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170185478",

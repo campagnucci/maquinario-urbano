@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:33:19-03:00",
+    "etiquetas": [],
+    "justificativa": "Compra de máscaras descartáveis para a saúde, sem componente de tecnologia, dados ou vigilância, por isso fica fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria da Saúde avisa que vai analisar amostras de máscaras cirúrgicas de empresas vencedoras de um pregão. Trata-se de compra de material comum, sem componente tecnológico.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169957393",

@@ -1,6 +1,17 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:26:14-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software de TI pelo poder público, mas se trata de pagamento rotineiro de valor modesto, sem efeito direto sobre dados ou direitos da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura de Guaianases autorizou o pagamento de R$ 15.216,30 à Prodam referente ao uso de pacote de programas de escritório e comunicação da Microsoft em outubro de 2026. Trata-se de uma cobrança mensal de rotina, sem mudança de regras.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170102783",

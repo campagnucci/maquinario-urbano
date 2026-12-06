@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:33:41-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "É uma compra de software e armazenamento de dados pelo poder público, mas de valor e alcance modestos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Obras contratou a empresa MGDATA para guardar cópias de segurança dos dados da prefeitura em nuvem, por R$ 198 mil e 36 meses. O serviço protege informações do órgão, mas o valor é pequeno e o efeito direto sobre os cidadãos é limitado.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169973141",

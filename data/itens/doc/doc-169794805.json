@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:35:53-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "É um remanejamento orçamentário de rotina, mas toca de forma tangencial em linhas de câmeras de segurança e de TI.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O decreto abre R$ 148 milhões em crédito extra, sobretudo para obras em escolas e CEUs, retirando recursos de várias áreas. Entre as áreas de onde o dinheiro sai estão a rede de monitoramento por câmeras para segurança urbana e sistemas de tecnologia da informação.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169794805",

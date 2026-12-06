@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:25:05-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma renovação de rotina de serviço de conectividade e compra de TI, com valor pequeno e sem mudança de regras ou de tratamento de dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Agência Reguladora de Serviços Públicos prorrogou por 12 meses um contrato com a Prodam para manter a rede de comunicação de dados SD-WAN usada pela SP Regula. O valor é de cerca de R$ 52 mil.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "169325469",

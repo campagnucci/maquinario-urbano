@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:31:24-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma locação rotineira de equipamentos de rádio de baixo valor, sem vigilância, dados, software ou componente de tecnologia digital do poder público que justifique estar no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Subprefeitura Vila Mariana contratou por um mês o aluguel de rádios de comunicação, com fones, baterias e carregadores, para uso da equipe durante o Carnaval de 2026. O valor é pequeno, cerca de R$ 6,3 mil, e não há coleta ou uso de dados pessoais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169639246",

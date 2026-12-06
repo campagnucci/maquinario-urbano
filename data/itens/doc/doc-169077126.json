@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:31:14-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de cooperação para análise de dados pessoais e patrimoniais e desenvolvimento de soluções tecnológicas de investigação, o que pode afetar a privacidade de cidadãos, mas sem detalhes sobre quais dados serão compartilhados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Controladoria Geral do Município de São Paulo vai integrar uma rede nacional que usa análise de dados e tecnologia para investigar lavagem de dinheiro e ocultação de bens. O acordo dura 60 meses e não envolve repasse de dinheiro.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169077126",

@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:34:41-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ato administrativo de composição de equipe, em que a palavra 'tecnologia' aparece só no nome da comissão, sem política ou uso de tecnologia em si.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A portaria troca os servidores que representam o Hospital Municipal Alexandre Zaio em uma comissão local que avalia tecnologias de saúde. Trata-se de uma mudança de pessoas, sem nova regra ou compra de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169487855",

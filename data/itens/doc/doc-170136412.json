@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:26:55-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma renovação de rotina de serviços de conectividade e TI da prefeitura, com valor abaixo de R$ 10 milhões e sem mudança de regras ou de tratamento de dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria do Verde contratou a Prodam por mais seis meses para manter a rede interna, o Wi-Fi e a internet dos seus servidores. O valor anual reajustado é de cerca de R$ 5,9 milhões.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170136412",

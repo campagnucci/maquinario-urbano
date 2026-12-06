@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:31:04-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho individual de rotina sobre benefício habitacional, sem componente de tecnologia, dados em escala ou política pública digital.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho da Secretaria de Habitação que inclui uma munícipe específica no auxílio aluguel e na lista de demanda por moradia. Trata de um caso individual, sem relação com tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "167255438",

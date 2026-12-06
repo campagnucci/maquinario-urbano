@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:26:18-03:00",
+    "etiquetas": [
+      "educação",
+      "saúde digital"
+    ],
+    "justificativa": "Tema tangencial: trata de conscientização sobre tecnologia em escolas por meio de uma parceria com ONG, sem compra de tecnologia nem uso de sistemas pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura firmou parceria com a Associação Beneficente Or Avrohom para orientar 240 alunos de duas escolas estaduais sobre os riscos do uso excessivo de telas, jogos digitais e apostas online. As ações incluem palestras, rodas de conversa e atendimento psicossocial, entre 2026 e 2028.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170102932",

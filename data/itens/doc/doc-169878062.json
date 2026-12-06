@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:37:43-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de compra de publicidade legal em jornal, sem tecnologia, dados ou vigilância envolvidos, e a palavra-chave aparece apenas por tratar de meio digital.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A companhia municipal contratou um jornal para publicar avisos legais, em versão impressa e digital, pelo período de 12 meses. Não há componente tecnológico relevante na contratação.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169878062",

@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:29:48-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de despacho individual de pagamento de valor pequeno, sem mudança de regra nem efeito amplo sobre dados ou vigilância da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Prefeitura autoriza o pagamento de R$ 6.380,10 à empresa Z.A Digital para comprar cartões digitais usados no estacionamento da Zona Azul pelo Setor de Transportes. É um despacho de rotina para um processo individual, de valor pequeno.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "170033472",

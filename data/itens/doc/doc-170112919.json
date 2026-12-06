@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:26:27-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "É compra de TI emergencial sem licitação que afeta a segurança dos dados que a prefeitura guarda sobre a população, mas o valor e o alcance são limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prodam, empresa de tecnologia da prefeitura, contratou a Claro sem licitação, por R$ 931 mil, para monitorar e proteger os sistemas digitais da cidade contra ataques. O contrato vale por 180 dias.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170112919",

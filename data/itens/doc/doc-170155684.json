@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:27:26-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de processo individual para compra pequena de material médico por ordem judicial, sem efeito sobre políticas de tecnologia ou dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria Municipal de Saúde autorizou a compra de 12 sensores para monitorar glicose, por R$ 4.740, para cumprir uma decisão judicial. É um caso individual de valor baixo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170155684",

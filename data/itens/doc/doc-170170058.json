@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:27:46-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de despacho individual de prestação de contas de viagem e inscrição em evento fora da cidade, sem criar ou alterar política, sistema ou compra de tecnologia pelo poder público paulistano.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria da Fazenda aprovou a prestação de contas de um adiantamento para duas inscrições de servidores em um evento sobre compras públicas com apoio de inteligência artificial, realizado em Recife. É um ato administrativo individual de rotina.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170170058",

@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:36:09-03:00",
+    "etiquetas": [],
+    "justificativa": "É compra de equipamento médico sem componente digital, software ou dados, por isso não entra no radar do observatório.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O Hospital do Servidor Público Municipal registrou uma ata de preços para a compra de um dispositivo implantável que libera quimioterápicos no corpo de pacientes adultos. O valor registrado é de R$ 84 mil, com vigência de um ano.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169814995",

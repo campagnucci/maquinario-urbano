@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:31:01-03:00",
+    "etiquetas": [],
+    "justificativa": "É vigilância patrimonial com vigilantes e renovação de rotina de baixo valor, sem tecnologia ou tratamento de dados da população, apesar da palavra-chave 'controle de acesso'.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria de Cultura prorrogou por 12 meses um contrato de portaria e controle de acesso do prédio da sede, por cerca de R$ 51 mil. Trata-se de serviço de vigilância patrimonial com vigilantes, sem componente tecnológico relevante.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "170082800",

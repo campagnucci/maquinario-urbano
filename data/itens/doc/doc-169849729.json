@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:36:56-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de TI e de rede wireless do poder público, mas é um recebimento de rotina de valor e impacto não informados, sem efeito direto sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura confirmou como concluído e aceito um serviço da Prodam de instalação, configuração e manutenção de rede Wi-Fi corporativa usada internamente pela Secretaria de Governo. O documento é um ato administrativo de encerramento de contrato, sem valor informado nem mudança de regras.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169849729",

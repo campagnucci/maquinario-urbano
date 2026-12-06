@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:34:56-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "É a compra de uma ferramenta de inteligência artificial generativa por um órgão municipal, o que merece acompanhamento, embora o valor e o alcance sejam limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Direitos Humanos e Cidadania contratou, por R$ 21.198 em 24 meses, quatro licenças do Claude, um assistente de inteligência artificial da empresa Anthropic. A ferramenta será usada por uma equipe para redigir textos, automatizar tarefas e analisar dados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169627398",

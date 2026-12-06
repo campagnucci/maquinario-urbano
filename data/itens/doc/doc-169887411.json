@@ -1,6 +1,17 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:38:03-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra de TI pelo poder público, mas é uma renovação de rotina de valor pequeno, sem mudança de regras ou ampliação de vigilância ou de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Instituto de Previdência Municipal prorrogou por seis meses, de dezembro de 2026 a junho de 2027, o contrato de aluguel de notebooks e monitores com a empresa EMC Tecnologia, por cerca de R$ 324 mil. É uma renovação de rotina de equipamentos de informática para o órgão.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169887411",

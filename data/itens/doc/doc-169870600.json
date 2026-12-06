@@ -1,6 +1,17 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:31:51-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de ratificação de dívida de contrato de TI da prefeitura, mas é um ato de pagamento de obrigação antiga sem mudança de regra nem novo uso de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Mobilidade confirmou uma dívida de cerca de R$ 5,4 milhões com a PRODAM, empresa de tecnologia da prefeitura. O valor é referente a um reajuste de contrato de 2016 e deve ser pago até o fim de 2026.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169870600",

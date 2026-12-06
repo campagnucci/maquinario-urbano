@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:33:44-03:00",
+    "etiquetas": [
+      "educação",
+      "compras de ti"
+    ],
+    "justificativa": "Pode haver equipamento digital para escolas, mas o aviso não detalha os itens nem o valor, então o impacto é tangencial e limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Educação abriu uma compra de materiais permanentes, com item digital, para o recreio das férias de janeiro de 2027 em escolas da Penha. O edital não informa quais equipamentos serão comprados nem o valor.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169973732",

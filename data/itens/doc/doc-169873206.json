@@ -1,6 +1,17 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:37:19-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de renovação de rotina de compra de TI de valor baixo, tangencial ao interesse do observatório.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Controladoria Geral do Município renovou por mais 12 meses um contrato de certificados digitais SSL/TLS, usados para proteger a comunicação de equipamentos da prefeitura. O valor é pequeno, cerca de R$ 3,8 mil.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169873206",

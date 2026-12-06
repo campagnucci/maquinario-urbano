@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:25:35-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de contratação de mão de obra para recepção, sem tecnologia, dados ou vigilância eletrônica, e a palavra-chave apareceu por acaso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Fundação Paulistana autorizou a contratação de uma empresa para serviços de recepção por 12 meses, ao custo total de cerca de R$ 62,7 mil. O ato trata de serviço de portaria e recepção, sem componente tecnológico.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170044963",

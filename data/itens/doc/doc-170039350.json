@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:29:58-03:00",
+    "etiquetas": [],
+    "justificativa": "Compra comum de medicamentos, sem componente tecnológico, então a palavra-chave apareceu por acaso e o item fica fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria da Saúde abriu uma licitação para comprar dois medicamentos injetáveis, furosemida e isossorbida. Não há componente de tecnologia, dados ou vigilância envolvido.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "170039350",

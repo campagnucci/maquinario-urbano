@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:38:12-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ato de rotina de substituição de servidor em férias, sem componente de tecnologia, dados ou políticas digitais, por isso fica fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Portaria que designa uma servidora para substituir um chefe de núcleo da Fundação Paulistana durante suas férias, entre 21/12/2026 e 07/01/2027. Trata de rotina administrativa de pessoal, sem relação com tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "168903335",

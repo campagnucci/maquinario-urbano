@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:30:15-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "É uma compra de TI que envolve a custódia de dados do poder público, mas com valor baixo e alcance limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A SPObras contratou uma empresa para guardar cópias de segurança dos dados internos do órgão em nuvem, com proteção contra perda e ataques de sequestro de dados. O valor é pequeno, de cerca de R$ 12 mil.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "170059222",

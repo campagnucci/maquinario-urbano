@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:26:32-03:00",
+    "etiquetas": [],
+    "justificativa": "Compra pequena de eletrodomésticos comuns, sem relação com vigilância, dados, software ou serviços digitais, então a palavra-chave apareceu por acaso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Subprefeitura de Pirituba/Jaraguá comprou cafeteiras elétricas para uso administrativo, por R$ 1.966,80. É uma compra de material comum, sem componente tecnológico relevante.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170119683",

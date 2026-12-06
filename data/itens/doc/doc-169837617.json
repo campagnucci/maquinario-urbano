@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:36:37-03:00",
+    "etiquetas": [],
+    "justificativa": "Despacho individual sobre desconto de IPTU, sem componente de tecnologia, dados ou política pública digital, apenas apareceu na peneira por palavra-chave.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Decisão da Secretaria da Fazenda que nega pedido de desconto do IPTU de 2025 para um imóvel específico, porque o imposto não incide sobre o contribuinte. Trata de um caso individual de tributo, sem relação com tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169837617",

@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:30:35-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "É uma compra de equipamentos de TI para um centro de inteligência municipal, mas de valor pequeno e sem detalhes sobre o uso de dados ou vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura da Mooca comprou monitores, TVs, suportes e nobreaks para montar a sala do Centro de Inteligência Territorial, com gasto total de cerca de R$ 22 mil. Quatro outros itens, incluindo computadores, ficaram sem fornecedor.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "170075295",

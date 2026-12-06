@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:36:21-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se do cancelamento de um saldo pequeno e de rotina de um contrato de transporte interno, sem efeito relevante sobre políticas de tecnologia ou sobre dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O Instituto de Previdência Municipal cancelou o saldo de R$ 564,49 reservado para corridas de táxi por aplicativo, usadas no deslocamento de seus servidores. É um ajuste administrativo de rotina, sem mudança em regras ou dados da população.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169826306",

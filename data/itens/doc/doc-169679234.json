@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:35:10-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de cancelamento de saldo orçamentário de serviço de telefonia fixa, uma compra comum sem componente tecnológico relevante para o observatório.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho da Procuradoria Geral do Município que cancela saldos de notas de empenho de um contrato de telefonia fixa com a Telefônica. Trata de ajuste orçamentário de rotina, sem mudança de política.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169679234",

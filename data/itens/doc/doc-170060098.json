@@ -1,6 +1,17 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:30:22-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata-se de uma compra de grande valor ligada a um serviço público digital, e o cancelamento deixa em aberto uma nova licitação para o mesmo objeto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas arquivou a análise de uma licitação de R$ 790 milhões da Secretaria de Inovação para manter as unidades do programa Descomplica SP por cinco anos. A prefeitura cancelou o pregão depois que o Tribunal apontou riscos de preço alto e de falhas na operação.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "170060098",

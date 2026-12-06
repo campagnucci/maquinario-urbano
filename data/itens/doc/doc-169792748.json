@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:35:40-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de reconhecimento de rotina de instituições por igualdade racial, sem política, compra ou uso de tecnologia pelo poder público, por isso não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Resultado preliminar do Programa Selo Igualdade Racial 2026, que reconhece empresas e instituições com práticas de promoção da igualdade racial. Lista instituições habilitadas ou em renovação, sem tratar de tecnologia ou dados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169792748",

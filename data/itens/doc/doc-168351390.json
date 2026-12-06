@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:38:08-03:00",
+    "etiquetas": [],
+    "justificativa": "Despacho de processo individual de indicação de moradia, sem componente de tecnologia, dados pessoais em sistema ou política pública digital, portanto fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria de Habitação incluiu seis pessoas na lista de espera de um conjunto habitacional no Jaraguá e as retirou da demanda geral. É um ato administrativo individual, sem relação com tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "168351390",

@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:27:39-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de contratação de serviços operacionais de zeladoria e fiscalização, sem componente tecnológico, vigilância digital ou tratamento de dados, e a palavra-chave apareceu por acaso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Subprefeitura do Butantã abriu licitação para contratar 4 equipes de serviços gerais, com veículos e mão de obra, para remover comércio ambulante irregular, objetos abandonados e materiais de áreas públicas. O contrato dura 12 meses e a sessão será em 18/12/2026.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170167299",

@@ -1,6 +1,17 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:28:12-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de um aditamento de valor modesto em contrato de serviços de TI, mas mostra a compra de sistemas pela área de segurança e vale o acompanhamento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana aprovou um aumento de R$ 213 mil em um contrato com a PRODAM, empresa de tecnologia da prefeitura, para contratar mais horas de analistas de sistemas. O contrato total passa a ser de cerca de R$ 3,57 milhões.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170182795",

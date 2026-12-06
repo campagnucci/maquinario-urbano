@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:35:02-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de um processo individual de autuação e multa, sem componente de tecnologia, dados ou política pública digital, por isso não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Decisão administrativa que mantém uma multa de R$ 1.088,75 aplicada a uma empresa de transportes pela Agência Reguladora de Serviços Públicos. O texto é um ato de rotina de fiscalização, sem relação com tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169631963",

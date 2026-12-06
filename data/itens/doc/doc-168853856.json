@@ -1,6 +1,17 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:28:31-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Relevância baixa: a ata é majoritariamente sobre habitação e finanças, e o único ponto ligado a dados pessoais (item 8, política de privacidade) aparece só na pauta, sem deliberação visível no texto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A ata do conselho da SPDA trata sobretudo de habitação, garantias de parcerias público-privadas e contratos. A pauta inclui a ratificação de uma Política de Privacidade e Proteção de Dados, mas o trecho recebido termina antes dessa deliberação.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "168853856",

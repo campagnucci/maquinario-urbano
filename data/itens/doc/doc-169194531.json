@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:34:30-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata-se de compra de software de assinatura eletrônica pelo poder público, mas com valor baixo e caráter de rotina, o que deixa o item tangencial ao radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Spcine autorizou uma despesa de R$ 2.638,80 para contratar, por 12 meses, a empresa D4S para um serviço de assinatura eletrônica de documentos. É uma compra pequena e de rotina, mas usa tecnologia no funcionamento interno da administração.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169194531",

@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:36:43-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho individual de prestação de contas de viagem, sem componente tecnológico ou regulatório; a palavra-chave aparece apenas pelo nome do evento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Aprovação da prestação de contas de um adiantamento de R$ 2.136 para um servidor participar de um evento de inovação fora da cidade. É um ato de rotina administrativa, sem efeito sobre tecnologia ou dados da população.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169838517",

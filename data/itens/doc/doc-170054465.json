@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:30:05-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma compra de mobiliário hospitalar sem componente tecnológico, e a palavra-chave que a trouxe à peneira aparece apenas por tratar de equipamento de saúde.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria Municipal de Saúde analisou um recurso em uma licitação para compra de camas hospitalares e decidiu desclassificar a proposta de uma empresa por falta de documentos técnicos e sanitários. Trata-se de disputa de compra de equipamento hospitalar comum, sem componente de tecnologia digital, dados ou vigilância.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "170054465",

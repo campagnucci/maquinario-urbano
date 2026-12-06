@@ -1,6 +1,17 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:25:41-03:00",
+    "etiquetas": [
+      "educação"
+    ],
+    "justificativa": "Trata-se de um edital de rotina para preencher uma função ligada ao Laboratório de Educação Digital, com alcance tangencial a tecnologia na educação municipal.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Diretoria Regional de Educação Ipiranga abriu inscrições para um professor que vai orientar o uso de educação digital na EMEF Mal. Eurico Gaspar Dutra. As inscrições são feitas por e-mail nos dias 9, 10 e 11 de dezembro de 2026.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170049068",

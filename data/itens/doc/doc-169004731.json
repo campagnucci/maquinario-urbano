@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:28:33-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho sobre um caso individual de demanda habitacional, sem componente de tecnologia, dados abertos ou política digital, por isso não está no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria de Habitação trocou o nome de um beneficiário de uma vaga em um empreendimento habitacional da Major Paladino. Trata-se de uma decisão individual sobre um processo específico de moradia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "169004731",

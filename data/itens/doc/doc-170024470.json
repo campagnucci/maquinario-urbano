@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:29:38-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Há um pedido de tecnologia de fiscalização (tablets e drones) pela GCM, mas ainda é só uma solicitação de ofícios, sem contrato nem norma.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "Ata de reunião do conselho ambiental de São Mateus, em que a Guarda Civil Metropolitana pede tablets ligados ao sistema SPRegula para fiscalizar crimes ambientais. A guarda também relatou patrulhamento com drones, mas o conselho apenas encaminhou pedidos, sem compra ou regra aprovada.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "170024470",

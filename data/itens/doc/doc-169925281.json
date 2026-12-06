@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:32:36-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de processo individual de pequeno valor, atendendo a ordem judicial, sem efeito amplo sobre a população nem sobre dados ou regras de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria Municipal de Saúde autorizou a compra de um kit de gestão automatizada de insulina e sensores de glicose, cerca de R$ 26,6 mil, para cumprir uma ordem judicial. Trata-se de um caso individual, sem mudança de política pública.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169925281",

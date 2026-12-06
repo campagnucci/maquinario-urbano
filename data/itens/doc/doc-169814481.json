@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:36:07-03:00",
+    "etiquetas": [],
+    "justificativa": "É apenas um comunicado de rotina sobre a publicação de gravação de licitação de obra civil, sem componente tecnológico relevante para o observatório.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Subprefeitura de Pinheiros avisa que a gravação em vídeo da sessão de uma licitação para reformar uma área pública e criar uma horta na Rua Lisboa já está disponível no YouTube. O aviso é uma rotina de transparência e não trata de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169814481",

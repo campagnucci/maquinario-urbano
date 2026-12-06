@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:38:57-03:00",
+    "etiquetas": [],
+    "justificativa": "É um extrato de licença ambiental para uma obra residencial específica, sem componente de tecnologia, dados ou política pública digital.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Termo ambiental para corte de sete árvores em obra de uma residência na Vila Mariana, com compensação por plantio de mudas. Trata-se de licenciamento ambiental individual, sem relação com tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169643825",

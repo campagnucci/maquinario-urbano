@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:36:29-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ato ambiental de rotina sobre compensação de árvores e mudas, sem componente tecnológico, e a palavra-chave que o trouxe à peneira aparece apenas por acaso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Certificado da Secretaria do Verde confirmando que o Metrô cumpriu obrigações ambientais de compensação por árvores e área de preservação ligadas à Linha 17-Ouro. Não trata de tecnologia, dados ou vigilância.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169831832",

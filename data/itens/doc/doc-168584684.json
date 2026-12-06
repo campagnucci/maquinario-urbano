@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:28:24-03:00",
+    "etiquetas": [],
+    "justificativa": "Obra civil de revitalização urbana, sem vigilância, dados, software ou compra de TI, portanto fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Subprefeitura Freguesia do Ó/Brasilândia abriu licitação para obra de revitalização e melhorias de um espaço público na Rua Rendeira do Campinho, no Jd. Vista Alegre. Não há componente tecnológico na contratação.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "168584684",

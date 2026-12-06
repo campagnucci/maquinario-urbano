@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:30:27-03:00",
+    "etiquetas": [],
+    "justificativa": "Compra de material gráfico comum, sem componente tecnológico, por valor pequeno, por isso não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A São Paulo Turismo contratou uma gráfica por R$ 4.680 para imprimir blocos de anotação usados em um encontro de grêmios estudantis. Não há tecnologia, dados ou vigilância envolvidos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "170068974",

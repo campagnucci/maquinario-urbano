@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:38:00-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de compra de material hospitalar comum, sem componente tecnológico, e de um ato de rotina de análise de amostras, por isso não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Comunicado da Secretaria Municipal de Saúde sobre a análise de amostras de swab com álcool 70% e toucas cirúrgicas, itens de consumo comum, em pregão eletrônico. A análise será feita em 03/12/2026, das 14:30 às 15:00.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169887271",

@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:26:53-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É um contrato de tecnologia de alto valor (acima de R$ 10 milhões) que mantém sistemas usados pelo poder público, embora o texto não detalhe quais dados ou serviços esses sistemas tratam.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Secretaria do Verde e do Meio Ambiente contratou a Prodam por cerca de R$ 14,6 milhões para manter e atualizar os sistemas de informática do órgão por 12 meses. O contrato vai de dezembro de 2026 a dezembro de 2027.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170135693",

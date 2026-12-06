@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:34:23-03:00",
+    "etiquetas": [],
+    "justificativa": "Decisão individual de multa em processo administrativo, sem componente tecnológico, de vigilância ou de dados; a palavra-chave apareceu por acaso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Agência Reguladora de Serviços Públicos multou uma UPA (unidade de pronto atendimento) da zona leste em R$ 17.920,27 por uma infração administrativa. O texto é uma decisão de rotina de fiscalização e não trata de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "168466250",

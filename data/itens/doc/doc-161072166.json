@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:28:20-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho individual de concessão de benefício habitacional, sem política, compra ou uso de tecnologia pelo poder público, e a palavra-chave que o trouxe à peneira aparece por acaso ou só menciona registros administrativos de rotina.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho da Secretaria de Habitação que concede auxílio aluguel e auxílio mudança a uma moradora em situação de vulnerabilidade. Trata-se de um caso individual, sem relação com tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "161072166",

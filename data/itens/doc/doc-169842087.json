@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:28:53-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É uma renovação de rotina de manutenção de software municipal, de valor pequeno, por isso entra no radar só como tema de baixa prioridade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura renova por mais 12 meses, a partir de janeiro de 2027, o contrato de manutenção do sistema PRONIM, usado para controlar receitas e o patrimônio público. O custo previsto é de cerca de R$ 252 mil.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "169842087",

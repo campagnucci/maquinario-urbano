@@ -1,6 +1,17 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:35:24-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É um contrato de TI com a Prodam, mas se trata de um reajuste de rotina por índice de inflação, sem mudança de regras ou novo uso de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria do Verde e do Meio Ambiente reajustou por índice de inflação (IPC-FIPE) um contrato de tecnologia com a Prodam, empresa de TI da prefeitura. O texto não detalha o serviço nem o valor do reajuste.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169741310",

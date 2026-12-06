@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:32:12-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de rotina para atender um processo judicial individual, com valor pequeno e sem política ou tecnologia de alcance público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria Municipal de Saúde autorizou a compra de 30 sensores médicos Guardian 4 por R$ 14.640,00, por meio de ata de registro de preços. A compra atende a uma ordem judicial específica.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169909477",

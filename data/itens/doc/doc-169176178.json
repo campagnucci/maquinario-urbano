@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:31:15-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho sobre um processo individual de benefício habitacional, sem componente de tecnologia, dados em escala ou política pública digital.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho individual da Secretaria de Habitação que concede auxílio aluguel de R$ 600 a um morador e o inclui na fila de moradia definitiva. Trata-se de decisão sobre um caso específico, sem efeito sobre tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169176178",

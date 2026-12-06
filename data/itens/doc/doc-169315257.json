@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:28:43-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de despacho de processo individual com multa pequena e de rotina, sem mudança de regra nem impacto direto na população, por isso fica fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria Municipal de Saúde aplicou multa de R$ 1.411,90 à empresa SONDA PROCWORK por serviços de TI prestados abaixo do esperado em junho de 2026. É um despacho de rotina sobre um processo individual de contrato.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "169315257",

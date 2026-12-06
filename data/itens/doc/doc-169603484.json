@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:34:53-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ato orçamentário de rotina; a única parte ligada a tecnologia é uma suplementação pequena e sem efeito direto sobre políticas digitais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Decreto que remaneja R$ 29,9 milhões do orçamento municipal entre áreas como obras hospitalares, dívida e serviços. Inclui uma pequena verba de R$ 665 mil para serviços de tecnologia da informação.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169603484",

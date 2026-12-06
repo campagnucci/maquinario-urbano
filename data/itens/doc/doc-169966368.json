@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:33:30-03:00",
+    "etiquetas": [],
+    "justificativa": "Compra de equipamento de escritório de valor baixo, sem componente tecnológico relevante para o observatório.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Subprefeitura de Santo Amaro comprou um projetor multimídia e uma tela de projeção retrátil para o auditório, por R$ 4.652,99. É uma compra pequena e de equipamento comum, sem componente de dados ou vigilância.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169966368",

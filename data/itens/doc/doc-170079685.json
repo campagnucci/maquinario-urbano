@@ -1,6 +1,19 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:30:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura",
+      "ia e algoritmos"
+    ],
+    "justificativa": "O relatório é de rotina, mas traz compras de TI do poder público municipal, incluindo nuvem, infraestrutura e um serviço com inteligência artificial, por isso vale acompanhar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda pagou em novembro de 2026 vários contratos de tecnologia, como nuvem da Amazon (AWS), manutenção de servidores e energia de backup, somando cerca de R$ 4,7 milhões. Um dos contratos também inclui desenvolvimento de sistemas com inteligência artificial e análise de dados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "170079685",

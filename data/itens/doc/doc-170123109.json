@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:26:38-03:00",
+    "etiquetas": [],
+    "justificativa": "É um comunicado administrativo de rotina sobre documentação de um imóvel, sem componente de tecnologia, dados pessoais ou vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Coordenadoria do Patrimônio Histórico pede à associação Miyagui Kenjinkai que entregue plantas assinadas de um processo de regularização na Rua Fagundes, 152. Se não entregar em 15 dias, o processo será encerrado.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170123109",

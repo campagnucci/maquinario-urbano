@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:27:29-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata de contratação de limpeza predial sem componente tecnológico, então a palavra-chave apareceu por acaso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Fundação Paulistana suspendeu um pregão eletrônico para contratar serviços de limpeza e conservação de prédios. A nova data ou decisão sobre o processo será divulgada depois.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170158036",

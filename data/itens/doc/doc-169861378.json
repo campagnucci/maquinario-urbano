@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:37:10-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma rescisão de contrato de aluguel de imóvel, sem componente de tecnologia, dados ou vigilância, por isso não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria de Segurança Urbana autorizou o encerramento antecipado do aluguel de um imóvel no Centro Histórico e o pagamento de R$ 815 mil à empresa dona do prédio, somando multa, reparos e limpeza de fachada. Trata-se de um ato administrativo de locação de imóvel, sem relação com tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169861378",

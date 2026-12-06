@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:36:49-03:00",
+    "etiquetas": [],
+    "justificativa": "Não está no radar: a menção a audiências por videoconferência e Microsoft Teams é meio operacional e não trata de política ou compra de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho da Corregedoria da Guarda Civil Metropolitana que intima servidores e advogados para depoimentos e defesas em processos administrativos disciplinares. Trata de procedimentos internos de pessoal, sem relação com tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169843453",

@@ -1,6 +1,17 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:33:35-03:00",
+    "etiquetas": [
+      "educação"
+    ],
+    "justificativa": "Trata de tecnologia na educação, mas é um edital pontual de seleção de uma função em uma única escola, com efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A escola EMEF Professor Adolfino de Arruda Castanho, no Butantã, abriu inscrições para o cargo de Professor Orientador de Educação Digital, que apoia o uso de tecnologia nas aulas. As inscrições vão de 2 a 8 de dezembro de 2026, por e-mail.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169971931",

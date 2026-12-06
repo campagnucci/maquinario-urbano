@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:34:02-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "saúde digital"
+    ],
+    "justificativa": "Trata de coleta biométrica de bebês e mães pelo poder público, uma mudança que envolve dados pessoais sensíveis e vale acompanhar de perto, apesar de o item ser apenas uma pauta de votação.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A pauta da sessão inclui um projeto que levaria coleta de impressões digitais e biometria de recém-nascidos e mães em maternidades públicas, vinculando os dados de cada bebê ao da mãe. A votação do projeto está prevista para esta sessão, e o texto tem substitutivo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169984396",

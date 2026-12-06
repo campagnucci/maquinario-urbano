@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:28:41-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma compra de café por adesão a ata de preços, sem componente tecnológico, vigilância ou tratamento de dados, portanto fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria de Inovação e Tecnologia autorizou a compra de 1.200 pacotes de café torrado e moído, no valor de R$ 32.904,00, por adesão a uma ata de preços já existente. Trata-se de compra de material comum, sem componente tecnológico.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "169280359",

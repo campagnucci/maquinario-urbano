@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:30:50-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de uso de IA generativa por um órgão municipal, mas é uma compra pequena e o despacho é apenas procedimental.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Direitos Humanos vai contratar duas licenças do ChatGPT Plus por 24 meses para apoiar redação, automação de tarefas e análise de dados. Este documento é apenas a convocação da empresa para assinar o termo do contrato.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "170079342",

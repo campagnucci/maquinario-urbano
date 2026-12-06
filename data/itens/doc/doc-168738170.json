@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:28:26-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ato administrativo de rotina sobre nomeação de membros de comissão hospitalar, sem componente de tecnologia, dados ou políticas digitais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Portaria que atualiza os membros da Comissão de Residência Médica do Hospital Municipal Maternidade Escola. Trata da composição interna e das rotinas de reuniões de um colegiado de ensino médico.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "168738170",

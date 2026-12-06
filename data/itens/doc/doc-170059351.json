@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:30:18-03:00",
+    "etiquetas": [],
+    "justificativa": "É um caso de compra de equipamento hospitalar mecânico sem componente tecnológico, com decisão rotineira sobre um único item de licitação.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Recurso de uma disputa de pregão da Secretaria da Saúde para compra de camas hospitalares, que pede a desclassificação de uma empresa por falta de documentos técnicos. Trata de exigências sanitárias e de documentação, sem tecnologia digital, dados ou sistemas envolvidos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "170059351",

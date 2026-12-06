@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:27:43-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Envolve instalação de câmeras que gravam em espaço público e compra de software de monitoramento pelo poder público, mesmo que temporária e de valor não informado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Turis abriu uma contratação emergencial para instalar e operar câmeras de monitoramento, com gravação e software, na Avenida Paulista durante o Réveillon 2026/27. Trata-se de vigilância por vídeo em espaço público, mas limitada a um evento e a um período curto.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170169674",

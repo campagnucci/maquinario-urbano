@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:34:04-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra de tecnologia conectada pelo poder público com efeito real, mas de escopo e valor limitados, e pode gerar coleta de dados sobre o uso do prédio.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Governo de São Paulo contratou, por R$ 975 mil em 12 meses, uma empresa para alugar sensores e um sistema automático de controle de prédio no Edifício Matarazzo. O sistema usa a Internet das Coisas, ou seja, aparelhos conectados que medem e ajustam o ambiente.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169984566",

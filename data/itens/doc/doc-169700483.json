@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:35:17-03:00",
+    "etiquetas": [],
+    "justificativa": "Crédito adicional orçamentário de rotina, em que a palavra-chave aparece sem qualquer política ou compra de tecnologia envolvida.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Decreto que remaneja R$ 3,27 milhões do orçamento municipal entre áreas como guias e sarjetas, atenção básica de saúde e administração. Trata-se de ajuste orçamentário de rotina, sem componente tecnológico.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169700483",

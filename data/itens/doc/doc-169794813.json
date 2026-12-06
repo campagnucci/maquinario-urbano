@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:35:57-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "mobilidade e apps"
+    ],
+    "justificativa": "O decreto é, na maior parte, um remanejamento orçamentário, mas destina quase R$ 15 milhões à manutenção e operação do SMGO, um sistema de monitoramento com câmeras e dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura abre R$ 273 milhões em crédito extra para despesas de várias áreas, sobretudo transporte por ônibus. Parte do dinheiro vai para o sistema municipal de monitoramento e gestão do trânsito (SMGO), que usa câmeras e dados para controlar o tráfego.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169794813",

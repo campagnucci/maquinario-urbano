@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:32:06-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ato de rotina de contratação de professores, sem componente de tecnologia, dados ou vigilância, por isso não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Comunicado da Diretoria Regional de Educação do Butantã que convoca candidatos aprovados em processo seletivo para contratação temporária de professores de português. Trata de rotina de pessoal, sem tecnologia envolvida.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169904256",

@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:39:00-03:00",
+    "etiquetas": [],
+    "justificativa": "É ato de rotina de contratação de professores, sem componente tecnológico, dados pessoais em escala ou política de tecnologia, então não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Comunicado da DRE Butantã que convoca dois candidatos aprovados em processo seletivo para contratação temporária de professores de Português. Trata de rotina de pessoal, sem relação com tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:51-03:00",
   "data": "2026-11-30",
   "documento": "169671706",

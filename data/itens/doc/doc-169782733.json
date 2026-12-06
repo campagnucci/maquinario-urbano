@@ -1,6 +1,17 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:35:35-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata da organização de como uma empresa pública municipal de transporte vai proteger dados pessoais da população, o que interessa ao observatório, embora seja um ato administrativo com efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A SPTrans, empresa que cuida do transporte por ônibus em São Paulo, escolheu as pessoas responsáveis por cuidar dos dados pessoais usados pela empresa, com um titular e um substituto. Também criou um grupo de trabalho para montar regras internas de proteção de dados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169782733",

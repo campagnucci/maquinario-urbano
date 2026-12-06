@@ -1,6 +1,17 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:27:02-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra de software em nuvem pelo poder público paulistano, mas o documento é um esclarecimento de rotina sobre datas de uma renovação, sem valor informado e com impacto limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A SPTrans, empresa de transporte da prefeitura, esclareceu prazos de uma licitação para renovar o uso do Google Workspace, pacote de e-mail, documentos e colaboração online. O contrato deve começar em 29/12/2026 e durar 12 meses.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170137152",

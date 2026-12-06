@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:31:33-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de processo individual sobre multa por atraso de fornecimento, sem componente tecnológico nem impacto em políticas de tecnologia na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria Municipal de Saúde aplicou multa de R$ 5.017,00 a uma empresa por atraso na entrega de produtos já contratados. É uma decisão sobre um processo individual de fornecimento, sem efeito sobre tecnologia ou dados da população.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:57-03:00",
   "data": "2026-12-02",
   "documento": "169750777",

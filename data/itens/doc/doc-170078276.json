@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:30:46-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma renovação de contrato de rotina, sem componente tecnológico descrito no texto, e o valor fica abaixo do limiar de R$ 10 milhões para alta relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Subprefeitura de Pinheiros prorrogou por 12 meses um contrato com a empresa HANATTEC, de cerca de R$ 5,25 milhões ao ano. O extrato não descreve o serviço, e o nome sugere algo ambiental, não digital.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:04-03:00",
   "data": "2026-12-03",
   "documento": "170078276",

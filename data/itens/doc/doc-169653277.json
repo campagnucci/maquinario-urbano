@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:25:07-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata da incorporação de um sistema de câmeras de vigilância pelo poder público, mas com valor pequeno e efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Assistência Social recebeu por doação uma central de monitoramento com 16 câmeras, avaliada em cerca de R$ 7,5 mil. Os equipamentos passam a integrar o patrimônio municipal.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "169653277",

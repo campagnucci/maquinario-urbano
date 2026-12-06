@@ -1,6 +1,18 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:36:35-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra pública de equipamento com câmera e transmissão remota, o que tem potencial de vigilância, embora o valor e a finalidade de uso não estejam informados no aviso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Subprefeitura de M'Boi Mirim vai comprar um drone com câmera de alta resolução e transmissão a longa distância, por dispensa de licitação eletrônica. A disputa de preços está marcada para 02/12/2026.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:12:55-03:00",
   "data": "2026-12-01",
   "documento": "169832533",

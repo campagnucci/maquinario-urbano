@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:24:56-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho individual de encerramento de cooperação sobre patrimônio imobiliário, sem política, compra ou uso de tecnologia pelo poder público, e o tema de aplicativos aparece apenas tangencialmente.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Subprefeitura da Lapa encerrou um termo de cooperação com a associação AMMATE, que reúne motoristas e motociclistas de aplicativo. O despacho é um ato administrativo de rotina sobre o uso de imóvel municipal e não trata de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "165331267",

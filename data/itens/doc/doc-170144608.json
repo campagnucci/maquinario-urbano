@@ -1,6 +1,15 @@
 {
   "autores": [],
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-06T02:27:20-03:00",
+    "etiquetas": [],
+    "justificativa": "Ato de processo administrativo individual sem componente tecnológico; a palavra-chave aparece apenas por acaso no contexto de prestação de contas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho de rotina da Controladoria que decreta a revelia de uma creche num processo de responsabilização e pede documentos de prestação de contas à Secretaria da Educação. Não trata de tecnologia, dados ou compras de TI.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-06T02:13:10-03:00",
   "data": "2026-12-04",
   "documento": "170144608",
