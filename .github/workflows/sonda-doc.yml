@@ -10,21 +10,13 @@ jobs:
       - name: baixar
         run: |
           set +e
-          mkdir out; cd out
-          B=https://diariooficial.prefeitura.sp.gov.br
-          C="-sSL -m 60 -A Mozilla/5.0 -b cj -c cj"
-          curl $C -w "qd1 %{http_code}\n" -o qd1.json "https://api.queridodiario.ok.org.br/gazettes?territory_ids=3550308&size=3&sort_by=descending_date"
-          curl $C -w "qd2 %{http_code}\n" -o qd2.json "https://queridodiario.ok.org.br/api/gazettes?territory_ids=3550308&size=3&sort_by=descending_date"
-          curl $C -w "qd3 %{http_code}\n" -o qd3.json "https://api.queridodiario.ok.org.br/cities?city_name=Paulo"
-          curl $C -w "spiders %{http_code}\n" -o spiders.json "https://api.github.com/repos/okfn-brasil/querido-diario/contents/data_collection/gazette/spiders/sp"
-          curl $C -w "inicio %{http_code}\n" -o inicio.html "$B/md_epubli_controlador.php?acao=inicio"
-          curl $C -w "edicao %{http_code}\n" -o edicao.html "$B/md_epubli_controlador.php?acao=edicao_consultar&dta=04%2F12%2F2026"
-          curl $C -w "edicaoA %{http_code}\n" -o edicaoA.html "$B/md_epubli_controlador.php?acao=edicao_consultar&formato=A"
-          curl $C -w "materias %{http_code}\n" -o materias.html "$B/md_epubli_controlador.php?acao=materias_pesquisar"
-          curl $C -w "aberto %{http_code}\n" -o aberto.html "$B/md_epubli_controlador.php?acao=diario_aberto&formato=A"
-          for j in inicio request funcoes; do curl $C -o $j.js "$B/js/$j.js"; done
-          ls -la
-          for f in qd1.json qd2.json qd3.json; do echo "=== $f"; head -c 1500 $f; echo; done
-          echo "=== spiders"; grep -o '"name": *"sp_sao[^"]*"' spiders.json
-          for f in edicao.html edicaoA.html materias.html aberto.html; do echo "=== $f"; iconv -f latin1 -t utf8 $f | sed -n '/<body/,$p' | sed 's/<script/\n<script/g' | grep -v '^\s*$' | head -c 12000; echo; done
-          for f in inicio.js request.js funcoes.js; do echo "=== $f"; head -c 5000 $f; echo; done
+          B=https://diariooficial.prefeitura.sp.gov.br/md_epubli_controlador.php
+          C="-sSL -m 180 -A Mozilla/5.0 -b cj -c cj"
+          conta() { echo "$1: $(wc -c < $2) bytes, artigos=$(grep -o 'class="publicacao"' $2 | wc -l), edicoes=$(grep -o '<option value="[0-9]*"[^>]*>[^<]*' $2 | tr '\n' ' ')"; grep -o 'edicaotitulo">[^<]*' $2; }
+          curl $C -w "%{http_code} %{time_total}s\n" -o a.html "$B?acao=diario_aberto&formato=A&numEdicao=15071"; conta diario_aberto a.html
+          curl $C -w "%{http_code} %{time_total}s\n" -o b.html "$B?acao=edicao_consultar&formato=A&numEdicao=15071"; conta edicao_num b.html
+          curl $C -w "%{http_code} %{time_total}s\n" -o c.html "$B?acao=edicao_consultar&dta=03%2F12%2F2026"; conta dia03 c.html
+          curl $C -w "%{http_code} %{time_total}s\n" -o d.html -d "hdnDtaEdicao=04%2F12%2F2026&hdnTipoEdicao=C&hdnBolEdicaoGerada=false&hdnIdEdicao=15071" "$B?acao=edicao_consultar"; conta post d.html
+          echo "=== estrutura c.html"; iconv -f latin1 -t utf8 c.html | grep -o '<h1 class="veiculoSecao">[^<]*\|<h2 class="orgao"[^>]*>[^<]*\|<h4 class="tipoDocumento"><span>[^<]*' | sort | uniq -c | sort -rn | head -60
+          echo "=== artigo exemplo"; iconv -f latin1 -t utf8 c.html | grep -o '<article class="publicacao">.\{0,3000\}' | sed -n '5p;40p' | sed 's/<[^>]*>/ /g' | tr -s ' ' | cut -c1-1500
+          echo "=== js"; iconv -f latin1 -t utf8 c.html | grep -o 'numEdicao[^"]\{0,80\}\|acao=[a-z_]*' | sort -u | head -40
