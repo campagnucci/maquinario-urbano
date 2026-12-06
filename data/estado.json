@@ -12,6 +12,14 @@
     "ultima_coleta": "2026-12-05",
     "ultima_execucao": "2026-12-05T22:36:50-03:00"
   },
+  "orcamento": {
+    "erro": null,
+    "fonte": "csv",
+    "referencia": "2026-12",
+    "status": "ok",
+    "ultima_coleta": "2026-12-06",
+    "ultima_execucao": "2026-12-06T01:43:15-03:00"
+  },
   "pncp": {
     "atualizados": 2,
     "coletados": 38,

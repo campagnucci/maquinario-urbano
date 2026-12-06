@@ -296,16 +296,18 @@ def ler_csv(origem: str) -> list[dict]:
     return linhas
 
 
-def _mes_csv(linhas: list[dict]) -> int:
+def _data_csv(linhas: list[dict]) -> str | None:
+    """Data de extração da base (DD/MM/AAAA -> AAAA-MM-DD). DataFinal é sempre 31/12, então não serve."""
+    from datetime import datetime as _dt
     for ln in linhas:
-        d = ln.get("data_final") or ""
-        for fmt in ("%Y-%m-%d", "%d/%m/%Y"):
-            try:
-                from datetime import datetime as _dt
-                return _dt.strptime(d[:10], fmt).month
-            except ValueError:
-                continue
-    return hoje_sp().month
+        for campo in ("data_extracao", "data_final"):
+            d = (ln.get(campo) or "")[:10]
+            for fmt in ("%d/%m/%Y", "%Y-%m-%d"):
+                try:
+                    return _dt.strptime(d, fmt).date().isoformat()
+                except ValueError:
+                    continue
+    return None
 
 
 def recortes_csv(linhas: list[dict], ano: int) -> dict:
@@ -332,8 +334,13 @@ def ipca_anual(inicio: int, fim: int) -> dict[str, float]:
         with urllib.request.urlopen(req, timeout=60) as r:
             serie = json.loads(r.read().decode("utf-8"))
     except Exception as e:  # noqa: BLE001 — sem IPCA, o site mostra valores nominais
-        log.warning("IPCA indisponível (%s); histórico fica nominal", e)
+        log.warning("IPCA indisponível (%s); mantenho o que já estava no histórico", e)
         return {}
+    return ipca_de_serie(serie)
+
+
+def ipca_de_serie(serie: list[dict]) -> dict[str, float]:
+    """Compõe a série mensal [{data: DD/MM/AAAA, valor: "0,33"}] em variação anual, só para anos completos."""
     fatores: dict[str, float] = defaultdict(lambda: 1.0)
     meses: dict[str, int] = defaultdict(int)
     for p in serie:
@@ -367,9 +374,9 @@ def atualizar_historico(ano: int, mes: int, dados: dict, anteriores: dict[str, d
     hist = ler_json(SAIDA / "historico.json", {}) or {}
     anos_hist = hist.setdefault("anos", {})
     anos_hist.update(anteriores)
-    anos_hist[str(ano)] = {**{k: dados["totais"][k] for k in ("ti", "servicos_ti", "smit")}, "parcial_ate_mes": mes if mes < 12 else None}
+    anos_hist[str(ano)] = {**{k: dados["totais"][k] for k in ("ti", "servicos_ti", "smit")}, "parcial_ate_mes": mes if ano >= hoje_sp().year else None}
     anos_int = sorted(int(a) for a in anos_hist)
-    ipca = ipca_anual(anos_int[0], ano) if anos_int else {}
+    ipca = (ipca_anual(anos_int[0], ano) if anos_int else {}) or hist.get("ipca") or {}
     if ipca:
         hist["ipca"] = ipca
         hist["deflator"] = deflatores(anos_int, ipca)
@@ -397,17 +404,19 @@ def pelo_csv(origem: str, origem_hist: str | None, ano: int | None) -> tuple[int
     anos = sorted({int(ln["exercicio"]) for ln in linhas if ln["exercicio"].isdigit()})
     ano = ano or (anos[-1] if anos else hoje_sp().year)
     r = recortes_csv(linhas, ano)
-    mes = _mes_csv(linhas)
+    data_base = _data_csv([ln for ln in linhas if ln["exercicio"] == str(ano)])
+    mes = int(data_base[5:7]) if data_base and data_base[:4] == str(ano) else 12
     dados = montar(ano, mes, r["orgaos"], r["acoes"], r["smit"], r["ti"], r["servicos_ti"], r["smit_linhas"], None,
                    "Base de execução orçamentária, Secretaria Municipal de Planejamento e Eficiência")
+    dados["data_base"] = data_base
     anteriores = {}
     if origem_hist:
         todas = ler_csv(origem_hist)
         for a in sorted({int(ln["exercicio"]) for ln in todas if ln["exercicio"].isdigit()}):
             if int(CFG.get("historico_desde", 2015)) <= a < ano:
                 ra = recortes_csv(todas, a)
-                anteriores[str(a)] = {"ti": somar(ra["ti"]), "servicos_ti": somar(ra["servicos_ti"]),
-                                      "smit": somar(ra["smit_linhas"]) if ra["smit"] else None}
+                anteriores[str(a)] = {k: (somar(ls) if ls else None) for k, ls in
+                                      (("ti", ra["ti"]), ("servicos_ti", ra["servicos_ti"]), ("smit", ra["smit_linhas"]))}
     return ano, mes, dados, anteriores
 
 

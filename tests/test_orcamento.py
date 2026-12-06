@@ -31,8 +31,8 @@ class TestCSV(unittest.TestCase):
         self.assertEqual(len(r["ti"]), 2)            # subfunção 126
         self.assertEqual(len(r["servicos_ti"]), 3)   # elemento 40, inclusive em ação de educação
         self.assertEqual(len(r["smit_linhas"]), 2)
-        d = sof.montar(2026, sof._mes_csv(self.linhas), r["orgaos"], r["acoes"], r["smit"], r["ti"], r["servicos_ti"], r["smit_linhas"], None, "teste")
-        self.assertEqual(d["mes"], 11)
+        d = sof.montar(2026, 11, r["orgaos"], r["acoes"], r["smit"], r["ti"], r["servicos_ti"], r["smit_linhas"], None, "teste")
+        self.assertEqual(sof._data_csv(self.linhas), "2026-12-05")
         self.assertEqual(d["totais"]["ti"]["orcado_atualizado"], 1_400_000.0)
         self.assertEqual(d["totais"]["smit"]["liquidado"], 900_000.0)
         self.assertIsNone(d["totais"]["prodam"])

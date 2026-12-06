@@ -1,0 +1,304 @@
+{
+  "anos": {
+    "2015": {
+      "servicos_ti": null,
+      "smit": null,
+      "ti": {
+        "congelado": 201900547.41,
+        "empenhado": 503655088.9,
+        "liquidado": 369591847.72,
+        "orcado_atualizado": 630535526.6,
+        "orcado_inicial": 568165199.0,
+        "pago": 365939707.07
+      }
+    },
+    "2016": {
+      "servicos_ti": null,
+      "smit": null,
+      "ti": {
+        "congelado": 236799699.45,
+        "empenhado": 574931075.24,
+        "liquidado": 459323898.3,
+        "orcado_atualizado": 660872214.3,
+        "orcado_inicial": 575874514.0,
+        "pago": 451527224.37
+      }
+    },
+    "2017": {
+      "servicos_ti": null,
+      "smit": {
+        "congelado": 14298599.32,
+        "empenhado": 42261168.53,
+        "liquidado": 37451156.48,
+        "orcado_atualizado": 52135020.9,
+        "orcado_inicial": 53541219.0,
+        "pago": 36896892.1
+      },
+      "ti": {
+        "congelado": 228032387.48,
+        "empenhado": 529059379.67,
+        "liquidado": 382604090.43,
+        "orcado_atualizado": 648259235.47,
+        "orcado_inicial": 559423169.0,
+        "pago": 365841496.91
+      }
+    },
+    "2018": {
+      "servicos_ti": null,
+      "smit": {
+        "congelado": 81554066.64,
+        "empenhado": 98298757.35,
+        "liquidado": 90895303.99,
+        "orcado_atualizado": 130449678.67,
+        "orcado_inicial": 156779521.0,
+        "pago": 88347657.63
+      },
+      "ti": {
+        "congelado": 368369898.66,
+        "empenhado": 491536728.61,
+        "liquidado": 375149754.92,
+        "orcado_atualizado": 585123098.18,
+        "orcado_inicial": 634976030.0,
+        "pago": 358342347.08
+      }
+    },
+    "2019": {
+      "servicos_ti": {
+        "congelado": 80256803.26,
+        "empenhado": 474146864.37,
+        "liquidado": 361554749.84,
+        "orcado_atualizado": 515562539.12,
+        "orcado_inicial": 518664250.0,
+        "pago": 351324580.27
+      },
+      "smit": {
+        "congelado": 26650878.96,
+        "empenhado": 166989590.72,
+        "liquidado": 120534428.05,
+        "orcado_atualizado": 181322184.34,
+        "orcado_inicial": 121273450.0,
+        "pago": 118892804.04
+      },
+      "ti": {
+        "congelado": 95922818.2,
+        "empenhado": 618203205.32,
+        "liquidado": 443246319.85,
+        "orcado_atualizado": 664075522.01,
+        "orcado_inicial": 590711880.0,
+        "pago": 431751350.64
+      }
+    },
+    "2020": {
+      "servicos_ti": {
+        "congelado": 71855243.7,
+        "empenhado": 552703518.27,
+        "liquidado": 426783584.23,
+        "orcado_atualizado": 640464760.12,
+        "orcado_inicial": 614645497.0,
+        "pago": 420099523.87
+      },
+      "smit": {
+        "congelado": 7647103.22,
+        "empenhado": 117218249.9,
+        "liquidado": 95577917.07,
+        "orcado_atualizado": 126359859.83,
+        "orcado_inicial": 124620222.0,
+        "pago": 94427461.65
+      },
+      "ti": {
+        "congelado": 80359737.07,
+        "empenhado": 1327199940.3,
+        "liquidado": 495826998.22,
+        "orcado_atualizado": 1414739098.6,
+        "orcado_inicial": 685585399.0,
+        "pago": 488183468.84
+      }
+    },
+    "2021": {
+      "servicos_ti": {
+        "congelado": 45369776.85,
+        "empenhado": 705243409.7,
+        "liquidado": 501621913.04,
+        "orcado_atualizado": 789694792.94,
+        "orcado_inicial": 726841358.0,
+        "pago": 494713250.32
+      },
+      "smit": {
+        "congelado": 28051351.0,
+        "empenhado": 117949721.56,
+        "liquidado": 101424109.9,
+        "orcado_atualizado": 140052138.37,
+        "orcado_inicial": 145142000.0,
+        "pago": 100907456.32
+      },
+      "ti": {
+        "congelado": 61193689.79,
+        "empenhado": 827871013.37,
+        "liquidado": 593198783.68,
+        "orcado_atualizado": 930574754.51,
+        "orcado_inicial": 793577103.0,
+        "pago": 585341843.43
+      }
+    },
+    "2022": {
+      "servicos_ti": {
+        "congelado": 54025252.24,
+        "empenhado": 1016573265.29,
+        "liquidado": 686840143.83,
+        "orcado_atualizado": 1212246691.25,
+        "orcado_inicial": 901421080.0,
+        "pago": 661980115.8
+      },
+      "smit": {
+        "congelado": 3900000.0,
+        "empenhado": 213142743.34,
+        "liquidado": 164753210.51,
+        "orcado_atualizado": 234084823.08,
+        "orcado_inicial": 168199538.0,
+        "pago": 161365370.7
+      },
+      "ti": {
+        "congelado": 29639789.32,
+        "empenhado": 1381895365.07,
+        "liquidado": 814416807.65,
+        "orcado_atualizado": 1739605302.67,
+        "orcado_inicial": 983416277.0,
+        "pago": 786140298.21
+      }
+    },
+    "2023": {
+      "servicos_ti": {
+        "congelado": 135660554.46,
+        "empenhado": 1137838454.2,
+        "liquidado": 839613474.98,
+        "orcado_atualizado": 1260936227.04,
+        "orcado_inicial": 1288610178.0,
+        "pago": 820994979.33
+      },
+      "smit": {
+        "congelado": 13794603.83,
+        "empenhado": 230001733.77,
+        "liquidado": 183326320.62,
+        "orcado_atualizado": 234346916.82,
+        "orcado_inicial": 255727903.0,
+        "pago": 179236335.03
+      },
+      "ti": {
+        "congelado": 118549740.63,
+        "empenhado": 1432897296.92,
+        "liquidado": 1016909205.79,
+        "orcado_atualizado": 1529019458.04,
+        "orcado_inicial": 1449603636.0,
+        "pago": 998312495.16
+      }
+    },
+    "2024": {
+      "servicos_ti": {
+        "congelado": 495028222.22,
+        "empenhado": 1367455147.79,
+        "liquidado": 1171874490.74,
+        "orcado_atualizado": 1469873476.81,
+        "orcado_inicial": 1454962683.0,
+        "pago": 1165568567.27
+      },
+      "smit": {
+        "congelado": 83122070.83,
+        "empenhado": 276823105.06,
+        "liquidado": 263435921.03,
+        "orcado_atualizado": 282279300.75,
+        "orcado_inicial": 231790834.0,
+        "pago": 263180225.01
+      },
+      "ti": {
+        "congelado": 564188233.3,
+        "empenhado": 1614043154.68,
+        "liquidado": 1395467624.62,
+        "orcado_atualizado": 1719034709.32,
+        "orcado_inicial": 1592427538.0,
+        "pago": 1388099310.26
+      }
+    },
+    "2025": {
+      "servicos_ti": {
+        "congelado": 648177003.49,
+        "empenhado": 1561162496.11,
+        "liquidado": 1338762383.78,
+        "orcado_atualizado": 1610029987.69,
+        "orcado_inicial": 1629119181.0,
+        "pago": 1283662633.85
+      },
+      "smit": {
+        "congelado": 75832379.56,
+        "empenhado": 289488319.36,
+        "liquidado": 262165855.26,
+        "orcado_atualizado": 289952823.0,
+        "orcado_inicial": 273187717.0,
+        "pago": 262122509.21
+      },
+      "ti": {
+        "congelado": 721024731.32,
+        "empenhado": 1965636164.0,
+        "liquidado": 1691384286.46,
+        "orcado_atualizado": 2013954945.49,
+        "orcado_inicial": 1865505491.0,
+        "pago": 1636373485.17
+      }
+    },
+    "2026": {
+      "parcial_ate_mes": 12,
+      "servicos_ti": {
+        "congelado": 331609412.85,
+        "empenhado": 1788650264.27,
+        "liquidado": 1388302428.29,
+        "orcado_atualizado": 2051002736.42,
+        "orcado_inicial": 2071258651.0,
+        "pago": 1305419173.29
+      },
+      "smit": {
+        "congelado": 42317493.4,
+        "empenhado": 282880415.96,
+        "liquidado": 221372834.63,
+        "orcado_atualizado": 289366184.9,
+        "orcado_inicial": 301245685.0,
+        "pago": 210658969.09
+      },
+      "ti": {
+        "congelado": 279071838.05,
+        "empenhado": 1967463677.6,
+        "liquidado": 1518042560.83,
+        "orcado_atualizado": 2179923825.4,
+        "orcado_inicial": 2006037170.0,
+        "pago": 1424952553.73
+      }
+    }
+  },
+  "atualizado_em": "2026-12-06T01:43:16-03:00",
+  "deflator": {
+    "2015": 1.647668,
+    "2016": 1.550191,
+    "2017": 1.50581,
+    "2018": 1.451446,
+    "2019": 1.391527,
+    "2020": 1.331384,
+    "2021": 1.209677,
+    "2022": 1.143527,
+    "2023": 1.093017,
+    "2024": 1.042644,
+    "2025": 1.0,
+    "2026": 1.0,
+    "_base": 2025
+  },
+  "ipca": {
+    "2015": 0.106735,
+    "2016": 0.062881,
+    "2017": 0.029473,
+    "2018": 0.037455,
+    "2019": 0.04306,
+    "2020": 0.045173,
+    "2021": 0.100611,
+    "2022": 0.057848,
+    "2023": 0.046211,
+    "2024": 0.048313,
+    "2025": 0.042644
+  }
+}

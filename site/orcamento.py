@@ -193,6 +193,11 @@ def pagina_orcamento(pagina: Callable[..., str], d: dict, hist: dict) -> str:
     extraido = (d.get("extraido_em") or "")[:10]
     extraido_fmt = "/".join(reversed(extraido.split("-"))) if extraido else "—"
 
+    if d.get("data_base"):
+        periodo = "execução até " + "/".join(reversed(d["data_base"].split("-")))
+    else:
+        periodo = f"execução até {MESES[mes - 1]} · extraído em {extraido_fmt}"
+
     cartoes = []
     for chave in ("ti", "smit", "servicos_ti", "prodam"):
         if tot.get(chave) is None:
@@ -218,7 +223,7 @@ def pagina_orcamento(pagina: Callable[..., str], d: dict, hist: dict) -> str:
     linhas_acoes = "".join(
         f'<tr><td>{e(a["orgao"])}</td><td><span class="mono">{e(a["cod"])}</span> {e(a["nome"])}</td><td>{mi(a["orcado_atualizado"])}</td>'
         f'<td>{mi(a["empenhado"])}</td><td>{mi(a["liquidado"])}</td><td>{pct(a["liquidado"], a["orcado_atualizado"])}</td></tr>'
-        for a in acoes[:40]
+        for a in acoes[:20]
     )
     prodam = sorted((o for o in orgaos if (o.get("prodam") or {}).get("empenhado")), key=lambda o: -o["prodam"]["empenhado"])
     linhas_prodam = "".join(
@@ -242,7 +247,7 @@ def pagina_orcamento(pagina: Callable[..., str], d: dict, hist: dict) -> str:
 
     corpo = f"""
 <section class="col-principal orc" aria-labelledby="orc">
-<div class="titulo-secao"><h1 class="titulo-pagina" id="orc">Orçamento de tecnologia</h1><span>{ano}, execução até {MESES[mes - 1]} · extraído em {extraido_fmt}</span></div>
+<div class="titulo-secao"><h1 class="titulo-pagina" id="orc">Orçamento de tecnologia</h1><span>{ano} · {periodo}</span></div>
 <p class="muted" style="margin:0;max-width:760px">Quanto a Prefeitura de São Paulo reservou para tecnologia e quanto disso já virou gasto. Orçado atualizado é o valor autorizado depois de remanejamentos; empenhado é o que já foi comprometido com fornecedores; liquidado é o serviço ou bem entregue e atestado.</p>
 <div class="orc-cartoes">{"".join(cartoes)}</div>
 {legenda_exec()}
