@@ -53,6 +53,14 @@ python site/build.py && python -m http.server -d _site
 
 Variáveis: `ANTHROPIC_API_KEY` (classificação), `MODELO_LLM` (padrão `claude-haiku-5-5`), `PNCP_ESFERAS` (padrão `M`; use `M,E` para incluir órgãos estaduais na capital), `JANELA_INICIAL_DIAS` (padrão 30), `MAX_CLASSIFICAR` (padrão 400 por execução).
 
+## Orçamento de tecnologia
+
+`maquinario/sof.py` gera `data/orcamento/AAAA.json` e `data/orcamento/historico.json`, que viram a página `orcamento.html` (gerada por `site/orcamento.py`, com gráficos em SVG). Recortes em `config/orcamento.json`: subfunção 126 (Tecnologia da Informação), Secretaria de Inovação e Tecnologia, elemento 40 (serviços de TI contratados) e empenhos com a Prodam.
+
+- **Fonte principal:** API-SOF v4 da Secretaria da Fazenda, com token da Vitrine de APIs no secret `SOF_TOKEN`.
+- **Fonte alternativa:** base de execução da SEPLAN em CSV (sem credores, então sem o recorte da Prodam). Defina as variáveis `ORCAMENTO_CSV` e `ORCAMENTO_CSV_HISTORICO` (caminho ou URL) ou rode `python -m maquinario.sof --csv basedadosexecucao_2026.csv --csv-historico basedadosexecucaoconsolidados_2026.csv`.
+- O histórico é corrigido pelo IPCA (série 433 do Banco Central). Sem IPCA, fica nominal.
+
 ## Se um portal bloquear o GitHub
 
 Os runners do GitHub ficam fora do Brasil. Se a Câmara ou o PNCP passarem a recusar as conexões, o passo de coleta mostra o erro e o site continua no ar com os dados anteriores. Plano B: rodar a mesma rotina no droplet, com um cron que faz `git pull`, `python -m maquinario.pipeline` e `git push`; o Actions segue só publicando.

@@ -56,6 +56,16 @@ jobs:
             python -m maquinario.pipeline
           fi
 
+      - name: Orçamento de tecnologia (API-SOF ou base CSV)
+        if: github.event.inputs.so_classificar != 'true'
+        continue-on-error: true
+        timeout-minutes: 20
+        env:
+          SOF_TOKEN: ${{ secrets.SOF_TOKEN }}
+          ORCAMENTO_CSV: ${{ vars.ORCAMENTO_CSV }}
+          ORCAMENTO_CSV_HISTORICO: ${{ vars.ORCAMENTO_CSV_HISTORICO }}
+        run: python -m maquinario.sof
+
       - name: Salvar dados no repositório
         if: always()
         run: |

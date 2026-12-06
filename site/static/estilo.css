@@ -158,3 +158,29 @@ select.filtro { padding-right: 32px; }
 .rodape b { color: #fff; font-weight: 500; }
 .rodape .nome { font-weight: 700; font-size: 20px; color: #fff; }
 .rodape a { color: #A9BBF5; font-weight: 500; }
+
+/* orçamento */
+.orc { gap: 28px; }
+.orc-cartoes { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.orc-cartao { display: flex; flex-direction: column; gap: 8px; padding: 20px; }
+.orc-cartao h3 { margin: 0; font-size: 15px; font-weight: 500; color: var(--tinta-2); }
+.orc-cartao b { font-size: 30px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.1; }
+.orc-cartao span { font-size: 13px; color: var(--tinta-2); }
+.orc-cartao p { margin: 0; font-size: 12px; }
+.barra-exec { display: block; width: 100%; height: 14px; }
+.orc-legenda { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--tinta-2); margin-top: -12px; }
+.orc-legenda i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.orc-ranking { display: flex; flex-direction: column; gap: 10px; }
+.orc-linha { display: grid; grid-template-columns: minmax(160px, 260px) 1fr auto; gap: 12px; align-items: center; font-size: 14px; }
+.orc-barra { display: block; width: calc(var(--frac) * 100%); min-width: 4px; }
+.orc-valor { white-space: nowrap; }
+.orc-hist { width: 100%; height: auto; font-family: var(--mono); font-size: 11px; fill: var(--tinta-2); }
+.orc-hist .orc-rotulo { font-family: Roboto, system-ui, sans-serif; font-size: 13px; fill: var(--tinta); }
+.orc-ponto:hover circle:last-of-type { r: 6; }
+.orc-tabela summary { cursor: pointer; color: var(--azul); font-size: 14px; }
+.orc-rolagem { overflow-x: auto; }
+.orc-tab, .orc-tabela table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.orc-tab th, .orc-tab td, .orc-tabela th, .orc-tabela td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--trilho); vertical-align: top; }
+.orc-tab td:nth-child(n+3), .orc-tabela td:nth-child(n+2) { font-family: var(--mono); font-size: 13px; white-space: nowrap; }
+.orc-tab th, .orc-tabela th { font-weight: 500; color: var(--tinta-2); font-size: 13px; }
+@media (max-width: 700px) { .orc-linha { grid-template-columns: 1fr; gap: 4px; } }
