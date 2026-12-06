@@ -8,6 +8,7 @@ Filtramos por codigoMunicipioIbge=3550308 (São Paulo) e, por padrão, só órg�
 from __future__ import annotations
 
 import os
+import time
 from datetime import date
 
 from .common import ErroColeta, agora_sp, data_iso, http_json, log
@@ -33,6 +34,11 @@ MODALIDADES = {
 }
 
 # M = municipal, E = estadual, F = federal. Use PNCP_ESFERAS=M,E para incluir órgãos estaduais na capital.
+# Orçamento de tempo da coleta (a API do PNCP costuma ser lenta). Ao estourar, a coleta fica "parcial"
+# e a próxima execução retoma da mesma data.
+MAX_MINUTOS = float(os.environ.get("PNCP_MAX_MINUTOS", "15"))
+parcial = False
+
 ESFERAS = set((os.environ.get("PNCP_ESFERAS") or "M").upper().split(","))
 
 
@@ -47,11 +53,13 @@ def _paginas(modalidade: int, inicio: date, fim: date):
             "pagina": pagina,
             "tamanhoPagina": TAMANHO_PAGINA,
         }
-        resp = http_json(BASE, params)
+        t0 = time.monotonic()
+        resp = http_json(BASE, params, timeout=40)
         if not resp or not resp.get("data"):
             return
-        yield resp["data"]
         total = int(resp.get("totalPaginas") or 1)
+        log.info("pncp: modalidade %s, página %d de %d (%.1fs)", modalidade, pagina, total, time.monotonic() - t0)
+        yield resp["data"]
         if pagina >= total:
             return
         pagina += 1
@@ -97,12 +105,22 @@ def para_item(c: dict) -> dict:
 
 
 def coletar(inicio: date, fim: date) -> list[dict]:
+    global parcial
+    parcial = False
+    limite = time.monotonic() + MAX_MINUTOS * 60
     itens: dict[str, dict] = {}
     falhas = 0
     for cod, nome in MODALIDADES.items():
+        if time.monotonic() > limite:
+            parcial = True
+            log.warning("pncp: orçamento de %s min esgotado antes da modalidade %s; coleta parcial", MAX_MINUTOS, cod)
+            break
         log.info("pncp: modalidade %s (%s)", cod, nome)
         try:
             for pagina in _paginas(cod, inicio, fim):
+                if time.monotonic() > limite:
+                    parcial = True
+                    break
                 for c in pagina:
                     esfera = ((c.get("orgaoEntidade") or {}).get("esferaId") or "").upper()
                     if ESFERAS and esfera and esfera not in ESFERAS:

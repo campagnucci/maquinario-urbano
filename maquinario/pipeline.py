@@ -20,6 +20,8 @@ from .common import DADOS, ESTADO, ErroColeta, agora_sp, caminho_item, carregar_
 
 FONTES = {"camara": camara, "pncp": pncp}
 JANELA_INICIAL = int(os.environ.get("JANELA_INICIAL_DIAS", "30"))
+# O PNCP é mais lento e volumoso: na primeira coleta, olha uma janela menor.
+JANELA_INICIAL_FONTE = {"pncp": int(os.environ.get("JANELA_INICIAL_PNCP", "7"))}
 MAX_CLASSIFICAR = int(os.environ.get("MAX_CLASSIFICAR", "400"))
 
 
@@ -31,7 +33,7 @@ def janela(estado: dict, fonte: str, desde: date | None, ate: date | None) -> tu
     if ultima:
         # Um dia de sobreposição para pegar publicações tardias.
         return date.fromisoformat(ultima) - timedelta(days=1), fim
-    return fim - timedelta(days=JANELA_INICIAL), fim
+    return fim - timedelta(days=JANELA_INICIAL_FONTE.get(fonte, JANELA_INICIAL)), fim
 
 
 def coletar_fonte(nome: str, inicio: date, fim: date) -> dict:
@@ -98,7 +100,12 @@ def main(argv: list[str] | None = None) -> int:
             registro = {"ultima_execucao": agora_sp().isoformat(timespec="seconds"), "janela": [inicio.isoformat(), fim.isoformat()]}
             try:
                 registro.update(coletar_fonte(nome, inicio, fim))
-                registro.update(status="ok", ultima_coleta=fim.isoformat(), erro=None)
+                if getattr(FONTES[nome], "parcial", False):
+                    # Não avança a data: a próxima execução retoma desta janela.
+                    registro.update(status="parcial", ultima_coleta=(estado.get(nome) or {}).get("ultima_coleta"), erro="tempo esgotado")
+                    print(f"::warning title={nome}::coleta parcial (tempo esgotado); será retomada na próxima execução")
+                else:
+                    registro.update(status="ok", ultima_coleta=fim.isoformat(), erro=None)
                 if registro["coletados"] == 0 and fim.weekday() < 5:
                     print(f"::warning title={nome}::nenhum item coletado num dia útil; confira se a fonte mudou ou bloqueou o acesso")
             except ErroColeta as e:
