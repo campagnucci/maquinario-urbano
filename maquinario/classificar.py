@@ -117,3 +117,67 @@ def classificar(item: dict) -> dict | None:
         "em": agora_sp().isoformat(timespec="seconds"),
         "revisado": False,
     }
+
+
+# ---------- caixa alta ----------
+
+SIGLAS = {"SP", "PL", "PDL", "PR", "PLO", "GCM", "CET", "SPTRANS", "PRODAM", "SUS", "UBS", "AMA", "CEU", "CEI", "EMEF", "EMEI",
+          "CPF", "CNPJ", "IPTU", "ISS", "TI", "TIC", "LGPD", "IA", "PNCP", "SMIT", "SME", "SMS", "SF", "SGM", "TCM", "TCMSP",
+          "PMSP", "CMSP", "ALESP", "RFB", "SN", "HM", "UPA", "CAPS", "GPS", "LED", "CFTV", "SAAS", "WI-FI", "5G", "IOT", "RG"}
+MINUSCULAS = {"a", "o", "as", "os", "e", "de", "da", "do", "das", "dos", "em", "no", "na", "nos", "nas", "por", "para",
+              "com", "sem", "ao", "aos", "à", "às", "ou", "um", "uma"}
+
+
+def em_caixa_alta(texto: str) -> bool:
+    letras = [ch for ch in texto or "" if ch.isalpha()]
+    return len(letras) >= 12 and sum(ch.isupper() for ch in letras) / len(letras) > 0.8
+
+
+def caixa_normal_simples(texto: str) -> str:
+    """Correção sem IA: minúsculas, maiúscula no início das frases e siglas conhecidas preservadas."""
+    import re
+
+    def palavra(m):
+        p = m.group(0)
+        if p.upper() in SIGLAS or re.fullmatch(r"[IVXLC]+", p) and len(p) <= 4 and p not in ("I", "C", "L"):
+            return p.upper()
+        return p.lower()
+
+    t = re.sub(r"[\wÀ-ÿ-]+", palavra, texto)
+    return re.sub(r"(^|[.!?]\s+)([a-zà-ÿ])", lambda m: m.group(1) + m.group(2).upper(), t)
+
+
+class TextoCorrigido(BaseModel):
+    titulo: str = Field(description="o título reescrito em caixa alta e baixa")
+    texto: str = Field(description="o texto reescrito em caixa alta e baixa (vazio se não recebido)")
+
+
+SISTEMA_CAIXA = """Você recebe textos oficiais (ementas de projetos de lei e objetos de licitações) escritos todo em MAIÚSCULAS.
+Reescreva-os em caixa alta e baixa, como no português corrente: maiúscula só no início das frases, em nomes próprios
+(pessoas, lugares, órgãos, programas, leis, como "Hospital Municipal Parelheiros", "Smart Sampa", "Guarda Civil Metropolitana",
+"Secretaria Municipal da Fazenda", "Lei nº 13.766") e siglas em maiúsculas (PL, GCM, CPF, TI, SUS). Não mude, corte nem
+acrescente nenhuma palavra, número ou pontuação: só a caixa das letras."""
+
+
+def corrigir_caixa(titulo: str, texto: str = "") -> tuple[str, str]:
+    """Devolve (titulo, texto) em caixa normal. Usa o modelo quando há chave; senão, a correção simples."""
+    if disponivel():
+        import anthropic
+
+        try:
+            resp = _client().messages.parse(
+                model=MODELO,
+                max_tokens=4000,
+                system=SISTEMA_CAIXA,
+                messages=[{"role": "user", "content": f"TÍTULO:\n{titulo}\n\nTEXTO:\n{texto}"}],
+                output_format=TextoCorrigido,
+            )
+            out = resp.parsed_output
+            # Aceita só se o modelo não mudou nada além da caixa.
+            if resp.stop_reason != "refusal" and out and out.titulo.lower() == titulo.lower():
+                novo_texto = out.texto if texto and out.texto.lower() == texto.lower() else caixa_normal_simples(texto)
+                return out.titulo, novo_texto
+            log.warning("correção de caixa pelo modelo alterou o texto; usando a correção simples")
+        except anthropic.APIError as e:
+            log.warning("correção de caixa pelo modelo falhou: %s", e)
+    return caixa_normal_simples(titulo), caixa_normal_simples(texto)

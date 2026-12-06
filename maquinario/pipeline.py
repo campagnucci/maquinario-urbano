@@ -80,6 +80,28 @@ def repeneirar() -> int:
     return removidos
 
 
+def corrigir_caixa_alta() -> int:
+    """Reescreve em caixa alta e baixa títulos e textos que vieram todos em maiúsculas (guarda o original)."""
+    n = 0
+    for it in carregar_itens():
+        tit, txt = it.get("titulo") or "", it.get("texto") or ""
+        if not (classificar.em_caixa_alta(tit) or classificar.em_caixa_alta(txt)):
+            continue
+        novo_tit, novo_txt = classificar.corrigir_caixa(tit if classificar.em_caixa_alta(tit) else tit,
+                                                        txt if classificar.em_caixa_alta(txt) else "")
+        if not classificar.em_caixa_alta(tit):
+            novo_tit = tit
+        if not classificar.em_caixa_alta(txt):
+            novo_txt = txt
+        it.setdefault("original", {"titulo": tit, "texto": txt})
+        it["titulo"], it["texto"] = novo_tit, novo_txt
+        gravar_json(caminho_item(it["id"], it["fonte"]), it)
+        n += 1
+    if n:
+        log.info("caixa alta corrigida em %d itens", n)
+    return n
+
+
 def classificar_pendentes() -> list[str]:
     """Classifica itens sem classificação. Devolve ids relevantes de relevância alta ou média (fila de revisão)."""
     if not classificar.disponivel():
@@ -139,6 +161,7 @@ def main(argv: list[str] | None = None) -> int:
             estado[nome] = registro
 
     repeneirar()
+    corrigir_caixa_alta()
     altas = [] if args.sem_ia else classificar_pendentes()
     gravar_json(ESTADO, estado)
     gravar_json(DADOS / "novos-revisar.json", altas)
