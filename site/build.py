@@ -622,7 +622,7 @@ def indice_analises(lista: list, por_id: dict, variante: str = "a") -> str:
     if not lista:
         corpo = '<section class="col-principal"><h1 class="titulo-pagina">Análises</h1><p class="vazio">Os primeiros textos chegam em breve.</p></section>'
         return pagina("análises", corpo, nivel=n, atual="analises")
-    apres = "Leituras curtas e críticas sobre o que aparece no Radar: o que muda, para quem e por que prestar atenção."
+    apres = "Leituras curtas e críticas sobre o que aparece no Radar: o que pode mudar, para quem e por que prestar atenção."
     if variante == "a":
         topo, resto = lista[0], lista[1:]
         itens_topo = "".join(item_mini(por_id[i], n) for i in topo.itens[:3] if i in por_id)
@@ -818,7 +818,7 @@ def bloco_pilares(n_radar: int, dias: int) -> str:
         ("#radar", "Radar", f"{n_radar}", f"itens nos últimos {dias} dias",
          "O que entrou na Câmara, no Diário Oficial e nas compras, separado por robôs e classificado por relevância."),
         ("analises/index.html", "Análises", f"{len(ANALISES)}", "leituras publicadas" if len(ANALISES) != 1 else "leitura publicada",
-         "Leituras curtas e críticas: o que muda, para quem e por que prestar atenção."),
+         "Leituras curtas e críticas: o que pode mudar, para quem e por que prestar atenção."),
         ("orcamento.html", "Orçamento", reais(ti, curto=True) if ti else "—", f"orçados para TI em {orc.get('ano', hoje_sp().year)}",
          "Quanto a cidade gasta com tecnologia, ano a ano."),
     ]
