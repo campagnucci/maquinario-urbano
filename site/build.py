@@ -84,10 +84,24 @@ def classe_rel(it: dict) -> tuple[str, str]:
     return f"relevância {r}", {"alta": "tag-alta", "média": "tag-media"}.get(r, "tag-baixa")
 
 
+def sem_caixa_alta(t: str) -> str:
+    letras = [c for c in t if c.isalpha()]
+    if letras and sum(c.isupper() for c in letras) / len(letras) > 0.7:
+        t = t.lower()
+        t = t[:1].upper() + t[1:]
+    return t
+
+
+def atividade(it: dict) -> str:
+    """Data da movimentação mais recente: apresentação ou último evento de tramitação."""
+    datas = [it.get("data") or ""] + [(ev.get("data") or "")[:10] for ev in it.get("eventos") or []]
+    return max(datas)
+
+
 def titulo(it: dict) -> str:
-    """Título para exibição, sem o 'e dá outras providências' de praxe."""
+    """Título para exibição, sem caixa alta e sem o 'e dá outras providências' de praxe."""
     import re
-    t = (it.get("titulo") or "").strip()
+    t = sem_caixa_alta((it.get("titulo") or "").strip().strip("“”\""))
     return re.sub(r",?\s*e d[aá] outras provid[eê]ncias\.?$", ".", t, flags=re.I).replace("..", ".")
 
 
@@ -96,6 +110,11 @@ def resumo(it: dict) -> str:
     if c.get("resumo"):
         return c["resumo"]
     t = (it.get("texto") or "").strip()
+    tit = (it.get("titulo") or "").strip()
+    if t.startswith(tit[:80]):
+        # não repete o título; se o título foi cortado, o resto do texto começaria no meio de uma palavra
+        t = "" if len(tit) >= 300 else t[len(tit):].strip()
+    t = sem_caixa_alta(t)
     return (t[:220] + "…") if len(t) > 220 else t
 
 
@@ -188,11 +207,11 @@ def cartao_item(it: dict, nivel: str = "") -> str:
     data_rel = c.get("relevancia", "pendente") if c else "pendente"
     valor = f" · {reais(it['valor'], curto=True)}" if it.get("valor") else ""
     return f"""<a class="item" href="{url_item(it, nivel)}" data-fonte="{it['fonte']}" data-rel="{e(data_rel)}" data-temas="{e('|'.join(slug_tema(t) for t in etiquetas(it)))}" data-busca="{e((it.get('titulo','') + ' ' + (it.get('orgao_autor') or '') + ' ' + it.get('referencia','')).lower())}">
-<div class="item-meta"><span class="tag {cls}">{e(rot)}</span><span class="mono">{dm(it.get('data'))}</span></div>
+<div class="item-meta"><span class="tag {cls}">{e(rot)}</span><span class="mono">{dm(atividade(it))}</span></div>
 <div class="item-corpo">
 <span class="mono">{e(it.get('referencia'))}</span>
 <span class="item-titulo">{e(titulo(it))}</span>
-<span class="item-resumo">{e(resumo(it))}</span>
+{f'<span class="item-resumo">{e(resumo(it))}</span>' if resumo(it) else ''}
 <span class="item-tags"><span class="tag tag-sm {rel_cls}">{e(rel)}</span>{tags}<span>· {e(it.get('status'))}{e(valor)}</span></span>
 </div>
 </a>"""
@@ -216,16 +235,16 @@ def botoes_fonte(contagem: Counter) -> str:
 def visiveis(itens: list[dict]) -> list[dict]:
     """Itens que vão ao ar: classificados como relevantes ou ainda não classificados."""
     vis = [it for it in itens if (it.get("classificacao") or {}).get("relevante", True)]
-    return sorted(vis, key=lambda it: (it.get("data") or "", it["id"]), reverse=True)
+    return sorted(vis, key=lambda it: (atividade(it), it["id"]), reverse=True)
 
 
 def home(itens: list[dict]) -> str:
     hoje = hoje_sp()
     dias = int(SITE.get("dias_radar", 7))
     corte = (hoje - timedelta(days=dias)).isoformat()
-    radar = [it for it in itens if (it.get("data") or "") >= corte]
+    radar = [it for it in itens if atividade(it) >= corte]
     segunda = (hoje - timedelta(days=hoje.weekday())).isoformat()
-    semana = [it for it in itens if (it.get("data") or "") >= segunda]
+    semana = [it for it in itens if atividade(it) >= segunda]
     pls = sum(1 for it in semana if it["fonte"] == "camara")
     compras = [it for it in semana if it["fonte"] == "pncp"]
     soma = sum(it.get("valor") or 0 for it in compras)
@@ -283,7 +302,7 @@ def home(itens: list[dict]) -> str:
 <div class="cartao semana">
 <h2>Nesta semana</h2>
 <div class="numeros">
-<div class="numero"><b>{pls}</b><span>projetos de lei no radar</span></div>
+<div class="numero"><b>{pls}</b><span>projetos de lei com movimentação</span></div>
 <div class="numero"><b>{len(compras)}</b><span>compras de tecnologia</span></div>
 <div class="numero"><b>{reais(soma, curto=True) if soma else "R$ 0"}</b><span>em contratações publicadas</span></div>
 <div class="numero"><b>{altas}</b><span>itens de relevância alta</span></div>
