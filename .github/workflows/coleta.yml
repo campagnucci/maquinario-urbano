@@ -76,7 +76,12 @@ jobs:
             echo "nada novo"
           else
             git commit -m "dados: coleta de $(TZ=America/Sao_Paulo date +%F)"
-            git push
+            # A coleta leva até 45 min; se algo entrou na main nesse meio tempo (um merge, uma edição pelo
+            # GitHub), traz as mudanças antes de enviar, em vez de perder a coleta inteira.
+            for n in 1 2 3; do
+              git pull --rebase --no-edit origin main && git push && break
+              echo "push recusado; nova tentativa ($n)"; sleep 10
+            done
           fi
 
       - name: Abrir fila de revisão (relevância alta e média)
