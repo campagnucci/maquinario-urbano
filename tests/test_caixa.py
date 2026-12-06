@@ -20,6 +20,26 @@ class TestCaixa(unittest.TestCase):
         with mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": ""}):
             self.assertEqual(classificar.corrigir_caixa("MEDICAMENTOS DIVERSOS")[0], "Medicamentos diversos")
 
+    def test_resposta_cortada_nao_derruba(self):
+        # o modelo devolveu JSON cortado (limite de saída): usa a correção simples em vez de quebrar a coleta
+        import pydantic
+
+        class M(pydantic.BaseModel):
+            x: int
+
+        try:
+            M.model_validate_json('{"x": ')
+        except pydantic.ValidationError as e:
+            erro = e
+        cliente = mock.Mock()
+        cliente.messages.parse.side_effect = erro
+        with mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "x"}), mock.patch.object(classificar, "_client", return_value=cliente):
+            self.assertEqual(classificar.corrigir_caixa("MEDICAMENTOS DIVERSOS")[0], "Medicamentos diversos")
+            cliente.messages.parse.reset_mock()
+            # texto longo nem vai para o modelo
+            classificar.corrigir_caixa("TÍTULO", "PALAVRA " * 500)
+            cliente.messages.parse.assert_not_called()
+
 
 if __name__ == "__main__":
     unittest.main()

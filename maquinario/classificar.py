@@ -169,10 +169,15 @@ Reescreva-os em caixa alta e baixa, como no português corrente: maiúscula só 
 acrescente nenhuma palavra, número ou pontuação: só a caixa das letras."""
 
 
+MAX_CAIXA_MODELO = 3000  # caracteres de título + texto
+
+
 def corrigir_caixa(titulo: str, texto: str = "") -> tuple[str, str]:
     """Devolve (titulo, texto) em caixa normal. Usa o modelo quando há chave; senão, a correção simples."""
-    if disponivel():
+    # Textos longos (comuns no Diário Oficial) podem estourar o limite de saída e voltar cortados: correção simples.
+    if disponivel() and len(titulo) + len(texto) <= MAX_CAIXA_MODELO:
         import anthropic
+        import pydantic
 
         try:
             resp = _client().messages.parse(
@@ -188,6 +193,7 @@ def corrigir_caixa(titulo: str, texto: str = "") -> tuple[str, str]:
                 novo_texto = out.texto if texto and out.texto.lower() == texto.lower() else caixa_normal_simples(texto)
                 return out.titulo, novo_texto
             log.warning("correção de caixa pelo modelo alterou o texto; usando a correção simples")
-        except anthropic.APIError as e:
-            log.warning("correção de caixa pelo modelo falhou: %s", e)
+        except (anthropic.APIError, pydantic.ValidationError) as e:
+            # ValidationError: resposta cortada ou JSON inválido; não pode derrubar a coleta.
+            log.warning("correção de caixa pelo modelo falhou: %s", str(e)[:200])
     return caixa_normal_simples(titulo), caixa_normal_simples(texto)
