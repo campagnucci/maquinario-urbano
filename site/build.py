@@ -6,6 +6,7 @@ Uso: python site/build.py [--saida _site]
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import shutil
@@ -17,6 +18,14 @@ from html import escape
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
+
+
+def versao(nome: str) -> str:
+    """Hash curto do arquivo estático, para o navegador não usar CSS/JS antigo do cache depois de uma publicação."""
+    return hashlib.sha256((RAIZ / "site" / "static" / nome).read_bytes()).hexdigest()[:10]
+
+
+V_CSS, V_JS = versao("estilo.css"), versao("filtros.js")
 sys.path.insert(0, str(RAIZ))
 
 from maquinario.common import CONFIG, ESTADO, FUSO_SP, carregar_itens, hoje_sp, ler_json  # noqa: E402
@@ -161,7 +170,7 @@ def pagina(titulo: str, corpo: str, *, nivel: str = "", atual: str = "", descric
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&amp;family=Roboto+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{nivel}estilo.css">
+<link rel="stylesheet" href="{nivel}estilo.css?v={V_CSS}">
 <link rel="alternate" type="application/rss+xml" title="{e(nome)}" href="{nivel}feed.xml">
 {extra_head}
 </head>
@@ -194,7 +203,7 @@ def pagina(titulo: str, corpo: str, *, nivel: str = "", atual: str = "", descric
 <div><b>método</b><span>Resumos marcados como automáticos são gerados por IA e revisados por amostragem. Todo item leva à fonte oficial.</span><a href="{nivel}sobre.html">como classificamos · correções</a><a href="{nivel}feed.xml">rss</a></div>
 </div>
 </footer>
-<script src="{nivel}filtros.js" defer></script>
+<script src="{nivel}filtros.js?v={V_JS}" defer></script>
 </body>
 </html>
 """
