@@ -468,8 +468,14 @@ def ficha(it: dict, todos: list[dict]) -> str:
 def sobre() -> str:
     termos_url = f"https://github.com/{REPO}/blob/main/config/palavras-chave.txt" if REPO else ""
     corpo = f"""<article class="prosa">
-<h1 class="titulo-pagina">Sobre e método</h1>
-<p>O <strong>maquinário urbano</strong> é um observatório de políticas de tecnologia em São Paulo. Acompanhamos projetos de lei, atos e contratações que tratam de vigilância, dados pessoais, inteligência artificial, governo digital, conectividade e compras de TI na cidade.</p>
+<h1 class="titulo-pagina">Tecnologias são escolhas. E elas estão acontecendo o tempo todo na cidade.</h1>
+<p>Câmeras que reconhecem rostos, aplicativos que decidem quem é atendido primeiro, contratos de nuvem que guardam os dados de milhões de pessoas. Muitas decisões que moldam a vida em São Paulo hoje passam por tecnologia, e quase sempre longe dos olhos de quem mora na cidade. Elas estão espalhadas em projetos de lei, editais, decretos e contratos que pouca gente tem tempo de ler — e, mesmo que tenha tempo, dificilmente conseguirá entender.</p>
+<p>Com o <strong>maquinário urbano</strong>, proponho um experimento de reunir essas peças num lugar só. Todo dia, robôs leem fontes oficiais selecionadas, separam o que é política de tecnologia e trazem para cá, sempre com link para o documento original. Em cima disso vem a leitura humana: o que importa, o que mudou e o que merece atenção.</p>
+<h2>Quem faz</h2>
+<p>Este é um projeto pessoal meu, Fernanda Campagnucci. Sou cidadã de São Paulo, já estive dentro da máquina pública como servidora e quero acompanhar o que acontece na cidade em que nasci, vivo e trabalho. Como pesquisadora e especialista em políticas públicas de tecnologia, quero também contribuir com análises e ajudar colegas pesquisadores e jornalistas a encontrar pautas nesse emaranhado que são as políticas do digital urbano.</p>
+<p>Como faço no meu tempo livre, o projeto será incrementado aos poucos. Colaborações ou parcerias serão bem-vindas, podemos conversar!</p>
+<h2>Para quem é</h2>
+<p>Para quem pesquisa, reporta ou fiscaliza, e para qualquer pessoa que queira saber quem está programando a cidade. Também pode ajudar gestores públicos que estão querendo pensar políticas de tecnologia melhores para a cidade. Os dados são abertos: dá para baixar tudo, assinar por RSS e reaproveitar, citando a fonte.</p>
 <h2>De onde vêm os dados</h2>
 <ul>
 <li><strong>Câmara Municipal de São Paulo:</strong> web service público SPLegis, consultado todos os dias (projetos apresentados e eventos de tramitação).</li>
