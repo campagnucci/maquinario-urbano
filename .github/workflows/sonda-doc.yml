@@ -7,17 +7,22 @@ jobs:
   sonda:
     runs-on: ubuntu-latest
     steps:
-      - name: Querido Diário
+      - name: baixar
         run: |
           set +e
-          curl -s -m 40 "https://api.queridodiario.ok.org.br/cities?city_name=S%C3%A3o%20Paulo" | head -c 1500; echo
-          curl -s -m 40 "https://api.queridodiario.ok.org.br/gazettes?territory_ids=3550308&size=3&sort_by=descending_date" | head -c 3000; echo
-          curl -s -m 40 "https://api.queridodiario.ok.org.br/gazettes?territory_ids=3550308&querystring=tecnologia&size=2&excerpt_size=300&number_of_excerpts=2&sort_by=descending_date" | head -c 3000; echo
-          curl -s -m 40 "https://raw.githubusercontent.com/okfn-brasil/querido-diario/main/data_collection/gazette/spiders/sp/sp_sao_paulo.py" | head -80
-      - name: DOC-SP site
-        run: |
-          set +e
-          for u in https://diariooficial.prefeitura.sp.gov.br/ https://diariooficial.prefeitura.sp.gov.br/md_epubli_controlador.php?acao=inicio http://www.docidadesp.imprensaoficial.com.br/ https://dados.prefeitura.sp.gov.br/api/3/action/package_search?q=diario%20oficial ; do
-            echo "=== $u"; curl -sSL -m 40 -A "Mozilla/5.0" -o /tmp/p -w "%{http_code} %{url_effective} %{size_download}\n" "$u"; head -c 4000 /tmp/p | tr -s ' \n' ; echo
-            grep -oiE '(href|src|action)="[^"]+"' /tmp/p | sort -u | head -80
-          done
+          mkdir out; cd out
+          B=https://diariooficial.prefeitura.sp.gov.br
+          C="-sSL -m 60 -A Mozilla/5.0 -b cj -c cj"
+          curl $C -w "qd1 %{http_code}\n" -o qd1.json "https://api.queridodiario.ok.org.br/gazettes?territory_ids=3550308&size=3&sort_by=descending_date"
+          curl $C -w "qd2 %{http_code}\n" -o qd2.json "https://queridodiario.ok.org.br/api/gazettes?territory_ids=3550308&size=3&sort_by=descending_date"
+          curl $C -w "qd3 %{http_code}\n" -o qd3.json "https://api.queridodiario.ok.org.br/cities?city_name=Paulo"
+          curl $C -w "spiders %{http_code}\n" -o spiders.json "https://api.github.com/repos/okfn-brasil/querido-diario/contents/data_collection/gazette/spiders/sp"
+          curl $C -w "inicio %{http_code}\n" -o inicio.html "$B/md_epubli_controlador.php?acao=inicio"
+          curl $C -w "edicao %{http_code}\n" -o edicao.html "$B/md_epubli_controlador.php?acao=edicao_consultar&dta=04%2F12%2F2026"
+          curl $C -w "edicaoA %{http_code}\n" -o edicaoA.html "$B/md_epubli_controlador.php?acao=edicao_consultar&formato=A"
+          curl $C -w "materias %{http_code}\n" -o materias.html "$B/md_epubli_controlador.php?acao=materias_pesquisar"
+          curl $C -w "aberto %{http_code}\n" -o aberto.html "$B/md_epubli_controlador.php?acao=diario_aberto&formato=A"
+          for j in inicio request funcoes; do curl $C -o $j.js "$B/js/$j.js"; done
+          ls -la
+      - uses: actions/upload-artifact@v4
+        with: {name: sonda, path: out}
