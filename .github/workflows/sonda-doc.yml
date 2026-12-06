@@ -24,5 +24,7 @@ jobs:
           curl $C -w "aberto %{http_code}\n" -o aberto.html "$B/md_epubli_controlador.php?acao=diario_aberto&formato=A"
           for j in inicio request funcoes; do curl $C -o $j.js "$B/js/$j.js"; done
           ls -la
-      - uses: actions/upload-artifact@v4
-        with: {name: sonda, path: out}
+          for f in qd1.json qd2.json qd3.json; do echo "=== $f"; head -c 1500 $f; echo; done
+          echo "=== spiders"; grep -o '"name": *"sp_sao[^"]*"' spiders.json
+          for f in edicao.html edicaoA.html materias.html aberto.html; do echo "=== $f"; iconv -f latin1 -t utf8 $f | sed -n '/<body/,$p' | sed 's/<script/\n<script/g' | grep -v '^\s*$' | head -c 12000; echo; done
+          for f in inicio.js request.js funcoes.js; do echo "=== $f"; head -c 5000 $f; echo; done
