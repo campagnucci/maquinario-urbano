@@ -1,0 +1,23 @@
+name: sonda DOC-SP (temporário)
+on:
+  push:
+    branches: [claude/project-thread-1a7h5u]
+    paths: [".github/workflows/sonda-doc.yml"]
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Querido Diário
+        run: |
+          set +e
+          curl -s -m 40 "https://api.queridodiario.ok.org.br/cities?city_name=S%C3%A3o%20Paulo" | head -c 1500; echo
+          curl -s -m 40 "https://api.queridodiario.ok.org.br/gazettes?territory_ids=3550308&size=3&sort_by=descending_date" | head -c 3000; echo
+          curl -s -m 40 "https://api.queridodiario.ok.org.br/gazettes?territory_ids=3550308&querystring=tecnologia&size=2&excerpt_size=300&number_of_excerpts=2&sort_by=descending_date" | head -c 3000; echo
+          curl -s -m 40 "https://raw.githubusercontent.com/okfn-brasil/querido-diario/main/data_collection/gazette/spiders/sp/sp_sao_paulo.py" | head -80
+      - name: DOC-SP site
+        run: |
+          set +e
+          for u in https://diariooficial.prefeitura.sp.gov.br/ https://diariooficial.prefeitura.sp.gov.br/md_epubli_controlador.php?acao=inicio http://www.docidadesp.imprensaoficial.com.br/ https://dados.prefeitura.sp.gov.br/api/3/action/package_search?q=diario%20oficial ; do
+            echo "=== $u"; curl -sSL -m 40 -A "Mozilla/5.0" -o /tmp/p -w "%{http_code} %{url_effective} %{size_download}\n" "$u"; head -c 4000 /tmp/p | tr -s ' \n' ; echo
+            grep -oiE '(href|src|action)="[^"]+"' /tmp/p | sort -u | head -80
+          done
