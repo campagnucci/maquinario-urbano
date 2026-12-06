@@ -8,6 +8,10 @@ on:
       desde:
         description: "Coletar desde (AAAA-MM-DD). Vazio = desde a última coleta"
         required: false
+      so_classificar:
+        description: "Só classificar os itens pendentes, sem coletar"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["site/**", "config/**", "data/**", ".github/workflows/coleta.yml"]
@@ -44,7 +48,9 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           MODELO_LLM: ${{ vars.MODELO_LLM }}
         run: |
-          if [ -n "${{ github.event.inputs.desde }}" ]; then
+          if [ "${{ github.event.inputs.so_classificar }}" = "true" ]; then
+            python -m maquinario.pipeline --so-classificar
+          elif [ -n "${{ github.event.inputs.desde }}" ]; then
             python -m maquinario.pipeline --desde "${{ github.event.inputs.desde }}"
           else
             python -m maquinario.pipeline
