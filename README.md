@@ -28,7 +28,8 @@ GitHub Actions (todo dia, 7h)
 | `maquinario/doc.py` | no topo, `TIPOS_IGNORADOS` e `TERMOS_IGNORADOS`: tipos de publicação e termos que o Diário Oficial descarta antes da classificação |
 | `config/taxonomia.json` | etiquetas de tema permitidas |
 | `config/site.json` | nome, domínio, link da newsletter, janela do radar |
-| `config/destaque.json` | destaque editorial da semana na home |
+| `config/destaque.json` | `analise`: slug da análise que abre a coluna de análises da home |
+| `analises/` | análises em Markdown (modelo em `analises/_modelo.md`) |
 | `data/itens/` | um JSON por item coletado (histórico auditável no Git) |
 | `scripts/fila_revisao.py` | monta a issue diária de revisão |
 | `data/estado.json` | última coleta de cada fonte e status |
@@ -37,10 +38,10 @@ GitHub Actions (todo dia, 7h)
 
 ## Tarefas editoriais
 
-- **Confirmar um item de relevância alta:** no arquivo `data/itens/.../<id>.json`, troque `"revisado": false` por `true`. O destaque da home é editorial: preencha `config/destaque.json` (título próprio ou `item_id` de uma ficha).
+- **Confirmar um item de relevância alta:** no arquivo `data/itens/.../<id>.json`, troque `"revisado": false` por `true`.
 - **Corrigir a classificação:** edite `relevancia`, `etiquetas` ou `resumo` dentro de `classificacao`. Para tirar um item do ar, use `"relevante": false`.
-- **Escrever "nossa leitura":** acrescente ao item `"comentario": {"texto": "...", "autoria": "...", "data": "2026-12-10", "link": "https://..."}`.
-- **Destaque da semana:** preencha `config/destaque.json` (título, linha fina e link para o texto no Ghost).
+- **Publicar uma análise:** copie `analises/_modelo.md` para `analises/AAAA-MM-DD-nome-curto.md`, escreva em Markdown e troque `rascunho: sim` por `rascunho: não`. Cite itens do Radar com `[[id-do-item]]`: dentro da frase vira link, sozinho no parágrafo vira o cartão da ficha, e a ficha ganha o bloco "Nossa leitura" com o link para a análise. Saem em `/analises/`, com RSS próprio em `/analises/feed.xml` (texto completo, pronto para um serviço de newsletter que lê RSS, como o Buttondown).
+- **Escrever "nossa leitura" curta numa ficha:** acrescente ao item `"comentario": {"texto": "...", "autoria": "...", "data": "2026-12-10", "link": "https://..."}`.
 - Toda edição feita pelo GitHub dispara a publicação do site em cerca de 1 minuto.
 
 ## Rodar localmente
@@ -75,4 +76,4 @@ Os runners do GitHub ficam fora do Brasil. Se a Câmara, o PNCP ou o Diário Ofi
 
 ## Fase 2
 
-ALESP (XML diário), newsletter no Ghost, alertas por Telegram.
+ALESP (XML diário), newsletter pelo RSS das análises, alertas por Telegram.

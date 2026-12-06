@@ -38,7 +38,6 @@ DESTAQUE = ler_json(CONFIG / "destaque.json", {})
 ETIQUETAS = ler_json(CONFIG / "taxonomia.json", {}).get("etiquetas", [])
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 ANALISES = A.carregar()
-VARIANTE_INDICE = os.environ.get("VARIANTE_ANALISES", "a")
 TEM_ANALISES = bool(ANALISES)
 URL_CORRECOES = SITE.get("correcoes_url") or (f"https://github.com/{REPO}/issues/new?labels=correção" if REPO else "")
 
@@ -281,10 +280,11 @@ def visiveis(itens: list[dict]) -> list[dict]:
 
 
 def home(itens: list[dict]) -> str:
+    """Página inicial: propósito e portas de entrada; análises, Radar dos últimos dias e números da semana em três colunas."""
     hoje = hoje_sp()
     dias = int(SITE.get("dias_radar", 7))
     corte = (hoje - timedelta(days=dias)).isoformat()
-    radar = [it for it in itens if atividade(it) >= corte]
+    radar = [it for it in itens if atividade(it) >= corte][:60]
     segunda = (hoje - timedelta(days=hoje.weekday())).isoformat()
     semana = [it for it in itens if atividade(it) >= segunda]
     pls = sum(1 for it in semana if it["fonte"] == "camara")
@@ -292,31 +292,6 @@ def home(itens: list[dict]) -> str:
     soma = sum(it.get("valor") or 0 for it in compras)
     altas = sum(1 for it in semana if (it.get("classificacao") or {}).get("relevancia") == "alta")
 
-    # Destaque: editorial (config/destaque.json, com item_id ou título) > apresentação do observatório.
-    alvo = None
-    if DESTAQUE.get("item_id"):
-        alvo = next((it for it in itens if it["id"] == DESTAQUE["item_id"]), None)
-    destaque_an = next((a for a in ANALISES if a.slug == DESTAQUE.get("analise")), None)
-    if destaque_an and not DESTAQUE.get("titulo"):
-        h_rot, h_tit, h_fina = DESTAQUE.get("rotulo") or "análise", destaque_an.titulo, destaque_an.linha_fina
-        acoes = f'<a class="btn" href="{url_analise(destaque_an)}">{e(DESTAQUE.get("link_rotulo") or "ler a análise")}</a>'
-        if alvo:
-            acoes += f'<a class="btn btn-escuro" href="{url_item(alvo)}">ver a ficha</a>'
-    elif DESTAQUE.get("titulo"):
-        h_rot, h_tit, h_fina = DESTAQUE.get("rotulo", "destaque da semana"), DESTAQUE["titulo"], DESTAQUE.get("linha_fina", "")
-        acoes = f'<a class="btn" href="{e(DESTAQUE.get("link") or "#radar")}">{e(DESTAQUE.get("link_rotulo") or "ler a análise")}</a>'
-        if alvo:
-            acoes += f'<a class="btn btn-escuro" href="{url_item(alvo)}">ver a ficha</a>'
-    elif alvo:
-        h_rot, h_tit, h_fina = "destaque da semana · " + FONTES[alvo["fonte"]][0], titulo(alvo), resumo(alvo)
-        acoes = f'<a class="btn" href="{url_item(alvo)}">ver a ficha</a><a class="btn btn-escuro" href="{e(alvo["url_fonte"])}">ver na fonte oficial ↗</a>'
-    else:
-        h_rot = "observatório"
-        h_tit = "Descubra projetos de lei, contratos e decisões que moldam as tecnologias em São Paulo."
-        h_fina = "Todo dia, robôs leem a Câmara Municipal, o Diário Oficial e as compras públicas da cidade, separam o que é tecnologia e trazem para cá, sempre com link para a fonte oficial. O site está em construção, e em breve também trará análises."
-        acoes = '<a class="btn" href="#radar">ver o radar</a><a class="btn btn-escuro" href="sobre.html">como funciona</a>'
-
-    radar = radar[:60]
     cont = Counter(it["fonte"] for it in radar)
     cont_rel = Counter(
         ((it.get("classificacao") or {}).get("relevancia", "pendente") if it.get("classificacao") else "pendente")
@@ -335,69 +310,48 @@ def home(itens: list[dict]) -> str:
         for it in vigiados[:4]
     ) or '<p class="muted" style="margin:0;font-size:14px">Os projetos de relevância alta aparecem aqui com a fase de tramitação.</p>'
 
-    temas = "".join(f'<a href="arquivo.html?tema={slug_tema(t)}">{e(t)}</a>' for t in ETIQUETAS)
-    painel_analises = ""
-    if ANALISES:
-        ult = "".join(
-            f'<a class="vigiado" href="{url_analise(a)}"><span class="mono">{dmy(a.data)}</span><b>{e(a.titulo)}</b></a>' for a in ANALISES[:3]
-        )
-        painel_analises = (f'<section class="painel" aria-labelledby="an-home"><h2 id="an-home">Análises</h2>{ult}'
-                           f'<a href="analises/index.html" style="color:var(--azul);font-size:14px;font-weight:500">todas as análises →</a></section>')
     news = SITE.get("newsletter_url")
     news_html = (
         f'<a class="btn" href="{e(news)}" style="align-self:flex-start">assinar</a>' if news
         else '<span class="tag tag-neutra" style="align-self:flex-start">em breve</span>'
     )
 
-    corpo = f"""
-<section class="destaque" aria-labelledby="destaque">
-<div class="hero">
-<span class="tag">{e(h_rot)}</span>
-<h1 id="destaque"{' class="longo"' if len(h_tit) > 90 else ''}>{e(h_tit)}</h1>
-<p>{e(h_fina)}</p>
-<div class="acoes">{acoes}</div>
-</div>
-<div class="cartao semana">
-<h2>Nesta semana</h2>
-<div class="numeros">
+    # Análises da coluna da esquerda: a de config/destaque.json ("analise": slug) vai primeiro; depois, as mais recentes.
+    fixa = next((a for a in ANALISES if a.slug == DESTAQUE.get("analise")), None)
+    ult = ([fixa] if fixa else []) + [a for a in ANALISES if a is not fixa]
+    col_an = "".join(
+        f'<a class="analise-coluna{" primeira" if i == 0 else ""}" href="{url_analise(a)}"><span class="mono">{dmy(a.data)}</span>'
+        f'<span class="analise-titulo">{e(a.titulo)}</span>{f"<span class=analise-fina>{e(a.linha_fina)}</span>" if i == 0 and a.linha_fina else ""}</a>'
+        for i, a in enumerate(ult[:4])
+    ) or '<p class="muted" style="margin:0;font-size:14px">As primeiras análises chegam em breve.</p>'
+
+    numeros = f"""<div class="numeros">
 <div class="numero"><b>{pls}</b><span>projetos de lei com movimentação</span></div>
 <div class="numero"><b>{len(compras)}</b><span>compras de tecnologia</span></div>
 <div class="numero"><b>{reais(soma, curto=True) if soma else "R$ 0"}</b><span>em contratações publicadas</span></div>
-<div class="numero"><b>{altas}</b><span>itens de relevância alta</span></div>
-</div>
-<p>Contagem automática dos itens classificados como tecnologia desde segunda-feira.</p>
-</div>
-</section>
+<div class="numero"><b>{altas}</b><span>itens de relevância alta</span></div></div>"""
 
-<div class="colunas">
+    corpo = f"""
+<section class="abertura" aria-labelledby="proposito">
+<div class="abertura-texto"><h1 id="proposito">{e(PROPOSITO_TIT)}</h1><p>{e(PROPOSITO_TXT)}</p></div>
+{bloco_secoes(len(radar), dias)}</section>
+<div class="tres-colunas">
+<section class="col-analises" aria-labelledby="an"><div class="titulo-secao"><h2 id="an">Análises</h2></div>{col_an}
+{'<a href="analises/index.html" class="ver-mais">todas as análises →</a>' if ANALISES else ''}</section>
 <section class="col-principal" aria-labelledby="radar">
 <div class="titulo-secao"><h2 id="radar">Radar</h2><span>O que entrou nos últimos {dias} dias</span></div>
-<div class="filtros-radar">
-<div class="filtros" role="group" aria-label="Filtrar por fonte">{botoes_fonte(cont)}</div>
-{semaforo(cont_rel) if radar else ""}
-</div>
+<div class="filtros-radar"><div class="filtros" role="group" aria-label="Filtrar por fonte">{botoes_fonte(cont)}</div>{semaforo(cont_rel) if radar else ""}</div>
 <div class="lista" data-lista>{lista}</div>
 <p class="vazio" data-vazio hidden>Nenhum item com esses filtros no período.</p>
-<a class="btn btn-contorno" href="arquivo.html" style="align-self:flex-start">ver tudo no arquivo</a>
-</section>
-
+<a class="btn btn-contorno" href="arquivo.html" style="align-self:flex-start">ver tudo no arquivo</a></section>
 <aside class="col-lateral">
-{painel_analises}
+<section class="painel" aria-labelledby="sem"><h2 id="sem">Nesta semana</h2>{numeros}<p class="muted" style="margin:0;font-size:12px">Contagem automática desde segunda-feira.</p></section>
 <section class="painel" aria-labelledby="tram"><h2 id="tram">PLs que estamos acompanhando</h2>{vig_html}</section>
-<section class="painel" aria-labelledby="temas"><h2 id="temas">Temas</h2><div class="temas">{temas}</div></section>
-<section class="cartao news painel" id="newsletter" aria-labelledby="nl">
-<h2 id="nl">A semana do maquinário, toda sexta no seu e-mail</h2>
-<p>Os projetos, atos e contratos que importam, com contexto.</p>
-{news_html}
-<span style="font-size:12px">Também por <a href="feed.xml" style="color:var(--azul)">RSS</a>.</span>
-</section>
+<section class="cartao news painel" id="newsletter" aria-labelledby="nl"><h2 id="nl">A semana do maquinário, toda sexta no seu e-mail</h2>
+<p>As análises novas e o que entrou no Radar, com contexto.</p>{news_html}<span style="font-size:12px">Também por <a href="feed.xml" style="color:var(--azul)">RSS</a>.</span></section>
 </aside>
 </div>
 """
-    variante = os.environ.get("VARIANTE_HOME", "")
-    if variante in ("1", "2", "3"):
-        corpo = home_variante(variante, dias=dias, pls=pls, n_compras=len(compras), soma=soma, altas=altas, cont=cont,
-                              cont_rel=cont_rel, lista=lista, radar=radar, vig_html=vig_html, temas=temas, news_html=news_html, itens=itens)
     return pagina(SITE.get("nome", "maquinário urbano"), corpo, atual="radar")
 
 
@@ -594,64 +548,37 @@ def caixa_news(nivel: str) -> str:
 <span style="font-size:12px">Ou assine o <a href="{nivel}analises/feed.xml" style="color:var(--azul)">RSS das análises</a>.</span></section>"""
 
 
-def cartao_analise(a, por_id: dict, nivel: str, variante: str = "a") -> str:
+def cartao_analise(a, por_id: dict, nivel: str) -> str:
     itens = [por_id[i] for i in a.itens if i in por_id]
     temas = "".join(f'<span class="tag tag-sm tag-tema">{e(t)}</span>' for t in a.temas)
     n_itens = f'<span class="mono">lê {len(itens)} {"item" if len(itens) == 1 else "itens"} do radar</span>' if itens else ""
-    if variante == "b":
-        return f"""<a class="analise-linha" href="{url_analise(a, nivel)}">
-<span class="mono analise-data">{dmy(a.data)}</span>
-<span class="analise-corpo"><span class="analise-titulo">{e(a.titulo)}</span>
-{f'<span class="analise-fina">{e(a.linha_fina)}</span>' if a.linha_fina else ''}
-<span class="item-tags">{temas}{n_itens}</span></span></a>"""
-    if variante == "c":
-        minis = "".join(item_mini(it, nivel) for it in itens[:3])
-        return f"""<article class="analise-dupla">
-<a class="analise-texto" href="{url_analise(a, nivel)}"><span class="mono">{assinatura(a)}</span>
-<span class="analise-titulo">{e(a.titulo)}</span>{f'<span class="analise-fina">{e(a.linha_fina)}</span>' if a.linha_fina else ''}
-<span class="item-tags">{temas}</span><span class="analise-ler">ler a análise →</span></a>
-<div class="analise-itens"><span class="mono">no radar</span>{minis or '<span class="muted" style="font-size:13px">sem itens do radar</span>'}</div>
-</article>"""
     return f"""<a class="analise-cartao" href="{url_analise(a, nivel)}"><span class="mono">{dmy(a.data)}</span>
 <span class="analise-titulo">{e(a.titulo)}</span>{f'<span class="analise-fina">{e(a.linha_fina)}</span>' if a.linha_fina else ''}
 <span class="item-tags">{temas}{n_itens}</span></a>"""
 
 
-def indice_analises(lista: list, por_id: dict, variante: str = "a") -> str:
+def indice_analises(lista: list, por_id: dict) -> str:
+    """Índice: a análise mais recente em destaque, com os itens do Radar que ela comenta; as demais em cartões."""
     n = "../"
     if not lista:
         corpo = '<section class="col-principal"><h1 class="titulo-pagina">Análises</h1><p class="vazio">Os primeiros textos chegam em breve.</p></section>'
         return pagina("análises", corpo, nivel=n, atual="analises")
     apres = "Leituras curtas e críticas sobre o que aparece no Radar: o que pode mudar, para quem e por que prestar atenção."
-    if variante == "a":
-        topo, resto = lista[0], lista[1:]
-        itens_topo = "".join(item_mini(por_id[i], n) for i in topo.itens[:3] if i in por_id)
-        corpo = f"""
+    topo, resto = lista[0], lista[1:]
+    itens_topo = "".join(item_mini(por_id[i], n) for i in topo.itens[:3] if i in por_id)
+    lateral = (f'<div class="cartao semana"><h2>Itens do Radar nesta análise</h2><div class="minis">{itens_topo}</div></div>'
+               if itens_topo else f'<div class="cartao semana">{caixa_news(n)}</div>')
+    corpo = f"""
 <div class="titulo-secao"><h1 class="titulo-pagina">Análises</h1><span>{e(apres)}</span></div>
 <section class="destaque">
 <div class="hero"><span class="tag">análise mais recente</span>
 <h1{' class="longo"' if len(topo.titulo) > 90 else ''}><a href="{url_analise(topo, n)}" style="color:inherit">{e(topo.titulo)}</a></h1>
 <p>{e(topo.linha_fina)}</p><span class="mono" style="color:var(--noite-texto)">{assinatura(topo)}</span>
 <div class="acoes"><a class="btn" href="{url_analise(topo, n)}">ler a análise</a></div></div>
-<div class="cartao semana"><h2>Itens do Radar nesta análise</h2><div class="minis">{itens_topo}</div></div>
+{lateral}
 </section>
-<section class="analises-grade" aria-label="Outras análises">{''.join(cartao_analise(a, por_id, n) for a in resto)}</section>"""
-    elif variante == "b":
-        corpo = f"""
-<div class="colunas">
-<section class="col-principal" aria-labelledby="an">
-<div class="titulo-secao"><h1 class="titulo-pagina" id="an">Análises</h1><span>{len(lista)} textos</span></div>
-<p class="muted" style="margin:0;font-size:17px;max-width:680px">{e(apres)}</p>
-<div class="lista">{''.join(cartao_analise(a, por_id, n, "b") for a in lista)}</div>
-</section>
-<aside class="col-lateral">{caixa_news(n)}
-<section class="painel"><h2>Temas</h2><div class="temas">{''.join(f'<a href="{n}arquivo.html?tema={slug_tema(t)}">{e(t)}</a>' for t in ETIQUETAS)}</div></section>
-</aside></div>"""
-    else:
-        corpo = f"""
-<div class="titulo-secao"><h1 class="titulo-pagina">Análises</h1><span>{e(apres)}</span></div>
-<div class="lista">{''.join(cartao_analise(a, por_id, n, "c") for a in lista)}</div>
-{caixa_news(n)}"""
+{f'<section class="analises-grade" aria-label="Outras análises">{"".join(cartao_analise(a, por_id, n) for a in resto)}</section>' if resto else ''}
+{caixa_news(n) if itens_topo else ''}"""
     return pagina("análises", corpo, nivel=n, atual="analises", descricao=apres)
 
 
@@ -735,83 +662,8 @@ PROPOSITO_TXT = ("Câmeras, algoritmos, contratos de nuvem: muitas decisões sob
                  "O maquinário urbano lê todo dia a Câmara Municipal, o Diário Oficial e as compras públicas, separa o que é tecnologia e mostra o que está em jogo.")
 
 
-def home_variante(v: str, *, dias, pls, n_compras, soma, altas, cont, cont_rel, lista, radar, vig_html, temas, news_html, itens) -> str:
-    por_id = {it["id"]: it for it in itens}
-    numeros = f"""<div class="numeros">
-<div class="numero"><b>{pls}</b><span>projetos de lei com movimentação</span></div>
-<div class="numero"><b>{n_compras}</b><span>compras de tecnologia</span></div>
-<div class="numero"><b>{reais(soma, curto=True) if soma else "R$ 0"}</b><span>em contratações publicadas</span></div>
-<div class="numero"><b>{altas}</b><span>itens de relevância alta</span></div></div>"""
-    radar_sec = f"""<section class="col-principal" aria-labelledby="radar">
-<div class="titulo-secao"><h2 id="radar">Radar</h2><span>O que entrou nos últimos {dias} dias</span></div>
-<div class="filtros-radar"><div class="filtros" role="group" aria-label="Filtrar por fonte">{botoes_fonte(cont)}</div>{semaforo(cont_rel) if radar else ""}</div>
-<div class="lista" data-lista>{lista}</div>
-<p class="vazio" data-vazio hidden>Nenhum item com esses filtros no período.</p>
-<a class="btn btn-contorno" href="arquivo.html" style="align-self:flex-start">ver tudo no arquivo</a></section>"""
-    vig = f'<section class="painel" aria-labelledby="tram"><h2 id="tram">PLs que estamos acompanhando</h2>{vig_html}</section>'
-    tem = f'<section class="painel" aria-labelledby="temas"><h2 id="temas">Temas</h2><div class="temas">{temas}</div></section>'
-    news = f"""<section class="cartao news painel" id="newsletter" aria-labelledby="nl"><h2 id="nl">A semana do maquinário, toda sexta no seu e-mail</h2>
-<p>As análises novas e o que entrou no Radar, com contexto.</p>{news_html}<span style="font-size:12px">Também por <a href="feed.xml" style="color:var(--azul)">RSS</a>.</span></section>"""
-    semana = f'<section class="painel" aria-labelledby="sem"><h2 id="sem">Nesta semana</h2>{numeros}<p class="muted" style="margin:0;font-size:12px">Contagem automática desde segunda-feira.</p></section>'
-    ult = ANALISES[:3]
-    topo = ult[0] if ult else None
-
-    if v == "1":
-        # Propósito no topo, faixa de análises, radar
-        cards = "".join(cartao_analise(a, por_id, "") for a in ult)
-        return f"""
-<section class="destaque" aria-labelledby="proposito">
-<div class="hero"><span class="tag">observatório de tecnologias em são paulo</span>
-<h1 id="proposito">{PROPOSITO_TIT}</h1><p>{PROPOSITO_TXT}</p>
-<div class="acoes"><a class="btn" href="#radar">ver o radar</a><a class="btn btn-escuro" href="analises/index.html">ler as análises</a></div></div>
-<div class="cartao semana"><h2>Nesta semana</h2>{numeros}<p>Contagem automática dos itens classificados como tecnologia desde segunda-feira.</p></div>
-</section>
-<section class="faixa-analises" aria-labelledby="an"><div class="titulo-secao"><h2 id="an">Análises</h2><a href="analises/index.html" class="ver-mais">todas as análises →</a></div>
-<div class="analises-grade">{cards}</div></section>
-<div class="colunas">{radar_sec}<aside class="col-lateral">{vig}{tem}{news}</aside></div>"""
-
-    if v == "2":
-        # Análise como capa, propósito numa faixa curta
-        minis = "".join(item_mini(por_id[i], "") for i in (topo.itens if topo else [])[:3] if i in por_id)
-        outras = "".join(
-            f'<a class="vigiado" href="{url_analise(a)}"><span class="mono">{dmy(a.data)}</span><b>{e(a.titulo)}</b></a>' for a in ult[1:]
-        )
-        capa = f"""<section class="destaque" aria-labelledby="capa">
-<div class="hero"><span class="tag">análise · {dmy(topo.data)}</span>
-<h1 id="capa"{' class="longo"' if len(topo.titulo) > 90 else ''}><a href="{url_analise(topo)}" style="color:inherit">{e(topo.titulo)}</a></h1>
-<p>{e(topo.linha_fina)}</p><span class="mono" style="color:var(--noite-texto)">{assinatura(topo)}</span>
-<div class="acoes"><a class="btn" href="{url_analise(topo)}">ler a análise</a><a class="btn btn-escuro" href="analises/index.html">todas as análises</a></div></div>
-<div class="cartao semana"><h2>Itens do Radar nesta análise</h2><div class="minis">{minis}</div></div>
-</section>""" if topo else ""
-        return f"""
-<section class="proposito-faixa" aria-label="O que é o maquinário urbano">
-<div><b>{PROPOSITO_TIT}</b> <span>{PROPOSITO_TXT}</span></div>
-<a class="btn btn-contorno" href="sobre.html">como funciona</a></section>
-{capa}
-<div class="colunas">{radar_sec}<aside class="col-lateral">{semana}
-{f'<section class="painel" aria-labelledby="outras"><h2 id="outras">Outras análises</h2>{outras}</section>' if outras else ''}{vig}{news}</aside></div>"""
-
-    # v == "3": três colunas, como um jornal: análises | radar | semana
-    pilares = bloco_pilares(len(radar), dias)
-    col_an = "".join(
-        f'<a class="analise-coluna{" primeira" if i == 0 else ""}" href="{url_analise(a)}"><span class="mono">{dmy(a.data)}</span>'
-        f'<span class="analise-titulo">{e(a.titulo)}</span>{f"<span class=analise-fina>{e(a.linha_fina)}</span>" if i == 0 and a.linha_fina else ""}</a>'
-        for i, a in enumerate(ult)
-    )
-    return f"""
-<section class="abertura" aria-labelledby="proposito">
-<div class="abertura-texto"><h1 id="proposito">{PROPOSITO_TIT}</h1><p>{PROPOSITO_TXT}</p></div>
-<div class="pilares">{pilares}</div></section>
-<div class="tres-colunas">
-<aside class="col-analises" aria-labelledby="an"><div class="titulo-secao"><h2 id="an">Análises</h2></div>{col_an}
-<a href="analises/index.html" class="ver-mais">todas as análises →</a></aside>
-{radar_sec}
-<aside class="col-lateral">{semana}{vig}{news}</aside>
-</div>"""
-
-
 # Ícones das seções no traço do logo: quadrado arredondado, linhas grossas com pontas redondas e pontos nas extremidades.
-_IC = '<svg class="ic {{cls}}" width="56" height="56" viewBox="0 0 48 48" aria-hidden="true"><rect class="ic-fundo" width="48" height="48" rx="14"/>' \
+_IC = '<svg class="ic" width="56" height="56" viewBox="0 0 48 48" aria-hidden="true"><rect class="ic-fundo" width="48" height="48" rx="14"/>' \
       '<g class="ic-traco" fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">{tracos}</g><g class="ic-ponto">{pontos}</g></svg>'
 ICONES = {
     # radar: tela redonda com o ponteiro de varredura e um ponto captado
@@ -826,46 +678,21 @@ ICONES = {
 }
 
 
-def bloco_pilares(n_radar: int, dias: int) -> str:
-    """As três portas de entrada do site. VARIANTE_PILARES escolhe o desenho (prévia)."""
-    orc = ler_json(RAIZ / "data" / "orcamento" / f"{hoje_sp().year}.json", {}) or {}
-    ti = ((orc.get("totais") or {}).get("ti") or {}).get("orcado_atualizado")
+def bloco_secoes(n_radar: int, dias: int) -> str:
+    """As três portas de entrada do site, cada uma com seu ícone."""
     secoes = [
-        ("#radar", "Radar", f"{n_radar}", f"itens nos últimos {dias} dias",
-         "O que entrou na Câmara, no Diário Oficial e nas compras, separado por robôs e classificado por relevância."),
-        ("analises/index.html", "Análises", f"{len(ANALISES)}", "leituras publicadas" if len(ANALISES) != 1 else "leitura publicada",
-         "Leituras curtas e críticas: o que pode mudar, para quem e por que prestar atenção."),
-        ("orcamento.html", "Orçamento", reais(ti, curto=True) if ti else "—", f"orçados para TI em {orc.get('ano', hoje_sp().year)}",
-         "Quanto, como e com quem a cidade está gastando com tecnologia (em construção)."),
+        ("#radar", "Radar", "O que entrou na Câmara, no Diário Oficial e nas compras, separado por robôs e classificado por relevância."),
+        ("analises/index.html", "Análises", "Leituras curtas e críticas: o que pode mudar, para quem e por que prestar atenção."),
+        ("orcamento.html", "Orçamento", "Quanto, como e com quem a cidade está gastando com tecnologia (em construção)."),
     ]
-    v = os.environ.get("VARIANTE_PILARES", "cartoes")
-    if v in ("icones", "icones-linha"):
-        cel = "".join(
-            f'<a class="pilar-ic" href="{h}">{ICONES[t].format(cls="ic-" + ("linha" if v == "icones-linha" else "bloco"))}'
-            f'<span class="pilar-ic-txt"><b>{t}</b><span>{d}</span></span></a>' for h, t, _, _, d in secoes
-        )
-        return f'<nav class="pilares-ic" aria-label="Seções">{cel}</nav>'
-    if v == "cartoes":
-        return '<div class="pilares">' + "".join(
-            f'<a class="pilar" href="{h}"><b>{t}</b><span>{d}</span></a>' for h, t, _, _, d in secoes
-        ) + "</div>"
-    if v == "b":
-        cel = "".join(
-            f'<a class="porta" href="{h}"><span class="porta-nome">{t} →</span><b>{e(n)}</b><span class="porta-rot">{e(r)}</span></a>'
-            for h, t, n, r, _ in secoes
-        )
-        return f'<nav class="portas" aria-label="Seções">{cel}</nav>'
-    if v == "c":
-        passos = "".join(
-            f'<li><a href="{h}"><span class="passo-ponto" aria-hidden="true"></span><span class="passo-txt"><b>{t}</b><span>{d}</span></span></a></li>'
-            for h, t, _, _, d in secoes
-        )
-        return f'<nav class="trajeto" aria-label="Seções"><span class="mono">como ler o maquinário</span><ol>{passos}</ol></nav>'
-    linhas = "".join(
-        f'<a class="indice-linha" href="{h}"><span class="indice-num">0{i}</span><span class="indice-txt"><b>{t}</b><span>{d}</span></span><span class="indice-seta" aria-hidden="true">→</span></a>'
-        for i, (h, t, _, _, d) in enumerate(secoes, 1)
+    if not ANALISES:
+        secoes.pop(1)
+    if not (RAIZ / "data" / "orcamento").exists():
+        secoes = [x for x in secoes if x[1] != "Orçamento"]
+    cel = "".join(
+        f'<a class="secao-ic" href="{h}">{ICONES[t]}<span class="secao-ic-txt"><b>{t}</b><span>{d}</span></span></a>' for h, t, d in secoes
     )
-    return f'<nav class="indice" aria-label="Seções">{linhas}</nav>'
+    return f'<nav class="secoes-ic" aria-label="Seções do site">{cel}</nav>'
 
 
 def sobre() -> str:
@@ -936,7 +763,7 @@ def construir(saida: Path) -> int:
     (saida / "feed.xml").write_text(feed(itens), encoding="utf-8")
     por_id = {it["id"]: it for it in itens}
     (saida / "analises").mkdir()
-    (saida / "analises" / "index.html").write_text(indice_analises(ANALISES, por_id, VARIANTE_INDICE), encoding="utf-8")
+    (saida / "analises" / "index.html").write_text(indice_analises(ANALISES, por_id), encoding="utf-8")
     (saida / "analises" / "feed.xml").write_text(feed_analises(ANALISES, por_id), encoding="utf-8")
     for a in ANALISES:
         (saida / "analises" / f"{a.slug}.html").write_text(pagina_analise(a, ANALISES, por_id), encoding="utf-8")

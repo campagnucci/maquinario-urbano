@@ -1,9 +1,4 @@
 {
-  "_comentario": "Destaque editorial da semana na home. Deixe 'titulo' vazio para usar automaticamente o item de relevância alta mais recente.",
-  "rotulo": "destaque da semana",
-  "titulo": "",
-  "linha_fina": "",
-  "link": "",
-  "link_rotulo": "ler a análise",
-  "item_id": ""
+  "_comentario": "Análise que abre a coluna de análises da página inicial: use o nome do arquivo sem a data (ex.: 2026-12-04-smart-sampa.md -> smart-sampa). Vazio = a mais recente.",
+  "analise": ""
 }
