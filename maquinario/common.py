@@ -117,5 +117,11 @@ def caminho_item(item_id: str, fonte: str) -> Path:
 def carregar_itens() -> list[dict]:
     itens = []
     for arq in sorted(ITENS.glob("*/*.json")):
-        itens.append(json.loads(arq.read_text(encoding="utf-8")))
+        try:
+            itens.append(json.loads(arq.read_text(encoding="utf-8")))
+        except json.JSONDecodeError as e:
+            # Um arquivo editado à mão com erro não derruba a coleta nem o site: o item fica de fora e o erro aparece no Actions.
+            rel = arq.relative_to(RAIZ)
+            log.error("JSON inválido em %s: %s", rel, e)
+            print(f"::error file={rel},line={e.lineno},col={e.colno}::JSON inválido ({e.msg}). Provavelmente falta uma vírgula ou aspas; o item ficou fora do site até ser corrigido.")
     return itens
