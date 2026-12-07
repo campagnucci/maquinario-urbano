@@ -319,11 +319,12 @@ def home(itens: list[dict]) -> str:
     # Análises da coluna da esquerda: a de config/destaque.json ("analise": slug) vai primeiro; depois, as mais recentes.
     fixa = next((a for a in ANALISES if a.slug == DESTAQUE.get("analise")), None)
     ult = ([fixa] if fixa else []) + [a for a in ANALISES if a is not fixa]
-    col_an = "".join(
-        f'<a class="analise-coluna{" primeira" if i == 0 else ""}" href="{url_analise(a)}"><span class="mono">{dmy(a.data)}</span>'
-        f'<span class="analise-titulo">{e(a.titulo)}</span>{f"<span class=analise-fina>{e(a.linha_fina)}</span>" if i == 0 and a.linha_fina else ""}</a>'
-        for i, a in enumerate(ult[:4])
-    ) or '<p class="muted" style="margin:0;font-size:14px">As primeiras análises chegam em breve.</p>'
+    faixa_an = "".join(
+        f'<a class="analise-faixa{" primeira" if i == 0 else ""}" href="{url_analise(a)}"><span class="mono">{dmy(a.data)}</span>'
+        f'<span class="analise-titulo">{e(a.titulo)}</span>{f"<span class=analise-fina>{e(a.linha_fina)}</span>" if a.linha_fina else ""}'
+        f'<span class="analise-ler">ler a análise →</span></a>'
+        for i, a in enumerate(ult[:3])
+    ) or '<p class="vazio" style="grid-column:1/-1;margin:0">As primeiras análises chegam em breve.</p>'
 
     numeros = f"""<div class="numeros">
 <div class="numero"><b>{pls}</b><span>projetos de lei com movimentação</span></div>
@@ -335,9 +336,10 @@ def home(itens: list[dict]) -> str:
 <section class="abertura" aria-labelledby="proposito">
 <div class="abertura-texto"><h1 id="proposito">{e(PROPOSITO_TIT)}</h1><p>{e(PROPOSITO_TXT)}</p></div>
 {bloco_secoes(len(radar), dias)}</section>
-<div class="tres-colunas">
-<section class="col-analises" aria-labelledby="an"><div class="titulo-secao"><h2 id="an">Análises</h2></div>{col_an}
-{'<a href="analises/index.html" class="ver-mais">todas as análises →</a>' if ANALISES else ''}</section>
+<section class="faixa-analises" aria-labelledby="an">
+<div class="titulo-secao"><h2 id="an">Análises</h2>{'<a href="analises/index.html" class="ver-mais">todas as análises →</a>' if ANALISES else ''}</div>
+<div class="analises-faixa">{faixa_an}</div></section>
+<div class="colunas">
 <section class="col-principal" aria-labelledby="radar">
 <div class="titulo-secao"><h2 id="radar">Radar</h2><span>O que entrou nos últimos {dias} dias</span></div>
 <div class="filtros-radar"><div class="filtros" role="group" aria-label="Filtrar por fonte">{botoes_fonte(cont)}</div>{semaforo(cont_rel) if radar else ""}</div>
