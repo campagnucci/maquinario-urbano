@@ -476,6 +476,9 @@ def pela_api(token: str, ano: int, mes_arg: int | None, sem_historico: bool) -> 
     mes = mes_arg or mes_disponivel(cli, ano, hoje.month if ano == hoje.year else 12)
     dados = coletar_ano(cli, ano, mes)
     dados["data_base"] = hoje.isoformat() if ano == hoje.year else f"{ano}-12-31"
+    if not os.environ.get("SEM_FICHAS_CREDORES"):
+        from . import credores as fichas  # import aqui: credores.py importa este módulo
+        fichas.atualizar(cli, ano, mes, dados.get("credores") or [], cadastros(cli, ano)[0])
     ja = (ler_json(SAIDA / "historico.json", {}) or {}).get("anos", {})
     anteriores = {}
     if not sem_historico:

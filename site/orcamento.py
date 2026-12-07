@@ -188,11 +188,21 @@ def construir(pagina: Callable[..., str], dados_dir: Path, saida: Path, itens: l
         dig = "".join(ch for ch in str(it.get("processo") or "") if ch.isdigit()).lstrip("0")
         if dig:
             fichas.setdefault(dig, []).append(it)
-    (saida / "orcamento.html").write_text(pagina_orcamento(pagina, atual, hist, fichas), encoding="utf-8")
+    credores_dir = dados_dir / "credores"
+    com_ficha = set()
+    if credores_dir.exists():
+        (saida / "credor").mkdir(exist_ok=True)
+        (saida / "dados" / "orcamento" / "credores").mkdir(parents=True, exist_ok=True)
+        for p in sorted(credores_dir.glob("*.json")):
+            c = json.loads(p.read_text(encoding="utf-8"))
+            (saida / "credor" / f"{c['cnpj']}.html").write_text(pagina_credor(pagina, c, hist, fichas), encoding="utf-8")
+            shutil.copy(p, saida / "dados" / "orcamento" / "credores" / p.name)
+            com_ficha.add(c["cnpj"])
+    (saida / "orcamento.html").write_text(pagina_orcamento(pagina, atual, hist, fichas, com_ficha), encoding="utf-8")
     return True
 
 
-def bloco_credores(lista: list[dict], fichas: dict[str, list[dict]], ano: int, n: int = 20) -> str:
+def bloco_credores(lista: list[dict], fichas: dict[str, list[dict]], ano: int, n: int = 20, com_ficha: set[str] | None = None) -> str:
     """Ranking dos maiores credores: barra = empenhado (azul médio) com o pago por dentro (azul)."""
     lista = [c for c in lista if c.get("empenhado")][:n]
     if not lista:
@@ -213,20 +223,21 @@ def bloco_credores(lista: list[dict], fichas: dict[str, list[dict]], ano: int, n
         links = "".join(f'<a class="tag tag-sm tag-pncp" href="item/{e(it["id"])}.html" title="{e(it.get("titulo"))}">ficha {e(it.get("referencia", "")[:40])}</a>' for it in list(vistas.values())[:3])
         linhas.append(f"""<div class="cred">
 <span class="cred-pos mono">{i}</span>
-<div class="cred-corpo"><b>{e(c["nome"])}</b><span class="mono">{e(doc_fmt)}</span>
+<div class="cred-corpo">{f'<a class="cred-nome" href="credor/{doc}.html">{e(c["nome"])}</a>' if doc in (com_ficha or set()) else f'<b>{e(c["nome"])}</b>'}<span class="mono">{e(doc_fmt)}</span>
 <svg class="cred-barra" viewBox="0 0 100 10" preserveAspectRatio="none" role="img" aria-label="{e(dica)}"><title>{e(dica)}</title>
 <rect width="{larg:.2f}" height="10" rx="2" fill="{AZUL_MEDIO}"/><rect width="{larg * pago / 100:.2f}" height="10" rx="2" fill="{AZUL}"/></svg>
 <span class="muted cred-org">{e(orgs)}</span>{f'<span class="cred-links">{links}</span>' if links else ''}</div>
 <span class="mono cred-valor">{mi(c["empenhado"])}<br>{pct(c.get("pago") or 0, c["empenhado"])} pago</span></div>""")
     return f"""<section class="bloco" aria-labelledby="credores">
 <div class="bloco-cab"><h2 id="credores">Maiores credores de tecnologia em {ano}</h2></div>
-<p class="muted">Quem recebeu os empenhos de tecnologia da Prefeitura: subfunção Tecnologia da Informação e serviços de TI contratados, somados sem contar duas vezes. A barra mostra o empenhado, e a parte escura o que já foi pago. Quando o processo do empenho é o mesmo de uma contratação no radar, aparece o link para a ficha.</p>
+<p class="muted">Quem recebeu os empenhos de tecnologia da Prefeitura: subfunção Tecnologia da Informação e serviços de TI contratados, somados sem contar duas vezes. A barra mostra o empenhado, e a parte escura o que já foi pago. Clique no nome para ver a ficha do credor. Quando o processo do empenho é o mesmo de uma contratação no radar, aparece o link para a ficha.</p>
 <div class="orc-legenda" aria-hidden="true" style="margin-top:0"><span><i style="background:{AZUL}"></i>pago</span><span><i style="background:{AZUL_MEDIO}"></i>empenhado</span></div>
 <div class="creds">{"".join(linhas)}</div>
 </section>"""
 
 
-def pagina_orcamento(pagina: Callable[..., str], d: dict, hist: dict, fichas: dict[str, list[dict]] | None = None) -> str:
+def pagina_orcamento(pagina: Callable[..., str], d: dict, hist: dict, fichas: dict[str, list[dict]] | None = None,
+                     com_ficha: set[str] | None = None) -> str:
     ano, mes = d["ano"], d["mes"]
     tot = d.get("totais") or {}
     extraido = (d.get("extraido_em") or "")[:10]
@@ -310,7 +321,7 @@ def pagina_orcamento(pagina: Callable[..., str], d: dict, hist: dict, fichas: di
 <div class="orc-rolagem"><table class="orc-tab"><thead><tr><th>órgão</th><th>ação</th><th>orçado atualizado</th><th>empenhado</th><th>liquidado</th><th>execução</th></tr></thead><tbody>{linhas_acoes}</tbody></table></div>
 </section>
 
-{bloco_credores(d.get("credores") or [], fichas or {}, ano)}
+{bloco_credores(d.get("credores") or [], fichas or {}, ano, com_ficha=com_ficha or set())}
 
 {f'''<section class="bloco" aria-labelledby="prodam">
 <div class="bloco-cab"><h2 id="prodam">Quem paga a Prodam</h2></div>
@@ -328,3 +339,116 @@ def pagina_orcamento(pagina: Callable[..., str], d: dict, hist: dict, fichas: di
 """
     return pagina("orçamento de tecnologia", corpo, atual="orcamento",
                   descricao=f"Orçamento e execução de tecnologia da Prefeitura de São Paulo em {ano}.")
+
+
+# ---------- ficha do credor ----------
+
+def fmt_cnpj(d: str) -> str:
+    return f"{d[:2]}.{d[2:5]}.{d[5:8]}/{d[8:12]}-{d[12:]}" if len(d) == 14 else d
+
+
+def dmy(iso: str | None) -> str:
+    return "/".join(reversed(iso.split("-"))) if iso else "—"
+
+
+def barras_anuais(anos: dict, defl: dict) -> tuple[str, str]:
+    """Pago por ano (exercício + restos a pagar), corrigido pelo IPCA quando houver deflator."""
+    pontos = []
+    for a in sorted(anos, key=int):
+        v = anos[a]
+        if not v:
+            continue
+        f = defl.get(a, 1.0) if defl.get("_base") else 1.0
+        pontos.append((int(a), ((v.get("pago") or 0) + (v.get("pago_restos") or 0)) * f, (v.get("empenhado") or 0) * f))
+    if not pontos:
+        return "", ""
+    W, H, ml, mb, mt = 760, 220, 56, 28, 12
+    ymax = max(p[1] for p in pontos) * 1.12 or 1
+    passo = _passo(ymax)
+    ymax = passo * (int(ymax / passo) + 1)
+    larg = (W - ml - 8) / len(pontos)
+    Y = lambda v: mt + (H - mt - mb) * (1 - v / ymax)  # noqa: E731
+    grade = "".join(f'<line x1="{ml}" x2="{W}" y1="{Y(t):.1f}" y2="{Y(t):.1f}" stroke="{TRILHO}"/><text x="{ml - 8}" y="{Y(t) + 4:.1f}" text-anchor="end">{_rotulo_eixo(t)}</text>'
+                    for t in _ticks(ymax, passo))
+    barras = "".join(
+        f'<g><rect x="{ml + i * larg + larg * 0.2:.1f}" y="{Y(p[1]):.1f}" width="{larg * 0.6:.1f}" height="{max(0, H - mb - Y(p[1])):.1f}" rx="3" fill="{AZUL}">'
+        f'<title>{p[0]}: pago {mi(p[1])}</title></rect><text x="{ml + i * larg + larg / 2:.1f}" y="{H - 8}" text-anchor="middle">{p[0]}</text></g>'
+        for i, p in enumerate(pontos))
+    svg = f'<svg class="orc-hist" viewBox="0 0 {W} {H}" role="img" aria-label="Pago por ano ao credor">{grade}{barras}</svg>'
+    linhas = "".join(f"<tr><td>{p[0]}</td><td>{mi(p[2])}</td><td>{mi(p[1])}</td></tr>" for p in reversed(pontos))
+    tabela = (f'<details class="orc-tabela"><summary>ver a tabela</summary><table><thead><tr><th>ano</th><th>empenhado</th><th>pago (inclui restos a pagar)</th>'
+              f'</tr></thead><tbody>{linhas}</tbody></table></details>')
+    return svg, tabela
+
+
+def pagina_credor(pagina: Callable[..., str], c: dict, hist: dict, fichas: dict[str, list[dict]] | None = None) -> str:
+    n = "../"
+    rec = c.get("receita") or {}
+    tot, tec = c.get("total") or {}, c.get("tecnologia") or {}
+    ano = c.get("ano")
+    defl = hist.get("deflator") or {}
+    base = defl.get("_base")
+    svg, tab = barras_anuais(c.get("anos") or {}, defl)
+    anos_com = [a for a, v in (c.get("anos") or {}).items() if v and v.get("empenhado")]
+
+    cartoes = f"""<div class="orc-cartoes">
+<div class="cartao orc-cartao"><h3>Empenhado em {ano}</h3><b>{mi(tot.get("empenhado"))}</b><span>{tot.get("empenhos", 0)} empenhos, {mi(tot.get("pago"))} já pagos</span></div>
+<div class="cartao orc-cartao"><h3>Em tecnologia</h3><b>{mi(tec.get("empenhado"))}</b><span>{pct(tec.get("empenhado") or 0, tot.get("empenhado") or 0)} do que recebe da Prefeitura no ano</span></div>
+<div class="cartao orc-cartao"><h3>Recebe da Prefeitura desde</h3><b>{min(anos_com) if anos_com else "—"}</b><span>na série que começa em 2015</span></div>
+</div>"""
+
+    objs = "".join(f'<li><span>{e(o["descricao"])}</span><span class="mono">{mi(o["empenhado"])} · {e(", ".join(o["orgaos"][:2]))}</span></li>'
+                   for o in c.get("objetos") or [])
+    bloco_obj = f'<section class="bloco"><h2>O que a Prefeitura compra</h2><p class="muted">Descrição dos itens nos empenhos de {ano}, com o valor empenhado.</p><ul class="cred-objs">{objs}</ul></section>' if objs else ""
+
+    def link_ficha(processo: str) -> str:
+        its = (fichas or {}).get(processo) or []
+        return "".join(f' <a class="tag tag-sm tag-pncp" href="../item/{e(it["id"])}.html">ficha</a>' for it in its[:1])
+
+    linhas_ct = "".join(
+        f'<tr><td><b>{e(ct["numero"])}</b><br><span class="muted">{e(ct["orgao"])}</span></td><td>{e(ct["objeto"])}{link_ficha(ct.get("processo") or "")}'
+        f'<br><span class="muted">{e(ct.get("modalidade") or "")}{" · " + e(ct["tipo"]) if ct.get("tipo") else ""}</span></td>'
+        f'<td>{dmy(ct.get("assinatura"))}<br>até {dmy(ct.get("vigencia"))}</td>'
+        f'<td>{mi(ct["valor_principal"])}{"<br>+ " + mi(ct["aditamentos"] + ct["reajustes"]) + " aditivos e reajustes" if ct["aditamentos"] + ct["reajustes"] else ""}</td>'
+        f'<td>{mi(ct["pago"])}</td></tr>'
+        for ct in c.get("contratos") or [])
+    bloco_ct = (f'<section class="bloco"><h2>Contratos com empenhos em {ano}</h2><div class="orc-rolagem"><table class="orc-tab cred-ct"><thead><tr><th>contrato</th><th>objeto</th>'
+                f'<th>assinatura e vigência</th><th>valor</th><th>pago</th></tr></thead><tbody>{linhas_ct}</tbody></table></div></section>') if linhas_ct else ""
+
+    def tab_simples(titulo: str, linhas: list[dict], rot: Callable[[dict], str]) -> str:
+        if not linhas:
+            return ""
+        corpo = "".join(f'<tr><td>{rot(x)}</td><td>{mi(x["empenhado"])}</td><td>{mi(x["pago"])}</td></tr>' for x in linhas[:10])
+        return f'<section class="bloco"><h2>{titulo}</h2><div class="orc-rolagem"><table class="orc-tab"><thead><tr><th></th><th>empenhado</th><th>pago</th></tr></thead><tbody>{corpo}</tbody></table></div></section>'
+
+    bloco_org = tab_simples(f"Quem paga em {ano}", c.get("por_orgao") or [], lambda x: e(x["nome"]))
+    bloco_acao = tab_simples("Em quais ações do orçamento", c.get("por_acao") or [],
+                             lambda x: f'<span class="mono">{e(x["cod"])}</span> {e(x.get("nome") or "")}<br><span class="muted">{e(x["orgao"])}</span>')
+    bloco_fonte = tab_simples("Com que dinheiro", c.get("por_fonte") or [], lambda x: e(x.get("nome") or x.get("cod")))
+
+    dl = [("Razão social", rec.get("razao_social") or c.get("nome")), ("Nome fantasia", rec.get("nome_fantasia")),
+          ("CNPJ", fmt_cnpj(c["cnpj"])), ("Atividade principal", rec.get("atividade")), ("Natureza jurídica", rec.get("natureza_juridica")),
+          ("Porte", rec.get("porte")), ("Aberta em", dmy(rec.get("abertura"))), ("Sede", " / ".join(x for x in (rec.get("municipio"), rec.get("uf")) if x)),
+          ("Situação", rec.get("situacao")), ("Capital social", mi(rec.get("capital_social")) if rec.get("capital_social") else None)]
+    dl_html = "".join(f"<dt>{e(k)}</dt><dd>{e(v)}</dd>" for k, v in dl if v)
+    socios = "".join(f'<li>{e(s["nome"])} <span class="muted">· {e(s.get("qualificacao") or "")}{", desde " + dmy(s["desde"]) if s.get("desde") else ""}</span></li>' for s in rec.get("socios") or [])
+    cadastro = f"""<section class="bloco ficha-tecnica"><h2 style="font-size:18px">Cadastro na Receita Federal</h2><dl>{dl_html}</dl>
+{f'<h3 style="margin:8px 0 0;font-size:15px">Sócios e administradores</h3><ul class="cred-socios">{socios}</ul>' if socios else ''}
+<p class="mono">Dados abertos do CNPJ, consultados em {dmy(rec.get("consultado_em"))}.</p></section>""" if rec else ""
+
+    nome = rec.get("nome_fantasia") or c.get("nome")
+    corpo = f"""
+<nav class="trilha" aria-label="Trilha"><a href="../orcamento.html">orçamento</a><span>/</span><a href="../orcamento.html#credores">maiores credores</a><span>/</span><span>{e(fmt_cnpj(c["cnpj"]))}</span></nav>
+<div class="ficha-topo"><div class="tags"><span class="tag tag-noite">credor</span></div><span class="mono">{e(fmt_cnpj(c["cnpj"]))}</span><h1>{e(c.get("nome"))}</h1></div>
+<div class="colunas">
+<div class="col-principal" style="gap:24px">
+{cartoes}
+{f'<section class="bloco"><h2>Quanto recebeu por ano</h2><p class="muted">Pago no ano, incluindo restos a pagar de anos anteriores, em todas as despesas da Prefeitura. {"Valores em reais de " + str(base) + ", corrigidos pelo IPCA." if base else "Valores nominais."}</p>{svg}{tab}</section>' if svg else ''}
+{bloco_obj}{bloco_ct}{bloco_org}{bloco_acao}{bloco_fonte}
+</div>
+<aside class="col-lateral" style="gap:20px">{cadastro}
+<section class="erro-box"><b style="font-size:16px">De onde vêm os dados</b><span>Empenhos, contratos e pagamentos: API-SOF da Secretaria Municipal da Fazenda, atualizada todo dia. Cadastro: dados abertos do CNPJ da Receita Federal.</span>
+<a class="btn btn-contorno" href="../dados/orcamento/credores/{e(c["cnpj"])}.json" style="align-self:flex-start;background:#fff">baixar os dados</a></section>
+</aside>
+</div>"""
+    return pagina(nome or "credor", corpo, nivel=n, atual="orcamento", descricao=f"O que a Prefeitura de São Paulo paga a {nome}.")
