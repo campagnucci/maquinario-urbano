@@ -1,0 +1,365 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": {
+      "empenhado": 17572805.72,
+      "liquidado": 16880170.83,
+      "pago": 16880170.83,
+      "pago_restos": 625949.26
+    },
+    "2023": {
+      "empenhado": 9513054.65,
+      "liquidado": 7047264.55,
+      "pago": 6955263.05,
+      "pago_restos": 2310394.86
+    },
+    "2024": {
+      "empenhado": 4529804.0,
+      "liquidado": 4128565.71,
+      "pago": 4128565.71,
+      "pago_restos": 375300.6
+    },
+    "2025": {
+      "empenhado": 9612884.29,
+      "liquidado": 8562336.02,
+      "pago": 8562336.02,
+      "pago_restos": 418321.68
+    },
+    "2026": {
+      "empenhado": 59671539.68,
+      "liquidado": 56949601.99,
+      "pago": 53236857.44,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:30:10-03:00",
+  "cnpj": "23993897000105",
+  "contratos": [
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-01-13",
+      "empenhado": 92569045.47,
+      "liquidado": 92569045.47,
+      "modalidade": "Pregão",
+      "numero": "009/2026",
+      "objeto": "SMS - FORNECIMENTO DE PLATAFORMA DIGITAL DE APOIO À ATENDIMENTO MÉDICO ASSISTENCIAL PARA A REDE DE ATENÇÃO ESPECIALIZADA",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 84868988.4,
+      "processo": "6018202500310150",
+      "publicacao": "2026-01-14",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 286875000.02,
+      "vigencia": "2027-01-13"
+    },
+    {
+      "aditamentos": 24965850.0,
+      "assinatura": "2025-02-17",
+      "empenhado": 38592099.65,
+      "liquidado": 35880977.55,
+      "modalidade": "Pregão",
+      "numero": "018/2025",
+      "objeto": "Contratação de empresa especializada para implantação e fornecimento de licença de uso de solução de software, na modalidade de locação de Software como Serviço (SaaS – Software as a Service), para disponibilizar um SISTEMA DE GESTÃO DE CONSUMO para a Secretaria Municipal de Saúde do Município de São Paulo.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 34120349.65,
+      "processo": "6018202400760472",
+      "publicacao": "2025-02-18",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 23936000.0,
+      "vigencia": "2027-02-17"
+    },
+    {
+      "aditamentos": 13322070.16,
+      "assinatura": "2022-02-08",
+      "empenhado": 34191730.94,
+      "liquidado": 34191730.94,
+      "modalidade": "Não Aplicável",
+      "numero": "012/2022",
+      "objeto": "Contratação de empresa serviços de plataforma de planejamento de compras/contratos para a administração centralizada de suprimentos incluídos a instalação de painéis sistémicos e automatizados para gestão e controle da reposição/abastecimento de produtos nas unidades, integrados aos diversos sistemas utilizados pela secretaria Municipal de Saúde de São Paulo - SMS, âmbito do Projeto Avança Saúde - BID.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 34191730.94,
+      "processo": "6018202100556586",
+      "publicacao": "2022-02-10",
+      "reajustes": 759858.28,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 21034000.0,
+      "vigencia": "2026-02-08"
+    },
+    {
+      "aditamentos": 1734144.37,
+      "assinatura": "2022-07-07",
+      "empenhado": 2434463.18,
+      "liquidado": 2423647.59,
+      "modalidade": "Não Aplicável",
+      "numero": "104/2022",
+      "objeto": "Serviço de disponibilização de Sistema de Gerenciamento de Contratos Administrativos firmados na Secretaria Municipal de Saúde, no modelo de Software como Serviço (SaaS), no âmbito do Projeto Avança Saúde – São Paulo.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 2377295.06,
+      "processo": "6018202100929790",
+      "publicacao": "2022-07-08",
+      "reajustes": 25303.29,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 703000.0,
+      "vigencia": "2026-11-07"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-05-05",
+      "empenhado": 317601.61,
+      "liquidado": 317601.61,
+      "modalidade": "Não Aplicável",
+      "numero": "000/0000",
+      "objeto": "CONTRATAÇÃO DE EMPRESA SERVIÇOS DE PLATAFORMA DE PLANEJAMENTO DE COMPRAS/CONTRATOS PARA A ADIMINISTAÇÃO CENTRALIZADA DE SUPRIMENTOS INCLUÍDOS A INSTALAÇÃO DE PAINÉIS SISTÊMICOS E AUTOMATIZADOS PARA GESTÃO E CONTROLE DA REPOSIÇÃO/ABASTECIMENTO DE PRODUTOS NAS UNIDADES, INTEGRADOS AOS DIVERSOS SISTEMAS UTILIZADOS PELA SMS.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 317601.61,
+      "processo": "6018202600479459",
+      "publicacao": "2026-05-06",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 317601.61,
+      "vigencia": "2026-03-31"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-08-27",
+      "empenhado": 316935.88,
+      "liquidado": 316935.88,
+      "modalidade": "Não Aplicável",
+      "numero": "000/0000",
+      "objeto": "INDENIZAÇÃO REFERENTE A SERVIÇOS DE PLATAFORMA DE PLANEJAMENTO DE COMPRAS/CONTRATOS PARA A ADIMINISTAÇÃO CENTRALIZADA DE SUPRIMENTOS INCLUÍDOS A INSTALAÇÃO DE PAINÉIS SISTÊMICOS E AUTOMATIZADOS PARA GESTÃO E CONTROLE DA REPOSIÇÃO/ABASTECIMENTO DE PRODUTOS NAS UNIDADES, INTEGRADOS AOS DIVERSOS SISTEMAS UTILIZADOS PELA SMS. – PERÍODO DE: 01/05/2026 A 31/05/2026.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 316935.88,
+      "processo": "6018202600727029",
+      "publicacao": "2026-08-28",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 316935.88,
+      "vigencia": "2026-05-31"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-09-22",
+      "empenhado": 316591.25,
+      "liquidado": 316591.25,
+      "modalidade": "Não Aplicável",
+      "numero": "INDENIZAÇÃO",
+      "objeto": "SMS - PAGAMENTO A TÍTULO DE INDENIZAÇÃO PARA EMPRESA EKAN SOLUÇÕES E SISTEMAS INTEGRADOS LTDA - PERÍODO: JULHO/2026.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 316591.25,
+      "processo": "6018202601038502",
+      "publicacao": "2026-09-23",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 316591.25,
+      "vigencia": "2026-07-31"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-08-14",
+      "empenhado": 314604.41,
+      "liquidado": 314604.41,
+      "modalidade": "Não Aplicável",
+      "numero": "INDENIZAÇÃO",
+      "objeto": "SMS/INDENIZAÇÃO - EKAN SOLUÇÕES E SISTEMAS INTEGRADOS LTDA - CONTRATAÇÃO DE EMPRESA SERVIÇOS DE PLATAFORMA DE PLANEJAMENTO DE COMPRAS/CONTRATOS PARA A ADIMINISTAÇÃO CENTRALIZADA DE SUPRIMENTOS INCLUÍDOS A INSTALAÇÃO DE PAINÉIS SISTÊMICOS E AUTOMATIZADOS PARA GESTÃO E CONTROLE DA REPOSIÇÃO/ABASTECIMENTO DE PRODUTOS NAS UNIDADES, INTEGRADOS AOS DIVERSOS SISTEMAS UTILIZADOS PELA SMS/BID - PERÍODO: JUNHO/2026.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 314604.41,
+      "processo": "6018202600869494",
+      "publicacao": "2026-08-17",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 314604.41,
+      "vigencia": "2026-06-30"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-06-19",
+      "empenhado": 314482.26,
+      "liquidado": 314482.26,
+      "modalidade": "Não Aplicável",
+      "numero": "00/0000",
+      "objeto": "Indenização referente à prestação de serviços de plataforma de planejamento de compras/contratos para a administração centralizada de suprimentos incluídos a instalação de painéis sistémicos e automatizados para gestão e controle da reposição/abastecimento de produtos nas unidades, integrados aos diversos sistemas utilizados pela SMS, no período de 01 a 30 de abril de 2026.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 314482.26,
+      "processo": "6018202600603389",
+      "publicacao": "2026-06-22",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 314482.26,
+      "vigencia": "2026-04-30"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-04-17",
+      "empenhado": 218493.76,
+      "liquidado": 218493.76,
+      "modalidade": "Não Aplicável",
+      "numero": "00/0000",
+      "objeto": "SMS - INDENIZAÇÃO - EKAN SOLUÇÕES E SISTEMAS INTEGRADOS LTDA - PERÍODO DE 09/02/2026 A 28/02/2026",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 218493.76,
+      "processo": "6018202600301102",
+      "publicacao": "2026-04-22",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 218493.76,
+      "vigencia": "2026-02-28"
+    }
+  ],
+  "mes": 12,
+  "nome": "EKAN SOLUCOES E SISTEMAS INTEGRADOS LTDA",
+  "objetos": [
+    {
+      "descricao": "SMS/TI - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO E FORNECIMENTO DE LICENÇA DE USO DE SOLUÇÃO DE SOFTWARE, NA MODALIDADE DE LOCAÇÃO DE SOFTWARE COMO SERVIÇO (SAAS – SOFTWARE AS A SERVICE) – PRORROGAÇÃO - PERÍODO: 18/02 A 31/12/2026.",
+      "empenhado": 18534560.6,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - FORNECIMENTO DE PLATAFORMA DIGITAL DE APOIO À ATENDIMENTO MÉDICO ASSISTENCIAL PARA A REDE DE ATENÇÃO ESPECIALIZADA - EXERCÍCIO DE 2026",
+      "empenhado": 17541562.5,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO E FORNECIMENTO DE LICENÇA DE USO DE SOLUÇÃO DE SOFTWARE, NA MODALIDADE DE LOCAÇÃO DE SOFTWARE COMO SERVIÇO (SAAS – SOFTWARE AS A SERVICE) – PERÍODO: 01/01 A 17/02/2026.",
+      "empenhado": 15219705.7,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - FORNECIMENTO DE PLATAFORMA DIGITAL DE APOIO À ATENDIMENTO MÉDICO ASSISTENCIAL PARA A REDE DE ATENÇÃO ESPECIALIZADA - AGOSTO/2026",
+      "empenhado": 3463512.13,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - FORNECIMENTO DE PLATAFORMA DIGITAL DE APOIO À ATENDIMENTO MÉDICO ASSISTENCIAL PARA A REDE DE ATENÇÃO ESPECIALIZADA - SETEMBRO/2026",
+      "empenhado": 1905764.12,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - SERVIÇOS DE PLATAFORMA DE PLANEJAMENTO DE COMPRAS/CONTRATOS - EXERCÍCIO 2026.",
+      "empenhado": 413384.57,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO E FORNECIMENTO DE LICENÇA DE USO DE SOLUÇÃO DE SOFTWARE, NA MODALIDADE DE LOCAÇÃO DE SOFTWARE COMO SERVIÇO (SAAS – SOFTWARE AS A SERVICE) – PERÍODO: 15/04 A 31/12/2026 - 1º ACRÉSCIMO.",
+      "empenhado": 320000.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/INDENIZAÇÃO - EKAN SOLUCOES E SISTEMAS INTEGRADOS LTDA. - PERÍODO DE: 01/03/2026 A 31/03/2026.",
+      "empenhado": 317601.61,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/INDENIZAÇÃO - EKAN SOLUCOES E SISTEMAS INTEGRADOS LTDA. - PERÍODO DE: 01/05 A 31/05/2026.",
+      "empenhado": 316935.88,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - PAGAMENTO A TÍTULO DE INDENIZAÇÃO PARA EMPRESA EKAN SOLUÇÕES E SISTEMAS INTEGRADOS LTDA - PERÍODO: JULHO/2026.",
+      "empenhado": 316591.25,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/INDENIZAÇÃO - EKAN SOLUÇÕES E SISTEMAS INTEGRADOS LTDA - PERÍODO: JUNHO/2026.",
+      "empenhado": 314604.41,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - INDENIZAÇÃO - EKAN SOLUÇÕES - ABRIL/2026.",
+      "empenhado": 314482.26,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 54302263.43,
+      "liquidado": 51580325.74,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 49773345.31
+    },
+    {
+      "cod": "2520",
+      "empenhado": 5369276.25,
+      "liquidado": 5369276.25,
+      "nome": "Manutenção e Operação em Atenção Básica, Especialidades e de Serviços",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 3463512.13
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 59671539.68,
+      "liquidado": 56949601.99,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 53236857.44
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "84",
+      "empenhado": 59671539.68,
+      "liquidado": 56949601.99,
+      "nome": "Fundo Municipal de Saúde",
+      "pago": 53236857.44
+    }
+  ],
+  "primeiro_empenho": "2026-01-22",
+  "tecnologia": {
+    "empenhado": 54302263.43,
+    "empenhos": 14,
+    "liquidado": 51580325.74,
+    "pago": 49773345.31
+  },
+  "total": {
+    "empenhado": 59671539.68,
+    "empenhos": 16,
+    "liquidado": 56949601.99,
+    "pago": 53236857.44
+  }
+}

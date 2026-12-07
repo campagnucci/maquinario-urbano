@@ -1,0 +1,970 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": {
+      "empenhado": 34605696.64,
+      "liquidado": 24037439.44,
+      "pago": 22154718.02,
+      "pago_restos": 4296788.28
+    },
+    "2016": {
+      "empenhado": 34667671.25,
+      "liquidado": 25666277.4,
+      "pago": 25331812.0,
+      "pago_restos": 2685745.08
+    },
+    "2017": {
+      "empenhado": 27398281.27,
+      "liquidado": 17927336.89,
+      "pago": 17771992.78,
+      "pago_restos": 2319268.76
+    },
+    "2018": {
+      "empenhado": 34545196.1,
+      "liquidado": 18460325.02,
+      "pago": 18237664.73,
+      "pago_restos": 9607729.13
+    },
+    "2019": {
+      "empenhado": 44222600.81,
+      "liquidado": 31159472.16,
+      "pago": 29922746.08,
+      "pago_restos": 7695494.17
+    },
+    "2020": {
+      "empenhado": 47618894.61,
+      "liquidado": 27698691.41,
+      "pago": 26531854.33,
+      "pago_restos": 12394218.29
+    },
+    "2021": {
+      "empenhado": 49566616.63,
+      "liquidado": 31806007.06,
+      "pago": 31769212.06,
+      "pago_restos": 7076068.13
+    },
+    "2022": {
+      "empenhado": 51333246.25,
+      "liquidado": 29837226.73,
+      "pago": 29634747.23,
+      "pago_restos": 8443938.57
+    },
+    "2023": {
+      "empenhado": 48536899.69,
+      "liquidado": 27865247.12,
+      "pago": 27116366.66,
+      "pago_restos": 13339420.66
+    },
+    "2024": {
+      "empenhado": 28551860.62,
+      "liquidado": 24668298.4,
+      "pago": 24584530.15,
+      "pago_restos": 2361860.8
+    },
+    "2025": {
+      "empenhado": 24437278.69,
+      "liquidado": 12030196.4,
+      "pago": 11982204.76,
+      "pago_restos": 8847070.9
+    },
+    "2026": {
+      "empenhado": 19370544.83,
+      "liquidado": 8014274.89,
+      "pago": 7771036.43,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:42:40-03:00",
+  "cnpj": "02558157000162",
+  "contratos": [
+    {
+      "aditamentos": 27215108.36,
+      "assinatura": "2020-08-03",
+      "empenhado": 37874719.6,
+      "liquidado": 36926499.43,
+      "modalidade": "Pregão",
+      "numero": "240/SME/2020",
+      "objeto": "Prestação de serviço de acesso à Internet banda larga dedicada, abrangendo toda a rede de unidades educacionais administradas pela Secretaria Municipal de Educação de São Paulo (SME/SP).",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 36926499.43,
+      "processo": "6016202000572759",
+      "publicacao": "2020-08-29",
+      "reajustes": 1751818.56,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 13715867.84,
+      "vigencia": "2026-08-03"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-08-24",
+      "empenhado": 2083249.97,
+      "liquidado": 0.0,
+      "modalidade": "Pregão",
+      "numero": "563/SME/2026",
+      "objeto": "Contratação de empresa especializada para a prestação de serviços de conectividade à Internet, por meio do fornecimento, implantação, operação e suporte de enlaces de acesso à Internet com tecnologia IP Dedicado, utilizando infraestrutura de fibra óptica, destinados ao atendimento das Unidades Administrativas e Unidades Educacionais da Secretaria Municipal de Educação do Município de São Paulo, contemplando a garantia de banda, disponibilidade, níveis mínimos de serviço (SLA), monitoramento, suporte técnico e demais recursos necessários à continuidade e ao adequado funcionamento dos serviços institucionais.",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 0.0,
+      "processo": "6016202501273550",
+      "publicacao": "2026-09-11",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 24998999.76,
+      "vigencia": "2029-08-24"
+    },
+    {
+      "aditamentos": 7800000.0,
+      "assinatura": "2018-12-26",
+      "empenhado": 5921626.95,
+      "liquidado": 5769975.23,
+      "modalidade": "Dispensa de Licitação",
+      "numero": "OUTROS",
+      "objeto": "DESPESAS COM SERVIÇO TELEFONICOS DAS UNIDADES DA COORDENAORIA REGIONAL DE SAUDE SUL",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 5769975.23,
+      "processo": "6018201700222923",
+      "publicacao": "2018-12-29",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 2400000.0,
+      "vigencia": "2026-12-31"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-07-31",
+      "empenhado": 3421542.34,
+      "liquidado": 0.0,
+      "modalidade": "Dispensa de Licitação",
+      "numero": "476/SME/2026",
+      "objeto": "Contratação da empresa TELEFONICA BRASIL S.A., para contratação emergencial com fundamento no inciso VIII, do artigo 75 da Lei Federal nº 14.133/2021, de empresa especializada em telecomunicações destinada exclusivamente à continuidade operacional da infraestrutura de rede atualmente implantada de serviço de acesso à internet em banda larga dedicada às unidades educacionais e administrativas da Secretaria Municipal de Educação de São Paulo — SME/SP - COTIC",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 0.0,
+      "processo": "6016202600881175",
+      "publicacao": "2026-08-04",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 8322670.56,
+      "vigencia": "2027-08-03"
+    },
+    {
+      "aditamentos": 2937497.0,
+      "assinatura": null,
+      "empenhado": 3020836.09,
+      "liquidado": 2476737.66,
+      "modalidade": "Dispensa de Licitação",
+      "numero": "2204/2019",
+      "objeto": "a contratação de serviços , pela empresa TELEFONICA BRASIL S/A, CNPJ – 02.558.157/0001-62 onerando a seguintes dotações :16.21.12.365.3010.4360.3.3.90.39.00 para as unidades CEI’s da DRE- G no valor total de R$ 122.031,00 e os demais empenhos e cancelamentos que venham a ocorrer.16.21.12.368.3010.4364.3.3.90.39.00 para as unidades CEU’s da DRE- G no valor total de R$ 19.600.00 e os demais empenhos e cancelamentos que venham a ocorrer.16.21.12.362.3010.2883.3.3.90.39.00 para a unidade EMEFM da DRE- G no valor total de R$ 151.000,00 e os demais empenhos e cancelamentos que venham a ocorrer. 16.21.12.122.3024.2100.3.3.90.39.00 para a unidade DRE- G no valor total de R$ 36.000,00 e os demais empenhos e cancelamentos que venham a ocorrer.16.21.12.361. 3010.2826.3.3.90.39.00 para as unidades EMEF’s da DRE- G no valor total de R$ 13.500,00 e os demais empenhos e cancelamentos que venham a ocorrer.16.21.12.367.3010.2861.3.3.90.39.00 para a unidade CEFAI da DRE- G",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 2476737.66,
+      "processo": "6016201900041832",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 1024400.0,
+      "vigencia": "2026-01-02"
+    },
+    {
+      "aditamentos": 2045296.76,
+      "assinatura": null,
+      "empenhado": 2087368.6,
+      "liquidado": 1818855.49,
+      "modalidade": "Dispensa de Licitação",
+      "numero": "895/2019",
+      "objeto": "Serviços de Telefonia Fixa - TELEFONICA",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 1799330.26,
+      "processo": "6016201800800669",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 404400.0,
+      "vigencia": "2022-02-28"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 255116.04,
+      "liquidado": 114447.77,
+      "modalidade": "Não Aplicável",
+      "numero": "3728/2026",
+      "objeto": "Serviço de Telefonia Fixa",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 114447.77,
+      "processo": "6016202600052691",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 1973432.35,
+      "vigencia": "2031-02-03"
+    },
+    {
+      "aditamentos": 1492610.83,
+      "assinatura": "2021-06-15",
+      "empenhado": 541701.23,
+      "liquidado": 431716.91,
+      "modalidade": "Dispensa de Licitação",
+      "numero": "T.C. 009/SEME/2021",
+      "objeto": "Contratação da empresa TELEFONICA BRASIL S/A, CNPJ nº 02.558.157/0001-62, pelo período de 12 (doze) meses, com fundamento no art. 24, inc. V, da Lei nº 8.666/1993, cujo objeto é a prestação de serviços de Operação do STFC por meio de linhas diretas, não residenciais, destinado ao tráfego de chamadas locais, longa distância nacional e longa distancia internacional, dentro das periodicidades descritas nos Termos de Referência (027535240 e 027535433).",
+      "orgao": "Secretaria Municipal de Esportes e Lazer",
+      "pago": 431716.91,
+      "processo": "6019202000003050",
+      "publicacao": "2021-06-17",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 290904.0,
+      "vigencia": "2026-12-11"
+    },
+    {
+      "aditamentos": 980000.0,
+      "assinatura": null,
+      "empenhado": 1086028.31,
+      "liquidado": 586028.31,
+      "modalidade": "Inexigibilidade",
+      "numero": "2901/2024",
+      "objeto": "PAGAMENTO TELEFONICA",
+      "orgao": "Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "pago": 586028.31,
+      "processo": "6024202100004012",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho Fornecimento de Bens de Consumo e/ou Permanente",
+      "valor_principal": 600000.0,
+      "vigencia": "2025-02-05"
+    },
+    {
+      "aditamentos": 1311566.67,
+      "assinatura": null,
+      "empenhado": 1294586.99,
+      "liquidado": 1294586.99,
+      "modalidade": "Não Aplicável",
+      "numero": "896/2018",
+      "objeto": "CONSUMO DE LIGAÇÕES TELEFONICAS FIXAS",
+      "orgao": "Secretaria Municipal de Serviços e Obras",
+      "pago": 1294586.99,
+      "processo": "6022201700030830",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 147783.25,
+      "vigencia": "2026-12-31"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2025-07-23",
+      "empenhado": 550288.64,
+      "liquidado": 490117.28,
+      "modalidade": "Pregão",
+      "numero": "023/SMSU/2025",
+      "objeto": "Contratação de empresa especializada na prestação de serviços móveis, fornecimento de solução de acesso móvel à internet por meio de tecnologia móvel sem fio, mediante o comodato de modens, SIM Cards e terminais móveis.",
+      "orgao": "Secretaria Municipal de Segurança Urbana",
+      "pago": 490117.28,
+      "processo": "6029202400149773",
+      "publicacao": "2025-07-25",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 916113.6,
+      "vigencia": "2027-09-24"
+    },
+    {
+      "aditamentos": 697351.81,
+      "assinatura": "2023-08-09",
+      "empenhado": 705129.27,
+      "liquidado": 569658.07,
+      "modalidade": "Inexigibilidade",
+      "numero": "034/SMSU/2023.",
+      "objeto": "contratação de empresa especializada para a prestação de Serviço Telefônico Fixo Comutado STFC, contínuo, por meio de linhas diretas individuais não residenciais, com serviço de instalação, gerenciamento e manutenção, por empresas especializadas e devidamente autorizadas, destinados ao tráfego de chamadas locais e de longa distância (nacional e internacional) entre as unidades da Secretaria Municipal de Segurança Urbana - SMSU e a rede pública, atendendo as normas da ANATEL/UIT-T",
+      "orgao": "Secretaria Municipal de Segurança Urbana",
+      "pago": 568791.88,
+      "processo": "6029202300106649",
+      "publicacao": "2023-10-09",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 212160.0,
+      "vigencia": "2027-08-08"
+    },
+    {
+      "aditamentos": 544507.5,
+      "assinatura": "2020-10-27",
+      "empenhado": 362015.12,
+      "liquidado": 342761.34,
+      "modalidade": "Tomada de Preços",
+      "numero": "058/SMDHC/2020",
+      "objeto": "Ata de Registro de Preços nº ATA/RP 008/SG-COBES/2019- Contratação para prestação de Serviço Telefônico Fixo Comutado (STFC) por meio de entroncamentos digitais e serviços de discagem direta a ramal (DDR) (Item I), aos 52 (cinquenta e dois) Conselhos Tutelares do Município de São Paulo.",
+      "orgao": "Secretaria Municipal de Direitos Humanos e Cidadania",
+      "pago": 342761.34,
+      "processo": "6074202000035725",
+      "publicacao": "2021-01-28",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 102953.76,
+      "vigencia": "2026-10-26"
+    },
+    {
+      "aditamentos": 439680.0,
+      "assinatura": "2021-05-20",
+      "empenhado": 534690.26,
+      "liquidado": 526432.3,
+      "modalidade": "Pregão",
+      "numero": "Contr.08/SMIT/2021",
+      "objeto": "Prestação de serviços de telefonia móvel pessoal com dados, mensagens com acesso à internet, em banda larga móvel, sem fio com disponibilização de aparelhos em regime de comodato, tipo: celular/smartphone, modem e sim cards.",
+      "orgao": "Secretaria Municipal de Inovação e Tecnologia",
+      "pago": 526432.3,
+      "processo": "6023202100001158",
+      "publicacao": "2021-05-22",
+      "reajustes": 29266.1,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 109920.0,
+      "vigencia": "2026-05-20"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2025-12-17",
+      "empenhado": 500000.0,
+      "liquidado": 129166.84,
+      "modalidade": "Dispensa de Licitação",
+      "numero": "001",
+      "objeto": "CRSN - Telefonia Fixa",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 128120.57,
+      "processo": "6018202501448881",
+      "publicacao": "2025-12-19",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 500000.0,
+      "vigencia": "2026-12-31"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 297757.2,
+      "liquidado": 81559.52,
+      "modalidade": "Inexigibilidade",
+      "numero": "5886/2026",
+      "objeto": "SP/SR CONTRATAÇÃO DOS SERVIÇOS DE TELEFONIA FIXA PARA AS UNIDADES DA ADM DRE/MP, EMEFS, CMCT I E II, EMEFM, CEIS, EMEIS E CEUS DO MÊS DE JANEIRO A DEZEMBRO DE 2025",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 72088.35,
+      "processo": "6016202501497342",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 453211.0,
+      "vigencia": "2026-12-31"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 292720.79,
+      "liquidado": 206239.18,
+      "modalidade": "Inexigibilidade",
+      "numero": "5049/2026",
+      "objeto": "Contrato referente ao pagamento da Concessionária VIVO/2026 - Unidades Escolares, DRE, almoxarifado eCEUs",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 206239.18,
+      "processo": "6016202600108999",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho-Fornecitº Serviços de Concessionárias de Abast.Público",
+      "valor_principal": 443498.04,
+      "vigencia": "2027-01-01"
+    },
+    {
+      "aditamentos": 222198.96,
+      "assinatura": "2023-07-17",
+      "empenhado": 361010.26,
+      "liquidado": 277440.0,
+      "modalidade": "Pregão",
+      "numero": "244/SME/2023",
+      "objeto": "Contratação de empresa especializada para prestação de serviço de enlace de comunicação de dados (link) para tráfego de internet na Secretaria Municipal de Educação, a qual fornece acesso para todas as suas unidades: Centros Educacionais Unificados – CEUs, Diretorias Regionais de Educação – DRE, órgãos centrais e unidades escolares.",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 277440.0,
+      "processo": "6016202200788518",
+      "publicacao": "2023-07-18",
+      "reajustes": 9177.29,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 206400.0,
+      "vigencia": "2026-07-24"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-01-16",
+      "empenhado": 415148.0,
+      "liquidado": 26826.28,
+      "modalidade": "Inexigibilidade",
+      "numero": "NÃO CONSTA",
+      "objeto": "SP/SR - CONCESSIONÁRIAS VIVO - 2026",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 26826.28,
+      "processo": "6016202600045733",
+      "publicacao": "2026-01-19",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 416100.0,
+      "vigencia": "2026-12-31"
+    },
+    {
+      "aditamentos": 315211.47,
+      "assinatura": "2022-02-21",
+      "empenhado": 101781.67,
+      "liquidado": 21294.49,
+      "modalidade": "Pregão",
+      "numero": "083/SMSU/2021",
+      "objeto": "Prestação de serviço de telefonia fixa comutada STFC por meio de entroncamentos digitais e serviços de discagem direta a ramal (DDR).",
+      "orgao": "Secretaria Municipal de Segurança Urbana",
+      "pago": 20936.55,
+      "processo": "6029202100156880",
+      "publicacao": "2022-02-22",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 69529.32,
+      "vigencia": "2027-02-21"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2025-12-27",
+      "empenhado": 245312.17,
+      "liquidado": 72296.99,
+      "modalidade": "Inexigibilidade",
+      "numero": "XXXX",
+      "objeto": "Contratação de Empresa para Prestação de Telefonia - Exercício 2026",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 72296.99,
+      "processo": "6016202501504837",
+      "publicacao": "2026-01-27",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho-Fornecitº Serviços de Concessionárias de Abast.Público",
+      "valor_principal": 354045.96,
+      "vigencia": "2026-12-31"
+    },
+    {
+      "aditamentos": 234128.22,
+      "assinatura": "2021-10-19",
+      "empenhado": 299696.2,
+      "liquidado": 295686.21,
+      "modalidade": "Pregão",
+      "numero": "076/SUBCS/2021",
+      "objeto": "Prestação de serviços de telefonia móvel pessoal (voz e dados) com disponibilização de smartphone em regime de comodato, pelo período de 12 (doze) meses prorrogáveis por iguais períodos, destinado a atender às necessidades de trabalho da Subprefeitura Capela do Socorro, de acordo com o Anexo I",
+      "orgao": "Subprefeitura Capela do Socorro",
+      "pago": 295686.21,
+      "processo": "6057202100003750",
+      "publicacao": "2021-10-29",
+      "reajustes": 8183.7,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 68187.6,
+      "vigencia": "2026-10-11"
+    },
+    {
+      "aditamentos": 188031.96,
+      "assinatura": "2022-03-16",
+      "empenhado": 32544.95,
+      "liquidado": 32485.22,
+      "modalidade": "Dispensa de Licitação",
+      "numero": "032/SMDHC/2022",
+      "objeto": "Serviço Telefônico Fixo Comutado – STFC por meio de linhas diretas não residenciais, destinado ao tráfego de chamadas locais e longa distância nacional, pelo período de 12 (doze) meses, para atender a Coordenação de Políticas para as Mulheres e seus equipamentos, afeitos à Secretaria Municipal de Direitos Humanos e Cidadania",
+      "orgao": "Secretaria Municipal de Direitos Humanos e Cidadania",
+      "pago": 32485.22,
+      "processo": "6074202100065367",
+      "publicacao": "2022-07-01",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 120020.4,
+      "vigencia": "2026-07-26"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 230347.14,
+      "liquidado": 116256.48,
+      "modalidade": "Inexigibilidade",
+      "numero": "5225/2026",
+      "objeto": "TELEFÔNICA",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 113562.99,
+      "processo": "6016202600092456",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho-Fornecitº Serviços de Concessionárias de Abast.Público",
+      "valor_principal": 302400.0,
+      "vigencia": "2027-01-31"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 301600.0,
+      "liquidado": 125590.03,
+      "modalidade": "Inexigibilidade",
+      "numero": "5607/2026",
+      "objeto": "SMC-GAB / TELEFÔNICA - Despesas decorrentes do consumo e serviços telefônicos fornecidos pela empresa VIVO TELEFÔNICA para as linhas do Edifício Sampaio Moreira, no exercício de 2026. (01.01 a 31.12.2026)",
+      "orgao": "Secretaria Municipal de Cultura",
+      "pago": 121358.95,
+      "processo": "6025202500294501",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho-Fornecitº Serviços de Concessionárias de Abast.Público",
+      "valor_principal": 301600.0,
+      "vigencia": "2027-01-01"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 8000.0,
+      "liquidado": 3655.82,
+      "modalidade": "Dispensa de Licitação",
+      "numero": "2246/2026",
+      "objeto": "A fim de atender as despesas com a prestação de serviços de telefonia com a empresa concessionária TELEFONICA BRASIL S.A – VIVO, para o exercício de 2026.",
+      "orgao": "Subprefeitura Mooca",
+      "pago": 3655.82,
+      "processo": "6046202500137869",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho Fornecimento de Bens de Consumo e/ou Permanente",
+      "valor_principal": 300000.0,
+      "vigencia": "2027-01-01"
+    },
+    {
+      "aditamentos": 144540.0,
+      "assinatura": "2025-09-10",
+      "empenhado": 182700.04,
+      "liquidado": 137719.74,
+      "modalidade": "Pregão",
+      "numero": "nº 38/2025-SGM",
+      "objeto": "Serviço de Telefonia Móvel, para atendimento das necessidades do Gabinete do Prefeito e da Secretaria do Governo Municipal, conforme especificações do Termo de Referência Anexo I do Edital.",
+      "orgao": "Secretaria do Governo Municipal",
+      "pago": 137719.74,
+      "processo": "6011202500030907",
+      "publicacao": "2025-10-08",
+      "reajustes": 5157.72,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 144540.0,
+      "vigencia": "2027-09-01"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 291006.96,
+      "liquidado": 159490.69,
+      "modalidade": "Não Aplicável",
+      "numero": "4138/2026",
+      "objeto": "atender as despesas de telefonia",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 0.0,
+      "processo": "6016202600035975",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho-Fornecitº Serviços de Concessionárias de Abast.Público",
+      "valor_principal": 291006.96,
+      "vigencia": "2026-12-31"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2025-01-29",
+      "empenhado": 174694.35,
+      "liquidado": 159182.11,
+      "modalidade": "Pregão",
+      "numero": "002/SP-REGULA/2025",
+      "objeto": "Prestação de serviços de SMP (Serviço Móvel Pessoal - telefonia Móvel) com VOZ e DADOS, comodato de aparelhos de telefonia celular e comodato de tablets.",
+      "orgao": "Agência Reg. de Serv. Públicos do Mun de São Paulo",
+      "pago": 159182.11,
+      "processo": "9310202400016965",
+      "publicacao": "2025-02-10",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 285937.2,
+      "vigencia": "2028-02-05"
+    },
+    {
+      "aditamentos": 224164.56,
+      "assinatura": "2022-06-24",
+      "empenhado": 67322.79,
+      "liquidado": 37577.99,
+      "modalidade": "Pregão",
+      "numero": "24/2022",
+      "objeto": "Serviços de Telefonia Fixa Comutada (STFC) e Discagem Direta Gratuíta (DDG/0800), incluído serviço de suporte técnico.",
+      "orgao": "Câmara Municipal de São Paulo",
+      "pago": 37577.99,
+      "processo": "20220099",
+      "publicacao": "2022-07-06",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 50995.92,
+      "vigencia": "2027-06-24"
+    }
+  ],
+  "mes": 12,
+  "nome": "TELEFONICA BRASIL SA",
+  "objetos": [
+    {
+      "descricao": "INFORMATICA-240/20-CONTINUIDADE-PRINCIPAL-COTIC",
+      "empenhado": 4850728.61,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "Serviço de acesso à internet - COTIC",
+      "empenhado": 3421542.34,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "INFORMATICA LINK-COTIC",
+      "empenhado": 2083249.97,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "CRSN - Telefonia Fixa",
+      "empenhado": 500000.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "DESPESA VIVO - EMEF",
+      "empenhado": 411643.33,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "CONSUMO E TARIFAS DE TELEFONIA FIXA - EMEFS",
+      "empenhado": 325789.96,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "Serviço de Telefonia",
+      "empenhado": 291006.96,
+      "empenhos": 9,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "2026",
+      "empenhado": 259271.25,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "PAGAMENTO TELEFONICA",
+      "empenhado": 250900.96,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Assistência e Desenvolvimento Social"
+      ]
+    },
+    {
+      "descricao": "Conta telefone fixo",
+      "empenhado": 249099.04,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Assistência e Desenvolvimento Social"
+      ]
+    },
+    {
+      "descricao": "CONSUMO E TARIFAS DE TELEFONIA FIXA - EMEIS",
+      "empenhado": 240538.58,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "INFORMATICA-240/20-CONTINUIDADE-REAJUSTE-COTIC",
+      "empenhado": 235847.24,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2818",
+      "empenhado": 10705940.09,
+      "liquidado": 4333482.81,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 4333482.81
+    },
+    {
+      "cod": "2826",
+      "empenhado": 1826634.89,
+      "liquidado": 738403.91,
+      "nome": "Manutenção e Operação de Unidades Educacionais - Escola Municipal de E",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 643614.18
+    },
+    {
+      "cod": "4362",
+      "empenhado": 1394223.72,
+      "liquidado": 580436.71,
+      "nome": "Manutenção e Operação de Escolas Municipais de Educação Infantil (EMEI",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 505629.47
+    },
+    {
+      "cod": "4360",
+      "empenhado": 671710.28,
+      "liquidado": 259375.55,
+      "nome": "Manutenção e Operação de Centros de Educação Infantil (CEI)",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 233924.23
+    },
+    {
+      "cod": "2520",
+      "empenhado": 512360.0,
+      "liquidado": 133168.74,
+      "nome": "Manutenção e Operação em Atenção Básica, Especialidades e de Serviços",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 131866.66
+    },
+    {
+      "cod": "2100",
+      "empenhado": 500000.0,
+      "liquidado": 0.0,
+      "nome": "Administração da Unidade",
+      "orgao": "Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "pago": 0.0
+    },
+    {
+      "cod": "2192",
+      "empenhado": 469054.94,
+      "liquidado": 249027.22,
+      "nome": "Manutenção e Operação da Guarda Civil Metropolitana",
+      "orgao": "Secretaria Municipal de Segurança Urbana",
+      "pago": 248443.65
+    },
+    {
+      "cod": "2100",
+      "empenhado": 286546.8,
+      "liquidado": 112306.1,
+      "nome": "Administração da Unidade",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 112306.1
+    },
+    {
+      "cod": "2112",
+      "empenhado": 176227.64,
+      "liquidado": 123852.35,
+      "nome": "Manutenção e Operação da Defesa Civil",
+      "orgao": "Secretaria Municipal de Segurança Urbana",
+      "pago": 123852.35
+    },
+    {
+      "cod": "2818",
+      "empenhado": 173147.02,
+      "liquidado": 128166.72,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria do Governo Municipal",
+      "pago": 128166.72
+    },
+    {
+      "cod": "2100",
+      "empenhado": 163098.53,
+      "liquidado": 55198.83,
+      "nome": "Administração da Unidade",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 52342.4
+    },
+    {
+      "cod": "2818",
+      "empenhado": 157616.04,
+      "liquidado": 41896.42,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Esportes e Lazer",
+      "pago": 41896.42
+    },
+    {
+      "cod": "2703",
+      "empenhado": 150000.0,
+      "liquidado": 100331.8,
+      "nome": "Manutenção e Operação de Parques Urbanos e Lineares",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "pago": 100331.8
+    },
+    {
+      "cod": "4364",
+      "empenhado": 146774.84,
+      "liquidado": 28802.67,
+      "nome": "Manutenção e Operação de Centros Educacionais Unificados (CEU)",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 28802.67
+    },
+    {
+      "cod": "6355",
+      "empenhado": 137653.07,
+      "liquidado": 60267.65,
+      "nome": "Manutenção e Operação de Bibliotecas Públicas",
+      "orgao": "Secretaria Municipal de Cultura",
+      "pago": 58139.52
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 11628390.65,
+      "liquidado": 4544278.52,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 4547751.36
+    },
+    {
+      "cod": "00.1.500.9006",
+      "empenhado": 7493597.76,
+      "liquidado": 3346410.45,
+      "nome": "Recursos destinados ao pagamento de concessionárias",
+      "pago": 3115010.24
+    },
+    {
+      "cod": "09.1.501.9001",
+      "empenhado": 149953.78,
+      "liquidado": 100721.61,
+      "nome": "Outros Recursos não Vinculados",
+      "pago": 94789.95
+    },
+    {
+      "cod": "08.1.759.1383",
+      "empenhado": 84686.24,
+      "liquidado": 14022.96,
+      "nome": "PMSP-SF/Fundo Especial para a Modernização da Adm. Tributária e da Adm",
+      "pago": 14022.96
+    },
+    {
+      "cod": "09.1.501.9006",
+      "empenhado": 13916.4,
+      "liquidado": 5325.88,
+      "nome": "Recursos destinados ao pagamento de  concessionárias",
+      "pago": 4281.88
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "16",
+      "empenhado": 15085435.6,
+      "liquidado": 6069700.82,
+      "nome": "Secretaria Municipal de Educação",
+      "pago": 5861508.59
+    },
+    {
+      "cod": "84",
+      "empenhado": 798906.8,
+      "liquidado": 245474.84,
+      "nome": "Fundo Municipal de Saúde",
+      "pago": 244172.76
+    },
+    {
+      "cod": "38",
+      "empenhado": 742433.05,
+      "liquidado": 439855.74,
+      "nome": "Secretaria Municipal de Segurança Urbana",
+      "pago": 438405.98
+    },
+    {
+      "cod": "24",
+      "empenhado": 500000.0,
+      "liquidado": 0.0,
+      "nome": "Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "pago": 0.0
+    },
+    {
+      "cod": "25",
+      "empenhado": 319264.03,
+      "liquidado": 129174.12,
+      "nome": "Secretaria Municipal de Cultura",
+      "pago": 126657.39
+    },
+    {
+      "cod": "11",
+      "empenhado": 223808.7,
+      "liquidado": 160443.97,
+      "nome": "Secretaria do Governo Municipal",
+      "pago": 160333.97
+    },
+    {
+      "cod": "27",
+      "empenhado": 158996.43,
+      "liquidado": 104261.65,
+      "nome": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "pago": 104076.95
+    },
+    {
+      "cod": "19",
+      "empenhado": 157616.04,
+      "liquidado": 41896.42,
+      "nome": "Secretaria Municipal de Esportes e Lazer",
+      "pago": 41896.42
+    },
+    {
+      "cod": "83:83",
+      "empenhado": 125919.7,
+      "liquidado": 80598.58,
+      "nome": "Companhia Metropolitana de Habitação de São Paulo",
+      "pago": 74978.46
+    },
+    {
+      "cod": "23",
+      "empenhado": 116443.39,
+      "liquidado": 79124.81,
+      "nome": "Secretaria Municipal de Inovação e Tecnologia",
+      "pago": 79124.81
+    },
+    {
+      "cod": "28",
+      "empenhado": 116081.31,
+      "liquidado": 88858.27,
+      "nome": "Encargos Gerais do Município",
+      "pago": 80472.37
+    },
+    {
+      "cod": "22",
+      "empenhado": 113727.49,
+      "liquidado": 113727.49,
+      "nome": "Secretaria Municipal de Infraestrutura Urbana e Obras",
+      "pago": 113727.49
+    },
+    {
+      "cod": "7:33",
+      "empenhado": 95312.4,
+      "liquidado": 79800.16,
+      "nome": "Agência Reg. de Serv. Públicos do Mun de São Paulo",
+      "pago": 79800.16
+    },
+    {
+      "cod": "17",
+      "empenhado": 84686.24,
+      "liquidado": 14022.96,
+      "nome": "Secretaria Municipal da Fazenda",
+      "pago": 14022.96
+    },
+    {
+      "cod": "18:9",
+      "empenhado": 75003.95,
+      "liquidado": 29101.49,
+      "nome": "Câmara Municipal de São Paulo",
+      "pago": 29101.49
+    }
+  ],
+  "primeiro_empenho": "2026-01-13",
+  "tecnologia": {
+    "empenhado": 11633805.75,
+    "empenhos": 61,
+    "liquidado": 4830455.46,
+    "pago": 4824523.8
+  },
+  "total": {
+    "empenhado": 19370544.83,
+    "empenhos": 447,
+    "liquidado": 8010759.42,
+    "pago": 7775856.39
+  }
+}

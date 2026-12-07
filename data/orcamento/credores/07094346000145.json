@@ -1,0 +1,140 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": {
+      "empenhado": 5057761.7,
+      "liquidado": 3108130.83,
+      "pago": 3108130.83,
+      "pago_restos": 1069827.6
+    },
+    "2023": {
+      "empenhado": 17031495.24,
+      "liquidado": 14537512.84,
+      "pago": 14537512.84,
+      "pago_restos": 1403099.68
+    },
+    "2024": {
+      "empenhado": 18773671.69,
+      "liquidado": 17208794.63,
+      "pago": 17208794.63,
+      "pago_restos": 1564877.06
+    },
+    "2025": {
+      "empenhado": 19592828.69,
+      "liquidado": 17743365.43,
+      "pago": 17743365.43,
+      "pago_restos": 1849463.26
+    },
+    "2026": {
+      "empenhado": 18797242.18,
+      "liquidado": 15377088.07,
+      "pago": 13679646.34,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:37:36-03:00",
+  "cnpj": "07094346000145",
+  "contratos": [
+    {
+      "aditamentos": 76415260.32,
+      "assinatura": "2022-08-09",
+      "empenhado": 77282313.51,
+      "liquidado": 73862159.4,
+      "modalidade": "Pregão",
+      "numero": "126/2022",
+      "objeto": "Prestação de serviços de informática na área de sustentação de sistemas da informação, a fim de atender as demandas desta Secretaria Municipal de Saúde de São Paulo, bem como a gestão destes.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 72164717.67,
+      "processo": "6018202100723474",
+      "publicacao": "2022-08-10",
+      "reajustes": 2228952.31,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 17837511.84,
+      "vigencia": "2027-08-09"
+    }
+  ],
+  "mes": 12,
+  "nome": "G4F SOLUCOES CORPORATIVAS LTDA",
+  "objetos": [
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇOS DE INFORMÁTICA NA ÁREA DE SUSTENTAÇÃO DE SISTEMAS DE INFORMAÇÃO - PRORROGAÇÃO - PERÍODO DE: 10/02 A 09/08/2026.",
+      "empenhado": 8621845.36,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇOS DE INFORMÁTICA NA ÁREA DE SUSTENTAÇÃO DE SISTEMAS DE INFORMAÇÃO - PERÍODO DE: 10/08 A 31/12/2026 - 4ª PRORROGAÇÃO.",
+      "empenhado": 7655237.02,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇOS DE INFORMÁTICA NA ÁREA DE SUSTENTAÇÃO DE SISTEMAS DE INFORMAÇÃO - PERÍODO: 01/01 A 09/02/2026 - 3ª-I PRORROGAÇÃO",
+      "empenhado": 2171399.83,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇOS DE INFORMÁTICA NA ÁREA DE SUSTENTAÇÃO DE SISTEMAS DE INFORMAÇÃO - PERÍODO DE: 07/07 A 31/12/2026 - 4º REAJUSTE.",
+      "empenhado": 348759.97,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 18797242.18,
+      "liquidado": 15377088.07,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 13679646.34
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 18797242.18,
+      "liquidado": 15377088.07,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 13679646.34
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "84",
+      "empenhado": 18797242.18,
+      "liquidado": 15377088.07,
+      "nome": "Fundo Municipal de Saúde",
+      "pago": 13679646.34
+    }
+  ],
+  "primeiro_empenho": "2026-01-23",
+  "tecnologia": {
+    "empenhado": 18797242.18,
+    "empenhos": 4,
+    "liquidado": 15377088.07,
+    "pago": 13679646.34
+  },
+  "total": {
+    "empenhado": 18797242.18,
+    "empenhos": 4,
+    "liquidado": 15377088.07,
+    "pago": 13679646.34
+  }
+}

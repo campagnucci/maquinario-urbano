@@ -1,0 +1,124 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": {
+      "empenhado": 2500000.0,
+      "liquidado": 2500000.0,
+      "pago": 2500000.0,
+      "pago_restos": 0.0
+    },
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": {
+      "empenhado": 500000.0,
+      "liquidado": 500000.0,
+      "pago": 500000.0,
+      "pago_restos": 0.0
+    },
+    "2024": {
+      "empenhado": 40300000.0,
+      "liquidado": 40300000.0,
+      "pago": 40300000.0,
+      "pago_restos": 0.0
+    },
+    "2025": {
+      "empenhado": 55114921.25,
+      "liquidado": 50916361.25,
+      "pago": 50916361.25,
+      "pago_restos": 4198560.0
+    },
+    "2026": {
+      "empenhado": 48603393.26,
+      "liquidado": 28689920.0,
+      "pago": 28689920.0,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:30:41-03:00",
+  "cnpj": "01718634000147",
+  "contratos": [
+    {
+      "aditamentos": 49182720.0,
+      "assinatura": "2024-06-20",
+      "empenhado": 142068314.51,
+      "liquidado": 122154841.25,
+      "modalidade": "Não Aplicável",
+      "numero": "TC:01/SMIT/2024",
+      "objeto": "Celebração de Termo de Colaboração, a ser firmado com a organização da sociedade civil INSTITUTO CONHECER BRASIL, tendo por objeto a implantação e operação de 5.000 (cinco mil) pontos de acesso à rede de Wi-Fi pública em comunidades do Município de São Paulo.",
+      "orgao": "Secretaria Municipal de Inovação e Tecnologia",
+      "pago": 122154841.25,
+      "processo": "6023202400004918",
+      "publicacao": "2024-06-21",
+      "reajustes": 0.0,
+      "tipo": "Termo de Colaboração - Lei Federal 13.019/2014",
+      "valor_principal": 108000000.0,
+      "vigencia": "2026-12-19"
+    }
+  ],
+  "mes": 12,
+  "nome": "INSTITUTO CONHECER BRASIL",
+  "objetos": [
+    {
+      "descricao": "Termo colaboração nº 01/SMIT/2024, mantido pela Organização da Sociedade Civil Instituto Conhecer.",
+      "empenhado": 48603393.26,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Inovação e Tecnologia"
+      ]
+    },
+    {
+      "descricao": "Termo colaboração nº 01/SMIT/2024, mantido pela Organização da Sociedade Civil Instituto Conhecer",
+      "empenhado": 0.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Inovação e Tecnologia"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "4305",
+      "empenhado": 48603393.26,
+      "liquidado": 28689920.0,
+      "nome": "Manutenção e Operação do Programa WIFI Livre",
+      "orgao": "Secretaria Municipal de Inovação e Tecnologia",
+      "pago": 28689920.0
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 48603393.26,
+      "liquidado": 28689920.0,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 28689920.0
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "23",
+      "empenhado": 48603393.26,
+      "liquidado": 28689920.0,
+      "nome": "Secretaria Municipal de Inovação e Tecnologia",
+      "pago": 28689920.0
+    }
+  ],
+  "primeiro_empenho": "2026-02-06",
+  "tecnologia": {
+    "empenhado": 48603393.26,
+    "empenhos": 2,
+    "liquidado": 28689920.0,
+    "pago": 28689920.0
+  },
+  "total": {
+    "empenhado": 48603393.26,
+    "empenhos": 2,
+    "liquidado": 28689920.0,
+    "pago": 28689920.0
+  }
+}

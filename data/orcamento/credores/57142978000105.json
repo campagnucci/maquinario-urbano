@@ -1,0 +1,335 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": {
+      "empenhado": 2747069.2,
+      "liquidado": 2488907.21,
+      "pago": 2261618.27,
+      "pago_restos": 470020.99
+    },
+    "2024": {
+      "empenhado": 6233021.96,
+      "liquidado": 5266974.37,
+      "pago": 5266974.37,
+      "pago_restos": 945807.28
+    },
+    "2025": {
+      "empenhado": 8460624.87,
+      "liquidado": 7475986.36,
+      "pago": 7475986.36,
+      "pago_restos": 909240.21
+    },
+    "2026": {
+      "empenhado": 12676902.57,
+      "liquidado": 7180454.67,
+      "pago": 6823973.64,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:40:38-03:00",
+  "cnpj": "57142978000105",
+  "contratos": [
+    {
+      "aditamentos": 6364145.33,
+      "assinatura": "2023-05-31",
+      "empenhado": 12637669.85,
+      "liquidado": 11786275.66,
+      "modalidade": "Pregão",
+      "numero": "15/2023",
+      "objeto": "Prestação de serviços MICROSOFT AZURE - Plataforma destinada à execução de aplicativos e serviços, baseada nos conceitos de computação em nuvem.",
+      "orgao": "Câmara Municipal de São Paulo",
+      "pago": 11429794.63,
+      "processo": "20220501",
+      "publicacao": "2023-06-01",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 9456999.84,
+      "vigencia": "2027-05-31"
+    },
+    {
+      "aditamentos": 697837.27,
+      "assinatura": "2024-05-06",
+      "empenhado": 8506549.52,
+      "liquidado": 8506549.52,
+      "modalidade": "Pregão",
+      "numero": "SF n° 23/2024",
+      "objeto": "Licenças de Softwares Microsoft",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "pago": 8506549.52,
+      "processo": "6017202400158963",
+      "publicacao": "2024-05-08",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 8141234.96,
+      "vigencia": "2027-05-05"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 4367090.24,
+      "liquidado": 0.0,
+      "modalidade": "Pregão",
+      "numero": "55/2026",
+      "objeto": "Contratação visando ao fornecimento de licenças Microsoft (Office 365 E3, Microsoft 365 Copilot, Microsoft 365 F3, Visual Studio Pro/Enterprise, Win Server DC Core, SQL Server Standard, Power Apps Premium, Power Automate Premium, Power Automate Process, Power BI, Planner) pelo período de 24 (vinte e quatro) meses.",
+      "orgao": "Fundo Especial de Despesas do Tribunal de Contas",
+      "pago": 0.0,
+      "processo": "84342026",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 4367090.24,
+      "vigencia": null
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 956711.47,
+      "liquidado": 678748.0,
+      "modalidade": "Pregão",
+      "numero": "02/2026",
+      "objeto": "Prestação de serviços de subscrição de licenças por assinatura para direito de uso do software Microsoft Entra ID P1 no modelo SaaS (software como serviço), pelo período de 12 (doze) meses, conforme descrições, condições e quantidades constantes do Anexo I - Termo de Referência - Especificações Técnicas, parte integrante do edital.",
+      "orgao": "Câmara Municipal de São Paulo",
+      "pago": 678748.0,
+      "processo": "2632025",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 1163568.0,
+      "vigencia": "2027-03-13"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 396022.16,
+      "liquidado": 396022.16,
+      "modalidade": "Pregão",
+      "numero": "54/2024",
+      "objeto": "Prestação de serviços de Licenças de Visual Studio Enterprise com Software Assurance, conforme descrições, condições e quantidadesconstantes do Anexo I - Termo de Referência - Especificações Técnicas, parte integrante do edital.",
+      "orgao": "Câmara Municipal de São Paulo",
+      "pago": 396022.16,
+      "processo": "20240534",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 668647.92,
+      "vigencia": "2027-12-20"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 6370.0,
+      "liquidado": 6370.0,
+      "modalidade": "Pregão",
+      "numero": "42/2026",
+      "objeto": "Aquisição de licenças de software Power BI Pro com atualizações e suporte técnico, conforme especificações constantes do Anexo I - Termo de Referência - Especificações Técnicas, parte integrante do edital.",
+      "orgao": "Câmara Municipal de São Paulo",
+      "pago": 6370.0,
+      "processo": "5702025",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho de Serviços com fornecimento de materiais / peças",
+      "valor_principal": 19600.0,
+      "vigencia": "2027-02-27"
+    }
+  ],
+  "mes": 12,
+  "nome": "BRASOFTWARE INFORMATICA LTDA",
+  "objetos": [
+    {
+      "descricao": "Fornecimento de licenças Microsoft (Office 365 E3, Microsoft 365 Copilot, Microsoft 365 F3, Visual Studio Pro, Visual Studio Enterprise, Visual Studio Test Pro, Visio Professional, Win Remote Desktop Services, Win Server DC Core, SQL Server Standard, Power Apps Premium, Power Automate Premium, Power Automate Process, Project, Power BI, Planner), pelo período de 24 (vinte e quatro) meses; em face da celebração de contrato. (Grupo C - Subscrições)",
+      "empenhado": 4044999.98,
+      "empenhos": 3,
+      "orgaos": [
+        "Fundo Especial de Despesas do Tribunal de Contas"
+      ]
+    },
+    {
+      "descricao": "CTC - TC 23/2024 - Até 31/12/2026 - Licença: Softwares Microsoft 365",
+      "empenhado": 2946357.41,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal da Fazenda"
+      ]
+    },
+    {
+      "descricao": "2º TA ao TC nº 15/2023, cujo objeto é a prestação de serviços de computação em nuvem denominado Microsoft Azure e serviços de suporte técnico - Item 01 - AzureMonetaryCommit ShrdSrv ALNG Subs VL MVL Commit Enterprise Subscription Addicional Product d Month (s) Non Specific Government - Part Nunber (SKU) - 6QK-00001",
+      "empenhado": 2560124.47,
+      "empenhos": 3,
+      "orgaos": [
+        "Câmara Municipal de São Paulo"
+      ]
+    },
+    {
+      "descricao": "1º TA ao TC nº 15/2023, cujo objeto é a prestação de serviços de computação em nuvem denominado Microsoft Azure e serviços de suporte técnico.Gestor: CTI-1",
+      "empenhado": 1627682.82,
+      "empenhos": 1,
+      "orgaos": [
+        "Câmara Municipal de São Paulo"
+      ]
+    },
+    {
+      "descricao": "TC nº 02/2026 - cujo o objeto é prestação de serviços de subscrição de licenças por assinatura para direito de uso do software Microsoft Entra ID P1 no modelo SaaS (softwarecomo serviço).",
+      "empenhado": 956711.47,
+      "empenhos": 1,
+      "orgaos": [
+        "Câmara Municipal de São Paulo"
+      ]
+    },
+    {
+      "descricao": "2º TA ao TC nº 15/2023, cujo objeto é a prestação de serviços de computação em nuvem denominado Microsoft Azure e serviços de suporte técnico - Item 02 - Serviço Microsoft \"Profissional Direct Level\"",
+      "empenhado": 898307.37,
+      "empenhos": 1,
+      "orgaos": [
+        "Câmara Municipal de São Paulo"
+      ]
+    },
+    {
+      "descricao": "Fornecimento de licenças Microsoft (Office 365 E3, Microsoft 365 Copilot, Microsoft 365 F3, Visual Studio Pro, Visual Studio Enterprise, Visual Studio Test Pro, Visio Professional, Win Remote Desktop Services, Win Server DC Core, SQL Server Standard, Power Apps Premium, Power Automate Premium, Power Automate Process, Project, Power BI, Planner), pelo período de 24 (vinte e quatro) meses; em face da celebração de contrato. (Grupo A – Licenças Perpétuas)",
+      "empenhado": 307664.26,
+      "empenhos": 2,
+      "orgaos": [
+        "Fundo Especial de Despesas do Tribunal de Contas"
+      ]
+    },
+    {
+      "descricao": "TC nº 54/2024, objeto: Prestação de serviços de Licenças de Visual Studio Enterprise com \"Software Assurance\".",
+      "empenhado": 136976.32,
+      "empenhos": 1,
+      "orgaos": [
+        "Câmara Municipal de São Paulo"
+      ]
+    },
+    {
+      "descricao": "TC nº 54/2024, objeto: Prestação de serviços de Licenças de Visual Studio Enterprise com \"Software Assurance\". Gestor: CTI.",
+      "empenhado": 75589.84,
+      "empenhos": 1,
+      "orgaos": [
+        "Câmara Municipal de São Paulo"
+      ]
+    },
+    {
+      "descricao": "Fornecimento de licenças Microsoft (Office 365 E3, Microsoft 365 Copilot, Microsoft 365 F3, Visual Studio Pro, Visual Studio Enterprise, Visual Studio Test Pro, Visio Professional, Win Remote Desktop Services, Win Server DC Core, SQL Server Standard, Power Apps Premium, Power Automate Premium, Power Automate Process, Project, Power BI, Planner), pelo período de 24 (vinte e quatro) meses; em face da celebração de contrato. (Grupo A - Licenças Perpétuas)",
+      "empenhado": 14426.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Especial de Despesas do Tribunal de Contas"
+      ]
+    },
+    {
+      "descricao": "ATA de RP 07/2026 - cujo objeto é a locação licenças de software Power BI Pro Part Number AAA-12628, com atualizações e suporte técnico, pelo período de 12 meses.",
+      "empenhado": 6370.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Câmara Municipal de São Paulo"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 4406743.45,
+      "liquidado": 3555349.26,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Câmara Municipal de São Paulo",
+      "pago": 3198868.23
+    },
+    {
+      "cod": "2818",
+      "empenhado": 4367090.24,
+      "liquidado": 0.0,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Fundo Especial de Despesas do Tribunal de Contas",
+      "pago": 0.0
+    },
+    {
+      "cod": "2818",
+      "empenhado": 2946357.41,
+      "liquidado": 2946357.41,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "pago": 2946357.41
+    },
+    {
+      "cod": "2818",
+      "empenhado": 956711.47,
+      "liquidado": 678748.0,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Câmara Municipal de São Paulo",
+      "pago": 678748.0
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 5363454.92,
+      "liquidado": 4234097.26,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 3877616.23
+    },
+    {
+      "cod": "08.2.759.8005",
+      "empenhado": 3460000.0,
+      "liquidado": 0.0,
+      "nome": "TCMSP - FEDTCMSP",
+      "pago": 0.0
+    },
+    {
+      "cod": "08.1.759.1383",
+      "empenhado": 2946357.41,
+      "liquidado": 2946357.41,
+      "nome": "PMSP-SF/Fundo Especial para a Modernização da Adm. Tributária e da Adm",
+      "pago": 2946357.41
+    },
+    {
+      "cod": "08.1.759.8005",
+      "empenhado": 907090.24,
+      "liquidado": 0.0,
+      "nome": "TCMSP - FEDTCMSP",
+      "pago": 0.0
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "18:9",
+      "empenhado": 5363454.92,
+      "liquidado": 4234097.26,
+      "nome": "Câmara Municipal de São Paulo",
+      "pago": 3877616.23
+    },
+    {
+      "cod": "23:77",
+      "empenhado": 4367090.24,
+      "liquidado": 0.0,
+      "nome": "Fundo Especial de Despesas do Tribunal de Contas",
+      "pago": 0.0
+    },
+    {
+      "cod": "17",
+      "empenhado": 2946357.41,
+      "liquidado": 2946357.41,
+      "nome": "Secretaria Municipal da Fazenda",
+      "pago": 2946357.41
+    }
+  ],
+  "primeiro_empenho": "2026-01-19",
+  "tecnologia": {
+    "empenhado": 12676902.57,
+    "empenhos": 16,
+    "liquidado": 7180454.67,
+    "pago": 6823973.64
+  },
+  "total": {
+    "empenhado": 12676902.57,
+    "empenhos": 16,
+    "liquidado": 7180454.67,
+    "pago": 6823973.64
+  }
+}

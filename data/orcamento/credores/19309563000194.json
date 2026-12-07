@@ -1,0 +1,133 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": {
+      "empenhado": 1262500.0,
+      "liquidado": 0.0,
+      "pago": 0.0,
+      "pago_restos": 0.0
+    },
+    "2026": {
+      "empenhado": 46747367.97,
+      "liquidado": 46747367.97,
+      "pago": 42858839.14,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:33:08-03:00",
+  "cnpj": "19309563000194",
+  "contratos": [
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-01-13",
+      "empenhado": 92569045.47,
+      "liquidado": 92569045.47,
+      "modalidade": "Pregão",
+      "numero": "009/2026",
+      "objeto": "SMS - FORNECIMENTO DE PLATAFORMA DIGITAL DE APOIO À ATENDIMENTO MÉDICO ASSISTENCIAL PARA A REDE DE ATENÇÃO ESPECIALIZADA",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 84868988.4,
+      "processo": "6018202500310150",
+      "publicacao": "2026-01-14",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 286875000.02,
+      "vigencia": "2027-01-13"
+    }
+  ],
+  "mes": 12,
+  "nome": "PORTAL TELEMEDICINA LTDA",
+  "objetos": [
+    {
+      "descricao": "SMS - FORNECIMENTO DE PLATAFORMA DIGITAL DE APOIO À ATENDIMENTO MÉDICO ASSISTENCIAL PARA A REDE DE ATENÇÃO ESPECIALIZADA - EXERCÍCIO DE 2026",
+      "empenhado": 35791875.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - FORNECIMENTO DE PLATAFORMA DIGITAL DE APOIO À ATENDIMENTO MÉDICO ASSISTENCIAL PARA A REDE DE ATENÇÃO ESPECIALIZADA - AGOSTO/2026",
+      "empenhado": 7066964.14,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - FORNECIMENTO DE PLATAFORMA DIGITAL DE APOIO À ATENDIMENTO MÉDICO ASSISTENCIAL PARA A REDE DE ATENÇÃO ESPECIALIZADA - SETEMBRO/2026",
+      "empenhado": 3888528.83,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - FORNECIMENTO DE PLATAFORMA DIGITAL DE APOIO À ATENDIMENTO MÉDICO ASSISTENCIAL PARA A REDE DE ATENÇÃO ESPECIALIZADA",
+      "empenhado": 0.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 35791875.0,
+      "liquidado": 35791875.0,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 35791875.0
+    },
+    {
+      "cod": "2520",
+      "empenhado": 10955492.97,
+      "liquidado": 10955492.97,
+      "nome": "Manutenção e Operação em Atenção Básica, Especialidades e de Serviços",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 7066964.14
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 46747367.97,
+      "liquidado": 46747367.97,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 42858839.14
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "84",
+      "empenhado": 46747367.97,
+      "liquidado": 46747367.97,
+      "nome": "Fundo Municipal de Saúde",
+      "pago": 42858839.14
+    }
+  ],
+  "primeiro_empenho": "2026-01-22",
+  "tecnologia": {
+    "empenhado": 35791875.0,
+    "empenhos": 2,
+    "liquidado": 35791875.0,
+    "pago": 35791875.0
+  },
+  "total": {
+    "empenhado": 46747367.97,
+    "empenhos": 4,
+    "liquidado": 46747367.97,
+    "pago": 42858839.14
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": {
+      "empenhado": 12863933.04,
+      "liquidado": 5990695.56,
+      "pago": 5990695.56,
+      "pago_restos": 4055315.93
+    },
+    "2025": {
+      "empenhado": 35215318.66,
+      "liquidado": 25525772.35,
+      "pago": 25525772.35,
+      "pago_restos": 5767843.58
+    },
+    "2026": {
+      "empenhado": 38783289.05,
+      "liquidado": 27791255.17,
+      "pago": 27791255.17,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:32:14-03:00",
+  "cnpj": "39273768001065",
+  "contratos": [
+    {
+      "aditamentos": 62184177.84,
+      "assinatura": "2024-09-05",
+      "empenhado": 40780300.32,
+      "liquidado": 30139641.7,
+      "modalidade": "Pregão",
+      "numero": "304/SME/2024",
+      "objeto": "Prestação de serviços especializados de consultoria, transferência de conhecimento, desenvolvimento, construção, implantação, documentação, suporte e manutenção de software, seguindo a metodologia da Secretaria Municipal de Educação - SME, baseada nas ideias e práticas dos movimentos ágil, software craftsmanship e DevOps - COTIC",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 30139641.7,
+      "processo": "6016202400072044",
+      "publicacao": "2024-09-10",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 59299918.8,
+      "vigencia": "2028-09-26"
+    },
+    {
+      "aditamentos": 55215660.24,
+      "assinatura": "2024-04-23",
+      "empenhado": 41201588.65,
+      "liquidado": 34132346.36,
+      "modalidade": "Pregão",
+      "numero": "109/SME/2024",
+      "objeto": "Serviços técnicos especializados de opração, sustentação e suporte de infraestrutura por meio do service desk e experiência do usuário (N0/N1) campo logística (N2) serviços de TI projetos (GSTI/EP) - COTIC",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 34026340.15,
+      "processo": "6016202400397024",
+      "publicacao": "2024-04-24",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Consórcio",
+      "valor_principal": 18405220.08,
+      "vigencia": "2028-04-23"
+    },
+    {
+      "aditamentos": 18036770.4,
+      "assinatura": "2024-07-02",
+      "empenhado": 14780131.3,
+      "liquidado": 13277067.1,
+      "modalidade": "Pregão",
+      "numero": "218/SME/2024",
+      "objeto": "Contratação de empresa especializada em prestar serviços técnicos especializados de Operação, SNOC - Centro de Operações e monitoramente de Datacenter (N3), para a Secretaria Municipal de Educação de São Paulo - SME/COTIC",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 13277067.1,
+      "processo": "6016202400748196",
+      "publicacao": "2024-07-05",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Consórcio",
+      "valor_principal": 6012256.8,
+      "vigencia": "2028-07-02"
+    }
+  ],
+  "mes": 12,
+  "nome": "SPASSU TECNOLOGIA E SERVICOS S A",
+  "objetos": [
+    {
+      "descricao": "INFORMATICA-304/24-CONTINUIDADE-COTIC",
+      "empenhado": 15102019.28,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "INFORMATICA-109/24-COTIC",
+      "empenhado": 7632926.89,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "INFORMATICA-304/24-COTIC",
+      "empenhado": 6588957.81,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "INFORMATICA-109/24-CONTINUIDADE-COTIC",
+      "empenhado": 3447128.27,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "INFORMATICA-218/24-CONTINUIDADE-COTIC",
+      "empenhado": 3022829.11,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "INFORMATICA-218/24-COTIC",
+      "empenhado": 2989427.69,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2818",
+      "empenhado": 38783289.05,
+      "liquidado": 27791255.17,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 27791255.17
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 38783289.05,
+      "liquidado": 27791255.17,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 27791255.17
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "16",
+      "empenhado": 38783289.05,
+      "liquidado": 27791255.17,
+      "nome": "Secretaria Municipal de Educação",
+      "pago": 27791255.17
+    }
+  ],
+  "primeiro_empenho": "2026-01-28",
+  "tecnologia": {
+    "empenhado": 38783289.05,
+    "empenhos": 6,
+    "liquidado": 27791255.17,
+    "pago": 27791255.17
+  },
+  "total": {
+    "empenhado": 38783289.05,
+    "empenhos": 6,
+    "liquidado": 27791255.17,
+    "pago": 27791255.17
+  }
+}

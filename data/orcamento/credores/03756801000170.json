@@ -1,0 +1,824 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": {
+      "empenhado": 2582999.89,
+      "liquidado": 0.0,
+      "pago": 0.0,
+      "pago_restos": 2229386.79
+    },
+    "2016": {
+      "empenhado": 2139091.56,
+      "liquidado": 2015707.73,
+      "pago": 2015707.73,
+      "pago_restos": 65959.8
+    },
+    "2017": {
+      "empenhado": 669317.18,
+      "liquidado": 242414.92,
+      "pago": 242414.92,
+      "pago_restos": 10017.47
+    },
+    "2018": {
+      "empenhado": 463387.2,
+      "liquidado": 400597.3,
+      "pago": 400597.3,
+      "pago_restos": 21539.42
+    },
+    "2019": {
+      "empenhado": 5170714.47,
+      "liquidado": 1891714.57,
+      "pago": 1648792.69,
+      "pago_restos": 3014902.9
+    },
+    "2020": {
+      "empenhado": 3499769.52,
+      "liquidado": 1781566.23,
+      "pago": 1678812.88,
+      "pago_restos": 1022995.97
+    },
+    "2021": {
+      "empenhado": 1922645.74,
+      "liquidado": 1589296.7,
+      "pago": 1589296.7,
+      "pago_restos": 174677.36
+    },
+    "2022": {
+      "empenhado": 3186087.58,
+      "liquidado": 920434.59,
+      "pago": 920434.59,
+      "pago_restos": 1098535.09
+    },
+    "2023": {
+      "empenhado": 24753884.15,
+      "liquidado": 18949687.7,
+      "pago": 18360431.42,
+      "pago_restos": 5956530.25
+    },
+    "2024": {
+      "empenhado": 61678633.7,
+      "liquidado": 53544125.13,
+      "pago": 53464896.3,
+      "pago_restos": 3885861.89
+    },
+    "2025": {
+      "empenhado": 41684078.09,
+      "liquidado": 19699153.53,
+      "pago": 19508011.11,
+      "pago_restos": 16969610.61
+    },
+    "2026": {
+      "empenhado": 33362392.02,
+      "liquidado": 19157856.71,
+      "pago": 17909796.96,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:34:14-03:00",
+  "cnpj": "03756801000170",
+  "contratos": [
+    {
+      "aditamentos": 59961663.33,
+      "assinatura": "2023-12-20",
+      "empenhado": 35770414.96,
+      "liquidado": 30147981.91,
+      "modalidade": "Pregão",
+      "numero": "518/SME/2023",
+      "objeto": "Trata o presente de processo para contratação de serviços de infraestrutura com manutenção corretiva, manutenção preventiva, instalações, desinstalações, remanejamentos e execução de projetos em rede de telefonia, lógica e elétrica, compreendendo ainda, o fornecimento e instalação de equipamentos GPON (Gigabit Passive Optical Network) para atender a Secretaria Municipal de Educação - SME, por 12 (doze) meses, afim de atender o conjunto das unidades educacionais da Prefeitura Municipal de São Paulo.",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 30147981.91,
+      "processo": "6016202300729572",
+      "publicacao": "2023-12-27",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 29980831.65,
+      "vigencia": "2026-12-20"
+    },
+    {
+      "aditamentos": 57551727.4,
+      "assinatura": "2022-08-02",
+      "empenhado": 56385726.19,
+      "liquidado": 52427968.72,
+      "modalidade": "Pregão",
+      "numero": "113/2022",
+      "objeto": "Contratação de serviços de infraestrutura de redes para atender à Secretaria Municipal de Saúde e seus respectivos estabelecimentos de saúde, com manutenção preventiva em racks de pontos de rede e execução de projetos em rede lógica e elétrica, por demanda nas dependências dos prédios dos estabelecimentos de saúde da Secretaria Municipal de Saúde (SMS).",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 51422571.72,
+      "processo": "6018202100589760",
+      "publicacao": "2022-08-04",
+      "reajustes": 55026.36,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 11550255.0,
+      "vigencia": "2027-08-02"
+    },
+    {
+      "aditamentos": 18699550.6,
+      "assinatura": "2024-11-05",
+      "empenhado": 10869550.92,
+      "liquidado": 4760531.14,
+      "modalidade": "Dispensa de Licitação",
+      "numero": "376/SME/2024",
+      "objeto": "SERVIÇOS DE INFRAESTRUTURA COM MANUTENÇÃO CORRETIVA,MANUTENÇÃO PREVENTIVA, INSTALAÇÕES, E INSTALAÇÕES, REMANEJAMENTOS E EXECUÇÃO DE PROJETOS EM REDE DE TELEFONIA, LÓGICA E ELÉTRICA, COMPREENDENDO AINDA, O FORNECIMENTO E INSTALAÇÃO DE EQUIPAMENTOS GPON (GIGABIT PASSIVE OPTICAL NETWORK), PARA A ADMINISTRAÇÃO DIRETA E INDIRETA DO MUNICÍPIO DE SÃO PAULO, PELO PERÍODO DE 12 (DOZE) MESES.",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 4760531.14,
+      "processo": "6016202401271741",
+      "publicacao": "2024-11-08",
+      "reajustes": 607100.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 7479820.24,
+      "vigencia": "2027-11-05"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-06-11",
+      "empenhado": 3890745.0,
+      "liquidado": 3890745.0,
+      "modalidade": "Não Aplicável",
+      "numero": "00/0000",
+      "objeto": "SMS - INDENIZAÇÃO - LPM TELEINFORMATICA LTDA - MARÇO/2026",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 3890745.0,
+      "processo": "6018202600422309",
+      "publicacao": "2026-06-12",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 3890745.0,
+      "vigencia": "2026-03-31"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2023-12-07",
+      "empenhado": 1754426.47,
+      "liquidado": 1754426.47,
+      "modalidade": "Pregão",
+      "numero": "28/2023/SMUL",
+      "objeto": "CONTRATAÇÃO DE PRESTAÇÃO DE SERVIÇOS DE INFRAESTRUTURA COM MANUTENÇÃO CORRETIVA, MANUTENÇÃO PREVENTIVA, INSTALAÇÕES, DESINSTALAÇÕES, REMANEJAMENTOS E EXECUÇÃO DE PROJETOS EM REDE DE TELEFONIA, LÓGICA E ELÉTRICA, COMPREENDENDO, AINDA, O FORNECIMENTO E INSTALAÇÃO DE EQUIPAMENTOS GPON (GIGABIT PASSIVE OPTICAL NETWORK), PARA A ADMINISTRAÇÃO DIRETA E INDIRETA DO MUNICÍPIO DE SÃO PAULO.",
+      "orgao": "Secretaria Municipal de Urbanismo e Licenciamento",
+      "pago": 1754426.47,
+      "processo": "6068202300011896",
+      "publicacao": "2023-12-08",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 2497633.36,
+      "vigencia": "2025-12-06"
+    },
+    {
+      "aditamentos": 35204.59,
+      "assinatura": "2023-09-21",
+      "empenhado": 1330986.88,
+      "liquidado": 712321.96,
+      "modalidade": "Pregão",
+      "numero": "80/2023",
+      "objeto": "execução dos serviços de Infraestrutura com manutenção corretiva, manutenção preventiva, instalações, desinstalações, remanejamentos e execução de projetos em rede de telefonia, lógica e elétrica, compreendendo ainda, o fornecimento e instalação de equipamentos GPON (Gigabit Passive Optical Network)",
+      "orgao": "Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "pago": 712321.96,
+      "processo": "6024202300016740",
+      "publicacao": "2023-09-22",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 1789593.34,
+      "vigencia": "2025-09-20"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 300000.0,
+      "liquidado": 0.0,
+      "modalidade": "Pregão",
+      "numero": "23952/2026",
+      "objeto": "Contratação de empresa especializada em Serviços de Infraestrutura com manutenção corretiva, manutenção preventiva, instalações, desinstalações, remanejamentos e execução de projetos em rede de telefonia, lógica e elétrica, compreendendo ainda, o fornecimento e instalação de equipamentos GPON (Gigabit Passive Optical Network), por 12 meses, para atender a demanda da SMUL.",
+      "orgao": "Secretaria Municipal de Urbanismo e Licenciamento",
+      "pago": 0.0,
+      "processo": "6068202600022745",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 1395058.5,
+      "vigencia": null
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-07-31",
+      "empenhado": 827834.94,
+      "liquidado": 827834.94,
+      "modalidade": "Não Aplicável",
+      "numero": "00/0000",
+      "objeto": "Indenização referente à prestação de serviços de infraestrutura de redes para atender a Secretaria Municipal da Saúde e seus respectivos estabelecimentos de saúde, com manutenção preventiva em racks de pontos de rede, e execução de projetos em rede lógica e elétrica, por demanda nas dependências dos prédios dos estabelecimentos de saúde da Secretaria Municipal da Saúde (SMS), no período de abril de 2026.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 827834.94,
+      "processo": "6018202600623479",
+      "publicacao": "2026-08-03",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 827834.94,
+      "vigencia": "2026-04-30"
+    },
+    {
+      "aditamentos": 408715.16,
+      "assinatura": "2024-12-02",
+      "empenhado": 376605.09,
+      "liquidado": 282533.89,
+      "modalidade": "Pregão",
+      "numero": "06/2024/SMDET",
+      "objeto": "Contratação, mediante utilização da Ata de Registro de Preço 15.01/2023, da L.P.M. TELEINFORMÁTICA LTDA, CNPJ 03.756.801/0001-70, pelo período de 12 (dose) meses, a partir da data de assinatura, podendo ser prorrogado até o limite de 5 (cinco) anos, conforme dispõe o artigo 71, da Lei Federal n. 13.303/2016, para prestação de serviços de Infraestrutura com manutenção corretiva, manutenção preventiva, instalações, desinstalações, remanejamentos e execução de projetos em rede de telefonia, lógica e elétrica, compreendendo ainda, o fornecimento e instalação de equipamentos GPON (Gigabit Passive Optical Network), para a Secretaria Municipal de Desenvolvimento Econômico e Trabalho - SMDET. O valor total estimado da contratação de R$ 376.284,85 (trezentos e setenta e seis mil duzentos e oitenta e quatro reais e oitenta e cinco centavos).",
+      "orgao": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+      "pago": 282533.89,
+      "processo": "6064202400012507",
+      "publicacao": "2024-12-03",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 376284.85,
+      "vigencia": "2027-12-03"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-08-13",
+      "empenhado": 699544.63,
+      "liquidado": 699544.63,
+      "modalidade": "Não Aplicável",
+      "numero": "000/0000",
+      "objeto": "INDENIZAÇÃO REFERENTE A SERVIÇOS DE INFRAESTRUTURA DE REDES PARA ATENDER A SECRETARIA MUNICIPAL DA SAÚDE E SEUS RESPECTIVOS ESTABELECIMENTOS DE SAÚDE, COM MANUTENÇÃO PREVENTIVA EM RACKS DE PONTOS DE REDE, E EXECUÇÃO DE PROJETOS EM REDE LÓGICA E ELÉTRICA, POR DEMANDA NAS DEPENDÊNCIAS DOS PRÉDIOS DOS ESTABELECIMENTOS DE SAÚDE DA SECRETARIA MUNICIPAL DA SAUDE (SMS), NO PERÍODO DE: 01/06/2026 a 30/06/2026.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 699544.63,
+      "processo": "6018202600908031",
+      "publicacao": "2026-08-14",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 699544.63,
+      "vigencia": "2026-06-30"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 505570.25,
+      "liquidado": 0.0,
+      "modalidade": "Pregão",
+      "numero": "34/2026",
+      "objeto": "Serviço de Instalação, Manutenção, Remanejamento e Ampliação para Rede Logica, Infraestrutura e Telefonia, visando atender as necessidades da Fundação Paulistana de Educação, Tecnologia e Cultura",
+      "orgao": "Fundação Paulistana de Educação Tecnologia e Cultura",
+      "pago": 0.0,
+      "processo": "8110202600008460",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 505570.25,
+      "vigencia": null
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 427414.75,
+      "liquidado": 0.0,
+      "modalidade": "Pregão",
+      "numero": "35652/2026",
+      "objeto": "Prestação de serviços de infraestrutura com com manutenção preventiva e corretiva compreendendo instalação , manutenção,, desinstalação e remanejamento de redes lógica com fornecimento de materiais, com garantia de 12 (doze) meses, visando atender ás demandas da Subprefeitura Vila Maria/Vila Guilherme: Prédio Sede - Rua General Mendes 111 - Vila Maria Alta, Supervisão Técnica de Projetos e Obras - Praça Luiz Pizzzotti nº 14 - Vila Guilherme, Supervisão Técnica de Limpeza Pública - Áreas Verdes - Rua Dona Maria Quedas n°13- Vila Maria Alta - Ata de RP nº 24.10/2025 - PRODAM",
+      "orgao": "Subprefeitura Vila Maria/Vila Guilherme",
+      "pago": 0.0,
+      "processo": "6058202600029419",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 427414.75,
+      "vigencia": null
+    },
+    {
+      "aditamentos": 23240.0,
+      "assinatura": "2026-04-28",
+      "empenhado": 427147.2,
+      "liquidado": 399427.2,
+      "modalidade": "Pregão",
+      "numero": "004/2026-SEHAB ",
+      "objeto": "ADESÃO À ATA DE REGISTROS DE Nº ARP-24.10/2025 CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE INFRAESTRUTURA COM MANUTENÇÃO CORRETIVA, MANUTENÇÃO PREVENTIVA, INSTALAÇÕES, DESINSTALAÇÕES, REMANEJAMENTOS E EXECUÇÃO DE PROJETOS EM REDE DE TELEFONIA, LÓGICA E ELÉTRICA, COMPREENDENDO, AINDA, O FORNECIMENTO E INSTALAÇÃO DE EQUIPAMENTOS GPON (GIGABIT PASSIVE OPTICAL NETWORK).",
+      "orgao": "Secretaria Municipal de Habitação",
+      "pago": 399427.2,
+      "processo": "6014202600003533",
+      "publicacao": "2026-05-07",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 403907.2,
+      "vigencia": "2027-06-05"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 348508.75,
+      "liquidado": 233496.2,
+      "modalidade": "Não Aplicável",
+      "numero": "26681/2026",
+      "objeto": "Contratação de empresa especializada em serviços de infraestrutura com manutenção corretiva, manutenção preventiva, instalações, desinstalações, remanejamentos e execução de projetos em rede detelefonia, lógia e elétrica, compreendendo ainda, o fornecimento e instalação de equipamentos gpon (gigabit passive optical network) para a Controladoria Geral do Município.",
+      "orgao": "Controladoria Geral do Município",
+      "pago": 233496.2,
+      "processo": "6067202600192777",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 348508.75,
+      "vigencia": "2027-08-20"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 286110.0,
+      "liquidado": 0.0,
+      "modalidade": "Pregão",
+      "numero": "30143/2026",
+      "objeto": "Implantação de rede lógica cabeada CAT6, rede Wi-Fi e adequação de pontos elétricos",
+      "orgao": "Subprefeitura M'Boi Mirim",
+      "pago": 0.0,
+      "processo": "6045202600028837",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 286110.0,
+      "vigencia": null
+    },
+    {
+      "aditamentos": 35997.0,
+      "assinatura": "2026-07-20",
+      "empenhado": 181043.05,
+      "liquidado": 181043.05,
+      "modalidade": "Pregão",
+      "numero": "18/SUB-VP/2026",
+      "objeto": "Serviços de infraestrutura com manutenção corretiva, preventiva, instalações, desinstalações, remanejamentos e execução de projetos em rede de telefonia, logica e elétrica, compreendendo o fornecimento e instalação de equipamentos GPON (Gigabit passive optical network), conforme descrições detalhadas no termo de referencia - anexo I da Ata RP 24.10/25",
+      "orgao": "Subprefeitura de Vila Prudente",
+      "pago": 0.0,
+      "processo": "6060202600016458",
+      "publicacao": "2026-07-21",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 145046.05,
+      "vigencia": "2027-07-20"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 161297.0,
+      "liquidado": 0.0,
+      "modalidade": "Não Aplicável",
+      "numero": "35339/2026",
+      "objeto": "Contratação de empresa especializada em serviços de infraestrutura com manutenção corretiva, manutenção preventiva, instalações, desinstalações, remanejamentos e execução de projetos em rede de telefonia, lógica e elétrica, compreendendo, ainda, o fornecimento e instalação de equipamentos GPON (Gigabit Passive Optical Network), para a Administração Direta e Indireta do Município de São Paulo, pelo período de 12 (doze) meses",
+      "orgao": "Controladoria Geral do Município",
+      "pago": 0.0,
+      "processo": "6067202600263704",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 161297.0,
+      "vigencia": null
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-02-27",
+      "empenhado": 111853.8,
+      "liquidado": 111853.8,
+      "modalidade": "Pregão",
+      "numero": "03/SUB-G/AJ/",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE INFRAESTRUTURA COM MANUTENÇÃO CORRETIVA, MANUTENÇÃO PREVENTIVA, INSTALAÇÕES, DESINSTALAÇÕES, REMANEJAMENTOS E EXECUÇÃO DE PROJETOS EM REDE DE TELEFONIA, LÓGICA E ELÉTRICA, COMPREENDENDO, AINDA, O FORNECIMENTO E INSTALAÇÃO DE EQUIPAMENTOS GPON (GIGABIT PASSIVE OPTICAL NETWORK), PARA A ADMINISTRAÇÃO DIRETA E INDIRETA DO MUNICÍPIO DE SÃO PAULO, PELO PERÍODO DE 12 (DOZE) MESES.",
+      "orgao": "Subprefeitura de Guaianases",
+      "pago": 111853.8,
+      "processo": "6038202600003500",
+      "publicacao": "2026-03-09",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 111853.8,
+      "vigencia": "2027-03-12"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 84000.0,
+      "liquidado": 0.0,
+      "modalidade": "Pregão",
+      "numero": "33092/2026",
+      "objeto": "aquisição de 30 switches de acesso à rede – 24 portas PoE+, através de adesão a Ata de Registro de Preços n. 57/00002/26/05 da Fundação para o Desenvolvimento da Educação (FDE).",
+      "orgao": "Secretaria Municipal de Segurança Urbana",
+      "pago": 0.0,
+      "processo": "6029202600175670",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 84000.0,
+      "vigencia": null
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-10-15",
+      "empenhado": 61619.7,
+      "liquidado": 61619.7,
+      "modalidade": "Pregão",
+      "numero": "052/2026",
+      "objeto": "Adesão à Ata de Registro de Preços nº 24.10/2025 PRODAM-SP, para contratação de empresaespecializada na prestação de serviços de infraestrutura, manutenção, instalação e execução de projetosem redes de telefonia, lógica e elétrica, incluindo o fornecimento e a instalação de equipamentos GPON, destinados à Casa Mãe Paulistana - Zona Sul.",
+      "orgao": "Secretaria Municipal da Pessoa com Deficiência",
+      "pago": 0.0,
+      "processo": "6065202600006794",
+      "publicacao": "2026-10-19",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 61619.7,
+      "vigencia": "2027-04-13"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 33097.9,
+      "liquidado": 33097.9,
+      "modalidade": "Pregão",
+      "numero": "14/2026",
+      "objeto": "Ata de Registro de Preços, para a prestação de serviços de infraestrutura para a interligação entre o 13º, 30º e o 33º andares do edifício institucional e o fornecimento de periféricos de infraestrutura de rede, com entrega única, no valor total de R$ 33.097,90 (trinta e três mil noventa e sete reais e noventa centavos).",
+      "orgao": "Agência Reg. de Serv. Públicos do Mun de São Paulo",
+      "pago": 33097.9,
+      "processo": "9310202600008770",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 33097.9,
+      "vigencia": "2026-04-16"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 20582.65,
+      "liquidado": 0.0,
+      "modalidade": "Pregão",
+      "numero": "32261/2026",
+      "objeto": "SUB-JA - contratação de empresa especializada em serviços de infraestrutura, compreendendo manutenção corretiva e preventiva, instalações, desinstalações, remanejamentos e execução de projetos em redes de telefonia, lógica e elétrica, incluindo o fornecimento e a instalação de equipamentos GPON (Gigabit Passive Optical Network), para a Administração Direta e Indireta do Município de São Paulo.",
+      "orgao": "Subprefeitura Jabaquara",
+      "pago": 0.0,
+      "processo": "6042202600042612",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 20582.65,
+      "vigencia": null
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 1375.0,
+      "liquidado": 1375.0,
+      "modalidade": "Pregão",
+      "numero": "17942/2026",
+      "objeto": "Prestação de serviços de recuperação de enlace óptico interno de CPDU",
+      "orgao": "Subprefeitura Vila Mariana",
+      "pago": 1375.0,
+      "processo": "6059202600028329",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 1375.0,
+      "vigencia": "2026-07-07"
+    }
+  ],
+  "mes": 12,
+  "nome": "LPM TELEINFORMATICA LTDA",
+  "objetos": [
+    {
+      "descricao": "SMS/TI - SERVIÇOS DE INFRAESTRUTURA DE REDES, COM MANUTENÇÃO PREVENTIVA EM RACKS DE PONTOS DE REDE, E EXECUÇÃO DE PROJETOS EM REDE LÓGICA E ELÉTRICA, POR DEMANDA NAS DEPENDÊNCIAS DA SMS. - PERÍODO DE: 03/08 A 31/12/2026. – 4ª PRORROGAÇÃO.",
+      "empenhado": 6167841.39,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - SERVIÇOS DE INFRAESTRUTURA DE REDES, COM MANUTENÇÃO PREVENTIVA EM RACKS DE PONTOS DE REDE, E EXECUÇÃO DE PROJETOS EM REDE LÓGICA E ELÉTRICA, POR DEMANDA NAS DEPENDÊNCIAS DA SMS. - PERÍODO DE: 01/04 a 02/08/2026.",
+      "empenhado": 4892495.52,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "INFORMATICA-518/23-CONTINUIDADE-COTIC",
+      "empenhado": 4105320.8,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "SMS - INDENIZAÇÃO - LPM TELEINFORMATICA LTDA - MARÇO/2026",
+      "empenhado": 3890745.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "INFORMATICA-376/24-CONTINUIDADE-COTIC",
+      "empenhado": 3638612.44,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "SMS - SERVIÇOS DE INFRAESTRUTURA DE REDES, COM MANUTENÇÃO PREVENTIVA EM RACKS DE PONTOS DE REDE, E EXECUÇÃO DE PROJETOS EM REDE LÓGICA E ELÉTRICA, POR DEMANDA NAS DEPENDÊNCIAS DA SMS. - PERÍODO DE: 01/01 a 31/03/2026.",
+      "empenhado": 3609218.01,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "INFORMATICA-376/24-PRORROGAÇÃO-COTIC",
+      "empenhado": 1437333.33,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - INDENIZAÇÃO - LPM TELEINFORMÁTICA - ABRIL/2026.",
+      "empenhado": 827834.94,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - INDENIZAÇÃO - L.P.M. TELEINFORMATICA LTDA - PERÍODO DE JUNHO/2026.",
+      "empenhado": 699544.63,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "Serviço de Instalação, Manutenção, Remanejamento e Ampliação para Rede Logica, Infraestrutura e Telefonia, através da empresa L.P.M. TELEINFORMÁTICA LTDA – Adesão a Ata de Registro de Preços 15.01/2023 - PRODAM - Contrato 80/SMADS/2023 - Início 2026",
+      "empenhado": 663249.52,
+      "empenhos": 2,
+      "orgaos": [
+        "Fundo Municipal de Assistência Social",
+        "Secretaria Municipal de Assistência e Desenvolvimento Social"
+      ]
+    },
+    {
+      "descricao": "CFCCT/Makiguti - Serviço de Instalação, Manutenção, Remanejamento e Ampliação para Rede Logica, Infraestrutura e Telefonia, visando atender as necessidades da Fundação Paulistana de Educação, Tecnologia e Cultura",
+      "empenhado": 505570.25,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundação Paulistana de Educação Tecnologia e Cultura"
+      ]
+    },
+    {
+      "descricao": "Prestação de serviços de infraestrutura com manutenção preventiva e corretiva compreendendo instalação, manutenção, desinstalação e remanejamento de redes lógica com fornecimento de materiais, com garantia de 12 (doze) meses , visando atender às demandas da Subprefeitura Vila Maria/ Vila Guilherme",
+      "empenhado": 427414.75,
+      "empenhos": 1,
+      "orgaos": [
+        "Subprefeitura Vila Maria/Vila Guilherme"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 20142705.85,
+      "liquidado": 16184948.38,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 15179551.38
+    },
+    {
+      "cod": "2818",
+      "empenhado": 9267506.57,
+      "liquidado": 1661172.05,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 1661172.05
+    },
+    {
+      "cod": "2818",
+      "empenhado": 545238.83,
+      "liquidado": 245238.83,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Urbanismo e Licenciamento",
+      "pago": 245238.83
+    },
+    {
+      "cod": "2171",
+      "empenhado": 509805.75,
+      "liquidado": 233496.2,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Controladoria Geral do Município",
+      "pago": 233496.2
+    },
+    {
+      "cod": "2881",
+      "empenhado": 505570.25,
+      "liquidado": 0.0,
+      "nome": "Manutenção e Operação de Unidade da Fundação Paulistana - FPETC",
+      "orgao": "Fundação Paulistana de Educação Tecnologia e Cultura",
+      "pago": 0.0
+    },
+    {
+      "cod": "2818",
+      "empenhado": 427414.75,
+      "liquidado": 0.0,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Subprefeitura Vila Maria/Vila Guilherme",
+      "pago": 0.0
+    },
+    {
+      "cod": "2818",
+      "empenhado": 427147.2,
+      "liquidado": 399427.2,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Habitação",
+      "pago": 399427.2
+    },
+    {
+      "cod": "2818",
+      "empenhado": 331624.76,
+      "liquidado": 0.0,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "pago": 0.0
+    },
+    {
+      "cod": "2818",
+      "empenhado": 331624.76,
+      "liquidado": 44584.6,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Fundo Municipal de Assistência Social",
+      "pago": 44584.6
+    },
+    {
+      "cod": "2818",
+      "empenhado": 286110.0,
+      "liquidado": 0.0,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Subprefeitura M'Boi Mirim",
+      "pago": 0.0
+    },
+    {
+      "cod": "2100",
+      "empenhado": 181043.05,
+      "liquidado": 181043.05,
+      "nome": "Administração da Unidade",
+      "orgao": "Subprefeitura de Vila Prudente",
+      "pago": 0.0
+    },
+    {
+      "cod": "2818",
+      "empenhado": 95663.89,
+      "liquidado": 95663.89,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Subprefeitura de Guaianases",
+      "pago": 95663.89
+    },
+    {
+      "cod": "2818",
+      "empenhado": 94071.2,
+      "liquidado": 0.0,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+      "pago": 0.0
+    },
+    {
+      "cod": "2818",
+      "empenhado": 84000.0,
+      "liquidado": 0.0,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Segurança Urbana",
+      "pago": 0.0
+    },
+    {
+      "cod": "7111",
+      "empenhado": 61619.7,
+      "liquidado": 61619.7,
+      "nome": "Construção e Implantação da Casa Mãe Paulistana",
+      "orgao": "Secretaria Municipal da Pessoa com Deficiência",
+      "pago": 0.0
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 33362392.02,
+      "liquidado": 19157856.71,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 17909796.96
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "84",
+      "empenhado": 20142705.85,
+      "liquidado": 16184948.38,
+      "nome": "Fundo Municipal de Saúde",
+      "pago": 15179551.38
+    },
+    {
+      "cod": "16",
+      "empenhado": 9267506.57,
+      "liquidado": 1661172.05,
+      "nome": "Secretaria Municipal de Educação",
+      "pago": 1661172.05
+    },
+    {
+      "cod": "29",
+      "empenhado": 545238.83,
+      "liquidado": 245238.83,
+      "nome": "Secretaria Municipal de Urbanismo e Licenciamento",
+      "pago": 245238.83
+    },
+    {
+      "cod": "32",
+      "empenhado": 509805.75,
+      "liquidado": 233496.2,
+      "nome": "Controladoria Geral do Município",
+      "pago": 233496.2
+    },
+    {
+      "cod": "16:80",
+      "empenhado": 505570.25,
+      "liquidado": 0.0,
+      "nome": "Fundação Paulistana de Educação Tecnologia e Cultura",
+      "pago": 0.0
+    },
+    {
+      "cod": "47",
+      "empenhado": 427414.75,
+      "liquidado": 0.0,
+      "nome": "Subprefeitura Vila Maria/Vila Guilherme",
+      "pago": 0.0
+    },
+    {
+      "cod": "14",
+      "empenhado": 427147.2,
+      "liquidado": 399427.2,
+      "nome": "Secretaria Municipal de Habitação",
+      "pago": 399427.2
+    },
+    {
+      "cod": "24",
+      "empenhado": 331624.76,
+      "liquidado": 0.0,
+      "nome": "Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "pago": 0.0
+    },
+    {
+      "cod": "93",
+      "empenhado": 331624.76,
+      "liquidado": 44584.6,
+      "nome": "Fundo Municipal de Assistência Social",
+      "pago": 44584.6
+    },
+    {
+      "cod": "58",
+      "empenhado": 286110.0,
+      "liquidado": 0.0,
+      "nome": "Subprefeitura M'Boi Mirim",
+      "pago": 0.0
+    },
+    {
+      "cod": "69",
+      "empenhado": 181043.05,
+      "liquidado": 181043.05,
+      "nome": "Subprefeitura de Vila Prudente",
+      "pago": 0.0
+    },
+    {
+      "cod": "68",
+      "empenhado": 111853.8,
+      "liquidado": 111853.8,
+      "nome": "Subprefeitura de Guaianases",
+      "pago": 111853.8
+    },
+    {
+      "cod": "30",
+      "empenhado": 94071.2,
+      "liquidado": 0.0,
+      "nome": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+      "pago": 0.0
+    },
+    {
+      "cod": "38",
+      "empenhado": 84000.0,
+      "liquidado": 0.0,
+      "nome": "Secretaria Municipal de Segurança Urbana",
+      "pago": 0.0
+    },
+    {
+      "cod": "36",
+      "empenhado": 61619.7,
+      "liquidado": 61619.7,
+      "nome": "Secretaria Municipal da Pessoa com Deficiência",
+      "pago": 0.0
+    }
+  ],
+  "primeiro_empenho": "2026-01-23",
+  "tecnologia": {
+    "empenhado": 32597969.11,
+    "empenhos": 30,
+    "liquidado": 18899004.05,
+    "pago": 17893607.05
+  },
+  "total": {
+    "empenhado": 33362392.02,
+    "empenhos": 38,
+    "liquidado": 19157856.71,
+    "pago": 17909796.96
+  }
+}

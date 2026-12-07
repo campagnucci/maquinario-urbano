@@ -1,0 +1,179 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": {
+      "empenhado": 7068547.37,
+      "liquidado": 5172230.4,
+      "pago": 5172230.4,
+      "pago_restos": 1077761.06
+    },
+    "2016": {
+      "empenhado": 8083998.97,
+      "liquidado": 6321238.26,
+      "pago": 6321238.26,
+      "pago_restos": 1181198.27
+    },
+    "2017": {
+      "empenhado": 7965091.03,
+      "liquidado": 6710826.87,
+      "pago": 6111752.79,
+      "pago_restos": 1185447.33
+    },
+    "2018": {
+      "empenhado": 7809712.96,
+      "liquidado": 6910986.4,
+      "pago": 6863748.13,
+      "pago_restos": 524047.99
+    },
+    "2019": {
+      "empenhado": 8428550.16,
+      "liquidado": 6959552.91,
+      "pago": 6958917.77,
+      "pago_restos": 1227638.44
+    },
+    "2020": {
+      "empenhado": 4784407.59,
+      "liquidado": 3770121.2,
+      "pago": 3770121.2,
+      "pago_restos": 673543.24
+    },
+    "2021": {
+      "empenhado": 7110044.64,
+      "liquidado": 4306799.55,
+      "pago": 4306799.55,
+      "pago_restos": 1099061.47
+    },
+    "2022": {
+      "empenhado": 2408204.22,
+      "liquidado": 1471354.84,
+      "pago": 1407352.65,
+      "pago_restos": 168831.0
+    },
+    "2023": {
+      "empenhado": 0.0,
+      "liquidado": 0.0,
+      "pago": 0.0,
+      "pago_restos": 0.0
+    },
+    "2024": null,
+    "2025": {
+      "empenhado": 7852141.88,
+      "liquidado": 4332600.43,
+      "pago": 4332600.43,
+      "pago_restos": 301194.51
+    },
+    "2026": {
+      "empenhado": 13959746.09,
+      "liquidado": 8385328.19,
+      "pago": 8279321.98,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:40:09-03:00",
+  "cnpj": "04196935000227",
+  "contratos": [
+    {
+      "aditamentos": 55215660.24,
+      "assinatura": "2024-04-23",
+      "empenhado": 41201588.65,
+      "liquidado": 34132346.36,
+      "modalidade": "Pregão",
+      "numero": "109/SME/2024",
+      "objeto": "Serviços técnicos especializados de opração, sustentação e suporte de infraestrutura por meio do service desk e experiência do usuário (N0/N1) campo logística (N2) serviços de TI projetos (GSTI/EP) - COTIC",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 34026340.15,
+      "processo": "6016202400397024",
+      "publicacao": "2024-04-24",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Consórcio",
+      "valor_principal": 18405220.08,
+      "vigencia": "2028-04-23"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2025-12-03",
+      "empenhado": 10123831.04,
+      "liquidado": 5630294.7,
+      "modalidade": "Pregão",
+      "numero": "471/SME/2025",
+      "objeto": "Contratação de empresa especializada na prestação de serviços de impressão e reprografia corporativa, com fornecimento de equipamentos (multifuncionais e/ou impressoras), instalação de software de gerenciamento e de bilhetagem, inventário, contabilização e a prestação de serviços de manutenção preventiva e corretiva dos equipamentos com e sem substituição de peças, componentes e materiais utilizados na manutenção e fornecimento e reposições de insumos originais (inclusive papel), para atender às necessidades da Secretaria Municipal de Educação – SME.",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 5630294.7,
+      "processo": "6016202501356692",
+      "publicacao": "2025-12-04",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 66682818.3,
+      "vigencia": "2030-12-03"
+    }
+  ],
+  "mes": 12,
+  "nome": "GOLDEN DISTRIBUIDORA LTDA",
+  "objetos": [
+    {
+      "descricao": "INFORMATICA-471/25-CONTINUIDADE-COTIC",
+      "empenhado": 9568140.88,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "INFORMATICA-109/24-COTIC",
+      "empenhado": 3886306.77,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "INFORMATICA-109/24-CONTINUIDADE-COTIC",
+      "empenhado": 505298.44,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2818",
+      "empenhado": 13959746.09,
+      "liquidado": 8385328.19,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 8279321.98
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 13959746.09,
+      "liquidado": 8385328.19,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 8279321.98
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "16",
+      "empenhado": 13959746.09,
+      "liquidado": 8385328.19,
+      "nome": "Secretaria Municipal de Educação",
+      "pago": 8279321.98
+    }
+  ],
+  "primeiro_empenho": "2026-01-28",
+  "tecnologia": {
+    "empenhado": 13959746.09,
+    "empenhos": 3,
+    "liquidado": 8385328.19,
+    "pago": 8279321.98
+  },
+  "total": {
+    "empenhado": 13959746.09,
+    "empenhos": 3,
+    "liquidado": 8385328.19,
+    "pago": 8279321.98
+  }
+}

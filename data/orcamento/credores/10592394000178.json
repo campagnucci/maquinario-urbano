@@ -1,0 +1,197 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": {
+      "empenhado": 3245934.46,
+      "liquidado": 0.0,
+      "pago": 0.0,
+      "pago_restos": 2998263.92
+    },
+    "2023": {
+      "empenhado": 12519011.71,
+      "liquidado": 9956165.39,
+      "pago": 8056165.39,
+      "pago_restos": 3855908.96
+    },
+    "2024": {
+      "empenhado": 31574353.6,
+      "liquidado": 26317471.07,
+      "pago": 26317471.07,
+      "pago_restos": 5137909.66
+    },
+    "2025": {
+      "empenhado": 34854904.3,
+      "liquidado": 32303490.55,
+      "pago": 32303490.55,
+      "pago_restos": 2416788.54
+    },
+    "2026": {
+      "empenhado": 39884092.54,
+      "liquidado": 34623353.78,
+      "pago": 32078961.73,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:31:44-03:00",
+  "cnpj": "10592394000178",
+  "contratos": [
+    {
+      "aditamentos": 90018715.99,
+      "assinatura": "2023-11-07",
+      "empenhado": 87406850.38,
+      "liquidado": 82262368.7,
+      "modalidade": "Pregão",
+      "numero": "164/2023",
+      "objeto": "Contratação de solução integrada de serviços gerenciados de descoberta e inteligência de dados aplicados à saúde, apoiados por ferramentas de software.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 79776105.19,
+      "processo": "6018202300558540",
+      "publicacao": "2023-11-08",
+      "reajustes": 1337355.05,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 24287808.0,
+      "vigencia": "2027-11-07"
+    },
+    {
+      "aditamentos": 33500542.32,
+      "assinatura": "2022-11-18",
+      "empenhado": 33563240.25,
+      "liquidado": 33446983.17,
+      "modalidade": "Pregão",
+      "numero": "176/2022",
+      "objeto": "CONTRATAÇÃO DE SUBSCRIÇÃO DE SOFTWARE DE SOLUÇÃO DE VIRTUALIZAÇÃO, MASCARAMENTO, ACESSO E CONTROLE DE DADOS, BEM COMO CONTRATAÇÃO DE SERVIÇOS ESPECIALIZADOS DE CONFIGURAÇÃO, CONSULTORIA E APOIO NA UTILIZAÇÃO DA SOLUÇÃO, PELO PERÍODO DE 12 (DOZE) MESES, NA FORMA DE SERVIÇOS CONTINUADOS, SOB DEMANDA, EXECUTADOS SEM DEDICAÇÃO EXCLUSIVA DE MÃO DE OBRA, CONFORME ESPECIFICAÇÕES ESTABELECIDAS NESTE INSTRUMENTO.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 33388854.63,
+      "processo": "6018202200456184",
+      "publicacao": "2022-11-23",
+      "reajustes": 596953.44,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 8009578.64,
+      "vigencia": "2027-11-18"
+    }
+  ],
+  "mes": 12,
+  "nome": "BLUE SOLUCOES INTELIGENTES LTDA",
+  "objetos": [
+    {
+      "descricao": "SMS/TI - CONTRATAÇÃO DE SOLUÇÃO INTEGRADA DE SERVIÇOS GERENCIADOS DE DESCOBERTA E INTELIGÊNCIA DE DADOS APLICADOS À SAÚDE, APOIADOS POR FERRAMENTAS DE SOFTWARE - PRORROGAÇÃO - PERÍODO: 08/02 A 07/11/2026.",
+      "empenhado": 22345412.42,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - SUBSCRIÇÃO DE SOFTWARE DE SOLUÇÃO DE VIRTUALIZAÇÃO, MASCARAMENTO, ACESSO E CONTROLE DE DADOS, E SERVIÇOS ESPECIALIZADOS DE CONFIGURAÇÃO - PERÍODO: 01/01 A 31/03/2026 - 3ª PRORROGAÇÃO",
+      "empenhado": 7908989.6,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - CONTRATAÇÃO DE SOLUÇÃO INTEGRADA DE SERVIÇOS GERENCIADOS DE DESCOBERTA E INTELIGÊNCIA DE DADOS APLICADOS À SAÚDE, APOIADOS POR FERRAMENTAS DE SOFTWARE. – PERÍODO DE: 08/11 A 31/12/2026. - 4ª PRORROGAÇÃO.",
+      "empenhado": 4643105.72,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - CONTRATAÇÃO DE SOLUÇÃO INTEGRADA DE SERVIÇOS GERENCIADOS DE DESCOBERTA E INTELIGÊNCIA DE DADOS APLICADOS À SAÚDE, APOIADOS POR FERRAMENTAS DE SOFTWARE - 01/01 a 07/02/2026 – 02ª PRORROGAÇÃO.",
+      "empenhado": 3075051.76,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - CONTRATAÇÃO DE SOLUÇÃO INTEGRADA DE SERVIÇOS GERENCIADOS DE DESCOBERTA E INTELIGÊNCIA DE DADOS APLICADOS À SAÚDE, APOIADOS POR FERRAMENTAS DE SOFTWARE - PRORROGAÇÃO - PERÍODO: 08/02 A 07/11/2026 - REAJUSTE.",
+      "empenhado": 1213990.56,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - SUBSCRIÇÃO DE SOFTWARE DE SOLUÇÃO DE VIRTUALIZAÇÃO, MASCARAMENTO, ACESSO E CONTROLE DE DADOS, E SERVIÇOS ESPECIALIZADOS DE CONFIGURAÇÃO. - PERÍODO: 01/06 A 18/11/2026 - 3º PRORROGAÇÃO.",
+      "empenhado": 325519.82,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - SUBSCRIÇÃO DE SOFTWARE DE SOLUÇÃO DE VIRTUALIZAÇÃO, MASCARAMENTO, ACESSO E CONTROLE DE DADOS, E SERVIÇOS ESPECIALIZADOS DE CONFIGURAÇÃO. - PERÍODO: 01/01 A 31/03/2026 - 3ª PRORROGAÇÃO",
+      "empenhado": 174385.62,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - SUBSCRIÇÃO DE SOFTWARE DE SOLUÇÃO DE VIRTUALIZAÇÃO, MASCARAMENTO, ACESSO E CONTROLE DE DADOS, E SERVIÇOS ESPECIALIZADOS DE CONFIGURAÇÃO. - PERÍODO: 01/04 A 31/05/2026 - 3º PRORROGAÇÃO.",
+      "empenhado": 116257.08,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - SUBSCRIÇÃO DE SOFTWARE DE SOLUÇÃO DE VIRTUALIZAÇÃO, MASCARAMENTO, ACESSO E CONTROLE DE DADOS, E SERVIÇOS ESPECIALIZADOS DE CONFIGURAÇÃO - PERÍODO: 19/11 A 31/12/2026 - 4ª PRORROGAÇÃO",
+      "empenhado": 81379.96,
+      "empenhos": 2,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 39884092.54,
+      "liquidado": 34623353.78,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 32078961.73
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 39884092.54,
+      "liquidado": 34623353.78,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 32078961.73
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "84",
+      "empenhado": 39884092.54,
+      "liquidado": 34623353.78,
+      "nome": "Fundo Municipal de Saúde",
+      "pago": 32078961.73
+    }
+  ],
+  "primeiro_empenho": "2026-01-23",
+  "tecnologia": {
+    "empenhado": 39884092.54,
+    "empenhos": 10,
+    "liquidado": 34623353.78,
+    "pago": 32078961.73
+  },
+  "total": {
+    "empenhado": 39884092.54,
+    "empenhos": 10,
+    "liquidado": 34623353.78,
+    "pago": 32078961.73
+  }
+}

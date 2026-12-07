@@ -1,0 +1,160 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": {
+      "empenhado": 4502208.33,
+      "liquidado": 210693.17,
+      "pago": 210693.17,
+      "pago_restos": 2617350.5
+    },
+    "2024": {
+      "empenhado": 9032308.79,
+      "liquidado": 7911778.04,
+      "pago": 7911778.04,
+      "pago_restos": 882953.62
+    },
+    "2025": {
+      "empenhado": 13542931.69,
+      "liquidado": 10848630.49,
+      "pago": 10848630.49,
+      "pago_restos": 978135.67
+    },
+    "2026": {
+      "empenhado": 28062706.1,
+      "liquidado": 18716542.65,
+      "pago": 16745664.1,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:39:03-03:00",
+  "cnpj": "16784025000163",
+  "contratos": [
+    {
+      "aditamentos": 39751598.83,
+      "assinatura": "2023-08-14",
+      "empenhado": 36148085.16,
+      "liquidado": 33749853.42,
+      "modalidade": "Pregão",
+      "numero": "469/SMSUB/COGEL/2023",
+      "objeto": "Serviços de implantação do gerenciamento eletrônico relativo aos contratos de serviços indivisíveis de limpeza pública",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 31778974.87,
+      "processo": "6012202300076674",
+      "publicacao": "2023-08-15",
+      "reajustes": 604779.31,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 11495000.0,
+      "vigencia": "2027-09-30"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2025-12-22",
+      "empenhado": 15364162.43,
+      "liquidado": 8416230.72,
+      "modalidade": "Pregão",
+      "numero": "112/SMSUB/COGEL/2025",
+      "objeto": "Contratação de empresa especializada sistema de monitoramento dos serviços de zeladoria com despacho automático de ordens dos serviços do DZU - Departamento de Zeladoria Urbana, com gerenciamento de veículos por telemetria e emissão de relatórios gerenciais em solução saas - software as a service.",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 8416230.72,
+      "processo": "6012202500205460",
+      "publicacao": "2026-01-02",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 16776000.0,
+      "vigencia": "2026-12-22"
+    }
+  ],
+  "mes": 12,
+  "nome": "CONFORCE CONTROLE DE OPERACOES EM CAMPO LTDA",
+  "objetos": [
+    {
+      "descricao": "SELIMP - Serviços de gerenciamento eletrônico, relativo aos serviços de limpeza pública e destinação de resíduos",
+      "empenhado": 12533602.21,
+      "empenhos": 3,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "CONSEMAVI - Sistema de monitoramento dos serviços de zeladoria com despacho automático de ordens dos serviços do DZU – Departamento de Zeladoria Urbana, com gerenciamento de veículos por telemetria e emissão de relatórios gerenciais em solução saas - software as a service.",
+      "empenhado": 9461702.15,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "CONSEMAVI - Sistema de monitoramento dos serviços de zeladoria com despacho automático de ordens dos serviços do DZU – Departamento de Zeladoria Urbana, com gerenciamento de veículos por telemetria e emissão de relatórios gerenciais em solução saas",
+      "empenhado": 5902460.28,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "CONVIAS - Serviços de gerenciamento eletrônico, relativo aos serviços de limpeza pública e destinação de resíduos",
+      "empenhado": 164941.46,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 15364162.43,
+      "liquidado": 8416230.72,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 8416230.72
+    },
+    {
+      "cod": "6007",
+      "empenhado": 12698543.67,
+      "liquidado": 10300311.93,
+      "nome": "Serviços de Limpeza Urbana - Varrição e Lavagem de Áreas Públicas",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 8329433.38
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 28062706.1,
+      "liquidado": 18716542.65,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 16745664.1
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "12",
+      "empenhado": 28062706.1,
+      "liquidado": 18716542.65,
+      "nome": "Secretaria Municipal das Subprefeituras",
+      "pago": 16745664.1
+    }
+  ],
+  "primeiro_empenho": "2026-01-20",
+  "tecnologia": {
+    "empenhado": 15364162.43,
+    "empenhos": 3,
+    "liquidado": 8416230.72,
+    "pago": 8416230.72
+  },
+  "total": {
+    "empenhado": 28062706.1,
+    "empenhos": 7,
+    "liquidado": 18716542.65,
+    "pago": 16745664.1
+  }
+}
