@@ -96,8 +96,9 @@ class Cliente:
         pagina, total = 1, 1
         while pagina <= total:
             d = self._get(endpoint, {**params, "numPagina": pagina} if pagina > 1 else params)
-            meta = d.get("metadados") or {}
-            status = (meta.get("txtStatus") or "").upper()
+            # O manual diz "metadados", a API responde "metaDados"; o status vem como "SEM REGISTROS".
+            meta = d.get("metaDados") or d.get("metadados") or {}
+            status = (meta.get("txtStatus") or "").upper().replace(" ", "_")
             if status == "SEM_REGISTROS":
                 return []
             if status == "ERRO":
@@ -105,6 +106,8 @@ class Cliente:
             lista = next((v for k, v in d.items() if k.startswith("lst") and isinstance(v, list)), [])
             itens.extend(lista)
             total = int(meta.get("qtdPaginas") or 1)
+            if pagina == 1 and total > 5:
+                log.info("%s %s: %d páginas", endpoint, params, total)
             pagina += 1
         return itens
 
@@ -156,26 +159,22 @@ def achar_orgao(orgaos: dict[str, str], padroes: list[str]) -> str | None:
 
 # ---------- coleta ----------
 
-def cadastros(cli: Cliente, ano: int) -> tuple[dict[str, str], dict[str, str]]:
-    orgaos = {cod(o.get("codOrgao")): (o.get("txtDescricaoOrgao") or "").strip() for o in cli.listar("orgaos", anoExercicio=ano)}
-    acoes = {cod(a.get("codProjetoAtividade")): (a.get("txtDescricaoProjetoAtividade") or "").strip()
-             for a in cli.listar("projetosAtividades", anoExercicio=ano)}
-    return orgaos, acoes
+def cadastros(cli: Cliente, ano: int) -> dict[str, str]:
+    """Código do órgão -> nome. O mesmo código aparece em várias empresas; vale o nome da Prefeitura (empresa 01)."""
+    orgaos: dict[str, str] = {}
+    for o in sorted(cli.listar("orgaos", anoExercicio=ano), key=lambda o: o.get("codigoEmpresa") != "01", reverse=True):
+        orgaos[cod(o.get("codOrgao"))] = " ".join((o.get("txtDescricaoOrgao") or "").split())
+    return orgaos
 
 
 def despesas_por_orgao(cli: Cliente, ano: int, mes: int, orgaos: dict[str, str], **filtro) -> list[dict]:
-    """Linhas de despesa com codOrgao garantido. Se a API não devolver o órgão na linha, consulta órgão a órgão."""
-    linhas = cli.listar("despesas", anoDotacao=ano, mesDotacao=mes, **filtro)
-    if not linhas or all(ln.get("codOrgao") not in (None, "") for ln in linhas):
-        return linhas
-    log.info("despesas sem codOrgao na linha; consultando %d órgãos um a um", len(orgaos))
-    completas = []
+    """A consulta /despesas devolve uma linha só, somada para o filtro. Para ter o recorte por órgão, consulta um a um."""
+    linhas = []
     for c in orgaos:
         for ln in cli.listar("despesas", anoDotacao=ano, mesDotacao=mes, codOrgao=c, **filtro):
-            ln.setdefault("codOrgao", c)
-            ln["codOrgao"] = ln.get("codOrgao") or c
-            completas.append(ln)
-    return completas
+            if any(num(ln.get(k)) for k in ("valOrcadoAtualizado", "valEmpenhadoLiquido", "valLiquidado")):
+                linhas.append({**ln, "codOrgao": c})
+    return linhas
 
 
 def mes_disponivel(cli: Cliente, ano: int, mes: int) -> int:
@@ -186,17 +185,78 @@ def mes_disponivel(cli: Cliente, ano: int, mes: int) -> int:
     raise ErroColeta(f"nenhum mês de {ano} com despesas publicadas")
 
 
+def chave_empenho(e: dict) -> tuple:
+    return (cod(e.get("codEmpresa")), e.get("anoEmpenho"), e.get("codEmpenho"))
+
+
+def so_digitos(v: Any) -> str:
+    return "".join(ch for ch in str(v or "") if ch.isdigit()).lstrip("0")
+
+
 def coletar_ano(cli: Cliente, ano: int, mes: int) -> dict:
-    orgaos, acoes = cadastros(cli, ano)
+    orgaos = cadastros(cli, ano)
     smit = achar_orgao(orgaos, CFG.get("smit_nomes", ["Inovação e Tecnologia"]))
+    sub, ele = CFG.get("subfuncao_ti", 126), CFG.get("elemento_servicos_ti", 40)
     log.info("orçamento %s/%02d: %d órgãos, SMIT = %s", ano, mes, len(orgaos), smit)
-    ti = despesas_por_orgao(cli, ano, mes, orgaos, codSubFuncao=CFG.get("subfuncao_ti", 126))
-    serv = despesas_por_orgao(cli, ano, mes, orgaos, codElemento=CFG.get("elemento_servicos_ti", 40))
+
+    ti = despesas_por_orgao(cli, ano, mes, orgaos, codSubFuncao=sub)
+    serv = despesas_por_orgao(cli, ano, mes, orgaos, codElemento=ele)
     smit_linhas = cli.listar("despesas", anoDotacao=ano, mesDotacao=mes, codOrgao=smit) if smit else []
+
+    # Empenhos dos dois recortes de tecnologia, sem contar duas vezes o que está nos dois.
+    emp_ti = cli.listar("empenhos", anoEmpenho=ano, mesEmpenho=mes, codSubFuncao=sub)
+    emp_serv = cli.listar("empenhos", anoEmpenho=ano, mesEmpenho=mes, codElemento=ele)
+    tecnologia: dict[tuple, dict] = {}
+    for e in emp_ti:
+        tecnologia[chave_empenho(e)] = {**e, "_ti": True}
+    for e in emp_serv:
+        tecnologia.setdefault(chave_empenho(e), dict(e))["_servicos_ti"] = True
+
     empenhos_prodam: list[dict] = []
     for cnpj in CFG.get("prodam_cnpjs", []):
         empenhos_prodam += cli.listar("empenhos", anoEmpenho=ano, mesEmpenho=mes, numCpfCnpj=cnpj)
-    return montar(ano, mes, orgaos, acoes, smit, ti, serv, smit_linhas, empenhos_prodam, "API-SOF v4, Secretaria Municipal da Fazenda")
+
+    nomes_acoes = {cod(e.get("codProjetoAtividade")): " ".join((e.get("txDescricaoProjetoAtividade") or "").split()) for e in emp_ti}
+    dados = montar(ano, mes, orgaos, nomes_acoes, smit, ti, serv, smit_linhas, empenhos_prodam, "API-SOF v4, Secretaria Municipal da Fazenda")
+    dados["acoes_ti"] = acoes_por_empenho(cli, ano, mes, emp_ti, orgaos, nomes_acoes, sub)
+    dados["credores"] = credores(list(tecnologia.values()), orgaos)
+    dados["empenhos_tecnologia"] = len(tecnologia)
+    return dados
+
+
+def acoes_por_empenho(cli: Cliente, ano: int, mes: int, emp_ti: list[dict], orgaos: dict[str, str], nomes: dict[str, str],
+                      sub: int, n: int = 25) -> list[dict]:
+    """Maiores ações de TI pelo empenhado; o orçado de cada uma vem de uma consulta de despesas com órgão e ação."""
+    g = agrupar(emp_ti, lambda e: (cod(e.get("codOrgao")), cod(e.get("codProjetoAtividade"))), CAMPOS_EMPENHO)
+    maiores = sorted(g.items(), key=lambda kv: -kv[1]["empenhado"])[:n]
+    saida = []
+    for (o, a), v in maiores:
+        orc = somar(cli.listar("despesas", anoDotacao=ano, mesDotacao=mes, codOrgao=o, codSubFuncao=sub, codProjetoAtividade=a))
+        saida.append({"orgao": orgaos.get(o) or f"órgão {o}", "cod_orgao": o, "cod": a, "nome": nomes.get(a) or f"ação {a}",
+                      **v, "orcado_inicial": orc["orcado_inicial"], "orcado_atualizado": orc["orcado_atualizado"]})
+    return saida
+
+
+def credores(empenhos: list[dict], orgaos: dict[str, str], n: int = 40) -> list[dict]:
+    """Maiores credores de tecnologia: soma dos empenhos por CNPJ/CPF, com os órgãos que mais pagaram."""
+    por: dict[str, list[dict]] = defaultdict(list)
+    for e in empenhos:
+        por[so_digitos(e.get("numCpfCnpj")) or "?"].append(e)
+    saida = []
+    for doc, es in por.items():
+        tot = somar(es, CAMPOS_EMPENHO)
+        por_org = agrupar(es, lambda e: cod(e.get("codOrgao")), CAMPOS_EMPENHO)
+        principais = sorted(por_org.items(), key=lambda kv: -kv[1]["empenhado"])[:4]
+        nome = " ".join((es[0].get("txtRazaoSocial") or "").split())
+        saida.append({
+            "documento": doc if len(doc) > 11 else None,  # CPF de pessoa física não é publicado
+            "nome": nome, **tot, "empenhos": len(es),
+            "orgaos": [{"cod": o, "nome": orgaos.get(o) or f"órgão {o}", "empenhado": v["empenhado"]} for o, v in principais],
+            "processos": sorted({so_digitos(e.get("codProcesso")) for e in es if e.get("codProcesso")})[:200],
+            "recortes": sorted({r for e in es for r in ("ti", "servicos_ti") if e.get("_" + r)}),
+        })
+    saida.sort(key=lambda c: -c["empenhado"])
+    return saida[:n]
 
 
 def montar(ano: int, mes: int, orgaos: dict[str, str], acoes: dict[str, str], smit: str | None, ti: list[dict],
@@ -237,12 +297,12 @@ def montar(ano: int, mes: int, orgaos: dict[str, str], acoes: dict[str, str], sm
 
 def coletar_historico_ano(cli: Cliente, ano: int) -> dict:
     """Fechamento de dezembro de um exercício encerrado: só os totais dos recortes."""
-    orgaos = {cod(o.get("codOrgao")): (o.get("txtDescricaoOrgao") or "") for o in cli.listar("orgaos", anoExercicio=ano)}
+    orgaos = cadastros(cli, ano)
     smit = achar_orgao(orgaos, CFG.get("smit_nomes", ["Inovação e Tecnologia"]))
     ti = cli.listar("despesas", anoDotacao=ano, mesDotacao=12, codSubFuncao=CFG.get("subfuncao_ti", 126))
     serv = cli.listar("despesas", anoDotacao=ano, mesDotacao=12, codElemento=CFG.get("elemento_servicos_ti", 40))
     smit_l = cli.listar("despesas", anoDotacao=ano, mesDotacao=12, codOrgao=smit) if smit else []
-    return {"ti": somar(ti), "servicos_ti": somar(serv), "smit": somar(smit_l) if smit else None}
+    return {"ti": somar(ti) if ti else None, "servicos_ti": somar(serv) if serv else None, "smit": somar(smit_l) if smit_l else None}
 
 
 # ---------- base CSV da SEPLAN ----------
@@ -389,6 +449,7 @@ def pela_api(token: str, ano: int, mes_arg: int | None, sem_historico: bool) -> 
     hoje = hoje_sp()
     mes = mes_arg or mes_disponivel(cli, ano, hoje.month if ano == hoje.year else 12)
     dados = coletar_ano(cli, ano, mes)
+    dados["data_base"] = hoje.isoformat() if ano == hoje.year else f"{ano}-12-31"
     ja = (ler_json(SAIDA / "historico.json", {}) or {}).get("anos", {})
     anteriores = {}
     if not sem_historico:

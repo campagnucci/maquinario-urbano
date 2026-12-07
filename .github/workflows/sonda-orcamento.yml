@@ -2,39 +2,27 @@ name: sonda orçamento (temporário)
 on:
   push:
     branches: [claude/project-thread-qnniuo]
-    paths: [".github/workflows/sonda-orcamento.yml"]
+    paths: [".github/workflows/sonda-orcamento.yml", "maquinario/sof.py"]
+permissions:
+  contents: write
 jobs:
-  sonda:
+  coleta-teste:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
-      - name: API SOF v4 com token
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Coleta do orçamento pela API
         env:
           SOF_TOKEN: ${{ secrets.SOF_TOKEN }}
+        run: python -m maquinario.sof
+      - name: Gravar no branch de teste
+        if: always()
         run: |
-          python3 - <<'PY'
-          import json, os, time, urllib.request, urllib.parse, urllib.error
-          B="https://gateway.apilib.prefeitura.sp.gov.br/sf/sof/v4/"
-          tok=os.environ.get("SOF_TOKEN","")
-          def get(ep, **p):
-              time.sleep(2)
-              url=B+ep+"?"+urllib.parse.urlencode(p)
-              req=urllib.request.Request(url, headers={"Authorization":"Bearer "+tok,"Accept":"application/json"})
-              try:
-                  with urllib.request.urlopen(req, timeout=120) as r:
-                      d=json.loads(r.read().decode("utf-8-sig"))
-                      ls=[k for k,v in d.items() if isinstance(v,list)]
-                      print("OK ", ep, p, "chaves=", {k:(v if not isinstance(v,list) else f"lista[{len(v)}]") for k,v in d.items()})
-                      if ls and d[ls[0]]: print("    pri:", json.dumps(d[ls[0]][0], ensure_ascii=False)[:250]); print("    ult:", json.dumps(d[ls[0]][-1], ensure_ascii=False)[:250])
-              except urllib.error.HTTPError as e:
-                  print("ERR", ep, p, e.code, e.read()[:200])
-              except Exception as e:
-                  print("FALHA", ep, p, type(e).__name__, e)
-          get("empenhos", anoEmpenho=2026, mesEmpenho=11, codSubFuncao=126)
-          get("empenhos", anoEmpenho=2026, mesEmpenho=11, codSubFuncao=126, numPagina=2)
-          get("empenhos", anoEmpenho=2026, mesEmpenho=11, codSubFuncao=126, numPagina=500)
-          get("despesasCredor", anoExercicio=2026, mesEmpenho=11, codSubFuncao=126, numPagina=2)
-          get("despesasCredor", anoExercicio=2026, mesEmpenho=11, codElemento=40)
-          get("despesas", anoDotacao=2026, mesDotacao=11, codSubFuncao=126, codOrgao=84)
-          get("despesas", anoDotacao=2026, mesDotacao=12, codSubFuncao=126)
-          get("orgaos", anoExercicio=2026)
-          PY
+          git config user.name "maquinario-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/orcamento data/estado.json
+          git diff --cached --quiet || (git commit -m "dados: teste da coleta do orçamento pela API" && git push)
