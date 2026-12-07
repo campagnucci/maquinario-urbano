@@ -28,7 +28,7 @@ GitHub Actions (todo dia, 7h)
 | `maquinario/doc.py` | no topo, `TIPOS_IGNORADOS` e `TERMOS_IGNORADOS`: tipos de publicação e termos que o Diário Oficial descarta antes da classificação |
 | `config/taxonomia.json` | etiquetas de tema permitidas |
 | `config/site.json` | nome, domínio, link da newsletter, janela do radar |
-| `config/destaque.json` | `analise`: slug da análise que abre a coluna de análises da home |
+| `config/destaque.json` | `analise`: slug da análise em destaque (quadro escuro) na faixa de análises da home |
 | `analises/` | análises em Markdown (modelo em `analises/_modelo.md`) |
 | `data/itens/` | um JSON por item coletado (histórico auditável no Git) |
 | `scripts/fila_revisao.py` | monta a issue diária de revisão |
