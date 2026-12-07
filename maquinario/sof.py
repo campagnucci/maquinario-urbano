@@ -159,21 +159,33 @@ def achar_orgao(orgaos: dict[str, str], padroes: list[str]) -> str | None:
 
 # ---------- coleta ----------
 
-def cadastros(cli: Cliente, ano: int) -> dict[str, str]:
-    """Código do órgão -> nome. O mesmo código aparece em várias empresas; vale o nome da Prefeitura (empresa 01)."""
+def cadastros(cli: Cliente, ano: int) -> tuple[dict[str, str], list[tuple[str, str]]]:
+    """Código do órgão -> nome, e os pares (empresa, órgão). O mesmo código de órgão aparece em empresas diferentes
+    (uma autarquia e uma secretaria podem ter o mesmo número); no nome vale o da Prefeitura (empresa 01)."""
+    lista = cli.listar("orgaos", anoExercicio=ano)
     orgaos: dict[str, str] = {}
-    for o in sorted(cli.listar("orgaos", anoExercicio=ano), key=lambda o: o.get("codigoEmpresa") != "01", reverse=True):
+    for o in sorted(lista, key=lambda o: o.get("codigoEmpresa") != "01", reverse=True):
         orgaos[cod(o.get("codOrgao"))] = " ".join((o.get("txtDescricaoOrgao") or "").split())
-    return orgaos
+    pares = sorted({(str(o.get("codigoEmpresa") or ""), str(o.get("codOrgao") or "")) for o in lista})
+    for o in lista:
+        orgaos.setdefault(chave_org(o.get("codigoEmpresa"), o.get("codOrgao")), " ".join((o.get("txtDescricaoOrgao") or "").split()))
+    return orgaos, pares
 
 
-def despesas_por_orgao(cli: Cliente, ano: int, mes: int, orgaos: dict[str, str], **filtro) -> list[dict]:
-    """A consulta /despesas devolve uma linha só, somada para o filtro. Para ter o recorte por órgão, consulta um a um."""
+def chave_org(empresa: Any, orgao: Any) -> str:
+    """Chave do órgão: só o código na Prefeitura (empresa 01); 'empresa:órgão' nas demais (autarquias, fundações...)."""
+    emp = cod(empresa)
+    return cod(orgao) if emp in ("", "1") else f"{emp}:{cod(orgao)}"
+
+
+def despesas_por_orgao(cli: Cliente, ano: int, mes: int, pares: list[tuple[str, str]], **filtro) -> list[dict]:
+    """A consulta /despesas devolve uma linha só, somada para o filtro. Para ter o recorte por órgão, consulta cada
+    par empresa/órgão (o código do órgão sozinho não basta, porque se repete entre empresas)."""
     linhas = []
-    for c in orgaos:
-        for ln in cli.listar("despesas", anoDotacao=ano, mesDotacao=mes, codOrgao=c, **filtro):
+    for emp, org in pares:
+        for ln in cli.listar("despesas", anoDotacao=ano, mesDotacao=mes, codEmpresa=emp, codOrgao=org, **filtro):
             if any(num(ln.get(k)) for k in ("valOrcadoAtualizado", "valEmpenhadoLiquido", "valLiquidado")):
-                linhas.append({**ln, "codOrgao": c})
+                linhas.append({**ln, "codOrgao": chave_org(emp, org), "codEmpresa": emp})
     return linhas
 
 
@@ -194,18 +206,23 @@ def so_digitos(v: Any) -> str:
 
 
 def coletar_ano(cli: Cliente, ano: int, mes: int) -> dict:
-    orgaos = cadastros(cli, ano)
+    orgaos, pares = cadastros(cli, ano)
     smit = achar_orgao(orgaos, CFG.get("smit_nomes", ["Inovação e Tecnologia"]))
     sub, ele = CFG.get("subfuncao_ti", 126), CFG.get("elemento_servicos_ti", 40)
-    log.info("orçamento %s/%02d: %d órgãos, SMIT = %s", ano, mes, len(orgaos), smit)
+    log.info("orçamento %s/%02d: %d órgãos em %d pares empresa/órgão, SMIT = %s", ano, mes, len(orgaos), len(pares), smit)
 
-    ti = despesas_por_orgao(cli, ano, mes, orgaos, codSubFuncao=sub)
-    serv = despesas_por_orgao(cli, ano, mes, orgaos, codElemento=ele)
+    ti = despesas_por_orgao(cli, ano, mes, pares, codSubFuncao=sub)
+    serv = despesas_por_orgao(cli, ano, mes, pares, codElemento=ele)
+    # Totais direto da API (uma consulta cada), para não depender da soma por órgão.
+    tot_ti = somar(cli.listar("despesas", anoDotacao=ano, mesDotacao=mes, codSubFuncao=sub))
+    tot_serv = somar(cli.listar("despesas", anoDotacao=ano, mesDotacao=mes, codElemento=ele))
     smit_linhas = cli.listar("despesas", anoDotacao=ano, mesDotacao=mes, codOrgao=smit) if smit else []
 
     # Empenhos dos dois recortes de tecnologia, sem contar duas vezes o que está nos dois.
     emp_ti = cli.listar("empenhos", anoEmpenho=ano, mesEmpenho=mes, codSubFuncao=sub)
     emp_serv = cli.listar("empenhos", anoEmpenho=ano, mesEmpenho=mes, codElemento=ele)
+    for e in [*emp_ti, *emp_serv]:
+        e["codOrgao"] = chave_org(e.get("codEmpresa"), e.get("codOrgao"))
     tecnologia: dict[tuple, dict] = {}
     for e in emp_ti:
         tecnologia[chave_empenho(e)] = {**e, "_ti": True}
@@ -215,9 +232,15 @@ def coletar_ano(cli: Cliente, ano: int, mes: int) -> dict:
     empenhos_prodam: list[dict] = []
     for cnpj in CFG.get("prodam_cnpjs", []):
         empenhos_prodam += cli.listar("empenhos", anoEmpenho=ano, mesEmpenho=mes, numCpfCnpj=cnpj)
+    for e in empenhos_prodam:
+        e["codOrgao"] = chave_org(e.get("codEmpresa"), e.get("codOrgao"))
 
     nomes_acoes = {cod(e.get("codProjetoAtividade")): " ".join((e.get("txDescricaoProjetoAtividade") or "").split()) for e in emp_ti}
     dados = montar(ano, mes, orgaos, nomes_acoes, smit, ti, serv, smit_linhas, empenhos_prodam, "API-SOF v4, Secretaria Municipal da Fazenda")
+    soma_ti = dados["totais"]["ti"]["orcado_atualizado"]
+    if abs(soma_ti - tot_ti["orcado_atualizado"]) > 1:
+        log.warning("soma por órgão (%.0f) difere do total da API (%.0f)", soma_ti, tot_ti["orcado_atualizado"])
+    dados["totais"]["ti"], dados["totais"]["servicos_ti"] = tot_ti, tot_serv
     dados["acoes_ti"] = acoes_por_empenho(cli, ano, mes, emp_ti, orgaos, nomes_acoes, sub)
     dados["credores"] = credores(list(tecnologia.values()), orgaos)
     dados["empenhos_tecnologia"] = len(tecnologia)
@@ -231,7 +254,9 @@ def acoes_por_empenho(cli: Cliente, ano: int, mes: int, emp_ti: list[dict], orga
     maiores = sorted(g.items(), key=lambda kv: -kv[1]["empenhado"])[:n]
     saida = []
     for (o, a), v in maiores:
-        orc = somar(cli.listar("despesas", anoDotacao=ano, mesDotacao=mes, codOrgao=o, codSubFuncao=sub, codProjetoAtividade=a))
+        emp, org = o.split(":") if ":" in o else ("1", o)
+        orc = somar(cli.listar("despesas", anoDotacao=ano, mesDotacao=mes, codEmpresa=emp.zfill(2), codOrgao=org.zfill(2),
+                               codSubFuncao=sub, codProjetoAtividade=a))
         saida.append({"orgao": orgaos.get(o) or f"órgão {o}", "cod_orgao": o, "cod": a, "nome": nomes.get(a) or f"ação {a}",
                       **v, "orcado_inicial": orc["orcado_inicial"], "orcado_atualizado": orc["orcado_atualizado"]})
     return saida
@@ -241,7 +266,8 @@ def credores(empenhos: list[dict], orgaos: dict[str, str], n: int = 40) -> list[
     """Maiores credores de tecnologia: soma dos empenhos por CNPJ/CPF, com os órgãos que mais pagaram."""
     por: dict[str, list[dict]] = defaultdict(list)
     for e in empenhos:
-        por[so_digitos(e.get("numCpfCnpj")) or "?"].append(e)
+        d = "".join(ch for ch in str(e.get("numCpfCnpj") or "") if ch.isdigit())
+        por[d.zfill(14) if len(d.lstrip("0")) > 11 else d].append(e)
     saida = []
     for doc, es in por.items():
         tot = somar(es, CAMPOS_EMPENHO)
@@ -249,7 +275,7 @@ def credores(empenhos: list[dict], orgaos: dict[str, str], n: int = 40) -> list[
         principais = sorted(por_org.items(), key=lambda kv: -kv[1]["empenhado"])[:4]
         nome = " ".join((es[0].get("txtRazaoSocial") or "").split())
         saida.append({
-            "documento": doc if len(doc) > 11 else None,  # CPF de pessoa física não é publicado
+            "documento": doc if len(doc) == 14 else None,  # CPF de pessoa física não é publicado
             "nome": nome, **tot, "empenhos": len(es),
             "orgaos": [{"cod": o, "nome": orgaos.get(o) or f"órgão {o}", "empenhado": v["empenhado"]} for o, v in principais],
             "processos": sorted({so_digitos(e.get("codProcesso")) for e in es if e.get("codProcesso")})[:200],
@@ -297,7 +323,7 @@ def montar(ano: int, mes: int, orgaos: dict[str, str], acoes: dict[str, str], sm
 
 def coletar_historico_ano(cli: Cliente, ano: int) -> dict:
     """Fechamento de dezembro de um exercício encerrado: só os totais dos recortes."""
-    orgaos = cadastros(cli, ano)
+    orgaos, _ = cadastros(cli, ano)
     smit = achar_orgao(orgaos, CFG.get("smit_nomes", ["Inovação e Tecnologia"]))
     ti = cli.listar("despesas", anoDotacao=ano, mesDotacao=12, codSubFuncao=CFG.get("subfuncao_ti", 126))
     serv = cli.listar("despesas", anoDotacao=ano, mesDotacao=12, codElemento=CFG.get("elemento_servicos_ti", 40))

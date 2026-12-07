@@ -56,16 +56,6 @@ jobs:
             python -m maquinario.pipeline
           fi
 
-      - name: Orçamento de tecnologia (API-SOF ou base CSV)
-        if: github.event.inputs.so_classificar != 'true'
-        continue-on-error: true
-        timeout-minutes: 20
-        env:
-          SOF_TOKEN: ${{ secrets.SOF_TOKEN }}
-          ORCAMENTO_CSV: ${{ vars.ORCAMENTO_CSV }}
-          ORCAMENTO_CSV_HISTORICO: ${{ vars.ORCAMENTO_CSV_HISTORICO }}
-        run: python -m maquinario.sof
-
       - name: Salvar dados no repositório
         if: always()
         run: |
@@ -93,8 +83,44 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/fila_revisao.py
 
-  publicar:
+  # Orçamento de tecnologia (API-SOF da Fazenda, ou base CSV da SEPLAN). Roda depois da coleta para os commits
+  # não disputarem o mesmo push, e nunca impede a publicação. Leva uns 15 minutos (cerca de 400 consultas à API).
+  orcamento:
     needs: coleta
+    if: always() && github.event_name != 'push' && github.event.inputs.so_classificar != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Coletar orçamento
+        env:
+          SOF_TOKEN: ${{ secrets.SOF_TOKEN }}
+          ORCAMENTO_CSV: ${{ vars.ORCAMENTO_CSV }}
+          ORCAMENTO_CSV_HISTORICO: ${{ vars.ORCAMENTO_CSV_HISTORICO }}
+        run: python -m maquinario.sof
+      - name: Salvar dados do orçamento
+        if: always()
+        run: |
+          git config user.name "maquinario-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/orcamento data/estado.json
+          if git diff --cached --quiet; then
+            echo "nada novo"
+          else
+            git commit -m "dados: orçamento de $(TZ=America/Sao_Paulo date +%F)"
+            git pull --rebase -X theirs origin main && git push
+          fi
+
+  publicar:
+    needs: [coleta, orcamento]
     if: always() && (needs.coleta.result == 'success' || needs.coleta.result == 'skipped' || needs.coleta.result == 'failure')
     runs-on: ubuntu-latest
     environment:
