@@ -62,6 +62,9 @@ class Cliente:
         self.token = token
         self.pausa = pausa
         self.chamadas = 0
+        # A mesma consulta feita duas vezes na mesma coleta (cadastro de órgãos, empenhos da Prodam, que também
+        # tem ficha de credor) sai daqui, sem nova chamada à API.
+        self._memoria: dict[tuple, list[dict]] = {}
 
     def _get(self, endpoint: str, params: dict[str, Any], tentativas: int = 3) -> dict:
         url = BASE + endpoint + "?" + urllib.parse.urlencode(params)
@@ -92,6 +95,14 @@ class Cliente:
     def listar(self, endpoint: str, **params) -> list[dict]:
         """Todas as páginas de uma consulta. Devolve [] quando a API responde SEM_REGISTROS."""
         params = {k: v for k, v in params.items() if v is not None}
+        chave = (endpoint, tuple(sorted((k, str(v)) for k, v in params.items())))
+        if chave in self._memoria:
+            return list(self._memoria[chave])
+        itens = self._listar(endpoint, params)
+        self._memoria[chave] = itens
+        return list(itens)
+
+    def _listar(self, endpoint: str, params: dict[str, Any]) -> list[dict]:
         itens: list[dict] = []
         pagina, total = 1, 1
         while pagina <= total:
@@ -478,7 +489,10 @@ def pela_api(token: str, ano: int, mes_arg: int | None, sem_historico: bool) -> 
     dados["data_base"] = hoje.isoformat() if ano == hoje.year else f"{ano}-12-31"
     if not os.environ.get("SEM_FICHAS_CREDORES"):
         from . import credores as fichas  # import aqui: credores.py importa este módulo
-        fichas.atualizar(cli, ano, mes, dados.get("credores") or [], cadastros(cli, ano)[0])
+        # Fichas completas uma vez por semana (contratos e série anual mudam devagar); nos outros dias,
+        # só as de quem entrou na lista e ainda não tem ficha. FICHAS_CREDORES=todas força a coleta completa.
+        todas = hoje.weekday() == fichas.DIA_COMPLETO or os.environ.get("FICHAS_CREDORES") == "todas"
+        fichas.atualizar(cli, ano, mes, dados.get("credores") or [], cadastros(cli, ano)[0], so_novas=not todas)
     ja = (ler_json(SAIDA / "historico.json", {}) or {}).get("anos", {})
     anteriores = {}
     if not sem_historico:

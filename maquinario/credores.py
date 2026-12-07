@@ -9,6 +9,7 @@ Anos encerrados da série não mudam e ficam guardados; só o ano corrente é co
 
 from __future__ import annotations
 
+from datetime import date
 from typing import Any
 
 from .common import ErroColeta, agora_sp, gravar_json, ler_json, log
@@ -16,6 +17,8 @@ from .sof import CAMPOS_EMPENHO, SAIDA, Cliente, agrupar, chave_org, cod, num, s
 
 PASTA = SAIDA / "credores"
 DESDE = 2015
+DIA_COMPLETO = 0  # segunda-feira: dia da atualização completa das fichas
+IDADE_MINIMA = 4  # dias: na atualização completa, pula a ficha refeita há menos que isso (ex.: coleta manual no domingo)
 CAMPOS_CREDOR = {
     "valEmpenhadoLiquido": "empenhado",
     "valLiquidado": "liquidado",
@@ -121,16 +124,28 @@ def ficha(cli: Cliente, cnpj: str, ano: int, mes: int, orgaos: dict[str, str], a
     }
 
 
-def atualizar(cli: Cliente, ano: int, mes: int, credores: list[dict], orgaos: dict[str, str], n: int = 30) -> int:
-    """Grava a ficha dos n maiores credores com CNPJ. Uma falha num credor não derruba os demais."""
+def recente(atualizado_em: str | None, dias: int = IDADE_MINIMA) -> bool:
+    try:
+        return (agora_sp().date() - date.fromisoformat((atualizado_em or "")[:10])).days < dias
+    except ValueError:
+        return False
+
+
+def atualizar(cli: Cliente, ano: int, mes: int, credores: list[dict], orgaos: dict[str, str], n: int = 30,
+              so_novas: bool = False) -> int:
+    """Grava a ficha dos n maiores credores com CNPJ. Com so_novas, só cria as que faltam (ou são de outro ano).
+    Uma falha num credor não derruba os demais."""
     feitos = 0
     for c in [c for c in credores if c.get("documento")][:n]:
         cnpj = c["documento"]
         destino = PASTA / f"{cnpj}.json"
+        antiga = ler_json(destino) or {}
+        if antiga.get("ano") == ano and (so_novas or recente(antiga.get("atualizado_em"))):
+            continue
         try:
             gravar_json(destino, ficha(cli, cnpj, ano, mes, orgaos, ler_json(destino)))
             feitos += 1
         except ErroColeta as e:
             log.warning("ficha de %s não atualizada: %s", cnpj, e)
-    log.info("fichas de credores: %d atualizadas", feitos)
+    log.info("fichas de credores: %d atualizadas%s", feitos, " (só as novas)" if so_novas else "")
     return feitos

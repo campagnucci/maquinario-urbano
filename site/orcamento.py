@@ -227,7 +227,7 @@ def bloco_credores(lista: list[dict], fichas: dict[str, list[dict]], ano: int, n
 <span class="mono cred-valor">{mi(c["empenhado"])}<br>{pct(c.get("pago") or 0, c["empenhado"])} pago</span></div>""")
     return f"""<section class="bloco" aria-labelledby="credores">
 <div class="bloco-cab"><h2 id="credores">Maiores credores de tecnologia em {ano}</h2></div>
-<p class="muted">Quem recebeu os empenhos de tecnologia da Prefeitura: subfunção Tecnologia da Informação e serviços de TI contratados, somados sem contar duas vezes. A barra mostra o empenhado, e a parte escura o que já foi pago. Clique no nome para ver a ficha do credor. Quando o processo do empenho é o mesmo de uma contratação no radar, aparece o link para a ficha.</p>
+<p class="muted">Quem recebeu os empenhos de tecnologia da Prefeitura: subfunção Tecnologia da Informação e serviços de TI contratados, somados sem contar duas vezes. A barra mostra o empenhado, e a parte escura o que já foi pago. Clique no nome para ver a ficha do credor, atualizada uma vez por semana, às segundas-feiras. Quando o processo do empenho é o mesmo de uma contratação no radar, aparece o link para a ficha.</p>
 <div class="orc-legenda" aria-hidden="true" style="margin-top:0"><span><i style="background:{AZUL}"></i>pago</span><span><i style="background:{AZUL_MEDIO}"></i>empenhado</span></div>
 <div class="creds">{"".join(linhas)}</div>
 </section>"""
@@ -429,7 +429,7 @@ def pagina_credor(pagina: Callable[..., str], c: dict, hist: dict, fichas: dict[
     nome = c.get("nome")
     corpo = f"""
 <nav class="trilha" aria-label="Trilha"><a href="../orcamento.html">orçamento</a><span>/</span><a href="../orcamento.html#credores">maiores credores</a><span>/</span><span>{e(fmt_cnpj(c["cnpj"]))}</span></nav>
-<div class="ficha-topo"><div class="tags"><span class="tag tag-noite">credor</span></div><span class="mono">{e(fmt_cnpj(c["cnpj"]))}</span><h1>{e(c.get("nome"))}</h1></div>
+<div class="ficha-topo"><div class="tags"><span class="tag tag-noite">credor</span></div><span class="mono">{e(fmt_cnpj(c["cnpj"]))}</span><h1>{e(c.get("nome"))}</h1><p class="ficha-atualiz">Ficha atualizada em {dmy((c.get("atualizado_em") or "")[:10])}. As fichas são atualizadas uma vez por semana, às segundas-feiras; o restante da área de orçamento, todo dia. Os valores desta página são os da data da ficha.</p></div>
 <div class="colunas">
 <div class="col-principal" style="gap:24px">
 {cartoes}
@@ -437,7 +437,7 @@ def pagina_credor(pagina: Callable[..., str], c: dict, hist: dict, fichas: dict[
 {bloco_obj}{bloco_ct}{bloco_org}{bloco_acao}{bloco_fonte}
 </div>
 <aside class="col-lateral" style="gap:20px">{cadastro}
-<section class="erro-box"><b style="font-size:16px">De onde vêm os dados</b><span>Empenhos, contratos e pagamentos: API-SOF da Secretaria Municipal da Fazenda, atualizada todo dia.</span>
+<section class="erro-box"><b style="font-size:16px">De onde vêm os dados</b><span>Empenhos, contratos e pagamentos: API-SOF da Secretaria Municipal da Fazenda, atualizada todo dia; esta ficha, às segundas-feiras.</span>
 <a class="btn btn-contorno" href="../dados/orcamento/credores/{e(c["cnpj"])}.json" style="align-self:flex-start;background:#fff">baixar os dados</a></section>
 </aside>
 </div>"""
