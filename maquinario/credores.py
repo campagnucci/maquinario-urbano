@@ -16,6 +16,7 @@ from .sof import CAMPOS_EMPENHO, SAIDA, Cliente, agrupar, chave_org, cod, num, s
 
 PASTA = SAIDA / "credores"
 DESDE = 2015
+DIA_COMPLETO = 0  # segunda-feira: dia da atualização completa das fichas
 CAMPOS_CREDOR = {
     "valEmpenhadoLiquido": "empenhado",
     "valLiquidado": "liquidado",
@@ -121,16 +122,20 @@ def ficha(cli: Cliente, cnpj: str, ano: int, mes: int, orgaos: dict[str, str], a
     }
 
 
-def atualizar(cli: Cliente, ano: int, mes: int, credores: list[dict], orgaos: dict[str, str], n: int = 30) -> int:
-    """Grava a ficha dos n maiores credores com CNPJ. Uma falha num credor não derruba os demais."""
+def atualizar(cli: Cliente, ano: int, mes: int, credores: list[dict], orgaos: dict[str, str], n: int = 30,
+              so_novas: bool = False) -> int:
+    """Grava a ficha dos n maiores credores com CNPJ. Com so_novas, só cria as que faltam (ou são de outro ano).
+    Uma falha num credor não derruba os demais."""
     feitos = 0
     for c in [c for c in credores if c.get("documento")][:n]:
         cnpj = c["documento"]
         destino = PASTA / f"{cnpj}.json"
+        if so_novas and (ler_json(destino) or {}).get("ano") == ano:
+            continue
         try:
             gravar_json(destino, ficha(cli, cnpj, ano, mes, orgaos, ler_json(destino)))
             feitos += 1
         except ErroColeta as e:
             log.warning("ficha de %s não atualizada: %s", cnpj, e)
-    log.info("fichas de credores: %d atualizadas", feitos)
+    log.info("fichas de credores: %d atualizadas%s", feitos, " (só as novas)" if so_novas else "")
     return feitos

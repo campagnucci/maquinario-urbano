@@ -59,7 +59,18 @@ class TestAPI(unittest.TestCase):
         with mock.patch.object(cli, "_get", side_effect=lambda ep, p: resp[p.get("numPagina", 1)]):
             self.assertEqual(len(cli.listar("empenhos", anoEmpenho=2026, mesEmpenho=11)), 2)
         with mock.patch.object(cli, "_get", return_value={"metaDados": {"txtStatus": "SEM REGISTROS", "qtdPaginas": 0}, "lstEmpenhos": []}):
-            self.assertEqual(cli.listar("empenhos", anoEmpenho=2026, mesEmpenho=11), [])
+            self.assertEqual(cli.listar("empenhos", anoEmpenho=2026, mesEmpenho=10), [])
+
+    def test_consulta_repetida_nao_chama_a_api(self):
+        cli = sof.Cliente("x", pausa=0)
+        resp = {"metaDados": {"txtStatus": "OK", "qtdPaginas": 1}, "lstEmpenhos": [{"a": 1}]}
+        with mock.patch.object(cli, "_get", return_value=resp) as get:
+            a = cli.listar("empenhos", anoEmpenho=2026, mesEmpenho=11, numCpfCnpj="43076702000161")
+            a.append({"mexido": True})  # quem recebe a lista pode alterá-la sem estragar a memória
+            b = cli.listar("empenhos", numCpfCnpj="43076702000161", mesEmpenho=11, anoEmpenho=2026)
+            cli.listar("empenhos", anoEmpenho=2026, mesEmpenho=11, numCpfCnpj="00000000000191")
+        self.assertEqual(b, [{"a": 1}])
+        self.assertEqual(get.call_count, 2)
 
     def test_credores(self):
         emp = [
@@ -147,3 +158,21 @@ class TestFichaCredor(unittest.TestCase):
         self.assertNotIn("Receita Federal", html)
         for trecho in ():
             self.assertIn(trecho, html)
+
+
+class TestFichasSemanais(unittest.TestCase):
+    def test_so_novas_pula_quem_ja_tem_ficha_do_ano(self):
+        from maquinario import credores
+        tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, tmp)
+        (tmp / "11111111000111.json").write_text(json.dumps({"ano": 2026}))
+        (tmp / "22222222000122.json").write_text(json.dumps({"ano": 2025}))
+        lista = [{"documento": "11111111000111"}, {"documento": "22222222000122"}, {"documento": "33333333000133"}]
+        feitas = []
+        with mock.patch.object(credores, "PASTA", tmp), \
+             mock.patch.object(credores, "ficha", side_effect=lambda cli, cnpj, *a: feitas.append(cnpj) or {"ano": 2026}):
+            credores.atualizar(None, 2026, 12, lista, {}, so_novas=True)
+            self.assertEqual(feitas, ["22222222000122", "33333333000133"])
+            feitas.clear()
+            credores.atualizar(None, 2026, 12, lista, {}, so_novas=False)
+            self.assertEqual(len(feitas), 3)

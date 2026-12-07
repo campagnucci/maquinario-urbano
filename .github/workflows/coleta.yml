@@ -12,6 +12,10 @@ on:
         description: "Só classificar os itens pendentes, sem coletar"
         type: boolean
         default: false
+      fichas_credores:
+        description: "Atualizar todas as fichas de credores (normalmente só às segundas)"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["site/**", "config/**", "data/**", ".github/workflows/coleta.yml"]
@@ -84,7 +88,7 @@ jobs:
         run: python scripts/fila_revisao.py
 
   # Orçamento de tecnologia (API-SOF da Fazenda, ou base CSV da SEPLAN). Roda depois da coleta para os commits
-  # não disputarem o mesmo push, e nunca impede a publicação. Leva cerca de 45 minutos (consultas à API, mais as fichas dos 30 maiores credores).
+  # não disputarem o mesmo push, e nunca impede a publicação. Leva cerca de 20 minutos; às segundas, quando atualiza as fichas dos 30 maiores credores, cerca de 40.
   orcamento:
     needs: coleta
     if: always() && github.event_name != 'push' && github.event.inputs.so_classificar != 'true'
@@ -105,6 +109,7 @@ jobs:
           SOF_TOKEN: ${{ secrets.SOF_TOKEN }}
           ORCAMENTO_CSV: ${{ vars.ORCAMENTO_CSV }}
           ORCAMENTO_CSV_HISTORICO: ${{ vars.ORCAMENTO_CSV_HISTORICO }}
+          FICHAS_CREDORES: ${{ github.event.inputs.fichas_credores == 'true' && 'todas' || '' }}
         run: python -m maquinario.sof
       - name: Salvar dados do orçamento
         if: always()

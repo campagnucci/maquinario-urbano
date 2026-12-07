@@ -437,7 +437,7 @@ def pagina_credor(pagina: Callable[..., str], c: dict, hist: dict, fichas: dict[
 {bloco_obj}{bloco_ct}{bloco_org}{bloco_acao}{bloco_fonte}
 </div>
 <aside class="col-lateral" style="gap:20px">{cadastro}
-<section class="erro-box"><b style="font-size:16px">De onde vêm os dados</b><span>Empenhos, contratos e pagamentos: API-SOF da Secretaria Municipal da Fazenda, atualizada todo dia.</span>
+<section class="erro-box"><b style="font-size:16px">De onde vêm os dados</b><span>Empenhos, contratos e pagamentos: API-SOF da Secretaria Municipal da Fazenda, ficha atualizada toda segunda-feira.</span>
 <a class="btn btn-contorno" href="../dados/orcamento/credores/{e(c["cnpj"])}.json" style="align-self:flex-start;background:#fff">baixar os dados</a></section>
 </aside>
 </div>"""
