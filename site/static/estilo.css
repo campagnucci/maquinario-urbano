@@ -286,3 +286,4 @@ a.cred-nome { font-weight: 500; color: var(--azul); }
 .cred-objs li { display: flex; flex-direction: column; gap: 2px; }
 .cred-ct td:nth-child(2) { white-space: normal; font-family: inherit; font-size: 14px; min-width: 280px; }
 .cred-ct td:nth-child(3) { white-space: nowrap; }
+.cred-ct td.cred-ct-valor, .cred-ct td.cred-ct-valor span { white-space: normal; min-width: 150px; }

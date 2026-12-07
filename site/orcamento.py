@@ -405,11 +405,11 @@ def pagina_credor(pagina: Callable[..., str], c: dict, hist: dict, fichas: dict[
         f'<tr><td><b>{e(ct["numero"])}</b><br><span class="muted">{e(ct["orgao"])}</span></td><td>{e(ct["objeto"])}{link_ficha(ct.get("processo") or "")}'
         f'<br><span class="muted">{e(ct.get("modalidade") or "")}{" · " + e(ct["tipo"]) if ct.get("tipo") else ""}</span></td>'
         f'<td>{dmy(ct.get("assinatura"))}<br>até {dmy(ct.get("vigencia"))}</td>'
-        f'<td>{mi(ct["valor_principal"])}{"<br>+ " + mi(ct["aditamentos"] + ct["reajustes"]) + " aditivos e reajustes" if ct["aditamentos"] + ct["reajustes"] else ""}</td>'
-        f'<td>{mi(ct["pago"])}</td></tr>'
+        f'<td class="cred-ct-valor">{mi(ct["valor_principal"])}{"<br><span class=\"muted\">+ " + mi(ct["aditamentos"] + ct["reajustes"]) + " em aditivos e reajustes</span>" if ct["aditamentos"] + ct["reajustes"] else ""}'
+        f'<br><span class="muted">pago: {mi(ct["pago"])}</span></td></tr>'
         for ct in c.get("contratos") or [])
     bloco_ct = (f'<section class="bloco"><h2>Contratos com empenhos em {ano}</h2><div class="orc-rolagem"><table class="orc-tab cred-ct"><thead><tr><th>contrato</th><th>objeto</th>'
-                f'<th>assinatura e vigência</th><th>valor</th><th>pago</th></tr></thead><tbody>{linhas_ct}</tbody></table></div></section>') if linhas_ct else ""
+                f'<th>assinatura e vigência</th><th>valor</th></tr></thead><tbody>{linhas_ct}</tbody></table></div></section>') if linhas_ct else ""
 
     def tab_simples(titulo: str, linhas: list[dict], rot: Callable[[dict], str]) -> str:
         if not linhas:
