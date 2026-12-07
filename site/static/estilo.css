@@ -294,3 +294,5 @@ a.cred-nome { font-weight: 500; color: var(--azul); }
 .cred-ct td:nth-child(2) { white-space: normal; font-family: inherit; font-size: 14px; min-width: 280px; }
 .cred-ct td:nth-child(3) { white-space: nowrap; }
 .cred-ct td.cred-ct-valor, .cred-ct td.cred-ct-valor span { white-space: normal; min-width: 150px; }
+
+.ficha-atualiz { margin: 4px 0 0; font-size: 14px; opacity: .8; max-width: 70ch; }
