@@ -274,3 +274,12 @@ select.filtro { padding-right: 32px; }
 .analise-faixa.primeira .analise-ler { color: #A9BBF5; }
 .analise-faixa.primeira:hover { color: #fff; outline: 3px solid var(--azul); }
 @media (max-width: 900px) { .analises-faixa { grid-template-columns: minmax(0, 1fr); } }
+.creds { display: flex; flex-direction: column; }
+.cred { display: grid; grid-template-columns: 28px 1fr auto; gap: 12px; align-items: start; padding: 12px 0; border-bottom: 1px solid var(--trilho); }
+.cred-pos { padding-top: 2px; }
+.cred-corpo { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.cred-corpo b { font-weight: 500; }
+.cred-barra { display: block; width: 100%; height: 10px; }
+.cred-org { font-size: 13px; }
+.cred-links { display: flex; flex-wrap: wrap; gap: 6px; }
+.cred-valor { text-align: right; white-space: nowrap; }
