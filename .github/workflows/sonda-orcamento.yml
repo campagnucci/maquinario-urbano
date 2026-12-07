@@ -1,0 +1,45 @@
+name: sonda orçamento (temporário)
+on:
+  push:
+    branches: [claude/project-thread-qnniuo]
+    paths: [".github/workflows/sonda-orcamento.yml"]
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Consultas por credor
+        env:
+          SOF_TOKEN: ${{ secrets.SOF_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.request, urllib.parse, urllib.error
+          B="https://gateway.apilib.prefeitura.sp.gov.br/sf/sof/v4/"
+          tok=os.environ.get("SOF_TOKEN","")
+          def get(url, hdr=True, mostrar=2):
+              time.sleep(1)
+              h={"Accept":"application/json","User-Agent":"maquinario-urbano/0.1 (+https://maquinariourbano.tec.br/sobre.html)"}
+              if hdr: h["Authorization"]="Bearer "+tok
+              t=time.time()
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=120) as r:
+                      d=json.loads(r.read().decode("utf-8-sig"))
+              except urllib.error.HTTPError as e:
+                  print("ERR", url, e.code, e.read()[:200]); return
+              except Exception as e:
+                  print("FALHA", url, e); return
+              print("OK", url[len(B):] if url.startswith(B) else url, f"{time.time()-t:.1f}s")
+              if isinstance(d, dict):
+                  ls=[k for k,v in d.items() if isinstance(v,list)]
+                  print("   meta", d.get("metaDados"), {k:len(d[k]) for k in ls})
+                  for x in (d[ls[0]][:mostrar] if ls else []): print("   ", json.dumps(x, ensure_ascii=False)[:2500])
+                  if not ls: print("   ", json.dumps(d, ensure_ascii=False)[:2500])
+          q=lambda ep, **p: B+ep+"?"+urllib.parse.urlencode(p)
+          get(q("empenhos", anoEmpenho=2026, mesEmpenho=12, numCpfCnpj="03590952000109"), mostrar=1)
+          get(q("contratos", anoContrato=2025, numCpfCnpj="03590952000109"))
+          get(q("contratos", anoContrato=2024, numCpfCnpj="43076702000161"), mostrar=1)
+          get(q("despesasCredor", anoExercicio=2019, mesEmpenho=12, numCpfCnpj="43076702000161"))
+          get(q("despesasCredor", anoExercicio=2026, mesEmpenho=12, numCpfCnpj="03590952000109"))
+          get(q("liquidacoes", anoEmpenho=2026, codEmpenho=46, codEmpresa=19))
+          get("https://brasilapi.com.br/api/cnpj/v1/03590952000109", hdr=False)
+          get("https://minhareceita.org/03590952000109", hdr=False)
+          PY
