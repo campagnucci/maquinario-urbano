@@ -3,6 +3,7 @@ import shutil
 import sys
 import tempfile
 import unittest
+from datetime import datetime
 from pathlib import Path
 from unittest import mock
 
@@ -176,3 +177,10 @@ class TestFichasSemanais(unittest.TestCase):
             feitas.clear()
             credores.atualizar(None, 2026, 12, lista, {}, so_novas=False)
             self.assertEqual(len(feitas), 3)
+            # na atualização completa, a ficha refeita há menos de 4 dias fica como está
+            (tmp / "11111111000111.json").write_text(json.dumps({"ano": 2026, "atualizado_em": "2026-12-06T23:00:00-03:00"}))
+            feitas.clear()
+            with mock.patch.object(credores, "agora_sp", return_value=datetime(2026, 12, 7, 7)):
+                credores.atualizar(None, 2026, 12, lista, {}, so_novas=False)
+            self.assertNotIn("11111111000111", feitas)
+            self.assertEqual(len(feitas), 2)

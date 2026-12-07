@@ -9,6 +9,7 @@ Anos encerrados da série não mudam e ficam guardados; só o ano corrente é co
 
 from __future__ import annotations
 
+from datetime import date
 from typing import Any
 
 from .common import ErroColeta, agora_sp, gravar_json, ler_json, log
@@ -17,6 +18,7 @@ from .sof import CAMPOS_EMPENHO, SAIDA, Cliente, agrupar, chave_org, cod, num, s
 PASTA = SAIDA / "credores"
 DESDE = 2015
 DIA_COMPLETO = 0  # segunda-feira: dia da atualização completa das fichas
+IDADE_MINIMA = 4  # dias: na atualização completa, pula a ficha refeita há menos que isso (ex.: coleta manual no domingo)
 CAMPOS_CREDOR = {
     "valEmpenhadoLiquido": "empenhado",
     "valLiquidado": "liquidado",
@@ -122,6 +124,13 @@ def ficha(cli: Cliente, cnpj: str, ano: int, mes: int, orgaos: dict[str, str], a
     }
 
 
+def recente(atualizado_em: str | None, dias: int = IDADE_MINIMA) -> bool:
+    try:
+        return (agora_sp().date() - date.fromisoformat((atualizado_em or "")[:10])).days < dias
+    except ValueError:
+        return False
+
+
 def atualizar(cli: Cliente, ano: int, mes: int, credores: list[dict], orgaos: dict[str, str], n: int = 30,
               so_novas: bool = False) -> int:
     """Grava a ficha dos n maiores credores com CNPJ. Com so_novas, só cria as que faltam (ou são de outro ano).
@@ -130,7 +139,8 @@ def atualizar(cli: Cliente, ano: int, mes: int, credores: list[dict], orgaos: di
     for c in [c for c in credores if c.get("documento")][:n]:
         cnpj = c["documento"]
         destino = PASTA / f"{cnpj}.json"
-        if so_novas and (ler_json(destino) or {}).get("ano") == ano:
+        antiga = ler_json(destino) or {}
+        if antiga.get("ano") == ano and (so_novas or recente(antiga.get("atualizado_em"))):
             continue
         try:
             gravar_json(destino, ficha(cli, cnpj, ano, mes, orgaos, ler_json(destino)))
