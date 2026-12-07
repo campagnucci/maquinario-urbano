@@ -2,7 +2,10 @@ name: coleta e publicação
 
 on:
   schedule:
-    - cron: "0 10 * * *"   # 7h em São Paulo, todos os dias
+    # O GitHub atrasa ou pula agendamentos na virada da hora (horário de pico), às vezes por horas.
+    # Por isso: um minuto "quebrado" e uma segunda tentativa mais tarde, que só roda se a primeira não rodou.
+    - cron: "23 9 * * *"    # 6h23 em São Paulo
+    - cron: "41 13 * * *"   # 10h41 em São Paulo (reserva)
   workflow_dispatch:
     inputs:
       desde:
@@ -31,8 +34,28 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Nos agendamentos, verifica se a coleta do dia (horário de São Paulo) já rodou; se sim, a reserva não repete.
+  verificar:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    outputs:
+      ja_rodou: ${{ steps.v.outputs.ja_rodou }}
+    steps:
+      - id: v
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          inicio=$(date -u -d @"$(TZ=America/Sao_Paulo date -d 'today 00:00' +%s)" +%Y-%m-%dT%H:%M:%SZ)
+          n=$(gh api "repos/${{ github.repository }}/actions/workflows/coleta.yml/runs?created=>=$inicio&per_page=100" \
+            --jq '[.workflow_runs[] | select(.id != ${{ github.run_id }}) | select(.event == "schedule" or .event == "workflow_dispatch") | select(.conclusion == "success" or .status != "completed")] | length')
+          echo "execuções de hoje já feitas ou em andamento: $n"
+          if [ "$n" -gt 0 ]; then echo "ja_rodou=true" >> "$GITHUB_OUTPUT"; else echo "ja_rodou=false" >> "$GITHUB_OUTPUT"; fi
+
   coleta:
-    if: github.event_name != 'push'
+    needs: verificar
+    if: always() && github.event_name != 'push' && needs.verificar.outputs.ja_rodou != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 55
     steps:
@@ -91,7 +114,7 @@ jobs:
   # não disputarem o mesmo push, e nunca impede a publicação. Leva cerca de 20 minutos; às segundas, quando atualiza as fichas dos 30 maiores credores, cerca de 40.
   orcamento:
     needs: coleta
-    if: always() && github.event_name != 'push' && github.event.inputs.so_classificar != 'true'
+    if: always() && needs.coleta.result != 'skipped' && github.event_name != 'push' && github.event.inputs.so_classificar != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 75
     continue-on-error: true
@@ -125,8 +148,8 @@ jobs:
           fi
 
   publicar:
-    needs: [coleta, orcamento]
-    if: always() && (needs.coleta.result == 'success' || needs.coleta.result == 'skipped' || needs.coleta.result == 'failure')
+    needs: [verificar, coleta, orcamento]
+    if: always() && needs.verificar.outputs.ja_rodou != 'true' && (needs.coleta.result == 'success' || needs.coleta.result == 'skipped' || needs.coleta.result == 'failure')
     runs-on: ubuntu-latest
     environment:
       name: github-pages
