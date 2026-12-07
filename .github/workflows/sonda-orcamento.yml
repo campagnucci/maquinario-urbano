@@ -1,0 +1,42 @@
+name: sonda orçamento (temporário)
+on:
+  push:
+    branches: [claude/project-thread-qnniuo]
+    paths: [".github/workflows/sonda-orcamento.yml"]
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    steps:
+      - name: API SOF v4 com token
+        env:
+          SOF_TOKEN: ${{ secrets.SOF_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.request, urllib.parse, urllib.error
+          B="https://gateway.apilib.prefeitura.sp.gov.br/sf/sof/v4/"
+          tok=os.environ.get("SOF_TOKEN","")
+          print("token presente:", bool(tok))
+          def get(ep, **p):
+              time.sleep(2)
+              url=B+ep+"?"+urllib.parse.urlencode(p)
+              req=urllib.request.Request(url, headers={"Authorization":"Bearer "+tok,"Accept":"application/json"})
+              try:
+                  with urllib.request.urlopen(req, timeout=120) as r:
+                      d=json.loads(r.read().decode("utf-8-sig"))
+                      ls=[k for k,v in d.items() if isinstance(v,list)]
+                      n=len(d[ls[0]]) if ls else 0
+                      print("OK ", ep, p, "metadados=", d.get("metadados"), "itens=", n)
+                      if ls and d[ls[0]]: print("    ex:", json.dumps(d[ls[0]][0], ensure_ascii=False)[:900])
+              except urllib.error.HTTPError as e:
+                  print("ERR", ep, p, e.code, e.read()[:200])
+              except Exception as e:
+                  print("FALHA", ep, p, type(e).__name__, e)
+          get("orgaos", anoExercicio=2026, codOrgao=23)
+          get("despesas", anoDotacao=2026, mesDotacao=11, codOrgao=23)
+          get("despesas", anoDotacao=2026, mesDotacao=11, codSubFuncao=126)
+          get("empenhos", anoEmpenho=2026, mesEmpenho=11, numCpfCnpj="43076702000161")
+          get("despesasCredor", anoExercicio=2026, mesEmpenho=11, codSubFuncao=126)
+          get("credores", txtRazaoSocial="PRODAM")
+          get("projetosAtividades", anoExercicio=2026, codProjetoAtividade=2171)
+          get("contratos", anoContrato=2026, codOrgao=23)
+          PY
