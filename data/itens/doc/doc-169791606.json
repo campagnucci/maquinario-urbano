@@ -9,7 +9,7 @@
     ],
     "justificativa": "Trata de reconhecimento facial e de dados biométricos de trabalhadores pagos pelo poder público, com contrato de tecnologia que pode afetar privacidade e direitos.",
     "modelo": "claude-haiku-5-5",
-    "relevancia": "alta",
+    "relevancia": "média",
     "relevante": true,
     "resumo": "A SPTrans esclareceu regras de uma licitação para instalar catracas e cancelas eletrônicas com reconhecimento facial nas suas unidades. O sistema usará dados de funcionários vindos do RH e precisará funcionar mesmo sem internet.",
     "revisado": false
