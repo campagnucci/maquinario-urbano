@@ -140,8 +140,10 @@ class TestFichaCredor(unittest.TestCase):
              "contratos": [{"numero": "058/2024", "orgao": "Fundo Municipal de Saúde", "objeto": "Gestão de sistemas", "modalidade": "Pregão",
                             "tipo": None, "assinatura": "2024-03-01", "vigencia": "2027-03-01", "processo": "6018202300914389",
                             "valor_principal": 100.0, "aditamentos": 10.0, "reajustes": 0.0, "pago": 90.0}],
-             "por_orgao": [{"nome": "Fundo Municipal de Saúde", "empenhado": 150.0, "pago": 90.0}],
-             "receita": {"razao_social": "LIBERTY", "socios": [{"nome": "Fulano", "qualificacao": "Sócio", "desde": "2016-01-04"}], "consultado_em": "2026-12-07"}}
+             "por_orgao": [{"nome": "Fundo Municipal de Saúde", "empenhado": 150.0, "pago": 90.0}]}
         html = orcamento.pagina_credor(build.pagina, c, {})
-        for trecho in ("03.590.952/0001-09", "Gestão de sistemas", "PRESTAÇÃO DE SERVIÇO DE TI", "Fulano", "Quanto recebeu por ano"):
+        for trecho in ("03.590.952/0001-09", "Gestão de sistemas", "PRESTAÇÃO DE SERVIÇO DE TI", "Quanto recebeu por ano"):
+            self.assertIn(trecho, html)
+        self.assertNotIn("Receita Federal", html)
+        for trecho in ():
             self.assertIn(trecho, html)

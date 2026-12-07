@@ -3,21 +3,15 @@
 Fontes:
   API-SOF v4   empenhos do credor no ano (órgãos, ações, fontes e a descrição do que foi comprado),
                contratos (objeto, modalidade, vigência, valores) e despesa por credor ano a ano
-  Receita      dados abertos do CNPJ via BrasilAPI (com minhareceita.org de reserva): atividade, porte,
-               abertura, situação, sócios. Atualizado a cada 30 dias.
 
 Anos encerrados da série não mudam e ficam guardados; só o ano corrente é consultado de novo.
 """
 
 from __future__ import annotations
 
-import json
-import urllib.error
-import urllib.request
-from datetime import date, timedelta
 from typing import Any
 
-from .common import USER_AGENT, ErroColeta, agora_sp, gravar_json, hoje_sp, ler_json, log
+from .common import ErroColeta, agora_sp, gravar_json, ler_json, log
 from .sof import CAMPOS_EMPENHO, SAIDA, Cliente, agrupar, chave_org, cod, num, somar, so_digitos
 
 PASTA = SAIDA / "credores"
@@ -36,36 +30,6 @@ def data_br(v: Any) -> str | None:
     if len(s) == 10 and s[2] == "/" and s[5] == "/":
         return f"{s[6:]}-{s[3:5]}-{s[:2]}"
     return None
-
-
-def receita(cnpj: str) -> dict | None:
-    """Cadastro público do CNPJ. Só nome e qualificação dos sócios: o resto do quadro societário não vai ao site."""
-    for url in (f"https://brasilapi.com.br/api/cnpj/v1/{cnpj}", f"https://minhareceita.org/{cnpj}"):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
-            with urllib.request.urlopen(req, timeout=45) as r:
-                d = json.loads(r.read().decode("utf-8"))
-            break
-        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
-            log.warning("Receita indisponível em %s: %s", url, e)
-    else:
-        return None
-    return {
-        "razao_social": d.get("razao_social"),
-        "nome_fantasia": d.get("nome_fantasia") or None,
-        "atividade": d.get("cnae_fiscal_descricao"),
-        "cnae": d.get("cnae_fiscal"),
-        "natureza_juridica": d.get("natureza_juridica"),
-        "porte": d.get("porte") or d.get("descricao_porte"),
-        "abertura": d.get("data_inicio_atividade"),
-        "situacao": d.get("descricao_situacao_cadastral"),
-        "municipio": d.get("municipio"),
-        "uf": d.get("uf"),
-        "capital_social": d.get("capital_social"),
-        "socios": [{"nome": s.get("nome_socio"), "qualificacao": s.get("qualificacao_socio"), "desde": s.get("data_entrada_sociedade")}
-                   for s in d.get("qsa") or []],
-        "consultado_em": hoje_sp().isoformat(),
-    }
 
 
 def objetos(empenhos: list[dict], n: int = 12) -> list[dict]:
@@ -138,10 +102,6 @@ def ficha(cli: Cliente, cnpj: str, ano: int, mes: int, orgaos: dict[str, str], a
         linhas = cli.listar("despesasCredor", anoExercicio=a, mesEmpenho=12 if a < ano else mes, numCpfCnpj=cnpj)
         anos[str(a)] = somar(linhas, CAMPOS_CREDOR) if linhas else None
 
-    rec = antiga.get("receita")
-    if not rec or date.fromisoformat(rec.get("consultado_em", "2000-01-01")) < hoje_sp() - timedelta(days=30):
-        rec = receita(cnpj) or rec
-
     nome = " ".join((emp[0].get("txtRazaoSocial") if emp else antiga.get("nome") or "").split())
     return {
         "cnpj": cnpj,
@@ -158,7 +118,6 @@ def ficha(cli: Cliente, cnpj: str, ano: int, mes: int, orgaos: dict[str, str], a
         "objetos": objetos(emp),
         "contratos": contratos(cli, cnpj, emp)[:30],
         "anos": anos,
-        "receita": rec,
     }
 
 

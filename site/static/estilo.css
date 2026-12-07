@@ -277,7 +277,7 @@ select.filtro { padding-right: 32px; }
 .cred-links { display: flex; flex-wrap: wrap; gap: 6px; }
 .cred-valor { text-align: right; white-space: nowrap; }
 a.cred-nome { font-weight: 500; color: var(--azul); }
-.cred-objs, .cred-socios { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; }
+.cred-objs { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; }
 .cred-objs li { display: flex; flex-direction: column; gap: 2px; }
 .cred-ct td:nth-child(2) { white-space: normal; font-family: inherit; font-size: 14px; min-width: 280px; }
 .cred-ct td:nth-child(3) { white-space: nowrap; }

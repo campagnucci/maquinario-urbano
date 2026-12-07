@@ -383,7 +383,6 @@ def barras_anuais(anos: dict, defl: dict) -> tuple[str, str]:
 
 def pagina_credor(pagina: Callable[..., str], c: dict, hist: dict, fichas: dict[str, list[dict]] | None = None) -> str:
     n = "../"
-    rec = c.get("receita") or {}
     tot, tec = c.get("total") or {}, c.get("tecnologia") or {}
     ano = c.get("ano")
     defl = hist.get("deflator") or {}
@@ -426,17 +425,11 @@ def pagina_credor(pagina: Callable[..., str], c: dict, hist: dict, fichas: dict[
                              lambda x: f'<span class="mono">{e(x["cod"])}</span> {e(x.get("nome") or "")}<br><span class="muted">{e(x["orgao"])}</span>')
     bloco_fonte = tab_simples("Com que dinheiro", c.get("por_fonte") or [], lambda x: e(x.get("nome") or x.get("cod")))
 
-    dl = [("Razão social", rec.get("razao_social") or c.get("nome")), ("Nome fantasia", rec.get("nome_fantasia")),
-          ("CNPJ", fmt_cnpj(c["cnpj"])), ("Atividade principal", rec.get("atividade")), ("Natureza jurídica", rec.get("natureza_juridica")),
-          ("Porte", rec.get("porte")), ("Aberta em", dmy(rec.get("abertura"))), ("Sede", " / ".join(x for x in (rec.get("municipio"), rec.get("uf")) if x)),
-          ("Situação", rec.get("situacao")), ("Capital social", mi(rec.get("capital_social")) if rec.get("capital_social") else None)]
-    dl_html = "".join(f"<dt>{e(k)}</dt><dd>{e(v)}</dd>" for k, v in dl if v)
-    socios = "".join(f'<li>{e(s["nome"])} <span class="muted">· {e(s.get("qualificacao") or "")}{", desde " + dmy(s["desde"]) if s.get("desde") else ""}</span></li>' for s in rec.get("socios") or [])
-    cadastro = f"""<section class="bloco ficha-tecnica"><h2 style="font-size:18px">Cadastro na Receita Federal</h2><dl>{dl_html}</dl>
-{f'<h3 style="margin:8px 0 0;font-size:15px">Sócios e administradores</h3><ul class="cred-socios">{socios}</ul>' if socios else ''}
-<p class="mono">Dados abertos do CNPJ, consultados em {dmy(rec.get("consultado_em"))}.</p></section>""" if rec else ""
+    dl = [("Razão social", c.get("nome")), ("CNPJ", fmt_cnpj(c["cnpj"])), ("Primeiro empenho em " + str(ano), dmy(c.get("primeiro_empenho"))),
+          ("Contratos com empenho no ano", str(len(c.get("contratos") or []))), ("Atualizado em", dmy((c.get("atualizado_em") or "")[:10]))]
+    cadastro = f'<section class="bloco ficha-tecnica"><h2 style="font-size:18px">Ficha técnica</h2><dl>{"".join(f"<dt>{e(k)}</dt><dd>{e(v)}</dd>" for k, v in dl if v)}</dl></section>'
 
-    nome = rec.get("nome_fantasia") or c.get("nome")
+    nome = c.get("nome")
     corpo = f"""
 <nav class="trilha" aria-label="Trilha"><a href="../orcamento.html">orçamento</a><span>/</span><a href="../orcamento.html#credores">maiores credores</a><span>/</span><span>{e(fmt_cnpj(c["cnpj"]))}</span></nav>
 <div class="ficha-topo"><div class="tags"><span class="tag tag-noite">credor</span></div><span class="mono">{e(fmt_cnpj(c["cnpj"]))}</span><h1>{e(c.get("nome"))}</h1></div>
@@ -447,7 +440,7 @@ def pagina_credor(pagina: Callable[..., str], c: dict, hist: dict, fichas: dict[
 {bloco_obj}{bloco_ct}{bloco_org}{bloco_acao}{bloco_fonte}
 </div>
 <aside class="col-lateral" style="gap:20px">{cadastro}
-<section class="erro-box"><b style="font-size:16px">De onde vêm os dados</b><span>Empenhos, contratos e pagamentos: API-SOF da Secretaria Municipal da Fazenda, atualizada todo dia. Cadastro: dados abertos do CNPJ da Receita Federal.</span>
+<section class="erro-box"><b style="font-size:16px">De onde vêm os dados</b><span>Empenhos, contratos e pagamentos: API-SOF da Secretaria Municipal da Fazenda, atualizada todo dia.</span>
 <a class="btn btn-contorno" href="../dados/orcamento/credores/{e(c["cnpj"])}.json" style="align-self:flex-start;background:#fff">baixar os dados</a></section>
 </aside>
 </div>"""
