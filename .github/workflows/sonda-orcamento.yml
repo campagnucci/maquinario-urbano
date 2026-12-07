@@ -15,7 +15,6 @@ jobs:
           import json, os, time, urllib.request, urllib.parse, urllib.error
           B="https://gateway.apilib.prefeitura.sp.gov.br/sf/sof/v4/"
           tok=os.environ.get("SOF_TOKEN","")
-          print("token presente:", bool(tok))
           def get(ep, **p):
               time.sleep(2)
               url=B+ep+"?"+urllib.parse.urlencode(p)
@@ -24,20 +23,18 @@ jobs:
                   with urllib.request.urlopen(req, timeout=120) as r:
                       d=json.loads(r.read().decode("utf-8-sig"))
                       ls=[k for k,v in d.items() if isinstance(v,list)]
-                      n=len(d[ls[0]]) if ls else 0
                       print("OK ", ep, p, "chaves=", {k:(v if not isinstance(v,list) else f"lista[{len(v)}]") for k,v in d.items()})
-                      if ls and d[ls[0]]: print("    ult:", json.dumps(d[ls[0]][-1], ensure_ascii=False)[:300])
-                      if ls and d[ls[0]]: print("    ex:", json.dumps(d[ls[0]][0], ensure_ascii=False)[:900])
+                      if ls and d[ls[0]]: print("    pri:", json.dumps(d[ls[0]][0], ensure_ascii=False)[:250]); print("    ult:", json.dumps(d[ls[0]][-1], ensure_ascii=False)[:250])
               except urllib.error.HTTPError as e:
-              get("empenhos", anoEmpenho=2026, mesEmpenho=11, codSubFuncao=126)
+                  print("ERR", ep, p, e.code, e.read()[:200])
+              except Exception as e:
+                  print("FALHA", ep, p, type(e).__name__, e)
+          get("empenhos", anoEmpenho=2026, mesEmpenho=11, codSubFuncao=126)
           get("empenhos", anoEmpenho=2026, mesEmpenho=11, codSubFuncao=126, numPagina=2)
           get("empenhos", anoEmpenho=2026, mesEmpenho=11, codSubFuncao=126, numPagina=500)
           get("despesasCredor", anoExercicio=2026, mesEmpenho=11, codSubFuncao=126, numPagina=2)
           get("despesasCredor", anoExercicio=2026, mesEmpenho=11, codElemento=40)
           get("despesas", anoDotacao=2026, mesDotacao=11, codSubFuncao=126, codOrgao=84)
           get("despesas", anoDotacao=2026, mesDotacao=12, codSubFuncao=126)
-          get("despesas", anoDotacao=2025, mesDotacao=12, codSubFuncao=126)
-Social="PRODAM")
-          get("projetosAtividades", anoExercicio=2026, codProjetoAtividade=2171)
-          get("contratos", anoContrato=2026, codOrgao=23)
+          get("orgaos", anoExercicio=2026)
           PY
