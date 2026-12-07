@@ -1,0 +1,122 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": {
+      "empenhado": 7774351.61,
+      "liquidado": 5074349.38,
+      "pago": 5074349.38,
+      "pago_restos": 1090127.92
+    },
+    "2025": {
+      "empenhado": 18977074.61,
+      "liquidado": 17898221.54,
+      "pago": 16279941.94,
+      "pago_restos": 2697132.67
+    },
+    "2026": {
+      "empenhado": 21346374.99,
+      "liquidado": 17862729.53,
+      "pago": 15825559.23,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:35:45-03:00",
+  "cnpj": "17211584000147",
+  "contratos": [
+    {
+      "aditamentos": 45603125.0,
+      "assinatura": "2024-08-19",
+      "empenhado": 46487926.9,
+      "liquidado": 43004281.44,
+      "modalidade": "Pregão",
+      "numero": "017/SMT.GAB/2024",
+      "objeto": "Contratação de empresa especializada na prestação de serviços de tecnologia da informação compreendendo disponibilização e implantação do Entorno Online de Relacionamento com o Cidadão para Informatização de Serviços Públicos, abrangendo ainda serviços continuados de Suporte Técnico, Manutenções de Sistemas e Serviços Especializados para Secretaria Municipal de Mobilidade e Trânsito - SMT.",
+      "orgao": "Secretaria Municipal de Mobilidade e Trânsito",
+      "pago": 40967111.14,
+      "processo": "6020202400109373",
+      "publicacao": "2024-08-20",
+      "reajustes": 4997252.14,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 36482500.0,
+      "vigencia": "2028-08-18"
+    }
+  ],
+  "mes": 12,
+  "nome": "QUIPUX SAS DO BRASIL",
+  "objetos": [
+    {
+      "descricao": "Contrato nº 017/SMT.GAB/2024",
+      "empenhado": 11684534.1,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Desenvolvimento de Trânsito"
+      ]
+    },
+    {
+      "descricao": "1º Termo de Aditamento ao CONTRATO Nº 017/SMT/GAB/2024",
+      "empenhado": 9068374.14,
+      "empenhos": 4,
+      "orgaos": [
+        "Fundo Municipal de Desenvolvimento de Trânsito"
+      ]
+    },
+    {
+      "descricao": "Contrato nº 017/SMT.GAB/2024-Reajuste",
+      "empenhado": 593466.75,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Desenvolvimento de Trânsito"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 21346374.99,
+      "liquidado": 17862729.53,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Fundo Municipal de Desenvolvimento de Trânsito",
+      "pago": 15825559.23
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "08.1.752.0626",
+      "empenhado": 21346374.99,
+      "liquidado": 17862729.53,
+      "nome": "PMSP-SMT/FUNDO MUNICIPAL DE DESENVOLVIMENTO DE TRANSITO",
+      "pago": 15825559.23
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "87",
+      "empenhado": 21346374.99,
+      "liquidado": 17862729.53,
+      "nome": "Fundo Municipal de Desenvolvimento de Trânsito",
+      "pago": 15825559.23
+    }
+  ],
+  "primeiro_empenho": "2026-01-21",
+  "tecnologia": {
+    "empenhado": 21346374.99,
+    "empenhos": 6,
+    "liquidado": 17862729.53,
+    "pago": 15825559.23
+  },
+  "total": {
+    "empenhado": 21346374.99,
+    "empenhos": 6,
+    "liquidado": 17862729.53,
+    "pago": 15825559.23
+  }
+}

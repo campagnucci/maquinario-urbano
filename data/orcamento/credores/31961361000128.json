@@ -1,0 +1,138 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": {
+      "empenhado": 6084278.65,
+      "liquidado": 4315941.5,
+      "pago": 4315941.5,
+      "pago_restos": 1768337.15
+    },
+    "2025": {
+      "empenhado": 31320547.82,
+      "liquidado": 31290576.0,
+      "pago": 31290576.0,
+      "pago_restos": 0.0
+    },
+    "2026": {
+      "empenhado": 35966179.32,
+      "liquidado": 29971816.1,
+      "pago": 23977452.88,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:32:41-03:00",
+  "cnpj": "31961361000128",
+  "contratos": [
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2024-07-03",
+      "empenhado": 73341033.97,
+      "liquidado": 67346670.75,
+      "modalidade": "Pregão",
+      "numero": "074/2024",
+      "objeto": "PRESTAÇÃO DE SERVIÇOS DE IMPLANTAÇÃO E MANUTENÇÃO DE REDE DE DADOS DE ALTA PERFORMANCE, SD-WAN (SOFTWARE-DEFINED WIDE AREA NETWORK) PARA MODERNIZAÇÃO DO CONJUNTO DE TECNOLOGIAS DE INFORMAÇÃO QUE VIABILIZAM OS PROCESSOS DIGITAIS DE PLANEJAMENTO, OPERAÇÃO E GESTÃO, ABRANGENDO TODA A REDE DE UNIDADES ADMINISTRATIVAS, HOSPITALARES E DE ATENÇÃO BÁSICA, ADMINISTRADAS PELA SECRETARIA MUNICIPAL DE SAÚDE DA CIDADE DE SÃO PAULO (SMS/PMSP).",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 61352307.53,
+      "processo": "6018202301030638",
+      "publicacao": "2024-07-04",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 179830896.5,
+      "vigencia": "2029-07-03"
+    }
+  ],
+  "mes": 12,
+  "nome": "TERA SOLUCOES TECNOLOGICAS SLU LTDA",
+  "objetos": [
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇOS DE IMPLANTAÇÃO E MANUTENÇÃO DE REDE DE DADOS DE ALTA PERFORMANCE, SD-WAN (SOFTWARE-DEFINED WIDE AREA NETWORK) PARA MODERNIZAÇÃO DO CONJUNTO DE TECNOLOGIAS DE INFORMAÇÃO - PERÍODO DE SETEMBRO A DEZEMBRO/2026",
+      "empenhado": 11988726.44,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - PRESTAÇÃO DE SERVIÇOS DE IMPLANTAÇÃO E MANUTENÇÃO DE REDE DE DADOS DE ALTA PERFORMANCE, SD-WAN (SOFTWARE-DEFINED WIDE AREA NETWORK) PARA MODERNIZAÇÃO DO CONJUNTO DE TECNOLOGIAS DE INFORMAÇÃO. - PERÍODO DE: 01/01 a 31/03/2026.",
+      "empenhado": 8991544.83,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇOS DE IMPLANTAÇÃO E MANUTENÇÃO DE REDE DE DADOS DE ALTA PERFORMANCE, SD-WAN (SOFTWARE-DEFINED WIDE AREA NETWORK) PARA MODERNIZAÇÃO DO CONJUNTO DE TECNOLOGIAS DE INFORMAÇÃO. - PERÍODO DE: 01/04 a 31/05/2026.",
+      "empenhado": 5994363.22,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇOS DE IMPLANTAÇÃO E MANUTENÇÃO DE REDE DE DADOS DE ALTA PERFORMANCE, SD-WAN (SOFTWARE-DEFINED WIDE AREA NETWORK) PARA MODERNIZAÇÃO DO CONJUNTO DE TECNOLOGIAS DE INFORMAÇÃO - PERÍODO DE JULHO E AGOSTO/2026",
+      "empenhado": 5994363.22,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇOS DE IMPLANTAÇÃO E MANUTENÇÃO DE REDE DE DADOS DE ALTA PERFORMANCE, SD-WAN (SOFTWARE-DEFINED WIDE AREA NETWORK) PARA MODERNIZAÇÃO DO CONJUNTO DE TECNOLOGIAS DE INFORMAÇÃO. - PERÍODO DE: 01/06 a 30/06/2026",
+      "empenhado": 2997181.61,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 35966179.32,
+      "liquidado": 29971816.1,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 23977452.88
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 35966179.32,
+      "liquidado": 29971816.1,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 23977452.88
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "84",
+      "empenhado": 35966179.32,
+      "liquidado": 29971816.1,
+      "nome": "Fundo Municipal de Saúde",
+      "pago": 23977452.88
+    }
+  ],
+  "primeiro_empenho": "2026-01-23",
+  "tecnologia": {
+    "empenhado": 35966179.32,
+    "empenhos": 5,
+    "liquidado": 29971816.1,
+    "pago": 23977452.88
+  },
+  "total": {
+    "empenhado": 35966179.32,
+    "empenhos": 5,
+    "liquidado": 29971816.1,
+    "pago": 23977452.88
+  }
+}

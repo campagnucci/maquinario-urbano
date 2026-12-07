@@ -84,12 +84,12 @@ jobs:
         run: python scripts/fila_revisao.py
 
   # Orçamento de tecnologia (API-SOF da Fazenda, ou base CSV da SEPLAN). Roda depois da coleta para os commits
-  # não disputarem o mesmo push, e nunca impede a publicação. Leva uns 15 minutos (cerca de 400 consultas à API).
+  # não disputarem o mesmo push, e nunca impede a publicação. Leva cerca de 45 minutos (consultas à API, mais as fichas dos 30 maiores credores).
   orcamento:
     needs: coleta
     if: always() && github.event_name != 'push' && github.event.inputs.so_classificar != 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 75
     continue-on-error: true
     steps:
       - uses: actions/checkout@v5

@@ -1,0 +1,221 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": {
+      "empenhado": 47214078.8,
+      "liquidado": 36807470.86,
+      "pago": 36807470.86,
+      "pago_restos": 5041381.21
+    },
+    "2023": {
+      "empenhado": 54645424.92,
+      "liquidado": 49610780.36,
+      "pago": 49610780.36,
+      "pago_restos": 4930799.38
+    },
+    "2024": {
+      "empenhado": 100021424.28,
+      "liquidado": 93312327.61,
+      "pago": 93312327.61,
+      "pago_restos": 4740641.12
+    },
+    "2025": {
+      "empenhado": 112106420.51,
+      "liquidado": 112106420.51,
+      "pago": 112106420.51,
+      "pago_restos": 0.0
+    },
+    "2026": {
+      "empenhado": 176258210.51,
+      "liquidado": 158136299.04,
+      "pago": 158136299.04,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:28:01-03:00",
+  "cnpj": "03590952000109",
+  "contratos": [
+    {
+      "aditamentos": 198712551.0,
+      "assinatura": "2024-06-05",
+      "empenhado": 217042566.16,
+      "liquidado": 209512359.16,
+      "modalidade": "Pregão",
+      "numero": "058/2024",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (TIC), PARA O ATENDIMENTO DAS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE DE SÃO PAULO, PARA IMPLANTAÇÃO, SUSTENTAÇÃO, GESTÃO DE SISTEMAS DA INFORMAÇÃO, INCLUINDO ATIVIDADES DE PLANEJAMENTO, CRIAÇÃO DE PAINÉIS DE INDICADORES, DOCUMENTAÇÃO, CONFIGURAÇÃO, TREINAMENTO, GARANTIA, SEGURANÇA E GESTÃO DOS SISTEMAS DE INFORMAÇÃO, CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS ESTABELECIDAS NO TERMO DE REFERÊNCIA",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 209512359.16,
+      "processo": "6018202300914389",
+      "publicacao": "2024-06-06",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 153531309.0,
+      "vigencia": "2027-01-05"
+    },
+    {
+      "aditamentos": 252227297.88,
+      "assinatura": "2022-05-20",
+      "empenhado": 265765465.4,
+      "liquidado": 255173760.93,
+      "modalidade": "Pregão",
+      "numero": "065/2022",
+      "objeto": "CONTRATAÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS DE PLANEJAMENTO, DESENVOLVIMENTO, MANUTENÇÃO EVOLUTIVA,IMPLANTAÇÃO, TREINAMENTO, SUPORTE, APOIO À GESTÃO DE OPERAÇÃO, DESENVOLVIMENTO EMANUTENÇÃO EVOLUTIVA DE SISTEMA IMPLANTADO",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 255173760.93,
+      "processo": "6018202200357100",
+      "publicacao": "2022-05-27",
+      "reajustes": 4282729.08,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 47761194.92,
+      "vigencia": "2027-05-20"
+    }
+  ],
+  "mes": 12,
+  "nome": "LIBERTY COMERCIO E SERVICOS LTDA",
+  "objetos": [
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO NA GESTÃO DOS SISTEMAS DE INFORMAÇÃO ATENDENDO AS NECESSIDADES DA SMS-SP CONFORME EXIGÊNCIAS DO TERMO DE REFERÊNCIA - 2ª PRORROGAÇÃO - PERÍODO: 06/06 a 05/09/2026.",
+      "empenhado": 22590621.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - PRESTAÇÃO DE SERVIÇO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO NA GESTÃO DOS SISTEMAS DE INFORMAÇÃO ATENDENDO AS NECESSIDADES DA SMS-SP CONFORME EXIGÊNCIAS DO TERMO DE REFERÊNCIA - PRORROGAÇÃO - PERÍODO DE: 01/01 a 31/03/2026.",
+      "empenhado": 20778988.86,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO NA GESTÃO DOS SISTEMAS DE INFORMAÇÃO ATENDENDO AS NECESSIDADES DA SMS-SP CONFORME EXIGÊNCIAS DO TERMO DE REFERÊNCIA - 2.Iª PRORROGAÇÃO - PERÍODO: 06/09 a 05/11/2026.",
+      "empenhado": 15060414.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - SERVIÇOS TÉCNICOS ESPECIALIZADO. DE PLANEJAMENTO, DESENVOLVIMENTO, MANUTENÇÃO EVOLUTIVA, IMPLANTAÇÃO, TREINAMENTO, SUPORTE, APOIO À GESTÃO DE OPERAÇÃO DE SISTEMA IMPLANTADO. - PERÍODO DE: 01/01 a 31/03/2026.",
+      "empenhado": 14758679.82,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - SERVIÇOS TÉCNICOS ESPECIALIZADO. DE PLANEJAMENTO, DESENVOLVIMENTO, MANUTENÇÃO EVOLUTIVA, IMPLANTAÇÃO, TREINAMENTO, SUPORTE, APOIO À GESTÃO DE OPERAÇÃO DE SISTEMA IMPLANTADO. - PERÍODO DE: 21/05 a 20/08/2026 – 4ª PRORROGAÇÃO.",
+      "empenhado": 13986155.81,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO NA GESTÃO DOS SISTEMAS DE INFORMAÇÃO ATENDENDO AS NECESSIDADES DA SMS-SP CONFORME EXIGÊNCIAS DO TERMO DE REFERÊNCIA - PERÍODO DE: 01/04 a 31/05/2026.",
+      "empenhado": 13926329.62,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - SERVIÇOS TÉCNICOS ESPECIALIZADO. DE PLANEJAMENTO, DESENVOLVIMENTO, MANUTENÇÃO EVOLUTIVA,IMPLANTAÇÃO, TREINAMENTO, SUPORTE, APOIO À GESTÃO DE OPERAÇÃO DE SISTEMA IMPLANTADO. - PERÍODO DE: 21/10 a 31/12/2026. – 4.3ª PRORROGAÇÃO",
+      "empenhado": 12064316.76,
+      "empenhos": 2,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - SERVIÇOS TÉCNICOS ESPECIALIZADO. DE PLANEJAMENTO, DESENVOLVIMENTO, MANUTENÇÃO EVOLUTIVA, IMPLANTAÇÃO, TREINAMENTO, SUPORTE, APOIO À GESTÃO DE OPERAÇÃO DE SISTEMA IMPLANTADO. - PERÍODO DE: 01/04 a 20/05/2026.",
+      "empenhado": 9839119.88,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇOS PELA CONTRATADA OS SERVIÇOS TÉCNICOS ESPECIALIZADOS DE IMPLANTAÇÃO DE SOFTWARE DE GESTÃO HOSPITALAR, COMPREENDENDO AS ATIVIDADES DE PLANEJAMENTO, DESENVOLVIMENTO E MANUTENÇÃO EVOLUTIVA, IMPLANTAÇÃO, TREINAMENTO, SUPORTE, APOIO À GESTÃO DE OPERAÇÃO. – PERÍODO DE: 21/08 A 20/10/2026. 4.2ª PRORROGAÇÃO.",
+      "empenhado": 9139031.6,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO NA GESTÃO DOS SISTEMAS DE INFORMAÇÃO ATENDENDO AS NECESSIDADES DA SMS-SP - PERÍODO: 06/11 a 31/12/2026 - 2.IIª PRORROGAÇÃO.",
+      "empenhado": 7530207.0,
+      "empenhos": 2,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/DEA - LIBERTY COMÉRCIO E SERVIÇOS LTDA - NF 180 - NOVEMBRO/2025",
+      "empenhado": 6926329.62,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/DEA - LIBERTY COMÉRCIO E SERVIÇOS LTDA - NF 170 - SETEMBRO/2025",
+      "empenhado": 6926329.62,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 176258210.51,
+      "liquidado": 158136299.04,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 158136299.04
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 176258210.51,
+      "liquidado": 158136299.04,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 158136299.04
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "84",
+      "empenhado": 176258210.51,
+      "liquidado": 158136299.04,
+      "nome": "Fundo Municipal de Saúde",
+      "pago": 158136299.04
+    }
+  ],
+  "primeiro_empenho": "2026-01-23",
+  "tecnologia": {
+    "empenhado": 176258210.51,
+    "empenhos": 18,
+    "liquidado": 158136299.04,
+    "pago": 158136299.04
+  },
+  "total": {
+    "empenhado": 176258210.51,
+    "empenhos": 18,
+    "liquidado": 158136299.04,
+    "pago": 158136299.04
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": {
+      "empenhado": 2272283.39,
+      "liquidado": 0.0,
+      "pago": 0.0,
+      "pago_restos": 350423.74
+    },
+    "2018": {
+      "empenhado": 4205084.88,
+      "liquidado": 3854661.14,
+      "pago": 3854661.14,
+      "pago_restos": 350423.74
+    },
+    "2019": {
+      "empenhado": 2020776.89,
+      "liquidado": 2020776.89,
+      "pago": 2020776.89,
+      "pago_restos": 0.0
+    },
+    "2020": {
+      "empenhado": 8792695.3,
+      "liquidado": 7760878.81,
+      "pago": 7760878.81,
+      "pago_restos": 609000.95
+    },
+    "2021": {
+      "empenhado": 11357573.65,
+      "liquidado": 7064904.67,
+      "pago": 7064904.67,
+      "pago_restos": 3357431.16
+    },
+    "2022": {
+      "empenhado": 16344206.84,
+      "liquidado": 12431483.78,
+      "pago": 9012245.98,
+      "pago_restos": 6670332.12
+    },
+    "2023": {
+      "empenhado": 23249437.59,
+      "liquidado": 13213872.58,
+      "pago": 13213872.58,
+      "pago_restos": 9968788.51
+    },
+    "2024": {
+      "empenhado": 36326227.15,
+      "liquidado": 30685083.35,
+      "pago": 30685083.35,
+      "pago_restos": 5037989.21
+    },
+    "2025": {
+      "empenhado": 37542563.24,
+      "liquidado": 28947068.43,
+      "pago": 28947068.43,
+      "pago_restos": 5733674.5
+    },
+    "2026": {
+      "empenhado": 42068597.21,
+      "liquidado": 23035377.21,
+      "pago": 18446717.61,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:31:10-03:00",
+  "cnpj": "01165671000175",
+  "contratos": [
+    {
+      "aditamentos": 52649834.31,
+      "assinatura": "2023-01-16",
+      "empenhado": 62565611.66,
+      "liquidado": 62524745.02,
+      "modalidade": "Pregão",
+      "numero": "003/SMSUB/COGEL/2020",
+      "objeto": "Contratação de serviços especializados de manutenção evolutiva e adaptativa da atual plataforma de zeladoria utilizada para as atuais necessidades operacionais e estratégicas da Secretaria Municipal das Subprefeituras.",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 62524745.02,
+      "processo": "6012201900095639",
+      "publicacao": "2023-01-16",
+      "reajustes": 5216295.56,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 8792695.3,
+      "vigencia": "2026-01-13"
+    },
+    {
+      "aditamentos": 34484759.56,
+      "assinatura": "2024-03-27",
+      "empenhado": 39524046.38,
+      "liquidado": 34545647.0,
+      "modalidade": "Pregão",
+      "numero": "8871/2024",
+      "objeto": "Contratação de empresa especializada em tecnologia da informação para aquisição de capacidade computacional em nuvem Google Cloud Plataform, migração do ambiente legado para a nova plataforma de hospedagem em nuvem e suporte técnico especializado 24x7",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 33366014.94,
+      "processo": "6012202300282428",
+      "publicacao": "2024-04-11",
+      "reajustes": 781981.98,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 17496686.56,
+      "vigencia": "2027-03-28"
+    },
+    {
+      "aditamentos": 18883642.35,
+      "assinatura": "2021-12-28",
+      "empenhado": 24089210.28,
+      "liquidado": 24089210.28,
+      "modalidade": "Pregão",
+      "numero": "133/SMSUB/COGEL/2021",
+      "objeto": "Contratação de empresa especializada em tecnologia da informação para aquisição de soluções para expansão da atual plataforma SMGI-SGZ com contratação de serviços, aquisição e renovação de licenças de direito de uso da atual plataforma SMGI-SGZ, pelo período contratual de 12 (doze) meses.",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 24089210.28,
+      "processo": "6012202100111387",
+      "publicacao": "2022-01-13",
+      "reajustes": 886308.6,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 7429999.52,
+      "vigencia": "2026-01-21"
+    },
+    {
+      "aditamentos": 13097180.06,
+      "assinatura": "2024-10-16",
+      "empenhado": 15565464.17,
+      "liquidado": 10821508.89,
+      "modalidade": "Pregão",
+      "numero": "148/SMSUB/COGEL/2024",
+      "objeto": "Prestação de serviços de manutenção evolutiva e adaptativa do Sistema de Gerenciamento de Fiscalização (SGF)",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 10249350.46,
+      "processo": "6012202400170753",
+      "publicacao": "2024-10-22",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 13337674.56,
+      "vigencia": "2026-10-16"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 7172709.99,
+      "liquidado": 3404884.44,
+      "modalidade": "Pregão",
+      "numero": "21871/2026",
+      "objeto": "Contratação de empresa especializada em tecnologia da informação para modernização das licenças (trade-up) da plataforma IBM Maximo EAM para IBM Maximo Application Suite e renovação das subscrições, compreendendo serviços especializados de instalação e migração do ambiente atual MAXIMO EAM 7.6 para a mais recente versão do MAS (Maximo Application Suite) pelo período CONTRATUAL DE 24 (VINTE E QUATRO) MESES.",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 615900.33,
+      "processo": "6012202500216305",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 21285161.6,
+      "vigencia": "2028-07-20"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 5706070.44,
+      "liquidado": 987001.39,
+      "modalidade": "Pregão",
+      "numero": "16440/2026",
+      "objeto": "Contratação de empresa especializada em tecnologia da informação para a prestação de serviços de desenvolvimento, manutenção evolutiva e adaptativa, ciência de dados e fornecimento da licença anual da conta Apple Developer Program para o Sistema de Gerenciamento de Zeladoria (SGZ)",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 987001.39,
+      "processo": "6012202500197203",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 19563669.96,
+      "vigencia": "2028-05-31"
+    },
+    {
+      "aditamentos": 3877093.0,
+      "assinatura": "2023-12-21",
+      "empenhado": 10958564.97,
+      "liquidado": 10282194.97,
+      "modalidade": "Pregão",
+      "numero": "1091/SMSUB/COGEL/23",
+      "objeto": "Contratação de empresa para a expansão de licenciamento de direito de uso de IBM APP CONNECT ENTERPRISE e IBM MAXIMO FOR UTILITIES para serem integrados no sistema SGZ- Sistema De Gestão De Zeladoria conforme a planilha abaixo, incluindo os serviços de instalação e configuração dos produtos fornecidos.",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 10282194.97,
+      "processo": "6012202300243406",
+      "publicacao": "2024-01-10",
+      "reajustes": 144253.6,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 6999999.64,
+      "vigencia": "2027-12-21"
+    },
+    {
+      "aditamentos": 888000.0,
+      "assinatura": "2025-08-21",
+      "empenhado": 1418249.6,
+      "liquidado": 1311515.5,
+      "modalidade": "Pregão",
+      "numero": "52/SMSUB/COGEL/2025",
+      "objeto": "CONVIAS - Renovação das licenças IBM APP Connect e renovação da assinatura do serviço Meteorológico IBM Environmental Intelligence Suite (IBM Weather)",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 1263630.5,
+      "processo": "6012202500039071",
+      "publicacao": "2025-08-22",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 888000.0,
+      "vigencia": "2027-08-21"
+    }
+  ],
+  "mes": 12,
+  "nome": "ALMAVIVA SOLUTIONS SA",
+  "objetos": [
+    {
+      "descricao": "COPLAN - Serviços de consultoria e assessoria técnica especializada para suporte ao desenvolvimento de ações da Secretaria Municipal das Subprefeituras (\"SMSUB\")",
+      "empenhado": 11371024.38,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "COPLAN - Aquisição de capacidade computacional em nuvem Google Cloud Platform",
+      "empenhado": 9966057.66,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "COPLAN - Contratação para modernização de licenças de direito de uso e serviços correlatos necessários à continuidade e evolução da Plataforma SGZ.",
+      "empenhado": 7172709.99,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "COPLAN - Serviços de desenvolvimento, manutenção evolutiva e adaptativa, ciência de dados e fornecimento de licença Apple Developer Program.",
+      "empenhado": 5706070.44,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "GAB - Serviços de consultoria e assessoria técnica especializada para suporte ao desenvolvimento de ações da Secretaria Municipal das Subprefeituras (\"SMSUB\")",
+      "empenhado": 4249121.38,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "COPLAN - Serviços especializados de manutenção evolutiva e adaptativa da atual plataforma de zeladoria",
+      "empenhado": 858199.36,
+      "empenhos": 3,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "COPLAN -Manutenção Evolutiva e Adaptativa da atual plataforma de Zeladoria utilizada para as atuais necessidades operacionais e estratégicas",
+      "empenhado": 701317.0,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "COPLAN - Manutenção Evolutiva e Adaptativa da atual plataforma de Zeladoria utilizada para as atuais necessidades operacionais e estratégicas",
+      "empenhado": 651423.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "CONVIAS - Serv. especializados de desenvolv, manut., doc., sustentação de soluções de Inteligência Artificial e ciência de dados a serem integrados à Plataforma de Zeladoria utilizada para as atuais necessidades operacionais e estratégicas da Secretaria",
+      "empenhado": 530249.6,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "COPLAN - Aquisição e renovação de licenças de direito de uso da atual plataforma SMGI-SGZ, soluções para expansão da atual plataforma SMGI-SGZ com contratação de serviços",
+      "empenhado": 495306.07,
+      "empenhos": 3,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "Serv. especializados de desenvolv, manut., doc., sustentação de soluções de Inteligência Artificial e ciência de dados a serem integrados à Plataforma de Zeladoria utilizada para as atuais necessidades operacionais e estratégicas da Secretaria",
+      "empenhado": 367118.33,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 42068597.21,
+      "liquidado": 23035377.21,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 18446717.61
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 42068597.21,
+      "liquidado": 23035377.21,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 18446717.61
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "12",
+      "empenhado": 42068597.21,
+      "liquidado": 23035377.21,
+      "nome": "Secretaria Municipal das Subprefeituras",
+      "pago": 18446717.61
+    }
+  ],
+  "primeiro_empenho": "2026-01-20",
+  "tecnologia": {
+    "empenhado": 42068597.21,
+    "empenhos": 18,
+    "liquidado": 23035377.21,
+    "pago": 18446717.61
+  },
+  "total": {
+    "empenhado": 42068597.21,
+    "empenhos": 18,
+    "liquidado": 23035377.21,
+    "pago": 18446717.61
+  }
+}

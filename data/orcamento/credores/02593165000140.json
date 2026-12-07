@@ -1,0 +1,534 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": {
+      "empenhado": 189885.55,
+      "liquidado": 142250.01,
+      "pago": 142250.01,
+      "pago_restos": 41498.04
+    },
+    "2016": {
+      "empenhado": 1151363.04,
+      "liquidado": 1013871.35,
+      "pago": 936743.02,
+      "pago_restos": 205100.02
+    },
+    "2017": {
+      "empenhado": 1587518.73,
+      "liquidado": 1207588.62,
+      "pago": 1135073.66,
+      "pago_restos": 211983.57
+    },
+    "2018": {
+      "empenhado": 666308.12,
+      "liquidado": 578439.97,
+      "pago": 578439.97,
+      "pago_restos": 87868.1
+    },
+    "2019": {
+      "empenhado": 775221.38,
+      "liquidado": 602152.78,
+      "pago": 602152.78,
+      "pago_restos": 137532.32
+    },
+    "2020": {
+      "empenhado": 1175785.06,
+      "liquidado": 1087807.13,
+      "pago": 1087807.13,
+      "pago_restos": 87977.66
+    },
+    "2021": {
+      "empenhado": 1167338.5,
+      "liquidado": 1098865.5,
+      "pago": 1098865.5,
+      "pago_restos": 55328.0
+    },
+    "2022": {
+      "empenhado": 2434170.53,
+      "liquidado": 2171919.96,
+      "pago": 2040798.59,
+      "pago_restos": 393371.94
+    },
+    "2023": {
+      "empenhado": 7128674.16,
+      "liquidado": 6040426.87,
+      "pago": 5978091.87,
+      "pago_restos": 1116999.59
+    },
+    "2024": {
+      "empenhado": 11452744.59,
+      "liquidado": 10380925.41,
+      "pago": 10316626.85,
+      "pago_restos": 974370.78
+    },
+    "2025": {
+      "empenhado": 12306644.44,
+      "liquidado": 10628506.63,
+      "pago": 10628506.63,
+      "pago_restos": 1662015.62
+    },
+    "2026": {
+      "empenhado": 12053959.85,
+      "liquidado": 9908789.17,
+      "pago": 9019199.31,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:41:41-03:00",
+  "cnpj": "02593165000140",
+  "contratos": [
+    {
+      "aditamentos": 1214252.64,
+      "assinatura": "2025-12-30",
+      "empenhado": 2619852.75,
+      "liquidado": 2150569.4,
+      "modalidade": "Inexigibilidade",
+      "numero": "489/SME/2025",
+      "objeto": "Contratação de serviços técnicos especializados de pesquisa e aconselhamento imparcial em Tecnologia da Informação",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 1915927.74,
+      "processo": "6016202501337213",
+      "publicacao": "2026-01-02",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 7037000.0,
+      "vigencia": "2029-01-02"
+    },
+    {
+      "aditamentos": 3701083.68,
+      "assinatura": "2024-11-08",
+      "empenhado": 6871732.81,
+      "liquidado": 6476896.44,
+      "modalidade": "Pregão",
+      "numero": "93/SMIT/2024",
+      "objeto": "Contratação de serviços técnicos especializados de pesquisa e aconselhamento imparcial em tecnologia da informação, na forma de assinaturas para acesso a bases de conhecimento, bem como serviços complementares de apoio à consulta, interpretação e aplicação das informações contidas nas referidas bases, conforme condições, quantidades e exigências estabelecidas, conforme especificações e quantitativos estabelecidos no Termo de Referência no Anexo I deste Edital.",
+      "orgao": "Secretaria Municipal de Inovação e Tecnologia",
+      "pago": 6168472.8,
+      "processo": "6023202400018200",
+      "publicacao": "2024-11-14",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 3701083.68,
+      "vigencia": "2026-12-12"
+    },
+    {
+      "aditamentos": 3874675.62,
+      "assinatura": "2023-04-26",
+      "empenhado": 5212480.62,
+      "liquidado": 4962505.12,
+      "modalidade": "Pregão",
+      "numero": "006/2023/SMDET",
+      "objeto": "Contratação de serviços técnicos especializados de pesquisa e aconselhamento imparcial em tecnologia da informação, pelo período de 12 (doze) meses, no total de 4 (quatro) assinaturas, pelo valor mensal de R$ 111.483,75 (cento e onze mil quatrocentos e oitenta e três reais e setenta e cinco centavos), perfazendo o valor anual global de R$ 1.337.805,00 (um milhão, trezentos e trinta e sete mil oitocentos e cinco reais).",
+      "orgao": "Secretaria Municipal de Desenvolvimento Econômico, Trabalho e Turismo",
+      "pago": 4837517.37,
+      "processo": "6064202300002950",
+      "publicacao": "2023-05-05",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 1337805.0,
+      "vigencia": "2027-05-02"
+    },
+    {
+      "aditamentos": 2871532.12,
+      "assinatura": "2023-08-21",
+      "empenhado": 4422907.11,
+      "liquidado": 4422907.08,
+      "modalidade": "Pregão",
+      "numero": "SF nº 21/2023",
+      "objeto": "Contratação de Serviços de Pesquisa e Aconselhamento em Tecnologia da Informação",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "pago": 4422907.08,
+      "processo": "6017202300303619",
+      "publicacao": "2023-09-12",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 1551375.0,
+      "vigencia": "2026-09-17"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-09-30",
+      "empenhado": 361579.98,
+      "liquidado": 0.0,
+      "modalidade": "Inexigibilidade",
+      "numero": "22/2026",
+      "objeto": "Prestação de serviços técnicos especializados de pesquisa e aconselhamento imparcial em tecnologia da informação",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "pago": 0.0,
+      "processo": "6017202600314640",
+      "publicacao": "2026-10-05",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 4047181.0,
+      "vigencia": "2028-09-30"
+    },
+    {
+      "aditamentos": 2244060.0,
+      "assinatura": "2023-09-27",
+      "empenhado": 2534874.25,
+      "liquidado": 2325217.42,
+      "modalidade": "Pregão",
+      "numero": "013/PGM/2023",
+      "objeto": "Contratação de serviços técnicos especializados de pesquisa e aconselhamento imparcial em tecnologia da informação, na forma de assinaturas para acesso a bases de conhecimento, bem como serviços complementares de apoio à consulta, interpretação e aplicação das informações contidas nas referidas bases, conforme condições e exigências estabelecidas no Termo de Referência – Anexo I do Edital - e quantitativos adequados para a Procuradoria Geral do Município (uma assinatura atuação estratégica Líder Executivo e uma assinatura atuação estratégica Executivo), mediante utilização da ATA DE REGISTRO DE PREÇOS Nº 01/SMIT/2023, cuja detentora é a empresa GARTNER DO BRASIL SERVIÇOS DE PESQUISAS LTDA. - CNPJ nº 02.593.165/0001-40.",
+      "orgao": "Procuradoria Geral do Município - PGM",
+      "pago": 2325217.42,
+      "processo": "6021202300490267",
+      "publicacao": "2023-09-29",
+      "reajustes": 173842.59,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 748020.0,
+      "vigencia": "2027-10-02"
+    },
+    {
+      "aditamentos": 1818104.17,
+      "assinatura": "2023-07-19",
+      "empenhado": 2730026.49,
+      "liquidado": 2589916.11,
+      "modalidade": "Pregão",
+      "numero": "032/SMC-G/2023",
+      "objeto": "SMC / Contratação de empresa para serviços técnicos especializados de pesquisa e aconselhamento imparcial em tecnologia da informação, através da Ata de RP nº 01/SMIT/2023",
+      "orgao": "Secretaria Municipal de Cultura",
+      "pago": 2520024.0,
+      "processo": "6025202300103230",
+      "publicacao": "2023-07-21",
+      "reajustes": 184901.22,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 748020.0,
+      "vigencia": "2027-07-26"
+    },
+    {
+      "aditamentos": 1543165.44,
+      "assinatura": "2024-11-22",
+      "empenhado": 1710919.33,
+      "liquidado": 1571096.09,
+      "modalidade": "Pregão",
+      "numero": "34/SEGES/2024",
+      "objeto": "Prestação de Serviços Técnicos Especializados de Pesquisa e Aconselhamento Imparcial em Tecnologia da Informação.",
+      "orgao": "Secretaria Municipal de Gestão",
+      "pago": 1501226.39,
+      "processo": "6013202400065203",
+      "publicacao": "2024-11-27",
+      "reajustes": 177676.85,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 771582.72,
+      "vigencia": "2027-11-25"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2025-11-07",
+      "empenhado": 1144870.0,
+      "liquidado": 964965.0,
+      "modalidade": "Inexigibilidade",
+      "numero": "33181/2025",
+      "objeto": "Serviços técnicos especializados de pesquisa e aconselhamento imparcial em Tecnologia da Informação e Comunicação (TIC)",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 883190.0,
+      "processo": "6012202500166570",
+      "publicacao": "2025-11-11",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 1962600.0,
+      "vigencia": "2027-10-28"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 0.0,
+      "liquidado": 0.0,
+      "modalidade": "Inexigibilidade",
+      "numero": "147/2026",
+      "objeto": "Prestação de Serviços Técnicos Especializados de Pesquisa e Aconselhamento Imparcial em Tecnologia da Informação, na forma de assinaturas para acesso a bases de conhecimentos, contendo pesquisas primárias e interpretação de tendências, bem como serviços complementares de apoio à consulta, interpretação e aplicação das informações contidas nas referidas bases pelo período de 24 (vinte e quatro) meses.",
+      "orgao": "Tribunal de Contas do Município de São Paulo",
+      "pago": 0.0,
+      "processo": "51792026",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 1084600.0,
+      "vigencia": null
+    }
+  ],
+  "mes": 12,
+  "nome": "GARTNER DO BRASIL SERVICOS DE PESQUISAS LTDA",
+  "objetos": [
+    {
+      "descricao": "Contrato nº 93/SMIT/2024 - Serviços técnicos especializados de pesquisa e aconselhamento imparcial em tecnologia da informação",
+      "empenhado": 3134798.83,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal de Inovação e Tecnologia"
+      ]
+    },
+    {
+      "descricao": "INFORMATICA-489/25-CONTINUIDADE-COTIC",
+      "empenhado": 2345666.64,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "Pesquisa e Aconselhamento Imparcial em Tecnologia da Informação - Prorrogação",
+      "empenhado": 1014331.22,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Desenvolvimento Econômico e Trabalho"
+      ]
+    },
+    {
+      "descricao": "CTC - CT 21/2023 - 01/01/2026 a 17/09/2026 - Pesquisa e aconselhamento imparcial em TI",
+      "empenhado": 907558.78,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal da Fazenda"
+      ]
+    },
+    {
+      "descricao": "TC nº 34/SEGES/2024 - Prestação de serviços técnicos especializados de pesquisa e aconselhamento imparcial em tecnologia da informação. Empenho (Principal) para o período de 01/01 a 25/11/2026",
+      "empenhado": 696567.73,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Gestão"
+      ]
+    },
+    {
+      "descricao": "PRINC. REMANESCENTE PROR. CONTR. N. º 013 PGM 2023 - PGM G CIT",
+      "empenhado": 605769.48,
+      "empenhos": 2,
+      "orgaos": [
+        "Procuradoria Geral do Município - PGM"
+      ]
+    },
+    {
+      "descricao": "COPLAM - serviços técnicos especializados de pesquisa e aconselhamento imparcial em Tecnologia da Informação e Comunicação (TIC).",
+      "empenhado": 589517.65,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "Pesquisa e Aconselhamento Imparcial em Tecnologia da Informação",
+      "empenhado": 485521.78,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Desenvolvimento Econômico e Trabalho"
+      ]
+    },
+    {
+      "descricao": "SMC/ GARTNER / Complemento 2026 - Contratação de empresa para serviços técnicos especializados de pesquisa e aconselhamento imparcial em tecnologia da informação, através da Ata de RP nº 01/SMIT/2023 - 01.01 a 25.07.2026 (P)",
+      "empenhado": 425955.83,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Cultura"
+      ]
+    },
+    {
+      "descricao": "COPLAN - serviços técnicos especializados de pesquisa e aconselhamento imparcial em Tecnologia da Informação e Comunicação (TIC).",
+      "empenhado": 408137.35,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "CTC - nova contratação de 18/09 a 31/12/2026 - Pesquisa e aconselhamento TIC",
+      "empenhado": 361579.98,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal da Fazenda"
+      ]
+    },
+    {
+      "descricao": "SMC/ GARTNER / Prorrogação 2026 - Contratação de empresa para serviços técnicos especializados de pesquisa e aconselhamento imparcial em tecnologia da informação, através da Ata de RP nº 01/SMIT/2023 - 26.07 a 31.12.2026 (P)",
+      "empenhado": 322064.17,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Cultura"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 3164736.13,
+      "liquidado": 2775812.76,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Secretaria Municipal de Inovação e Tecnologia",
+      "pago": 2467389.12
+    },
+    {
+      "cod": "2818",
+      "empenhado": 2619852.75,
+      "liquidado": 2150569.4,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 1915927.74
+    },
+    {
+      "cod": "2818",
+      "empenhado": 1503686.18,
+      "liquidado": 1253710.68,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+      "pago": 1128722.93
+    },
+    {
+      "cod": "2818",
+      "empenhado": 1269138.76,
+      "liquidado": 907558.75,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "pago": 907558.75
+    },
+    {
+      "cod": "2818",
+      "empenhado": 997655.0,
+      "liquidado": 817750.0,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 735975.0
+    },
+    {
+      "cod": "2171",
+      "empenhado": 839031.48,
+      "liquidado": 698921.1,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Secretaria Municipal de Cultura",
+      "pago": 629028.99
+    },
+    {
+      "cod": "2818",
+      "empenhado": 838520.24,
+      "liquidado": 698697.0,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Gestão",
+      "pago": 628827.3
+    },
+    {
+      "cod": "2171",
+      "empenhado": 815426.31,
+      "liquidado": 605769.48,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Procuradoria Geral do Município - PGM",
+      "pago": 605769.48
+    },
+    {
+      "cod": "2180",
+      "empenhado": 5913.0,
+      "liquidado": 0.0,
+      "nome": "Capacitação, Formação e Aperfeiçoamento de Servidores",
+      "orgao": "Secretaria Municipal de Inovação e Tecnologia",
+      "pago": 0.0
+    },
+    {
+      "cod": "2818",
+      "empenhado": 0.0,
+      "liquidado": 0.0,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Tribunal de Contas do Município de São Paulo",
+      "pago": 0.0
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 10784821.09,
+      "liquidado": 9001230.42,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 8111640.56
+    },
+    {
+      "cod": "08.1.759.1383",
+      "empenhado": 907558.78,
+      "liquidado": 907558.75,
+      "nome": "PMSP-SF/Fundo Especial para a Modernização da Adm. Tributária e da Adm",
+      "pago": 907558.75
+    },
+    {
+      "cod": "01.2.754.1911",
+      "empenhado": 361579.98,
+      "liquidado": 0.0,
+      "nome": "PMSP-SF/PNAFM III Reembolsos - 22.947-4",
+      "pago": 0.0
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "23",
+      "empenhado": 3170649.13,
+      "liquidado": 2775812.76,
+      "nome": "Secretaria Municipal de Inovação e Tecnologia",
+      "pago": 2467389.12
+    },
+    {
+      "cod": "16",
+      "empenhado": 2619852.75,
+      "liquidado": 2150569.4,
+      "nome": "Secretaria Municipal de Educação",
+      "pago": 1915927.74
+    },
+    {
+      "cod": "30",
+      "empenhado": 1503686.18,
+      "liquidado": 1253710.68,
+      "nome": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+      "pago": 1128722.93
+    },
+    {
+      "cod": "17",
+      "empenhado": 1269138.76,
+      "liquidado": 907558.75,
+      "nome": "Secretaria Municipal da Fazenda",
+      "pago": 907558.75
+    },
+    {
+      "cod": "12",
+      "empenhado": 997655.0,
+      "liquidado": 817750.0,
+      "nome": "Secretaria Municipal das Subprefeituras",
+      "pago": 735975.0
+    },
+    {
+      "cod": "25",
+      "empenhado": 839031.48,
+      "liquidado": 698921.1,
+      "nome": "Secretaria Municipal de Cultura",
+      "pago": 629028.99
+    },
+    {
+      "cod": "13",
+      "empenhado": 838520.24,
+      "liquidado": 698697.0,
+      "nome": "Secretaria Municipal de Gestão",
+      "pago": 628827.3
+    },
+    {
+      "cod": "21",
+      "empenhado": 815426.31,
+      "liquidado": 605769.48,
+      "nome": "Procuradoria Geral do Município - PGM",
+      "pago": 605769.48
+    },
+    {
+      "cod": "19:10",
+      "empenhado": 0.0,
+      "liquidado": 0.0,
+      "nome": "Tribunal de Contas do Município de São Paulo",
+      "pago": 0.0
+    }
+  ],
+  "primeiro_empenho": "2026-01-20",
+  "tecnologia": {
+    "empenhado": 12053959.85,
+    "empenhos": 27,
+    "liquidado": 9908789.17,
+    "pago": 9019199.31
+  },
+  "total": {
+    "empenhado": 12053959.85,
+    "empenhos": 27,
+    "liquidado": 9908789.17,
+    "pago": 9019199.31
+  }
+}

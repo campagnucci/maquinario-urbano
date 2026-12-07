@@ -1,0 +1,265 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": {
+      "empenhado": 6089511.54,
+      "liquidado": 5476591.71,
+      "pago": 5444091.71,
+      "pago_restos": 639167.82
+    },
+    "2025": {
+      "empenhado": 16115558.17,
+      "liquidado": 14760300.63,
+      "pago": 14760300.63,
+      "pago_restos": 1317241.07
+    },
+    "2026": {
+      "empenhado": 19613516.9,
+      "liquidado": 17496789.92,
+      "pago": 15905504.43,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:37:08-03:00",
+  "cnpj": "11863969000102",
+  "contratos": [
+    {
+      "aditamentos": 14376369.45,
+      "assinatura": "2024-02-07",
+      "empenhado": 21143287.71,
+      "liquidado": 19993595.36,
+      "modalidade": "Dispensa de Licitação",
+      "numero": "02/SMIT/2024",
+      "objeto": "Contratação de empresa especializada na prestação de serviços continuados para Gestão, Direção Técnica, Assistente de Direção e Atendimento ao Público, para as Unidades Descomplica SP Cidade Tiradentes, Sé, Ipiranga, Lapa e Freguesia do Ó/Brasilândia, Vila Mariana, Jaçanã/Tremembé e Sapopemba.",
+      "orgao": "Secretaria Municipal de Inovação e Tecnologia",
+      "pago": 19369732.39,
+      "processo": "6023202200007530",
+      "publicacao": "2024-02-08",
+      "reajustes": 841632.12,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 6890013.81,
+      "vigencia": "2027-02-08"
+    },
+    {
+      "aditamentos": 7470400.0,
+      "assinatura": "2026-01-16",
+      "empenhado": 11205600.0,
+      "liquidado": 10334053.33,
+      "modalidade": "Dispensa de Licitação",
+      "numero": "25/SMIT/2025",
+      "objeto": "Prestação de serviços continuados para Direção Técnica, Assistente de Direção e Atendimento ao Público através de postos de trabalho/dia e apoio administrativo para atendimento das Unidades do Programa Descomplica SP¿da Secretaria Municipal de Inovação e Tecnologia – SMIT",
+      "orgao": "Secretaria Municipal de Inovação e Tecnologia",
+      "pago": 9400253.33,
+      "processo": "6023202500024104",
+      "publicacao": "2026-01-16",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 3735200.0,
+      "vigencia": "2026-12-28"
+    },
+    {
+      "aditamentos": 844830.8,
+      "assinatura": null,
+      "empenhado": 901101.02,
+      "liquidado": 805613.06,
+      "modalidade": "Pregão",
+      "numero": "33968/2024",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE LIMPEZA, ASSEIO E CONSERVAÇÃO PREDIAL VISANDO À OBTENÇÃO DE ADEQUADAS CONDIÇÕES DE SALUBRIDADE E HIGIENE COM DISPONIBILIZAÇÃO DE MÃO DE OBRA E COM FORNECIMENTO DE MATERIAIS DE LIMPEZA, SABONETEIRAS, DISPENSER DE PAPEL, MÁQUINAS, UTENSÍLIOS E EQUIPAMENTOS INCLUINDO-SE DESINSETIZAÇÃO E DESRATIZAÇÃO A SEREM EXECUTADOS NAS INSTALAÇÕES DA SEDE DA SUBPREFEITURA DA CASA VERDE/CACHOEIRINHA, SITUADA NA AVENIDA ORDEM E PROGRESSO, 1001 – JARDIM DAS LARANJEIRAS – CEP 02518-130, pelo período de 12 (doze) meses, conforme especificações constantes do Anexo II – Termo de Referência - deste Edital",
+      "orgao": "Subprefeitura Casa Verde/Cachoeirinha",
+      "pago": 771990.54,
+      "processo": "6033202400027734",
+      "publicacao": null,
+      "reajustes": 66750.46,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 390000.0,
+      "vigencia": "2027-10-21"
+    }
+  ],
+  "mes": 12,
+  "nome": "QUALITY SERVICE APOIO ADMINISTRATIVO LTDA",
+  "objetos": [
+    {
+      "descricao": "Contrato 25/SMIT/2025 - Emergencial - Prestação de serviços continuados para Direção Técnica, Assistente de Direção e Atendimento ao Público através de postos de trabalho/dia e apoio administrativo para atendimento das unidades do Programa Descomplica",
+      "empenhado": 11143346.67,
+      "empenhos": 6,
+      "orgaos": [
+        "Secretaria Municipal de Inovação e Tecnologia"
+      ]
+    },
+    {
+      "descricao": "Contrato nº 02/SMIT/2024 - Prestação de serviços continuados para Gestão, Direção Técnica, Assistente de Direção e Atendimento ao Público, para as unidades do Descomplica SP. - (Global)",
+      "empenhado": 2870839.05,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal de Inovação e Tecnologia"
+      ]
+    },
+    {
+      "descricao": "Contrato n° 02/SMIT/2024 Prestação de serviços continuados para Gestão, Direção Técnica, Assistente de Direção e Atendimento ao Público, para as unidades do Programa Descomplica SP",
+      "empenhado": 2607725.94,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal de Inovação e Tecnologia"
+      ]
+    },
+    {
+      "descricao": "Contrato n° 02/SMIT/2024 Prestação de serviços continuados para Gestão, Direção Técnica, Assistente de Direção e Atendimento ao Público, para as unidades do Programa Descomplica SP (Global)",
+      "empenhado": 1871588.91,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal de Inovação e Tecnologia"
+      ]
+    },
+    {
+      "descricao": "Contrato nº 06/SMIT/2021 - Prestação de serviços de atendimento ao público e de apoio administrativo, para a unidade Butantã do Programa Descomplica SP",
+      "empenhado": 312772.75,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal de Inovação e Tecnologia"
+      ]
+    },
+    {
+      "descricao": "Nota de Empenho 2026 - Contrato nº 023/SUB-CV/AJ/2024 para a prestação de serviços de limpeza, asseio e conservação predial, para o período de 01.01.2026 a 17.10.2026",
+      "empenhado": 277666.61,
+      "empenhos": 1,
+      "orgaos": [
+        "Subprefeitura Casa Verde/Limão/Cachoeirinha"
+      ]
+    },
+    {
+      "descricao": "Contrato nº 02/SMIT/2024 - Prestação de serviços continuados para Gestão, Direção Técnica, Assistente de Direção e Atendimento ao Público, para as unidades do Descomplica SP. - (Reajuste)",
+      "empenhado": 248475.8,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal de Inovação e Tecnologia"
+      ]
+    },
+    {
+      "descricao": "Contrato n° 02/SMIT/2024 Prestação de serviços continuados para Gestão, Direção Técnica, Assistente de Direção e Atendimento ao Público, para as unidades do Programa Descomplica SP - DEA 6023.2025/0002416-3",
+      "empenhado": 100782.57,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Inovação e Tecnologia"
+      ]
+    },
+    {
+      "descricao": "Prorrogação do Contrato 023/SUB-CV/AJ/2024 - Serviços de limpeza, asseio e conservação predial da sede da Subprefeitura Casa Verde/Limão/Cachoeirinha, por um período de 12 (doze) meses, passando a vigorar de 18/10/2026 a 17/10/2027 - Principal",
+      "empenhado": 79083.33,
+      "empenhos": 1,
+      "orgaos": [
+        "Subprefeitura Casa Verde/Limão/Cachoeirinha"
+      ]
+    },
+    {
+      "descricao": "Contrato n° 02/SMIT/2024 Prestação de serviços continuados para Gestão, Direção Técnica, Assistente de Direção e Atendimento ao Público, para as unidades do Programa Descomplica SP - DEA 6023.2025/0002417-1",
+      "empenhado": 26272.05,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Inovação e Tecnologia"
+      ]
+    },
+    {
+      "descricao": "Nota de Empenho 2026 - Contrato nº 023/SUB-CV/AJ/2024 para a prestação de serviços de limpeza, asseio e conservação predial, para o período de 01.01.2026 a 17.10.2026 - Reajuste",
+      "empenhado": 22214.41,
+      "empenhos": 1,
+      "orgaos": [
+        "Subprefeitura Casa Verde/Limão/Cachoeirinha"
+      ]
+    },
+    {
+      "descricao": "Repactuação complementar - Contrato 023/SUB-CV/AJ/2024 - Quality",
+      "empenhado": 22179.65,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2403",
+      "empenhado": 19181803.74,
+      "liquidado": 17160564.72,
+      "nome": "Manutenção e Operação do Descomplica SP",
+      "orgao": "Secretaria Municipal de Inovação e Tecnologia",
+      "pago": 15602901.75
+    },
+    {
+      "cod": "2100",
+      "empenhado": 409533.51,
+      "liquidado": 336225.2,
+      "nome": "Administração da Unidade",
+      "orgao": "Subprefeitura Casa Verde/Limão/Cachoeirinha",
+      "pago": 302602.68
+    },
+    {
+      "cod": "2100",
+      "empenhado": 22179.65,
+      "liquidado": 0.0,
+      "nome": "Administração da Unidade",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 0.0
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 19613516.9,
+      "liquidado": 17496789.92,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 15905504.43
+    },
+    {
+      "cod": "00.1.500.9006",
+      "empenhado": 0.0,
+      "liquidado": 0.0,
+      "nome": "Recursos destinados ao pagamento de concessionárias",
+      "pago": 0.0
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "23",
+      "empenhado": 19181803.74,
+      "liquidado": 17160564.72,
+      "nome": "Secretaria Municipal de Inovação e Tecnologia",
+      "pago": 15602901.75
+    },
+    {
+      "cod": "44",
+      "empenhado": 409533.51,
+      "liquidado": 336225.2,
+      "nome": "Subprefeitura Casa Verde/Limão/Cachoeirinha",
+      "pago": 302602.68
+    },
+    {
+      "cod": "12",
+      "empenhado": 22179.65,
+      "liquidado": 0.0,
+      "nome": "Secretaria Municipal das Subprefeituras",
+      "pago": 0.0
+    }
+  ],
+  "primeiro_empenho": "2026-01-27",
+  "tecnologia": {
+    "empenhado": 19181803.74,
+    "empenhos": 20,
+    "liquidado": 17160564.72,
+    "pago": 15602901.75
+  },
+  "total": {
+    "empenhado": 19613516.9,
+    "empenhos": 29,
+    "liquidado": 17496789.92,
+    "pago": 15905504.43
+  }
+}

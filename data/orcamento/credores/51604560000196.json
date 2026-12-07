@@ -1,0 +1,166 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": {
+      "empenhado": 3873622.14,
+      "liquidado": 644229.07,
+      "pago": 644229.07,
+      "pago_restos": 1695468.67
+    },
+    "2024": {
+      "empenhado": 61094781.26,
+      "liquidado": 52094781.26,
+      "pago": 52094781.26,
+      "pago_restos": 7844305.31
+    },
+    "2025": {
+      "empenhado": 110730413.4,
+      "liquidado": 99851360.77,
+      "pago": 99851360.77,
+      "pago_restos": 9522224.04
+    },
+    "2026": {
+      "empenhado": 129575907.9,
+      "liquidado": 107205326.45,
+      "pago": 107205326.45,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:28:30-03:00",
+  "cnpj": "51604560000196",
+  "contratos": [
+    {
+      "aditamentos": 7131427.72,
+      "assinatura": "2023-08-07",
+      "empenhado": 301228277.02,
+      "liquidado": 278857695.57,
+      "modalidade": "Pregão",
+      "numero": "032/SMSU2023",
+      "objeto": "Contratação de Serviço para implantação de vídeo monitoramento através de câmeras com analíticos, para visualização via plataforma web, contendo sistemas gerenciais de operação, que possibilite a integração com outros sistemas, com fornecimento de toda a estrutura, equipamentos e mão-de-obra necessária conforme quantidades e exigências.",
+      "orgao": "Secretaria Municipal de Segurança Urbana",
+      "pago": 278857695.57,
+      "processo": "6029202100152531",
+      "publicacao": "2023-08-08",
+      "reajustes": 14442634.56,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 588000000.0,
+      "vigencia": "2028-08-15"
+    }
+  ],
+  "mes": 12,
+  "nome": "CONSORCIO SMART CITY SP",
+  "objetos": [
+    {
+      "descricao": "Para atender despesas do TC nº 32/SMSU2023,ref. Contratação de Serviço para implantação de vídeo monitoramento através de câmeras com analíticos, para visualização via plataforma web, contendo sistemas gerenciais de operação - 01/01/26 a 31/08/26 (P)",
+      "empenhado": 79493466.37,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Segurança Urbana"
+      ]
+    },
+    {
+      "descricao": "Para atender despesas do TC nº 32/SMSU2023,ref. Contratação de Serviço para implantação de vídeo monitoramento através de câmeras com analíticos, para visualização via plataforma web, contendo sistemas gerenciais de operação - 01/09/26 a 31/12/2026 (P)",
+      "empenhado": 24296569.53,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Segurança Urbana"
+      ]
+    },
+    {
+      "descricao": "Para atender despesas do TC nº 32/SMSU2023,ref. Contratação de Serviço para implantação de vídeo monitoramento através de câmeras com analíticos, para visualização via plataforma web, contendo sistemas gerenciais de operação - 2026",
+      "empenhado": 18021299.67,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Segurança Urbana"
+      ]
+    },
+    {
+      "descricao": "Para atender despesas do TC nº 32/SMSU2023,ref. Contratação de Serviço para implantação de vídeo monitoramento através de câmeras com analíticos, para visualização via plataforma web, contendo sistemas gerenciais de operação - 01/01/26 a 26/06/2026 (R)",
+      "empenhado": 2865322.83,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Segurança Urbana"
+      ]
+    },
+    {
+      "descricao": "Para atender despesa no TC nº 32/SMSU/2023, ref. ao acréscimo no valor total dos seguintes itens: Integração Tipo 2 e 3, Horas de desenvolvimento de integrações/migração de sistemas/desenvolvimentos além do cronograma e Plataforma 1 - 13/02 a 31/12/2026.",
+      "empenhado": 2308280.55,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Segurança Urbana"
+      ]
+    },
+    {
+      "descricao": "Para atender despesas do TC nº 32/SMSU2023,ref. Contratação de Serviço para implantação de vídeo monitoramento através de câmeras com analíticos, para visualização via plataforma web, contendo sistemas gerenciais de operação 01/09 a 31/12/2026 (Reajuste)",
+      "empenhado": 1686682.38,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Segurança Urbana"
+      ]
+    },
+    {
+      "descricao": "Para atender despesas do TC nº 32/SMSU2023,ref. Contratação de Serviço para implantação de vídeo monitoramento através de câmeras com analíticos, para visualização via plataforma web, contendo sistemas gerenciais de operação 27/06 a 31/08/2026 (Reajuste)",
+      "empenhado": 904286.57,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Segurança Urbana"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2199",
+      "empenhado": 129575907.9,
+      "liquidado": 107205326.45,
+      "nome": "Manutenção e Operação de Redes de Monitoramento Remoto para Segurança",
+      "orgao": "Secretaria Municipal de Segurança Urbana",
+      "pago": 107205326.45
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 84667069.75,
+      "liquidado": 80655905.0,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 80655905.0
+    },
+    {
+      "cod": "00.1.501.9001",
+      "empenhado": 44908838.15,
+      "liquidado": 26549421.45,
+      "nome": "Outros Recursos não Vinculados",
+      "pago": 26549421.45
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "38",
+      "empenhado": 129575907.9,
+      "liquidado": 107205326.45,
+      "nome": "Secretaria Municipal de Segurança Urbana",
+      "pago": 107205326.45
+    }
+  ],
+  "primeiro_empenho": "2026-01-23",
+  "tecnologia": {
+    "empenhado": 129575907.9,
+    "empenhos": 7,
+    "liquidado": 107205326.45,
+    "pago": 107205326.45
+  },
+  "total": {
+    "empenhado": 129575907.9,
+    "empenhos": 7,
+    "liquidado": 107205326.45,
+    "pago": 107205326.45
+  }
+}

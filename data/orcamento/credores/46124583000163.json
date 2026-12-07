@@ -1,0 +1,287 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": {
+      "empenhado": 3866818.86,
+      "liquidado": 0.0,
+      "pago": 0.0,
+      "pago_restos": 3182682.49
+    },
+    "2023": {
+      "empenhado": 21037486.01,
+      "liquidado": 17330906.92,
+      "pago": 17330906.92,
+      "pago_restos": 3528623.15
+    },
+    "2024": {
+      "empenhado": 26437157.28,
+      "liquidado": 23537566.83,
+      "pago": 23537566.83,
+      "pago_restos": 2680426.32
+    },
+    "2025": {
+      "empenhado": 31489516.0,
+      "liquidado": 28419064.04,
+      "pago": 28419064.04,
+      "pago_restos": 2896711.09
+    },
+    "2026": {
+      "empenhado": 34670822.58,
+      "liquidado": 27516690.07,
+      "pago": 22228780.56,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:35:15-03:00",
+  "cnpj": "46124583000163",
+  "contratos": [
+    {
+      "aditamentos": 54605066.7,
+      "assinatura": "2022-10-27",
+      "empenhado": 55194917.52,
+      "liquidado": 52625583.18,
+      "modalidade": "Pregão",
+      "numero": "170/SMSUB/COGEL/2022",
+      "objeto": "Serviços especializados para Implantação e Sustentação do Sistema Integrado de Monitoramento dos Serviços de Zeladoria",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 50235504.72,
+      "processo": "6012202200102304",
+      "publicacao": "2022-11-04",
+      "reajustes": 1571844.17,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 11419157.4,
+      "vigencia": "2027-11-01"
+    },
+    {
+      "aditamentos": 30105225.36,
+      "assinatura": "2022-10-27",
+      "empenhado": 31573582.76,
+      "liquidado": 30138514.69,
+      "modalidade": "Pregão",
+      "numero": "157/SMSUB/COGEL/2022",
+      "objeto": "Serviços de Sustentação de TIC",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 28136094.13,
+      "processo": "6012202200081528",
+      "publicacao": "2022-11-09",
+      "reajustes": 899749.2,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 7109933.04,
+      "vigencia": "2027-11-01"
+    },
+    {
+      "aditamentos": 14613065.13,
+      "assinatura": "2024-08-05",
+      "empenhado": 18142044.66,
+      "liquidado": 15854725.72,
+      "modalidade": "Pregão",
+      "numero": "115/SMSUB/COGEL/2024",
+      "objeto": "Contratação de Empresa para Prestação de Serviços Tecnológicos de Sustentação, Manutenção e Evolução do Sistema",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 15300670.78,
+      "processo": "6012202400118697",
+      "publicacao": "2024-08-08",
+      "reajustes": 646542.67,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 8850000.0,
+      "vigencia": "2027-08-06"
+    },
+    {
+      "aditamentos": 9604456.8,
+      "assinatura": "2022-11-08",
+      "empenhado": 9797608.78,
+      "liquidado": 9324140.83,
+      "modalidade": "Pregão",
+      "numero": "186/SMSUB/COGEL/2022",
+      "objeto": "Serviços de suporte no uso, manutenção adaptativa e manutenção evolutiva no sistema informatizado Painel Zeladoria",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 9111186.73,
+      "processo": "6012202200111516",
+      "publicacao": "2022-11-12",
+      "reajustes": 287447.36,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 2267998.8,
+      "vigencia": "2027-12-15"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2025-12-22",
+      "empenhado": 5083198.37,
+      "liquidado": 3832354.95,
+      "modalidade": "Concorrência",
+      "numero": "115/SMSUB/COGEL/2025",
+      "objeto": "Contratação de empresa para monitoramento técnico in loco das obras e serviços de infraestrutura urbana realizados por concessionárias e permissionárias nas vias públicas do Município de São Paulo, com apoio de sistema informatizado de otimização que possibilite o registro, o controle e a análise das intervenções, assegurando a conformidade com as normas técnicas e regulamentações municipais vigentes.",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 3404350.12,
+      "processo": "6012202500224812",
+      "publicacao": "2025-12-26",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Consórcio",
+      "valor_principal": 5918354.08,
+      "vigencia": "2026-12-22"
+    }
+  ],
+  "mes": 12,
+  "nome": "INTELICITY INFORMATICA RASTREAMENTO E TELEMETRIA LTDA",
+  "objetos": [
+    {
+      "descricao": "CONVIAS - SERVIÇOS ESPECIALIZADOS PARA IMPLANTAÇÃO E SUSTENTAÇÃO DO SISTEMA INTEGRADO DE MONITORAMENTO DA ZELADORIA URBANA NO MUNICÍPIO BASEADO EM VISÃO COMPUTACIONAL COM SENSORES INSTALADOS EM VEÍCULOS - SGZ.",
+      "empenhado": 12021276.36,
+      "empenhos": 5,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "CONVIAS - Serviços de sustentação, manutenção e evolução para Sistemas de Gestão de Infraestrutura Urbana - Geoinfra.",
+      "empenhado": 4814188.75,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "Serviço de Sustentação de Sistema de Informação destinado a avaliação continuada de pavimentos das vias",
+      "empenhado": 3991883.95,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "CONVIAS - Serviço de Sustentação de Sistema de Informação destinado a avaliação continuada de pavimentos das vias",
+      "empenhado": 3746533.48,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "CONVIAS - Serviços de sustentação, manutenção e evolução para Sistemas de Gestão de Infraestrutura Urbana - Geoinfra",
+      "empenhado": 3085445.27,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "COPLAN - Serviços de suporte, manutenção, adaptativa e evolutiva no sistema informatizado denominado de painel zeladoria",
+      "empenhado": 2603008.95,
+      "empenhos": 4,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "CONVIAS - SERVIÇOS ESPECIALIZADOS PARA IMPLANTAÇÃO E SUSTENTAÇÃO DO SISTEMA INTEGRADO DE MONITORAMENTO DA ZELADORIA URBANA NO MUNICÍPIO BASEADO EM VISÃO COMPUTACIONAL COM SENSORES INSTALADOS EM VEÍCULOS - SGZ",
+      "empenhado": 2424347.05,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "CONVIAS - Monitoramento técnico “in loco” das obras e serviços de infraestrutura urbana realizados por concessionárias e permissionárias nas vias públicas do Município de São Paulo.",
+      "empenhado": 1484398.1,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "CONVIAS - Serviço de Sustentação de Sistemas de Informação destinados a avaliação continuada de pavimentos das vias",
+      "empenhado": 371385.84,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "CONVIAS - Contratação dos Serviços especializados para Implantação e Sustentação do Sistema Integrado de Monitoramento da Zeladoria Urbana do Município - GEOBOX",
+      "empenhado": 74103.23,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "CONVIAS - Monitoramento técnico “in loco” das obras e serviços de infraestrutura urbana realizados por concessionárias e permissionárias nas vias públicas do Município de São Paulo",
+      "empenhado": 54251.6,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 25022369.61,
+      "liquidado": 19692248.38,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 16535160.88
+    },
+    {
+      "cod": "1137",
+      "empenhado": 8109803.27,
+      "liquidado": 6674735.2,
+      "nome": "Pavimentação e Recapeamento de Vias",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 4672314.64
+    },
+    {
+      "cod": "2341",
+      "empenhado": 1538649.7,
+      "liquidado": 1149706.49,
+      "nome": "Manutenção de Vias e Áreas Públicas",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 1021305.04
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 26561019.31,
+      "liquidado": 20841954.87,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 17556465.92
+    },
+    {
+      "cod": "00.1.500.0003",
+      "empenhado": 8109803.27,
+      "liquidado": 6674735.2,
+      "nome": "Campo de Marte",
+      "pago": 4672314.64
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "12",
+      "empenhado": 34670822.58,
+      "liquidado": 27516690.07,
+      "nome": "Secretaria Municipal das Subprefeituras",
+      "pago": 22228780.56
+    }
+  ],
+  "primeiro_empenho": "2026-01-20",
+  "tecnologia": {
+    "empenhado": 25022369.61,
+    "empenhos": 14,
+    "liquidado": 19692248.38,
+    "pago": 16535160.88
+  },
+  "total": {
+    "empenhado": 34670822.58,
+    "empenhos": 20,
+    "liquidado": 27516690.07,
+    "pago": 22228780.56
+  }
+}

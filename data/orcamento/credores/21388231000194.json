@@ -1,0 +1,161 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": {
+      "empenhado": 808075.64,
+      "liquidado": 400097.46,
+      "pago": 400097.46,
+      "pago_restos": 281886.85
+    },
+    "2022": {
+      "empenhado": 13905426.14,
+      "liquidado": 11617036.69,
+      "pago": 11617036.69,
+      "pago_restos": 2168933.44
+    },
+    "2023": {
+      "empenhado": 27103273.24,
+      "liquidado": 24494083.3,
+      "pago": 24494083.3,
+      "pago_restos": 2261979.62
+    },
+    "2024": {
+      "empenhado": 27615078.1,
+      "liquidado": 25292929.63,
+      "pago": 25292929.63,
+      "pago_restos": 2322148.47
+    },
+    "2025": {
+      "empenhado": 27865781.64,
+      "liquidado": 25543633.17,
+      "pago": 25543633.17,
+      "pago_restos": 2322148.47
+    },
+    "2026": {
+      "empenhado": 28529714.83,
+      "liquidado": 23715903.04,
+      "pago": 21308997.14,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:34:47-03:00",
+  "cnpj": "21388231000194",
+  "contratos": [
+    {
+      "aditamentos": 110288727.83,
+      "assinatura": "2022-06-07",
+      "empenhado": 122979497.13,
+      "liquidado": 118165685.34,
+      "modalidade": "Pregão",
+      "numero": "084/2022",
+      "objeto": "Serviços especializados no fornecimento de computação em nuvem pública, suporte técnico especializado de infraestrutura.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 115758779.44,
+      "processo": "6018202100744153",
+      "publicacao": "2022-06-09",
+      "reajustes": 2346689.94,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 20999980.68,
+      "vigencia": "2027-05-07"
+    }
+  ],
+  "mes": 12,
+  "nome": "NOXTEC SERVICOS LTDA",
+  "objetos": [
+    {
+      "descricao": "SMS - SERVIÇOS ESPECIALIZADOS NO FORNECIMENTO DE COMPUTAÇÃO EM NUVEM PÚBLICA, SUPORTE TÉCNICO ESPECIALIZADO DE INFRAESTRUTURA. - PERÍODO DE: 01/01 a 31/03/2026.",
+      "empenhado": 6966445.41,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - SERVIÇOS ESPECIALIZADOS NO FORNECIMENTO DE COMPUTAÇÃO EM NUVEM PÚBLICA, SUPORTE TÉCNICO ESPECIALIZADO DE INFRAESTRUTURA EM REGIME DE EMPREITADA. – PERÍODO DE: 08/06 A 07/09/2026. – 4ª PRORROGAÇÃO.",
+      "empenhado": 6966445.41,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - SERVIÇOS ESPECIALIZADOS NO FORNECIMENTO DE COMPUTAÇÃO EM NUVEM PÚBLICA, SUPORTE TÉCNICO ESPECIALIZADO DE INFRAESTRUTURA. - PERÍODO DE: 01/04 a 07/06/2026 - 3º PRORROGAÇÃO.",
+      "empenhado": 5186131.58,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - SERVIÇOS ESPECIALIZADOS NO FORNECIMENTO DE COMPUTAÇÃO EM NUVEM PÚBLICA, SUPORTE TÉCNICO ESPECIALIZADO DE INFRAESTRUTURA EM REGIME DE EMPREITADA. – PERÍODO DE: 08/09 A 07/11/2026. – 4.2ª PRORROGAÇÃO.",
+      "empenhado": 4813811.8,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - SERVIÇOS ESPECIALIZADOS NO FORNECIMENTO DE COMPUTAÇÃO EM NUVEM PÚBLICA, SUPORTE TÉCNICO ESPECIALIZADO DE INFRAESTRUTURA EM REGIME DE EMPREITADA. – PERÍODO DE: 08/11 A 31/12/2026. – 4.3ª PRORROGAÇÃO.",
+      "empenhado": 4252200.42,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - SERVIÇOS ESPECIALIZADOS NO FORNECIMENTO DE COMPUTAÇÃO EM NUVEM PÚBLICA, SUPORTE TÉCNICO ESPECIALIZADO DE INFRAESTRUTURA EM REGIME DE EMPREITADA. – PERÍODO DE: 06/05 A 07/09/2026. – 3º REAJUSTE.",
+      "empenhado": 344680.21,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 28529714.83,
+      "liquidado": 23715903.04,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 21308997.14
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 28529714.83,
+      "liquidado": 23715903.04,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 21308997.14
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "84",
+      "empenhado": 28529714.83,
+      "liquidado": 23715903.04,
+      "nome": "Fundo Municipal de Saúde",
+      "pago": 21308997.14
+    }
+  ],
+  "primeiro_empenho": "2026-01-23",
+  "tecnologia": {
+    "empenhado": 28529714.83,
+    "empenhos": 6,
+    "liquidado": 23715903.04,
+    "pago": 21308997.14
+  },
+  "total": {
+    "empenhado": 28529714.83,
+    "empenhos": 6,
+    "liquidado": 23715903.04,
+    "pago": 21308997.14
+  }
+}

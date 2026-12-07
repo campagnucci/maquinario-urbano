@@ -1,0 +1,146 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": {
+      "empenhado": 6945.96,
+      "liquidado": 6945.96,
+      "pago": 6945.96,
+      "pago_restos": 0.0
+    },
+    "2023": null,
+    "2024": null,
+    "2025": {
+      "empenhado": 5809848.58,
+      "liquidado": 0.0,
+      "pago": 0.0,
+      "pago_restos": 5809848.58
+    },
+    "2026": {
+      "empenhado": 20338313.76,
+      "liquidado": 0.0,
+      "pago": 0.0,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:36:41-03:00",
+  "cnpj": "28584157000392",
+  "contratos": [
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 20336280.0,
+      "liquidado": 0.0,
+      "modalidade": "Pregão",
+      "numero": "33295/2026",
+      "objeto": "Aquisição de equipamentos integrantes da solução de projeção multimídia – Sala de Aula Digital, destinados à reposição de equipamentos furtados ou danificados e classificados como inservíveis nas Unidades Educacionais da Rede Municipal de Ensino.",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 0.0,
+      "processo": "6016202601179024",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 20336280.0,
+      "vigencia": null
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 2033.76,
+      "liquidado": 0.0,
+      "modalidade": "Pregão",
+      "numero": "27976/2026",
+      "objeto": "Aquisição de 02 Monitores para Computador LED 27 - Ata de RP. nº 00265/2026 - MD/COMAR/GAP/PA.",
+      "orgao": "Subprefeitura Vila Maria/Vila Guilherme",
+      "pago": 0.0,
+      "processo": "6058202600016252",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho Fornecimento de Bens de Consumo e/ou Permanente",
+      "valor_principal": 2033.76,
+      "vigencia": null
+    }
+  ],
+  "mes": 12,
+  "nome": "METDATA TECNOLOGIA DA INFORMACAO LTDA",
+  "objetos": [
+    {
+      "descricao": "INFORMATICA-EQUIPAMENTOS PROJEÇÃO-COTIC",
+      "empenhado": 20336280.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "Monitores para Computador LED 27\" - Ata de RP. nº 00265/2026 - Ministério da Defesa - Comando da Aeronáutica - Grupo de Apoio de Belém",
+      "empenhado": 2033.76,
+      "empenhos": 1,
+      "orgaos": [
+        "Subprefeitura Vila Maria/Vila Guilherme"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2818",
+      "empenhado": 20336280.0,
+      "liquidado": 0.0,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 0.0
+    },
+    {
+      "cod": "2818",
+      "empenhado": 2033.76,
+      "liquidado": 0.0,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Subprefeitura Vila Maria/Vila Guilherme",
+      "pago": 0.0
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 20338313.76,
+      "liquidado": 0.0,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 0.0
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "16",
+      "empenhado": 20336280.0,
+      "liquidado": 0.0,
+      "nome": "Secretaria Municipal de Educação",
+      "pago": 0.0
+    },
+    {
+      "cod": "47",
+      "empenhado": 2033.76,
+      "liquidado": 0.0,
+      "nome": "Subprefeitura Vila Maria/Vila Guilherme",
+      "pago": 0.0
+    }
+  ],
+  "primeiro_empenho": "2026-09-03",
+  "tecnologia": {
+    "empenhado": 20338313.76,
+    "empenhos": 2,
+    "liquidado": 0.0,
+    "pago": 0.0
+  },
+  "total": {
+    "empenhado": 20338313.76,
+    "empenhos": 2,
+    "liquidado": 0.0,
+    "pago": 0.0
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": {
+      "empenhado": 85668.26,
+      "liquidado": 77943.24,
+      "pago": 77943.24,
+      "pago_restos": 7232.18
+    },
+    "2016": {
+      "empenhado": 74684.33,
+      "liquidado": 69195.31,
+      "pago": 69195.31,
+      "pago_restos": 5488.93
+    },
+    "2017": {
+      "empenhado": 68466.81,
+      "liquidado": 62689.03,
+      "pago": 62689.03,
+      "pago_restos": 5777.78
+    },
+    "2018": {
+      "empenhado": 13674.08,
+      "liquidado": 13674.08,
+      "pago": 13674.08,
+      "pago_restos": 0.0
+    },
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": {
+      "empenhado": 2346353.75,
+      "liquidado": 1608005.67,
+      "pago": 1608005.67,
+      "pago_restos": 735403.75
+    },
+    "2025": {
+      "empenhado": 16614876.1,
+      "liquidado": 13136950.16,
+      "pago": 13136950.16,
+      "pago_restos": 3447267.84
+    },
+    "2026": {
+      "empenhado": 21392403.52,
+      "liquidado": 17701783.68,
+      "pago": 15943484.51,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:39:34-03:00",
+  "cnpj": "04238297000189",
+  "contratos": [
+    {
+      "aditamentos": 72666126.0,
+      "assinatura": "2024-04-30",
+      "empenhado": 31626595.66,
+      "liquidado": 29052115.92,
+      "modalidade": "Pregão",
+      "numero": "042/2024",
+      "objeto": "CONTRATAÇÃO DE SERVIÇO CORPORATIVO DE TELEFONIA EM NUVEM, ABRANGENDO INSTALAÇÃO DE COMPONENTES NA PREMISSA DO CONTRATANTE, MANUTENÇÃO PREVENTIVA E CORRETIVA DO SISTEMA, TRÁFEGO TELEFÔNICO ATRAVÉS DE ENTRONCAMENTO VOIP(SIP), SOFTWARE DE GESTÃO, APARELHOS TELEFÔNICOS IP, CLIENTES E APLICATIVOS DE COMUNICAÇÃO MULTIMÍDIA E MÓDULOS DE SOBREVIVÊNCIA TELEFÔNICA PARA ATENDER AS NECESSIDADES DE COMUNICAÇÃO E MOBILIDADE CORPORATIVA DAS DEPENDÊNCIAS DA CONTRATADA E SUAS RESPECTIVAS UNIDADES.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 27784350.42,
+      "processo": "6018202300868115",
+      "publicacao": "2024-05-02",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 36333063.0,
+      "vigencia": "2027-04-30"
+    },
+    {
+      "aditamentos": 5838236.04,
+      "assinatura": "2025-07-30",
+      "empenhado": 8270834.39,
+      "liquidado": 7297791.05,
+      "modalidade": "Pregão",
+      "numero": "051/2025",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM TECNOLOGIA E SERVIÇOS DE CONTACT CENTER PARA CENTRAL DE REGULAÇÃO DE URGÊNCIAS DO SERVIÇO DE ATENDIMENTO MÓVEL DE URGÊNCIA (SAMU-192 SÃO PAULO)",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 6811272.38,
+      "processo": "6018202500548041",
+      "publicacao": "2025-07-31",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 5838236.04,
+      "vigencia": "2027-07-30"
+    },
+    {
+      "aditamentos": 866671.46,
+      "assinatura": "2022-06-01",
+      "empenhado": 1101256.29,
+      "liquidado": 1043989.17,
+      "modalidade": "Pregão",
+      "numero": "09/2022-SGM ",
+      "objeto": "Contratação de empresa especializada na prestação de serviços de Locação de sistema Central de PABX com DDR, aparelhos telefônicos e URA, para atender as necessidades da Sede do Governo Municipal, conforme condições e especificações contidas no Termo de Referência.",
+      "orgao": "Secretaria do Governo Municipal",
+      "pago": 1043989.17,
+      "processo": "6011202200003319",
+      "publicacao": "2022-06-03",
+      "reajustes": 35374.62,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 222000.0,
+      "vigencia": "2026-12-12"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 57258.33,
+      "liquidado": 0.0,
+      "modalidade": "Pregão",
+      "numero": "35698/2026",
+      "objeto": "Contratação de empresa especializada na prestação de serviços de Locação de Sistema de Central de PABX Híbrido com DDR, fornecimento de aparelhos telefônicos (analógicos e digitais) sob demanda e URA, instalação, gerenciamento e manutenção, para atender as necessidades da Sede do Governo Municipal, conforme especificações e condições constantes no termo de referência.",
+      "orgao": "Secretaria do Governo Municipal",
+      "pago": 0.0,
+      "processo": "6011202600015772",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 458066.64,
+      "vigencia": null
+    },
+    {
+      "aditamentos": 97992.0,
+      "assinatura": "2023-11-13",
+      "empenhado": 150347.57,
+      "liquidado": 129806.26,
+      "modalidade": "Pregão",
+      "numero": "078/SMC-G/2023",
+      "objeto": "Contratação de empresa para Locação de Central de PABX e Aparelhos analógicos de telefonia de mesa para o Centro Cultural São Paulo e para o o Edifício Sampaio Moreira.",
+      "orgao": "Secretaria Municipal de Cultura",
+      "pago": 119602.3,
+      "processo": "6025202300193477",
+      "publicacao": "2023-11-17",
+      "reajustes": 8619.47,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 48996.0,
+      "vigencia": "2026-12-04"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2024-12-12",
+      "empenhado": 77241.4,
+      "liquidado": 69211.4,
+      "modalidade": "Pregão",
+      "numero": "437/SMDHC/2024",
+      "objeto": "Prestação de Serviços por empresa especializada em locação de Sistema PABX (Private Automatic Branch Exchange), com DDR, incluídos os serviços de instalação, gerenciamento e manutenção, visando atender as necessidades da Secretaria Municipal de Direitos Humanos e Cidadania – SMDHC e da Casa da Mulher Brasileira – CMB.",
+      "orgao": "Secretaria Municipal de Direitos Humanos e Cidadania",
+      "pago": 65196.4,
+      "processo": "6074202400026081",
+      "publicacao": "2024-12-23",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 144540.0,
+      "vigencia": "2028-01-28"
+    }
+  ],
+  "mes": 12,
+  "nome": "3CORP TECHNOLOGY INFRAESTRUTURA DE TELECOM LTDA",
+  "objetos": [
+    {
+      "descricao": "SMS - CONTRATAÇÃO DE SERVIÇO CORPORATIVO DE TELEFONIA EM NUVEM, INSTALAÇÃO DE COMPONENTES NA PREMISSA DO CONTRATANTE, MANUTENÇÃO PREVENTIVA E CORRETIVA DO SISTEMA. - PERÍODO 01/05 A 31/12/2026 - 2ª PRORROGAÇÃO",
+      "empenhado": 9471682.99,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - CONTRATAÇÃO DE SERVIÇO CORPORATIVO DE TELEFONIA EM NUVEM, INSTALAÇÃO DE COMPONENTES NA PREMISSA DO CONTRATANTE, MANUTENÇÃO PREVENTIVA E CORRETIVA DO SISTEMA. - PERÍODO DE: 01/01 a 31/03/2026.",
+      "empenhado": 3742929.75,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/SAMU - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM TECNOLOGIA E SERVIÇOS DE CONTACT CENTER PARACENTRAL DE REGULAÇÃO DE URGÊNCIAS DO SERVIÇO DE ATENDIMENTO MÓVEL DE URGÊNCIA (SAMU-192 SÃO PAULO). PERÍODO DE: 01/01 a 30/07/2026.",
+      "empenhado": 3405637.69,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/SAMU - EMPRESA ESPECIALIZADA EM TECNOLOGIA E SERVIÇOS DE CONTACT CENTER PARA CENTRAL DE REGULAÇÃO DE URGÊNCIAS DO SERVIÇO DE ATENDIMENTO MÓVEL DE URGÊNCIA (SAMU-192 SÃO PAULO). – PERÍODO DE: 31/07 A 31/12/2026. – 1ª PRORROGAÇÃO.",
+      "empenhado": 2432598.35,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - CONTRATAÇÃO DE SERVIÇO CORPORATIVO DE TELEFONIA EM NUVEM, INSTALAÇÃO DE COMPONENTES NA PREMISSA DO CONTRATANTE, MANUTENÇÃO PREVENTIVA E CORRETIVA DO SISTEMA. - PERÍODO DE: 01/04 a 30/04/2026.",
+      "empenhado": 1248015.25,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - CONTRATAÇÃO DE SERVIÇO CORPORATIVO DE TELEFONIA EM NUVEM, INSTALAÇÃO DE COMPONENTES NA PREMISSA DO CONTRATANTE, MANUTENÇÃO PREVENTIVA E CORRETIVA DO SISTEMA – COMPLEMENTO 2026.",
+      "empenhado": 698000.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "Prestação de serviços de Locação de Sistema Central de PABX com DDR, aparelhos telefônicos e URA, para atender as necessidades da Sede do Governo Municipal. (Fev/26 a Mai/26)",
+      "empenhado": 103090.1,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria do Governo Municipal"
+      ]
+    },
+    {
+      "descricao": "Prestação de serviços de Locação de Sistema Central de PABX com DDR, aparelhos telefônicos e URA, para atender as necessidades da Sede do Governo Municipal. (01/06 a 05/06/2026)",
+      "empenhado": 103090.1,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria do Governo Municipal"
+      ]
+    },
+    {
+      "descricao": "Prestação de serviços de Locação de Sistema Central de PABX com DDR, aparelhos telefônicos e URA, para atender as necessidades da Sede do Governo Municipal.",
+      "empenhado": 103090.1,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria do Governo Municipal"
+      ]
+    },
+    {
+      "descricao": "Prestação de serviços de Locação de Sistema Central de PABX com DDR, aparelhos telefônicos e URA, para atender as necessidades da Sede do Governo Municipal. (06 a 30/06/2026)",
+      "empenhado": 74715.18,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria do Governo Municipal"
+      ]
+    },
+    {
+      "descricao": "Prestação de serviços de Locação de Sistema Central de PABX com DDR, aparelhos telefônicos e URA, para atender as necessidades da Sede do Governo Municipal. (01/07 a 31/08)",
+      "empenhado": 74715.18,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria do Governo Municipal"
+      ]
+    },
+    {
+      "descricao": "Prestação de serviços de Locação de Sistema Central de PABX com DDR, aparelhos telefônicos e URA, para atender as necessidades da Sede do Governo Municipal. (01 a 05/09/2026)",
+      "empenhado": 74715.18,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria do Governo Municipal"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 15160627.99,
+      "liquidado": 12586148.25,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 11318382.75
+    },
+    {
+      "cod": "2514",
+      "empenhado": 5838236.04,
+      "liquidado": 4865192.7,
+      "nome": "Manutenção e Operação de Serviço de Atendimento Médico de Urgência (SA",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 4378674.03
+    },
+    {
+      "cod": "2103",
+      "empenhado": 309778.79,
+      "liquidado": 195253.34,
+      "nome": "Administração do Edifício Matarazzo",
+      "orgao": "Secretaria do Governo Municipal",
+      "pago": 195253.34
+    },
+    {
+      "cod": "2100",
+      "empenhado": 36703.2,
+      "liquidado": 30586.0,
+      "nome": "Administração da Unidade",
+      "orgao": "Secretaria Municipal de Direitos Humanos e Cidadania",
+      "pago": 27527.4
+    },
+    {
+      "cod": "2100",
+      "empenhado": 20043.0,
+      "liquidado": 11745.91,
+      "nome": "Administração da Unidade",
+      "orgao": "Secretaria Municipal de Cultura",
+      "pago": 11745.91
+    },
+    {
+      "cod": "2434",
+      "empenhado": 15537.7,
+      "liquidado": 3293.48,
+      "nome": "Manutenção e Operação do Centro Cultural São Paulo",
+      "orgao": "Secretaria Municipal de Cultura",
+      "pago": 3293.48
+    },
+    {
+      "cod": "2053",
+      "empenhado": 11476.8,
+      "liquidado": 9564.0,
+      "nome": "Manutenção e Operação da Casa da Mulher Brasileira",
+      "orgao": "Secretaria Municipal de Direitos Humanos e Cidadania",
+      "pago": 8607.6
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 17986765.83,
+      "liquidado": 14296146.99,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 12537847.82
+    },
+    {
+      "cod": "02.1.600.1168",
+      "empenhado": 3405637.69,
+      "liquidado": 3405636.69,
+      "nome": "FMS CUSTEIO SUS",
+      "pago": 3405636.69
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "84",
+      "empenhado": 20998864.03,
+      "liquidado": 17451340.95,
+      "nome": "Fundo Municipal de Saúde",
+      "pago": 15697056.78
+    },
+    {
+      "cod": "11",
+      "empenhado": 309778.79,
+      "liquidado": 195253.34,
+      "nome": "Secretaria do Governo Municipal",
+      "pago": 195253.34
+    },
+    {
+      "cod": "34",
+      "empenhado": 48180.0,
+      "liquidado": 40150.0,
+      "nome": "Secretaria Municipal de Direitos Humanos e Cidadania",
+      "pago": 36135.0
+    },
+    {
+      "cod": "25",
+      "empenhado": 35580.7,
+      "liquidado": 15039.39,
+      "nome": "Secretaria Municipal de Cultura",
+      "pago": 15039.39
+    }
+  ],
+  "primeiro_empenho": "2026-01-22",
+  "tecnologia": {
+    "empenhado": 15160627.99,
+    "empenhos": 4,
+    "liquidado": 12586148.25,
+    "pago": 11318382.75
+  },
+  "total": {
+    "empenhado": 21392403.52,
+    "empenhos": 19,
+    "liquidado": 17701783.68,
+    "pago": 15943484.51
+  }
+}

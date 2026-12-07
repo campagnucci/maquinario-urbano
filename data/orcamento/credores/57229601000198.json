@@ -1,0 +1,420 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": {
+      "empenhado": 29893.0,
+      "liquidado": 23914.4,
+      "pago": 23914.4,
+      "pago_restos": 5978.6
+    },
+    "2016": null,
+    "2017": {
+      "empenhado": 14191.44,
+      "liquidado": 0.0,
+      "pago": 0.0,
+      "pago_restos": 14191.44
+    },
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": {
+      "empenhado": 3420118.42,
+      "liquidado": 1377940.7,
+      "pago": 1377940.7,
+      "pago_restos": 670820.57
+    },
+    "2024": {
+      "empenhado": 15359019.27,
+      "liquidado": 13102269.05,
+      "pago": 13102269.05,
+      "pago_restos": 1947994.72
+    },
+    "2025": {
+      "empenhado": 16474592.2,
+      "liquidado": 13480135.09,
+      "pago": 13480135.09,
+      "pago_restos": 2946676.32
+    },
+    "2026": {
+      "empenhado": 17707343.12,
+      "liquidado": 14002829.0,
+      "pago": 12602546.1,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:38:06-03:00",
+  "cnpj": "57229601000198",
+  "contratos": [
+    {
+      "aditamentos": 15715032.0,
+      "assinatura": "2024-09-17",
+      "empenhado": 17762115.96,
+      "liquidado": 16418069.56,
+      "modalidade": "Pregão",
+      "numero": "104/2024",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE MONITORAMENTO DE AMBIENTE TECNOLÓGICO, ATRAVÉS DE NOC (NETWORK OPERATIONS CENTER) PARA MONITORAMENTO DE EQUIPAMENTOS DE TECNOLOGIA DA REDE DA SECRETARIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE SÃO PAULO.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 15746046.36,
+      "processo": "6018202301063730",
+      "publicacao": "2024-09-19",
+      "reajustes": 429606.32,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 7650753.6,
+      "vigencia": "2027-09-17"
+    },
+    {
+      "aditamentos": 15736200.0,
+      "assinatura": "2023-10-02",
+      "empenhado": 16747464.17,
+      "liquidado": 15860614.17,
+      "modalidade": "Pregão",
+      "numero": "153/2023",
+      "objeto": "Prestação de serviço para fornecimento de equipamentos de rede wireless com suporte, manutenção e solução de gerenciamento.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 15417189.17,
+      "processo": "6018202300717699",
+      "publicacao": "2023-10-06",
+      "reajustes": 169694.17,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 5246700.0,
+      "vigencia": "2027-10-02"
+    },
+    {
+      "aditamentos": 8763179.04,
+      "assinatura": "2023-08-22",
+      "empenhado": 9378686.26,
+      "liquidado": 8883884.26,
+      "modalidade": "Não Aplicável",
+      "numero": "117/2023",
+      "objeto": "FORNECIMENTO DE EQUIPAMENTOS DE REDE WIRELESS, ACCESS POINTS, NA MODALIDADE SERVIÇO. COM SUPORTE, MANUTENÇÃO E SOLUÇÃO DE GERENCIAMENTO",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 8636483.26,
+      "processo": "6018202300658986",
+      "publicacao": "2023-08-23",
+      "reajustes": 8754.59,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 2996915.04,
+      "vigencia": "2027-08-22"
+    },
+    {
+      "aditamentos": 1169532.0,
+      "assinatura": "2023-11-28",
+      "empenhado": 1315683.04,
+      "liquidado": 1250709.04,
+      "modalidade": "Pregão",
+      "numero": "173/2023",
+      "objeto": "Fornecimento de equipamentos de Rede Wireless com suporte, manutenção e solução de gerenciamento para atender a Secretaria Municipal de Saúde.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 1218222.04,
+      "processo": "6018202300853886",
+      "publicacao": "2023-11-30",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 501342.24,
+      "vigencia": "2027-11-28"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 324840.0,
+      "liquidado": 0.0,
+      "modalidade": "Pregão",
+      "numero": "15753/2026",
+      "objeto": "Fornecimento de equipamentos Wireless, Access Point, na modalidade serviço, com suporte, manutenção, e solução de gerenciamento.",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "pago": 0.0,
+      "processo": "6027202600020048",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 1440992.0,
+      "vigencia": null
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 53362.4,
+      "liquidado": 0.0,
+      "modalidade": "Pregão",
+      "numero": "27070/2026",
+      "objeto": "Contratação de empresa especializada em Fornecimento de Equipamentos Wireless, Access Point, na Modalidade Serviço, com Suporte, Manutenção e Solução de Gerenciamento, do Fabricante HPE Aruba, por 36 (Trinta e Seis) meses, para atender a demanda da SMUL, por meio da Ata de Registro de Preço 07.12/2025 gerenciado pela PRODAM-SP S/A",
+      "orgao": "Secretaria Municipal de Urbanismo e Licenciamento",
+      "pago": 0.0,
+      "processo": "6068202600051087",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 580770.4,
+      "vigencia": null
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 499064.02,
+      "liquidado": 0.0,
+      "modalidade": "Pregão",
+      "numero": "22502/2026",
+      "objeto": "SMC/ Ata para aquisição de equipamentos de rede sem fio HPE Aruba (pontos de acesso, suportes de montagem, licenças de gerenciamento centralizado e switch PoE), visando atender as necessidades de infraestrutura de rede sem fio das unidades da Secretaria Municipal de Cultura e Economia Criativa",
+      "orgao": "Secretaria Municipal de Cultura",
+      "pago": 0.0,
+      "processo": "6025202600119817",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 499064.02,
+      "vigencia": null
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 26681.9,
+      "liquidado": 0.0,
+      "modalidade": "Pregão",
+      "numero": "36037/2026",
+      "objeto": "Contratação decorrente de Ata de Registro de Preços nº ARP-07.12/2025, para a contratação de empresa para fornecimento de equipamentos wireless, access point, na modalidade serviço, com suporte, manutenção, e solução de gerenciamento, do fabricante HPE ARUBA",
+      "orgao": "Secretaria Municipal de Mobilidade Urbana e Transporte - SMT",
+      "pago": 0.0,
+      "processo": "6020202600657056",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 290397.8,
+      "vigencia": null
+    },
+    {
+      "aditamentos": 118720.8,
+      "assinatura": "2024-11-19",
+      "empenhado": 99428.58,
+      "liquidado": 89535.18,
+      "modalidade": "Pregão",
+      "numero": "57/2024-SGM",
+      "objeto": "Carona Adesão à ARP 02.02/2023 - PRODAM- Locação de equipamentos para infraestrutura de rede.",
+      "orgao": "Secretaria do Governo Municipal",
+      "pago": 84588.48,
+      "processo": "6011202400030328",
+      "publicacao": "2024-11-21",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 62960.4,
+      "vigencia": "2027-11-19"
+    }
+  ],
+  "mes": 12,
+  "nome": "Telesul Telecomunicações Ltda",
+  "objetos": [
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇOS DE MONITORAMENTO DE AMBIENTE TECNOLÓGICO, ATRAVÉS DE NOC (NETWORK OPERATIONS CENTER) PARA MONITORAMENTO DE EQUIPAMENTOS DE TECNOLOGIA DA REDE DA SECRETARIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE SÃO PAULO. - PERÍODO DE: 18/09 a 31/12/2026. - 2ª PRORROGAÇÃO.",
+      "empenhado": 2307279.65,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇOS DE MONITORAMENTO DE AMBIENTE TECNOLÓGICO, ATRAVÉS DE NOC (NETWORK OPERATIONS CENTER) PARA MONITORAMENTO DE EQUIPAMENTOS DE TECNOLOGIA DA REDE DA SECRETARIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE SÃO PAULO. - PERÍODO DE: 01/06 a 17/09/2026. - 1.2ª PRORROGAÇÃO.",
+      "empenhado": 2273973.99,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERV. DE MONITORAMENTO DE AMBIENTE TECNOLÓGICO, ATRAVÉS DE NOC (NETWORK OPERATIONS CENTER) PARA MONITORAMENTO DE EQUIP. DE TECNOLOGIA DA REDE DA SMS. - PERÍODO DE: 01/01 a 31/03/2026.",
+      "empenhado": 1912688.4,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇO PARA FORNECIMENTO DE EQUIPAMENTOS DE REDE WIRELESS COM SUPORTE, MANUTENÇÃO E GERENCIAMENTO. – PERÍODO DE: 01/07 a 02/10/2026.",
+      "empenhado": 1359836.67,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - PRESTAÇÃO DE SERVIÇO PARA FORNECIMENTO DE EQUIPAMENTOS DE REDE WIRELESS COM SUPORTE, MANUTENÇÃO E GERENCIAMENTO - PRORROGAÇÃO - PERÍODO: 01/01 a 31/03/2026 – 02ª PRORROGAÇÃO.",
+      "empenhado": 1330275.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇO PARA FORNECIMENTO DE EQUIPAMENTOS DE REDE WIRELESS COM SUPORTE, MANUTENÇÃO E GERENCIAMENTO. – PERÍODO DE: 03/10 A 31/12/2026 – 3ª PRORROGAÇÃO.",
+      "empenhado": 1300713.33,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERV. DE MONITORAMENTO DE AMBIENTE TECNOLÓGICO, ATRAVÉS DE NOC (NETWORK OPERATIONS CENTER) PARA MONITORAMENTO DE EQUIP. DE TECNOLOGIA DA REDE DA SMS. - PERÍODO DE: 01/04 a 31/05/2026 - 1.2º PRORROGAÇÃO.",
+      "empenhado": 1275125.6,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇO PARA FORNECIMENTO DE EQUIPAMENTOS DE REDE WIRELESS COM SUPORTE, MANUTENÇÃO E SOLUÇÃO DE GERENCIAMENTO - 23/08 A 31/12/2026 - 3ª PRORROGAÇÃO.",
+      "empenhado": 1055577.6,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇO PARA FORNECIMENTO DE EQUIPAMENTOS DE REDE WIRELESS COM SUPORTE, MANUTENÇÃO E GERENCIAMENTO - PERÍODO: 01/04 a 31/05/2026 - 2º PRORROGAÇÃO.",
+      "empenhado": 886850.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - PRESTAÇÃO DE SERVIÇO PARA FORNECIMENTO DE EQUIPAMENTOS DE REDE WIRELESS COM SUPORTE, MANUTENÇÃO E SOLUÇÃO DE GERENCIAMENTO - PRORROGAÇÃO - 01/01 a 31/03/2026 – 02ª PRORROGAÇÃO.",
+      "empenhado": 742203.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇO PARA FORNECIMENTO DE EQUIPAMENTOS DE REDE WIRELESS COM SUPORTE, MANUTENÇÃO E SOLUÇÃO DE GERENCIAMENTO - 01/06 a 22/08/2026 - 2.1ª PRORROGAÇÃO.",
+      "empenhado": 676229.4,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇO PARA FORNECIMENTO DE EQUIPAMENTOS DE REDE WIRELESS COM SUPORTE, MANUTENÇÃO E SOLUÇÃO DE GERENCIAMENTO - 01/04 a 31/05/2026.",
+      "empenhado": 494802.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 16744034.4,
+      "liquidado": 13953362.0,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 12558025.8
+    },
+    {
+      "cod": "2818",
+      "empenhado": 499064.02,
+      "liquidado": 0.0,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Cultura",
+      "pago": 0.0
+    },
+    {
+      "cod": "2818",
+      "empenhado": 324840.0,
+      "liquidado": 0.0,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "pago": 0.0
+    },
+    {
+      "cod": "2818",
+      "empenhado": 59360.4,
+      "liquidado": 49467.0,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria do Governo Municipal",
+      "pago": 44520.3
+    },
+    {
+      "cod": "2818",
+      "empenhado": 53362.4,
+      "liquidado": 0.0,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Urbanismo e Licenciamento",
+      "pago": 0.0
+    },
+    {
+      "cod": "2818",
+      "empenhado": 26681.9,
+      "liquidado": 0.0,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Mobilidade Urbana e Transporte - SMT",
+      "pago": 0.0
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 17707343.12,
+      "liquidado": 14002829.0,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 12602546.1
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "84",
+      "empenhado": 16744034.4,
+      "liquidado": 13953362.0,
+      "nome": "Fundo Municipal de Saúde",
+      "pago": 12558025.8
+    },
+    {
+      "cod": "25",
+      "empenhado": 499064.02,
+      "liquidado": 0.0,
+      "nome": "Secretaria Municipal de Cultura",
+      "pago": 0.0
+    },
+    {
+      "cod": "27",
+      "empenhado": 324840.0,
+      "liquidado": 0.0,
+      "nome": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "pago": 0.0
+    },
+    {
+      "cod": "11",
+      "empenhado": 59360.4,
+      "liquidado": 49467.0,
+      "nome": "Secretaria do Governo Municipal",
+      "pago": 44520.3
+    },
+    {
+      "cod": "29",
+      "empenhado": 53362.4,
+      "liquidado": 0.0,
+      "nome": "Secretaria Municipal de Urbanismo e Licenciamento",
+      "pago": 0.0
+    },
+    {
+      "cod": "20",
+      "empenhado": 26681.9,
+      "liquidado": 0.0,
+      "nome": "Secretaria Municipal de Mobilidade Urbana e Transporte - SMT",
+      "pago": 0.0
+    }
+  ],
+  "primeiro_empenho": "2026-01-23",
+  "tecnologia": {
+    "empenhado": 17707343.12,
+    "empenhos": 28,
+    "liquidado": 14002829.0,
+    "pago": 12602546.1
+  },
+  "total": {
+    "empenhado": 17707343.12,
+    "empenhos": 28,
+    "liquidado": 14002829.0,
+    "pago": 12602546.1
+  }
+}

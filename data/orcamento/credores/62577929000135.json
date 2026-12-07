@@ -1,0 +1,392 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": {
+      "empenhado": 14770110.71,
+      "liquidado": 11769860.91,
+      "pago": 11769860.91,
+      "pago_restos": 2736224.52
+    },
+    "2016": {
+      "empenhado": 17016449.29,
+      "liquidado": 15112057.53,
+      "pago": 13723262.49,
+      "pago_restos": 2871264.08
+    },
+    "2017": {
+      "empenhado": 17432003.71,
+      "liquidado": 12613496.25,
+      "pago": 12613496.25,
+      "pago_restos": 4335230.43
+    },
+    "2018": {
+      "empenhado": 14577077.65,
+      "liquidado": 13653492.47,
+      "pago": 12332935.09,
+      "pago_restos": 2244142.56
+    },
+    "2019": {
+      "empenhado": 18948283.38,
+      "liquidado": 16129111.67,
+      "pago": 13407372.45,
+      "pago_restos": 4134240.0
+    },
+    "2020": {
+      "empenhado": 13206322.11,
+      "liquidado": 11433613.23,
+      "pago": 10551543.23,
+      "pago_restos": 1776722.84
+    },
+    "2021": {
+      "empenhado": 36139110.53,
+      "liquidado": 10384687.65,
+      "pago": 10384687.65,
+      "pago_restos": 20549877.8
+    },
+    "2022": {
+      "empenhado": 40234337.98,
+      "liquidado": 19900710.81,
+      "pago": 19896046.73,
+      "pago_restos": 10761050.68
+    },
+    "2023": {
+      "empenhado": 53024240.27,
+      "liquidado": 37170671.12,
+      "pago": 36627521.95,
+      "pago_restos": 11655830.75
+    },
+    "2024": {
+      "empenhado": 52194131.33,
+      "liquidado": 49085782.01,
+      "pago": 49085782.01,
+      "pago_restos": 2847114.51
+    },
+    "2025": {
+      "empenhado": 51525341.84,
+      "liquidado": 43368018.6,
+      "pago": 27892449.03,
+      "pago_restos": 23194929.85
+    },
+    "2026": {
+      "empenhado": 35339410.2,
+      "liquidado": 28161044.64,
+      "pago": 26322375.64,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:33:39-03:00",
+  "cnpj": "62577929000135",
+  "contratos": [
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2024-08-01",
+      "empenhado": 46236961.08,
+      "liquidado": 42715939.9,
+      "modalidade": "Dispensa de Licitação",
+      "numero": "16/SMT/2024",
+      "objeto": "Contratação da Companhia de Processamento de Dados do Estado de São Paulo – PRODESP, para Prestação de serviços técnicos especializados de informática, relativos ao acesso/cessão de informações do banco de dados do Departamento Estadual de Trânsito (DETRAN-SP), para o processamento de multas de trânsito sob circunscrição do Município de São Paulo - Autorização da Contratação.",
+      "orgao": "Secretaria Municipal de Mobilidade e Trânsito",
+      "pago": 41005884.26,
+      "processo": "6020202400396844",
+      "publicacao": "2024-08-19",
+      "reajustes": 6501967.77,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 130039355.4,
+      "vigencia": "2029-07-31"
+    },
+    {
+      "aditamentos": 32599645.21,
+      "assinatura": "2021-12-30",
+      "empenhado": 52657455.57,
+      "liquidado": 49656812.29,
+      "modalidade": "Dispensa de Licitação",
+      "numero": "438/SME/2021",
+      "objeto": "Serviços de Wi-fi as a service-Waas em 4.850 pontos",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 49656812.29,
+      "processo": "6016202101137497",
+      "publicacao": "2022-04-26",
+      "reajustes": 2305998.73,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 26505735.0,
+      "vigencia": "2026-12-30"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 18609517.01,
+      "liquidado": 18609517.01,
+      "modalidade": "Dispensa de Licitação",
+      "numero": "202/SMSUB/COGEL/2023",
+      "objeto": "TC Nº 202/SMSUB/COGEL/2023 - Desenvolvimento de Módulo complementar, denominado Módulo de Multas, que será parte integrante do sistema de gerenciamento de fiscalização - SGF.",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 18609517.01,
+      "processo": "6012202300049480",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 22595466.0,
+      "vigencia": "2024-08-13"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2025-12-01",
+      "empenhado": 19994014.16,
+      "liquidado": 19957669.88,
+      "modalidade": "Dispensa de Licitação",
+      "numero": "45/SEGES/2025",
+      "objeto": "Aquisição de Solução Tecnológica Integrada de serviço de fornecimento de licença de uso de plataforma LGPD, abrangente, tecnologicamente avançada e integrada, na modalidade Software as a Service (SaaS), combinada com Serviços Profissionais Especializados e Operação Assistida Contínua.",
+      "orgao": "Secretaria Municipal de Gestão",
+      "pago": 19884981.32,
+      "processo": "6013202500081669",
+      "publicacao": "2025-12-03",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 19994014.16,
+      "vigencia": "2026-12-01"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2025-12-08",
+      "empenhado": 3530625.0,
+      "liquidado": 2949375.0,
+      "modalidade": "Dispensa de Licitação",
+      "numero": "37/SEGES/2025",
+      "objeto": "Prestação de serviços técnicos para a implantação, documentação e manutenção e suporte de solução tecnológica que combine entre si as funcionalidades de Recadastramento Digital, de Gerenciamento de Informações Organizacionais e de Carteira Eletrônica Funcional para a Prefeitura Municipal de São Paulo (PMSP)",
+      "orgao": "Secretaria Municipal de Gestão",
+      "pago": 2906250.0,
+      "processo": "6013202500059809",
+      "publicacao": "2025-12-09",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 4500000.0,
+      "vigencia": "2027-12-07"
+    },
+    {
+      "aditamentos": 275240.0,
+      "assinatura": "2023-06-20",
+      "empenhado": 454090.38,
+      "liquidado": 416904.45,
+      "modalidade": "Inexigibilidade",
+      "numero": "186/SMSUB/COGEL/2023",
+      "objeto": "Prestação de serviços de processamento no data center da PRODESP para realização de consultas às bases do sistema integrado de multas",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 404104.65,
+      "processo": "6012202200300270",
+      "publicacao": "2023-06-26",
+      "reajustes": 5659.6,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 181244.4,
+      "vigencia": "2026-06-19"
+    },
+    {
+      "aditamentos": 23201.36,
+      "assinatura": "2022-02-11",
+      "empenhado": 28651.36,
+      "liquidado": 25826.06,
+      "modalidade": "Dispensa de Licitação",
+      "numero": "01/SMPED/2022",
+      "objeto": "Portal de Assinatura Digital assina.sp Fácil (até 1.000 transações e Certificado de Atributos (pacote com 200)",
+      "orgao": "Secretaria Municipal da Pessoa com Deficiência",
+      "pago": 25826.06,
+      "processo": "6065202200000373",
+      "publicacao": "2022-02-12",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho de Serviços com fornecimento de materiais / peças",
+      "valor_principal": 5450.0,
+      "vigencia": "2027-02-10"
+    }
+  ],
+  "mes": 12,
+  "nome": "COMPANHIA DE PROCESSAMENTO DE DADOS DO ESTADO DE SAO PAULO PRODESP",
+  "objetos": [
+    {
+      "descricao": "Contrato nº 016/SMT.GAB/2024",
+      "empenhado": 18099604.8,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Desenvolvimento de Trânsito"
+      ]
+    },
+    {
+      "descricao": "INFORMATICA-438/21-CONTINUIDADE-COTIC",
+      "empenhado": 11825008.62,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "TC nº 37/SEGES/2025 - Prestação servs técs p/ implantação, documentação e manutenção e suporte de solução tecnológica. Empenho 2026.",
+      "empenhado": 2430000.0,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal de Gestão"
+      ]
+    },
+    {
+      "descricao": "Contrato 016/SMT.GAB/2024-reajuste",
+      "empenhado": 1249924.23,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Desenvolvimento de Trânsito"
+      ]
+    },
+    {
+      "descricao": "Contrato 016/SMT.GAB/2024",
+      "empenhado": 970100.31,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Desenvolvimento de Trânsito"
+      ]
+    },
+    {
+      "descricao": "TC nº 45/SEGES/2025 - Aquisição de Solução Tecnológica Integrada de serviço de fornecimento de licença de uso de plataforma LGPD. Empenho para o período de 01/01 a 30/11/2026",
+      "empenhado": 399787.08,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Gestão"
+      ]
+    },
+    {
+      "descricao": "DZU - Prestação de serviços de processamento no data center da PRODESP para realização de consultas às bases do sistema integrado de multas",
+      "empenhado": 173145.45,
+      "empenhos": 7,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "COPLAN - TC Nº 202/SMSUB/COGEL/2023 - Desenvolvimento de módulo complementar, denominado \"Módulo de Multas\", que será parte integrante do sistema de gerenciamento de fiscalização - SGF",
+      "empenhado": 118054.86,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
+      "descricao": "TC nº 37/SEGES/2025 - Prestação servs técs p/ implantação, documentação e manutenção e suporte de solução tecnológica. Complemento Empenho 2026.",
+      "empenhado": 67500.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Gestão"
+      ]
+    },
+    {
+      "descricao": "SMPED - TC 001/2022 - (P) - Prestação de serviços de informática referentes aos Pacotes de Assinatura Digital assina.sp - Plano Fácil e de Certificado de Atributo",
+      "empenhado": 6284.85,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal da Pessoa com Deficiência"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 20319629.34,
+      "liquidado": 16798608.16,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Fundo Municipal de Desenvolvimento de Trânsito",
+      "pago": 15088552.52
+    },
+    {
+      "cod": "2818",
+      "empenhado": 11825008.62,
+      "liquidado": 8825269.75,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Educação",
+      "pago": 8825269.75
+    },
+    {
+      "cod": "2818",
+      "empenhado": 2897287.08,
+      "liquidado": 2279692.8,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Gestão",
+      "pago": 2163879.24
+    },
+    {
+      "cod": "2171",
+      "empenhado": 291200.31,
+      "liquidado": 254014.38,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Secretaria Municipal das Subprefeituras",
+      "pago": 241214.58
+    },
+    {
+      "cod": "2818",
+      "empenhado": 6284.85,
+      "liquidado": 3459.55,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal da Pessoa com Deficiência",
+      "pago": 3459.55
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "08.1.752.0626",
+      "empenhado": 20319629.34,
+      "liquidado": 16798608.16,
+      "nome": "PMSP-SMT/FUNDO MUNICIPAL DE DESENVOLVIMENTO DE TRANSITO",
+      "pago": 15088552.52
+    },
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 15019780.86,
+      "liquidado": 11362436.48,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 11233823.12
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "87",
+      "empenhado": 20319629.34,
+      "liquidado": 16798608.16,
+      "nome": "Fundo Municipal de Desenvolvimento de Trânsito",
+      "pago": 15088552.52
+    },
+    {
+      "cod": "16",
+      "empenhado": 11825008.62,
+      "liquidado": 8825269.75,
+      "nome": "Secretaria Municipal de Educação",
+      "pago": 8825269.75
+    },
+    {
+      "cod": "13",
+      "empenhado": 2897287.08,
+      "liquidado": 2279692.8,
+      "nome": "Secretaria Municipal de Gestão",
+      "pago": 2163879.24
+    },
+    {
+      "cod": "12",
+      "empenhado": 291200.31,
+      "liquidado": 254014.38,
+      "nome": "Secretaria Municipal das Subprefeituras",
+      "pago": 241214.58
+    },
+    {
+      "cod": "36",
+      "empenhado": 6284.85,
+      "liquidado": 3459.55,
+      "nome": "Secretaria Municipal da Pessoa com Deficiência",
+      "pago": 3459.55
+    }
+  ],
+  "primeiro_empenho": "2026-01-20",
+  "tecnologia": {
+    "empenhado": 35339410.2,
+    "empenhos": 18,
+    "liquidado": 28161044.64,
+    "pago": 26322375.64
+  },
+  "total": {
+    "empenhado": 35339410.2,
+    "empenhos": 18,
+    "liquidado": 28161044.64,
+    "pago": 26322375.64
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": {
+      "empenhado": 56816955.87,
+      "liquidado": 46973961.19,
+      "pago": 46973961.19,
+      "pago_restos": 9842994.68
+    },
+    "2024": {
+      "empenhado": 78505377.86,
+      "liquidado": 75380748.86,
+      "pago": 75380748.86,
+      "pago_restos": 3124629.0
+    },
+    "2025": {
+      "empenhado": 87473773.02,
+      "liquidado": 78945779.86,
+      "pago": 78945779.86,
+      "pago_restos": 5046717.22
+    },
+    "2026": {
+      "empenhado": 81151611.68,
+      "liquidado": 64223803.6,
+      "pago": 57261942.44,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-06T23:28:56-03:00",
+  "cnpj": "24913412000695",
+  "contratos": [
+    {
+      "aditamentos": 278527812.61,
+      "assinatura": "2022-04-07",
+      "empenhado": 381143611.85,
+      "liquidado": 364215803.77,
+      "modalidade": "Pregão",
+      "numero": "Contr.01/SMIT/2022",
+      "objeto": "Prestação de serviços técnicos especializados de planejamento, implantação, operação, gerenciamento de central de atendimento e gestão de atendimento receptivo e ativo nas formas eletrônica e humana, bem como plataforma tecnológica e serviços técnicos especializados para o fornecimento, implantação, operação, manutenção e gestão de solução multicanal integrada, de atendimento e gerenciamento do relacionamento com o cidadão e digitalização de serviços públicos da Prefeitura do Município de São Paulo",
+      "orgao": "Secretaria Municipal de Inovação e Tecnologia",
+      "pago": 357253942.61,
+      "processo": "6023201900036284",
+      "publicacao": "2022-04-08",
+      "reajustes": 35696373.72,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 282132540.0,
+      "vigencia": "2027-04-11"
+    }
+  ],
+  "mes": 12,
+  "nome": "BR BPO TECNOLOGIA E SERVICOS SA",
+  "objetos": [
+    {
+      "descricao": "Contrato nº 01/SMIT/2022 - Prestação de serviços técnicos especializados de planejamento, implantação, operação, gerenciamento de central de atendimento e gestão de atendimento receptivo e ativo. (Global)",
+      "empenhado": 81151611.68,
+      "empenhos": 3,
+      "orgaos": [
+        "Secretaria Municipal de Inovação e Tecnologia"
+      ]
+    },
+    {
+      "descricao": "Contrato nº 01/SMIT/2022 - Prestação de serviços técnicos especializados de planejamento, implantação, operação, gerenciamento de central de atendimento e gestão de atendimento receptivo e ativo. (Reaj)",
+      "empenhado": 0.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Inovação e Tecnologia"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "4300",
+      "empenhado": 81151611.68,
+      "liquidado": 64223803.6,
+      "nome": "Modernização, operação e manutenção dos canais SP156",
+      "orgao": "Secretaria Municipal de Inovação e Tecnologia",
+      "pago": 57261942.44
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 81151611.68,
+      "liquidado": 64223803.6,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 57261942.44
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "23",
+      "empenhado": 81151611.68,
+      "liquidado": 64223803.6,
+      "nome": "Secretaria Municipal de Inovação e Tecnologia",
+      "pago": 57261942.44
+    }
+  ],
+  "primeiro_empenho": "2026-02-25",
+  "tecnologia": {
+    "empenhado": 81151611.68,
+    "empenhos": 4,
+    "liquidado": 64223803.6,
+    "pago": 57261942.44
+  },
+  "total": {
+    "empenhado": 81151611.68,
+    "empenhos": 4,
+    "liquidado": 64223803.6,
+    "pago": 57261942.44
+  }
+}
