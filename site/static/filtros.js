@@ -78,3 +78,16 @@
   }
   aplicar();
 })();
+
+// Ícones animados da página inicial: parados para quem prefere movimento reduzido.
+(function () {
+  var mq = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
+  function aplicar() {
+    document.querySelectorAll("svg.ic").forEach(function (s) {
+      if (!s.pauseAnimations) return;
+      if (mq && mq.matches) { s.pauseAnimations(); s.setCurrentTime(0); } else { s.unpauseAnimations(); }
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", aplicar); else aplicar();
+  if (mq && mq.addEventListener) mq.addEventListener("change", aplicar);
+})();

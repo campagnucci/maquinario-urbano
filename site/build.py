@@ -662,18 +662,31 @@ PROPOSITO_TXT = ("Câmeras, algoritmos, contratos de nuvem: muitas decisões sob
 
 
 # Ícones das seções no traço do logo: quadrado arredondado, linhas grossas com pontas redondas e pontos nas extremidades.
-_IC = '<svg class="ic" width="56" height="56" viewBox="0 0 48 48" aria-hidden="true"><rect class="ic-fundo" width="48" height="48" rx="14"/>' \
-      '<g class="ic-traco" fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">{tracos}</g><g class="ic-ponto">{pontos}</g></svg>'
+_IC = ('<svg class="ic" width="56" height="56" viewBox="0 0 48 48" aria-hidden="true"><rect class="ic-fundo" width="48" height="48" rx="14"/>'
+       '<g class="ic-traco" fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">{tracos}</g><g class="ic-ponto">{pontos}</g></svg>')
+# Animações em SVG (SMIL), lentas e discretas; filtros.js pausa tudo para quem prefere movimento reduzido.
 ICONES = {
-    # radar: tela redonda com o ponteiro de varredura e um ponto captado
-    "Radar": _IC.format(tracos='<circle cx="24" cy="24" r="13"/><path d="M24 24l8-8"/>',
-                        pontos='<circle cx="24" cy="24" r="2.6"/><circle cx="17" cy="29" r="3.2"/>'),
-    # análises: um olho (olhar crítico) com a pupila como ponto
-    "Análises": _IC.format(tracos='<path d="M9 24c4-7 9-10 15-10s11 3 15 10c-4 7-9 10-15 10S13 31 9 24z"/>',
-                           pontos='<circle cx="24" cy="24" r="4.2"/>'),
-    # orçamento: três barras de alturas diferentes, cada uma com um ponto no topo
-    "Orçamento": _IC.format(tracos='<path d="M14 36V26M24 36V14M34 36V21"/>',
-                            pontos='<circle cx="14" cy="26" r="3.4"/><circle cx="24" cy="14" r="3.4"/><circle cx="34" cy="21" r="3.4"/>'),
+    # radar: tela redonda com o ponteiro girando; o ponto captado acende quando o ponteiro passa
+    "Radar": _IC.format(
+        tracos='<circle cx="24" cy="24" r="13"/><path d="M24 24l8-8">'
+               '<animateTransform attributeName="transform" type="rotate" from="0 24 24" to="360 24 24" dur="4s" repeatCount="indefinite"/></path>',
+        pontos='<circle cx="24" cy="24" r="2.6"/><circle cx="17" cy="29" r="3.2">'
+               '<animate attributeName="opacity" values="0.25;0.25;1;0.25" keyTimes="0;0.55;0.62;1" dur="4s" repeatCount="indefinite"/></circle>'),
+    # análises: um olho (olhar crítico) que pisca de vez em quando, com a pupila olhando de lado a lado
+    "Análises": _IC.format(
+        tracos='<g transform="translate(24 24)"><g><animateTransform attributeName="transform" type="scale" values="1 1;1 1;1 0.12;1 1;1 1" '
+               'keyTimes="0;0.86;0.9;0.94;1" dur="5s" repeatCount="indefinite"/>'
+               '<path transform="translate(-24 -24)" d="M9 24c4-7 9-10 15-10s11 3 15 10c-4 7-9 10-15 10S13 31 9 24z"/></g></g>',
+        pontos='<circle cx="24" cy="24" r="4.2"><animate attributeName="cx" values="24;20;20;28;28;24;24" '
+               'keyTimes="0;0.1;0.3;0.4;0.6;0.7;1" dur="5s" repeatCount="indefinite"/></circle>'),
+    # orçamento: três barras que sobem e descem como um gráfico vivo, cada uma com um ponto no topo
+    "Orçamento": _IC.format(
+        tracos=''.join(
+            f'<path d="M{x} 36V{y}"><animate attributeName="d" values="M{x} 36V{y};M{x} 36V{y2};M{x} 36V{y}" dur="{d}s" repeatCount="indefinite"/></path>'
+            for x, y, y2, d in ((14, 26, 20, 3.2), (24, 14, 22, 3.6), (34, 21, 15, 2.8))),
+        pontos=''.join(
+            f'<circle cx="{x}" cy="{y}" r="3.4"><animate attributeName="cy" values="{y};{y2};{y}" dur="{d}s" repeatCount="indefinite"/></circle>'
+            for x, y, y2, d in ((14, 26, 20, 3.2), (24, 14, 22, 3.6), (34, 21, 15, 2.8)))),
 }
 
 
