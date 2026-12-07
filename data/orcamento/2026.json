@@ -214,12 +214,12 @@
     },
     {
       "cod": "2171",
-      "cod_orgao": "9",
+      "cod_orgao": "18:9",
       "empenhado": 14772247.04,
       "liquidado": 9977345.25,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
-      "orcado_atualizado": 0.0,
-      "orcado_inicial": 0.0,
+      "orcado_atualizado": 16046100.0,
+      "orcado_inicial": 16046100.0,
       "orgao": "Câmara Municipal de São Paulo",
       "pago": 9387178.73
     },
@@ -466,7 +466,7 @@
       ]
     },
     {
-      "documento": "3590952000109",
+      "documento": "03590952000109",
       "empenhado": 176258210.51,
       "empenhos": 18,
       "liquidado": 158136299.04,
@@ -537,7 +537,7 @@
       ]
     },
     {
-      "documento": "7432517000107",
+      "documento": "07432517000107",
       "empenhado": 58558867.04,
       "empenhos": 93,
       "liquidado": 48071043.83,
@@ -642,7 +642,7 @@
       ]
     },
     {
-      "documento": "1718634000147",
+      "documento": "01718634000147",
       "empenhado": 48603393.26,
       "empenhos": 2,
       "liquidado": 28689920.0,
@@ -663,7 +663,7 @@
       ]
     },
     {
-      "documento": "1165671000175",
+      "documento": "01165671000175",
       "empenhado": 42068597.21,
       "empenhos": 18,
       "liquidado": 23035377.21,
@@ -827,7 +827,7 @@
       ]
     },
     {
-      "documento": "3756801000170",
+      "documento": "03756801000170",
       "empenhado": 32597969.11,
       "empenhos": 30,
       "liquidado": 18899004.05,
@@ -1023,7 +1023,7 @@
       ]
     },
     {
-      "documento": "7094346000145",
+      "documento": "07094346000145",
       "empenhado": 18797242.18,
       "empenhos": 4,
       "liquidado": 15377088.07,
@@ -1134,7 +1134,7 @@
       ]
     },
     {
-      "documento": "4238297000189",
+      "documento": "04238297000189",
       "empenhado": 15160627.99,
       "empenhos": 4,
       "liquidado": 12586148.25,
@@ -1156,7 +1156,7 @@
       ]
     },
     {
-      "documento": "4196935000227",
+      "documento": "04196935000227",
       "empenhado": 13959746.09,
       "empenhos": 3,
       "liquidado": 8385328.19,
@@ -1186,12 +1186,12 @@
       "nome": "BRASOFTWARE INFORMATICA LTDA",
       "orgaos": [
         {
-          "cod": "9",
+          "cod": "18:9",
           "empenhado": 5363454.92,
           "nome": "Câmara Municipal de São Paulo"
         },
         {
-          "cod": "77",
+          "cod": "23:77",
           "empenhado": 4367090.24,
           "nome": "Fundo Especial de Despesas do Tribunal de Contas"
         },
@@ -1235,7 +1235,7 @@
           "nome": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho"
         },
         {
-          "cod": "9",
+          "cod": "18:9",
           "empenhado": 1501932.68,
           "nome": "Câmara Municipal de São Paulo"
         },
@@ -1261,7 +1261,7 @@
       ]
     },
     {
-      "documento": "2593165000140",
+      "documento": "02593165000140",
       "empenhado": 12053959.85,
       "empenhos": 27,
       "liquidado": 9908789.17,
@@ -1308,7 +1308,7 @@
       ]
     },
     {
-      "documento": "2558157000162",
+      "documento": "02558157000162",
       "empenhado": 11633805.75,
       "empenhos": 61,
       "liquidado": 4830455.46,
@@ -1330,7 +1330,7 @@
           "nome": "Secretaria Municipal de Esportes e Lazer"
         },
         {
-          "cod": "83",
+          "cod": "83:83",
           "empenhado": 125919.7,
           "nome": "Companhia Metropolitana de Habitação de São Paulo"
         }
@@ -1401,7 +1401,7 @@
       ]
     },
     {
-      "documento": "454453000198",
+      "documento": "00454453000198",
       "empenhado": 10149284.91,
       "empenhos": 24,
       "liquidado": 7496327.78,
@@ -1418,9 +1418,9 @@
           "nome": "Secretaria Municipal de Infraestrutura Urbana e Obras"
         },
         {
-          "cod": "15",
+          "cod": "3:15",
           "empenhado": 367512.67,
-          "nome": "Secretaria Municipal de Modernização, Gestão e Desburocratização"
+          "nome": "Cinema e Audiovisual de São Paulo"
         }
       ],
       "pago": 7146701.35,
@@ -1499,7 +1499,7 @@
           "nome": "Fundo Municipal de Desenvolvimento de Trânsito"
         },
         {
-          "cod": "10",
+          "cod": "19:10",
           "empenhado": 48361.83,
           "nome": "Tribunal de Contas do Município de São Paulo"
         }
@@ -1515,7 +1515,7 @@
       ]
     },
     {
-      "documento": null,
+      "documento": "00000000965120",
       "empenhado": 9496361.56,
       "empenhos": 11,
       "liquidado": 6238355.57,
@@ -1548,9 +1548,9 @@
           "nome": "Fundo Municipal de Saúde"
         },
         {
-          "cod": "3",
+          "cod": "5:3",
           "empenhado": 541574.79,
-          "nome": "Fundo Financeiro - FUNFIN"
+          "nome": "Instituto de Previdência Municipal de São Paulo"
         }
       ],
       "pago": 9252479.44,
@@ -1592,7 +1592,7 @@
       ]
     },
     {
-      "documento": "1579286000174",
+      "documento": "01579286000174",
       "empenhado": 7767504.0,
       "empenhos": 6,
       "liquidado": 5766443.0,
@@ -1614,7 +1614,7 @@
       ]
     },
     {
-      "documento": "1645738000179",
+      "documento": "01645738000179",
       "empenhado": 7599327.06,
       "empenhos": 2,
       "liquidado": 5681955.13,
@@ -1638,7 +1638,7 @@
   ],
   "data_base": "2026-12-06",
   "empenhos_tecnologia": 2901,
-  "extraido_em": "2026-12-06T22:24:26-03:00",
+  "extraido_em": "2026-12-06T22:42:12-03:00",
   "fonte": "API-SOF v4, Secretaria Municipal da Fazenda",
   "mes": 12,
   "por_orgao": [
@@ -1903,6 +1903,32 @@
       }
     },
     {
+      "cod": "18:9",
+      "nome": "Câmara Municipal de São Paulo",
+      "prodam": {
+        "empenhado": 175000.0,
+        "liquidado": 151761.63,
+        "pago": 135294.93
+      },
+      "servicos_ti": {
+        "congelado": 81725.0,
+        "empenhado": 21083852.46,
+        "liquidado": 15758248.84,
+        "orcado_atualizado": 27823100.0,
+        "orcado_inicial": 23486100.0,
+        "pago": 14999528.34
+      },
+      "smit": false,
+      "ti": {
+        "congelado": 6081725.0,
+        "empenhado": 22271716.19,
+        "liquidado": 16391870.98,
+        "orcado_atualizado": 36748822.5,
+        "orcado_inicial": 32353883.0,
+        "pago": 15633150.48
+      }
+    },
+    {
       "cod": "11",
       "nome": "Secretaria do Governo Municipal",
       "prodam": {
@@ -2033,7 +2059,7 @@
       }
     },
     {
-      "cod": "10",
+      "cod": "19:10",
       "nome": "Tribunal de Contas do Município de São Paulo",
       "prodam": {
         "empenhado": 2163155.87,
@@ -2059,7 +2085,7 @@
       }
     },
     {
-      "cod": "83",
+      "cod": "83:83",
       "nome": "Companhia Metropolitana de Habitação de São Paulo",
       "prodam": {
         "empenhado": 999580.37,
@@ -2137,6 +2163,58 @@
       }
     },
     {
+      "cod": "5:3",
+      "nome": "Instituto de Previdência Municipal de São Paulo",
+      "prodam": {
+        "empenhado": 10145496.91,
+        "liquidado": 5296674.61,
+        "pago": 4745458.72
+      },
+      "servicos_ti": {
+        "congelado": 5544777.45,
+        "empenhado": 11299859.59,
+        "liquidado": 6094996.59,
+        "orcado_atualizado": 11940974.54,
+        "orcado_inicial": 8033549.0,
+        "pago": 5503185.02
+      },
+      "smit": false,
+      "ti": {
+        "congelado": 5590904.53,
+        "empenhado": 11313732.51,
+        "liquidado": 6108869.51,
+        "orcado_atualizado": 12000974.54,
+        "orcado_inicial": 8063549.0,
+        "pago": 5517057.94
+      }
+    },
+    {
+      "cod": "4:2",
+      "nome": "Hospital do Servidor Público Municipal",
+      "prodam": {
+        "empenhado": 9312237.92,
+        "liquidado": 5952854.83,
+        "pago": 5350108.19
+      },
+      "servicos_ti": {
+        "congelado": 4303551.81,
+        "empenhado": 9991663.55,
+        "liquidado": 6523087.08,
+        "orcado_atualizado": 11850295.9,
+        "orcado_inicial": 14201000.0,
+        "pago": 5865772.46
+      },
+      "smit": false,
+      "ti": {
+        "congelado": 7962267.81,
+        "empenhado": 9991663.55,
+        "liquidado": 6523087.08,
+        "orcado_atualizado": 11850295.9,
+        "orcado_inicial": 19790159.0,
+        "pago": 5865772.46
+      }
+    },
+    {
       "cod": "20",
       "nome": "Secretaria Municipal de Mobilidade Urbana e Transporte - SMT",
       "prodam": {
@@ -2163,7 +2241,7 @@
       }
     },
     {
-      "cod": "77",
+      "cod": "23:77",
       "nome": "Fundo Especial de Despesas do Tribunal de Contas",
       "prodam": null,
       "servicos_ti": {
@@ -2237,8 +2315,8 @@
       }
     },
     {
-      "cod": "33",
-      "nome": "Secretaria Municipal de Segurança Urbana",
+      "cod": "7:33",
+      "nome": "Agência Reg. de Serv. Públicos do Mun de São Paulo",
       "prodam": {
         "empenhado": 1161133.15,
         "liquidado": 706689.76,
@@ -2289,7 +2367,7 @@
       }
     },
     {
-      "cod": "81",
+      "cod": "81:81",
       "nome": "Fundo Municipal Limpeza Urbana",
       "prodam": {
         "empenhado": 1210366.0,
@@ -2315,7 +2393,33 @@
       }
     },
     {
-      "cod": "76",
+      "cod": "30:5",
+      "nome": "São Paulo Urbanismo",
+      "prodam": {
+        "empenhado": 459168.77,
+        "liquidado": 360369.05,
+        "pago": 322285.29
+      },
+      "servicos_ti": {
+        "congelado": 2090000.0,
+        "empenhado": 1108512.87,
+        "liquidado": 934665.59,
+        "orcado_atualizado": 3752851.0,
+        "orcado_inicial": 3292851.0,
+        "pago": 884603.64
+      },
+      "smit": false,
+      "ti": {
+        "congelado": 2156000.0,
+        "empenhado": 1839496.83,
+        "liquidado": 1665649.55,
+        "orcado_atualizado": 5180442.0,
+        "orcado_inicial": 4710442.0,
+        "pago": 1615587.6
+      }
+    },
+    {
+      "cod": "22:76",
       "nome": "Fundo Especial de Despesas da Câmara Municipal de São Paulo",
       "prodam": null,
       "servicos_ti": {
@@ -2385,8 +2489,8 @@
       }
     },
     {
-      "cod": "80",
-      "nome": "Fundação Paulistana de Educação, Tecnologia e Cultura",
+      "cod": "16:80",
+      "nome": "Fundação Paulistana de Educação Tecnologia e Cultura",
       "prodam": {
         "empenhado": 900204.06,
         "liquidado": 672512.58,
@@ -2437,8 +2541,8 @@
       }
     },
     {
-      "cod": "15",
-      "nome": "Secretaria Municipal de Modernização, Gestão e Desburocratização",
+      "cod": "3:15",
+      "nome": "Cinema e Audiovisual de São Paulo",
       "prodam": {
         "empenhado": 7706.65,
         "liquidado": 7706.65,
@@ -2691,7 +2795,7 @@
       }
     },
     {
-      "cod": "85",
+      "cod": "85:85",
       "nome": "Fundação Theatro Municipal de São Paulo",
       "prodam": {
         "empenhado": 163502.29,
@@ -3315,54 +3419,6 @@
       },
       "smit": false,
       "ti": null
-    },
-    {
-      "cod": "5",
-      "nome": "São Paulo Urbanismo",
-      "prodam": {
-        "empenhado": 459168.77,
-        "liquidado": 360369.05,
-        "pago": 322285.29
-      },
-      "servicos_ti": null,
-      "smit": false,
-      "ti": null
-    },
-    {
-      "cod": "2",
-      "nome": "Hospital do Servidor Público Municipal",
-      "prodam": {
-        "empenhado": 9312237.92,
-        "liquidado": 5952854.83,
-        "pago": 5350108.19
-      },
-      "servicos_ti": null,
-      "smit": false,
-      "ti": null
-    },
-    {
-      "cod": "9",
-      "nome": "Câmara Municipal de São Paulo",
-      "prodam": {
-        "empenhado": 175000.0,
-        "liquidado": 151761.63,
-        "pago": 135294.93
-      },
-      "servicos_ti": null,
-      "smit": false,
-      "ti": null
-    },
-    {
-      "cod": "3",
-      "nome": "Fundo Financeiro - FUNFIN",
-      "prodam": {
-        "empenhado": 10145496.91,
-        "liquidado": 5296674.61,
-        "pago": 4745458.72
-      },
-      "servicos_ti": null,
-      "smit": false,
-      "ti": null
     }
   ],
   "smit": {
@@ -3376,12 +3432,12 @@
       "pago": 510466520.48
     },
     "servicos_ti": {
-      "congelado": 319601708.2,
-      "empenhado": 1743594223.33,
-      "liquidado": 1384546887.29,
-      "orcado_atualizado": 1995639217.9,
-      "orcado_inicial": 2022245151.0,
-      "pago": 1306980775.11
+      "congelado": 331621762.46,
+      "empenhado": 1787078111.8,
+      "liquidado": 1413857885.39,
+      "orcado_atualizado": 2051006439.34,
+      "orcado_inicial": 2071258651.0,
+      "pago": 1334233864.57
     },
     "smit": {
       "congelado": 42320416.4,
@@ -3392,12 +3448,12 @@
       "pago": 211575215.18
     },
     "ti": {
-      "congelado": 257375100.43,
-      "empenhado": 1925853823.34,
-      "liquidado": 1514570168.37,
-      "orcado_atualizado": 2113753161.5,
-      "orcado_inicial": 1941119137.0,
-      "pago": 1425399757.07
+      "congelado": 279165997.77,
+      "empenhado": 1971270432.42,
+      "liquidado": 1545259645.49,
+      "orcado_atualizado": 2179533696.44,
+      "orcado_inicial": 2006037170.0,
+      "pago": 1454031325.55
     }
   }
 }
