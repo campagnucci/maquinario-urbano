@@ -770,7 +770,7 @@ def construir(saida: Path) -> int:
     (saida / "dados").mkdir()
     (saida / "dados" / "itens.json").write_text(json.dumps(itens, ensure_ascii=False), encoding="utf-8")
     import orcamento  # site/orcamento.py
-    orcamento.construir(pagina, RAIZ / "data" / "orcamento", saida)
+    orcamento.construir(pagina, RAIZ / "data" / "orcamento", saida, itens)
     if SITE.get("dominio"):
         (saida / "CNAME").write_text(SITE["dominio"] + "\n", encoding="utf-8")
     (saida / ".nojekyll").write_text("", encoding="utf-8")

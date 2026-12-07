@@ -168,7 +168,7 @@ def _ticks(ymax: float, passo: float) -> list[float]:
 
 # ---------- página ----------
 
-def construir(pagina: Callable[..., str], dados_dir: Path, saida: Path) -> bool:
+def construir(pagina: Callable[..., str], dados_dir: Path, saida: Path, itens: list[dict] | None = None) -> bool:
     """Gera orcamento.html e copia os JSON para dados/orcamento/. Devolve False se ainda não há dados."""
     import json
     import shutil
@@ -183,11 +183,50 @@ def construir(pagina: Callable[..., str], dados_dir: Path, saida: Path) -> bool:
     for p in [*anos, hist_p]:
         if p.exists():
             shutil.copy(p, saida / "dados" / "orcamento" / p.name)
-    (saida / "orcamento.html").write_text(pagina_orcamento(pagina, atual, hist), encoding="utf-8")
+    fichas = {}
+    for it in itens or []:
+        dig = "".join(ch for ch in str(it.get("processo") or "") if ch.isdigit()).lstrip("0")
+        if dig:
+            fichas.setdefault(dig, []).append(it)
+    (saida / "orcamento.html").write_text(pagina_orcamento(pagina, atual, hist, fichas), encoding="utf-8")
     return True
 
 
-def pagina_orcamento(pagina: Callable[..., str], d: dict, hist: dict) -> str:
+def bloco_credores(lista: list[dict], fichas: dict[str, list[dict]], ano: int, n: int = 20) -> str:
+    """Ranking dos maiores credores: barra = empenhado (azul médio) com o pago por dentro (azul)."""
+    lista = [c for c in lista if c.get("empenhado")][:n]
+    if not lista:
+        return ""
+    maior = lista[0]["empenhado"]
+    linhas = []
+    for i, c in enumerate(lista, 1):
+        larg = 100 * c["empenhado"] / maior
+        pago = 100 * min(c.get("pago") or 0, c["empenhado"]) / c["empenhado"] if c["empenhado"] else 0
+        dica = f'{c["nome"]}: empenhado {mi(c["empenhado"])}, liquidado {mi(c.get("liquidado"))}, pago {mi(c.get("pago"))} ({c.get("empenhos", 0)} empenhos)'
+        orgs = ", ".join(f'{o["nome"]} ({mi(o["empenhado"])})' for o in c.get("orgaos", [])[:3])
+        doc = c.get("documento") or ""
+        doc_fmt = f"{doc[:2]}.{doc[2:5]}.{doc[5:8]}/{doc[8:12]}-{doc[12:]}" if len(doc) == 14 else doc
+        vistas = {}
+        for pr in c.get("processos", []):
+            for it in fichas.get(pr, []):
+                vistas[it["id"]] = it
+        links = "".join(f'<a class="tag tag-sm tag-pncp" href="item/{e(it["id"])}.html" title="{e(it.get("titulo"))}">ficha {e(it.get("referencia", "")[:40])}</a>' for it in list(vistas.values())[:3])
+        linhas.append(f"""<div class="cred">
+<span class="cred-pos mono">{i}</span>
+<div class="cred-corpo"><b>{e(c["nome"])}</b><span class="mono">{e(doc_fmt)}</span>
+<svg class="cred-barra" viewBox="0 0 100 10" preserveAspectRatio="none" role="img" aria-label="{e(dica)}"><title>{e(dica)}</title>
+<rect width="{larg:.2f}" height="10" rx="2" fill="{AZUL_MEDIO}"/><rect width="{larg * pago / 100:.2f}" height="10" rx="2" fill="{AZUL}"/></svg>
+<span class="muted cred-org">{e(orgs)}</span>{f'<span class="cred-links">{links}</span>' if links else ''}</div>
+<span class="mono cred-valor">{mi(c["empenhado"])}<br>{pct(c.get("pago") or 0, c["empenhado"])} pago</span></div>""")
+    return f"""<section class="bloco" aria-labelledby="credores">
+<div class="bloco-cab"><h2 id="credores">Maiores credores de tecnologia em {ano}</h2></div>
+<p class="muted">Quem recebeu os empenhos de tecnologia da Prefeitura: subfunção Tecnologia da Informação e serviços de TI contratados, somados sem contar duas vezes. A barra mostra o empenhado, e a parte escura o que já foi pago. Quando o processo do empenho é o mesmo de uma contratação no radar, aparece o link para a ficha.</p>
+<div class="orc-legenda" aria-hidden="true" style="margin-top:0"><span><i style="background:{AZUL}"></i>pago</span><span><i style="background:{AZUL_MEDIO}"></i>empenhado</span></div>
+<div class="creds">{"".join(linhas)}</div>
+</section>"""
+
+
+def pagina_orcamento(pagina: Callable[..., str], d: dict, hist: dict, fichas: dict[str, list[dict]] | None = None) -> str:
     ano, mes = d["ano"], d["mes"]
     tot = d.get("totais") or {}
     extraido = (d.get("extraido_em") or "")[:10]
@@ -271,6 +310,8 @@ def pagina_orcamento(pagina: Callable[..., str], d: dict, hist: dict) -> str:
 <div class="orc-rolagem"><table class="orc-tab"><thead><tr><th>órgão</th><th>ação</th><th>orçado atualizado</th><th>empenhado</th><th>liquidado</th><th>execução</th></tr></thead><tbody>{linhas_acoes}</tbody></table></div>
 </section>
 
+{bloco_credores(d.get("credores") or [], fichas or {}, ano)}
+
 {f'''<section class="bloco" aria-labelledby="prodam">
 <div class="bloco-cab"><h2 id="prodam">Quem paga a Prodam</h2></div>
 <p class="muted">A Prodam é a empresa de tecnologia da Prefeitura. Ela não tem orçamento próprio na administração direta: recebe dos órgãos que contratam seus serviços.</p>
@@ -280,6 +321,7 @@ def pagina_orcamento(pagina: Callable[..., str], d: dict, hist: dict) -> str:
 <section class="bloco" aria-labelledby="metodo">
 <h2 id="metodo">De onde vêm os números</h2>
 <p>Fonte: {e(d.get("fonte") or "API-SOF")}. A coleta usa a <a href="https://prefeitura.sp.gov.br/web/fazenda/contaspublicas/apisof/" style="color:var(--azul)">API-SOF</a> da Secretaria da Fazenda ou, quando ela não responde, a <a href="https://prefeitura.sp.gov.br/web/planejamento/w/execucao_orcamentaria" style="color:var(--azul)">base de execução orçamentária</a> da Secretaria de Planejamento. Valores acumulados no ano até o mês indicado. A correção pela inflação usa o IPCA do Banco Central.</p>
+<p>Valores por credor vêm dos empenhos (empenhado líquido de anulações, liquidado e pago no exercício). CPFs de pessoas físicas não são mostrados.</p>
 <p>Os recortes se sobrepõem: um contrato de TI da SMIT entra nos três primeiros. Não some os cartões. Os códigos usados estão em <span class="mono">config/orcamento.json</span>, e os dados completos em <a href="dados/orcamento/{ano}.json" style="color:var(--azul)">dados/orcamento/{ano}.json</a>.</p>
 </section>
 </section>

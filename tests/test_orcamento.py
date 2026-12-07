@@ -52,6 +52,31 @@ class TestAPI(unittest.TestCase):
         with mock.patch.object(cli, "_get", return_value={"lstOrgaos": [{"codOrgao": "23"}]}):
             self.assertEqual(cli.listar("orgaos", anoExercicio=2026), [{"codOrgao": "23"}])
 
+    def test_metadados_da_api_real(self):
+        cli = sof.Cliente("x", pausa=0)
+        resp = {1: {"metaDados": {"txtStatus": "OK", "qtdPaginas": 2}, "lstEmpenhos": [{"a": 1}]},
+                2: {"metaDados": {"txtStatus": "OK", "qtdPaginas": 2}, "lstEmpenhos": [{"a": 2}]}}
+        with mock.patch.object(cli, "_get", side_effect=lambda ep, p: resp[p.get("numPagina", 1)]):
+            self.assertEqual(len(cli.listar("empenhos", anoEmpenho=2026, mesEmpenho=11)), 2)
+        with mock.patch.object(cli, "_get", return_value={"metaDados": {"txtStatus": "SEM REGISTROS", "qtdPaginas": 0}, "lstEmpenhos": []}):
+            self.assertEqual(cli.listar("empenhos", anoEmpenho=2026, mesEmpenho=11), [])
+
+    def test_credores(self):
+        emp = [
+            {"numCpfCnpj": "43076702000161", "txtRazaoSocial": "PRODAM SP SA", "codOrgao": "23", "codProcesso": "6023202500019488",
+             "valEmpenhadoLiquido": 100.0, "valLiquidado": 60.0, "valPagoExercicio": 50.0, "_ti": True},
+            {"numCpfCnpj": "43076702000161", "txtRazaoSocial": "PRODAM SP SA", "codOrgao": "16",
+             "valEmpenhadoLiquido": 300.0, "valLiquidado": 200.0, "valPagoExercicio": 100.0, "_servicos_ti": True},
+            {"numCpfCnpj": "12345678901", "txtRazaoSocial": "Fulano", "codOrgao": "23",
+             "valEmpenhadoLiquido": 10.0, "valLiquidado": 0.0, "valPagoExercicio": 0.0, "_ti": True},
+        ]
+        c = sof.credores(emp, {"23": "SMIT", "16": "SME"})
+        self.assertEqual(c[0]["empenhado"], 400.0)
+        self.assertEqual(c[0]["orgaos"][0]["nome"], "SME")
+        self.assertEqual(c[0]["recortes"], ["servicos_ti", "ti"])
+        self.assertEqual(c[0]["processos"], ["6023202500019488"])
+        self.assertIsNone(c[1]["documento"])  # CPF não é publicado
+
     def test_deflator(self):
         f = sof.deflatores([2024, 2025], {"2025": 0.05})
         self.assertEqual(f["_base"], 2025)
@@ -79,6 +104,13 @@ class TestPagina(unittest.TestCase):
             self.assertIn("Secretaria Municipal de Educação", html)
             self.assertIn("<svg class=\"orc-hist\"", html)
             self.assertNotIn("Pagamentos à Prodam", html)
+            self.assertNotIn("Maiores credores", html)
+            d["credores"] = sof.credores([{"numCpfCnpj": "43076702000161", "txtRazaoSocial": "PRODAM", "codOrgao": "23", "codProcesso": "6023.2025/0001948-8",
+                                           "valEmpenhadoLiquido": 10.0, "valLiquidado": 5.0, "valPagoExercicio": 5.0}], {})
+            ficha = {"id": "pncp-x", "processo": "6023.2025/0001948-8", "referencia": "Dispensa 1/2026", "titulo": "t"}
+            html = orcamento.pagina_orcamento(build.pagina, d, hist, {"6023202500019488": [ficha]})
+            self.assertIn("Maiores credores", html)
+            self.assertIn("item/pncp-x.html", html)
             self.assertTrue((tmp / "site" / "dados" / "orcamento" / "2026.json").exists())
         finally:
             shutil.rmtree(tmp)
