@@ -9,7 +9,7 @@
     "justificativa": "A norma cria a coleta periódica de dados sensíveis de milhares de trabalhadores e define como esses dados devem ser guardados à luz da LGPD, o que toca diretamente em privacidade e tratamento de dados pelo poder público.",
     "modelo": "claude-haiku-5-5",
     "relevancia": "média",
-    "relevante": true,
+    "relevante": false,
     "resumo": "A Secretaria da Educação passa a exigir que todos os funcionários de escolas municipais, inclusive de empresas terceirizadas, entreguem certidão de antecedentes criminais e ficha cadastral ao início do trabalho e a cada semestre. Quem tiver registro que desabone a conduta é afastado do contato com crianças e adolescentes até o esclarecimento do caso.",
     "revisado": false
   },
