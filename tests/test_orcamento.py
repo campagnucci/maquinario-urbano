@@ -118,3 +118,30 @@ class TestPagina(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestFichaCredor(unittest.TestCase):
+    def test_objetos_e_pagina(self):
+        from maquinario import credores
+        import build
+        import orcamento
+        emp = [{"valEmpenhadoLiquido": 100.0, "txDescricaoOrgao": "Fundo Municipal de Saúde",
+                "anexos": [{"descricaoAnexo": "SMS - PRESTAÇÃO DE SERVIÇO DE TI"}]},
+               {"valEmpenhadoLiquido": 50.0, "txDescricaoOrgao": "Fundo Municipal de Saúde",
+                "anexos": [{"descricaoAnexo": "SMS -  PRESTAÇÃO DE SERVIÇO DE TI"}]}]
+        objs = credores.objetos(emp)
+        self.assertEqual(len(objs), 1)
+        self.assertEqual(objs[0]["empenhado"], 150.0)
+        self.assertEqual(credores.data_br("23/01/2026 00:00:00"), "2026-01-23")
+        c = {"cnpj": "03590952000109", "nome": "LIBERTY", "ano": 2026, "mes": 12,
+             "total": {"empenhado": 150.0, "liquidado": 100.0, "pago": 90.0, "empenhos": 2},
+             "tecnologia": {"empenhado": 150.0, "liquidado": 100.0, "pago": 90.0, "empenhos": 2},
+             "objetos": objs, "anos": {"2025": {"empenhado": 10.0, "pago": 8.0, "pago_restos": 1.0}, "2026": {"empenhado": 150.0, "pago": 90.0, "pago_restos": 0}},
+             "contratos": [{"numero": "058/2024", "orgao": "Fundo Municipal de Saúde", "objeto": "Gestão de sistemas", "modalidade": "Pregão",
+                            "tipo": None, "assinatura": "2024-03-01", "vigencia": "2027-03-01", "processo": "6018202300914389",
+                            "valor_principal": 100.0, "aditamentos": 10.0, "reajustes": 0.0, "pago": 90.0}],
+             "por_orgao": [{"nome": "Fundo Municipal de Saúde", "empenhado": 150.0, "pago": 90.0}],
+             "receita": {"razao_social": "LIBERTY", "socios": [{"nome": "Fulano", "qualificacao": "Sócio", "desde": "2016-01-04"}], "consultado_em": "2026-12-07"}}
+        html = orcamento.pagina_credor(build.pagina, c, {})
+        for trecho in ("03.590.952/0001-09", "Gestão de sistemas", "PRESTAÇÃO DE SERVIÇO DE TI", "Fulano", "Quanto recebeu por ano"):
+            self.assertIn(trecho, html)
