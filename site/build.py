@@ -316,7 +316,7 @@ def home(itens: list[dict]) -> str:
         else '<span class="tag tag-neutra" style="align-self:flex-start">em breve</span>'
     )
 
-    # Análises da coluna da esquerda: a de config/destaque.json ("analise": slug) vai primeiro; depois, as mais recentes.
+    # Faixa de análises: a de config/destaque.json ("analise": slug) vai primeiro; depois, as mais recentes.
     fixa = next((a for a in ANALISES if a.slug == DESTAQUE.get("analise")), None)
     ult = ([fixa] if fixa else []) + [a for a in ANALISES if a is not fixa]
     faixa_an = "".join(
