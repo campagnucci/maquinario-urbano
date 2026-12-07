@@ -56,11 +56,9 @@ def barra_execucao(v: dict, largura: int = 520, alto: int = 22, rotulo: str = ""
     dica = (f"{rotulo}: orçado {mi(v.get('orcado_atualizado'))}, empenhado {mi(v.get('empenhado'))} "
             f"({pct(v.get('empenhado') or 0, v.get('orcado_atualizado') or 0)}), liquidado {mi(v.get('liquidado'))} "
             f"({pct(v.get('liquidado') or 0, v.get('orcado_atualizado') or 0)})")
-    return (f'<svg class="barra-exec" viewBox="0 0 {largura} {alto}" preserveAspectRatio="none" role="img" aria-label="{e(dica)}">'
-            f'<title>{e(dica)}</title>'
-            f'<rect width="{largura}" height="{alto}" rx="4" fill="{TRILHO}"/>'
-            f'<rect width="{emp:.1f}" height="{alto}" rx="4" fill="{AZUL_MEDIO}"/>'
-            f'<rect width="{liq:.1f}" height="{alto}" rx="4" fill="{AZUL}"/></svg>')
+    return (f'<span class="barra-exec" role="img" aria-label="{e(dica)}" title="{e(dica)}">'
+            f'<span class="be-emp" style="width:{100 * emp / largura:.2f}%"></span>'
+            f'<span class="be-liq" style="width:{100 * liq / largura:.2f}%"></span></span>')
 
 
 def legenda_exec() -> str:
@@ -224,8 +222,7 @@ def bloco_credores(lista: list[dict], fichas: dict[str, list[dict]], ano: int, n
         linhas.append(f"""<div class="cred">
 <span class="cred-pos mono">{i}</span>
 <div class="cred-corpo">{f'<a class="cred-nome" href="credor/{doc}.html">{e(c["nome"])}</a>' if doc in (com_ficha or set()) else f'<b>{e(c["nome"])}</b>'}<span class="mono">{e(doc_fmt)}</span>
-<svg class="cred-barra" viewBox="0 0 100 10" preserveAspectRatio="none" role="img" aria-label="{e(dica)}"><title>{e(dica)}</title>
-<rect width="{larg:.2f}" height="10" rx="2" fill="{AZUL_MEDIO}"/><rect width="{larg * pago / 100:.2f}" height="10" rx="2" fill="{AZUL}"/></svg>
+<span class="cred-barra" role="img" aria-label="{e(dica)}" title="{e(dica)}"><span class="cred-emp" style="width:{larg:.2f}%"><span class="cred-pago" style="width:{pago:.2f}%"></span></span></span>
 <span class="muted cred-org">{e(orgs)}</span>{f'<span class="cred-links">{links}</span>' if links else ''}</div>
 <span class="mono cred-valor">{mi(c["empenhado"])}<br>{pct(c.get("pago") or 0, c["empenhado"])} pago</span></div>""")
     return f"""<section class="bloco" aria-labelledby="credores">

@@ -167,7 +167,10 @@ select.filtro { padding-right: 32px; }
 .orc-cartao b { font-size: 30px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.1; }
 .orc-cartao span { font-size: 13px; color: var(--tinta-2); }
 .orc-cartao p { margin: 0; font-size: 12px; }
-.barra-exec { display: block; width: 100%; height: 14px; }
+.barra-exec { display: block; position: relative; width: 100%; height: 14px; background: var(--trilho); }
+.barra-exec > span { position: absolute; left: 0; top: 0; height: 100%; }
+.be-emp { background: #8FA6FF; }
+.be-liq { background: var(--azul); }
 .orc-legenda { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--tinta-2); margin-top: -12px; }
 .orc-legenda i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
 .orc-ranking { display: flex; flex-direction: column; gap: 10px; }
@@ -273,6 +276,8 @@ select.filtro { padding-right: 32px; }
 .cred-corpo { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .cred-corpo b { font-weight: 500; }
 .cred-barra { display: block; width: 100%; height: 10px; }
+.cred-emp { display: block; height: 100%; background: #8FA6FF; }
+.cred-pago { display: block; height: 100%; background: var(--azul); }
 .cred-org { font-size: 13px; }
 .cred-links { display: flex; flex-wrap: wrap; gap: 6px; }
 .cred-valor { text-align: right; white-space: nowrap; }
