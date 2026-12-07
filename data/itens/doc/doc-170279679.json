@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-07T09:41:06-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Reconhecimento facial de servidores é tema sensível de privacidade, e a portaria mostra que a proposta foi interrompida, embora sem tratar de regras para a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município encerrou um grupo de estudos que avaliava um sistema de reconhecimento facial para bater ponto e controlar a entrada de servidores e visitantes. Na prática, o projeto de usar rosto para controle de acesso fica suspenso por enquanto.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-07T09:36:31-03:00",
+  "data": "2026-12-07",
+  "documento": "170279679",
+  "edicao": "Ano 71 / 314 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "reconhecimento facial"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170279679",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "original": {
+    "texto": "PORTARIA DO PRESIDENTE - TCMSP\nPORTARIA Nº 718/2026\nDOMINGOS DISSEI, PRESIDENTE DO TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO, no uso de suas atribuições legais e de acordo com o decidido no TC 014181/2026,\nRESOLVE:\nFAZER CESSAR os efeitos da Portaria nº 603/2026, publicada no DOC de 05 de outubro de 2026, que constituiu o Grupo de Estudos visando a realização de estudos técnicos, administrativos e operacionais necessários à avaliação da viabilidade e à implantação de sistema de reconhecimento facial destinado ao registro de ponto funcional e ao controle de acesso aos espaços físicos deste Tribunal de Contas e da Escola Superior de Gestão e Contas Públicas.\na) DOMINGOS DISSEI - Presidente",
+    "titulo": "PORTARIA DO PRESIDENTE - TCMSP"
+  },
+  "referencia": "[TCM] Portaria · doc. 170279679 · Tribunal de Contas do Município",
+  "secao": "Atos do TCM-SP",
+  "status": "Publicado",
+  "subtipo": "[TCM] Portaria",
+  "texto": "PORTARIA DO PRESIDENTE - TCMSP\nPORTARIA Nº 718/2026\nDOMINGOS DISSEI, PRESIDENTE DO TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO, no uso de suas atribuições legais e de acordo com o decidido no TC 014181/2026,\nRESOLVE:\nFAZER CESSAR os efeitos da Portaria nº 603/2026, publicada no DOC de 05 de outubro de 2026, que constituiu o Grupo de Estudos visando a realização de estudos técnicos, administrativos e operacionais necessários à avaliação da viabilidade e à implantação de sistema de reconhecimento facial destinado ao registro de ponto funcional e ao controle de acesso aos espaços físicos deste Tribunal de Contas e da Escola Superior de Gestão e Contas Públicas.\na) DOMINGOS DISSEI - Presidente",
+  "tipo": "ato",
+  "titulo": "Portaria do Presidente - TCMSP",
+  "unidade": "Coordenadoria de Recursos Humanos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?PtrkkCd5h_4njWWoDhQQkbe7uFJ1BIVqOR7gooCfGdn3KWzdmt8yIIZbiIjg7dFQo-NS-zi-7vTrNMflLwzjsE-2LIY6bih4mcVrpsvWOOnbIpTOHhuusNtinIrFvh0t",
+  "url_pdf": null,
+  "valor": null
+}

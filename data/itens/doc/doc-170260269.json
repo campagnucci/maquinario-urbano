@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-07T09:40:34-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata-se de compra de software pelo poder público que analisa dados fiscais, o que envolve o tratamento de informações de contribuintes, mas com impacto limitado e valor abaixo de R$ 10 milhões.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo, pela Secretaria da Fazenda, vai contratar por cerca de R$ 527 mil por ano uma ferramenta de software para cruzar informações e investigar possíveis irregularidades fiscais. O sistema, chamado Caseboard, terá cinco licenças de uso e será fornecido pela empresa Inspect.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-07T09:36:31-03:00",
+  "data": "2026-12-07",
+  "documento": "170260269",
+  "edicao": "Ano 71 / 314 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "licencas de uso"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170260269",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 170260269 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatório - Contratação Direta\nSíntese (Texto do Despacho)\nDESPACHO: 1. Em face dos elementos constantes do processo, em especial os sumariados na manifestação jurídica que subsidia este despacho, com fundamento no caput do art. 74, I da Lei 14.133 de 2021, com regulamentação dada, no âmbito municipal, pelo Decreto 62.100\\2022, e nos termos do art. 1º, II, \"l\" da Portaria SF nº 78/2019, AUTORIZO a contratação da Inspect Inteligência e Tecnologia Ltda., CNPJ 42.224.229/0001-50, para fornecimento de solução tecnológica integrada de inteligência fiscal e análise investigativa, denominada Caseboard, contemplando 5 (cinco) licenças de uso da solução, bem como manutenção de licenças, suporte, assistência técnica, garantia e atualizações, conforme condições e exigências estabelecidas neste instrumento., conforme especificações do Estudo Técnico Preliminar SEI (167750148) e Termo de Referência SEI (169193646), pelo preço estimado anual de R$ 527.750,00 (Quinhentos e Vinte e Sete Mil e Setecentos e Cinquenta Reais), perfazendo-se o ajuste conforme minuta de SEI 169349837, que aprovo desde que excluída a cláusula 18.1.1. 2. Autorizo ainda empenhar o respectivo valor ao fornecedor acima citado, onerando a dotação n.º 17.10.04.126.4002.2818.3.3.90.40.00.01.2.754.1911. 3. Indico como Fiscal, Felipe Nogueira Torrano da Silva - RF 816.771-1, e como suplente Augusto Cezar Garcia Lozano - RF 823.711-5. Designados gestores, os servidores Gesner Batista Ferreira - RF 633.042-8, como titular, e Lincoln de Freitas Almeida - RF: 923.744-5, como suplente.\nAnexo I (Número do Documento SEI)\n170212810\nData de Publicação\n07/12/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO: 1. Em face dos elementos constantes do processo, em especial os sumariados na manifestação jurídica que subsidia este despacho, com fundamento no caput do art. 74, I da Lei 14.133 de 2021, com regulamentação dada, no âmbito municipal, pelo Decreto 62.100\\2022, e nos termos do art. 1º, II, ",
+  "unidade": "Coordenadoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BYzVV3qsigJzqfRtNQAZ7Dk8JAaGgxmslehWWL9N4VL1kBw02ioBHM90IxZAuw0yQsTzDfrg6J5UMKoArkrbUeKyikxPYHo1kAfZYfLNmH164Vnd5Pi-xBLYWur0UXev",
+  "url_pdf": null,
+  "valor": null
+}

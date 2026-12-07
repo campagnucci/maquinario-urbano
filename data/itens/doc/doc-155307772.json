@@ -1,0 +1,39 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-07T09:37:59-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho individual sobre isenção de IPTU, sem componente de tecnologia, dados ou vigilância, por isso não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho da Secretaria da Fazenda que nega a uma moradora o desconto no IPTU de um imóvel, por falta de documentos. Trata-se de um caso individual, sem relação com tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-07T09:36:31-03:00",
+  "data": "2026-12-07",
+  "documento": "155307772",
+  "edicao": "Ano 71 / 314 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*",
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-155307772",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Despacho · doc. 155307772 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "PROCESSO: 6017.2024/0074371-8\nINTERESSADO: DAMARIS SA DE OLIVEIRA VIEIRA\nSQL nº: 098.056.0083-1\nExercício: 2024\nÀ vista dos elementos e informações constantes do processo, INDEFERIR o pedido de isenção/desconto no IPTU do imóvel de SQL 098.056.0083-1 tendo em vista não atender aos requisitos estabelecidos nos artigos 1º e 2º da Lei nº 11.614/94 com as alterações da Lei nº 15.889/13, uma vez que o requerente não apresentou os documentos abaixo:\n(X) Comprovante de residência em seu nome (conta de luz, água, telefone ou gás), referente a janeiro de 2024;\n(X) Para viúva (o), Certidão de Óbito do cônjuge falecido e, caso exista, testamento. O objetivo é comprovar a parte do imóvel pertencente ao solicitante da isenção;\n(X) Declaração de Imposto de Renda de Pessoa Física completa mais recente (EXERCÍCIO 2024/ ANO CALENDÁRIO 2023) ou, caso não exista, declaração assinada (pode ser à mão) explicitando sua renda anual (quanto ganha por mês e por ano) para o exercício requerido. Caso o solicitante seja sócio-diretor de pessoa jurídica, a declaração de IRPJ da pessoa jurídica mais recente.\n(X) Declaração de que não possui outro imóvel neste município ou em qualquer outro município do país.\n1. Exercício 2024\n2. Base Legal: Lei nº 11.614/94, Decreto 52.884/11, Decreto Municipal nº 58.420/2018;\n3. Decisão exarada nos termos da delegação de competência estabelecida pelo art. 9º da Portaria SF nº 271 de 10 de outubro de 2016;\n4. Da presente decisão cabe impugnação no prazo de 30 dias da data de notificação desta decisão, a ser protocolada por meio do aplicativo Solução de Atendimento Virtual - SAV, disponibilizada no endereço eletrônico https://sav-internet.sf.prefeitura.sp.gov.br, e acessível por meio de Senha Web ou certificado digital. Para a protocolização da impugnação, deverão ser acessados os seguintes menus: IPTU >> Outros Pedidos Administrativos >> Impugnação da Decisão que Indeferiu o PEDIDO DE ISENÇÃO (1ª Instância);\n5. Intime-se o contribuinte da presente decisão mediante a publicação no Diário Oficial da Cidade, conforme dispõe o art. 28, inciso I, da Lei Municipal nº 14.107, de 12/12/2005 e art. 1º do Decreto nº 54.464/13.",
+  "tipo": "ato",
+  "titulo": "À vista dos elementos e informações constantes do processo, INDEFERIR o pedido de isenção/desconto no IPTU do imóvel de SQL 098.056.0083-1 tendo em vista não atender aos requisitos estabelecidos nos artigos 1º e 2º da Lei nº 11.614/94 com as alterações da Lei nº 15.889/13, uma vez que o requerente n",
+  "unidade": "Divisão de Imunidades e Isenções A07",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?hntajkM_cP8zazqPl06Q0FsXlNzY_jRe1BhXW5fU1FnjkVN945KrZmvPly9tGATbww5RnPoGt9_3D4pqukN7BDvq06NcjZ0GENFudWA8CRKRU787Dl78uu2PICQlngrS",
+  "url_pdf": null,
+  "valor": null
+}
