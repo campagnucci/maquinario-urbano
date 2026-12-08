@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-08T00:19:46-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É uma compra de software pelo poder público municipal, com efeito real mas escopo limitado à gestão interna de obras, e o valor do contrato não consta no texto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Saúde contratou uma empresa para fornecer um sistema online, em modelo de assinatura, para acompanhar obras de unidades de saúde. O contrato inclui instalação, migração de dados, ajustes e suporte técnico.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-08T00:15:48-03:00",
+  "data": "2026-12-08",
+  "documento": "170392560",
+  "edicao": "Ano 71 / 315 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licenca de uso",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170392560",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Homologação (NP) · doc. 170392560 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Homologação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nCOMUNICADO DE ATA DE SESSÃO E TERMO DE HOMOLOGAÇÃO DE PREGÃO ELETRÔNICO Pregão Eletrônico n° 658/2026/SMS-GProcesso nº. 6018.2026/0064222-8 Informamos que foi concluído o processo licitatório, destinado a CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO E FORNECIMENTO DE LICENÇA DE USO DE SOLUÇÃO DE SOFTWARE, NA MODALIDADE SOFTWARE COMO SERVIÇO (SAAS - SOFTWARE AS A SERVICE), PARA GESTÃO E MONITORAMENTO DE OBRAS DA SECRETARIA MUNICIPAL DA SAÚDE DO MUNICÍPIO DE SÃO PAULO (SMS-SP), COMPREENDENDO TAMBÉM ATIVIDADES DE IMPLANTAÇÃO, MIGRAÇÃO DE DADOS, AJUSTES PERSONALIZADOS (CUSTOMIZAÇÃO), DESENVOLVIMENTO EVOLUTIVO, SUPORTE TÉCNICO, MANUTENÇÃO CORRETIVA E ADAPTATIVA DE SUA PLATAFORMA DE SOFTWARE, TREINAMENTO, FORNECIMENTO DE APOIO TÉCNICO E OPERACIONAL NAS DIFERENTES FASES DO PROJETO E ACOMPANHAMENTO NA IMPLANTAÇÃO DA SOLUÇÃO DE SOFTWARE IMPLANTADA E AMBIENTES COMPUTACIONAIS NECESSÁRIOS À OPERAÇÃO DESTE SISTEMA, adjudicado e homologado conforme Ata-Relatório-Termo de Julgamento (Documento Sei nº 170331579), Despacho de Homologação (Documento Sei nº 170332760) e Termo de Homologação em Documento Sei nº 170392257, a cargo da 4ª Comissão Permanente de Licitações, pela Pregoeira Vanessa dos Santos Barrinuevo Garcia, da Secretaria Municipal da Saúde.\nAnexo I (Número do Documento SEI)\n170392257\nData de Publicação\n08/12/2026",
+  "tipo": "ato",
+  "titulo": "COMUNICADO DE ATA DE SESSÃO E TERMO DE HOMOLOGAÇÃO DE PREGÃO ELETRÔNICO Pregão Eletrônico n° 658/2026/SMS-GProcesso nº. 6018.2026/0064222-8 Informamos que foi concluído o processo licitatório, destinado a CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO E FORNECIMENTO DE LICENÇA DE USO DE SOLUÇ",
+  "unidade": "Comissão Permanente de Licitação-4",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?FiKuZIisIMeTURfYzYKs0vkr_ao8zg2X-vJ3C1JfvJ-5-3utzmzu_UHLNeSAhPtVdtVhltXGRAbmwud7xI4zulQ3Rocwv0rraMs1NfUVYrlyoXkTHkip6FKpLNfEi-Ja",
+  "url_pdf": null,
+  "valor": null
+}

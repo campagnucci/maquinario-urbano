@@ -1,0 +1,40 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-08T00:19:47-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma exoneração de servidor individual, um ato de rotina do Diário Oficial que apenas menciona a área de tecnologia e não trata de política ou compra tecnológica.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A prefeitura desligou uma servidora de um cargo de direção na área de projetos de tecnologia da Secretaria de Inovação e Tecnologia. É um ato de pessoal, sem mudança de política ou uso de tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-08T00:15:48-03:00",
+  "data": "2026-12-08",
+  "documento": "170393280",
+  "edicao": "Ano 71 / 315 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "inovacao",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170393280",
+  "orgao_autor": "Gabinete do Prefeito",
+  "referencia": "Portaria · doc. 170393280 · Gabinete do Prefeito",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria nº 1578 de 07 de dezembro de 2026\nProcesso SEI 6010.2026/0003938-2\nRICARDO NUNES, Prefeito do Município de São Paulo, usando das atribuições que lhe são conferidas por lei,\nRESOLVE:\nExonerar a senhora ERICA APARECIDA SOUZA DE GODOY, RF 949.990.3, a partir de 06/11/2026, do cargo de Diretor I, Ref. CDA-4, da Supervisão de Gestão de Projetos de Tecnologia da Informação e Comunicação, do Departamento de Projetos Centrais de Tecnologia da Informação e Comunicação, da Coordenadoria de Gestão de Tecnologia da Informação e Comunicação, da Secretaria Municipal de Inovação e Tecnologia, vaga 22324, critérios gerais estabelecidos na Lei 17.708/21, dos Decretos 61.242/22 e 61.499/22.\nPREFEITURA DO MUNICÍPIO DE SÃO PAULO, aos 07 de dezembro de 2026, 473° da fundação de São Paulo.\nRICARDO NUNES\nPrefeito\nO seguinte documento publico integra este ato 170384261",
+  "tipo": "ato",
+  "titulo": "Portaria nº 1578 de 07 de dezembro de 2026",
+  "unidade": "PORTARIAS",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5vYJb-THINNjdPoEvlGcbwZtJTMVkkBqxsczlsyS7nCmD7A59fZUkaC-zt6ZY2MyJ5IyurI10pCHDRRrC4MPfrOcFHjGcYArWu2zAURD7zPIM4L6gP2V9ln3KltME_40",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,49 @@
+{
+  "autores": [
+    "SANSÃO PEREIRA"
+  ],
+  "classificacao": {
+    "em": "2026-12-08T00:20:26-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Regula o uso de tecnologias digitais na prestação de serviço de saúde pela cidade, com efeito real, mas escopo limitado a um tipo de atendimento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto define regras para atendimentos psicológicos feitos por internet, vídeo ou telefone no município de São Paulo. Ele trata de como esses serviços podem ser oferecidos e de quais cuidados devem existir.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-08T00:11:25-03:00",
+  "data": "2024-09-17",
+  "eventos": [
+    {
+      "data": "2026-12-07T13:24:43",
+      "descricao": "Matéria PL 647/2024: tramitação interna - CCJ/Procuradoria/Elaborar Minuta de Relatório"
+    },
+    {
+      "data": "2026-12-07T18:34:02",
+      "descricao": "Matéria PL 647/2024: tramitação interna - CCJ/Relator(a)/Assinar Relatório"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "TIC"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2024-647",
+  "orgao_autor": "Sansão Pereira",
+  "referencia": "PL 647/2024",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a prestação de serviços psicológicos realizados por meio de Tecnologias da Informação e da Comunicação (TIC) no Município de São Paulo, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a prestação de serviços psicológicos realizados por meio de Tecnologias da Informação e da Comunicação (TIC) no Município de São Paulo, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0647-2024.pdf",
+  "valor": null
+}

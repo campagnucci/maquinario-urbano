@@ -1,0 +1,44 @@
+{
+  "abertura_propostas": null,
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-08T00:20:23-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Trata de manutenção de equipamentos eletrônicos de saúde usados pelo poder público, mas é um serviço de rotina e de valor baixo, com impacto tangencial.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura contratou, por dispensa de licitação, a calibração e manutenção de equipamentos de saúde, como desfibrilador, aparelhos de pressão digitais e balança. O valor é pequeno e o serviço é de rotina.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-08T00:14:05-03:00",
+  "data": "2026-12-07",
+  "encerramento_propostas": null,
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-49269251000165-1-000063-2026",
+  "numero_controle_pncp": "49269251000165-1-000063/2026",
+  "orgao_autor": "PMSP - SEGES - COORD GESTÃO BENS E SERVIÇOS",
+  "orgao_cnpj": "49269251000165",
+  "processo": "6013.2026/0003770-0",
+  "referencia": "Dispensa 237/2026 · PMSP - SEGES - COORD GESTÃO BENS E SERVIÇOS",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Dispensa",
+  "texto": "Prestação de serviços de calibração, revisão e manutenção dos equipamentos de COGESS\nI – 02 (DOIS) PROJETORES OPTOTIPOS\nII – 01 (UMA) BALANÇA ANTROPOMÉTRICA\nIII – 01 (UM) DESFIBRILADOR EXTERNO AUTOMÁTICO\nIV – 04 (QUATRO) APARELHOS DE PRESSÃO DIGITAL\nV – 01 (UMA) LÂMPADA DE FENDA",
+  "tipo": "compra",
+  "titulo": "Prestação de serviços de calibração, revisão e manutenção dos equipamentos de COGESS\nI – 02 (DOIS) PROJETORES OPTOTIPOS\nII – 01 (UMA) BALANÇA ANTROPOMÉTRICA\nIII – 01 (UM) DESFIBRILADOR EXTERNO AUTOMÁTICO\nIV – 04 (QUATRO) APARELHOS DE PRESSÃO DIGITAL\nV – 01 (UMA) LÂMPADA DE FENDA",
+  "url_fonte": "https://pncp.gov.br/app/editais/49269251000165/2026/63",
+  "url_origem": null,
+  "url_pdf": null,
+  "valor": 4811.0,
+  "valor_tipo": "homologado"
+}

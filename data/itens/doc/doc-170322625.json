@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-08T00:17:55-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de rotina sobre um processo individual de prestação de contas, com valor pequeno e sem política ou regulação de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria da Fazenda aprovou a prestação de contas de um adiantamento de R$ 5.000 usado para comprar licenças do programa de design Canva para uma servidora. Parte do valor, R$ 2.550, foi devolvida.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-08T00:15:48-03:00",
+  "data": "2026-12-08",
+  "documento": "170322625",
+  "edicao": "Ano 71 / 315 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170322625",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Despacho · doc. 170322625 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Nos termos do disposto no artigo 16 do Decreto nº 48.592/2007, APROVO, a prestação de contas de adiantamento excepcional do processo 6017.2026/0043130-2 ref. a Contratação de 9 (nove) licenças do software Canva no período de 12 (doze) meses, em nome de Rose Custodio Nogueira Tully, RF 922.050-0, no valor de R$ 5.000,00 (cinco mil reais) com a devolução de R$ 2.550,00 (dois mil quinhentos e cinquenta reais).",
+  "tipo": "ato",
+  "titulo": "Nos termos do disposto no artigo 16 do Decreto nº 48.592/2007, APROVO, a prestação de contas de adiantamento excepcional do processo 6017.2026/0043130-2 ref. a Contratação de 9 (nove) licenças do software Canva no período de 12 (doze) meses, em nome de Rose Custodio Nogueira Tully, RF 922.050-0, no ",
+  "unidade": "Divisão de Execução Orçamentária e Financeira",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?yZkXHN23Vbxl5QgHQGxGXnXVa7NO3OiuPnorfIudvgKi7LOjllpJ2OEDFOv5jb7HWlFxQL3ZH8yAmgcfC3jPehsZ-GgNgKFDvXlZc0EPNbcHbolNNYHxmnkIivGwGq2J",
+  "url_pdf": null,
+  "valor": null
+}

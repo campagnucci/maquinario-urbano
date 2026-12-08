@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-08T00:19:08-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de serviço de TI, mas se trata de renovação de rotina e de valor pequeno, sem mudança de regras nem impacto sobre dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Pessoa com Deficiência renovou por 12 meses o contrato com a PRODAMSP para hospedar, na nuvem, o portal do Observatório Municipal da Política de Pessoa com Deficiência. O valor total é de cerca de R$ 33,7 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-08T00:15:48-03:00",
+  "data": "2026-12-08",
+  "documento": "170384080",
+  "edicao": "Ano 71 / 315 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170384080",
+  "orgao_autor": "Secretaria Municipal da Pessoa com Deficiência",
+  "referencia": "Extrato · doc. 170384080 · Secretaria Municipal da Pessoa com Deficiência",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo nº 6065.2024/0000657-0.\nContrato nº 51/SMPED/2024.\nContratante: Secretaria Municipal da Pessoa com Deficiência.\nData de Assinatura: 07/12/2026\nContratada: - Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo PRODAMSP SA - CNPJ n° 43.076.702/0001-61.\nVigência: 14/12/2026 a 14/12/2027.\nObjeto: Prestação de Serviços em Nuvem para Hospedagem do Portal do Observatório Municipal da Política de Pessoa com Deficiência, pela CONTRATADA, para suporte aos negócios para a Secretaria Municipal de Pessoa com Deficiência - SMPED, compatíveis com a sua finalidade e relacionados na Proposta Comercial PC - SMPED-241008-159 (Doc. SEI 113288103).\nObjeto do Aditamento: Prorrogação do prazo de vigência do Contrato n° 51/SMPED/2024 pelo prazo de 12 (doze) meses a partir do dia 14/12/2025.\nModalidade de Contratação:\nFundamento Legal: artigos 106 e 107 da Lei Federal nº 14.133/2021 e artigo 116 do Decreto Municipal nº 62.100/2022\nValor Total: 33.675,59 (trinta e três mil seiscentos e setenta e cinco reais e cinquenta e nove centavos)\nNúmero da Nota de Empenho: 3840/2026\nDesembolso no exercício estimado: R$ 1.684,48 (um mil seiscentos e oitenta e quatro reais e quarenta e oito centavos)\nDotação orçamentária: 36.10.14.126.4001.2171.33.90.40.00.00\nCarla Renata Camargo Silva\nCoordenadora de Administração e Finanças\nSMPED/CAF\n(assinado digitalmente)",
+  "tipo": "ato",
+  "titulo": "Prestação de Serviços em Nuvem para Hospedagem do Portal do Observatório Municipal da Política de Pessoa com Deficiência, pela CONTRATADA, para suporte aos negócios para a Secretaria Municipal de Pessoa com Deficiência - SMPED, compatíveis com a sua finalidade e relacionados na Proposta Comercial PC",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?zAWkA6UBCLwGi1p5UWlXYodupnoELGsTZ2Tp6dILNOcp4L_gDI7gjdUie5pMmbWPIb5VUNJa9HgwPkCaavPuTpUJSVSEtxcZLQ5_f9ccxYnnx27MgKJN1kmeYqR4DwC_",
+  "url_pdf": null,
+  "valor": null
+}

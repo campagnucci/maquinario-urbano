@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-08T00:18:52-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Envolve compra de TI e acesso municipal a bases de dados pessoais, mas é apenas o reajuste de rotina de um contrato existente, sem valor informado e sem mudança de regra.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo, pela Procuradoria Geral, reajustou o contrato com o Serpro para manter o acesso ao b-Cadastros da Receita Federal, que reúne bases de CPF e CNPJ. O texto trata só do reajuste e não informa o valor.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-08T00:15:48-03:00",
+  "data": "2026-12-08",
+  "documento": "170379669",
+  "edicao": "Ano 71 / 315 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170379669",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "referencia": "Outras (NP) · doc. 170379669 · Procuradoria Geral do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO DE TERMO DE APOSTILAMENTO\nSíntese (Texto do Despacho)\nPROCESSO SEI: 6021.2024/0078147-6FUNDAMENTAÇÃO LEGAL: Artigos 92, §4º, inciso I, e 136, inciso I, da Lei Federal nº 14.133/2021 e Artigo 112 do Decreto Municipal nº 62.100/2022OBJETO: Prestação de serviços técnicos especializados de tecnologia da informação para a disponibilização do \"b-Cadastros\" da Receita Federal do Brasil (RFB), onde são compartilhadas as bases de dados referentes ao Cadastro de Pessoa Física (CPF), Cadastro Nacional de Pessoa Jurídica (CNPJ), Cadastro de Atividade Econômica da Pessoa Física (CAEPF) e Dívida Ativa da União (DAU).CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - PROCURADORIA GERAL DO MUNICÍPIO DE SÃO PAULO.CONTRATADA: SERVIÇO FEDERAL DE PROCESSAMENTO DE DADOS (SERPRO) - CNPJ nº 33.683.111/0001-07OBJETO DESTE TERMO DE APOSTILAMENTO: Apostilamento do reajuste contratual definitivo.\nAnexo I (Número do Documento SEI)\n170379420\nData de Publicação\n08/12/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO SEI: 6021.2024/0078147-6FUNDAMENTAÇÃO LEGAL: Artigos 92, §4º, inciso I, e 136, inciso I, da Lei Federal nº 14.133/2021 e Artigo 112 do Decreto Municipal nº 62.100/2022OBJETO: Prestação de serviços técnicos especializados de tecnologia da informação para a disponibilização do \"b-Cadastros\" d",
+  "unidade": "PGM/CGGM/SAF/Divisão de Compras e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?koZ4zIfje_zAheZZy6oGK-APpYNSnDa_RxJjbYLYgXzKYmMQckndlVvT7ED8oGchUwFpOxI0c3QBLUYyuZtSyHf5C-FVW4o1vkXY5a6H68vXm8H_aGdWmr9o4kCXX7B9",
+  "url_pdf": null,
+  "valor": null
+}

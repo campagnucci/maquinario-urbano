@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-08T00:16:51-03:00",
+    "etiquetas": [],
+    "justificativa": "Não entra no radar: é um afastamento individual de servidora, ato de rotina do Diário Oficial, e a palavra 'inovação' aparece só no nome de um evento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho do Gabinete do Prefeito que autoriza o afastamento de uma servidora para participar de um evento de inovação em Brasília, de 10 a 12 de novembro de 2026. Trata-se de ato de rotina sobre pessoal, sem efeito sobre tecnologia ou dados da população.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-08T00:15:48-03:00",
+  "data": "2026-12-08",
+  "documento": "170029392",
+  "edicao": "Ano 71 / 315 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "inovacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170029392",
+  "orgao_autor": "Gabinete do Prefeito",
+  "referencia": "Despacho · doc. 170029392 · Gabinete do Prefeito",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "SEI 6010.2026/0003432-1\nI - À vista dos elementos contidos no presente, em especial da documentação apresentada, que comprovam o atendimento das exigências estabelecidas nos artigos 5º e 6º, do Decreto nº 48.743, de 20 de setembro de 2007, CONSIDERO JUSTIFICADO o afastamento de Daniela Matos Nascimento, RF 889.011.1, de 10 a 12 de novembro de 2026, para participar da \"Semana de Inovação 2026 - Escola Nacional de Administração Pública (ENAP)\",que aconteceu em Brasília/DF.\nII - Publique-se o item I e encaminhe-se à SGM/CGP para formalização do ato e posterior arquivamento.\nEDSON APARECIDO DOS SANTOS\nSecretário do Governo Municipal",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos contidos no presente, em especial da documentação apresentada, que comprovam o atendimento das exigências estabelecidas nos artigos 5º e 6º, do Decreto nº 48.743, de 20 de setembro de 2007, CONSIDERO JUSTIFICADO o afastamento de Daniela Matos Nascimento, RF 889.011.1, de 10",
+  "unidade": "Assessoria Técnica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?klAqTK8BCrDNMDK5JotfLZ_Q8spV5NCtwxaSJ78pGdbeBf6AehonhWyRn-wjbGhhRMZIKjcua6V9G3R-HIpFVCM7xXqUplbxdc9b6M6f6PiZbWvKlF0aXmAnvp3huDU8",
+  "url_pdf": null,
+  "valor": null
+}

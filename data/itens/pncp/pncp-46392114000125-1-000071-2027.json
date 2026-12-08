@@ -1,0 +1,42 @@
+{
+  "abertura_propostas": null,
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-08T00:20:18-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de contratação de shows culturais; a palavra 'tecnológica' aparece só no nome do evento, sem componente de tecnologia, dados ou sistemas do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria Municipal de Educação vai contratar artistas e grupos musicais para o programa Recreio nas Férias de janeiro de 2027. O nome 'Tecnológica' se refere ao tema do show, não a uma compra de tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-08T00:14:30-03:00",
+  "data": "2026-12-07",
+  "encerramento_propostas": null,
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-46392114000125-1-000071-2027",
+  "numero_controle_pncp": "46392114000125-1-000071/2027",
+  "orgao_autor": "PMSP - SECRETARIA MUNICIPAL DE EDUCAÇÃO",
+  "orgao_cnpj": "46392114000125",
+  "processo": "6016.2026/0131833-4",
+  "referencia": "Inexigibilidade 1464/2027 · PMSP - SECRETARIA MUNICIPAL DE EDUCAÇÃO",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Inexigibilidade",
+  "texto": "Contratação de artistas/grupos para compor a programação artística e cultural do Recreio na Férias - Jan/2027, no mês de janeiro- Viagem Musical Tecnológica.",
+  "tipo": "compra",
+  "titulo": "Contratação de artistas/grupos para compor a programação artística e cultural do Recreio na Férias - Jan/2027, no mês de janeiro- Viagem Musical Tecnológica.",
+  "url_fonte": "https://pncp.gov.br/app/editais/46392114000125/2027/71",
+  "url_origem": null,
+  "url_pdf": null,
+  "valor": 50000.0,
+  "valor_tipo": "homologado"
+}

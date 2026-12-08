@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-08T00:17:10-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "saúde digital"
+    ],
+    "justificativa": "Trata de contratação de software e painéis automatizados pelo poder público de SP, mas é um despacho de pagamento de processo individual, de valor pequeno e sem impacto direto sobre dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde autorizou o pagamento de cerca de R$ 320 mil a uma empresa de software por serviços de uma plataforma para planejar compras e controlar o abastecimento de produtos nas unidades de saúde, referentes a outubro de 2026. O despacho também manda abrir uma apuração sobre quem causou esse pagamento de indenização.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-08T00:15:48-03:00",
+  "data": "2026-12-08",
+  "documento": "170130083",
+  "edicao": "Ano 71 / 315 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "automatizad*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170130083",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 170130083 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2026/0141115-7, em especial manifestação da Coordenadoria de Tecnologia da Informação e Comunicação e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em favor de EKAN SOLUÇÕES E SISTEMAS INTEGRADOS LTDA., inscrita sob CNPJ nº 23.993.897/0001-05, no valor total de R$ 320.725,85 (trezentos e vinte mil, setecentos e vinte e cinco reais e oitenta e cinco centavos), correspondente ao valor de R$ 297.946,04 (duzentos e noventa e sete mil, novecentos e quarenta e seis reais e quatro centavos) referente à Nota Fiscal nº 550 (doc. 169010356) e ao valor de R$ 22.779,81 (vinte e dois mil, setecentos e setenta e nove reais e oitenta e um centavos) referente à Nota de Débito nº 64 (doc. 169010928), atinente à prestação dos serviços de plataforma de planejamento de compras/contratos para administração centralizada de suprimentos, incluída a instalação de painéis sistêmicos e automatizados para gestão e controle da reposição/abastecimento de produtos nas unidades, no período de 01/10/2026 a 31/10/2026.\nII. O presente pagamento onerará a Dotação Orçamentária nº 84.10.10.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0, conforme Nota de Reserva nº 90.332/2026 (170056630).\nIII. Publique-se;\nIV. Condiciona-se o pagamento à atualização de toda a documentação jurídico-fiscal da entidade, caso necessário.\nV. À CFO para as providências de processamento da Indenização, atendendo-se aos apontamentos da COJUR/SMS.\nVI. Após, à SMS/CTIC, para ciência da recomendação contida no Parecer 170128888; e, após, à chefia da Unidade Responsável para providenciar a autuação do Relatório de Ocorrência, nos termos do artigo 7º da Portaria 66/2023-SMS.G, para apuração de eventual responsabilidade funcional de quem deu causa ao pagamento de Indenização.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2026/0141115-7, em especial manifestação da Coordenadoria de Tecnologia da Informação e Comunicação e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em fa",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?RogpRgRAuYugiRCfhcwFAwQMYRrpL4mowxXi5dyEE1HzqvG1I2Dbur7e65MVnu9qzvjtHuH8LSzxqDIn61UtzVNTr0CvoAsptKMJSaRMjU5CtHQdCzbNeiGuATGRLbIk",
+  "url_pdf": null,
+  "valor": null
+}

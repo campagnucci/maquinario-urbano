@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-08T00:17:42-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho processual individual sobre um recurso num pregão, sem indicação de componente tecnológico ou de política pública de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Subprefeitura do Jabaquara negou um recurso da empresa SUPERDATTA TECNOLOGIA num pregão eletrônico e manteve a escolha da X PAPER COMÉRCIO E SERVIÇOS. O texto é um despacho de rotina sobre um processo individual de licitação e não diz qual é o objeto da compra.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-08T00:15:48-03:00",
+  "data": "2026-12-08",
+  "documento": "170310655",
+  "edicao": "Ano 71 / 315 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170310655",
+  "orgao_autor": "Subprefeitura do Jabaquara",
+  "referencia": "Outras (NP) · doc. 170310655 · Subprefeitura do Jabaquara",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDESPACHO\nSíntese (Texto do Despacho)\nPROCESSO ELETRÔNICO N° 6042.2026/0000625-0DESPACHO Nº 463/2026/SUB-JA/G Nos uso das competências a mim outorgadas pela Lei Municipal nº 13.399/02 e pelo Decreto Municipal nº 42.325/02, tendo em vista à vista dos elementos constantes do processo SEI nº 6042.2026/0000625-0, em especial a Decisão do Pregoeiro SEI nº 170103869 e as certidões obtidas por meio eletrônico SEI nº 170103313, que acolho como razão de decidir, e com fundamento no art. 165, § 2º, da Lei Federal nº 14.133/2021, no art. 2º, § 2º, VII, do Decreto Municipal nº 62.100/2022 e na cláusula 14.6 do Edital, CONHEÇO do recurso administrativo interposto pela SUPERDATTA TECNOLOGIA LTDA., CNPJ 14.457.456/0001-90, no Pregão Eletrônico nº 04/SUB-JA/2026, e, no mérito, NEGO-LHE PROVIMENTO, mantendo a decisão que aceitou a proposta e habilitou a X PAPER COMÉRCIO E SERVIÇOS LTDA, CNPJ 00.559.912/0001-06. II - Publique-se no Diário Oficial da Cidade e divulgue-se no sistema Compras.gov.br e no PNCP. III - Após, retornem os autos para adjudicação e homologação (art. 71, IV, da Lei14.133/2021). São Paulo, 04 de dezembro de 2026\nAnexo I (Número do Documento SEI)\n170196538\nData de Publicação\n08/12/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO ELETRÔNICO N° 6042.2026/0000625-0DESPACHO Nº 463/2026/SUB-JA/G Nos uso das competências a mim outorgadas pela Lei Municipal nº 13.399/02 e pelo Decreto Municipal nº 42.325/02, tendo em vista à vista dos elementos constantes do processo SEI nº 6042.2026/0000625-0, em especial a Decisão do Pr",
+  "unidade": "Comissão Permanente de Licitação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?bJNWpR6dO7hN43je4aKE45aJbgH7YKuHauYy9RW3yeqZEwb3-JXArcn8nAwxP6n_NGUsEqUiRE5rIa4riVOdJISjfLMzXC5JvZ8K4grOxnspu5TV4w4wHEwMID8SWIC5",
+  "url_pdf": null,
+  "valor": null
+}

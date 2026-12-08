@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-08T00:19:39-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura",
+      "dados e privacidade"
+    ],
+    "justificativa": "Contrato de tecnologia que coleta dados de localização e presença de pessoas dentro de um prédio público, com integração ao controle de acesso, embora com alcance limitado a um único edifício e valor abaixo de R$ 10 milhões.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Governo contratou por R$ 975 mil, em regime de aluguel, uma solução de sensores e rede sem fio para monitorar ar, presença de pessoas e insumos na sede da Prefeitura, no Edifício Matarazzo. O sistema inclui crachás de localização e integra-se ao controle de acesso já existente.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-08T00:15:48-03:00",
+  "data": "2026-12-08",
+  "documento": "170391571",
+  "edicao": "Ano 71 / 315 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "suporte tecnico",
+      "internet das coisas",
+      "IoT",
+      "sensor*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170391571",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 170391571 · Secretaria de Governo Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\nnº 45/2026-SGM\nContratado(a)\nIMAGEM SERVIÇOS E COMÉRCIO DE EQUIPAMENTOS DE SEGURANÇA LTDA.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n08.324.965/0001-41\nData da Assinatura\n04/12/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nTERMO DE CONTRATO Nº 45/2026-SGM. Processo nº 6011.2026/0003280-4. INTERESSADO: SGM/CAF CONTRATANTE: PREFEITURA DE SÃO PAULO - SECRETARIA DO GOVERNO MUNICIPAL CONTRATADA: IMAGEM SERVIÇOS E COMÉRCIO DE EQUIPAMENTOS DE SEGURANÇA LTDA. OBJETO: Contratação de empresa especializada no fornecimento, em regime de locação, de solução de sensoriamento e automação predial baseada em Internet das Coisas (IoT), compreendendo sensores de qualidade do ar, detectores de odor, sensores de nível de insumos, contadores de pessoas, botões de chamada e alerta, gateways de rede sem fio de longo alcance e baixo consumo (LoRaWAN), beacons e crachás de localização, aromatizadores de ambientes, licenciamento e sustentação da plataforma IoT em operação na CONTRATANTE e integração ao sistema de controle de acesso em operação na CONTRATANTE, destinados ao Edifício Matarazzo, sede da Prefeitura do Município de São Paulo, compreendendo o fornecimento de materiais, componentes, acessórios, equipamentos, baterias, insumos, licenças, ferramentas, mão de obra, transporte, montagem, instalação, configuração, integração, testes, treinamento, manutenção preventiva e corretiva, suporte técnico, limpeza e demais providências necessárias à completa e adequada execução do objeto. VALOR DO CONTRATO: R$ 975.000,00 (novecentos e setenta e cinco mil reais). Nota de Empenho: 126.412/2026 - SGM. Dotação Orçamentária: 11.20.04.122.4001.2.100.3.3.90.39.00.00.1.500.9001.0. a) - TARSILA AMARAL FABRE GODINHO, Chefe de Gabinete - SGM. b) - FRANCISCO DRÁURIO PINHO COSTA, Representante legal - IMAGEM SERVICOS E COMÉRCIO DE EQUIPAMENTOS DE SEGURANÇA LTDA.\nData de Publicação\n08/12/2026\nÍntegra do Contrato (Número do Documento SEI)\n170391058",
+  "tipo": "ato",
+  "titulo": "TERMO DE CONTRATO Nº 45/2026-SGM. Processo nº 6011.2026/0003280-4. INTERESSADO: SGM/CAF CONTRATANTE: PREFEITURA DE SÃO PAULO - SECRETARIA DO GOVERNO MUNICIPAL CONTRATADA: IMAGEM SERVIÇOS E COMÉRCIO DE EQUIPAMENTOS DE SEGURANÇA LTDA. OBJETO: Contratação de empresa especializada no fornecimento, em re",
+  "unidade": "Departamento de Compras, Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?7FwW4cM61GYlMCKJfOWBxtusXkEogfIFKFMbKWI05QgiBQyreW3tRt2Fl3d-w-fn5z6RSTU9hh6LDGo0fpoSuhSumZQgBV_4y7bLKoZnu_-B3hq3XDqtq172ciEiD90P",
+  "url_pdf": null,
+  "valor": null
+}

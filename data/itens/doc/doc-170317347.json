@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-08T00:17:46-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura",
+      "educação"
+    ],
+    "justificativa": "É compra de tecnologia para escolas da rede municipal, mas com escala pequena e como acréscimo de um contrato já existente.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura autorizou a Diretoria Regional de Educação Ipiranga a contratar mais 35 aparelhos celulares com internet móvel 5G, usando uma ata de preços já existente com a operadora TIM. O texto não informa o valor da compra.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-08T00:15:48-03:00",
+  "data": "2026-12-08",
+  "documento": "170317347",
+  "edicao": "Ano 71 / 315 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "banda larga",
+      "5G"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170317347",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho Autorização · doc. 170317347 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "PROCESSO: 6016.2026/0138783-2\nINTERESSADA: Diretoria Regional de Educação Ipiranga (SME/DRE-IP)\nASSUNTO: Autorização para acionamento adicional de Ata de Registro de Preços por órgão participante\nOBJETO: Prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda larga móvel sem fio, e encaminhamento de ligações de longa distância (STFC-LD), de acordo com as normas e regulamentos expedidos pela ANATEL - ARP 006/SEGES-COBES/2026.\nDESPACHO\nI - À vista dos elementos contidos no presente processo, especialmente as manifestações da Divisão de Gestão de Atas de Registro de Preços (DGARP) em documento SEI nº 170246124, e nos termos dos artigos 110 e 111 do Decreto Municipal nº 62.100/2022, no exercício da competência estabelecida pelo art. 4º, inciso III, da Portaria nº 110/SEGES/2024, AUTORIZO o acionamento adicional da Ata de Registro de Preços nº 006/SEGES-COBES/2026 pela Diretoria Regional de Educação Ipiranga (SME/DRE-IP), na condição de órgão participante. A referida Ata, cujo objeto é o serviço móvel pessoal com dados e mensagens, com acesso à internet em banda larga móvel sem fio, e encaminhamento de ligações de longa distância (STFC-LD), conforme as normas e regulamentos expedidos pela ANATEL, com a disponibilização de MICRO SIM CARDS ou NANO SIM CARDS GSM, com serviço móvel de tecnologia 5G ou superior e de terminais móveis em regime de comodato, com serviço móvel de tecnologia 5G ou superior, tem como detentora a empresa TIM S/A, inscrita sob CNPJ nº 02.421.421/0001-11. A autorização é concedida para a contratação adicional de 35 Aparelhos Tipo A-20GB (Item 3), não previstos anteriormente.\nII - Publique-se.\nIII - Após, encaminhe-se à SEGES/COBES/DGAS/DGARP/Atas para prosseguimento.",
+  "tipo": "ato",
+  "titulo": "Prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda larga móvel sem fio, e encaminhamento de ligações de longa distância (STFC-LD), de acordo com as normas e regulamentos expedidos pela ANATEL - ARP 006/SEGES-COBES/2026.",
+  "unidade": "Coordenadoria de Gestão de Bens e Serviços",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?b1_SPSa7tco7iZc5eKIJBcifZJbPfe1nkxKXozTqqQoj4Fa0iGC0WWCh9PtNYpkgyTbfE7AgGD_7qGIhqpgn0mxIAbvUgD_0uN7b5PRjPSd5dcqlN9vNaW6lHPpUKc_Z",
+  "url_pdf": null,
+  "valor": null
+}
