@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-09T19:12:41-03:00",
+    "etiquetas": [],
+    "justificativa": "Ato de rotina de afastamento para evento profissional, sem componente tecnológico ou de política pública digital, por isso fica fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Documento de rotina que aceita o afastamento de uma médica da rede municipal de saúde para participar de um congresso de dermatologia em Campos do Jordão, sem custos para a prefeitura. Não trata de tecnologia nem de dados da população.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-09T19:10:48-03:00",
+  "data": "2026-12-09",
+  "documento": "170024472",
+  "edicao": "Ano 71 / 317 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170024472",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho de Acolhimento · doc. 170024472 · Secretaria Municipal de Saúde",
+  "secao": "Servidores",
+  "status": "Publicado",
+  "subtipo": "Despacho de Acolhimento",
+  "texto": "D E S P A C H O\nProcesso nº 6018.2026/0108784-8\nTendo em vista a comprovação de participação de SIMONE YUMI SARUHASHI KAMIYAMA, RF: 8289115, Vínculo: 1, Cargo: ANS -Médico Dermatologia, Efetivo, lotada na SEABEVS/CRS-NORTE/SAE DST-AIDS CAMPOS ELISEOS, no “31º RADESP E 19º SIMPÓSIO DE COSMIATRIA, LASER E TECNOLOGIAS DA SBD”, no período de 05 a 07 de novembro de 2026, presencialmente em Campos do Jordão/São Paulo, ACOLHO o afastamento, SEM ônus para a Municipalidade, SEM prejuízos de vencimentos, direitos e demais vantagens do cargo, com fundamento no Decreto nº 48.743/07.",
+  "tipo": "ato",
+  "titulo": "Tendo em vista a comprovação de participação de SIMONE YUMI SARUHASHI KAMIYAMA, RF: 8289115, Vínculo: 1, Cargo: ANS -Médico Dermatologia, Efetivo, lotada na SEABEVS/CRS-NORTE/SAE DST-AIDS CAMPOS ELISEOS, no “31º RADESP E 19º SIMPÓSIO DE COSMIATRIA, LASER E TECNOLOGIAS DA SBD”, no período de 05 a 07 ",
+  "unidade": "AFASTAMENTOS PARA CURSOS E CONGRESSOS",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?jqdqn4PN9nlZcsPnkHpmhtPZXpmqvZOFUCENW82mcA1fd49lECKLVu_8Whq-lVvFHtorMV4EWNPo0EZl052E619WtDa5-P-TaHTl1xhPdORQnS_cqbb2NGsb60Fqqd9y",
+  "url_pdf": null,
+  "valor": null
+}

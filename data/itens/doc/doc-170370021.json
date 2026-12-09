@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-09T19:13:26-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de sistemas digitais da prefeitura que usam dados cadastrais dos contribuintes, mas é uma designação interna de equipe sem valor de contrato e com efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura criou um grupo de servidores para desenvolver e manter os sistemas que guardam o cadastro dos imóveis e calculam o IPTU. O grupo também vai ajustar o cálculo de créditos e benefícios fiscais, o que afeta quem paga o imposto.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-09T19:10:48-03:00",
+  "data": "2026-12-09",
+  "documento": "170370021",
+  "edicao": "Ano 71 / 317 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "inovacao",
+      "base de dados",
+      "algoritm*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170370021",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Portaria · doc. 170370021 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA SF/SUREM nº 88, de 07 de dezembro de 2026.\nInstitui o Grupo de Trabalho destinado ao desenvolvimento, inovação, aprimoramento, acompanhamento e suporte dos sistemas eletrônicos relacionados à gestão do Cadastro Imobiliário Fiscal - CIF e ao lançamento do Imposto Predial e Territorial Urbano - IPTU.\nCONSIDERANDO que o CIF constitui a base de dados que fundamenta o lançamento do IPTU, de modo que a fidedignidade das informações cadastrais e a adequada parametrização dos sistemas eletrônicos que o operam são condições essenciais à correta constituição do crédito tributário;\nCONSIDERANDO a necessidade de desenvolver soluções inovadoras, de forma a permitir integrações entre os diversos sistemas que servem de base para a atualização cadastral e otimizações que impactem positivamente os contribuintes;\nCONSIDERANDO a importância da participação de servidores com domínio das regras de negócio e da legislação tributária na concepção, homologação e acompanhamento das soluções tecnológicas;\nCONSIDERANDO a necessidade de aprimorar e prestar suporte às rotinas de atualização cadastral,\nO SUBSECRETÁRIO DA RECEITA MUNICIPAL, no uso de suas atribuições legais,\nRESOLVE:\nArt. 1º Fica instituído, no âmbito da Subsecretaria da Receita Municipal - SUREM, Grupo de Trabalho destinado ao desenvolvimento, inovação, aprimoramento, acompanhamento e suporte dos sistemas eletrônicos e das soluções tecnológicas relacionados à gestão do Cadastro Imobiliário Fiscal - CIF e ao lançamento do IPTU, administrados pelo Departamento de Cadastros - DECAD.\nParágrafo único. O Grupo de Trabalho atuará como representante da área de negócio junto às áreas técnicas responsáveis pelo desenvolvimento e pela sustentação dos sistemas, com foco principal no desenvolvimento e na inovação das soluções voltadas à otimização das atividades de gestão do CIF e de lançamento do IPTU.\nArt. 2º O Grupo de Trabalho será composto pelos seguintes servidores:\nI - Carlos Roberto Quirino Ferreira de Souza, RF nº 685.982-8;\nII - Charles Barbosa Marlet, RF 939.620-9;\nIII - Dorival Sebastião Wagner Junior, RF 695.267-4;\nIV - Nubia Akemi Hoshino, RF 843.740-8;\nV - Ricardo Neves, RF 687.611-1;\nVI - Thiago Demetrio Souza, RF 806.085-1.\nArt. 3º Compete ao Grupo de Trabalho:\nI - Promover o desenvolvimento de integrações entre os sistemas de atualização cadastral (FAC Cartório e recadastramento) e de aproveitamento de créditos tributários, bem como aprimorar o algoritmo que permite o cancelamento ou a retroação de créditos tributários decorrentes das alterações cadastrais;\nII -Padronizar e a parametrizar as regras de concessão de benefícios fiscais nos sistemas eletrônicos, de modo a viabilizar a implementação de inovações decorrentes de alterações na legislação e o direcionamento mais preciso dos benefícios aos imóveis e contribuintes que atendam aos requisitos legais;\nIII - Promover o desenvolvimento de soluções e ferramentas para otimizar o processamento da emissão geral do IPTU, com vistas a reduzir o período de paralisação do sistema de atualização cadastral, tornando-o mais célere;\nIV - Promover o desenvolvimento de inovações relacionadas à rotina do CIII, viabilizando sua integração direta com eventuais novas regras de aplicação de benefícios fiscais relativos ao IPTU;\nV - Definir, especificar e detalhar as regras de negócio, em conformidade com a legislação tributária, necessárias ao desenvolvimento e ao aprimoramento dos sistemas;\nVI - Prestar apoio às áreas técnicas durante a execução dos projetos e das melhorias demandados;\nVII - Elaborar e executar roteiros de testes para a homologação das soluções desenvolvidas, verificando sua aderência às regras de negócio e à legislação tributária;\nVIII - Acompanhar a implantação e o funcionamento dos sistemas em produção, identificando eventuais falhas ou inconsistências e atuando junto às áreas técnicas para sua correção;\nIX - Acompanhar o regular funcionamento das rotinas semanais da produção avulsa e prestar apoio às atividades da emissão geral anual do IPTU;\nX - Prestar suporte aos usuários dos sistemas, inclusive na interlocução com as equipes técnicas;\nXI - Prestar apoio às demais unidades nos projetos e iniciativas que envolvam os sistemas e processos relacionados à gestão do CIF e ao lançamento do IPTU;\nXII - Exercer outras atividades relacionadas ao desenvolvimento, inovação, aprimoramento, acompanhamento e suporte dos sistemas e soluções abrangidos por esta Portaria.\nArt. 4º O Grupo de Trabalho terá caráter permanente, enquanto subsistir a necessidade das atividades previstas nesta Portaria.\nArt. 5º Esta Portaria entra em vigor na data de sua publicação.",
+  "tipo": "ato",
+  "titulo": "PORTARIA SF/SUREM nº 88, de 07 de dezembro de 2026.",
+  "unidade": "Subsecretaria da Receita Municipal",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?43ZFjEgbYTyiLUmKiauo_4kGyhivUDuGOPyJhAzoVV1NgH74m7L9QhSkmw-z3a-iqhrO2PKntvfwqkjYPk4drJUEew8ZD0N-vMUT68rOgyPraiJlVn8Ru2qx07zgWqtu",
+  "url_pdf": null,
+  "valor": null
+}

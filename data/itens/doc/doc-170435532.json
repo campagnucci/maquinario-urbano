@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-09T19:14:45-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de rotina sobre um processo individual de pagamento, de valor pequeno, sem nova política ou compra de tecnologia relevante.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria de Desenvolvimento Econômico autorizou o pagamento de R$ 42 mil à Prodam, empresa de tecnologia da prefeitura. O valor cobre uma diferença de reajuste de serviços de suporte de TI prestados entre novembro de 2024 e janeiro de 2025.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-09T19:10:48-03:00",
+  "data": "2026-12-09",
+  "documento": "170435532",
+  "edicao": "Ano 71 / 317 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "TIC",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170435532",
+  "orgao_autor": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "referencia": "Despacho · doc. 170435532 · Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "6064.2026/0000240-8\nI - À vista dos elementos constantes dos autos, em especial do Despacho de Ratificação 166522518, publicado no Diário Oficial da Cidade em 22/10/2026, da Nota de Reserva n. 91.298/2026 (170427422) e do Encaminhamento SMDET/DAF/SEOF 170405485, com fundamento nos arts. 37, 58 e 61 da Lei Federal n. 4.320/1964, no Decreto Municipal n. 57.630/2017 e no art. 30 do Decreto Municipal n. 64.904/2026, AUTORIZO a emissão de Nota de Empenho no valor de R$ 42.165,40 (quarenta e dois mil cento e sessenta e cinco reais e quarenta centavos), em favor da Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP S/A, inscrita no CNPJ sob n. 43.076.702/0001-61.\nA despesa corresponde à diferença decorrente do reajuste do Contrato n. 024/2023/SMDET, relativo aos serviços de sustentação de TIC prestados no período de 28/11/2024 a 20/01/2025, faturada nas NFS-e nº 45.043, 45.044 e 45.045, classificada como Despesa de Exercícios Anteriores - DEA, onerando a dotação orçamentária 30.10.11.126.4001.2.171.3.3.90.92.00.00.1.500.9001.\nII - Publique-se.\nIII - Providências posteriores.\na) Ao Departamento de Administração e Finanças para providências financeiras, orçamentárias e administrativas que se fizerem necessárias.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos constantes dos autos, em especial do Despacho de Ratificação 166522518, publicado no Diário Oficial da Cidade em 22/10/2026, da Nota de Reserva n. 91.298/2026 (170427422) e do Encaminhamento SMDET/DAF/SEOF 170405485, com fundamento nos arts. 37, 58 e 61 da Lei Federal n. 4.",
+  "unidade": "Gabinete do Secretário",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?DHrmecKXgWQOFM2fGnlGX1oPdl3Wg4OfWYzNg4GTCdFgMtiT9uAzVq5UiCyFewku4TM4pzJ1mybFcWi4YdQW1AebEL_fPlrPE5P0FPaHrreqKbP_wwniur9OESSDRmlh",
+  "url_pdf": null,
+  "valor": null
+}

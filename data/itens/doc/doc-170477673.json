@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-09T19:15:57-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "saúde digital"
+    ],
+    "justificativa": "É uma compra de software pelo poder público que guarda dados de obras de saúde na cidade, mas o valor não foi informado e o impacto direto sobre a população parece limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Saúde quer contratar uma empresa para fornecer um programa de computador, usado na internet, para acompanhar as obras das unidades de saúde. O serviço inclui instalação, migração de dados, treinamento e suporte técnico, e a disputa será feita por pregão eletrônico em 23 de dezembro de 2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-09T19:10:48-03:00",
+  "data": "2026-12-09",
+  "documento": "170477673",
+  "edicao": "Ano 71 / 317 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "app",
+      "licenca de uso",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170477673",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "AVISO DE LICITAÇÃO\n4ª COMISSÃO PERMANENTE DE LICITAÇÕES/SMS\nPROCESSO: 6018.2026/0064222-8\nPREGÃO ELETRÔNICO N.º 778/2026/SMS-G\nA SECRETARIA MUNICIPAL DA SAÚDE torna público o PREGÃO ELETRÔNICO Nº 778/2026/SMS-G, do tipo menor preço, processo nº 6018.2026/0064222-8, destinado a CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO E FORNECIMENTO DE LICENÇA DE USO DE SOLUÇÃO DE SOFTWARE, NA MODALIDADE SOFTWARE COMO SERVIÇO (SAAS - SOFTWARE AS A SERVICE), PARA GESTÃO E MONITORAMENTO DE OBRAS DA SECRETARIA MUNICIPAL DA SAÚDE DO MUNICÍPIO DE SÃO PAULO (SMS-SP), COMPREENDENDO TAMBÉM ATIVIDADES DE IMPLANTAÇÃO, MIGRAÇÃO DE DADOS, AJUSTES PERSONALIZADOS (CUSTOMIZAÇÃO), DESENVOLVIMENTO EVOLUTIVO, SUPORTE TÉCNICO, MANUTENÇÃO CORRETIVA E ADAPTATIVA DE SUA PLATAFORMA DE SOFTWARE, TREINAMENTO, FORNECIMENTO DE APOIO TÉCNICO E OPERACIONAL NAS DIFERENTES FASES DO PROJETO E ACOMPANHAMENTO NA IMPLANTAÇÃO DA SOLUÇÃO DE SOFTWARE IMPLANTADA E AMBIENTES COMPUTACIONAIS NECESSÁRIOS À OPERAÇÃO DESTE SISTEMA.\nA abertura/realização da sessão pública do pregão ocorrerá a partir das 09h30min do dia 23 de dezembro de 2026, através da plataforma de compras, www.compras.gov.br , a cargo da 4ª Comissão Permanente de Licitações da Secretaria Municipal da Saúde.\nO edital deste pregão poderá ser consultado e/ou obtido pelo link SEI nº 170476437, ou pelo www.compras.gov.br ou pelo Painel de Negócios da PMSP, endereço: https://diariooficial.prefeitura.sp.gov.br/md_epubli_controlador.php?acao=negocios_pesquisar\nId contratação PNCP: https://pncp.gov.br/app/editais/13864377000130/2026/1976",
+    "titulo": "4ª COMISSÃO PERMANENTE DE LICITAÇÕES/SMS"
+  },
+  "referencia": "Aviso de Licitação · doc. 170477673 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Aviso de Licitação",
+  "texto": "AVISO DE LICITAÇÃO\n4ª COMISSÃO PERMANENTE DE LICITAÇÕES/SMS\nPROCESSO: 6018.2026/0064222-8\nPREGÃO ELETRÔNICO N.º 778/2026/SMS-G\nA SECRETARIA MUNICIPAL DA SAÚDE torna público o PREGÃO ELETRÔNICO Nº 778/2026/SMS-G, do tipo menor preço, processo nº 6018.2026/0064222-8, destinado a CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO E FORNECIMENTO DE LICENÇA DE USO DE SOLUÇÃO DE SOFTWARE, NA MODALIDADE SOFTWARE COMO SERVIÇO (SAAS - SOFTWARE AS A SERVICE), PARA GESTÃO E MONITORAMENTO DE OBRAS DA SECRETARIA MUNICIPAL DA SAÚDE DO MUNICÍPIO DE SÃO PAULO (SMS-SP), COMPREENDENDO TAMBÉM ATIVIDADES DE IMPLANTAÇÃO, MIGRAÇÃO DE DADOS, AJUSTES PERSONALIZADOS (CUSTOMIZAÇÃO), DESENVOLVIMENTO EVOLUTIVO, SUPORTE TÉCNICO, MANUTENÇÃO CORRETIVA E ADAPTATIVA DE SUA PLATAFORMA DE SOFTWARE, TREINAMENTO, FORNECIMENTO DE APOIO TÉCNICO E OPERACIONAL NAS DIFERENTES FASES DO PROJETO E ACOMPANHAMENTO NA IMPLANTAÇÃO DA SOLUÇÃO DE SOFTWARE IMPLANTADA E AMBIENTES COMPUTACIONAIS NECESSÁRIOS À OPERAÇÃO DESTE SISTEMA.\nA abertura/realização da sessão pública do pregão ocorrerá a partir das 09h30min do dia 23 de dezembro de 2026, através da plataforma de compras, www.compras.gov.br , a cargo da 4ª Comissão Permanente de Licitações da Secretaria Municipal da Saúde.\nO edital deste pregão poderá ser consultado e/ou obtido pelo link SEI nº 170476437, ou pelo www.compras.gov.br ou pelo Painel de Negócios da PMSP, endereço: https://diariooficial.prefeitura.sp.gov.br/md_epubli_controlador.php?acao=negocios_pesquisar\nId contratação PNCP: https://pncp.gov.br/app/editais/13864377000130/2026/1976",
+  "tipo": "ato",
+  "titulo": "4ª comissão permanente de licitações/SMS",
+  "unidade": "Comissão Permanente de Licitação-4",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?btoybEm_dS7GhukEc-62KB-MKXYgVNhY2yFZDnNIqBP3_nx5SLiNGeLGuWk4C2whpckWZRlCqdrzF_m61Bdz7qcBMRHcTJExkBy_ejsXsHlVrR2ASnmhys2dzfegDnvG",
+  "url_pdf": null,
+  "valor": null
+}

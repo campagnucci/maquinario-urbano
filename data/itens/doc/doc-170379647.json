@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-09T19:13:34-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata-se de compra de TI pelo poder público, mas com valor pequeno e caráter de renovação de rotina, sem mudança de regras ou efeito direto sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município prorrogou por 12 meses um contrato com a empresa MBlue para fornecer e manter equipamentos de rede (switches) da marca Extreme Networks. O aditivo mistura redução de preços, um acréscimo de serviços e a prorrogação, somando cerca de R$ 547 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-09T19:10:48-03:00",
+  "data": "2026-12-09",
+  "documento": "170379647",
+  "edicao": "Ano 71 / 317 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170379647",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Aditamento (NP) · doc. 170379647 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n442025\nContratado(a)\nMBLUE COMÉRCIO E INFORMÁTICA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n05.046.500/0001-88\nData da Assinatura\n07/12/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE ADITAMENTO 1º ADITAMENTO AO CONTRATO Nº 44/2025 OBJETO DO ADITAMENTO: Prorrogação, redução de preços (supressão financeira) e acréscimo qualitativo. CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: MBLUE COMÉRCIO E INFORMÁTICA LTDA CNPJ: 05.046.500/0001-88 OBJETO DO CONTRATO: Fornecimento de equipamento tipo switch Core marca Extreme Networks, com serviço de suporte e garantia, bem como serviço especializado de manutenção e suporte corretivo para os concentradores tipo Core e tipo borda já existentes, também da marca Extreme Networks, além de banco de horas técnicas especializadas. VALOR DO ADITAMENTO: R$ 256.102,99 (redução de preços) R$ 143.543,00 (acréscimo qualitativo) R$ 547.073,01 (prorrogação, antes do reajuste dos itens 02, 06 e 07) PROCESSO TC/011886/2025 DATA DA ASSINATURA: 07/12/2026\nData de Publicação\n09/12/2026\nÍntegra do Contrato (Número do Documento SEI)\n170379190",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE ADITAMENTO 1º ADITAMENTO AO CONTRATO Nº 44/2025 OBJETO DO ADITAMENTO: Prorrogação, redução de preços (supressão financeira) e acréscimo qualitativo. CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: MBLUE COMÉRCIO E INFORMÁTICA LTDA CNPJ: 05.046.500/0001-88 OB",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?oMUiVKlbxYRTr95wsnPPAJtnH94c-NedtegAMlqtjtB-SToHTHczYhZh1gziTkZzZFhUlvDCAo8gUIDFk9ZHDHn2vlRjzUxsszxyWTobURpE0d7wmmA2ASr_N-tXReHg",
+  "url_pdf": null,
+  "valor": null
+}

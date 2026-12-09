@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-09T19:16:26-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI do poder público, mas se trata de renovação de rotina e de valor pequeno, com efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município prorrogou por 12 meses o contrato de manutenção e suporte técnico de equipamentos de armazenamento de dados da marca Dell/EMC. O valor do aditivo é de cerca de R$ 50 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-09T19:10:48-03:00",
+  "data": "2026-12-09",
+  "documento": "170489787",
+  "edicao": "Ano 71 / 317 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170489787",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Aditamento (NP) · doc. 170489787 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n212022\nContratado(a)\nHARDLINK INFORMÁTICA E SISTEMAS LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n04.958.321/0002-35\nData da Assinatura\n08/12/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE ADITAMENTO 4º ADITAMENTO AO CONTRATO Nº 21/2022 OBJETO DO ADITAMENTO: Prorrogação do prazo contratual. CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: HARDLINK INFORMÁTICA E SISTEMAS LTDA. CNPJ: 04.958.321/0002-35 OBJETO DO CONTRATO: Contratação de Empresa Especializada para a Prestação de Serviços de Manutenção e Suporte Técnico para os equipamentos do fabricante DELL/EMC, pelo período de 12 (doze) meses. VALOR DO ADITAMENTO: R$ 49.888,78 PERÍODO: 13/12/2026 a 12/12/2027 (12 meses) PROCESSO TC/015313/2022 DATA DA ASSINATURA: 08/12/2026\nData de Publicação\n09/12/2026\nÍntegra do Contrato (Número do Documento SEI)\n170486710",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE ADITAMENTO 4º ADITAMENTO AO CONTRATO Nº 21/2022 OBJETO DO ADITAMENTO: Prorrogação do prazo contratual. CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: HARDLINK INFORMÁTICA E SISTEMAS LTDA. CNPJ: 04.958.321/0002-35 OBJETO DO CONTRATO: Contratação de Empresa E",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?8sNRpRncS_-QXrDfLD9XlVx_Sg77n-aaAVurBQnh9ObnhU1cjeN8AfmuJF9UD9xntdxF27amcIV9TuSkbIrDZcum9AT1SPwuCGLaqm4XNRQyCXSHRxSk9XqzjkU_4Mo5",
+  "url_pdf": null,
+  "valor": null
+}

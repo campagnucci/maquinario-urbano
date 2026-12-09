@@ -1,0 +1,42 @@
+{
+  "abertura_propostas": null,
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-09T19:17:29-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave aparece por causa do 'apoio tecnológico' citado de passagem, mas a contratação é de limpeza e conservação, sem componente de dados, vigilância ou software relevante.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria de Esporte e Lazer contratou, em caráter emergencial, serviços de limpeza, caixas d'água e controle de pragas para seus centros esportivos. O texto cita um apoio tecnológico para fiscalização, mas o foco da compra é serviço de manutenção comum.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-09T19:08:35-03:00",
+  "data": "2026-12-07",
+  "encerramento_propostas": null,
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-46392122000171-1-000080-2026",
+  "numero_controle_pncp": "46392122000171-1-000080/2026",
+  "orgao_autor": "PMSP - SECRETARIA DE ESPORTE LAZER/RECREAÇÃO",
+  "orgao_cnpj": "46392122000171",
+  "processo": "6019.2026/0004224-2",
+  "referencia": "Dispensa 79/2026 · PMSP - SECRETARIA DE ESPORTE LAZER/RECREAÇÃO",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Dispensa",
+  "texto": "Contratação emergencial de serviços de limpeza e conservação predial, limpeza de caixas d'água, controle de pragas, com apoio tecnológico para fiscalização e controle de qualidade, com disponibilização de mão de obra, para Unidades de Administração Direta da SEME (Centros Esportivos Municipais)",
+  "tipo": "compra",
+  "titulo": "Contratação emergencial de serviços de limpeza e conservação predial, limpeza de caixas d'água, controle de pragas, com apoio tecnológico para fiscalização e controle de qualidade, com disponibilização de mão de obra, para Unidades de Administração Direta da SEME (Centros Esportivos Municipais)",
+  "url_fonte": "https://pncp.gov.br/app/editais/46392122000171/2026/80",
+  "url_origem": null,
+  "url_pdf": null,
+  "valor": 4070442.21,
+  "valor_tipo": "homologado"
+}

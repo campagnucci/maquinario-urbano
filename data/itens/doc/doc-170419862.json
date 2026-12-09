@@ -1,0 +1,39 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-09T19:14:01-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho individual de rotina sobre um processo de contribuinte específico, sem componente de tecnologia, dados em escala ou mudança de política pública.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Decisão da Secretaria da Fazenda que encerra, sem análise, um pedido individual sobre imposto de transmissão (ITBI) em um inventário. Trata-se de um processo particular, sem efeito sobre a população em geral.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-09T19:10:48-03:00",
+  "data": "2026-12-09",
+  "documento": "170419862",
+  "edicao": "Ano 71 / 317 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*",
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170419862",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Decisão · doc. 170419862 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decisão",
+  "texto": "DECISÃO:\n6017.2026/0064910-3 DENIZE RODRIGUES ALVES, CPF 046.XXX.188-XX, Advogado: Edson Chaves de Castro - OAB/SP 484.552.\nDESPACHO:\n1. À vista dos elementos e informações constantes dos autos:\n1.1. Tendo em vista a solicitação de desistência do pedido de análise da não incidência do ITBI-IV na transmissão de bens imóveis decorrente do inventário de Francisco Rodrigues Alves Neto, ENCERRAMOS DOCUMENTALMENTE este expediente, sem análise de mérito.\n2. Base Legal: Lei 11.154/1991;\n3. Intime-se o contribuinte da presente decisão mediante a publicação no Diário Oficial da Cidade, conforme dispõe o art. 28, inciso I, da Lei Municipal nº 14.107, de 12/12/2005 e art. 1º do Decreto 54.464/13;\n4. Da presente decisão cabe impugnação no prazo de 30 dias da data de notificação desta decisão, a ser protocolada por meio do aplicativo Solução de Atendimento Virtual - SAV, disponibilizada no endereço eletrônico https://sav.prefeitura.sp.gov.br/, e acessível por meio de Senha Web ou certificado digital. Para a protocolização da impugnação, deverão ser acessados os seguintes menus: ITBI-IV >> Imunidade, Isenções e Regimes Especiais >> Impugnação da Decisão que Indeferiu o PEDIDO DE RECONHECIMENTO DE IMUNIDADE (1ª Instância).\n5. Decisão exarada nos termos da delegação de competência estabelecida pelo art. 9º da Portaria SF nº 271 de 10 de outubro de 2016.\n6. Anote-se, notifique-se, arquive-se.",
+  "tipo": "ato",
+  "titulo": "6017.2026/0064910-3 DENIZE RODRIGUES ALVES, CPF 046.XXX.188-XX, Advogado: Edson Chaves de Castro - OAB/SP 484.552.",
+  "unidade": "Divisão de Imunidades e Isenções A17",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?zUYMK5rzGQXH09Eyy2G9CynZ3RtOLJg6kqYm5B8uzb-Sd-AL1pG_-iZR3khIOU_dTmGEujFwkdR9xBoP8XSW9Dl463z9h-yTku8h5UUkW0-al3CZNRQr4ahJdm7SKBjc",
+  "url_pdf": null,
+  "valor": null
+}

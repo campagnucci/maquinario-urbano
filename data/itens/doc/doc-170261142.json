@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-09T19:13:01-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Compra pequena de equipamento de saúde com componente digital, relevante só de forma tangencial para o observatório.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde corrigiu uma compra de R$ 26.588 para pacientes com diabetes, incluindo um sistema automatizado de controle de insulina e sensores de glicose. O texto apenas ajusta a descrição dos itens e o valor, sem mudar a política de atendimento.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-09T19:10:48-03:00",
+  "data": "2026-12-09",
+  "documento": "170261142",
+  "edicao": "Ano 71 / 317 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "automatizad*",
+      "sensor*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170261142",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho Autorizatório · doc. 170261142 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "D E S P A C H O\nI - Considerando os elementos constantes no presente administrativo, e face à competência delegada pela Portaria nº 890/2013-SMS-G, RERRATIFICO o despacho de autorização proferido no processo em epígrafe, publicado no DOC/SP de 02/12/26, pág. 699, como segue:\nonde se lê:\n“01 KIT INICIAL TOUCHCARE NANO - SISTEMA AUTOMATIZADO DE GESTÃO DE INSULINA (SY-201), por meio da Ata de Registro de Preços nº 772/2026-SMS-G, cuja detentora é a empresa ALLIANCE PHARMA LTDA CNPJ: 52.181.411/0001-24, pelo valor total de R$ 11.486,00 (onze mil quatrocentos e oitenta e seis reais), onerando a dotação nº 84.10.10.301.4015.2.530.3.3.90.91.00.00.1.500.9001.1, por meio da Nota de Reserva nº 88.795/2026.”\nleia-se\n“01 UNIDADE de KIT INICIAL TOUCHCARE NANO - SISTEMA AUTOMATIZADO DE GESTÃO DE INSULINA (SY-201), pelo valor total de R$ 11.486,00 (onze mil quatrocentos e oitenta e seis reais), 18 UNIDADES de SENSORES DE GLICOSE MD3658, pelo valor total de R$ 15.102,00 (quinze mil cento e dois reais), por meio da Ata de Registro de Preços nº 772/2026-SMS-G, cuja detentora é a empresa ALLIANCE PHARMA LTDA, CNPJ nº 52.181.411/0001-24, perfazendo um total geral de R$ 26.588,00 (vinte e seis mil quinhentos e oitenta e oito reais), onerando a dotação nº 84.10.10.301.4015.2.530.3.3.90.91.00.00.1.500.9001.1, por meio da Nota de Reserva nº 88.795/2026.”\ne não como constou, permanecendo inalteradas as demais disposições do referido despacho.\nII - Publique-se.\nIII - A seguir à SMS/CFO/COORDENAÇÃO, para emissão da respectiva Nota de Empenho e adoção das providências subseqüentes.",
+  "tipo": "ato",
+  "titulo": "I - Considerando os elementos constantes no presente administrativo, e face à competência delegada pela Portaria nº 890/2013-SMS-G, RERRATIFICO o despacho de autorização proferido no processo em epígrafe, publicado no DOC/SP de 02/12/26, pág. 699, como segue:",
+  "unidade": "Setor de Atas de Registro de Preços",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?MyEa3aGQUHqTfQiRF_bGHcYK7KrdNn-SK2htmMYc8oGdxevwflVjuqG_HHRtyDwVha_CCZQyIQPIC1BofylolFLyjdKDzgCtQb3qBnLMybuMLRl4yvZxo1nipKU6Hi_H",
+  "url_pdf": null,
+  "valor": null
+}

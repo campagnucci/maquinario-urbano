@@ -1,0 +1,40 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-09T19:17:17-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de despacho de reconhecimento de dívida de valor pequeno e rotineiro, sem componente de política ou compra de tecnologia com efeito real.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria de Mobilidade reconheceu uma dívida de cerca de R$ 1.353 com a PRODAM, empresa de tecnologia da prefeitura, por atraso de pagamento de um contrato antigo. É um ato administrativo de rotina, sem mudança de política ou uso de tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-09T19:10:45-03:00",
+  "data": "2026-12-08",
+  "documento": "170365919",
+  "edicao": "Ano 71 / 316 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170365919",
+  "orgao_autor": "Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "referencia": "Despacho · doc. 170365919 · Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "INTERESSADO: Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM\nASSUNTO: Contrato nº 017/2021-SMT - Reconhecimento de dívida - Despesas de Exercícios Anteriores (DEA) - Compensação Financeira por atraso em pagamento - Competência: Reajuste de preços de janeiro de 2024.\nDESPACHO\nI. À vista dos elementos de convicção que instruem o presente, em especial as manifestações da Divisão de Finanças e da Assessoria Jurídica deste Gabinete, que acolho, e, nos termos do artigo 3° do Decreto n° 57.630/17, RECONHEÇO A DÍVIDA existente em favor da Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM, no valor atualizado de R$ 1.352,95 (mil trezentos e cinquenta e dois reais e noventa e cinco centavos), em razão da compensação financeira por atraso em pagamento, decorrente do Contrato nº 017/2021-SMT, a título de Despesas de Exercícios Anteriores - DEA.\nII. PUBLIQUE-SE.\nIII. Após, à SMT/DAF.DF para as providências ulteriores.\nCelso Jorge Caldeira\nSecretário Municipal de Mobilidade Urbana e Transporte\nSMT",
+  "tipo": "ato",
+  "titulo": "Contrato nº 017/2021-SMT - Reconhecimento de dívida - Despesas de Exercícios Anteriores (DEA) - Compensação Financeira por atraso em pagamento - Competência: Reajuste de preços de janeiro de 2024.",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?F6-ZDPjwRk14GqteUXV-XA2vneHxCQaPDv-kCrmOcqbfBzv5O0YWO_st8IH6JgLr_MsJNuoGBpFvAVy2LzXEes3Gb0phQdDS6EH4pdKKG6AakTvZXo3UvcWnb_IdHMpQ",
+  "url_pdf": null,
+  "valor": null
+}

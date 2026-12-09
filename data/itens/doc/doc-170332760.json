@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-09T19:13:18-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata-se de uma compra de software pelo poder público, mas o ato apenas cancela o processo, sem contrato, valor informado ou impacto direto sobre dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Saúde cancelou uma licitação para contratar um sistema online que ajudaria a acompanhar obras da secretaria. O motivo foi a necessidade de ajustar o termo de referência para garantir uma disputa mais justa entre empresas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-09T19:10:48-03:00",
+  "data": "2026-12-09",
+  "documento": "170332760",
+  "edicao": "Ano 71 / 317 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licenca de uso",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170332760",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "DESPACHO DE REVOGAÇÃO DE LICITAÇÃO\nI. À vista dos elementos constantes no presente processo administrativo 6018.2026/0064222-8, Pregão eletrônico nº 658/2026/SMS-G, cujo objeto é a CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO E FORNECIMENTO DE LICENÇA DE USO DE SOLUÇÃO DE SOFTWARE, NA MODALIDADE SOFTWARE COMO SERVIÇO (SAAS - SOFTWARE AS A SERVICE), PARA GESTÃO E MONITORAMENTO DE OBRAS DA SECRETARIA MUNICIPAL DA SAÚDE DO MUNICÍPIO DE SÃO PAULO (SMS-SP), COMPREENDENDO TAMBÉM ATIVIDADES DE IMPLANTAÇÃO, MIGRAÇÃO DE DADOS, AJUSTES PERSONALIZADOS (CUSTOMIZAÇÃO), DESENVOLVIMENTO EVOLUTIVO, SUPORTE TÉCNICO, MANUTENÇÃO CORRETIVA E ADAPTATIVA DE SUA PLATAFORMA DE SOFTWARE, TREINAMENTO, FORNECIMENTO DE APOIO TÉCNICO E OPERACIONAL NAS DIFERENTES FASES DO PROJETO E ACOMPANHAMENTO NA IMPLANTAÇÃO DA SOLUÇÃO DE SOFTWARE IMPLANTADA E AMBIENTES COMPUTACIONAIS NECESSÁRIOS À OPERAÇÃO DESTE SISTEMA, processado pela 4ª Comissão Permanente de Licitação da SMS, em especial a manifestação da senhora pregoeira, a qual adoto como razão de decidir, e em face da competência delegada pela Portaria nº 890/2013- SMS-G, DECIDO:\nII. DECLARAR REVOGADO, com fundamento no Art. 71, ‘caput’, da Lei nº 14.133/2021, Inciso II, o citado processo licitatório, considerando a manifestação da Área Técnica (DTIC/SMS) desta Instituição registrada em Documento Sei 169966662, tendo em vista que houve a necessidade de promover readequação e/ou ajustes ao Termo de Referência, de forma que possa ser atendida a necessidade com relação ao serviço a ser contratado e assim garantir a competitividade do certame.\nIII. Publique-se.",
+    "titulo": "DESPACHO DE REVOGAÇÃO DE LICITAÇÃO"
+  },
+  "referencia": "Despacho · doc. 170332760 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "DESPACHO DE REVOGAÇÃO DE LICITAÇÃO\nI. À vista dos elementos constantes no presente processo administrativo 6018.2026/0064222-8, Pregão eletrônico nº 658/2026/SMS-G, cujo objeto é a CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO E FORNECIMENTO DE LICENÇA DE USO DE SOLUÇÃO DE SOFTWARE, NA MODALIDADE SOFTWARE COMO SERVIÇO (SAAS - SOFTWARE AS A SERVICE), PARA GESTÃO E MONITORAMENTO DE OBRAS DA SECRETARIA MUNICIPAL DA SAÚDE DO MUNICÍPIO DE SÃO PAULO (SMS-SP), COMPREENDENDO TAMBÉM ATIVIDADES DE IMPLANTAÇÃO, MIGRAÇÃO DE DADOS, AJUSTES PERSONALIZADOS (CUSTOMIZAÇÃO), DESENVOLVIMENTO EVOLUTIVO, SUPORTE TÉCNICO, MANUTENÇÃO CORRETIVA E ADAPTATIVA DE SUA PLATAFORMA DE SOFTWARE, TREINAMENTO, FORNECIMENTO DE APOIO TÉCNICO E OPERACIONAL NAS DIFERENTES FASES DO PROJETO E ACOMPANHAMENTO NA IMPLANTAÇÃO DA SOLUÇÃO DE SOFTWARE IMPLANTADA E AMBIENTES COMPUTACIONAIS NECESSÁRIOS À OPERAÇÃO DESTE SISTEMA, processado pela 4ª Comissão Permanente de Licitação da SMS, em especial a manifestação da senhora pregoeira, a qual adoto como razão de decidir, e em face da competência delegada pela Portaria nº 890/2013- SMS-G, DECIDO:\nII. DECLARAR REVOGADO, com fundamento no Art. 71, ‘caput’, da Lei nº 14.133/2021, Inciso II, o citado processo licitatório, considerando a manifestação da Área Técnica (DTIC/SMS) desta Instituição registrada em Documento Sei 169966662, tendo em vista que houve a necessidade de promover readequação e/ou ajustes ao Termo de Referência, de forma que possa ser atendida a necessidade com relação ao serviço a ser contratado e assim garantir a competitividade do certame.\nIII. Publique-se.",
+  "tipo": "ato",
+  "titulo": "Despacho de revogação de licitação",
+  "unidade": "Comissão Permanente de Licitação-4",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3IPfOw2fYGYkS0-zKJvycc9mya-G_MYfC5rk9_m4vJwuGK0c2vAcm7SVKwfljOFNN6y5OpLgwbEHCMfUbPfc0YffnCCoPb_L45U5gtdEJFnMtccPXtl1T8Bh3-QYUD3m",
+  "url_pdf": null,
+  "valor": null
+}

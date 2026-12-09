@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-09T19:14:35-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de compra de serviços de TI e de atendimento ao cidadão pela Secretaria de Inovação e Tecnologia, com efeito real mas ainda em fase de análise, sem valor informado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município analisa uma reclamação contra a licitação da Secretaria de Inovação e Tecnologia para contratar uma empresa que atenderá o público presencialmente e dará suporte em informática. O despacho é uma etapa de análise, sem decisão final sobre o contrato.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-09T19:10:48-03:00",
+  "data": "2026-12-09",
+  "documento": "170432434",
+  "edicao": "Ano 71 / 317 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "inovacao",
+      "TIC",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170432434",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "[TCM] Despacho de Conselheiro · doc. 170432434 · Tribunal de Contas do Município",
+  "secao": "Atos do TCM-SP",
+  "status": "Publicado",
+  "subtipo": "[TCM] Despacho de Conselheiro",
+  "texto": "DESPACHO DO CONSELHEIRO RELATOR ROBERTO BRAGUIM\nProcesso TC/017961/2026\nInteressado(s): Secretaria Municipal de Inovação e Tecnologia e EJ Logística e Serviços Ltda.\nAssunto: Representação em face do Pregão Eletrônico 926345-6/2026 - SMIT, cujo objeto é a contratação de empresa especializada na prestação serviços continuados de gestão de atendimento, atendimento ao público e suporte em tecnologia da informação e comunicação, abrangendo disponibilização de mão de obra qualificada, gestão operacional e suporte à execução das atividades presenciais de atendimento ao cidadão e de TIC.\nNotificado(s): Respondendo como Secretário de Inovação e Tecnologia - Humberto de Alencar Pizza da Silva e Pregoeira - Jéssica de Souza Bispo Lima.\nAdvogado(s): s/n\nObservações: Pede-se o uso das referências relevantes acima.\nRETIFICAÇÃO:\nPublicação do dia 08/12/2024, pág. 916, referente ao ítem I:\nOnde se lê: “José Mauro da Silva Júnior”\nLeia-se: \"EJ Logística e Serviços Ltda\".",
+  "tipo": "ato",
+  "titulo": "Representação em face do Pregão Eletrônico 926345-6/2026 - SMIT, cujo objeto é a contratação de empresa especializada na prestação serviços continuados de gestão de atendimento, atendimento ao público e suporte em tecnologia da informação e comunicação, abrangendo disponibilização de mão de obra qua",
+  "unidade": "Unidade Técnica de Ofícios",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BNd_N3StWxtFD0lvFtJSYFgAwbSEJtZfDujHgMHQYMoPfxptSwZ6dc7ZUGhqBtUntUfCe11e-_32mdypxd0_laMg7IKXga5IrKbY70oTlxT2zItd5unSAHR5dNjzowJA",
+  "url_pdf": null,
+  "valor": null
+}

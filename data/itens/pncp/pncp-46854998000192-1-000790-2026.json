@@ -1,0 +1,45 @@
+{
+  "abertura_propostas": "2026-12-08T14:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-09T19:17:32-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software pelo poder público municipal, mas de valor pequeno e sem impacto direto sobre dados ou direitos da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Hospital do Servidor Público Municipal vai contratar, por dispensa de licitação, licenças do programa AutoCAD LT, usado para desenhos técnicos. O contrato tem duração de 12 meses e valor estimado de cerca de R$ 16 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-09T19:08:35-03:00",
+  "data": "2026-12-07",
+  "encerramento_propostas": "2026-12-11T08:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licencas de uso"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-46854998000192-1-000790-2026",
+  "numero_controle_pncp": "46854998000192-1-000790/2026",
+  "orgao_autor": "PMSP - HOSPITAL DO SERVIDOR PÚBLICO MUNICIPAL",
+  "orgao_cnpj": "46854998000192",
+  "processo": "6210.2025/0004273-7",
+  "referencia": "Dispensa 572/2026 · PMSP - HOSPITAL DO SERVIDOR PÚBLICO MUNICIPAL",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Dispensa",
+  "texto": "Aquisição de licenças de uso do software AutoCAD LT, da Autodesk\nPeríodo da contratação - 12 meses,",
+  "tipo": "compra",
+  "titulo": "Aquisição de licenças de uso do software AutoCAD LT, da Autodesk",
+  "url_fonte": "https://pncp.gov.br/app/editais/46854998000192/2026/790",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92510206005722026",
+  "url_pdf": null,
+  "valor": 15941.8,
+  "valor_tipo": "estimado"
+}

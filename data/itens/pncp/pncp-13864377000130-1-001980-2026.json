@@ -1,0 +1,44 @@
+{
+  "abertura_propostas": "2026-12-09T10:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-09T19:17:12-03:00",
+    "etiquetas": [],
+    "justificativa": "Compra pontual de equipamento veterinário de valor baixo, sem componente de dados, software ou política pública que justifique acompanhamento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria Municipal de Saúde vai comprar um monitor de sinais vitais com sensor digital de oxigênio no sangue, para uso veterinário. É uma compra pequena, de equipamento médico comum, sem efeito sobre dados ou serviços da população.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-09T19:08:50-03:00",
+  "data": "2026-12-09",
+  "encerramento_propostas": "2026-12-14T08:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digital",
+      "sensor*"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-13864377000130-1-001980-2026",
+  "numero_controle_pncp": "13864377000130-1-001980/2026",
+  "orgao_autor": "PMSP - SECRETARIA MUNICIPAL DE SAÚDE",
+  "orgao_cnpj": "13864377000130",
+  "processo": "6018.2026/0094560-3",
+  "referencia": "Dispensa 775/2026 · PMSP - SECRETARIA MUNICIPAL DE SAÚDE",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Dispensa",
+  "texto": "Aquisição de Monitor multiparâmetro e sensor de SPO2 digital: cabo com tecnologia digital Deltalife, para uso exclusivo veterinário\nAquisição de Monitor multiparâmetro e sensor de SPO2 digital: cabo com tecnologia digital Deltalife, para uso exclusivo veterinário",
+  "tipo": "compra",
+  "titulo": "Aquisição de Monitor multiparâmetro e sensor de SPO2 digital: cabo com tecnologia digital Deltalife, para uso exclusivo veterinário",
+  "url_fonte": "https://pncp.gov.br/app/editais/13864377000130/2026/1980",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92500306007752026",
+  "url_pdf": null,
+  "valor": 19523.1,
+  "valor_tipo": "estimado"
+}

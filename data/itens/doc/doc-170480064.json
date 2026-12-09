@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-09T19:16:05-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra de tecnologia de saúde que coleta dados biométricos e vincula medicamentos ao paciente, o que envolve dados pessoais sensíveis, embora seja apenas um comunicado de vistoria, sem valor informado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde vai testar um armário eletrônico que guarda e entrega remédios para prevenção de HIV, com leitor biométrico e rastreamento ligado ao paciente. O comunicado marca a vistoria técnica de uma empresa candidata para 15/12/2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-09T19:10:48-03:00",
+  "data": "2026-12-09",
+  "documento": "170480064",
+  "edicao": "Ano 71 / 317 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "computador*",
+      "automatizad*",
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170480064",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "COMUNICADO DE PROVA DE CONCEITO (POC) / VISTORIA TÉCNICA\nPROCESSO N°. 6018.2025/0103434-3\nPREGÃO ELETRÔNICO N°. 91174/2025/SMS\nOBJETO: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO SOB DEMANDA DE 06 DISPENSÁRIOS ELETRÔNICOS COM NICHOS PERSONALIZADOS PARA ARMAZENAMENTO E DISPENSAÇÃO CONTROLADA DE MEDICAMENTOS, COMPUTADOR EMBARCADO COM MONITOR TOUCH, TECLADO E MOUSE SEM FIO, LEITOR BIOMÉTRICO E LEITOR DE QRCODE, ACIONAMENTO POR PRESCRIÇÃO VIA QRCODE E BIOMETRIA, INTEGRAÇÃO NATIVA E SIMULTÂNEA COM OS SISTEMAS DE GESTÃO DE ESTOQUE E PRESCRIÇÃO DA CONTRATANTE, CONTROLE AUTOMATIZADO DE NÍVEIS MÍNIMOS DE ESTOQUE, RASTREABILIDADE COMPLETA DOS ITENS VINCULADA À PRESCRIÇÃO E AO PACIENTE, GERAÇÃO AUTOMÁTICA DE RELATÓRIOS DETALHADOS E REQUISIÇÕES, OPERAÇÃO REMOTA, SISTEMA DE BACKUP E RECUPERAÇÃO DE DESASTRES, ALÉM DE CERTIFICAÇÕES PARA DISTRIBUIÇÃO AUTOMATIZADA DE MEDICAMENTOS PREP E PEP PRESCRITOS ELETRONICAMENTE PELA COORDENADORIA DE IST/AIDS NO MUNICÍPIO DE SÃO PAULO\nA COORDENADORIA DE IST/AIDS (CIST/AIDS), COMUNICA que a Prova de Conceito (POC) / Vistoria Técnica será realizada pela empresa HOSPLOG LOGISTICA LTDA, inscrita no CNPJ n°. 32.240.883/0001-01, ocorrerá dia 15/12/2026 às 09:00hs, A CIST/AIDS localiza-se no endereço: Rua Dr. Siqueira Campos, 172 - 5º andar - Sala 12A - Liberdade - São Paulo - SP, 01509-020. Procurar por Marcelo Antonio Barbosa.",
+    "titulo": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO SOB DEMANDA DE 06 DISPENSÁRIOS ELETRÔNICOS COM NICHOS PERSONALIZADOS PARA ARMAZENAMENTO E DISPENSAÇÃO CONTROLADA DE MEDICAMENTOS, COMPUTADOR EMBARCADO COM MONITOR TOUCH, TECLADO E MOUSE SEM FIO, LEITOR BIOMÉTRICO E LEITOR DE QRCODE, ACIONAMENTO POR P"
+  },
+  "referencia": "Comunicado · doc. 170480064 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "Comunicado de prova de conceito (poc) / vistoria técnica\nprocesso n°. 6018.2025/0103434-3\npregão eletrônico n°. 91174/2025/SMS\nobjeto: contratação de empresa especializada para locação sob demanda de 06 dispensários eletrônicos com nichos personalizados para armazenamento e dispensação controlada de medicamentos, computador embarcado com monitor touch, teclado e mouse sem fio, leitor biométrico e leitor de qrcode, acionamento por prescrição via qrcode e biometria, integração nativa e simultânea com os sistemas de gestão de estoque e prescrição da contratante, controle automatizado de níveis mínimos de estoque, rastreabilidade completa dos itens vinculada à prescrição e ao paciente, geração automática de relatórios detalhados e requisições, operação remota, sistema de backup e recuperação de desastres, além de certificações para distribuição automatizada de medicamentos prep e pep prescritos eletronicamente pela coordenadoria de ist/aids no município de são paulo\na coordenadoria de ist/aids (cist/aids), comunica que a prova de conceito (poc) / vistoria técnica será realizada pela empresa hosplog logistica ltda, inscrita no CNPJ n°. 32.240.883/0001-01, ocorrerá dia 15/12/2026 às 09:00hs, a cist/aids localiza-se no endereço: rua dr. Siqueira campos, 172 - 5º andar - sala 12a - liberdade - são paulo - SP, 01509-020. Procurar por marcelo antonio barbosa.",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada para locação sob demanda de 06 dispensários eletrônicos com nichos personalizados para armazenamento e dispensação controlada de medicamentos, computador embarcado com monitor touch, teclado e mouse sem fio, leitor biométrico e leitor de qrcode, acionamento por p",
+  "unidade": "Comissão Permanente de Licitação-10",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?h1oWm3jZ97OtFZa72YCqH4XoWNJscfR7SGFvFZx53PbtUPxwxSoxpr8jhPKdpCUnOpdEis1K-YdvwZ49_7k1lU7AZdU6qh2rO0K7ajOY3tbUuZoXF9Svkeopp5pOWLHp",
+  "url_pdf": null,
+  "valor": null
+}

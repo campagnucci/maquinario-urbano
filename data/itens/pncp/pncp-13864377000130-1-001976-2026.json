@@ -1,0 +1,50 @@
+{
+  "abertura_propostas": "2026-12-09T08:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-09T19:17:25-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software pelo poder público paulistano, com migração de dados, mas o alcance é limitado à gestão de obras e o valor não foi informado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Saúde quer contratar uma empresa para fornecer um sistema online, pago por assinatura, que ajuda a acompanhar obras da pasta. O contrato inclui a instalação, a migração de dados e a manutenção do programa.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-09T19:07:45-03:00",
+  "data": "2026-12-08",
+  "encerramento_propostas": "2026-12-23T09:30:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licenca de uso",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-13864377000130-1-001976-2026",
+  "numero_controle_pncp": "13864377000130-1-001976/2026",
+  "orgao_autor": "PMSP - SECRETARIA MUNICIPAL DE SAÚDE",
+  "orgao_cnpj": "13864377000130",
+  "original": {
+    "texto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO E FORNECIMENTO DE LICENÇA DE USO DE SOLUÇÃO DE SOFTWARE, NA MODALIDADE SOFTWARE COMO SERVIÇO (SAAS – SOFTWARE AS A SERVICE), PARA GESTÃO E MONITORAMENTO DE OBRAS DA SECRETARIA MUNICIPAL DA SAÚDE DO MUNICÍPIO DE SÃO PAULO (SMS-SP), COMPREENDENDO TAMBÉM ATIVIDADES DE IMPLANTAÇÃO, MIGRAÇÃO DE DADOS, AJUSTES PERSONALIZADOS (CUSTOMIZAÇÃO), DESENVOLVIMENTO EVOLUTIVO, SUPORTE TÉCNICO, MANUTENÇÃO CORRETIVA E ADAPTATIVA DE SUA PLATAFORMA DE SOFTWARE,",
+    "titulo": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO E FORNECIMENTO DE LICENÇA DE USO DE SOLUÇÃO DE SOFTWARE, NA MODALIDADE SOFTWARE COMO SERVIÇO (SAAS – SOFTWARE AS A SERVICE), PARA GESTÃO E MONITORAMENTO DE OBRAS DA SECRETARIA MUNICIPAL DA SAÚDE DO MUNICÍPIO DE SÃO PAULO (SMS-SP), COMPREENDENDO T"
+  },
+  "processo": "6018.2026/0064222-8",
+  "referencia": "Pregão - Eletrônico 778/2026 · PMSP - SECRETARIA MUNICIPAL DE SAÚDE",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Pregão - Eletrônico",
+  "texto": "Contratação de empresa especializada para implantação e fornecimento de licença de uso de solução de software, na modalidade Software como Serviço (SaaS – Software as a Service), para gestão e monitoramento de obras da Secretaria Municipal da Saúde do Município de São Paulo (SMS-SP), compreendendo também atividades de implantação, migração de dados, ajustes personalizados (customização), desenvolvimento evolutivo, suporte técnico, manutenção corretiva e adaptativa de sua plataforma de software,",
+  "tipo": "compra",
+  "titulo": "Contratação de empresa especializada para implantação e fornecimento de licença de uso de solução de software, na modalidade Software como Serviço (SaaS – Software as a Service), para gestão e monitoramento de obras da Secretaria Municipal da Saúde do Município de São Paulo (SMS-SP), compreendendo T",
+  "url_fonte": "https://pncp.gov.br/app/editais/13864377000130/2026/1976",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92500305007782026",
+  "url_pdf": null,
+  "valor": 0.0,
+  "valor_tipo": "estimado"
+}

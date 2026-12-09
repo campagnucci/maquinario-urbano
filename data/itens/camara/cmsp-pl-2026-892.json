@@ -1,0 +1,56 @@
+{
+  "autores": [
+    "CRIS MONTEIRO"
+  ],
+  "chave_splegis": "568765",
+  "classificacao": {
+    "em": "2026-12-09T19:17:16-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "É uma regra municipal que altera como documentos oficiais são disponibilizados ao público por meio digital, com efeito real mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Permite que alvarás, licenças e outros documentos de comércios e serviços sejam mostrados em versão digital, em vez de afixados na parede, de forma opcional. A medida simplifica a rotina de estabelecimentos e empresas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-09T19:05:04-03:00",
+  "data": "2026-12-08",
+  "eventos": [
+    {
+      "data": "2026-12-08T15:26:00",
+      "descricao": "Matéria PL 892/2026: tramitada da área SGP22 para a área GV42.  Obs: Projetos lidos da Sessão Ordinária. Encaminhe-se ao setor de pesquisa e análise prévia.."
+    },
+    {
+      "data": "2026-12-08T15:49:00",
+      "descricao": "Matéria PL 892/2026: tramitada da área SGP22 para a área SGP42.  Obs: Projetos lidos da Sessão Ordinária. Encaminhe-se ao setor de pesquisa e análise prévia.."
+    },
+    {
+      "data": "2026-12-08T15:49:03",
+      "descricao": "Matéria PL 892/2026: excluída tramitação da área SGP22 para a área GV42."
+    },
+    {
+      "data": "2026-12-08T16:00:00",
+      "descricao": "Matéria PL 892/2026: recebida na área SGP42 (enviada da área SGP22)."
+    }
+  ],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2026-892",
+  "orgao_autor": "Cris Monteiro",
+  "referencia": "PL 892/2026",
+  "status": "protocolo",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a substituição facultativa da afixação física de alvarás, licenças, autorizações e demais documentos de exposição obrigatória nos estabelecimentos comerciais, de prestação de serviços e demais empreendimentos por sua disponibilização em meio digital, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a substituição facultativa da afixação física de alvarás, licenças, autorizações e demais documentos de exposição obrigatória nos estabelecimentos comerciais, de prestação de serviços e demais empreendimentos por sua disponibilização em meio digital, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0892-2026.pdf",
+  "valor": null
+}
