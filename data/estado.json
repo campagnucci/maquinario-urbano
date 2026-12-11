@@ -26,13 +26,10 @@
     "ultima_execucao": "2026-12-11T03:50:14-03:00"
   },
   "orcamento": {
-    "chamadas": 370,
-    "erro": null,
-    "fonte": "api",
-    "referencia": "2026-12",
-    "status": "ok",
+    "erro": "API-SOF: desisti de https://gateway.apilib.prefeitura.sp.gov.br/sf/sof/v4/despesas?anoDotacao=2026&mesDotacao=12&codSubFuncao=126: HTTP Error 500: Internal Server Error",
+    "status": "erro",
     "ultima_coleta": "2026-12-10",
-    "ultima_execucao": "2026-12-10T01:41:44-03:00"
+    "ultima_execucao": "2026-12-11T04:01:01-03:00"
   },
   "pncp": {
     "erro": "pncp: servidor indisponível (pncp.gov.br indisponível nesta execução (falhas seguidas))",
