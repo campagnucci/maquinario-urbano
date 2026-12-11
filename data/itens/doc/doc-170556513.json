@@ -1,0 +1,39 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:58:40-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de caso individual por ordem judicial, com valor pequeno e sem efeito sobre a população em geral, embora tenha componente tecnológico na saúde.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria da Saúde autorizou a compra de um sistema automatizado para controle de insulina e de sensores de glicose, no valor total de cerca de R$ 28 mil. A compra atende a uma ordem judicial, ou seja, a um caso individual.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:22-03:00",
+  "data": "2026-12-10",
+  "documento": "170556513",
+  "edicao": "Ano 71 / 318 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "automatizad*",
+      "sensor*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170556513",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho Autorizatório · doc. 170556513 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I. À vista dos elementos contidos no presente, em especial a necessidade de atendimento de ordem judicial, e nos termos da competência delegada pela Portaria nº 890/2013 e 625/2022- SMS.G, AUTORIZO:\nII. TORNAR NULO o Despacho de Autorização em sei 169900143, publicado no DOC de 02/12/2026, pág. 699.\nIII. A aquisição de 01 KIT INICIAL TOUCHCARE NANO - SISTEMA AUTOMATIZADO DE GESTÃO DE INSULINA (SY-201), pelo valor total de R$ 11.486,00 (onze mil quatrocentos e oitenta e seis reais), 20 SENSORES DE GLICOSE MD3658, pelo valor total de R$ 16.780,00 (dezesseis mil setecentos e oitenta reais), por meio da Ata de Registro de Preços nº 772/2026-SMS-G, cuja detentora é a empresa ALLIANCE PHARMA LTDA CNPJ: 52.181.411/0001-24,onerando a dotação nº 84.10.10.301.4015.2.530.3.3.90.91.00.00.1.500.9001.1, por meio da Nota de Reserva nº 88.900/2026.\nV. PUBLIQUE-SE.",
+  "tipo": "ato",
+  "titulo": "I. À vista dos elementos contidos no presente, em especial a necessidade de atendimento de ordem judicial, e nos termos da competência delegada pela Portaria nº 890/2013 e 625/2022- SMS.G, AUTORIZO:",
+  "unidade": "Ação Judicial",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Jq1JWlRVtCEOqqBtl7A1cfKVkCvXfjvmi7fA_1JxXP_7p_JFbG26WVvhsIuUfa3yA0HLxpNIe8AugHk_HSJ5Ebekh_1dsrFDF6xKsBU6P1NqGIuDgtO3xj3ujBSlNcBx",
+  "url_pdf": null,
+  "valor": null
+}

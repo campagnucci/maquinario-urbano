@@ -1,0 +1,40 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:56:51-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ato de rotina de recrutamento de pessoal (convocação para residência jurídica), sem política, compra ou uso de tecnologia pelo poder público, e a presença de termos como 'documento digital' e 'aplicativos oficiais' é apenas exigência burocrática.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Procuradoria Geral do Município convoca dois candidatos aprovados para ocupar vagas de residente jurídico, com matrícula presencial marcada para 14 de dezembro de 2026. O texto trata apenas de convocação de pessoal e lista documentos exigidos, sem qualquer componente tecnológico.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:22-03:00",
+  "data": "2026-12-10",
+  "documento": "170365782",
+  "edicao": "Ano 71 / 318 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*",
+      "digital",
+      "digitais"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170365782",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "referencia": "Comunicado · doc. 170365782 · Procuradoria Geral do Município",
+  "secao": "Concursos",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "CONVOCAÇÃO\nA Procuradoria Geral do Município, no uso das atribuições que lhe são conferidas pela legislação vigente, considerando o Edital nº 01/2025, referente ao Processo Seletivo Público para o Programa de Residência Jurídica, bem como o Resultado Definitivo publicado no D.O.C. de 13/02/2026 - Processo SEI nº 6021.2024/0062133-9, CONVOCA, os(as) candidatos(as) aprovados(as) para reposição das vagas decorrentes dos desligamentos ocorridos, conforme relação a seguir e DIVULGA a data para realização da matrícula, de acordo com o Capítulo XIII - Da Convocação para Matrícula no Programa de Residência:\nCARGO 131407 RESIDENTE JURIDICO\nLISTA GERAL\nCARGO 131407 RESIDENTE JURIDICO JURIDICA\nCLASSIF. INSC. NOME\n00000188 000007150001261 Pedro Barros Freitas De Oliveira\n00000189 000007150001595 Felipe Valentim\nAs matrículas acontecerão presencialmente no dia 14 de Dezembro de 2026, no horário das 10:00h às 12:00h, devendo os convocados comparecerem na Procuradoria Geral do Município, localizada à Rua Maria Paula, nº. 270 - 10º andar, Bela Vista, São Paulo - SP, CEP 01319-000, portando os seguintes documentos (em conformidade com o ponto 13.4 do edital):\nOs candidatos convocados em conformidade com o item 13.2 e subitem 13.2.1 deverão obedecer aos prazos e horários estabelecidos na convocação, devendo apresentar os documentos (originais e cópia simples) discriminados a seguir:\na) Documento de identidade tais como Registro Geral (RG - atual), ou Carteira de Identidade Nacional (CIN - RG Novo), Passaporte, Carteira Nacional de Habilitação (CNH), Carteira de Trabalho e Previdência Social, Identificação fornecida por ordens ou conselhos de classes que por lei tenha validade como documento de identidade e, no caso de estrangeiro, Carteira de Registro Nacional Migratório ou Documento Provisório de Registro Nacional Migratório.\nb) serão aceitas cópias de documentos digitais (Carteira de Trabalho - CTPS digital, CNH digital, RG digital, entre outros) desde que extraídos dos aplicativos oficiais e passíveis de validação.\nc) Cadastro de Pessoas Físicas (CPF), caso não conste no documento de identidade apresentado.\nd) Certificado de Conclusão acompanhado do respectivo histórico escolar (com data de, no máximo, a da matrícula no Programa) ou Diploma expedido por entidade oficial ou oficializada.\ne) No caso de graduação realizada em instituição estrangeira, caberá ao candidato apresentar, até a data da assinatura do contrato, a revalidação do diploma exigida pelo Ministério da Educação (MEC), nos termos da legislação vigente, especialmente a Lei Federal nº 9.394, de 20/12/1996.\nf) Título de eleitor e comprovante da última eleição (2 turnos, se houver) ou comprovação de quitação eleitoral para candidatos com idade igual ou maior que 18 anos.\ng) Comprovação de quitação com o Serviço Militar para candidatos do sexo masculino com idade inferior a 46 anos.\nh) Comprovante de conta corrente do Banco do Brasil em nome do candidato.\ni) Comprovante de residência atual (não emitido há mais que 3 meses).\nEm caso de dúvida, entre em contato via e-mail: pgmrh@prefeitura.sp.gov.br e/ou tel: 3396-1723 - 3396-1685 - 3396-1732",
+  "tipo": "ato",
+  "titulo": "A Procuradoria Geral do Município, no uso das atribuições que lhe são conferidas pela legislação vigente, considerando o Edital nº 01/2025, referente ao Processo Seletivo Público para o Programa de Residência Jurídica, bem como o Resultado Definitivo publicado no D.O.C. de 13/02/2026 - Processo SEI ",
+  "unidade": "PGM/CGGM/SAF/Divisão de Recursos Humanos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?uPpKRtL5vVb7fClEXzB52oItVuCNUN9JJQ7k8iyaLje068LdOsNJBkcKNpC3mTI2ppxk2gpJMJzPuo-LgjCUKb4ySwgtp4dYmC14AiHsEm9dPp_4lk962QTe6gOr-BTf",
+  "url_pdf": null,
+  "valor": null
+}

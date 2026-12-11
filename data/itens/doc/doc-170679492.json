@@ -1,0 +1,40 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:55:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É um comunicado de andamento administrativo de uma compra provavelmente de TI, mas não informa valor nem o conteúdo tecnológico dos itens, por isso a relevância é baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A prefeitura suspendeu temporariamente a assinatura de uma ata de preços com a empresa AUTOPEL, de automação e informática, do Pregão Eletrônico 175/2026. A medida ocorre para atualizar os preços de itens de uma prateleira virtual, e a empresa será convocada de novo depois.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:26-03:00",
+  "data": "2026-12-11",
+  "documento": "170679492",
+  "edicao": "Ano 71 / 319 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170679492",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Comunicado - GARP · doc. 170679492 · Secretaria Municipal de Gestão",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Comunicado - GARP",
+  "texto": "Principal\nNúmero do Processo SEI da Licitação que originou a Ata de Registro de Preços\n6013.2025/0002354-5\nTexto do Despacho\nA Divisão de Gestão de Atas de Registro de Preços - DGARP, da Coordenadoria de Bens e Serviços - COBES, da Secretaria Municipal de Gestão - SEGES, comunica a suspensão da convocação da empresa AUTOPEL AUTOMAÇÃO COMERCIAL E INFORMÁTICA LTDA, inscrita no CNPJ nº 06.698.091/0005-90, para assinatura da Ata de Registro de Preços decorrente do Pregão Eletrônico nº 175/2026-COBES, publicada no Diário Oficial da Cidade de São Paulo em 08/12/2026, em razão da necessidade de atualização prévia dos preços dos itens que compõem a prateleira virtual, considerando a data-base de 01/10/2025, conforme disposto no item 28 - DA ATUALIZAÇÃO DOS PREÇOS DOS ITENS DA PRATELEIRA VIRTUAL, do Anexo I - Termo de Referência do referido Edital. Concluídos os procedimentos relativos à atualização dos preços, a empresa será oportunamente reconvocada para assinatura da Ata de Registro de Preços, mediante nova publicação no Diário Oficial da Cidade de São Paulo, ocasião em que será concedido novo prazo integral de 5 (cinco) dias úteis, prorrogável por igual período, observadas as disposições editalícias.Ficam sem efeito os prazos estabelecidos na convocação anteriormente publicada.\nAnexo I\nAnexo I\n169850205\nData de Publicação\n11/12/2026",
+  "tipo": "ato",
+  "titulo": "A Divisão de Gestão de Atas de Registro de Preços - DGARP, da Coordenadoria de Bens e Serviços - COBES, da Secretaria Municipal de Gestão - SEGES, comunica a suspensão da convocação da empresa AUTOPEL AUTOMAÇÃO COMERCIAL E INFORMÁTICA LTDA, inscrita no CNPJ nº 06.698.091/0005-90, para assinatura da ",
+  "unidade": "Divisão de Gestão de Atas de Registro de Preços",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2f5YHIYbYcoQEROHnSmVbEuE-cZ5TwD88mytHKYZhuUohFLkUFzE69vWdVagN715o7RcboS2QK0d-5xSYeYbaIXA1wdjtzw0r-C_iZJFGYc7Ll3KVGfQtLMOyFMrK7Id",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:56:24-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de decisão administrativa individual sobre penalidade num processo específico, sem componente de tecnologia, dados ou política pública digital.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A agência reguladora de serviços públicos manteve uma penalidade administrativa aplicada a um hospital municipal de M'Boi Mirim, após recurso. O texto é um ato processual de rotina, sem tratamento de dados ou tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:22-03:00",
+  "data": "2026-12-10",
+  "documento": "160604170",
+  "edicao": "Ano 71 / 318 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistema informatizado"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-160604170",
+  "orgao_autor": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "referencia": "Decisão · doc. 160604170 · Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decisão",
+  "texto": "EXTRATO DE DECISÃO NOS AUTOS DO PROCESSO SEI nº 9310.2025/0006783-9\nParte Interessada: Centro De Estudos E Pesquisas “Dr. João Amorim” - Hospital Municipal Dr. Moysés Deutsch - M’Boi Mirim - CNPJ nº: 66.518.267/0008-50\nAssunto: Aplicação de Penalidade Administrativa\nO Superintendente de Fiscalização da SP-Regula, no uso de suas atribuições, intima as partes interessadas da decisão nos autos do processo referenciado (doc.160603525), cujo dispositivo publica-se para conhecimento, facultando acesso integral dos autos:\n\"Vistos e analisados os autos do Processo SEI nº 9310.2025/0006783-9, e pelas razões invocadas na decisão constante nos autos, com fundamento no art. 17, VI do Anexo Único do Decreto nº 61.425/2022, DECIDO:\nI - Conheço do recurso interposto pela autuada e, no mérito, INDEFIRO e MANTENHO a penalidade imposta;\nII - Publique-se esta decisão para que produza seus efeitos;\nIII - Fica a CENTRO DE ESTUDOS E PESQUISAS “DR. JOÃO AMORIM” - HOSPITAL MUNICIPAL DR. MOYSÉS DEUTSCH - M’BOI MIRIM, CNPJ nº 66.518.267/0008-50, intimada da presente decisão, facultando vistas de todo o processado;\nIV - Aguarde-se o transcurso do prazo recursal de 15 dias corridos, contados da publicação desta decisão no Diário Oficial da Cidade, para eventual interposição de recurso dirigido à Diretoria Colegiada da Agência, exclusivamente por meio eletrônico, via plataforma oficial FiscSP.online - https://spregula.fisc.online/auth/login; - Sistema Informatizado de Fiscalização;\nV - Em não havendo recurso, encaminhe-se o presente à origem para as providências cabíveis.\"",
+  "tipo": "ato",
+  "titulo": "Aplicação de Penalidade Administrativa",
+  "unidade": "Comissão Processante para Apuração de Responsabilidade de Pessoa Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?VcP4aUvXfEodmuAOizypZyQlU373bOO7yrMDhkiFQ7siyEiNBsThMzYveB3YElHUuSdpl-C4vg-6alnqdmdRAAIDEh7L-0ungpabjG3h_r-0SlcxxfXvPKfs2jCBBPpv",
+  "url_pdf": null,
+  "valor": null
+}

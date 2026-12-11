@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:57:18-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de processo individual de valor pequeno, feito para atender uma ordem judicial, sem efeito de política pública ou de tratamento de dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria Municipal de Saúde autorizou a compra de um kit de um sistema automatizado de gestão de insulina, por R$ 23.232,00, para cumprir uma ordem judicial. É uma compra individual, de valor pequeno.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:22-03:00",
+  "data": "2026-12-10",
+  "documento": "170464696",
+  "edicao": "Ano 71 / 318 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "automatizad*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170464696",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho Autorizatório · doc. 170464696 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I. À vista dos elementos contidos no presente, em especial a necessidade de atendimento de ordem judicial, e nos termos da competência delegada pela Portaria nº 890/2013-SMS.G, AUTORIZO a aquisição de:\nQuantidade: 1 INDIVIDUAL - SECUNDÁRIA: CX C/ 24 KIT de KIT INICIAL TOUCHCARE NANO - SISTEMA AUTOMATIZADO DE GESTÃO DE INSULINA (SY-201), por meio da Ata de Registro de Preços nº 772/2026-SMS-G, cuja detentora é a empresa ALLIANCE PHARMA LTDA CNPJ: 52.181.411/0001-24, pelo valor total de R$ 23.232,00 (vinte e três mil duzentos e trinta e dois reais), onerando a dotação nº 84.10.10.301.4015.2.530.3.3.90.91.00.00.1.500.9001.0, por meio da Nota de Reserva nº 91.392/2026.\nII. A detentora receberá a respectiva Nota de Empenho e Ordem de Fornecimento por meio do endereço eletrônico (e-mail) constante na Ata de Registro de Preços.\nIII. PUBLIQUE-SE.\nIV. A seguir, à SMS/CFO para emissão da Nota de Empenho e posterior encaminhamento à SMS/SMS-3/JUDICIAL para prosseguimento.",
+  "tipo": "ato",
+  "titulo": "I. À vista dos elementos contidos no presente, em especial a necessidade de atendimento de ordem judicial, e nos termos da competência delegada pela Portaria nº 890/2013-SMS.G, AUTORIZO a aquisição de:",
+  "unidade": "Ação Judicial",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?F2RWQ69fJ7lI1_Pl1uDsd152F3B7X6hoQQtaIQYOZ5pzjH0J3CqTeDdtXnqukn_7_KlRmZVz11mSKKJjYwb7ttZK6K_uc45IoSMD-h3S7HD-j6sC7g0NN8rUyt_hePHk",
+  "url_pdf": null,
+  "valor": null
+}

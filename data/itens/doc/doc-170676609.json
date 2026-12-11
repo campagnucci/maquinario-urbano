@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:55:34-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "É compra de software do poder público que trata dados pessoais de contribuintes, embora o valor seja abaixo de R$ 10 milhões e o alcance seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda contratou por R$ 527,75 mil, por 12 meses, um software que cruza informações para investigar casos fiscais. A ferramenta vai lidar com dados de contribuintes, o que exige cuidado com privacidade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:26-03:00",
+  "data": "2026-12-11",
+  "documento": "170676609",
+  "edicao": "Ano 71 / 319 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "licencas de uso"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170676609",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 170676609 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n30\nContratado(a)\nInspect Inteligência e Tecnologia Ltda\nTipo de Pessoa\nFísica\nCPF /CNPJ/ RNE\n42.224.229/0001-50\nData da Assinatura\n09/12/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE CONTRATO SF Nº 30/2026 PROCESSO: 6017.2026/0056593-7 OBJETO: \"1.1. O objeto do presente contrato é Contratação de solução tecnológica integrada de inteligência fiscal e análise investigativa, denominada Caseboard, contemplando 5 (cinco) licenças de uso da solução, bem como manutenção de licenças, suporte, assistência técnica, garantia e atualizações, conforme especificações do Termo de Referência e nas condições estabelecidas neste contrato.\" CONTRATANTE: Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: Inspect Inteligência e Tecnologia Ltda. - CNPJ 42.224.229/0001-50 NOTA DE EMPENHO: 127.9642026 DOTAÇÃO ORÇAMENTÁRIA: 17.10.04.126.4002.2818.3.3.90.40.00.01.2.754.1911 VALOR DA CONTRATAÇÃO: R$ 527.750,00 (Quinhentos e Vinte e Sete Mil e Setecentos e Cinquenta Reais) DATA DA ASSINATURA: 09/12/2026 PERÍODO DA VIGÊNCIA CONTRATUAL: 12 (Doze) Meses INÍCIO DA VIGÊNCIA CONTRATUAL: 09/12/2026 TÉRMINO DA VIGÊNCIA CONTRATUAL: 09/12/2027\nData de Publicação\n11/12/2026\nÍntegra do Contrato (Número do Documento SEI)\n170603283",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE CONTRATO SF Nº 30/2026 PROCESSO: 6017.2026/0056593-7 OBJETO: \"1.1. O objeto do presente contrato é Contratação de solução tecnológica integrada de inteligência fiscal e análise investigativa, denominada Caseboard, contemplando 5 (cinco) licenças de uso da solução, bem como manute",
+  "unidade": "Equipe",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?zSsf-iM5Ia9g8oyA9QMFOgHTStv2IPBxjGiniSRozHMSwBHD5hDQcjRbUsK5lSzu50OEy7Q63LVDUbNaU89E-Efo2gulvJR0SOe8cgzAICxeba9e7AovWZBrHfIC7Ypp",
+  "url_pdf": null,
+  "valor": null
+}

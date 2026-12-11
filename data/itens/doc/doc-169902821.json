@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:56:42-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É compra de software de TI pelo poder público municipal, com efeito real mas limitado, e não cria nem amplia vigilância ou tratamento de dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Cohab-SP vai contratar direto da Prodam, sem licitação, o pacote Microsoft Office 365 para uso interno por 12 meses. O valor estimado é de cerca de R$ 2,4 milhões.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:22-03:00",
+  "data": "2026-12-10",
+  "documento": "169902821",
+  "edicao": "Ano 71 / 318 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "TIC",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-169902821",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorizatório · doc. 169902821 · Companhia Metropolitana de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "DESPACHO AUTORIZATÓRIO\n1. À vista das informações constantes do Processo SEI nº 7610.2026/0003796-1, e considerando os elementos apresentados pela Diretoria Administrativa e o parecer jurídico que acolho, AUTORIZO, com fundamento no caput do artigo 30 da Lei Federal nº 13.303/2016, combinado com o caput do artigo 108 do RILC da COHAB-SP e com o artigo 12 do Decreto Municipal nº 57.653/2017, a contratação direta, por inexigibilidade de licitação, da EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S.A., inscrita no CNPJ sob o nº 43.076.702/0001-61, para prestação de Serviços de Microsoft Office 365 visando atender às necessidades de TIC Tecnologia da Informação e Comunicação para o suporte dos negócios para a COHAB-SP, pelo prazo de 12 (doze) meses, ao valor total estimado de R$ 2.409.723,36 (dois milhões, quatrocentos e nove mil, setecentos e vinte e três reais e trinta e seis centavos). Em decorrência, emita-se a respectiva Nota de Empenho, observando-se o Princípio da Anualidade, onerando a dotação orçamentária nº 83.00.83.10 16.126.4001.2.171 3.3.90.40.00 09.1.501.9001 0;\n2. À GJADM, para publicação deste despacho;\n3. À GPCFI, para emissão da competente Nota de Empenho; e\n4. À GJADM, para a formalização do Contrato.”",
+  "tipo": "ato",
+  "titulo": "1. À vista das informações constantes do Processo SEI nº 7610.2026/0003796-1, e considerando os elementos apresentados pela Diretoria Administrativa e o parecer jurídico que acolho, AUTORIZO, com fundamento no caput do artigo 30 da Lei Federal nº 13.303/2016, combinado com o caput do artigo 108 do R",
+  "unidade": "SUJUR/Gerência Jurídica Administrativa/PROCURADOR D",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ifTTpdNxkNqmrkQc0klnCCHsyto0OIlccY8QPm1QNRK31fnteyEHSvx13gdIeI_PavVl3aUvbu6Z5M3SRSu_-7mt75txOEaQb8UN1p9_MuI7YeMfxa4NhvGwUmuT35LU",
+  "url_pdf": null,
+  "valor": null
+}

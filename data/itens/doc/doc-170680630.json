@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:55:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É uma compra de serviços de TI pelo poder público municipal, com efeito real na gestão interna, mas sem valor informado e com impacto limitado ao próprio órgão.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo vai contratar uma empresa para cuidar do sistema que controla as finanças, impostos e recursos humanos do órgão, incluindo ajustes para a Reforma Tributária. Um aviso corrige a data da abertura da disputa de preços, que passa de 2026 para 2027.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:26-03:00",
+  "data": "2026-12-11",
+  "documento": "170680630",
+  "edicao": "Ano 71 / 319 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170680630",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Comunicado · doc. 170680630 · São Paulo Turismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "INTERESSADO: Gerência de Tecnologia - GTI\nOBJETO: Contratação de empresa especializada, sob o regime de empreitada por preço unitário, para execução de serviços de sustentação, correção, atualização e revitalização do ERP TOTVS Protheus e componentes relacionados, de titularidade da TOTVS S.A., contemplando relatórios Smart View, TOTVS Transmite, TSS, TAF, módulos Financeiro, Fiscal e RH, banco de dados, cadastros mestres e rotinas em produção, bem como o levantamento da situação do ambiente, a adequação à Reforma Tributária do Consumo (IBS e CBS) e à apuração assistida da CBS, e a atualização periódica do ambiente Protheus, remunerados por hora efetivamente trabalhada em cada item, pelo prazo de 12 (doze) meses, prorrogáveis, conforme bases, especificações e condições do Edital e seus Anexos\nERRATA\nEm relação ao Edital do Pregão Eletrônico nº 040/26, publicado no sistema Licitações-e, considere-se a seguinte alteração na página 1:\nOnde se lê:\n\"Abertura das Propostas e Início da Disputa de Preços: • 06 / 01 / 2026, às 10:00 h.\"\nLeia-se:\n\"Abertura das Propostas e Início da Disputa de Preços: • 06 / 01 / 2027, às 10:00 h.\"\nAs demais informações permanecem inalteradas.\n(assinado eletronicamente)\nSANDRO JOSÉ DOS SANTOS\nPregoeiro - Comissão de Contratação\nSP-TURIS/DGE/GLC/CPL\n(assinado eletronicamente)\nPAULO ROGÉRIO DE ALMEIDA\nChefe da Coordenadoria de Licitações e Contratos\nSP-TURIS/DGE/GLC/CLC",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada, sob o regime de empreitada por preço unitário, para execução de serviços de sustentação, correção, atualização e revitalização do ERP TOTVS Protheus e componentes relacionados, de titularidade da TOTVS S.A., contemplando relatórios Smart View, TOTVS Transmite, T",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?83iho2UgrameU6T8fnaxHcdJPJHjv-sufUEQZYzlq26BkqTvQ5esVAFZ6uVwhOVPrlSWH53mWY7xHJw667y_7jnu9GZzSOiEjzrUHY9AYNQ4KeUSUcVPKHLprE1uYmzx",
+  "url_pdf": null,
+  "valor": null
+}

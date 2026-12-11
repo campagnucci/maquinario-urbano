@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:57:14-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de contratação de software de saúde pela prefeitura, com efeito real na triagem de pacientes, mas com impacto limitado e valor abaixo de R$ 10 milhões.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde autorizou o pagamento de R$ 835 mil à empresa Tolife pelo uso e suporte de um sistema informatizado que organiza a ordem de atendimento nas unidades de saúde pela classificação de risco. O valor é referente ao mês de setembro de 2026 e foi pago como indenização, o que levou a abertura de apuração sobre possível responsabilidade funcional.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:22-03:00",
+  "data": "2026-12-10",
+  "documento": "170462585",
+  "edicao": "Ano 71 / 318 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistema informatizado",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170462585",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 170462585 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2026/0133629-5, em especial da manifestação da Coordenadoria de Tecnologia da Informação e Comunicação (SMS/CTIC) e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em favor da empresa TOLIFE TECNOLOGIA PARA A SAÚDE S.A., inscrita no CNPJ nº 11.267.250/0001-09, no valor total de R$ 835.830,23 (oitocentos e trinta e cinco mil oitocentos e trinta reais e vinte e três centavos) (doc. 167871287), referente à Nota Fiscal nº 276 (167871176), relativa à prestação de serviços de disponibilização, manutenção e suporte contínuo de sistema informatizado de classificação de risco e controle de filas baseado no Protocolo de Manchester nas unidades de saúde da rede municipal, durante o período de 01 a 30 de setembro de 2026.\nII. A presente despesa será suportada pela Dotação Orçamentária nº 84.10.10.126.4001.2.171.33904000.00.1.500.9001.0 - Nota de Reserva nº 90.351/2026.\nIII. Publique-se.\nIV. Condiciona-se o pagamento à atualização e validade de toda a documentação jurídico-fiscal da empresa, caso necessário.\nV. À CFO para as providências de processamento da Indenização, atendendo-se aos apontamentos da COJUR/SMS.\nVI. Após, à SMS-1 - Contratos, para ciência das recomendações contidas no Parecer 170458774; e, após, à chefia da Unidade Responsável para providenciar a autuação do Relatório de Ocorrência, nos termos do artigo 7º da Portaria 66/2023-SMS.G, para apuração de eventual responsabilidade funcional de quem deu causa ao pagamento de Indenização.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2026/0133629-5, em especial da manifestação da Coordenadoria de Tecnologia da Informação e Comunicação (SMS/CTIC) e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pa",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?mKCPENt2l7AUsTDTTBuIplANvmFCQSmavwjs6BIoxCBNUZVbbP-d4jpJgSMUtuXk2wX_tL9KJogw2mW9WcicwNu82KAsqUrjJcjS88TJayEPhiTpz0NYUvXJ5ULKtt13",
+  "url_pdf": null,
+  "valor": null
+}

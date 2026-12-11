@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:55:44-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "educação"
+    ],
+    "justificativa": "Envolve compra de software pela Secretaria de Educação, mas o ato é apenas um ajuste administrativo de orçamento, sem mudança de escopo ou de valor.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Educação ajustou o contrato com a empresa SPASSU para desenvolvimento e manutenção de software, incluindo novas dotações do orçamento para pagar o serviço. O documento não altera o objeto nem o valor do contrato.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:26-03:00",
+  "data": "2026-12-11",
+  "documento": "170679100",
+  "edicao": "Ano 71 / 319 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170679100",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Outras (NP) · doc. 170679100 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAPOSTILAMENTO DO TERMO DE CONTRATO Nº 304/SME/2024\nSíntese (Texto do Despacho)\nSão Paulo, 10 de dezembro 2026.TERMO DE CONTRATO Nº 304/SME/2024.PROCESSO ELETRÔNICO: 6016.2024/0007204-4.PREGÃO ELETRÔNICO: 90026/SME/2024.CONTRATANTE: Prefeitura do Município de São Paulo, através da SECRETARIA MUNICIPAL DE EDUCAÇÃO.CONTRATADA: SPASSU TECNOLOGIA E SERVICOS S.A. - CNPJ nº 39.273.768/0001-74. OBJETO: Prestação de serviços especializados de consultoria, transferência de conhecimento, desenvolvimento, construção, implantação, documentação, suporte e manutenção de software, seguindo a metodologia da Secretaria Municipal de Educação - SME, baseada nas ideias e práticas dos movimentos \"ágil\", \"software craftsmanship\" e DevOps, nas condições estabelecidas no Termo de Referência Anexo II do Edital, para a Secretaria Municipal de Educação. APOSTILAMENTO. I- Considerando o Termo de Contrato Nº 304/SME/2024, constante em documento SEI 109981759, com extrato em SEI 110150935, publicado em DOC de 10/09/2024, faz necessário seu apostilamento para fazer constar a inclusão da dotação orçamentária, de acordo com o solicitado por SME/COTIC em SEI 170377651.- Para que onde se lê: DOTAÇÃO A SER ONERADA: 16.10.12.126.3011.2.818.3.3.90.40.00.00.1.500.9001.0 - Leia-se: DOTAÇÕES A SEREM ONERADAS: 16.10.12.126.3011.2.818.3.3.90.40.00.00.1.500.9001.0 e 16.10.12.368.4027.3.020.4.4.90.40.00.00.1.500.9001.1II- Os demais itens deste termo permanecem inalterados.\nAnexo I (Número do Documento SEI)\n170678869\nData de Publicação\n11/12/2026",
+  "tipo": "ato",
+  "titulo": "São Paulo, 10 de dezembro 2026.TERMO DE CONTRATO Nº 304/SME/2024.PROCESSO ELETRÔNICO: 6016.2024/0007204-4.PREGÃO ELETRÔNICO: 90026/SME/2024.CONTRATANTE: Prefeitura do Município de São Paulo, através da SECRETARIA MUNICIPAL DE EDUCAÇÃO.CONTRATADA: SPASSU TECNOLOGIA E SERVICOS S.A. - CNPJ nº 39.273.76",
+  "unidade": "Núcleo de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wxC-OSVTs7HAdsZ9ry36vxWIfBzLNYHqRc5dR7pLYshwzEYyR00WIxzNviLEeFXRKNjt7pvfJOVwsyRWeBbzFyGnU7kpQsZLgunsfXt-786WlZHjVPtjw-XjuPaA1whK",
+  "url_pdf": null,
+  "valor": null
+}

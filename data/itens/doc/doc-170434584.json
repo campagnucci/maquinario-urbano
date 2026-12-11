@@ -1,0 +1,40 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:57:02-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de processo individual que trata apenas de pagamento atrasado a fornecedor de TI, sem criar, comprar ou regular tecnologia, por isso tangencial ao radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria da Fazenda autorizou o pagamento de cerca de R$ 992 mil à PRODAM, empresa de tecnologia da prefeitura, como compensação por atrasos em pagamentos de contratos entre 2019 e 2020. É um ato financeiro de rotina sobre um processo individual, sem mudança em políticas de tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:22-03:00",
+  "data": "2026-12-10",
+  "documento": "170434584",
+  "edicao": "Ano 71 / 318 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170434584",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Despacho Autorizatório · doc. 170434584 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I - À vista dos elementos constantes do presente processo, em especial das informações sintetizadas no documento SEI nº 170434073, e nos termos da competência delegada pela Portaria nº 14/2026, AUTORIZO a emissão das respectivas Notas de Empenho e Liquidação, no valor total de R$ 992.237,83 (novecentos e noventa e dois mil duzentos e trinta e sete reais e oitenta e três centavos), conforme Nota de Reserva nº 91.333/2026 (SEI nº 170419933), onerando a dotação orçamentária nº 17.20.04.126.4001.2.171.3.3.90.92.00.08.1.759.1383.1.\nA despesa destina-se ao pagamento de compensação financeira decorrente de atrasos nos pagamentos efetuados no período de 02/01/2019 a 29/12/2020, no âmbito dos Contratos nº 01/2019, 37/2019, 39/2019, 13/2018, 18/2014, 19/2014 e 42/2015, celebrados com a Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM, CNPJ 43.076.702/0001-61.\nII - PUBLIQUE-SE.\nIII - Após, encaminhe-se à SF/COADM/DIEOF para emissão das respectivas Notas de Empenho e Liquidação e adoção das demais providências cabíveis.\nSão Paulo, DIA de MÊS de ANO",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos constantes do presente processo, em especial das informações sintetizadas no documento SEI nº 170434073, e nos termos da competência delegada pela Portaria nº 14/2026, AUTORIZO a emissão das respectivas Notas de Empenho e Liquidação, no valor total de R$ 992.237,83 (novecen",
+  "unidade": "Divisão de Execução Orçamentária e Financeira",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?hhNFt9Xm4vuZpJDHhAyLpVIzseqt9lmKfROMBxwfyM6r-y0DmTpdLQzh94_ykQ3zHU1KwbuVU2WuYTOhCgxUB1OPhnsVneUVuuxa08HmXJal26686dTJFN1nQrKRBFlm",
+  "url_pdf": null,
+  "valor": null
+}

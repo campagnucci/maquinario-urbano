@@ -1,0 +1,55 @@
+{
+  "autores": [
+    "NABIL BONDUKI",
+    "SENIVAL MOURA",
+    "ALESSANDRO GUEDES",
+    "JAIR TATTO",
+    "LUNA ZARATTINI",
+    "JOÃO ANANIAS",
+    "HÉLIO RODRIGUES",
+    "DHEISON SILVA"
+  ],
+  "classificacao": {
+    "em": "2026-12-11T04:00:23-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "compras de ti"
+    ],
+    "justificativa": "Projeto de lei que define regras gerais para o uso e a contratação de tecnologia pelo poder público municipal, com impacto potencial sobre compras de TI e sobre os dados dos cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria uma política municipal para que a cidade de São Paulo tenha mais controle sobre seus próprios dados e sistemas digitais, em vez de depender de empresas de fora. Ele pode mudar como a prefeitura contrata e usa tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:49:38-03:00",
+  "data": "2026-04-15",
+  "eventos": [
+    {
+      "data": "2026-12-10T19:38:58",
+      "descricao": "Matéria PL 265/2026: tramitação interna - CCJ/Procuradoria/Aguardando Manifestação do(a) Relator(a)"
+    },
+    {
+      "data": "2026-12-10T19:38:59",
+      "descricao": "Matéria PL 265/2026: tramitação interna - CCJ/Relator(a)/Estudo para manifestação do relator"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2026-265",
+  "orgao_autor": "Nabil Bonduki, Senival Moura, Alessandro Guedes, Jair Tatto, Luna Zarattini, João Ananias, Hélio Rodrigues, Dheison Silva",
+  "referencia": "PL 265/2026",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui a Política Municipal de Soberania Digital e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Institui a Política Municipal de Soberania Digital e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0265-2026.pdf",
+  "valor": null
+}

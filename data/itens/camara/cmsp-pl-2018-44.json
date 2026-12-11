@@ -1,0 +1,55 @@
+{
+  "autores": [
+    "JAIR TATTO"
+  ],
+  "classificacao": {
+    "em": "2026-12-11T04:00:40-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Trata de uso de tecnologia pelo poder público na área da saúde, mas com efeito limitado e sem componente de dados ou vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "Proposta que proíbe servidores municipais de usar celulares, tablets e aparelhos semelhantes dentro de unidades de saúde da cidade. A medida regula o uso de dispositivos digitais no atendimento público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:49:38-03:00",
+  "data": "2018-03-06",
+  "eventos": [
+    {
+      "data": "2026-12-10T15:07:49",
+      "descricao": "Matéria PL 44/2018: tramitação interna - FIN/Relator(a)/Assinar Pedido de Informação ao Executivo"
+    },
+    {
+      "data": "2026-12-10T17:47:49",
+      "descricao": "Matéria PL 44/2018: tramitação interna - FIN/Presidente da Comissão/Assinar Pedido de Informação ao Executivo"
+    },
+    {
+      "data": "2026-12-10T18:00:47",
+      "descricao": "Matéria PL 44/2018: tramitação interna - FIN/Secretaria (SGP12)/Aguardando Elaboração do Ofício SGP-12"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "tablet*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2018-44",
+  "orgao_autor": "Jair Tatto",
+  "original": {
+    "texto": "DISPÕE DA PROIBIÇÃO DE USO DE APARELHOS ELETRÔNICOS , CELULARES, TABLETS , SMARTPHONES E CONGÊNERES POR SERVIDORES PÚBLICOS MUNICIPAIS EM UNIDADES DE SAÚDE NO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE DA PROIBIÇÃO DE USO DE APARELHOS ELETRÔNICOS , CELULARES, TABLETS , SMARTPHONES E CONGÊNERES POR SERVIDORES PÚBLICOS MUNICIPAIS EM UNIDADES DE SAÚDE NO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS."
+  },
+  "referencia": "PL 44/2018",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe da proibição de uso de aparelhos eletrônicos , celulares, tablets , smartphones e congêneres por servidores públicos municipais em unidades de saúde no município de são paulo e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe da proibição de uso de aparelhos eletrônicos , celulares, tablets , smartphones e congêneres por servidores públicos municipais em unidades de saúde no município de são paulo e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0044-2018.pdf",
+  "valor": null
+}

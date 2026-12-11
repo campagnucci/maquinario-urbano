@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:52:49-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "saúde digital"
+    ],
+    "justificativa": "É uma compra de software de saúde pelo poder público, mas o valor é pequeno e se trata de um pagamento pontual, com impacto limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde autorizou o pagamento de R$ 25.446,02 à empresa Softplan por um sistema online usado para organizar as redes de atendimento da saúde na cidade. O valor se refere a serviços de outubro de 2026, pagos como indenização.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:26-03:00",
+  "data": "2026-12-11",
+  "documento": "170112204",
+  "edicao": "Ano 71 / 319 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170112204",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 170112204 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2026/0146325-4, em especial manifestação da Coordenadoria de Tecnologia da Informação e Comunicação e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em favor de SOFTPLAN PLANEJAMENTO E SISTEMAS S/A, inscrita no CNPJ nº 82.845.322/0001-04, no valor de R$ 25.446,02 (vinte e cinco mil, quatrocentos e quarenta e seis reais e dois centavos), conforme doc. 169869724, referente à Nota Fiscal nº 4.752 (169868867), em razão da prestação de serviços em tecnologia da informação para disponibilização, no modelo de Software como Serviço - SaaS, treinamento, consultoria para acesso e uso inicial, hospedagem, suporte e manutenção (configuração e parametrização) de solução para apoio ao Projeto de Reestruturação e Melhora da Qualidade das Redes Assistenciais na Cidade de São Paulo, no período de 01/10/2026 a 31/10/2026.\nII. O presente pagamento onerará a Dotação Orçamentária nº 84.10.10.126.4001.2.171.33904000.00.1.500.9001.0, conforme Nota de Reserva nº 90.275/2026.\nIII. Publique-se;\nIV. Condiciona-se o pagamento à atualização de toda a documentação jurídico-fiscal da entidade, caso necessário.\nV. À CFO para as providências de processamento da Indenização, atendendo-se aos apontamentos da COJUR/SMS.\nVI. Após, à SMS/CTIC, para ciência da recomendação contida no Parecer 170109520; e, após, à chefia da Unidade Responsável para providenciar a autuação do Relatório de Ocorrência, nos termos do artigo 7º da Portaria 66/2023-SMS.G, para apuração de eventual responsabilidade funcional de quem deu causa ao pagamento de Indenização.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2026/0146325-4, em especial manifestação da Coordenadoria de Tecnologia da Informação e Comunicação e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em fa",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?PXQaghGSc6iyxYUd2VqwXKX1RHp6SdFdfQTsECeK3OznGf26oIbaVe2svujlI-4k2M9wINtoOBgC6f0zaWUjyqALAskrlrtPk78hrwocsUJm5t7DUOp_x-vlGzY8iTaD",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,41 @@
+{
+  "autores": [
+    "COMISSÃO DE POLÍTICA URBANA, METROPOLITANA E MEIO AMBIENTE"
+  ],
+  "classificacao": {
+    "em": "2026-12-11T04:00:28-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma homenagem ou premiação sem componente tecnológico, apenas com a palavra 'tecnologia' no nome do prêmio.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que concede um prêmio em homenagem a Dorothy Stang à secretaria estadual de infraestrutura e meio ambiente, pelo projeto Pomar Urbano. Não trata de tecnologia, dados ou serviços digitais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:49:38-03:00",
+  "data": "2022-05-10",
+  "eventos": [
+    {
+      "data": "2026-12-10T11:45:00",
+      "descricao": "Matéria PDL 44/2022: recebida na área CERIM (enviada da área SGP23)."
+    }
+  ],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pdl-2022-44",
+  "orgao_autor": "Comissão De Política Urbana, Metropolitana E Meio Ambiente",
+  "referencia": "PDL 44/2022",
+  "status": "protocolo",
+  "subtipo": "Projeto de Decreto Legislativo",
+  "texto": "Dispõe sobre a concessão e entrega do Prêmio Dorothy Stang de humanidade, tecnologia e natureza, na categoria natureza, à secretaria de estado de infraestrutura e meio ambiente (Pomar Urbano) e dá outras providências",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a concessão e entrega do Prêmio Dorothy Stang de humanidade, tecnologia e natureza, na categoria natureza, à secretaria de estado de infraestrutura e meio ambiente (Pomar Urbano) e dá outras providências",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PDL0044-2022.pdf",
+  "valor": null
+}

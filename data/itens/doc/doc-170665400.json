@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:55:06-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de despacho administrativo de rotina sobre licenças de transporte de cargas perigosas, sem componente de vigilância, dados ou tecnologia, e a palavra-chave aparece apenas por acaso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A CET autorizou a emissão de licenças para transporte de produtos perigosos em três veículos de uma empresa de energia, que não têm multas ou pendências documentais. É um ato de rotina do trânsito, sem uso de tecnologia pelo poder público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:26-03:00",
+  "data": "2026-12-11",
+  "documento": "170665400",
+  "edicao": "Ano 71 / 319 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170665400",
+  "orgao_autor": "Companhia de Engenharia de Tráfego",
+  "referencia": "Autorização · doc. 170665400 · Companhia de Engenharia de Tráfego",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Autorização",
+  "texto": "PROCESSO SEI N.° 7410.2026/0015769-2\nINTERESSADA: RE ENERGY TECNOLOGIA AMBIENTAL LTDA\nÀ\nCET/GSU\nSegue(m) a(s) placa(s) do(s) veículo(s) para o(s) qual(is) não há multa(s) ou irregularidade(s) documental(is).\nBWB3J63 DWT0404 FHZ0E69\nTotal de Placas Sem Multa(s) ou Irregularidade(s)constatada(s) : 3\nATENÇÃO\nAlertamos que após autorização somente serão aceitas solicitações de correção e de LETPP faltantes no prazo de 30(trinta) dias\nDESPACHO:\nI-Autorizo a expedição da(s) Licença(s) Especial(is) de Transporte de Produtos Perigosos(LETPP) para o(s) veículo(s) de placas supra relacionada(s), constante(s)\ndo processo SEI em referência.\nII-Publique-se.",
+  "tipo": "ato",
+  "titulo": "Segue(m) a(s) placa(s) do(s) veículo(s) para o(s) qual(is) não há multa(s) ou irregularidade(s) documental(is).",
+  "unidade": "Departamento de Planejamento, Transporte e Controle Administrativo - Produtos Perigosos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?YNm71KxDe-m-F7s4u91u_u0RmqmMHZ6LSa-xry9S6O6K0kJCc69Lgk74jEwMp-iExYaZNRkHI3F5t11ZKqhtXAGYDj7GpmQtyxrXNu87nnDNHw21aMOhEMCMRNB0zUJs",
+  "url_pdf": null,
+  "valor": null
+}

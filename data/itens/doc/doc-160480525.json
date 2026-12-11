@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:56:21-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de decisão individual de penalidade administrativa contra um hospital, sem política, compra ou uso de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A agência reguladora de serviços públicos manteve uma multa aplicada ao Hospital Santa Clara após recurso da empresa. O caso é um processo administrativo individual, sem relação com tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:22-03:00",
+  "data": "2026-12-10",
+  "documento": "160480525",
+  "edicao": "Ano 71 / 318 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistema informatizado"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-160480525",
+  "orgao_autor": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "referencia": "Decisão · doc. 160480525 · Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decisão",
+  "texto": "EXTRATO DE DECISÃO NOS AUTOS DO PROCESSO SEI nº 9310.2026/0000443-0\nParte Interessada: Gerhosp Serviços Hospitalares Ltda - Hospital Santa Clara - CNPJ nº: 20.973.216/0001-40\nAdvogados: Karina Alves Gonzalez Simonetti, OAB/SP nº 159.779, e Ricardo de Almeida Simonetti, OAB/SP nº 169.156.\nAssunto: Aplicação de Penalidade Administrativa\nO Superintendente de Fiscalização da SP-Regula, no uso de suas atribuições, intima as partes interessadas da decisão nos autos do processo referenciado (doc.160472463), cujo dispositivo publica-se para conhecimento, facultando acesso integral dos autos:\n\"Vistos e analisados os autos do Processo SEI nº 9310.2026/0000443-0, e pelas razões invocadas na decisão constante nos autos, com fundamento no art. 17, VI do Anexo Único do Decreto nº 61.425/2022, DECIDO:\nI - Conheço do recurso interposto pela autuada e, no mérito, INDEFIRO e MANTENHO a penalidade imposta;\nII - Publique-se esta decisão para que produza seus efeitos;\nIII - Fica a GERHOSP SERVIÇOS HOSPITALARES LTDA - HOSPITAL SANTA CLARA, CNPJ nº 20.973.216/0001-40, intimada da presente decisão, facultando vistas de todo o processado;\nIV - Aguarde-se o transcurso do prazo recursal de 15 dias corridos, contados da publicação desta decisão no Diário Oficial da Cidade, para eventual interposição de recurso dirigido à Diretoria Colegiada da Agência, exclusivamente por meio eletrônico, via plataforma oficial FiscSP.online - https://spregula.fisc.online/auth/login; - Sistema Informatizado de Fiscalização;\nV - Em não havendo recurso, encaminhe-se o presente à origem para as providências cabíveis.\"",
+  "tipo": "ato",
+  "titulo": "Aplicação de Penalidade Administrativa",
+  "unidade": "Comissão Processante para Apuração de Responsabilidade de Pessoa Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LUOc8ZDMzt27hPMBnKu6-mkVNbfbwqmJNwK5qecDHa7KGLum-YnM_l3y6Su4MU-tUYmeW4iQIAulr3O1cE5bgNUCYDwigS_QglZD-mUWjSnkjiQos6vt0Md6bUp2wqq6",
+  "url_pdf": null,
+  "valor": null
+}

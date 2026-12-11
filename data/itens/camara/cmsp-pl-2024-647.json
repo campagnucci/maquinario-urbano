@@ -15,7 +15,7 @@
     "resumo": "O projeto define regras para atendimentos psicológicos feitos por internet, vídeo ou telefone no município de São Paulo. Ele trata de como esses serviços podem ser oferecidos e de quais cuidados devem existir.",
     "revisado": false
   },
-  "coletado_em": "2026-12-10T01:36:46-03:00",
+  "coletado_em": "2026-12-11T03:49:38-03:00",
   "data": "2024-09-17",
   "eventos": [
     {
@@ -53,6 +53,18 @@
     {
       "data": "2026-12-09T17:09:01",
       "descricao": "Matéria PL 647/2024: tramitação interna - CCJ/Presidente da Comissão/Assinar Certidão de Votação"
+    },
+    {
+      "data": "2026-12-10T13:06:34",
+      "descricao": "Matéria PL 647/2024: tramitada da área CCJ para a área ADM."
+    },
+    {
+      "data": "2026-12-10T14:52:00",
+      "descricao": "Matéria PL 647/2024: tramitação interna - ADM/Presidente da Comissão/Designar Relator"
+    },
+    {
+      "data": "2026-12-10T14:52:00",
+      "descricao": "Matéria PL 647/2024: recebida na área ADM (enviada da área CCJ)."
     }
   ],
   "fase": 2,

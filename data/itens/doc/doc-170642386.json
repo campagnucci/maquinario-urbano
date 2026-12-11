@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:54:25-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ato administrativo de rotina, e a palavra-chave aparece apenas no nome da empresa, sem descrição de componente tecnológico nem valor.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria Municipal de Saúde convoca uma empresa para assinar um contrato e entregar documentos de regularidade fiscal. O texto não informa o que será comprado ou contratado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:26-03:00",
+  "data": "2026-12-11",
+  "documento": "170642386",
+  "edicao": "Ano 71 / 319 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170642386",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "DIVISÃO DE ADMINISTRAÇÃO E FINANÇAS - COORDENADORIA REGIONAL DE SAÚDE SUDESTE - COMUNICADO\nFica convocada a empresa PACKARD TECNOLOGIA E COMERCIO DE PRODUTOS ELETRONICOS LTDA, CNPJ 60.089.234/0001-89, para assinatura do Termo de Contrato nº 186/2026, (170642002) Processo SEI 6018.2026/0151500-9, no prazo de 05 (Cinco) dias úteis após a publicação, na Unidade de Contabilidade, localizada na Rua Padre Marchetti, 557 - 1º andar - Ipiranga, no horário das 9:00 às 14:00 horas.\nAlém do Termo de Contrato devidamente assinado, deverão ser apresentados os seguintes documentos:\n- CADIN Municipal ou Declaração informando a situação da empresa, perante a Prefeitura de São Paulo (em papel timbrado, assinado e datado);\n- Inscrição no cadastro Nacional de Pessoa Jurídica do Ministério da Fazenda - CNPJ/MF;\n- Certidão negativa conjunta de débitos relativos a Tributos Federais e a Dívida Ativa da União;\n- Certidão de Regularidade para com a Fazenda Estadual;\n- CNDT;\n- Certificado de Regularidade do FGTS;\n- Certidão de Tributos Mobiliários;\n- Comprovante de conta corrente junto ao Banco do Brasil para pagamento",
+    "titulo": "DIVISÃO DE ADMINISTRAÇÃO E FINANÇAS - COORDENADORIA REGIONAL DE SAÚDE SUDESTE - COMUNICADO"
+  },
+  "referencia": "Comunicado · doc. 170642386 · Secretaria Municipal de Saúde",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "DIVISÃO DE ADMINISTRAÇÃO E FINANÇAS - COORDENADORIA REGIONAL DE SAÚDE SUDESTE - COMUNICADO\nFica convocada a empresa PACKARD TECNOLOGIA E COMERCIO DE PRODUTOS ELETRONICOS LTDA, CNPJ 60.089.234/0001-89, para assinatura do Termo de Contrato nº 186/2026, (170642002) Processo SEI 6018.2026/0151500-9, no prazo de 05 (Cinco) dias úteis após a publicação, na Unidade de Contabilidade, localizada na Rua Padre Marchetti, 557 - 1º andar - Ipiranga, no horário das 9:00 às 14:00 horas.\nAlém do Termo de Contrato devidamente assinado, deverão ser apresentados os seguintes documentos:\n- CADIN Municipal ou Declaração informando a situação da empresa, perante a Prefeitura de São Paulo (em papel timbrado, assinado e datado);\n- Inscrição no cadastro Nacional de Pessoa Jurídica do Ministério da Fazenda - CNPJ/MF;\n- Certidão negativa conjunta de débitos relativos a Tributos Federais e a Dívida Ativa da União;\n- Certidão de Regularidade para com a Fazenda Estadual;\n- CNDT;\n- Certificado de Regularidade do FGTS;\n- Certidão de Tributos Mobiliários;\n- Comprovante de conta corrente junto ao Banco do Brasil para pagamento",
+  "tipo": "ato",
+  "titulo": "Divisão de Administração e Finanças - Coordenadoria Regional de Saúde Sudeste - comunicado",
+  "unidade": "CRS Sudeste ? Setor de Compras",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ntb9gfivVCe7zV_jzgSTlQlr0tz01YT6Xk6-lG0e0Pdy1wKiUj5LMg9TdwF_ppNf7ZDEUkm3jYlFVN5s2UEIuKkTHyFIDja24EAnxbI2By37zjFhGq-1VKE7GsO15dOG",
+  "url_pdf": null,
+  "valor": null
+}

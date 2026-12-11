@@ -1,0 +1,39 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:53:10-03:00",
+    "etiquetas": [],
+    "justificativa": "É um remanejamento orçamentário genérico, em que a tecnologia aparece só como linha de custeio e não há nova política, regra ou compra de tecnologia definida pelo decreto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Decreto que remaneja cerca de R$ 21 milhões do orçamento municipal entre obras, parques, Guarda Civil e outras áreas. Entre as verbas retiradas há linhas de tecnologia e monitoramento, mas o ato é um ajuste orçamentário de rotina.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:26-03:00",
+  "data": "2026-12-11",
+  "documento": "170377426",
+  "edicao": "Ano 71 / 319 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170377426",
+  "orgao_autor": "Gabinete do Prefeito",
+  "referencia": "Decreto · doc. 170377426 · Gabinete do Prefeito",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decreto",
+  "texto": "Decreto nº 65.789, de 10 de dezembro de 2026\nAbre Crédito Adicional Suplementar de R$ 21.292.108,96 de acordo com a Lei nº 18.377, de 29 de dezembro de 2025.\nRICARDO NUNES, Prefeito do Município de São Paulo, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida na Lei nº 18.377, de 29 de dezembro de 2025, e visando possibilitar despesas inerentes às atividades das unidades,\nD E C R E T A :\nArtigo 1º - Fica aberto crédito adicional de R$ 21.292.108,96 (vinte e um milhões e duzentos e noventa e dois mil e cento e oito reais e noventa e seis centavos), suplementar às seguintes dotações do orçamento vigente:\nCODIGO\nNOME\nVALOR\n25.10.13.391.4032.5421\nImplantação do Memorial dos Aflitos\n44905100.00.1.500.9001.1\nObras e Instalações\n187.000,00\n25.10.13.391.4032.5957\nPreservação do Patrimônio Histórico, Artístico, Cultural e Arqueológico\n44905100.00.1.500.9001.1\nObras e Instalações\n1.795.000,00\n27.10.18.541.4013.2703\nManutenção e Operação de Parques Urbanos e Lineares\n33903900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n147.000,00\n38.10.06.122.4001.2100\nAdministração da Unidade\n33903900.00.1.500.9006.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n10.442,00\n38.10.06.181.4008.2192\nManutenção e Operação da Guarda Civil Metropolitana\n33903000.00.1.500.9001.1\nMaterial de Consumo\n3.426.734,41\n33903000.00.1.501.9001.1\nMaterial de Consumo\n6.201.081,41\n33909300.00.1.501.9001.1\nIndenizações e Restituições\n20.000,00\n47.10.15.122.4001.2100\nAdministração da Unidade\n33903900.00.1.500.9006.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n24.107,97\n86.14.16.482.4006.3354\nProvisão de Unidades Habitacionais\n44905100.08.1.759.0709.1\nObras e Instalações\n1.349.721,90\n86.14.16.482.4006.3357\nUrbanização de Favelas\n44905100.08.1.759.0709.1\nObras e Instalações\n8.131.021,27\n21.292.108,96\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes das seguintes dotações:\nCODIGO\nNOME\nVALOR\n25.10.13.392.4032.6960\nManutenção e Operação de Equipamentos Culturais\n44905200.00.1.500.9001.1\nEquipamentos e Material Permanente\n1.982.000,00\n27.10.18.541.4013.1702\nConstrução e Implantação de Parques Urbanos e Lineares\n44905100.00.1.500.9001.1\nObras e Instalações\n147.000,00\n28.38.06.181.4014.6602\nManutenção e Operação de Posto do Corpo de Bombeiros\n33903900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n683.343,99\n33903900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n317.506,49\n33903900.00.1.500.9006.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n72.780,33\n33903900.00.1.500.9006.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n79.782,48\n33903900.00.1.501.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n597.385,64\n33903900.00.1.501.9006.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n196.000,00\n38.10.06.122.4008.2199\nManutenção e Operação de Redes de Monitoramento Remoto para Segurança Urbana\n33903900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n120.524,04\n33904000.00.1.500.9001.0\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n1.657.152,93\n38.10.06.181.4008.2192\nManutenção e Operação da Guarda Civil Metropolitana\n33903900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n139.505,38\n33903900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n366.580,77\n33903900.00.1.501.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n671,76\n33903900.00.1.501.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n3.507.640,04\n44905200.00.1.501.9001.1\nEquipamentos e Material Permanente\n1.919.383,97\n47.10.04.126.4002.2818\nAquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n33904000.00.1.500.9001.0\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n8.165,09\n47.10.15.122.4001.2100\nAdministração da Unidade\n33903900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n15.942,88\n86.12.15.452.4014.1193\nObras e Serviços nas Áreas de Riscos Geológicos - Preventivas\n44905100.08.1.759.0709.0\nObras e Instalações\n1.000.000,00\n86.12.15.452.4014.1194\nObras e Serviços nas Áreas de Riscos Geológicos - Emergenciais\n44905100.08.1.759.0709.0\nObras e Instalações\n1.000,00\n86.12.17.512.4014.5013\nIntervenções no Sistema de Drenagem\n44905100.08.1.759.0709.0\nObras e Instalações\n3.480.743,17\n44905100.08.1.759.0709.1\nObras e Instalações\n4.999.000,00\n21.292.108,96\nArtigo 3º - Este decreto entrará em vigor na data de sua publicação.\nPREFEITURA DO MUNICÍPIO DE SÃO PAULO, aos 10 de dezembro de 2026, 473º da fundação de São Paulo.\nRICARDO NUNES\nPREFEITO\nCIBELE ALMEIDA MOLINA\nSecretária Municipal de Planejamento e Eficiência\nLUIS FELIPE VIDAL ARELLANO\nSecretário Municipal da Fazenda\nPublicado na Secretaria do Governo Municipal, em 10 de dezembro de 2026.\nDocumento original assinado nº 170223075",
+  "tipo": "ato",
+  "titulo": "Decreto nº 65.789, de 10 de dezembro de 2026",
+  "unidade": "DECRETOS",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?uQySGyKbMbYFIHkmgSdP8w3GjPP7AVwDxbEOs6B-AJ4hOPvr7ipqZRjUgI4OmIx-oicp1oGqfdCsCsoW0q1Sm-SzvuwTB_UGBg57vNrqUCLmLTPU1I9U1OJAQ2wTxpCo",
+  "url_pdf": null,
+  "valor": null
+}

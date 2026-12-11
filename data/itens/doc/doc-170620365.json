@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:53:43-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Envolve tratamento de dados pessoais de famílias vulneráveis por empresa terceirizada, com componente tecnológico, mas sem valor ou detalhes que indiquem grande impacto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Assistência Social fez um aditamento de contrato com uma empresa para cadastrar famílias de baixa renda no CadÚnico, incluindo suporte tecnológico e uso da base de dados. O contrato fica por 90 dias.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:26-03:00",
+  "data": "2026-12-11",
+  "documento": "170620365",
+  "edicao": "Ano 71 / 319 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "base de dados"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170620365",
+  "orgao_autor": "Secretaria Municipal de Assistência e Desenvolvimento Social",
+  "referencia": "Extrato de Aditamento (NP) · doc. 170620365 · Secretaria Municipal de Assistência e Desenvolvimento Social",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\nNº 81/SMADS/2024\nContratado(a)\nAT & Santos Consultoria e Serviços Ltda.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n10.394.719/0001-08\nData da Assinatura\n09/12/2026\nPrazo do Contrato\n90 (noventa)\nTipo do Prazo\nDia\nSíntese (Texto do Despacho)\nPrestação de serviços de identificação e cadastramento das famílias de baixa renda no CadÚnico, com apoio administrativo, suporte tecnológico e tratamento e uso da base de dados.\nData de Publicação\n10/12/2026\nÍntegra do Contrato (Número do Documento SEI)\n170593395",
+  "tipo": "ato",
+  "titulo": "Prestação de serviços de identificação e cadastramento das famílias de baixa renda no CadÚnico, com apoio administrativo, suporte tecnológico e tratamento e uso da base de dados.",
+  "unidade": "Divisão de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?KjebdSnQmfolX_OstYixCiXVvd3-XpUZqrrSKcshslKaNRtt9TQCVhSsxumOd0r753MESHkAmrEmDxhr1Eexn3OwlXW-L9bEDdq1Gr_KU0vxglD7F9ZzH6dhw1JAahBr",
+  "url_pdf": null,
+  "valor": null
+}

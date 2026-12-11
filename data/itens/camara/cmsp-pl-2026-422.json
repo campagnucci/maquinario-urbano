@@ -17,7 +17,7 @@
     "resumo": "Propõe que a Prefeitura crie um programa chamado Smart Sampa Móvel, ampliando o Smart Sampa, sistema municipal de monitoramento por câmeras, para equipamentos que podem se deslocar pela cidade, como viaturas, motos, drones e demais meios móveis de fiscalização da Prefeitura. Entre os objetivos, estão os de identificar veículos irregulares e pessoas com mandados em tempo real; combate ao descarte irregular de lixo, furto de fios e outros",
     "revisado": true
   },
-  "coletado_em": "2026-12-10T01:36:46-03:00",
+  "coletado_em": "2026-12-11T03:49:38-03:00",
   "data": "2026-06-16",
   "eventos": [
     {
@@ -51,6 +51,10 @@
     {
       "data": "2026-12-08T18:32:48",
       "descricao": "Matéria PL 422/2026: tramitada da área SGP12 para a área SGP21."
+    },
+    {
+      "data": "2026-12-10T12:41:00",
+      "descricao": "Matéria PL 422/2026: recebida na área SGP21 (enviada da área SGP12)."
     }
   ],
   "fase": 2,

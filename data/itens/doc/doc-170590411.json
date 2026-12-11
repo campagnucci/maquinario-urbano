@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:59:40-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de contrato de TI com equipamentos, sistemas e terminais biométricos que lidam com dados pessoais de milhões de famílias, sob questionamento do Tribunal de Contas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura autorizou estender por 90 dias, de dezembro de 2026 a março de 2027, um contrato de tecnologia ligado ao Cadastro Único, que reúne dados de cerca de 1,8 milhão de famílias. O Tribunal de Contas apontou problemas na execução, e a prorrogação foi aprovada com ressalvas e encaminhada para auditoria.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:22-03:00",
+  "data": "2026-12-10",
+  "documento": "170590411",
+  "edicao": "Ano 71 / 318 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "suporte tecnico",
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170590411",
+  "orgao_autor": "Secretaria Municipal de Assistência e Desenvolvimento Social",
+  "referencia": "Outras (NP) · doc. 170590411 · Secretaria Municipal de Assistência e Desenvolvimento Social",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nProrrogação de Prazo\nSíntese (Texto do Despacho)\n6024.2022/0008007-1- Referência: Contrato nº 81/SMADS/2024 | Contratada: AT & Santos Consultoria e Serviços Ltda. | e-TCM nº 008489/2025Assunto: Autorização de prorrogação excepcional de prazo por 90 (noventa) dias (10/12/2026 a 09/03/2027), com ressalva expressa de glosas e retenções, e encaminhamento imediato à Comissão Permanente de Avaliação e Auditoria Administrativa (Portaria nº 38/SMADS/2026).DESPACHO DE AUTORIZAÇÃO E ENCAMINHAMENTO I - DA FUNDAMENTAÇÃO E AUTORIZAÇÃOÀ vista dos elementos que instruem o presente processo, das manifestações técnicas da Coordenação de Gestão de Benefícios (CGB), da Coordenadoria de Administração e Finanças (CAF) e do parecer jurídico da Coordenadoria Jurídica (COJUR) (SEI nº 170492935), considerando os apontamentos exarados pelo Tribunal de Contas do Município de São Paulo nos autos do e-TCM nº 008489/2025, e diante da necessidade de assegurar a continuidade ininterrupta do cadastramento e atualização do Cadastro Único para Programas Sociais (CadÚnico), cuja base ativa alcança 1.827.126 famílias no Município de São Paulo, AUTORIZO, em caráter excepcional e transitório, com fundamento na Lei Federal nº 14.133/2021 e no Decreto Municipal nº 62.100/2022, a formalização de Termo Aditivo de Prorrogação de Prazo ao Contrato nº 81/SMADS/2024 pelo período de 90 (noventa) dias, contados de 10/12/2026 a 09/03/2027, observadas as seguintes diretrizes:a) Natureza Acautelatória e Ressalva de Glosas: A presente prorrogação possui caráter estritamente operacional, não implicando aceitação definitiva, convalidação de medições anteriores ou renúncia da Administração Pública Municipal ao poder-dever de auditar, glosar, reter pagamentos, aplicar sanções administrativas ou promover o ressarcimento ao erário decorrente de eventuais inconsistências apuradas na execução contratual;b) Autorização do Valor Total da Prestação de Serviços: Em que pese a recomendação constante no Parecer de COJUR (SEI nº 170492935) quanto à suspensão cautelar do Item 5, diante dos fatos novos supervenientes atestados nos autos (SEI nº 170493827), corroborados pelo relatório técnico emitido pela CETIC (SEI nº 170585422) ? que evidenciam a efetiva prestação de serviços e disponibilização de infraestrutura em benefício da Pasta, inclusive além do escopo originalmente detalhado ? e visando vedar o enriquecimento sem causa da Administração, fica autorizado o valor total da prestação de serviços para o período prorrogado, condicionado à regular liquidação e ateste fiscal;c) Cláusula Resolutiva Expressa: O Termo Aditivo deverá conter cláusula resolutiva expressa prevendo a extinção antecipada do ajuste a qualquer tempo, mediante simples notificação prévia com antecedência mínima de 60 (sessenta) dias.II - DO ENCAMINHAMENTO À COMISSÃO PERMANENTE DE AVALIAÇÃO E AUDITORIA ADMINISTRATIVA (PORTARIA Nº 38/SMADS/2026)Considerando a complexidade técnica, operacional e financeira envolvida na apuração dos apontamentos do e-TCM nº 008489/2025, na reconciliação dos quantitativos faturados e executados, na segregação patrimonial de equipamentos e sistemas e nas divergências verificadas na medição do mês de outubro do corrente ano, DETERMINO O ENCAMINHAMENTO IMEDIATO dos presentes autos à Comissão Permanente de Avaliação e Auditoria Administrativa de Processos e Parcerias, instituída pela Portaria SMADS nº 38, de 11 de março de 2026 (DOC 12/03/2026), para que, no prazo de 30 (trinta) dias, proceda à auditoria administrativa e contábil aprofundada do Contrato nº 81/SMADS/2024, abrangendo:a) A verificação integral da conformidade das medições e faturamentos apresentados pela contratada e atestados pela fiscalização desde o início da vigência contratual, consolidando as memórias de cálculo de glosas, retenções cautelares e eventuais diferenças líquidas (incluindo o ciclo janeiro-maio/2025, a medição de outubro/2026 e demais períodos);b) A auditoria física e documental dos ativos e infraestrutura vinculados aos Itens 4 e 5, confrontando os relatórios técnicos de implantação de sistemas, os termos de entrega de workstations e periféricos, os termos de empréstimo/comodato extracontratual de smartphones e os registros de operação e retirada de terminais biométricos (SGPD) nas unidades da rede;c) A emissão de relatório conclusivo com recomendações objetivas quanto às glosas definitivas, eventual responsabilização e diretrizes de controle interno para a nova contratação.III - DAS PROVIDÊNCIAS COMPLEMENTARESÀ CAF / COF / Contratos e COJUR: Para adoção das medidas imediatas visando à lavratura e assinatura do Termo Aditivo de Prorrogação por 90 (noventa) dias, com a inserção das condições e ressalvas previstas no Item 1 deste Despacho, bem como a emissão da respectiva Nota de Empenho, após verificação da regularidade fiscal e trabalhista da Contratada.À CGB: Para ciência, rigorosa fiscalização da execução contratual e prestação de todo o suporte técnico, documental e operacional requisitado pela Comissão Permanente instituída pela Portaria nº 38/SMADS/2026, sem prejuízo da tramitação prioritária da instrução para a nova licitação.Publique-se no Diário Oficial da Cidade de São Paulo (DOC) e encaminhe-se concomitantemente à Comissão Permanente de Avaliação e Auditoria Administrativa (Portaria nº 38/SMADS/2026) e à CAF.\nAnexo I (Número do Documento SEI)\n170588805\nData de Publicação\n10/12/2026",
+  "tipo": "ato",
+  "titulo": "6024.2022/0008007-1- Referência: Contrato nº 81/SMADS/2024 | Contratada: AT & Santos Consultoria e Serviços Ltda. | e-TCM nº 008489/2025Assunto: Autorização de prorrogação excepcional de prazo por 90 (noventa) dias (10/12/2026 a 09/03/2027), com ressalva expressa de glosas e retenções, e encaminhame",
+  "unidade": "Grupo de Publicações Oficiais",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Tab9CZG3Sf4iC4F5Uq_6Hz0w7KoNpZCqE0tKvZLzb7rtTn2kG2O0XINXD-a5X7Vf2WUK1rajaCJPG-iW2Ryf9kWKJJgsK8ypwexhYbi4CR2aH8HYyma5zeUMHq5X6GC9",
+  "url_pdf": null,
+  "valor": null
+}

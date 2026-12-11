@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:59:49-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma errata de obra civil sem componente tecnológico, digital ou de dados, então não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Subprefeitura Vila Mariana corrigiu o nome de um tipo de serviço de obra (escoramento de valas) em uma licitação de obras. A mudança é apenas de redação e não trata de tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:22-03:00",
+  "data": "2026-12-10",
+  "documento": "170591307",
+  "edicao": "Ano 71 / 318 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170591307",
+  "orgao_autor": "Subprefeitura Vila Mariana",
+  "referencia": "Errata · doc. 170591307 · Subprefeitura Vila Mariana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Errata",
+  "texto": "São Paulo, 09 de dezembro de 2026.\nERRATA AO EDITAL DA CONCORRÊNCIA ELETRÔNICA Nº 90028/SUB-VM/2026\nPROCESSO SEI Nº 6059.2026/0014647-0\nA Subprefeitura Vila Mariana comunica aos interessados a seguinte errata ao Edital, conforme as disposições de qualificação técnica ao Anexo I - Termo de Referência (subitens 15.1 e 15.2):\n1. Edital - Cláusula 11, subitem 11.5.4.4 - quadro “PARCELAS DE MAIOR RELEVÂNCIA TÉCNICA - CAPACIDADE TÉCNICO-PROFISSIONAL”\nOnde se lê:\nEscoramento para galerias moldadas, utilizando perfis metálicos, com reaproveitamento\nLeia-se:\nEscoramento de valas\n2. Edital - Cláusula 11, subitem 11.5.4.6 - tabela de Capacidade Técnico-Operacional (Código EDIF/SIURB 07-003-001)\nOnde se lê:\nEscoramento para galerias moldadas, utilizando perfis metálicos, com reaproveitamento - profundidade ≤ 4 m, com boca de 3 a 5 m\nLeia-se:\nEscoramento de valas\nPermanecem inalteradas as demais disposições do Edital e de seus anexos, ficando mantida a sessão pública para o dia 23/12/2026, às 11h00 (horário de Brasília).\nSão Paulo, na data da assinatura digital.\nANDREI VILLEGAS\nAgente de Contratação\nSUB-VM/CAF/CPL",
+  "tipo": "ato",
+  "titulo": "São Paulo, 09 de dezembro de 2026.",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?1-66AyeURvw9qQeU4SZItxpPTDoZGu6EL3mw9d1qUr9aJCoDzYXszwhSTSRDo7WezR7WvOu5usTROSzlmcSBsjP75U_q1F3GKiEYl0c7x7tOSmeleyww3u6SqUTTRH2V",
+  "url_pdf": null,
+  "valor": null
+}

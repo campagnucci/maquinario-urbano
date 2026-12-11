@@ -1,0 +1,43 @@
+{
+  "autores": [
+    "ALESSANDRO GUEDES"
+  ],
+  "classificacao": {
+    "em": "2026-12-11T04:00:27-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Muda as regras de contratação de comunicação digital da Prefeitura e pode direcionar verba pública para perfis de redes sociais, o que merece acompanhamento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto permite que agências de comunicação contratadas pela Prefeitura repassem a perfis e contas digitais de bairros, com CNPJ, a tarefa de publicar notícias diárias de interesse público. Na prática, a comunicação oficial da cidade pode passar a ser feita por intermediários nas redes sociais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:49:38-03:00",
+  "data": "2023-12-13",
+  "eventos": [
+    {
+      "data": "2026-12-10T15:21:42",
+      "descricao": "Matéria PL 738/2023: tramitação interna - FIN/Relator(a)/Assinar Relatório"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "digitais"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2023-738",
+  "orgao_autor": "Alessandro Guedes",
+  "referencia": "PL 738/2023",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Autoriza as agências de comunicação em contratos com a Prefeitura de São Paulo a subcontratarem perfis e contas digitais de bairros com CNPJ que veiculam notícias diárias de interesse público ao cidadão na Cidade de São Paulo.",
+  "tipo": "pl",
+  "titulo": "Autoriza as agências de comunicação em contratos com a Prefeitura de São Paulo a subcontratarem perfis e contas digitais de bairros com CNPJ que veiculam notícias diárias de interesse público ao cidadão na Cidade de São Paulo.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0738-2023.pdf",
+  "valor": null
+}

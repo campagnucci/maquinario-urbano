@@ -16,7 +16,7 @@
     "resumo": "O projeto cria a coleta de impressões digitais e outros dados biométricos de bebês e mães em maternidades públicas da cidade, para vinculá-los por meio de um sistema chamado INFANT.ID. Isso envolve dados sensíveis de recém-nascidos e pode ser usado para identificação e controle.",
     "revisado": false
   },
-  "coletado_em": "2026-12-10T01:36:46-03:00",
+  "coletado_em": "2026-12-11T03:49:38-03:00",
   "data": "2025-05-08",
   "eventos": [
     {
@@ -38,6 +38,10 @@
     {
       "data": "2026-12-08T18:32:51",
       "descricao": "Matéria PL 513/2025: tramitada da área SGP12 para a área SGP21."
+    },
+    {
+      "data": "2026-12-10T12:41:00",
+      "descricao": "Matéria PL 513/2025: recebida na área SGP21 (enviada da área SGP12)."
     }
   ],
   "fase": 2,

@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:54:10-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de equipamentos de TI pelo poder público, mas de valor pequeno e sem efeito amplo sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Vila Mariana contratou a empresa Thads Serviços por R$ 62 mil para comprar equipamentos de informática. A compra segue um pregão eletrônico e foi publicada no Diário Oficial em 11/12/2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:26-03:00",
+  "data": "2026-12-11",
+  "documento": "170631305",
+  "edicao": "Ano 71 / 319 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170631305",
+  "orgao_autor": "Subprefeitura Vila Mariana",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 170631305 · Subprefeitura Vila Mariana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n222026\nContratado(a)\nTHADS SERVIÇOS LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n27.120.037/0001-00\nData da Assinatura\n07/12/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nPROCESSO ELETRÔNICO Nº 6059.2026/0011502-7TERMO DE CONTRATO Nº 022/SUB-VM/2026CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO, por meio daSubprefeitura Vila Mariana CONTRATADA: THADS SERVIÇOS LTDACNPJ Nº 27.120.037/0001-00 OBJETO: Aquisição de material permanente de Tecnologia da Informação e Comunicação, correspondente ao(s) item(ns) 1 e 2 do Pregão Eletrônico nº90020/SUB-VM/2026, conforme cláusula primeira.VALOR TOTAL: R$ 62.073,00 (sessenta e dois mil setenta e três reais).\nData de Publicação\n11/12/2026\nÍntegra do Contrato (Número do Documento SEI)\n170279006",
+  "tipo": "ato",
+  "titulo": "PROCESSO ELETRÔNICO Nº 6059.2026/0011502-7TERMO DE CONTRATO Nº 022/SUB-VM/2026CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO, por meio daSubprefeitura Vila Mariana CONTRATADA: THADS SERVIÇOS LTDACNPJ Nº 27.120.037/0001-00 OBJETO: Aquisição de material permanente de Tecnologia da Informação e Comu",
+  "unidade": "Núcleo de Gestão de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3wJg_Vlbaj-tWXqM_04L92sGlT6geiLfGacRqRgAwOcGZbV8UP0quJ_xD1P7YXchip4vHZ7gdHOivAmUcMw9GGOE4mhhOuqjKQfS42tac7GyxCafJ741nIlVuOtt_0hc",
+  "url_pdf": null,
+  "valor": null
+}

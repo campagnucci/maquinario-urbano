@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:59:35-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Envolve equipamento de saúde com componente digital, mas o valor é pequeno e o efeito sobre a população é limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde cancelou uma autorização anterior e autorizou a compra de um sistema automatizado para controle de insulina e de sensores de glicose, por cerca de R$ 28 mil. A compra segue uma ata de preços e atende a uma ordem judicial.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:22-03:00",
+  "data": "2026-12-10",
+  "documento": "170590125",
+  "edicao": "Ano 71 / 318 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "automatizad*",
+      "sensor*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170590125",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Outras (NP) · doc. 170590125 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nTORNANDO NULO\nSíntese (Texto do Despacho)\nI. À vista dos elementos contidos no presente, em especial a necessidade de atendimento de ordem judicial, e nos termos da competência delegada pela Portaria nº 890/2013 e 625/2022- SMS.G, AUTORIZO: II. TORNAR NULO o Despacho de Autorização em sei 169900143, publicado no DOC de 02/12/2026, pág. 699. III. A aquisição de 01 KIT INICIAL TOUCHCARE NANO - SISTEMA AUTOMATIZADO DE GESTÃO DE INSULINA (SY-201), pelo valor total de R$ 11.486,00 (onze mil quatrocentos e oitenta e seis reais), 20 SENSORES DE GLICOSE MD3658, pelo valor total de R$ 16.780,00 (dezesseis mil setecentos e oitenta reais), por meio da Ata de Registro de Preços nº 772/2026-SMS-G, cuja detentora é a empresa ALLIANCE PHARMA LTDA CNPJ: 52.181.411/0001-24,onerando a dotação nº 84.10.10.301.4015.2.530.3.3.90.91.00.00.1.500.9001.1, por meio da Nota de Reserva nº 88.900/2026. V. PUBLIQUE-SE.\nAnexo I (Número do Documento SEI)\n170556513\nData de Publicação\n10/12/2026",
+  "tipo": "ato",
+  "titulo": "I. À vista dos elementos contidos no presente, em especial a necessidade de atendimento de ordem judicial, e nos termos da competência delegada pela Portaria nº 890/2013 e 625/2022- SMS.G, AUTORIZO: II. TORNAR NULO o Despacho de Autorização em sei 169900143, publicado no DOC de 02/12/2026, pág. 699.",
+  "unidade": "Divisão Técnica de Licitações,Compras e Serviços",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kKxa56b_CWVb_AH8X9_WP2dIhuYDHiqmjxcbTTsCpwbu-FHsCmK5RDPGIQZSZUO0OVwID7o_j0A-9F62EPy9Euijo88_jjRa-dSS5Grnjc2qxUiURYLfK5DcE2RYLYsF",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,57 @@
+{
+  "autores": [
+    "EDUARDO TUMA",
+    "GILBERTO NASCIMENTO",
+    "RINALDI DIGILIO"
+  ],
+  "classificacao": {
+    "em": "2026-12-11T04:00:35-03:00",
+    "etiquetas": [
+      "mobilidade e apps"
+    ],
+    "justificativa": "Regula a instalação de equipamentos de tecnologia do transporte público municipal, com efeito real mas limitado à acessibilidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Obriga a instalar os leitores do Bilhete Único do transporte público em uma altura que pessoas de baixa estatura, com deficiência ou com mobilidade reduzida consigam alcançar. A medida trata de acessibilidade nos equipamentos de cobrança.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:49:38-03:00",
+  "data": "2019-09-03",
+  "eventos": [
+    {
+      "data": "2026-12-10T15:03:27",
+      "descricao": "Matéria PL 527/2019: tramitação interna - FIN/Relator(a)/Assinar Pedido de Informação ao Executivo"
+    },
+    {
+      "data": "2026-12-10T17:47:49",
+      "descricao": "Matéria PL 527/2019: tramitação interna - FIN/Presidente da Comissão/Assinar Pedido de Informação ao Executivo"
+    },
+    {
+      "data": "2026-12-10T18:00:47",
+      "descricao": "Matéria PL 527/2019: tramitação interna - FIN/Secretaria (SGP12)/Aguardando Elaboração do Ofício SGP-12"
+    }
+  ],
+  "fase": 2,
+  "filtro": {
+    "termos": [
+      "bilhete unico"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2019-527",
+  "orgao_autor": "Eduardo Tuma, Gilberto Nascimento, Rinaldi Digilio",
+  "original": {
+    "texto": "DISPÕE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO A INSTALAÇÃO DE LEITOR DE BILHETE ÚNICO EM ALTURA COMPATÍVEL PARA ALCANCE DAS PESSOAS COM NANISMO E PESSOAS COM DEFICIÊNCIA OU MOBILIDADE REDUZIDA, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO A INSTALAÇÃO DE LEITOR DE BILHETE ÚNICO EM ALTURA COMPATÍVEL PARA ALCANCE DAS PESSOAS COM NANISMO E PESSOAS COM DEFICIÊNCIA OU MOBILIDADE REDUZIDA, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
+  "referencia": "PL 527/2019",
+  "status": "comissões",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe no âmbito do Município de São Paulo a instalação de leitor de Bilhete Único em altura compatível para alcance das pessoas com nanismo e pessoas com deficiência ou mobilidade reduzida, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe no âmbito do Município de São Paulo a instalação de leitor de Bilhete Único em altura compatível para alcance das pessoas com nanismo e pessoas com deficiência ou mobilidade reduzida, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0527-2019.pdf",
+  "valor": null
+}

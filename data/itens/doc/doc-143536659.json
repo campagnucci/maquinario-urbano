@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-11T03:56:18-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de penalização de processo individual, de valor pequeno e sem efeito sobre políticas ou uso de tecnologia pelo poder público, por isso não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Prefeitura aplicou multa de R$ 4.670,36 à empresa municipal de tecnologia PRODAM por atrasos em serviços de TI prestados em abril de 2022. A empresa pode recorrer em cinco dias úteis após a publicação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-11T03:50:22-03:00",
+  "data": "2026-12-10",
+  "documento": "143536659",
+  "edicao": "Ano 71 / 318 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "TIC",
+      "tecnologia da informacao",
+      "manutencao de sistema*",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-143536659",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho · doc. 143536659 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "INTERESSADO: SECRETARIA MUNICIPAL DE GESTÃO - SEGES / EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S.A.\nASSUNTO: Termo de Contrato nº 004/SGM/2021 - Prestação de serviços técnicos especializados para desenvolvimento, melhorias e manutenção de sistemas de informação e infraestrutura de TIC. Aplicação de penalidade, referente a 21/04/2022 a 30/04/2022.\nDESPACHO DE PENALIZAÇÃO\nI - À vista do exposto no processo SEI nº 6013.2022/0002891-6, às manifestações SEGES/CAF (Doc. SEI nº 079662084 e 088624451) e por SEGES/AJ (Docs. SEI nºs 080208990 e 097568396), e em face da competência delegada pelo artigo 3º, inciso II, alínea 'b', da Portaria SEGES nº 110/2024, as quais acolho e adoto como razão de decidir, rejeito a defesa administrativa apresentada e APLICO a penalidade de MULTA à Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP S.A, inscrita no CNPJ nº 43.076.702/0001-61, no valor total de R$ 4.670,36 (quatro mil, seiscentos e setenta reais e trinta e seis centavos), conforme cálculo constante em Doc. SEI nº 078306027, referente ao mês de abril de 2022, e nos termos do disposto no item 11.1, alínea “c”, da Cláusula Décima Primeira, do Termo de Contrato nº 004/SGM/2021.\nII - Outrossim, fica concedido o prazo de 05 (cinco) dias úteis, contados a partir da publicação no Diário Oficial da Cidade, para a interposição de RECURSO contra a penalidade imposta, o qual poderá ser apresentado presencialmente no protocolo da Secretaria Municipal de Gestão, localizado no Viaduto do Chá, nº 15, Centro - São Paulo/SP, no horário das 8h às 17h, ou, alternativamente, de forma eletrônica, por meio do e-mail: smgcontratos@prefeitura.sp.gov.br, nos termos do artigo 109, inciso I, “f” e §4º da Lei Federal nº 8.666/1993, combinados com os artigos 54, inciso II e 57 do Decreto Municipal nº 44.279/2003.\nIII - Vistas do processo administrativo SEI nº 6013.2022/0002891-6 poderão ser obtidas com a indicação deste número por meio do link: https://sei.prefeitura.sp.gov.br/consulta. (Para a interposição desse recurso, é dispensado o recolhimento de preço público/preparo, nos termos do Decreto nº 64.877/2025).\nIV - PUBLIQUE-SE.",
+  "tipo": "ato",
+  "titulo": "Termo de Contrato nº 004/SGM/2021 - Prestação de serviços técnicos especializados para desenvolvimento, melhorias e manutenção de sistemas de informação e infraestrutura de TIC. Aplicação de penalidade, referente a 21/04/2022 a 30/04/2022.",
+  "unidade": "Núcleo de Processos para Penalidade",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?VdfHdFBuOMnxk02Dzuw6UNPBCaKZyyfnhQdwg0uWZkz1TOXP-TKC33k7EpAVWDrbGeQFdvKTT-mDhtxzGRcA3QvfdNR-wLHVkRyvJeBQAP0fjMVZZLUnNPQVarRq7Cn5",
+  "url_pdf": null,
+  "valor": null
+}
