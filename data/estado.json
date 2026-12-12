@@ -1,29 +1,29 @@
 {
   "camara": {
-    "atualizados": 5,
-    "coletados": 287,
+    "atualizados": 12,
+    "coletados": 196,
     "erro": null,
     "janela": [
-      "2026-12-09",
-      "2026-12-11"
+      "2026-12-10",
+      "2026-12-12"
     ],
-    "novos": 7,
+    "novos": 0,
     "status": "ok",
-    "ultima_coleta": "2026-12-11",
-    "ultima_execucao": "2026-12-11T03:49:25-03:00"
+    "ultima_coleta": "2026-12-12",
+    "ultima_execucao": "2026-12-12T03:46:17-03:00"
   },
   "doc": {
-    "atualizados": 99,
-    "coletados": 3090,
+    "atualizados": 195,
+    "coletados": 2043,
     "erro": null,
     "janela": [
-      "2026-12-09",
-      "2026-12-11"
+      "2026-12-10",
+      "2026-12-12"
     ],
-    "novos": 195,
+    "novos": 0,
     "status": "ok",
-    "ultima_coleta": "2026-12-11",
-    "ultima_execucao": "2026-12-11T03:50:14-03:00"
+    "ultima_coleta": "2026-12-12",
+    "ultima_execucao": "2026-12-12T03:46:58-03:00"
   },
   "orcamento": {
     "erro": "API-SOF: desisti de https://gateway.apilib.prefeitura.sp.gov.br/sf/sof/v4/despesas?anoDotacao=2026&mesDotacao=12&codSubFuncao=126: HTTP Error 500: Internal Server Error",
@@ -35,10 +35,10 @@
     "erro": "pncp: servidor indisponível (pncp.gov.br indisponível nesta execução (falhas seguidas))",
     "janela": [
       "2026-12-09",
-      "2026-12-11"
+      "2026-12-12"
     ],
     "status": "erro",
     "ultima_coleta": "2026-12-10",
-    "ultima_execucao": "2026-12-11T03:49:42-03:00"
+    "ultima_execucao": "2026-12-12T03:46:29-03:00"
   }
 }
