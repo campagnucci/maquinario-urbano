@@ -1,0 +1,382 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": {
+      "empenhado": 36400.0,
+      "liquidado": 0.0,
+      "pago": 0.0,
+      "pago_restos": 0.0
+    },
+    "2021": {
+      "empenhado": 339110.42,
+      "liquidado": 311670.42,
+      "pago": 311670.42,
+      "pago_restos": 27440.0
+    },
+    "2022": {
+      "empenhado": 5271158.33,
+      "liquidado": 933386.11,
+      "pago": 933386.11,
+      "pago_restos": 2005500.0
+    },
+    "2023": {
+      "empenhado": 15082268.33,
+      "liquidado": 13160790.0,
+      "pago": 13160790.0,
+      "pago_restos": 1312835.3
+    },
+    "2024": {
+      "empenhado": 15828800.0,
+      "liquidado": 14485900.0,
+      "pago": 14485900.0,
+      "pago_restos": 1316900.0
+    },
+    "2025": {
+      "empenhado": 15894066.66,
+      "liquidado": 13311516.66,
+      "pago": 13311516.66,
+      "pago_restos": 2582550.0
+    },
+    "2026": {
+      "empenhado": 11932424.79,
+      "liquidado": 9293075.12,
+      "pago": 9252479.44,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-12T04:00:51-03:00",
+  "cnpj": "22261093000140",
+  "contratos": [
+    {
+      "aditamentos": 38954700.0,
+      "assinatura": "2022-08-24",
+      "empenhado": 49273586.67,
+      "liquidado": 49273586.67,
+      "modalidade": "Pregão",
+      "numero": "129/2022",
+      "objeto": "Prestação de Serviços de Outsourcing de Equipamentos de Tecnologia da Informação e Comunicação, incluindo acessórios e periféricos, serviços técnicos de instalação, migração de dados, manutenção, conservação e reparos, reposição e substituição de peças e equipamentos com defeitos ou com baixa performance, visando atender as necessidades desta Secretaria Municipal de Saúde.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 49273586.67,
+      "processo": "6018202200421984",
+      "publicacao": "2022-08-30",
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 12225000.0,
+      "vigencia": "2026-02-24"
+    },
+    {
+      "aditamentos": 307500.0,
+      "assinatura": "2023-10-18",
+      "empenhado": 1811480.09,
+      "liquidado": 1703430.42,
+      "modalidade": "Pregão",
+      "numero": "Não tem termo",
+      "objeto": "Contratação de empresa para a prestação de serviços de locação de 205 (duzentos e cinco) computadores, tipo Notebooks e 205 (duzentos e cinco) Monitores, novos e na caixa, acrescidos das obrigações de transporte, entrega, retirada, bem como substituição, caso necessário. Fase externa. Homologação do certame.",
+      "orgao": "Instituto de Previdência Municipal de São Paulo",
+      "pago": 1662834.74,
+      "processo": "6310202300025441",
+      "publicacao": "2023-10-19",
+      "reajustes": 44972.55,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 1845000.0,
+      "vigencia": "2027-06-06"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-05-11",
+      "empenhado": 1265650.0,
+      "liquidado": 1265650.0,
+      "modalidade": "Não Aplicável",
+      "numero": "00/0000",
+      "objeto": "Indenização referente à prestação de serviços de de outsourcing de equipamentos de tecnologia da informação e comunicação, no período de 01/03/2026 a 31/03/2026.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 1265650.0,
+      "processo": "6018202600439171",
+      "publicacao": "2026-05-12",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 1265650.0,
+      "vigencia": "2026-03-31"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-06-12",
+      "empenhado": 1265650.0,
+      "liquidado": 1265650.0,
+      "modalidade": "Não Aplicável",
+      "numero": "00/0000",
+      "objeto": "Indenização em razão da prestação de serviços de outsourcing de equipamentos de tecnologia da informação e comunicação, incluindo acessórios e periféricos, serviços técnicos de instalação, migração de dados, manutenção, conservação e reparos reposição e substituição de peças e equipamentos com defeitos ou com baixa performance, visando atender às necessidades da Secretaria Municipal de Saúde, no período de 01/05/2026 a 31/05/2026.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 1265650.0,
+      "processo": "6018202600685245",
+      "publicacao": "2026-06-15",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 1265650.0,
+      "vigencia": "2026-05-31"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-06-18",
+      "empenhado": 1265650.0,
+      "liquidado": 1265650.0,
+      "modalidade": "Não Aplicável",
+      "numero": "INDENIZAÇÃO",
+      "objeto": "SMS/TI - PAGAMENTO VIA INDENIZATÓRIA EM FAVOR A EMPRESA EMC TECNOLOGIA - REFERENTE AOS SERVIÇOS DE OUTSOURCING DE EQUIPAMENTOS DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO PRESTADOS NO MÊS DE ABRIL/2026.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 1265650.0,
+      "processo": "6018202600553438",
+      "publicacao": "2026-06-19",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 1265650.0,
+      "vigencia": "2026-04-30"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-09-02",
+      "empenhado": 1265650.0,
+      "liquidado": 1265650.0,
+      "modalidade": "Não Aplicável",
+      "numero": "INDENIZAÇÃO",
+      "objeto": "SMS/TI - PAGAMENTO A TÍTULO DE INDENIZAÇÃO - EMC TECNOLOGIA LTDA - PRESTAÇÃO DE SERVIÇOS DE OUTSOURCING DE EQUIPAMENTOS DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (MICROCOMPUTADORES, NOTEBOOKS, WORKSTATIONS E PERIFÉRICOS DE INFORMÁTICA), INCLUINDO INSTALAÇÃO, MIGRAÇÃO DE DADOS, MANUTENÇÃO, SUPORTE TÉCNICO, CONSERVAÇÃO E REPOSIÇÃO DE PEÇAS E EQUIPAMENTOS - PERÍODO: JUNHO/2026.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 1265650.0,
+      "processo": "6018202600821203",
+      "publicacao": "2026-09-03",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 1265650.0,
+      "vigencia": "2026-06-30"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-09-30",
+      "empenhado": 1265650.0,
+      "liquidado": 1265650.0,
+      "modalidade": "Não Aplicável",
+      "numero": "INDENIZAÇÃO",
+      "objeto": "SMS/CTIC - SERVIÇOS DE OUTSOURCING DE EQUIPAMENTOS DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO - PERÍODO: JULHO/2026.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 1265650.0,
+      "processo": "6018202600999371",
+      "publicacao": "2026-10-01",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 1265650.0,
+      "vigencia": "2026-07-31"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-12-07",
+      "empenhado": 1265650.0,
+      "liquidado": 0.0,
+      "modalidade": "Não Aplicável",
+      "numero": "000/0000",
+      "objeto": "INDENIZAÇÃO REFERENTE A PRESTAÇÃO DE SERVIÇOS DE OUTSOURCING DE EQUIPAMENTOS DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO, INCLUINDO ACESSÓRIOS E PERIFÉRICOS, SERVIÇOS TÉCNICOS DE INSTALAÇÃO, MIGRAÇÃO DE DADOS, MANUTENÇÃO, CONSERVAÇÃO E REPAROS, REPOSIÇÃO E SUBSTITUIÇÃO DE PEÇAS E EQUIPAMENTOS COM DEFEITOS OU COM BAIXA PERFORMANCE, VISANDO ATENDER AS NECESSIDADES DA SMS, DURANTE O PERÍODO DE: 01/08/2026 a 31/08/2026.",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 0.0,
+      "processo": "6018202601102650",
+      "publicacao": "2026-12-08",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 1265650.0,
+      "vigencia": "2026-08-31"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-12-09",
+      "empenhado": 1265650.0,
+      "liquidado": 0.0,
+      "modalidade": "Não Aplicável",
+      "numero": "INDENIZAÇÃO",
+      "objeto": "SMS - PAGAMENTO A TÍTULO DE INDENIZAÇÃO PARA A EMPRESA EMC TECNOLOGIA LTDA - PERÍODO: SETEMBRO/2026",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 0.0,
+      "processo": "6018202601240972",
+      "publicacao": "2026-12-10",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 1265650.0,
+      "vigencia": "2026-09-30"
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": "2026-05-19",
+      "empenhado": 253130.0,
+      "liquidado": 253130.0,
+      "modalidade": "Não Aplicável",
+      "numero": "00/0000",
+      "objeto": "SMS/INDENIZAÇÃO - EMC TECNOLOGIA LTDA – PERÍDO: FEVEREIRO DE 2026 (REMANESCENTE DA FATURA Nº 55.100)",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 253130.0,
+      "processo": "6018202600321820",
+      "publicacao": "2026-05-20",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 253130.0,
+      "vigencia": "2026-02-28"
+    }
+  ],
+  "mes": 12,
+  "nome": "EMC TECNOLOGIA LTDA",
+  "objetos": [
+    {
+      "descricao": "SMS/TI - OUTSOURCING DE EQUIPAMENTOS DE TIC, INCLUINDO ACESSÓRIOS E PERIFÉRICOS, INSTALAÇÃO, MIGRAÇÃO DE DADOS, MANUTENÇÃO, CONSERVAÇÃO E REPAROS. - PERÍODO: 01/01 A 24/02/2026 - 3ª PRORROGAÇÃO",
+      "empenhado": 2278170.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/INDENIZAÇÃO - EMC TECNOLOGIA - MARÇO/2026.",
+      "empenhado": 1265650.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - INDENIZAÇÃO - EMC TECNOLOGIA - MAIO/2026.",
+      "empenhado": 1265650.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PAGAMENTO VIA INDENIZATÓRIA EM FAVOR A EMPRESA EMC TECNOLOGIA - REFERENTE AOS SERVIÇOS DE OUTSOURCING DE EQUIPAMENTOS DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO PRESTADOS NO MÊS DE ABRIL/2026.",
+      "empenhado": 1265650.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - EMC TECNOLOGIA LTDA - PRESTAÇÃO DE SERVIÇOS DE OUTSOURCING DE EQUIP. DE TECNOLOGIA DA INFORMAÇÃO E COMUNIC., INCLUINDO INSTALAÇÃO, MIGRAÇÃO DE DADOS, MANUTENÇÃO, SUPORTE TÉCNICO, CONSERVAÇÃO E REPOSIÇÃO DE PEÇAS E EQUIP. - PERÍODO: JUNHO/2026.",
+      "empenhado": 1265650.0,
+      "empenhos": 2,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/CTIC - SERVIÇOS DE OUTSOURCING DE EQUIPAMENTOS DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO - PERÍODO: JULHO/2026.",
+      "empenhado": 1265650.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/INDENIZAÇÃO - EMC TECNOLOGIA LTDA. – PERÍODO DE: 01/08 A 31/08/2026",
+      "empenhado": 1265650.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS - PAGAMENTO A TÍTULO DE INDENIZAÇÃO PARA A EMPRESA EMC TECNOLOGIA LTDA - PERÍODO: SETEMBRO/2026",
+      "empenhado": 1265650.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "Prestação de serviços de locação de equipamentos de informática (Notebooks e Monitores) - Exercício 2026.",
+      "empenhado": 472756.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Instituto de Previdência Municipal de São Paulo"
+      ]
+    },
+    {
+      "descricao": "SMS/INDENIZAÇÃO - EMC TECNOLOGIA LTDA – PERÍDO: FEVEREIRO DE 2026 (REMANESCENTE DA FATURA Nº 55.100)",
+      "empenhado": 253130.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "Prorrogação da vigência do Termo de Contrato nº 23/IPREM/2023 - Prestação de serviços de locação de equipamentos de informática (Notebooks e Monitores) - Exercício 2026 (07/12 a 31/12/2026).",
+      "empenhado": 43219.86,
+      "empenhos": 1,
+      "orgaos": [
+        "Instituto de Previdência Municipal de São Paulo"
+      ]
+    },
+    {
+      "descricao": "Reajuste ao Termo de Contrato nº 23/IPREM/2023 referente à prestação de serviços de locação de equipamentos de informática (Notebook e Monitor).",
+      "empenhado": 25598.93,
+      "empenhos": 1,
+      "orgaos": [
+        "Instituto de Previdência Municipal de São Paulo"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 11390850.0,
+      "liquidado": 8859550.0,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Fundo Municipal de Saúde",
+      "pago": 8859550.0
+    },
+    {
+      "cod": "2171",
+      "empenhado": 541574.79,
+      "liquidado": 433525.12,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Instituto de Previdência Municipal de São Paulo",
+      "pago": 392929.44
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 11932424.79,
+      "liquidado": 9293075.12,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 9252479.44
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "84",
+      "empenhado": 11390850.0,
+      "liquidado": 8859550.0,
+      "nome": "Fundo Municipal de Saúde",
+      "pago": 8859550.0
+    },
+    {
+      "cod": "5:3",
+      "empenhado": 541574.79,
+      "liquidado": 433525.12,
+      "nome": "Instituto de Previdência Municipal de São Paulo",
+      "pago": 392929.44
+    }
+  ],
+  "primeiro_empenho": "2026-01-23",
+  "tecnologia": {
+    "empenhado": 11932424.79,
+    "empenhos": 13,
+    "liquidado": 9293075.12,
+    "pago": 9252479.44
+  },
+  "total": {
+    "empenhado": 11932424.79,
+    "empenhos": 13,
+    "liquidado": 9293075.12,
+    "pago": 9252479.44
+  }
+}
