@@ -26,13 +26,13 @@
     "ultima_execucao": "2026-12-13T02:24:26-03:00"
   },
   "orcamento": {
-    "chamadas": 387,
+    "chamadas": 372,
     "erro": null,
     "fonte": "api",
     "referencia": "2026-12",
     "status": "ok",
-    "ultima_coleta": "2026-12-12",
-    "ultima_execucao": "2026-12-12T03:47:25-03:00"
+    "ultima_coleta": "2026-12-13",
+    "ultima_execucao": "2026-12-13T02:24:52-03:00"
   },
   "pncp": {
     "erro": "pncp: servidor indisponível (pncp.gov.br indisponível nesta execução (falhas seguidas))",
