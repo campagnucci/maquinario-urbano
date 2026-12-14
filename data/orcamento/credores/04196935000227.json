@@ -64,12 +64,12 @@
     },
     "2026": {
       "empenhado": 13959746.09,
-      "liquidado": 8385328.19,
+      "liquidado": 9105449.93,
       "pago": 8279321.98,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-06T23:40:09-03:00",
+  "atualizado_em": "2026-12-14T02:01:11-03:00",
   "cnpj": "04196935000227",
   "contratos": [
     {
@@ -93,7 +93,7 @@
       "aditamentos": 0.0,
       "assinatura": "2025-12-03",
       "empenhado": 10123831.04,
-      "liquidado": 5630294.7,
+      "liquidado": 6350416.44,
       "modalidade": "Pregão",
       "numero": "471/SME/2025",
       "objeto": "Contratação de empresa especializada na prestação de serviços de impressão e reprografia corporativa, com fornecimento de equipamentos (multifuncionais e/ou impressoras), instalação de software de gerenciamento e de bilhetagem, inventário, contabilização e a prestação de serviços de manutenção preventiva e corretiva dos equipamentos com e sem substituição de peças, componentes e materiais utilizados na manutenção e fornecimento e reposições de insumos originais (inclusive papel), para atender às necessidades da Secretaria Municipal de Educação – SME.",
@@ -139,7 +139,7 @@
     {
       "cod": "2818",
       "empenhado": 13959746.09,
-      "liquidado": 8385328.19,
+      "liquidado": 9105449.93,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal de Educação",
       "pago": 8279321.98
@@ -149,7 +149,7 @@
     {
       "cod": "00.1.500.9001",
       "empenhado": 13959746.09,
-      "liquidado": 8385328.19,
+      "liquidado": 9105449.93,
       "nome": "Recursos não vinculados de Impostos",
       "pago": 8279321.98
     }
@@ -158,7 +158,7 @@
     {
       "cod": "16",
       "empenhado": 13959746.09,
-      "liquidado": 8385328.19,
+      "liquidado": 9105449.93,
       "nome": "Secretaria Municipal de Educação",
       "pago": 8279321.98
     }
@@ -167,13 +167,13 @@
   "tecnologia": {
     "empenhado": 13959746.09,
     "empenhos": 3,
-    "liquidado": 8385328.19,
+    "liquidado": 9105449.93,
     "pago": 8279321.98
   },
   "total": {
     "empenhado": 13959746.09,
     "empenhos": 3,
-    "liquidado": 8385328.19,
+    "liquidado": 9105449.93,
     "pago": 8279321.98
   }
 }

@@ -25,11 +25,11 @@
     "2026": {
       "empenhado": 35966179.32,
       "liquidado": 29971816.1,
-      "pago": 23977452.88,
+      "pago": 26974634.49,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-06T23:32:41-03:00",
+  "atualizado_em": "2026-12-14T01:59:06-03:00",
   "cnpj": "31961361000128",
   "contratos": [
     {
@@ -41,7 +41,7 @@
       "numero": "074/2024",
       "objeto": "PRESTAÇÃO DE SERVIÇOS DE IMPLANTAÇÃO E MANUTENÇÃO DE REDE DE DADOS DE ALTA PERFORMANCE, SD-WAN (SOFTWARE-DEFINED WIDE AREA NETWORK) PARA MODERNIZAÇÃO DO CONJUNTO DE TECNOLOGIAS DE INFORMAÇÃO QUE VIABILIZAM OS PROCESSOS DIGITAIS DE PLANEJAMENTO, OPERAÇÃO E GESTÃO, ABRANGENDO TODA A REDE DE UNIDADES ADMINISTRATIVAS, HOSPITALARES E DE ATENÇÃO BÁSICA, ADMINISTRADAS PELA SECRETARIA MUNICIPAL DE SAÚDE DA CIDADE DE SÃO PAULO (SMS/PMSP).",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 61352307.53,
+      "pago": 64349489.14,
       "processo": "6018202301030638",
       "publicacao": "2024-07-04",
       "reajustes": 0.0,
@@ -101,7 +101,7 @@
       "liquidado": 29971816.1,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 23977452.88
+      "pago": 26974634.49
     }
   ],
   "por_fonte": [
@@ -110,7 +110,7 @@
       "empenhado": 35966179.32,
       "liquidado": 29971816.1,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 23977452.88
+      "pago": 26974634.49
     }
   ],
   "por_orgao": [
@@ -119,7 +119,7 @@
       "empenhado": 35966179.32,
       "liquidado": 29971816.1,
       "nome": "Fundo Municipal de Saúde",
-      "pago": 23977452.88
+      "pago": 26974634.49
     }
   ],
   "primeiro_empenho": "2026-01-23",
@@ -127,12 +127,12 @@
     "empenhado": 35966179.32,
     "empenhos": 5,
     "liquidado": 29971816.1,
-    "pago": 23977452.88
+    "pago": 26974634.49
   },
   "total": {
     "empenhado": 35966179.32,
     "empenhos": 5,
     "liquidado": 29971816.1,
-    "pago": 23977452.88
+    "pago": 26974634.49
   }
 }

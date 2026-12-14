@@ -43,13 +43,13 @@
       "pago_restos": 3447267.84
     },
     "2026": {
-      "empenhado": 21392403.52,
-      "liquidado": 17701783.68,
-      "pago": 15943484.51,
+      "empenhado": 21392007.99,
+      "liquidado": 17726535.39,
+      "pago": 15947499.51,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-06T23:39:34-03:00",
+  "atualizado_em": "2026-12-14T02:00:55-03:00",
   "cnpj": "04238297000189",
   "contratos": [
     {
@@ -90,7 +90,7 @@
       "aditamentos": 866671.46,
       "assinatura": "2022-06-01",
       "empenhado": 1101256.29,
-      "liquidado": 1043989.17,
+      "liquidado": 1068740.88,
       "modalidade": "Pregão",
       "numero": "09/2022-SGM ",
       "objeto": "Contratação de empresa especializada na prestação de serviços de Locação de sistema Central de PABX com DDR, aparelhos telefônicos e URA, para atender as necessidades da Sede do Governo Municipal, conforme condições e especificações contidas no Termo de Referência.",
@@ -123,7 +123,7 @@
     {
       "aditamentos": 97992.0,
       "assinatura": "2023-11-13",
-      "empenhado": 150347.57,
+      "empenhado": 149952.04,
       "liquidado": 129806.26,
       "modalidade": "Pregão",
       "numero": "078/SMC-G/2023",
@@ -146,7 +146,7 @@
       "numero": "437/SMDHC/2024",
       "objeto": "Prestação de Serviços por empresa especializada em locação de Sistema PABX (Private Automatic Branch Exchange), com DDR, incluídos os serviços de instalação, gerenciamento e manutenção, visando atender as necessidades da Secretaria Municipal de Direitos Humanos e Cidadania – SMDHC e da Casa da Mulher Brasileira – CMB.",
       "orgao": "Secretaria Municipal de Direitos Humanos e Cidadania",
-      "pago": 65196.4,
+      "pago": 69211.4,
       "processo": "6074202400026081",
       "publicacao": "2024-12-23",
       "reajustes": 0.0,
@@ -275,7 +275,7 @@
     {
       "cod": "2103",
       "empenhado": 309778.79,
-      "liquidado": 195253.34,
+      "liquidado": 220005.05,
       "nome": "Administração do Edifício Matarazzo",
       "orgao": "Secretaria do Governo Municipal",
       "pago": 195253.34
@@ -286,11 +286,11 @@
       "liquidado": 30586.0,
       "nome": "Administração da Unidade",
       "orgao": "Secretaria Municipal de Direitos Humanos e Cidadania",
-      "pago": 27527.4
+      "pago": 30586.0
     },
     {
       "cod": "2100",
-      "empenhado": 20043.0,
+      "empenhado": 19820.21,
       "liquidado": 11745.91,
       "nome": "Administração da Unidade",
       "orgao": "Secretaria Municipal de Cultura",
@@ -298,7 +298,7 @@
     },
     {
       "cod": "2434",
-      "empenhado": 15537.7,
+      "empenhado": 15364.96,
       "liquidado": 3293.48,
       "nome": "Manutenção e Operação do Centro Cultural São Paulo",
       "orgao": "Secretaria Municipal de Cultura",
@@ -310,16 +310,16 @@
       "liquidado": 9564.0,
       "nome": "Manutenção e Operação da Casa da Mulher Brasileira",
       "orgao": "Secretaria Municipal de Direitos Humanos e Cidadania",
-      "pago": 8607.6
+      "pago": 9564.0
     }
   ],
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
-      "empenhado": 17986765.83,
-      "liquidado": 14296146.99,
+      "empenhado": 17986370.3,
+      "liquidado": 14320898.7,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 12537847.82
+      "pago": 12541862.82
     },
     {
       "cod": "02.1.600.1168",
@@ -340,7 +340,7 @@
     {
       "cod": "11",
       "empenhado": 309778.79,
-      "liquidado": 195253.34,
+      "liquidado": 220005.05,
       "nome": "Secretaria do Governo Municipal",
       "pago": 195253.34
     },
@@ -349,11 +349,11 @@
       "empenhado": 48180.0,
       "liquidado": 40150.0,
       "nome": "Secretaria Municipal de Direitos Humanos e Cidadania",
-      "pago": 36135.0
+      "pago": 40150.0
     },
     {
       "cod": "25",
-      "empenhado": 35580.7,
+      "empenhado": 35185.17,
       "liquidado": 15039.39,
       "nome": "Secretaria Municipal de Cultura",
       "pago": 15039.39
@@ -367,9 +367,9 @@
     "pago": 11318382.75
   },
   "total": {
-    "empenhado": 21392403.52,
+    "empenhado": 21392007.99,
     "empenhos": 19,
-    "liquidado": 17701783.68,
-    "pago": 15943484.51
+    "liquidado": 17726535.39,
+    "pago": 15947499.51
   }
 }

@@ -34,24 +34,24 @@
     },
     "2026": {
       "empenhado": 39884092.54,
-      "liquidado": 34623353.78,
-      "pago": 32078961.73,
+      "liquidado": 37451028.39,
+      "pago": 34565225.24,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-06T23:31:44-03:00",
+  "atualizado_em": "2026-12-14T01:58:37-03:00",
   "cnpj": "10592394000178",
   "contratos": [
     {
       "aditamentos": 90018715.99,
       "assinatura": "2023-11-07",
       "empenhado": 87406850.38,
-      "liquidado": 82262368.7,
+      "liquidado": 85031914.77,
       "modalidade": "Pregão",
       "numero": "164/2023",
       "objeto": "Contratação de solução integrada de serviços gerenciados de descoberta e inteligência de dados aplicados à saúde, apoiados por ferramentas de software.",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 79776105.19,
+      "pago": 82262368.7,
       "processo": "6018202300558540",
       "publicacao": "2023-11-08",
       "reajustes": 1337355.05,
@@ -63,7 +63,7 @@
       "aditamentos": 33500542.32,
       "assinatura": "2022-11-18",
       "empenhado": 33563240.25,
-      "liquidado": 33446983.17,
+      "liquidado": 33505111.71,
       "modalidade": "Pregão",
       "numero": "176/2022",
       "objeto": "CONTRATAÇÃO DE SUBSCRIÇÃO DE SOFTWARE DE SOLUÇÃO DE VIRTUALIZAÇÃO, MASCARAMENTO, ACESSO E CONTROLE DE DADOS, BEM COMO CONTRATAÇÃO DE SERVIÇOS ESPECIALIZADOS DE CONFIGURAÇÃO, CONSULTORIA E APOIO NA UTILIZAÇÃO DA SOLUÇÃO, PELO PERÍODO DE 12 (DOZE) MESES, NA FORMA DE SERVIÇOS CONTINUADOS, SOB DEMANDA, EXECUTADOS SEM DEDICAÇÃO EXCLUSIVA DE MÃO DE OBRA, CONFORME ESPECIFICAÇÕES ESTABELECIDAS NESTE INSTRUMENTO.",
@@ -157,41 +157,41 @@
     {
       "cod": "2171",
       "empenhado": 39884092.54,
-      "liquidado": 34623353.78,
+      "liquidado": 37451028.39,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 32078961.73
+      "pago": 34565225.24
     }
   ],
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
       "empenhado": 39884092.54,
-      "liquidado": 34623353.78,
+      "liquidado": 37451028.39,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 32078961.73
+      "pago": 34565225.24
     }
   ],
   "por_orgao": [
     {
       "cod": "84",
       "empenhado": 39884092.54,
-      "liquidado": 34623353.78,
+      "liquidado": 37451028.39,
       "nome": "Fundo Municipal de Saúde",
-      "pago": 32078961.73
+      "pago": 34565225.24
     }
   ],
   "primeiro_empenho": "2026-01-23",
   "tecnologia": {
     "empenhado": 39884092.54,
     "empenhos": 10,
-    "liquidado": 34623353.78,
-    "pago": 32078961.73
+    "liquidado": 37451028.39,
+    "pago": 34565225.24
   },
   "total": {
     "empenhado": 39884092.54,
     "empenhos": 10,
-    "liquidado": 34623353.78,
-    "pago": 32078961.73
+    "liquidado": 37451028.39,
+    "pago": 34565225.24
   }
 }

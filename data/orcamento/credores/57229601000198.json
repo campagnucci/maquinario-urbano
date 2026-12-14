@@ -39,12 +39,12 @@
     },
     "2026": {
       "empenhado": 17707343.12,
-      "liquidado": 14002829.0,
-      "pago": 12602546.1,
+      "liquidado": 14752637.28,
+      "pago": 14002829.0,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-06T23:38:06-03:00",
+  "atualizado_em": "2026-12-14T02:00:36-03:00",
   "cnpj": "57229601000198",
   "contratos": [
     {
@@ -56,7 +56,7 @@
       "numero": "104/2024",
       "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE MONITORAMENTO DE AMBIENTE TECNOLÓGICO, ATRAVÉS DE NOC (NETWORK OPERATIONS CENTER) PARA MONITORAMENTO DE EQUIPAMENTOS DE TECNOLOGIA DA REDE DA SECRETARIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE SÃO PAULO.",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 15746046.36,
+      "pago": 16418069.56,
       "processo": "6018202301063730",
       "publicacao": "2024-09-19",
       "reajustes": 429606.32,
@@ -68,12 +68,12 @@
       "aditamentos": 15736200.0,
       "assinatura": "2023-10-02",
       "empenhado": 16747464.17,
-      "liquidado": 15860614.17,
+      "liquidado": 16304039.17,
       "modalidade": "Pregão",
       "numero": "153/2023",
       "objeto": "Prestação de serviço para fornecimento de equipamentos de rede wireless com suporte, manutenção e solução de gerenciamento.",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 15417189.17,
+      "pago": 15860614.17,
       "processo": "6018202300717699",
       "publicacao": "2023-10-06",
       "reajustes": 169694.17,
@@ -85,12 +85,12 @@
       "aditamentos": 8763179.04,
       "assinatura": "2023-08-22",
       "empenhado": 9378686.26,
-      "liquidado": 8883884.26,
+      "liquidado": 9131285.26,
       "modalidade": "Não Aplicável",
       "numero": "117/2023",
       "objeto": "FORNECIMENTO DE EQUIPAMENTOS DE REDE WIRELESS, ACCESS POINTS, NA MODALIDADE SERVIÇO. COM SUPORTE, MANUTENÇÃO E SOLUÇÃO DE GERENCIAMENTO",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 8636483.26,
+      "pago": 8883884.26,
       "processo": "6018202300658986",
       "publicacao": "2023-08-23",
       "reajustes": 8754.59,
@@ -102,12 +102,12 @@
       "aditamentos": 1169532.0,
       "assinatura": "2023-11-28",
       "empenhado": 1315683.04,
-      "liquidado": 1250709.04,
+      "liquidado": 1283196.04,
       "modalidade": "Pregão",
       "numero": "173/2023",
       "objeto": "Fornecimento de equipamentos de Rede Wireless com suporte, manutenção e solução de gerenciamento para atender a Secretaria Municipal de Saúde.",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 1218222.04,
+      "pago": 1250709.04,
       "processo": "6018202300853886",
       "publicacao": "2023-11-30",
       "reajustes": 0.0,
@@ -116,38 +116,38 @@
       "vigencia": "2027-11-28"
     },
     {
-      "aditamentos": 0.0,
-      "assinatura": null,
+      "aditamentos": 218424.0,
+      "assinatura": "2026-07-06",
       "empenhado": 324840.0,
       "liquidado": 0.0,
       "modalidade": "Pregão",
-      "numero": "15753/2026",
+      "numero": "013/SVMA/2026",
       "objeto": "Fornecimento de equipamentos Wireless, Access Point, na modalidade serviço, com suporte, manutenção, e solução de gerenciamento.",
       "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
       "pago": 0.0,
       "processo": "6027202600020048",
-      "publicacao": null,
+      "publicacao": "2026-07-08",
       "reajustes": 0.0,
       "tipo": "Termo de Contrato - Serviços",
       "valor_principal": 1440992.0,
-      "vigencia": null
+      "vigencia": "2029-07-06"
     },
     {
       "aditamentos": 0.0,
-      "assinatura": null,
+      "assinatura": "2026-09-02",
       "empenhado": 53362.4,
-      "liquidado": 0.0,
+      "liquidado": 26495.28,
       "modalidade": "Pregão",
-      "numero": "27070/2026",
+      "numero": "12/2026-SMUL",
       "objeto": "Contratação de empresa especializada em Fornecimento de Equipamentos Wireless, Access Point, na Modalidade Serviço, com Suporte, Manutenção e Solução de Gerenciamento, do Fabricante HPE Aruba, por 36 (Trinta e Seis) meses, para atender a demanda da SMUL, por meio da Ata de Registro de Preço 07.12/2025 gerenciado pela PRODAM-SP S/A",
       "orgao": "Secretaria Municipal de Urbanismo e Licenciamento",
       "pago": 0.0,
       "processo": "6068202600051087",
-      "publicacao": null,
+      "publicacao": "2026-09-09",
       "reajustes": 0.0,
       "tipo": "Termo de Contrato - Serviços",
       "valor_principal": 580770.4,
-      "vigencia": null
+      "vigencia": "2029-09-01"
     },
     {
       "aditamentos": 0.0,
@@ -192,7 +192,7 @@
       "numero": "57/2024-SGM",
       "objeto": "Carona Adesão à ARP 02.02/2023 - PRODAM- Locação de equipamentos para infraestrutura de rede.",
       "orgao": "Secretaria do Governo Municipal",
-      "pago": 84588.48,
+      "pago": 89535.18,
       "processo": "6011202400030328",
       "publicacao": "2024-11-21",
       "reajustes": 0.0,
@@ -305,10 +305,10 @@
     {
       "cod": "2171",
       "empenhado": 16744034.4,
-      "liquidado": 13953362.0,
+      "liquidado": 14676675.0,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 12558025.8
+      "pago": 13953362.0
     },
     {
       "cod": "2818",
@@ -332,12 +332,12 @@
       "liquidado": 49467.0,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria do Governo Municipal",
-      "pago": 44520.3
+      "pago": 49467.0
     },
     {
       "cod": "2818",
       "empenhado": 53362.4,
-      "liquidado": 0.0,
+      "liquidado": 26495.28,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal de Urbanismo e Licenciamento",
       "pago": 0.0
@@ -355,18 +355,18 @@
     {
       "cod": "00.1.500.9001",
       "empenhado": 17707343.12,
-      "liquidado": 14002829.0,
+      "liquidado": 14752637.28,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 12602546.1
+      "pago": 14002829.0
     }
   ],
   "por_orgao": [
     {
       "cod": "84",
       "empenhado": 16744034.4,
-      "liquidado": 13953362.0,
+      "liquidado": 14676675.0,
       "nome": "Fundo Municipal de Saúde",
-      "pago": 12558025.8
+      "pago": 13953362.0
     },
     {
       "cod": "25",
@@ -387,12 +387,12 @@
       "empenhado": 59360.4,
       "liquidado": 49467.0,
       "nome": "Secretaria do Governo Municipal",
-      "pago": 44520.3
+      "pago": 49467.0
     },
     {
       "cod": "29",
       "empenhado": 53362.4,
-      "liquidado": 0.0,
+      "liquidado": 26495.28,
       "nome": "Secretaria Municipal de Urbanismo e Licenciamento",
       "pago": 0.0
     },
@@ -408,13 +408,13 @@
   "tecnologia": {
     "empenhado": 17707343.12,
     "empenhos": 28,
-    "liquidado": 14002829.0,
-    "pago": 12602546.1
+    "liquidado": 14752637.28,
+    "pago": 14002829.0
   },
   "total": {
     "empenhado": 17707343.12,
     "empenhos": 28,
-    "liquidado": 14002829.0,
-    "pago": 12602546.1
+    "liquidado": 14752637.28,
+    "pago": 14002829.0
   }
 }

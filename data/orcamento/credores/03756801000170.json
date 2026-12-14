@@ -68,20 +68,20 @@
       "pago_restos": 16969610.61
     },
     "2026": {
-      "empenhado": 33362392.02,
-      "liquidado": 19157856.71,
-      "pago": 17909796.96,
+      "empenhado": 34818320.82,
+      "liquidado": 19972488.81,
+      "pago": 18915193.96,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-06T23:34:14-03:00",
+  "atualizado_em": "2026-12-14T01:59:38-03:00",
   "cnpj": "03756801000170",
   "contratos": [
     {
-      "aditamentos": 59961663.33,
+      "aditamentos": 91082276.25,
       "assinatura": "2023-12-20",
       "empenhado": 35770414.96,
-      "liquidado": 30147981.91,
+      "liquidado": 30173964.45,
       "modalidade": "Pregão",
       "numero": "518/SME/2023",
       "objeto": "Trata o presente de processo para contratação de serviços de infraestrutura com manutenção corretiva, manutenção preventiva, instalações, desinstalações, remanejamentos e execução de projetos em rede de telefonia, lógica e elétrica, compreendendo ainda, o fornecimento e instalação de equipamentos GPON (Gigabit Passive Optical Network) para atender a Secretaria Municipal de Educação - SME, por 12 (doze) meses, afim de atender o conjunto das unidades educacionais da Prefeitura Municipal de São Paulo.",
@@ -92,7 +92,7 @@
       "reajustes": 0.0,
       "tipo": "Termo de Contrato - Serviços",
       "valor_principal": 29980831.65,
-      "vigencia": "2026-12-20"
+      "vigencia": "2027-12-20"
     },
     {
       "aditamentos": 57551727.4,
@@ -103,7 +103,7 @@
       "numero": "113/2022",
       "objeto": "Contratação de serviços de infraestrutura de redes para atender à Secretaria Municipal de Saúde e seus respectivos estabelecimentos de saúde, com manutenção preventiva em racks de pontos de rede e execução de projetos em rede lógica e elétrica, por demanda nas dependências dos prédios dos estabelecimentos de saúde da Secretaria Municipal de Saúde (SMS).",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 51422571.72,
+      "pago": 52427968.72,
       "processo": "6018202100589760",
       "publicacao": "2022-08-04",
       "reajustes": 55026.36,
@@ -114,8 +114,8 @@
     {
       "aditamentos": 18699550.6,
       "assinatura": "2024-11-05",
-      "empenhado": 10869550.92,
-      "liquidado": 4760531.14,
+      "empenhado": 12419550.92,
+      "liquidado": 5264023.04,
       "modalidade": "Dispensa de Licitação",
       "numero": "376/SME/2024",
       "objeto": "SERVIÇOS DE INFRAESTRUTURA COM MANUTENÇÃO CORRETIVA,MANUTENÇÃO PREVENTIVA, INSTALAÇÕES, E INSTALAÇÕES, REMANEJAMENTOS E EXECUÇÃO DE PROJETOS EM REDE DE TELEFONIA, LÓGICA E ELÉTRICA, COMPREENDENDO AINDA, O FORNECIMENTO E INSTALAÇÃO DE EQUIPAMENTOS GPON (GIGABIT PASSIVE OPTICAL NETWORK), PARA A ADMINISTRAÇÃO DIRETA E INDIRETA DO MUNICÍPIO DE SÃO PAULO, PELO PERÍODO DE 12 (DOZE) MESES.",
@@ -166,7 +166,7 @@
       "aditamentos": 35204.59,
       "assinatura": "2023-09-21",
       "empenhado": 1330986.88,
-      "liquidado": 712321.96,
+      "liquidado": 969759.62,
       "modalidade": "Pregão",
       "numero": "80/2023",
       "objeto": "execução dos serviços de Infraestrutura com manutenção corretiva, manutenção preventiva, instalações, desinstalações, remanejamentos e execução de projetos em rede de telefonia, lógica e elétrica, compreendendo ainda, o fornecimento e instalação de equipamentos GPON (Gigabit Passive Optical Network)",
@@ -216,7 +216,7 @@
     {
       "aditamentos": 408715.16,
       "assinatura": "2024-12-02",
-      "empenhado": 376605.09,
+      "empenhado": 282533.89,
       "liquidado": 282533.89,
       "modalidade": "Pregão",
       "numero": "06/2024/SMDET",
@@ -285,7 +285,7 @@
       "aditamentos": 23240.0,
       "assinatura": "2026-04-28",
       "empenhado": 427147.2,
-      "liquidado": 399427.2,
+      "liquidado": 427147.2,
       "modalidade": "Pregão",
       "numero": "004/2026-SEHAB ",
       "objeto": "ADESÃO À ATA DE REGISTROS DE Nº ARP-24.10/2025 CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE INFRAESTRUTURA COM MANUTENÇÃO CORRETIVA, MANUTENÇÃO PREVENTIVA, INSTALAÇÕES, DESINSTALAÇÕES, REMANEJAMENTOS E EXECUÇÃO DE PROJETOS EM REDE DE TELEFONIA, LÓGICA E ELÉTRICA, COMPREENDENDO, AINDA, O FORNECIMENTO E INSTALAÇÃO DE EQUIPAMENTOS GPON (GIGABIT PASSIVE OPTICAL NETWORK).",
@@ -521,6 +521,14 @@
       ]
     },
     {
+      "descricao": "INFORMATICA-376/24-COTIC",
+      "empenhado": 1550000.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
       "descricao": "INFORMATICA-376/24-PRORROGAÇÃO-COTIC",
       "empenhado": 1437333.33,
       "empenhos": 1,
@@ -560,14 +568,6 @@
       "orgaos": [
         "Fundação Paulistana de Educação Tecnologia e Cultura"
       ]
-    },
-    {
-      "descricao": "Prestação de serviços de infraestrutura com manutenção preventiva e corretiva compreendendo instalação, manutenção, desinstalação e remanejamento de redes lógica com fornecimento de materiais, com garantia de 12 (doze) meses , visando atender às demandas da Subprefeitura Vila Maria/ Vila Guilherme",
-      "empenhado": 427414.75,
-      "empenhos": 1,
-      "orgaos": [
-        "Subprefeitura Vila Maria/Vila Guilherme"
-      ]
     }
   ],
   "por_acao": [
@@ -577,12 +577,12 @@
       "liquidado": 16184948.38,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 15179551.38
+      "pago": 16184948.38
     },
     {
       "cod": "2818",
-      "empenhado": 9267506.57,
-      "liquidado": 1661172.05,
+      "empenhado": 10817506.57,
+      "liquidado": 2190646.49,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal de Educação",
       "pago": 1661172.05
@@ -622,7 +622,7 @@
     {
       "cod": "2818",
       "empenhado": 427147.2,
-      "liquidado": 399427.2,
+      "liquidado": 427147.2,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal de Habitação",
       "pago": 399427.2
@@ -638,7 +638,7 @@
     {
       "cod": "2818",
       "empenhado": 331624.76,
-      "liquidado": 44584.6,
+      "liquidado": 302022.26,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Fundo Municipal de Assistência Social",
       "pago": 44584.6
@@ -669,14 +669,6 @@
     },
     {
       "cod": "2818",
-      "empenhado": 94071.2,
-      "liquidado": 0.0,
-      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
-      "orgao": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
-      "pago": 0.0
-    },
-    {
-      "cod": "2818",
       "empenhado": 84000.0,
       "liquidado": 0.0,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
@@ -690,15 +682,23 @@
       "nome": "Construção e Implantação da Casa Mãe Paulistana",
       "orgao": "Secretaria Municipal da Pessoa com Deficiência",
       "pago": 0.0
+    },
+    {
+      "cod": "2171",
+      "empenhado": 33097.9,
+      "liquidado": 33097.9,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Agência Reg. de Serv. Públicos do Mun de São Paulo",
+      "pago": 33097.9
     }
   ],
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
-      "empenhado": 33362392.02,
-      "liquidado": 19157856.71,
+      "empenhado": 34818320.82,
+      "liquidado": 19972488.81,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 17909796.96
+      "pago": 18915193.96
     }
   ],
   "por_orgao": [
@@ -707,12 +707,12 @@
       "empenhado": 20142705.85,
       "liquidado": 16184948.38,
       "nome": "Fundo Municipal de Saúde",
-      "pago": 15179551.38
+      "pago": 16184948.38
     },
     {
       "cod": "16",
-      "empenhado": 9267506.57,
-      "liquidado": 1661172.05,
+      "empenhado": 10817506.57,
+      "liquidado": 2190646.49,
       "nome": "Secretaria Municipal de Educação",
       "pago": 1661172.05
     },
@@ -747,7 +747,7 @@
     {
       "cod": "14",
       "empenhado": 427147.2,
-      "liquidado": 399427.2,
+      "liquidado": 427147.2,
       "nome": "Secretaria Municipal de Habitação",
       "pago": 399427.2
     },
@@ -761,7 +761,7 @@
     {
       "cod": "93",
       "empenhado": 331624.76,
-      "liquidado": 44584.6,
+      "liquidado": 302022.26,
       "nome": "Fundo Municipal de Assistência Social",
       "pago": 44584.6
     },
@@ -787,13 +787,6 @@
       "pago": 111853.8
     },
     {
-      "cod": "30",
-      "empenhado": 94071.2,
-      "liquidado": 0.0,
-      "nome": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
-      "pago": 0.0
-    },
-    {
       "cod": "38",
       "empenhado": 84000.0,
       "liquidado": 0.0,
@@ -806,19 +799,26 @@
       "liquidado": 61619.7,
       "nome": "Secretaria Municipal da Pessoa com Deficiência",
       "pago": 0.0
+    },
+    {
+      "cod": "7:33",
+      "empenhado": 33097.9,
+      "liquidado": 33097.9,
+      "nome": "Agência Reg. de Serv. Públicos do Mun de São Paulo",
+      "pago": 33097.9
     }
   ],
   "primeiro_empenho": "2026-01-23",
   "tecnologia": {
-    "empenhado": 32597969.11,
-    "empenhos": 30,
-    "liquidado": 18899004.05,
-    "pago": 17893607.05
+    "empenhado": 34053897.91,
+    "empenhos": 31,
+    "liquidado": 19713636.15,
+    "pago": 18899004.05
   },
   "total": {
-    "empenhado": 33362392.02,
-    "empenhos": 38,
-    "liquidado": 19157856.71,
-    "pago": 17909796.96
+    "empenhado": 34818320.82,
+    "empenhos": 39,
+    "liquidado": 19972488.81,
+    "pago": 18915193.96
   }
 }

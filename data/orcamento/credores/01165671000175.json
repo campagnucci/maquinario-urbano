@@ -58,13 +58,13 @@
       "pago_restos": 5733674.5
     },
     "2026": {
-      "empenhado": 42068597.21,
-      "liquidado": 23035377.21,
-      "pago": 18446717.61,
+      "empenhado": 37965485.67,
+      "liquidado": 25363613.06,
+      "pago": 21807860.15,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-06T23:31:10-03:00",
+  "atualizado_em": "2026-12-14T01:58:52-03:00",
   "cnpj": "01165671000175",
   "contratos": [
     {
@@ -121,13 +121,13 @@
     {
       "aditamentos": 13097180.06,
       "assinatura": "2024-10-16",
-      "empenhado": 15565464.17,
+      "empenhado": 11462352.63,
       "liquidado": 10821508.89,
       "modalidade": "Pregão",
       "numero": "148/SMSUB/COGEL/2024",
       "objeto": "Prestação de serviços de manutenção evolutiva e adaptativa do Sistema de Gerenciamento de Fiscalização (SGF)",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 10249350.46,
+      "pago": 10821508.89,
       "processo": "6012202400170753",
       "publicacao": "2024-10-22",
       "reajustes": 0.0,
@@ -139,12 +139,12 @@
       "aditamentos": 0.0,
       "assinatura": null,
       "empenhado": 7172709.99,
-      "liquidado": 3404884.44,
+      "liquidado": 4493363.68,
       "modalidade": "Pregão",
       "numero": "21871/2026",
       "objeto": "Contratação de empresa especializada em tecnologia da informação para modernização das licenças (trade-up) da plataforma IBM Maximo EAM para IBM Maximo Application Suite e renovação das subscrições, compreendendo serviços especializados de instalação e migração do ambiente atual MAXIMO EAM 7.6 para a mais recente versão do MAS (Maximo Application Suite) pelo período CONTRATUAL DE 24 (VINTE E QUATRO) MESES.",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 615900.33,
+      "pago": 3404884.44,
       "processo": "6012202500216305",
       "publicacao": null,
       "reajustes": 0.0,
@@ -156,7 +156,7 @@
       "aditamentos": 0.0,
       "assinatura": null,
       "empenhado": 5706070.44,
-      "liquidado": 987001.39,
+      "liquidado": 2226758.0,
       "modalidade": "Pregão",
       "numero": "16440/2026",
       "objeto": "Contratação de empresa especializada em tecnologia da informação para a prestação de serviços de desenvolvimento, manutenção evolutiva e adaptativa, ciência de dados e fornecimento da licença anual da conta Apple Developer Program para o Sistema de Gerenciamento de Zeladoria (SGZ)",
@@ -216,17 +216,17 @@
       ]
     },
     {
-      "descricao": "COPLAN - Aquisição de capacidade computacional em nuvem Google Cloud Platform",
-      "empenhado": 9966057.66,
-      "empenhos": 2,
+      "descricao": "COPLAN - Contratação para modernização de licenças de direito de uso e serviços correlatos necessários à continuidade e evolução da Plataforma SGZ.",
+      "empenhado": 7172709.99,
+      "empenhos": 1,
       "orgaos": [
         "Secretaria Municipal das Subprefeituras"
       ]
     },
     {
-      "descricao": "COPLAN - Contratação para modernização de licenças de direito de uso e serviços correlatos necessários à continuidade e evolução da Plataforma SGZ.",
-      "empenhado": 7172709.99,
-      "empenhos": 1,
+      "descricao": "COPLAN - Aquisição de capacidade computacional em nuvem Google Cloud Platform",
+      "empenhado": 5862946.12,
+      "empenhos": 2,
       "orgaos": [
         "Secretaria Municipal das Subprefeituras"
       ]
@@ -299,42 +299,42 @@
   "por_acao": [
     {
       "cod": "2171",
-      "empenhado": 42068597.21,
-      "liquidado": 23035377.21,
+      "empenhado": 37965485.67,
+      "liquidado": 25363613.06,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 18446717.61
+      "pago": 21807860.15
     }
   ],
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
-      "empenhado": 42068597.21,
-      "liquidado": 23035377.21,
+      "empenhado": 37965485.67,
+      "liquidado": 25363613.06,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 18446717.61
+      "pago": 21807860.15
     }
   ],
   "por_orgao": [
     {
       "cod": "12",
-      "empenhado": 42068597.21,
-      "liquidado": 23035377.21,
+      "empenhado": 37965485.67,
+      "liquidado": 25363613.06,
       "nome": "Secretaria Municipal das Subprefeituras",
-      "pago": 18446717.61
+      "pago": 21807860.15
     }
   ],
   "primeiro_empenho": "2026-01-20",
   "tecnologia": {
-    "empenhado": 42068597.21,
+    "empenhado": 37965485.67,
     "empenhos": 18,
-    "liquidado": 23035377.21,
-    "pago": 18446717.61
+    "liquidado": 25363613.06,
+    "pago": 21807860.15
   },
   "total": {
-    "empenhado": 42068597.21,
+    "empenhado": 37965485.67,
     "empenhos": 18,
-    "liquidado": 23035377.21,
-    "pago": 18446717.61
+    "liquidado": 25363613.06,
+    "pago": 21807860.15
   }
 }

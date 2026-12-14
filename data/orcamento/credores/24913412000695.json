@@ -30,11 +30,11 @@
     "2026": {
       "empenhado": 81151611.68,
       "liquidado": 64223803.6,
-      "pago": 57261942.44,
+      "pago": 64223803.6,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-06T23:28:56-03:00",
+  "atualizado_em": "2026-12-14T01:57:58-03:00",
   "cnpj": "24913412000695",
   "contratos": [
     {
@@ -46,7 +46,7 @@
       "numero": "Contr.01/SMIT/2022",
       "objeto": "Prestação de serviços técnicos especializados de planejamento, implantação, operação, gerenciamento de central de atendimento e gestão de atendimento receptivo e ativo nas formas eletrônica e humana, bem como plataforma tecnológica e serviços técnicos especializados para o fornecimento, implantação, operação, manutenção e gestão de solução multicanal integrada, de atendimento e gerenciamento do relacionamento com o cidadão e digitalização de serviços públicos da Prefeitura do Município de São Paulo",
       "orgao": "Secretaria Municipal de Inovação e Tecnologia",
-      "pago": 357253942.61,
+      "pago": 364215803.77,
       "processo": "6023201900036284",
       "publicacao": "2022-04-08",
       "reajustes": 35696373.72,
@@ -82,7 +82,7 @@
       "liquidado": 64223803.6,
       "nome": "Modernização, operação e manutenção dos canais SP156",
       "orgao": "Secretaria Municipal de Inovação e Tecnologia",
-      "pago": 57261942.44
+      "pago": 64223803.6
     }
   ],
   "por_fonte": [
@@ -91,7 +91,7 @@
       "empenhado": 81151611.68,
       "liquidado": 64223803.6,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 57261942.44
+      "pago": 64223803.6
     }
   ],
   "por_orgao": [
@@ -100,7 +100,7 @@
       "empenhado": 81151611.68,
       "liquidado": 64223803.6,
       "nome": "Secretaria Municipal de Inovação e Tecnologia",
-      "pago": 57261942.44
+      "pago": 64223803.6
     }
   ],
   "primeiro_empenho": "2026-02-25",
@@ -108,12 +108,12 @@
     "empenhado": 81151611.68,
     "empenhos": 4,
     "liquidado": 64223803.6,
-    "pago": 57261942.44
+    "pago": 64223803.6
   },
   "total": {
     "empenhado": 81151611.68,
     "empenhos": 4,
     "liquidado": 64223803.6,
-    "pago": 57261942.44
+    "pago": 64223803.6
   }
 }

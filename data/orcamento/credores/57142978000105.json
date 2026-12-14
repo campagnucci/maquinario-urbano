@@ -28,13 +28,13 @@
       "pago_restos": 909240.21
     },
     "2026": {
-      "empenhado": 12676902.57,
-      "liquidado": 7180454.67,
-      "pago": 6823973.64,
+      "empenhado": 12592867.1,
+      "liquidado": 7277418.67,
+      "pago": 6830577.55,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-06T23:40:38-03:00",
+  "atualizado_em": "2026-12-14T02:01:29-03:00",
   "cnpj": "57142978000105",
   "contratos": [
     {
@@ -46,7 +46,7 @@
       "numero": "15/2023",
       "objeto": "Prestação de serviços MICROSOFT AZURE - Plataforma destinada à execução de aplicativos e serviços, baseada nos conceitos de computação em nuvem.",
       "orgao": "Câmara Municipal de São Paulo",
-      "pago": 11429794.63,
+      "pago": 11436398.54,
       "processo": "20220501",
       "publicacao": "2023-06-01",
       "reajustes": 0.0,
@@ -91,8 +91,8 @@
     {
       "aditamentos": 0.0,
       "assinatura": null,
-      "empenhado": 956711.47,
-      "liquidado": 678748.0,
+      "empenhado": 872676.0,
+      "liquidado": 775712.0,
       "modalidade": "Pregão",
       "numero": "02/2026",
       "objeto": "Prestação de serviços de subscrição de licenças por assinatura para direito de uso do software Microsoft Entra ID P1 no modelo SaaS (software como serviço), pelo período de 12 (doze) meses, conforme descrições, condições e quantidades constantes do Anexo I - Termo de Referência - Especificações Técnicas, parte integrante do edital.",
@@ -176,16 +176,16 @@
       ]
     },
     {
-      "descricao": "TC nº 02/2026 - cujo o objeto é prestação de serviços de subscrição de licenças por assinatura para direito de uso do software Microsoft Entra ID P1 no modelo SaaS (softwarecomo serviço).",
-      "empenhado": 956711.47,
+      "descricao": "2º TA ao TC nº 15/2023, cujo objeto é a prestação de serviços de computação em nuvem denominado Microsoft Azure e serviços de suporte técnico - Item 02 - Serviço Microsoft \"Profissional Direct Level\"",
+      "empenhado": 898307.37,
       "empenhos": 1,
       "orgaos": [
         "Câmara Municipal de São Paulo"
       ]
     },
     {
-      "descricao": "2º TA ao TC nº 15/2023, cujo objeto é a prestação de serviços de computação em nuvem denominado Microsoft Azure e serviços de suporte técnico - Item 02 - Serviço Microsoft \"Profissional Direct Level\"",
-      "empenhado": 898307.37,
+      "descricao": "TC nº 02/2026 - cujo o objeto é prestação de serviços de subscrição de licenças por assinatura para direito de uso do software Microsoft Entra ID P1 no modelo SaaS (softwarecomo serviço).",
+      "empenhado": 872676.0,
       "empenhos": 1,
       "orgaos": [
         "Câmara Municipal de São Paulo"
@@ -239,7 +239,7 @@
       "liquidado": 3555349.26,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Câmara Municipal de São Paulo",
-      "pago": 3198868.23
+      "pago": 3205472.14
     },
     {
       "cod": "2818",
@@ -259,8 +259,8 @@
     },
     {
       "cod": "2818",
-      "empenhado": 956711.47,
-      "liquidado": 678748.0,
+      "empenhado": 872676.0,
+      "liquidado": 775712.0,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Câmara Municipal de São Paulo",
       "pago": 678748.0
@@ -269,10 +269,10 @@
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
-      "empenhado": 5363454.92,
-      "liquidado": 4234097.26,
+      "empenhado": 5279419.45,
+      "liquidado": 4331061.26,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 3877616.23
+      "pago": 3884220.14
     },
     {
       "cod": "08.2.759.8005",
@@ -299,10 +299,10 @@
   "por_orgao": [
     {
       "cod": "18:9",
-      "empenhado": 5363454.92,
-      "liquidado": 4234097.26,
+      "empenhado": 5279419.45,
+      "liquidado": 4331061.26,
       "nome": "Câmara Municipal de São Paulo",
-      "pago": 3877616.23
+      "pago": 3884220.14
     },
     {
       "cod": "23:77",
@@ -321,15 +321,15 @@
   ],
   "primeiro_empenho": "2026-01-19",
   "tecnologia": {
-    "empenhado": 12676902.57,
+    "empenhado": 12592867.1,
     "empenhos": 16,
-    "liquidado": 7180454.67,
-    "pago": 6823973.64
+    "liquidado": 7277418.67,
+    "pago": 6830577.55
   },
   "total": {
-    "empenhado": 12676902.57,
+    "empenhado": 12592867.1,
     "empenhos": 16,
-    "liquidado": 7180454.67,
-    "pago": 6823973.64
+    "liquidado": 7277418.67,
+    "pago": 6830577.55
   }
 }

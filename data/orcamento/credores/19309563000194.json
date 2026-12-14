@@ -20,11 +20,11 @@
     "2026": {
       "empenhado": 46747367.97,
       "liquidado": 46747367.97,
-      "pago": 42858839.14,
+      "pago": 46747367.97,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-06T23:33:08-03:00",
+  "atualizado_em": "2026-12-14T01:59:10-03:00",
   "cnpj": "19309563000194",
   "contratos": [
     {
@@ -36,7 +36,7 @@
       "numero": "009/2026",
       "objeto": "SMS - FORNECIMENTO DE PLATAFORMA DIGITAL DE APOIO À ATENDIMENTO MÉDICO ASSISTENCIAL PARA A REDE DE ATENÇÃO ESPECIALIZADA",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 84868988.4,
+      "pago": 92569045.47,
       "processo": "6018202500310150",
       "publicacao": "2026-01-14",
       "reajustes": 0.0,
@@ -96,7 +96,7 @@
       "liquidado": 10955492.97,
       "nome": "Manutenção e Operação em Atenção Básica, Especialidades e de Serviços",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 7066964.14
+      "pago": 10955492.97
     }
   ],
   "por_fonte": [
@@ -105,7 +105,7 @@
       "empenhado": 46747367.97,
       "liquidado": 46747367.97,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 42858839.14
+      "pago": 46747367.97
     }
   ],
   "por_orgao": [
@@ -114,7 +114,7 @@
       "empenhado": 46747367.97,
       "liquidado": 46747367.97,
       "nome": "Fundo Municipal de Saúde",
-      "pago": 42858839.14
+      "pago": 46747367.97
     }
   ],
   "primeiro_empenho": "2026-01-22",
@@ -128,6 +128,6 @@
     "empenhado": 46747367.97,
     "empenhos": 4,
     "liquidado": 46747367.97,
-    "pago": 42858839.14
+    "pago": 46747367.97
   }
 }

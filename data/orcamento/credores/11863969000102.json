@@ -25,11 +25,11 @@
     "2026": {
       "empenhado": 19613516.9,
       "liquidado": 17496789.92,
-      "pago": 15905504.43,
+      "pago": 17463167.4,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-06T23:37:08-03:00",
+  "atualizado_em": "2026-12-14T02:00:23-03:00",
   "cnpj": "11863969000102",
   "contratos": [
     {
@@ -41,7 +41,7 @@
       "numero": "02/SMIT/2024",
       "objeto": "Contratação de empresa especializada na prestação de serviços continuados para Gestão, Direção Técnica, Assistente de Direção e Atendimento ao Público, para as Unidades Descomplica SP Cidade Tiradentes, Sé, Ipiranga, Lapa e Freguesia do Ó/Brasilândia, Vila Mariana, Jaçanã/Tremembé e Sapopemba.",
       "orgao": "Secretaria Municipal de Inovação e Tecnologia",
-      "pago": 19369732.39,
+      "pago": 19993595.36,
       "processo": "6023202200007530",
       "publicacao": "2024-02-08",
       "reajustes": 841632.12,
@@ -58,7 +58,7 @@
       "numero": "25/SMIT/2025",
       "objeto": "Prestação de serviços continuados para Direção Técnica, Assistente de Direção e Atendimento ao Público através de postos de trabalho/dia e apoio administrativo para atendimento das Unidades do Programa Descomplica SP¿da Secretaria Municipal de Inovação e Tecnologia – SMIT",
       "orgao": "Secretaria Municipal de Inovação e Tecnologia",
-      "pago": 9400253.33,
+      "pago": 10334053.33,
       "processo": "6023202500024104",
       "publicacao": "2026-01-16",
       "reajustes": 0.0,
@@ -191,7 +191,7 @@
       "liquidado": 17160564.72,
       "nome": "Manutenção e Operação do Descomplica SP",
       "orgao": "Secretaria Municipal de Inovação e Tecnologia",
-      "pago": 15602901.75
+      "pago": 17160564.72
     },
     {
       "cod": "2100",
@@ -216,7 +216,7 @@
       "empenhado": 19613516.9,
       "liquidado": 17496789.92,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 15905504.43
+      "pago": 17463167.4
     },
     {
       "cod": "00.1.500.9006",
@@ -232,7 +232,7 @@
       "empenhado": 19181803.74,
       "liquidado": 17160564.72,
       "nome": "Secretaria Municipal de Inovação e Tecnologia",
-      "pago": 15602901.75
+      "pago": 17160564.72
     },
     {
       "cod": "44",
@@ -254,12 +254,12 @@
     "empenhado": 19181803.74,
     "empenhos": 20,
     "liquidado": 17160564.72,
-    "pago": 15602901.75
+    "pago": 17160564.72
   },
   "total": {
     "empenhado": 19613516.9,
     "empenhos": 29,
     "liquidado": 17496789.92,
-    "pago": 15905504.43
+    "pago": 17463167.4
   }
 }

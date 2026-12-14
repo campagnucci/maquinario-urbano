@@ -33,20 +33,20 @@
       "pago_restos": 0.0
     },
     "2026": {
-      "empenhado": 176258210.51,
-      "liquidado": 158136299.04,
+      "empenhado": 182503408.88,
+      "liquidado": 170586065.98,
       "pago": 158136299.04,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-06T23:28:01-03:00",
+  "atualizado_em": "2026-12-14T01:57:47-03:00",
   "cnpj": "03590952000109",
   "contratos": [
     {
       "aditamentos": 198712551.0,
       "assinatura": "2024-06-05",
       "empenhado": 217042566.16,
-      "liquidado": 209512359.16,
+      "liquidado": 217042566.16,
       "modalidade": "Pregão",
       "numero": "058/2024",
       "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (TIC), PARA O ATENDIMENTO DAS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE DE SÃO PAULO, PARA IMPLANTAÇÃO, SUSTENTAÇÃO, GESTÃO DE SISTEMAS DA INFORMAÇÃO, INCLUINDO ATIVIDADES DE PLANEJAMENTO, CRIAÇÃO DE PAINÉIS DE INDICADORES, DOCUMENTAÇÃO, CONFIGURAÇÃO, TREINAMENTO, GARANTIA, SEGURANÇA E GESTÃO DOS SISTEMAS DE INFORMAÇÃO, CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS ESTABELECIDAS NO TERMO DE REFERÊNCIA",
@@ -62,8 +62,8 @@
     {
       "aditamentos": 252227297.88,
       "assinatura": "2022-05-20",
-      "empenhado": 265765465.4,
-      "liquidado": 255173760.93,
+      "empenhado": 272010663.77,
+      "liquidado": 260093320.87,
       "modalidade": "Pregão",
       "numero": "065/2022",
       "objeto": "CONTRATAÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS DE PLANEJAMENTO, DESENVOLVIMENTO, MANUTENÇÃO EVOLUTIVA,IMPLANTAÇÃO, TREINAMENTO, SUPORTE, APOIO À GESTÃO DE OPERAÇÃO, DESENVOLVIMENTO EMANUTENÇÃO EVOLUTIVA DE SISTEMA IMPLANTADO",
@@ -180,8 +180,8 @@
   "por_acao": [
     {
       "cod": "2171",
-      "empenhado": 176258210.51,
-      "liquidado": 158136299.04,
+      "empenhado": 182503408.88,
+      "liquidado": 170586065.98,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Saúde",
       "pago": 158136299.04
@@ -190,8 +190,8 @@
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
-      "empenhado": 176258210.51,
-      "liquidado": 158136299.04,
+      "empenhado": 182503408.88,
+      "liquidado": 170586065.98,
       "nome": "Recursos não vinculados de Impostos",
       "pago": 158136299.04
     }
@@ -199,23 +199,23 @@
   "por_orgao": [
     {
       "cod": "84",
-      "empenhado": 176258210.51,
-      "liquidado": 158136299.04,
+      "empenhado": 182503408.88,
+      "liquidado": 170586065.98,
       "nome": "Fundo Municipal de Saúde",
       "pago": 158136299.04
     }
   ],
   "primeiro_empenho": "2026-01-23",
   "tecnologia": {
-    "empenhado": 176258210.51,
-    "empenhos": 18,
-    "liquidado": 158136299.04,
+    "empenhado": 182503408.88,
+    "empenhos": 20,
+    "liquidado": 170586065.98,
     "pago": 158136299.04
   },
   "total": {
-    "empenhado": 176258210.51,
-    "empenhos": 18,
-    "liquidado": 158136299.04,
+    "empenhado": 182503408.88,
+    "empenhos": 20,
+    "liquidado": 170586065.98,
     "pago": 158136299.04
   }
 }

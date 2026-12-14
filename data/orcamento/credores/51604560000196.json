@@ -29,24 +29,24 @@
     },
     "2026": {
       "empenhado": 129575907.9,
-      "liquidado": 107205326.45,
-      "pago": 107205326.45,
+      "liquidado": 118274728.9,
+      "pago": 118274728.9,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-06T23:28:30-03:00",
+  "atualizado_em": "2026-12-14T01:57:53-03:00",
   "cnpj": "51604560000196",
   "contratos": [
     {
       "aditamentos": 7131427.72,
       "assinatura": "2023-08-07",
       "empenhado": 301228277.02,
-      "liquidado": 278857695.57,
+      "liquidado": 289927098.02,
       "modalidade": "Pregão",
       "numero": "032/SMSU2023",
       "objeto": "Contratação de Serviço para implantação de vídeo monitoramento através de câmeras com analíticos, para visualização via plataforma web, contendo sistemas gerenciais de operação, que possibilite a integração com outros sistemas, com fornecimento de toda a estrutura, equipamentos e mão-de-obra necessária conforme quantidades e exigências.",
       "orgao": "Secretaria Municipal de Segurança Urbana",
-      "pago": 278857695.57,
+      "pago": 289927098.02,
       "processo": "6029202100152531",
       "publicacao": "2023-08-08",
       "reajustes": 14442634.56,
@@ -119,48 +119,48 @@
     {
       "cod": "2199",
       "empenhado": 129575907.9,
-      "liquidado": 107205326.45,
+      "liquidado": 118274728.9,
       "nome": "Manutenção e Operação de Redes de Monitoramento Remoto para Segurança",
       "orgao": "Secretaria Municipal de Segurança Urbana",
-      "pago": 107205326.45
+      "pago": 118274728.9
     }
   ],
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
       "empenhado": 84667069.75,
-      "liquidado": 80655905.0,
+      "liquidado": 84345885.33,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 80655905.0
+      "pago": 84345885.33
     },
     {
       "cod": "00.1.501.9001",
       "empenhado": 44908838.15,
-      "liquidado": 26549421.45,
+      "liquidado": 33928843.57,
       "nome": "Outros Recursos não Vinculados",
-      "pago": 26549421.45
+      "pago": 33928843.57
     }
   ],
   "por_orgao": [
     {
       "cod": "38",
       "empenhado": 129575907.9,
-      "liquidado": 107205326.45,
+      "liquidado": 118274728.9,
       "nome": "Secretaria Municipal de Segurança Urbana",
-      "pago": 107205326.45
+      "pago": 118274728.9
     }
   ],
   "primeiro_empenho": "2026-01-23",
   "tecnologia": {
     "empenhado": 129575907.9,
     "empenhos": 7,
-    "liquidado": 107205326.45,
-    "pago": 107205326.45
+    "liquidado": 118274728.9,
+    "pago": 118274728.9
   },
   "total": {
     "empenhado": 129575907.9,
     "empenhos": 7,
-    "liquidado": 107205326.45,
-    "pago": 107205326.45
+    "liquidado": 118274728.9,
+    "pago": 118274728.9
   }
 }

@@ -68,13 +68,13 @@
       "pago_restos": 9655690.03
     },
     "2026": {
-      "empenhado": 59729325.52,
-      "liquidado": 48905665.57,
-      "pago": 44843999.92,
+      "empenhado": 60344304.18,
+      "liquidado": 49833562.01,
+      "pago": 45121433.58,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-06T23:29:35-03:00",
+  "atualizado_em": "2026-12-14T01:58:11-03:00",
   "cnpj": "07432517000107",
   "contratos": [
     {
@@ -165,7 +165,7 @@
     {
       "aditamentos": 0.0,
       "assinatura": "2024-08-30",
-      "empenhado": 4768754.82,
+      "empenhado": 4764355.27,
       "liquidado": 4370274.0,
       "modalidade": "Inexigibilidade",
       "numero": "134/SMSUB/COGEL/2024",
@@ -200,7 +200,7 @@
       "aditamentos": 3654333.06,
       "assinatura": "2023-08-02",
       "empenhado": 2847732.3,
-      "liquidado": 2386943.9,
+      "liquidado": 2468633.72,
       "modalidade": "Pregão",
       "numero": "035/SMC-G/2023",
       "objeto": "SMC/SIMPRESS - Contratação de empresa especializada em serviços de impressão e reprografia corporativa (outsourcing de impressão) c/fornecimento de equipamentos, instalação de software de gerenciamento e/ou de bilhetagem, inventário, contabilização e a prestação de serviços de manutenção preventiva e corretiva dos equipamentos c/substituição de peças, componentes e materiais utilizados na manutenção e fornecimento e reposições de insumos originais (sem o fornecimento de papel), para Secretaria Municipal de Cultura.",
@@ -250,13 +250,13 @@
     {
       "aditamentos": 0.0,
       "assinatura": "2023-11-21",
-      "empenhado": 1460507.51,
+      "empenhado": 1503719.15,
       "liquidado": 1316379.69,
       "modalidade": "Pregão",
       "numero": "29/2023/SMUL",
       "objeto": "CONTRATAÇÃO DE PRESTAÇÃO DE SERVIÇOS DE IMPRESSÃO, A PARTIR DE IMPRESSORAS, MULTIFUNCIONAIS E COPIADORAS A SEREM CONTRATADOS POR LOTE ÚNICO, INCLUINDO INSTALAÇÃO, SUPORTE TÉCNICO E MANUTENÇÃO ONSITE (INCLUINDO PEÇAS), ALÉM DO FORNECIMENTO DE INSUMOS (TONER, CARTUCHO, BASTÕES, CILINDROS, FUSORES, PAPEL, ETC), CONTEMPLANDO DISPONIBILIZAÇÃO DE ESTOQUE NAS UNIDADES PARA CUMPRIMENTO DOS NÍVEIS DE SERVIÇOS E, POR FIM, SOLUÇÃO DE BILHETAGEM QUE PERMITA GESTÃO E MONITORAMENTO DE CONSUMO DO PARQUE DE EQUIPAMENTOS, PARA ATENDER A DEMANDA DESTA SECRETARIA MUNICIPAL DE URBANISMO E LICENCIAMENTO SMUL",
       "orgao": "Secretaria Municipal de Urbanismo e Licenciamento",
-      "pago": 1235138.95,
+      "pago": 1275423.83,
       "processo": "6068202300054803",
       "publicacao": "2023-11-23",
       "reajustes": 275258.76,
@@ -267,13 +267,13 @@
     {
       "aditamentos": 23242.9,
       "assinatura": "2025-03-25",
-      "empenhado": 1715085.65,
+      "empenhado": 1395349.65,
       "liquidado": 1235348.93,
       "modalidade": "Pregão",
       "numero": "03/2025/SMDET",
       "objeto": "Prestação de serviços de outsourcing de ativos (computadores e notebooks) com monitoramento e controle de demandas de manutenção e suporte técnico para atendimento das necessidades da Secretaria de Desenvolvimento Econômico e Trabalho - SMDET e seus equipamentos, nas condições estabelecidas no Termo de Referência, e, nas quantidades e valores unitários conforme cláusula 5ª, da minuta contratual sob doc. 121950720",
       "orgao": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
-      "pago": 1157563.18,
+      "pago": 1235348.93,
       "processo": "6064202500000411",
       "publicacao": "2025-03-26",
       "reajustes": 0.0,
@@ -290,7 +290,7 @@
       "numero": "005/SP-REGULA/2023",
       "objeto": "Prestação de serviços de locação de microcomputadores Desktops e Notebooks novos e sem uso, incluindo monitor, teclado, mouse, softwares, instalação e serviços de assistência técnica integral on-site, pelo prazo de 36 (trinta e seis) meses, conforme especificações técnicas descritas no Termo de Referência (ANEXO I).",
       "orgao": "Agência Reg. de Serv. Públicos do Mun de São Paulo",
-      "pago": 1889363.55,
+      "pago": 1957022.72,
       "processo": "9310202200008853",
       "publicacao": "2023-03-22",
       "reajustes": 51367.2,
@@ -335,7 +335,7 @@
     {
       "aditamentos": 14445.0,
       "assinatura": "2024-12-30",
-      "empenhado": 728285.31,
+      "empenhado": 711285.31,
       "liquidado": 649317.81,
       "modalidade": "Pregão",
       "numero": "009/2024/SMDET",
@@ -350,6 +350,23 @@
       "vigencia": "2030-01-02"
     },
     {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 72744.4,
+      "liquidado": 0.0,
+      "modalidade": "Pregão",
+      "numero": "36894/2026",
+      "objeto": "Contratação de empresa especializada em Serviço de locação de desktops, telas adicionais notebooks através do Pregão Eletrônico N° 90033/SUB-G/2026 para SUB-G pelo período de 24 meses.",
+      "orgao": "Subprefeitura de Guaianases",
+      "pago": 0.0,
+      "processo": "6038202600029983",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 1745865.6,
+      "vigencia": null
+    },
+    {
       "aditamentos": 1237766.68,
       "assinatura": "2022-12-05",
       "empenhado": 1201508.86,
@@ -358,7 +375,7 @@
       "numero": "207/SMSUB/COGEL/2022",
       "objeto": "Aquisição de Outshourcing de impressão",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 1094691.3,
+      "pago": 1117394.5,
       "processo": "6012202200268547",
       "publicacao": "2022-12-06",
       "reajustes": 51185.85,
@@ -375,7 +392,7 @@
       "numero": "183/2024",
       "objeto": "Execução dos serviços de impressão, cópia, digitalização, caracterizados como outsourcing de impressão, com fornecimento de equipamentos reprográficos digitais, novos e de primeiro uso, monocromáticos e policromáticos, em linha de fabricação, compreendendo, ainda, a alocação de técnicos residentes, a entrega/instalação e assistência técnica, fornecimento de suprimentos (exceto papel), além do fornecimento de sistema de gerenciamento de cópias/impressões e o treinamento para operação, mediante utilização da ARP n.º 2023/29826, oriunda do Pregão Eletrônico n.º 20180012-ETICE (Processo n.º 1953340/2018),",
       "orgao": "Companhia Metropolitana de Habitação de São Paulo",
-      "pago": 339182.72,
+      "pago": 354915.3,
       "processo": "7610202400008402",
       "publicacao": null,
       "reajustes": 139781.98,
@@ -409,7 +426,7 @@
       "numero": "41/SUB-G/AJ/2022",
       "objeto": "Contratação de empresa especializada em outsourcing (Locação, instalação, configuração, gerenciamento remoto e suporte) de computadores, Notebooks Modelo1 e Monitores de vídeo através da ATA RP 02/2022/CIGA para SUB-G pelo período de 24 meses.",
       "orgao": "Subprefeitura de Guaianases",
-      "pago": 1221294.51,
+      "pago": 1249762.61,
       "processo": "6038202200008814",
       "publicacao": "2022-11-24",
       "reajustes": 35367.25,
@@ -460,7 +477,7 @@
       "numero": "11/PGM/2024",
       "objeto": "Contrato de prest.de serviços de solução corporativa de impressão,reprodução e digitalização de documentos(Outsourcing de Impressão),compreendendo serviços de impressão,cópia e digitalização,a partir de 68 multifuncionais a serem contratadas,disponibilizadas nas dependências da Contratante,incluindo instalação,configuração,treinamento básico,manutenção preventiva e corretiva,c/reposição de peças,além do fornectº de insumos(toner,cilindros,fusores,etc.,exceto papel),contemplando a disponibilização e reposição de estoque nas unidades,p/cumprimento dos níveis de serviços,bem como,suporte técnico e manutenção on-site(c/peças),e,por fim,a instalação de software de gerenciamento p/monitoramento e tarifação/bilhetagem que permitam gestão e monitoramento de consumo do parque de equipamentos,p/atendimento das necessidades da PGM,Departº e Unidades que a compõem,nos termos e condições do Anexo I-Termo de Referência e Apêndices do edital que precedeu a Ata de RP e dela faz parte integrante",
       "orgao": "Procuradoria Geral do Município - PGM",
-      "pago": 330073.4,
+      "pago": 346756.02,
       "processo": "6021202400554690",
       "publicacao": "2024-10-17",
       "reajustes": 24185.51,
@@ -555,37 +572,20 @@
     },
     {
       "aditamentos": 0.0,
-      "assinatura": "2024-06-14",
-      "empenhado": 165538.74,
-      "liquidado": 129088.03,
-      "modalidade": "Pregão",
-      "numero": "014/SMSU/2024",
-      "objeto": "A contratação pretendida destina-se à escolha de empresa para prestação de serviços de impressão distribuída, com recursos de reprografia, de digitalização, com disponibilização de equipamentos, sistema de controle, monitoramento e gerenciamento de impressões efetivamente realizadas, manutenção corretiva de software e equipamentos, com substituição de consumíveis, insumos, peças, componentes, kit de manutenção e materiais e fornecimento de suprimentos, inclusive papel, incluindo mão de obra, bem como atendimento de suporte e treinamento aos usuários da Secretaria Municipal de Segurança Urbana.",
-      "orgao": "Encargos Gerais do Município",
-      "pago": 123834.63,
-      "processo": "6029202300126445",
-      "publicacao": "2024-06-18",
-      "reajustes": 7158.24,
-      "tipo": "Termo de Contrato - Serviços",
-      "valor_principal": 395934.6,
-      "vigencia": "2029-07-24"
-    },
-    {
-      "aditamentos": 0.0,
-      "assinatura": null,
-      "empenhado": 6699.91,
-      "liquidado": 0.0,
-      "modalidade": "Pregão",
-      "numero": "35950/2026",
-      "objeto": "Outsourcing de impressão - Serviço de aluguel de impressora com o fornecimento de tonner",
-      "orgao": "Subprefeitura M'Boi Mirim",
+      "assinatura": "2026-12-07",
+      "empenhado": 424333.77,
+      "liquidado": 424333.77,
+      "modalidade": "Não Aplicável",
+      "numero": "00/0000",
+      "objeto": "SMS/INDENIZAÇÃO - EMPRESA SIMPRESS COMERCIO E SERVIÇOS LTDA - PERÍODO DE OUTUBRO DE 2026.",
+      "orgao": "Fundo Municipal de Saúde",
       "pago": 0.0,
-      "processo": "6045202600034950",
-      "publicacao": null,
+      "processo": "6018202601364116",
+      "publicacao": "2026-12-08",
       "reajustes": 0.0,
-      "tipo": "Termo de Contrato - Serviços",
-      "valor_principal": 401994.6,
-      "vigencia": "2031-11-30"
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 424333.77,
+      "vigencia": "2026-10-31"
     }
   ],
   "mes": 12,
@@ -641,7 +641,7 @@
     },
     {
       "descricao": "COTI - Locação de 690 equipamentos do tipo tablet e 690 impressoras do tipo portátil pessoal",
-      "empenhado": 2266555.78,
+      "empenhado": 2262156.23,
       "empenhos": 4,
       "orgaos": [
         "Secretaria Municipal das Subprefeituras"
@@ -656,32 +656,32 @@
       ]
     },
     {
+      "descricao": "SMS - EMPRESA P/ PREST DE SERV.DE LOC. DE 10.000 (DEZ MIL) TABLETS E 1.000 CARRINHOS PARA RECARGA E ARMAZ., COM SUP. TÉCNICO, MANUT. CORR. PARA DANOS ACID., DEFEITOS E AÇÕES DO TEMPO, E AINDA PACOTE DE DADOS. - PERÍODO DE: 01/01 a 31/03/2026 – 01º PRORROGAÇÃO.",
+      "empenhado": 1230667.78,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇOS ESPECIALIZADOS DE IMPRESSÃO DEPARTAMENTALIZADA (SISTEMA OUTSOURCING) - PERÍODO: 01/01 A 31/03/2026",
+      "empenhado": 1104194.7,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
+      "descricao": "SMS/TI - PRESTAÇÃO DE SERVIÇOS ESPECIALIZADOS DE IMPRESSÃO DEPARTAMENTALIZADA (SISTEMA OUTSOURCING) - PERÍODO: 01/06 A 25/08/2026.",
+      "empenhado": 1030581.72,
+      "empenhos": 1,
+      "orgaos": [
+        "Fundo Municipal de Saúde"
+      ]
+    },
+    {
       "descricao": "335 Desktop tipo I - Fabricante/Marca: HP Modelo: ELITEDESK 800 G9 DM + HP MONITOR P24A G5 23.8'' + Suporte VESA + Processador IntelCore i5-13500T + Acessórios",
-      "empenhado": 1233361.31,
-      "empenhos": 1,
-      "orgaos": [
-        "Secretaria Municipal de Desenvolvimento Econômico e Trabalho"
-      ]
-    },
-    {
-      "descricao": "18 Desktop II - Fabricante/Marca: HP Modelo: ELITEDESK 800 G9 DM + HP MONITOR P24A G5 23.8'' + Suporte VESA + Processador IntelCore i5-13500T + Placa de vídeo NVIDIA - Modelo RTX3050TI + Acessórios",
-      "empenhado": 1233361.31,
-      "empenhos": 1,
-      "orgaos": [
-        "Secretaria Municipal de Desenvolvimento Econômico e Trabalho"
-      ]
-    },
-    {
-      "descricao": "50 Desktop - Tipo III - Fabricante/Marca: HP Modelo: ELITEDESK 800 G9 DM + MONITOR E27 G5 27'' + Suporte VESA + Processador Intel Intel Core i7-13700T + Placa de vídeo NVIDIA - Modelo RTX3050TI + Acessório",
-      "empenhado": 1233361.31,
-      "empenhos": 1,
-      "orgaos": [
-        "Secretaria Municipal de Desenvolvimento Econômico e Trabalho"
-      ]
-    },
-    {
-      "descricao": "168 Monitor 23,8” Fabricante/Marca: HP Modelo: P24A G5 23.8\" + Acessórios",
-      "empenhado": 1233361.31,
+      "empenhado": 913625.31,
       "empenhos": 1,
       "orgaos": [
         "Secretaria Municipal de Desenvolvimento Econômico e Trabalho"
@@ -691,15 +691,15 @@
   "por_acao": [
     {
       "cod": "2171",
-      "empenhado": 45910043.69,
-      "liquidado": 38528640.53,
+      "empenhado": 46750201.86,
+      "liquidado": 39368798.7,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Saúde",
       "pago": 34961479.25
     },
     {
       "cod": "2818",
-      "empenhado": 2286483.68,
+      "empenhado": 2282084.13,
       "liquidado": 1880092.36,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal das Subprefeituras",
@@ -715,19 +715,19 @@
     },
     {
       "cod": "2818",
-      "empenhado": 1685844.53,
-      "liquidado": 1127140.31,
-      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
-      "orgao": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
-      "pago": 1018540.81
-    },
-    {
-      "cod": "2818",
       "empenhado": 1405562.06,
-      "liquidado": 883127.04,
+      "liquidado": 964816.86,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal de Cultura",
       "pago": 854965.04
+    },
+    {
+      "cod": "2818",
+      "empenhado": 1349108.53,
+      "liquidado": 1127140.31,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+      "pago": 1096326.56
     },
     {
       "cod": "2171",
@@ -743,7 +743,7 @@
       "liquidado": 633071.5,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Agência Reg. de Serv. Públicos do Mun de São Paulo",
-      "pago": 565412.33
+      "pago": 633071.5
     },
     {
       "cod": "2171",
@@ -755,11 +755,11 @@
     },
     {
       "cod": "2100",
-      "empenhado": 528127.83,
+      "empenhado": 571339.47,
       "liquidado": 384000.01,
       "nome": "Administração da Unidade",
       "orgao": "Secretaria Municipal de Urbanismo e Licenciamento",
-      "pago": 302759.27
+      "pago": 343044.15
     },
     {
       "cod": "2818",
@@ -770,20 +770,20 @@
       "pago": 483344.53
     },
     {
+      "cod": "2818",
+      "empenhado": 470115.52,
+      "liquidado": 360726.5,
+      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
+      "orgao": "Subprefeitura de Guaianases",
+      "pago": 360726.5
+    },
+    {
       "cod": "2171",
       "empenhado": 418217.55,
       "liquidado": 281846.12,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Câmara Municipal de São Paulo",
       "pago": 250604.44
-    },
-    {
-      "cod": "2818",
-      "empenhado": 397371.12,
-      "liquidado": 360726.5,
-      "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
-      "orgao": "Subprefeitura de Guaianases",
-      "pago": 324653.85
     },
     {
       "cod": "2818",
@@ -799,7 +799,7 @@
       "liquidado": 229841.17,
       "nome": "Administração da Unidade",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 207137.97
+      "pago": 229841.17
     },
     {
       "cod": "2818",
@@ -813,17 +813,17 @@
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
-      "empenhado": 59299434.67,
-      "liquidado": 48590808.65,
+      "empenhado": 59914413.33,
+      "liquidado": 49518705.09,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 44561148.48
+      "pago": 44822849.56
     },
     {
       "cod": "09.1.501.9001",
       "empenhado": 229495.04,
       "liquidado": 157370.57,
       "nome": "Outros Recursos não Vinculados",
-      "pago": 141637.99
+      "pago": 157370.57
     },
     {
       "cod": "08.1.759.1383",
@@ -850,8 +850,8 @@
   "por_orgao": [
     {
       "cod": "84",
-      "empenhado": 45910043.69,
-      "liquidado": 38528640.53,
+      "empenhado": 46750201.86,
+      "liquidado": 39368798.7,
       "nome": "Fundo Municipal de Saúde",
       "pago": 34961479.25
     },
@@ -864,31 +864,31 @@
     },
     {
       "cod": "12",
-      "empenhado": 2600439.21,
+      "empenhado": 2596039.66,
       "liquidado": 2109933.53,
       "nome": "Secretaria Municipal das Subprefeituras",
-      "pago": 2087230.33
-    },
-    {
-      "cod": "30",
-      "empenhado": 1685844.53,
-      "liquidado": 1127140.31,
-      "nome": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
-      "pago": 1018540.81
+      "pago": 2109933.53
     },
     {
       "cod": "25",
       "empenhado": 1405562.06,
-      "liquidado": 883127.04,
+      "liquidado": 964816.86,
       "nome": "Secretaria Municipal de Cultura",
       "pago": 854965.04
+    },
+    {
+      "cod": "30",
+      "empenhado": 1349108.53,
+      "liquidado": 1127140.31,
+      "nome": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+      "pago": 1096326.56
     },
     {
       "cod": "7:33",
       "empenhado": 793799.13,
       "liquidado": 633071.5,
       "nome": "Agência Reg. de Serv. Públicos do Mun de São Paulo",
-      "pago": 565412.33
+      "pago": 633071.5
     },
     {
       "cod": "22",
@@ -899,10 +899,10 @@
     },
     {
       "cod": "29",
-      "empenhado": 528127.83,
+      "empenhado": 571339.47,
       "liquidado": 384000.01,
       "nome": "Secretaria Municipal de Urbanismo e Licenciamento",
-      "pago": 302759.27
+      "pago": 343044.15
     },
     {
       "cod": "16",
@@ -912,18 +912,18 @@
       "pago": 483344.53
     },
     {
+      "cod": "68",
+      "empenhado": 470115.52,
+      "liquidado": 360726.5,
+      "nome": "Subprefeitura de Guaianases",
+      "pago": 360726.5
+    },
+    {
       "cod": "18:9",
       "empenhado": 418217.55,
       "liquidado": 281846.12,
       "nome": "Câmara Municipal de São Paulo",
       "pago": 250604.44
-    },
-    {
-      "cod": "68",
-      "empenhado": 397371.12,
-      "liquidado": 360726.5,
-      "nome": "Subprefeitura de Guaianases",
-      "pago": 324653.85
     },
     {
       "cod": "27",
@@ -944,27 +944,27 @@
       "empenhado": 229495.04,
       "liquidado": 157370.57,
       "nome": "Companhia Metropolitana de Habitação de São Paulo",
-      "pago": 141637.99
+      "pago": 157370.57
     },
     {
       "cod": "21",
       "empenhado": 210155.82,
       "liquidado": 150552.01,
       "nome": "Procuradoria Geral do Município - PGM",
-      "pago": 133869.39
+      "pago": 150552.01
     }
   ],
   "primeiro_empenho": "2026-01-13",
   "tecnologia": {
-    "empenhado": 58558867.04,
-    "empenhos": 93,
-    "liquidado": 48071043.83,
-    "pago": 44138301.9
+    "empenhado": 59130634.06,
+    "empenhos": 96,
+    "liquidado": 48992891.82,
+    "pago": 44335552.05
   },
   "total": {
-    "empenhado": 59729325.52,
-    "empenhos": 117,
-    "liquidado": 48905665.57,
-    "pago": 44843999.92
+    "empenhado": 60344304.18,
+    "empenhos": 123,
+    "liquidado": 49833562.01,
+    "pago": 45121433.58
   }
 }

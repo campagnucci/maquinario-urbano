@@ -39,24 +39,24 @@
     },
     "2026": {
       "empenhado": 28529714.83,
-      "liquidado": 23715903.04,
-      "pago": 21308997.14,
+      "liquidado": 26122808.94,
+      "pago": 23715903.04,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-06T23:34:47-03:00",
+  "atualizado_em": "2026-12-14T01:59:47-03:00",
   "cnpj": "21388231000194",
   "contratos": [
     {
       "aditamentos": 110288727.83,
       "assinatura": "2022-06-07",
       "empenhado": 122979497.13,
-      "liquidado": 118165685.34,
+      "liquidado": 120572591.24,
       "modalidade": "Pregão",
       "numero": "084/2022",
       "objeto": "Serviços especializados no fornecimento de computação em nuvem pública, suporte técnico especializado de infraestrutura.",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 115758779.44,
+      "pago": 118165685.34,
       "processo": "6018202100744153",
       "publicacao": "2022-06-09",
       "reajustes": 2346689.94,
@@ -121,41 +121,41 @@
     {
       "cod": "2171",
       "empenhado": 28529714.83,
-      "liquidado": 23715903.04,
+      "liquidado": 26122808.94,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 21308997.14
+      "pago": 23715903.04
     }
   ],
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
       "empenhado": 28529714.83,
-      "liquidado": 23715903.04,
+      "liquidado": 26122808.94,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 21308997.14
+      "pago": 23715903.04
     }
   ],
   "por_orgao": [
     {
       "cod": "84",
       "empenhado": 28529714.83,
-      "liquidado": 23715903.04,
+      "liquidado": 26122808.94,
       "nome": "Fundo Municipal de Saúde",
-      "pago": 21308997.14
+      "pago": 23715903.04
     }
   ],
   "primeiro_empenho": "2026-01-23",
   "tecnologia": {
     "empenhado": 28529714.83,
     "empenhos": 6,
-    "liquidado": 23715903.04,
-    "pago": 21308997.14
+    "liquidado": 26122808.94,
+    "pago": 23715903.04
   },
   "total": {
     "empenhado": 28529714.83,
     "empenhos": 6,
-    "liquidado": 23715903.04,
-    "pago": 21308997.14
+    "liquidado": 26122808.94,
+    "pago": 23715903.04
   }
 }

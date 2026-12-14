@@ -18,7 +18,7 @@
       "cod": "2171",
       "cod_orgao": "84",
       "empenhado": 754978777.52,
-      "liquidado": 694138156.3,
+      "liquidado": 695371560.86,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orcado_atualizado": 755539840.77,
       "orcado_inicial": 620500000.0,
@@ -1588,7 +1588,7 @@
       "documento": "10301312000199",
       "empenhado": 8101983.96,
       "empenhos": 3,
-      "liquidado": 6751653.3,
+      "liquidado": 7426818.63,
       "nome": "AUGURI SOLUCOES EM SAUDE LTDA",
       "orgaos": [
         {
@@ -1659,9 +1659,9 @@
       ]
     }
   ],
-  "data_base": "2026-12-13",
+  "data_base": "2026-12-14",
   "empenhos_tecnologia": 2974,
-  "extraido_em": "2026-12-13T02:40:57-03:00",
+  "extraido_em": "2026-12-14T01:56:31-03:00",
   "fonte": "API-SOF v4, Secretaria Municipal da Fazenda",
   "mes": 12,
   "por_orgao": [
@@ -1676,7 +1676,7 @@
       "servicos_ti": {
         "congelado": 77143330.28,
         "empenhado": 717679422.17,
-        "liquidado": 656838800.95,
+        "liquidado": 658072205.51,
         "orcado_atualizado": 747995102.57,
         "orcado_inicial": 652901994.0,
         "pago": 621081527.69
@@ -1685,7 +1685,7 @@
       "ti": {
         "congelado": 82536361.81,
         "empenhado": 756900195.07,
-        "liquidado": 695959673.85,
+        "liquidado": 697193078.41,
         "orcado_atualizado": 757886151.0,
         "orcado_inicial": 627896893.0,
         "pago": 659849320.59
@@ -3457,7 +3457,7 @@
     "servicos_ti": {
       "congelado": 334671762.46,
       "empenhado": 1784800192.98,
-      "liquidado": 1474325082.54,
+      "liquidado": 1475558487.1,
       "orcado_atualizado": 2049504945.95,
       "orcado_inicial": 2071258651.0,
       "pago": 1378356077.23
@@ -3473,7 +3473,7 @@
     "ti": {
       "congelado": 288515997.77,
       "empenhado": 1956859836.72,
-      "liquidado": 1595716483.44,
+      "liquidado": 1596949888.0,
       "orcado_atualizado": 2178192093.99,
       "orcado_inicial": 2006037170.0,
       "pago": 1497945965.33

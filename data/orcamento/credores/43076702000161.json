@@ -68,13 +68,13 @@
       "pago_restos": 97790440.77
     },
     "2026": {
-      "empenhado": 676191171.55,
-      "liquidado": 541993043.31,
-      "pago": 510466520.48,
+      "empenhado": 675304239.51,
+      "liquidado": 550683425.88,
+      "pago": 514919118.93,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-06T23:27:06-03:00",
+  "atualizado_em": "2026-12-14T01:57:09-03:00",
   "cnpj": "43076702000161",
   "contratos": [
     {
@@ -103,7 +103,7 @@
       "numero": "105/2025",
       "objeto": "SERVIÇOS DE TECNOLOGIA DE INFORMAÇÃO E COMUNICAÇÃO PARA ASSUNÇÃO DA OPERACIONALIZAÇÃO DO ECOSSISTEMA E-SAUDESP, INCLUINDO AS PLATAFORMAS DE INTEGRAÇÃO DE DADOS ASSISTENCIAIS DE SAÚDE (REPOSITÓRIO MUNICIPAL DA SAÚDE), A PLATAFORMA DE TELEASSISTÊNCIA E O APLICATIVO E-SAÚDESP, COMPREENDENDO O DESENVOLVIMENTO, MANUTENÇÃO, HOSPEDAGEM, SUPORTE TÉCNICO E INTEGRAÇÃO DE SISTEMAS INFORMATIZADOS UTILIZADOS PELA SMS",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 35495825.0,
+      "pago": 39045407.5,
       "processo": "6018202501260670",
       "publicacao": "2025-12-22",
       "reajustes": 0.0,
@@ -114,7 +114,7 @@
     {
       "aditamentos": 144142394.75,
       "assinatura": "2022-09-13",
-      "empenhado": 196083017.67,
+      "empenhado": 194040710.4,
       "liquidado": 186218721.24,
       "modalidade": "Dispensa de Licitação",
       "numero": "017/2021-SMT",
@@ -166,12 +166,12 @@
       "aditamentos": 83013462.08,
       "assinatura": "2024-09-23",
       "empenhado": 86001139.55,
-      "liquidado": 77992110.82,
+      "liquidado": 78091139.53,
       "modalidade": "Dispensa de Licitação",
       "numero": "SF nº 42/2024",
       "objeto": "Serviços de sustentação de Infraestrutura de Tecnologia da Informação e Comunicação – TIC, cujas características e detalhamento técnico encontram-se na Proposta Técnica Comercial – Proposta Comercial – PC-SF-240710-97 versão 3.0 (SEI 108966419)",
       "orgao": "Secretaria Municipal da Fazenda",
-      "pago": 75225690.19,
+      "pago": 75225694.26,
       "processo": "6017202400344880",
       "publicacao": "2024-09-30",
       "reajustes": 0.0,
@@ -217,7 +217,7 @@
       "aditamentos": 0.0,
       "assinatura": "2026-04-30",
       "empenhado": 32055214.42,
-      "liquidado": 17751529.95,
+      "liquidado": 21814583.37,
       "modalidade": "Dispensa de Licitação",
       "numero": "11/SEGES/2026",
       "objeto": "Prestação de serviços de desenvolvimento, melhorias e manutenção de sistemas de informação e infraestrutura de TIC.",
@@ -233,7 +233,7 @@
     {
       "aditamentos": 0.0,
       "assinatura": "2025-12-22",
-      "empenhado": 48082131.09,
+      "empenhado": 49013534.01,
       "liquidado": 48082131.09,
       "modalidade": "Dispensa de Licitação",
       "numero": "107/2025",
@@ -318,7 +318,7 @@
     {
       "aditamentos": 33964784.82,
       "assinatura": "2024-11-29",
-      "empenhado": 45257202.84,
+      "empenhado": 45192202.84,
       "liquidado": 39398020.13,
       "modalidade": "Dispensa de Licitação",
       "numero": "015/PGM/2024",
@@ -455,7 +455,7 @@
       "aditamentos": 382104.96,
       "assinatura": "2026-01-19",
       "empenhado": 23894777.16,
-      "liquidado": 15236375.82,
+      "liquidado": 17126895.0,
       "modalidade": "Inexigibilidade",
       "numero": "01/SMSUB/COGEL/2026",
       "objeto": "PRESTAÇÃO DE SERVIÇOS TÉCNICOS INTEGRADOS E CONTÍNUOS EM TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (TIC), COM O OBJETIVO DE GARANTIR A SUSTENTAÇÃO, OPERAÇÃO, SEGURANÇA E EVOLUÇÃO DE TODO O ECOSSISTEMA TECNOLÓGICO DA SECRETARIA MUNICIPAL DAS SUBPREFEITURAS (SMSUB).",
@@ -471,7 +471,7 @@
     {
       "aditamentos": 5992707.83,
       "assinatura": "2024-10-29",
-      "empenhado": 25039318.97,
+      "empenhado": 26839318.97,
       "liquidado": 24103200.92,
       "modalidade": "Dispensa de Licitação",
       "numero": "005/2024/SMDET",
@@ -488,7 +488,7 @@
     {
       "aditamentos": 21573746.64,
       "assinatura": "2024-06-11",
-      "empenhado": 20728395.62,
+      "empenhado": 18360457.08,
       "liquidado": 18213340.07,
       "modalidade": "Dispensa de Licitação",
       "numero": "Contr.52/MIT/2024",
@@ -505,7 +505,7 @@
     {
       "aditamentos": 21195536.04,
       "assinatura": "2024-12-27",
-      "empenhado": 10318680.77,
+      "empenhado": 10689164.82,
       "liquidado": 9772732.98,
       "modalidade": "Dispensa de Licitação",
       "numero": "402/SME/2024",
@@ -562,7 +562,7 @@
       "numero": "16/2026-SGM",
       "objeto": "Contratação de prestação de serviço técnico especializado de Tecnologia da Informação e Comunicação e de consultoria, abrangendo manutenção, sustentação e desenvolvimento dos sistemas de informação corporativos, redes e conectividade, telecomunicações, gerenciamento de contratações de terceiros e datacenter para a Secretaria de Governo Municipal.",
       "orgao": "Secretaria do Governo Municipal",
-      "pago": 6726912.63,
+      "pago": 6731959.41,
       "processo": "6011202600008814",
       "publicacao": "2026-05-05",
       "reajustes": 0.0,
@@ -625,7 +625,7 @@
     },
     {
       "descricao": "PRINC. REMANESCENTE PROR. CONTR. N. º 015 PGM 2024 - SUSTENTAÇÃO E MELHORIAS DE TIC - PGM",
-      "empenhado": 20958184.52,
+      "empenhado": 20893184.52,
       "empenhos": 1,
       "orgaos": [
         "Procuradoria Geral do Município - PGM"
@@ -691,15 +691,15 @@
   "por_acao": [
     {
       "cod": "2171",
-      "empenhado": 168165158.66,
+      "empenhado": 169096561.58,
       "liquidado": 161063622.33,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 157514039.83
+      "pago": 161063622.33
     },
     {
       "cod": "2818",
-      "empenhado": 60807601.41,
+      "empenhado": 61178085.46,
       "liquidado": 49732289.49,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal de Educação",
@@ -707,23 +707,23 @@
     },
     {
       "cod": "2171",
-      "empenhado": 52469975.65,
-      "liquidado": 41001646.26,
+      "empenhado": 53462213.48,
+      "liquidado": 42092912.8,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Secretaria Municipal da Fazenda",
-      "pago": 38665266.22
+      "pago": 38665270.29
     },
     {
       "cod": "2171",
       "empenhado": 47649032.1,
-      "liquidado": 33345347.63,
+      "liquidado": 37408401.05,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Secretaria Municipal de Gestão",
       "pago": 33345347.63
     },
     {
       "cod": "2171",
-      "empenhado": 39535174.33,
+      "empenhado": 37492867.06,
       "liquidado": 31139600.92,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Desenvolvimento de Trânsito",
@@ -740,7 +740,7 @@
     {
       "cod": "2171",
       "empenhado": 27673985.43,
-      "liquidado": 18210531.2,
+      "liquidado": 20101050.38,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Secretaria Municipal das Subprefeituras",
       "pago": 17994341.95
@@ -755,7 +755,7 @@
     },
     {
       "cod": "2171",
-      "empenhado": 22154740.89,
+      "empenhado": 22089740.89,
       "liquidado": 16216777.0,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Procuradoria Geral do Município - PGM",
@@ -771,7 +771,7 @@
     },
     {
       "cod": "2171",
-      "empenhado": 19136306.99,
+      "empenhado": 19146819.03,
       "liquidado": 15258807.33,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
@@ -783,51 +783,51 @@
       "liquidado": 10256961.48,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Secretaria do Governo Municipal",
-      "pago": 10251914.7
+      "pago": 10256961.48
     },
     {
       "cod": "1220",
-      "empenhado": 14729261.55,
+      "empenhado": 14728386.22,
       "liquidado": 13048950.38,
       "nome": "Desenvolvimento de Sistemas de Informação e Comunicação",
       "orgao": "Secretaria Municipal da Fazenda",
       "pago": 11250331.18
     },
     {
-      "cod": "2403",
-      "empenhado": 11597919.29,
-      "liquidado": 8001823.71,
-      "nome": "Manutenção e Operação do Descomplica SP",
-      "orgao": "Secretaria Municipal de Inovação e Tecnologia",
-      "pago": 8001823.71
-    },
-    {
       "cod": "2818",
-      "empenhado": 10950401.2,
+      "empenhado": 12712401.2,
       "liquidado": 9820236.14,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
       "pago": 8286723.26
+    },
+    {
+      "cod": "2403",
+      "empenhado": 9229980.75,
+      "liquidado": 8001823.71,
+      "nome": "Manutenção e Operação do Descomplica SP",
+      "orgao": "Secretaria Municipal de Inovação e Tecnologia",
+      "pago": 8001823.71
     }
   ],
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
-      "empenhado": 558634094.58,
-      "liquidado": 450407327.28,
+      "empenhado": 558597297.03,
+      "liquidado": 457387637.15,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 426026768.6
+      "pago": 430315848.08
     },
     {
       "cod": "08.1.759.1383",
-      "empenhado": 67029179.17,
-      "liquidado": 53850795.29,
+      "empenhado": 68020541.67,
+      "liquidado": 54953202.39,
       "nome": "PMSP-SF/Fundo Especial para a Modernização da Adm. Tributária e da Adm",
-      "pago": 49966482.91
+      "pago": 49966486.98
     },
     {
       "cod": "08.1.752.0626",
-      "empenhado": 39535174.33,
+      "empenhado": 37492867.06,
       "liquidado": 31139600.92,
       "nome": "PMSP-SMT/FUNDO MUNICIPAL DE DESENVOLVIMENTO DE TRANSITO",
       "pago": 28339486.26
@@ -835,16 +835,16 @@
     {
       "cod": "01.2.754.1911",
       "empenhado": 6167617.62,
-      "liquidado": 3905963.56,
+      "liquidado": 4513629.16,
       "nome": "PMSP-SF/PNAFM III Reembolsos - 22.947-4",
       "pago": 3905963.56
     },
     {
       "cod": "09.1.501.9001",
-      "empenhado": 1466455.79,
+      "empenhado": 1667266.07,
       "liquidado": 1030673.57,
       "nome": "Outros Recursos não Vinculados",
-      "pago": 945254.46
+      "pago": 983338.22
     },
     {
       "cod": "08.1.759.8006",
@@ -858,7 +858,7 @@
       "empenhado": 1178252.36,
       "liquidado": 588367.16,
       "nome": "Outros Recursos não Vinculados",
-      "pago": 462936.02
+      "pago": 588367.16
     },
     {
       "cod": "00.1.500.9006",
@@ -871,35 +871,35 @@
   "por_orgao": [
     {
       "cod": "84",
-      "empenhado": 168165158.66,
+      "empenhado": 169096561.58,
       "liquidado": 161063622.33,
       "nome": "Fundo Municipal de Saúde",
-      "pago": 157514039.83
+      "pago": 161063622.33
     },
     {
       "cod": "16",
-      "empenhado": 84931418.98,
+      "empenhado": 85301903.03,
       "liquidado": 67633631.63,
       "nome": "Secretaria Municipal de Educação",
       "pago": 60496969.04
     },
     {
       "cod": "17",
-      "empenhado": 73447483.65,
-      "liquidado": 58007445.71,
+      "empenhado": 74438846.15,
+      "liquidado": 59717518.41,
       "nome": "Secretaria Municipal da Fazenda",
-      "pago": 53872446.47
+      "pago": 53872450.54
     },
     {
       "cod": "13",
       "empenhado": 47649032.1,
-      "liquidado": 33345347.63,
+      "liquidado": 37408401.05,
       "nome": "Secretaria Municipal de Gestão",
       "pago": 33345347.63
     },
     {
       "cod": "87",
-      "empenhado": 39535174.33,
+      "empenhado": 37492867.06,
       "liquidado": 31139600.92,
       "nome": "Fundo Municipal de Desenvolvimento de Trânsito",
       "pago": 28339486.26
@@ -914,20 +914,20 @@
     {
       "cod": "12",
       "empenhado": 27696564.22,
-      "liquidado": 18210531.2,
+      "liquidado": 20101050.38,
       "nome": "Secretaria Municipal das Subprefeituras",
       "pago": 17994341.95
     },
     {
       "cod": "11",
       "empenhado": 27152332.58,
-      "liquidado": 19774930.95,
+      "liquidado": 20085390.38,
       "nome": "Secretaria do Governo Municipal",
-      "pago": 19769884.17
+      "pago": 19774930.95
     },
     {
       "cod": "21",
-      "empenhado": 26824060.59,
+      "empenhado": 26759060.59,
       "liquidado": 16216777.0,
       "nome": "Procuradoria Geral do Município - PGM",
       "pago": 14644568.34
@@ -941,51 +941,51 @@
     },
     {
       "cod": "27",
-      "empenhado": 19136306.99,
+      "empenhado": 19146819.03,
       "liquidado": 15258807.33,
       "nome": "Secretaria Municipal do Verde e do Meio Ambiente",
       "pago": 15258807.33
     },
     {
       "cod": "30",
-      "empenhado": 16371674.33,
-      "liquidado": 14675686.92,
+      "empenhado": 18175839.73,
+      "liquidado": 14717852.32,
       "nome": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
       "pago": 12805794.03
     },
     {
       "cod": "23",
-      "empenhado": 15822655.89,
+      "empenhado": 13651837.35,
       "liquidado": 12079443.3,
       "nome": "Secretaria Municipal de Inovação e Tecnologia",
       "pago": 12079443.3
     },
     {
-      "cod": "5:3",
+      "cod": "5:5:3",
       "empenhado": 10145496.91,
       "liquidado": 5296674.61,
-      "nome": "Instituto de Previdência Municipal de São Paulo",
+      "nome": "órgão 5:5:3",
       "pago": 4745458.72
     },
     {
-      "cod": "4:2",
-      "empenhado": 9312237.92,
+      "cod": "4:4:2",
+      "empenhado": 9176211.92,
       "liquidado": 5952854.83,
-      "nome": "Hospital do Servidor Público Municipal",
-      "pago": 5350108.19
+      "nome": "órgão 4:4:2",
+      "pago": 5952854.83
     }
   ],
   "primeiro_empenho": "2026-01-12",
   "tecnologia": {
-    "empenhado": 675282888.09,
-    "empenhos": 429,
-    "liquidado": 541088834.85,
-    "pago": 509652609.35
+    "empenhado": 674395956.05,
+    "empenhos": 446,
+    "liquidado": 549779217.42,
+    "pago": 514014910.47
   },
   "total": {
-    "empenhado": 676191171.55,
-    "empenhos": 450,
-    "liquidado": 541993043.31,
-    "pago": 510466520.48
+    "empenhado": 675304239.51,
+    "empenhos": 467,
+    "liquidado": 550683425.88,
+    "pago": 514919118.93
   }
 }

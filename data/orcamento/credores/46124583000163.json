@@ -34,12 +34,12 @@
     },
     "2026": {
       "empenhado": 34670822.58,
-      "liquidado": 27516690.07,
-      "pago": 22228780.56,
+      "liquidado": 28586294.23,
+      "pago": 26621279.58,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-06T23:35:15-03:00",
+  "atualizado_em": "2026-12-14T01:59:52-03:00",
   "cnpj": "46124583000163",
   "contratos": [
     {
@@ -51,7 +51,7 @@
       "numero": "170/SMSUB/COGEL/2022",
       "objeto": "Serviços especializados para Implantação e Sustentação do Sistema Integrado de Monitoramento dos Serviços de Zeladoria",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 50235504.72,
+      "pago": 52625583.18,
       "processo": "6012202200102304",
       "publicacao": "2022-11-04",
       "reajustes": 1571844.17,
@@ -68,7 +68,7 @@
       "numero": "157/SMSUB/COGEL/2022",
       "objeto": "Serviços de Sustentação de TIC",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 28136094.13,
+      "pago": 30138514.69,
       "processo": "6012202200081528",
       "publicacao": "2022-11-09",
       "reajustes": 899749.2,
@@ -80,7 +80,7 @@
       "aditamentos": 14613065.13,
       "assinatura": "2024-08-05",
       "empenhado": 18142044.66,
-      "liquidado": 15854725.72,
+      "liquidado": 16924329.88,
       "modalidade": "Pregão",
       "numero": "115/SMSUB/COGEL/2024",
       "objeto": "Contratação de Empresa para Prestação de Serviços Tecnológicos de Sustentação, Manutenção e Evolução do Sistema",
@@ -119,7 +119,7 @@
       "numero": "115/SMSUB/COGEL/2025",
       "objeto": "Contratação de empresa para monitoramento técnico in loco das obras e serviços de infraestrutura urbana realizados por concessionárias e permissionárias nas vias públicas do Município de São Paulo, com apoio de sistema informatizado de otimização que possibilite o registro, o controle e a análise das intervenções, assegurando a conformidade com as normas técnicas e regulamentações municipais vigentes.",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 3404350.12,
+      "pago": 3703953.5,
       "processo": "6012202500224812",
       "publicacao": "2025-12-26",
       "reajustes": 0.0,
@@ -224,10 +224,10 @@
     {
       "cod": "2171",
       "empenhado": 25022369.61,
-      "liquidado": 19692248.38,
+      "liquidado": 20761852.54,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 16535160.88
+      "pago": 18925239.34
     },
     {
       "cod": "1137",
@@ -235,7 +235,7 @@
       "liquidado": 6674735.2,
       "nome": "Pavimentação e Recapeamento de Vias",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 4672314.64
+      "pago": 6674735.2
     },
     {
       "cod": "2341",
@@ -250,38 +250,38 @@
     {
       "cod": "00.1.500.9001",
       "empenhado": 26561019.31,
-      "liquidado": 20841954.87,
+      "liquidado": 21911559.03,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 17556465.92
+      "pago": 19946544.38
     },
     {
       "cod": "00.1.500.0003",
       "empenhado": 8109803.27,
       "liquidado": 6674735.2,
       "nome": "Campo de Marte",
-      "pago": 4672314.64
+      "pago": 6674735.2
     }
   ],
   "por_orgao": [
     {
       "cod": "12",
       "empenhado": 34670822.58,
-      "liquidado": 27516690.07,
+      "liquidado": 28586294.23,
       "nome": "Secretaria Municipal das Subprefeituras",
-      "pago": 22228780.56
+      "pago": 26621279.58
     }
   ],
   "primeiro_empenho": "2026-01-20",
   "tecnologia": {
     "empenhado": 25022369.61,
     "empenhos": 14,
-    "liquidado": 19692248.38,
-    "pago": 16535160.88
+    "liquidado": 20761852.54,
+    "pago": 18925239.34
   },
   "total": {
     "empenhado": 34670822.58,
     "empenhos": 20,
-    "liquidado": 27516690.07,
-    "pago": 22228780.56
+    "liquidado": 28586294.23,
+    "pago": 26621279.58
   }
 }

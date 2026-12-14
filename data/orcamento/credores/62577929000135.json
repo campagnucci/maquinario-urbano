@@ -69,12 +69,12 @@
     },
     "2026": {
       "empenhado": 35339410.2,
-      "liquidado": 28161044.64,
-      "pago": 26322375.64,
+      "liquidado": 29133495.66,
+      "pago": 26358719.92,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-06T23:33:39-03:00",
+  "atualizado_em": "2026-12-14T01:59:17-03:00",
   "cnpj": "62577929000135",
   "contratos": [
     {
@@ -98,7 +98,7 @@
       "aditamentos": 32599645.21,
       "assinatura": "2021-12-30",
       "empenhado": 52657455.57,
-      "liquidado": 49656812.29,
+      "liquidado": 50629263.31,
       "modalidade": "Dispensa de Licitação",
       "numero": "438/SME/2021",
       "objeto": "Serviços de Wi-fi as a service-Waas em 4.850 pontos",
@@ -137,7 +137,7 @@
       "numero": "45/SEGES/2025",
       "objeto": "Aquisição de Solução Tecnológica Integrada de serviço de fornecimento de licença de uso de plataforma LGPD, abrangente, tecnologicamente avançada e integrada, na modalidade Software as a Service (SaaS), combinada com Serviços Profissionais Especializados e Operação Assistida Contínua.",
       "orgao": "Secretaria Municipal de Gestão",
-      "pago": 19884981.32,
+      "pago": 19921325.6,
       "processo": "6013202500081669",
       "publicacao": "2025-12-03",
       "reajustes": 0.0,
@@ -293,7 +293,7 @@
     {
       "cod": "2818",
       "empenhado": 11825008.62,
-      "liquidado": 8825269.75,
+      "liquidado": 9797720.77,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal de Educação",
       "pago": 8825269.75
@@ -304,7 +304,7 @@
       "liquidado": 2279692.8,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal de Gestão",
-      "pago": 2163879.24
+      "pago": 2200223.52
     },
     {
       "cod": "2171",
@@ -334,9 +334,9 @@
     {
       "cod": "00.1.500.9001",
       "empenhado": 15019780.86,
-      "liquidado": 11362436.48,
+      "liquidado": 12334887.5,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 11233823.12
+      "pago": 11270167.4
     }
   ],
   "por_orgao": [
@@ -350,7 +350,7 @@
     {
       "cod": "16",
       "empenhado": 11825008.62,
-      "liquidado": 8825269.75,
+      "liquidado": 9797720.77,
       "nome": "Secretaria Municipal de Educação",
       "pago": 8825269.75
     },
@@ -359,7 +359,7 @@
       "empenhado": 2897287.08,
       "liquidado": 2279692.8,
       "nome": "Secretaria Municipal de Gestão",
-      "pago": 2163879.24
+      "pago": 2200223.52
     },
     {
       "cod": "12",
@@ -380,13 +380,13 @@
   "tecnologia": {
     "empenhado": 35339410.2,
     "empenhos": 18,
-    "liquidado": 28161044.64,
-    "pago": 26322375.64
+    "liquidado": 29133495.66,
+    "pago": 26358719.92
   },
   "total": {
     "empenhado": 35339410.2,
     "empenhos": 18,
-    "liquidado": 28161044.64,
-    "pago": 26322375.64
+    "liquidado": 29133495.66,
+    "pago": 26358719.92
   }
 }
