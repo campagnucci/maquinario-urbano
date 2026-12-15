@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-15T04:04:49-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "educação"
+    ],
+    "justificativa": "Entra no radar como compra de TI pelo poder público, mas o valor baixo e o objeto de capacitação tornam o impacto limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Procuradoria Geral do Município contratou por cerca de R$ 27 mil por ano 20 licenças de uma plataforma online de cursos em tecnologia e análise de dados para capacitar seus servidores. É uma compra pequena e de rotina, com apenas efeito tangencial.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-15T03:54:47-03:00",
+  "data": "2026-12-14",
+  "documento": "170775389",
+  "edicao": "Ano 71 / 320 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170775389",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 170775389 · Procuradoria Geral do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n36\nContratado(a)\nAOVS SISTEMAS DE INFORMÁTICA SA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n05555382000133\nData da Assinatura\n11/12/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nPROCESSO SEI Nº 6021.2024/0073782-5 FUNDAMENTAÇÃO LEGAL: Artigo 74, inciso III, alínea \"f\", combinado com seu §3º, da Lei Federal nº 14.133/2021, regulamentada no âmbito deste Município pelo Decreto Municipal nº 62.100/2022. OBJETO: Aquisição de 20 (vinte) licenças de plataforma de aprendizagem online na área de tecnologia da informação e ciência & análise de dados, para atender às demandas de capacitação técnica dos agentes públicos da Procuradoria Geral do Município. CONTRATANTE: PROCURADORIA GERAL DO MUNICÍPIO. CONTRATADA: AOVS SISTEMAS DE INFORMÁTICA S.A - CNPJ Nº 05.555.382/0001-33. VALOR TOTAL DO CONTRATO: Valor anual de R$27.000,00 (vinte e sete mil reais). DOTAÇÃO ONERADA: 21.10.03.126.4002.2818.3.3.90.40.00.00.1.500.9001.0.20.01. NOTA DE EMPENHO: 105.048/2026.\nData de Publicação\n14/12/2026\nÍntegra do Contrato (Número do Documento SEI)\n170775209",
+  "tipo": "ato",
+  "titulo": "PROCESSO SEI Nº 6021.2024/0073782-5 FUNDAMENTAÇÃO LEGAL: Artigo 74, inciso III, alínea \"f\", combinado com seu §3º, da Lei Federal nº 14.133/2021, regulamentada no âmbito deste Município pelo Decreto Municipal nº 62.100/2022. OBJETO: Aquisição de 20 (vinte) licenças de plataforma de aprendizagem onli",
+  "unidade": "PGM/CGGM/SAF/Divisão de Compras e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?CT854eDmcbZRbq_mAMutxupOuXgO_QRIBfWRKKu2wuutVqNmeQcZvNQaWeU_qmiXdZOoZmtxoOEfd2CtXwWG_y7gyHvyDt4FII1OykgOA4iBvs_sDbU3CRSDWbq-SXaQ",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-15T03:59:13-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de compra de equipamentos de comunicação digital pelo poder público, mas o impacto é limitado e o texto é um esclarecimento técnico de rotina do pregão, sem mudança de regras ou tratamento de dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo está contratando o aluguel de 111 rádios digitais de comunicação para seus servidores, com a empresa responsável por regularizar as frequências na Anatel. Este documento apenas responde dúvidas técnicas de uma empresa interessada no pregão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-15T03:54:52-03:00",
+  "data": "2026-12-15",
+  "documento": "170825711",
+  "edicao": "Ano 71 / 321 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digitais"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170825711",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Outras (NP) · doc. 170825711 · Secretaria de Governo Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nResposta ao Pedido de Esclarecimento\nSíntese (Texto do Despacho)\nA manifestação contempla os novos questionamentos apresentados pela empresa, mantendo os esclarecimentos anteriormente prestados e acrescentando as informações técnicas pertinentes.PREGÃO ELETRÔNICO Nº 925056-235/2026-SGMPROCESSO SEI Nº 6011.2026/0002810-6ASSUNTO: Esclarecimentos técnicos complementares - locação de 111 rádios comunicadores digitaisEm atenção à manifestação técnica complementar apresentada pela empresa IDEAL RÁDIOS DO BRASIL LTDA., referente ao Pregão Eletrônico em epígrafe, seguem os esclarecimentos:1. INFRAESTRUTURA DE RADIOFREQUÊNCIA E COBERTURA DO EDIFÍCIOMantém-se o esclarecimento anteriormente prestado. Conforme estabelecido no item 6 do Termo de Referência, a solução deverá proporcionar comunicação adequada nos locais de utilização indicados pela Administração, não integrando o objeto da contratação o fornecimento de infraestrutura adicional destinada à ampliação ou ao reforço da cobertura de radiofrequência.A título de contextualização, informa-se que a solução atualmente utilizada pela Prefeitura opera com rádios digitais DMR, em comunicação direta entre os terminais (SIMPLEX), sem utilização de estações repetidoras ou infraestrutura adicional de cobertura.A verificação do funcionamento deverá observar os locais de utilização indicados pela Administração, nos termos das condições previstas no Termo de Referência.2. QUANTIDADE DE CANAIS, GRUPOS E CAPACIDADE DE COMUNICAÇÃO SIMULTÂNEAMantém-se o esclarecimento anteriormente prestado: inicialmente, cada uma das 9 (nove) unidades deverá possuir um canal de comunicação independente, podendo determinadas unidades compartilhar canais adicionais. Durante a vigência contratual, poderão ser solicitadas inclusões ou alterações de canais, conforme as necessidades operacionais da Administração, nos termos dos itens 3 e 5 do Termo de Referência.Para fins de esclarecimento, a programação de grupos de comunicação nos equipamentos permite organizar a comunicação entre os usuários das respectivas unidades. A definição de canais independentes, contudo, não estabelece, por si só, uma quantidade específica de conversações independentes simultâneas.O Termo de Referência prevê comunicação individual e em grupo, não estabelecendo quantitativo específico de comunicações simultâneas independentes.3. FREQUÊNCIAS DE OPERAÇÃO E REGULARIZAÇÃO PERANTE A ANATELMantém-se integralmente a resposta anteriormente encaminhada.A Prefeitura não dispõe de frequências autorizadas para utilização no objeto desta contratação. Conforme estabelecido no Termo de Referência, caberá à contratada adotar todas as providências necessárias à regularização da solução perante a ANATEL, incluindo os procedimentos técnicos, autorizações, licenças e respectivos custos, observada a regulamentação aplicável.A documentação comprobatória deverá ser apresentada antes do início da operação, quando exigível.4. PRAZO DE IMPLANTAÇÃO E CONDIÇÕES PARA INÍCIO DA OPERAÇÃOMantém-se o esclarecimento anteriormente prestado. Os prazos e as condições de implantação deverão observar o disposto no item 10 do Termo de Referência, que estabelece o prazo máximo de 5 (cinco) dias úteis, contados da assinatura do contrato, para disponibilização dos equipamentos, não havendo previsão de prorrogação automática.A Ordem de Início será emitida somente após a conclusão da implantação e a comprovação do pleno funcionamento dos 111 (cento e onze) equipamentos.Os critérios de avaliação e aceite inicial estão expressamente estabelecidos no item 10.1 do Termo de Referência, não sendo exigidos parâmetros técnicos adicionais aos nele previstos.Ressalta-se que o início da operação deverá observar a apresentação da documentação comprobatória da regularização perante a ANATEL, quando exigível, conforme previsto no Termo de Referência.Dessa forma, permanecem válidos os esclarecimentos anteriormente apresentados, complementados pelas informações acima, observadas as disposições do edital e do Termo de Referência.\nAnexo I (Número do Documento SEI)\n170822021\nData de Publicação\n15/12/2026",
+  "tipo": "ato",
+  "titulo": "A manifestação contempla os novos questionamentos apresentados pela empresa, mantendo os esclarecimentos anteriormente prestados e acrescentando as informações técnicas pertinentes.PREGÃO ELETRÔNICO Nº 925056-235/2026-SGMPROCESSO SEI Nº 6011.2026/0002810-6ASSUNTO: Esclarecimentos técnicos complement",
+  "unidade": "Departamento de Compras, Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?jK8geetRMY38O0V0BnInXlekh4u8xH3dDAV_19JoRIjyH3yDPbv-n_pUh6I1TJaVy35XJqcATNqAW7BD_UCbg0FJ7KmHlhZpYQWWG8ln1VY-wxv0xKSwQXx6CztizlDT",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-15T04:03:12-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata-se de uma compra de TI da prefeitura com sistemas digitais e fiscalização tecnológica de moradias, embora o texto seja apenas uma retificação e não informe o valor do contrato.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Habitação corrigiu o nome de uma licitação de tecnologia, que passou de pregão para concorrência. A compra inclui manter os sistemas do programa habitacional HabitaSampa e uma solução tecnológica para fiscalizar imóveis de habitação popular.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-15T03:54:47-03:00",
+  "data": "2026-12-14",
+  "documento": "170716802",
+  "edicao": "Ano 71 / 320 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170716802",
+  "orgao_autor": "Secretaria Municipal de Habitação",
+  "original": {
+    "texto": "PROCESSO SEI Nº 6014.2026/0008432-0\nCONCORRÊNCIA N. 10/SEHAB/2026\nOBJETO: PRESTAÇÃO DE SERVIÇOS ESPECIAIS DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO, EM LOTE ÚNICO: ITEM 01 - DESENVOLVIMENTO E MANUTENÇÃO DOS SISTEMAS DO ECOSSISTEMA HABITASAMPA; ITEM 02 - SERVIÇOS DE APOIO À FISCALIZAÇÃO DE ATIVOS DE HABITAÇÃO DE INTERESSE SOCIAL (HIS) E DE HABITAÇÃO DE MERCADO POPULAR (HMP), MEDIANTE IMPLANTAÇÃO E OPERAÇÃO DE SOLUÇÃO TECNOLÓGICA INTEGRADA.\nComunicado de Rerratificação\nI - Nathan Moreira Viana da Costa, na condição de diretor de licitações, RETIFICA:\na) No Aviso de licitação n. 170686029, onde se lê \" PREGÃO ELETRÔNICO N. 10/SEHAB/2026\" leia-se \"CONCORRÊNCIA N. 10/SEHAB/2026\".\nb) No Comunicado n. 170686116, onde se lê \"PREGÃO ELETRÔNICO N. 10/SEHAB/2026\" leia-se \"CONCORRÊNCIA N. 10/SEHAB/2026\".\nII - Os demais atos ficam ratificados.\nSão Paulo, na data da assinatura eletrônica.",
+    "titulo": "PRESTAÇÃO DE SERVIÇOS ESPECIAIS DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO, EM LOTE ÚNICO: ITEM 01 - DESENVOLVIMENTO E MANUTENÇÃO DOS SISTEMAS DO ECOSSISTEMA HABITASAMPA; ITEM 02 - SERVIÇOS DE APOIO À FISCALIZAÇÃO DE ATIVOS DE HABITAÇÃO DE INTERESSE SOCIAL (HIS) E DE HABITAÇÃO DE MERCADO POPULAR (HMP"
+  },
+  "referencia": "Comunicado · doc. 170716802 · Secretaria Municipal de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "PROCESSO SEI Nº 6014.2026/0008432-0\nCONCORRÊNCIA N. 10/SEHAB/2026\nOBJETO: PRESTAÇÃO DE SERVIÇOS ESPECIAIS DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO, EM LOTE ÚNICO: ITEM 01 - DESENVOLVIMENTO E MANUTENÇÃO DOS SISTEMAS DO ECOSSISTEMA HABITASAMPA; ITEM 02 - SERVIÇOS DE APOIO À FISCALIZAÇÃO DE ATIVOS DE HABITAÇÃO DE INTERESSE SOCIAL (HIS) E DE HABITAÇÃO DE MERCADO POPULAR (HMP), MEDIANTE IMPLANTAÇÃO E OPERAÇÃO DE SOLUÇÃO TECNOLÓGICA INTEGRADA.\nComunicado de Rerratificação\nI - Nathan Moreira Viana da Costa, na condição de diretor de licitações, RETIFICA:\na) No Aviso de licitação n. 170686029, onde se lê \" PREGÃO ELETRÔNICO N. 10/SEHAB/2026\" leia-se \"CONCORRÊNCIA N. 10/SEHAB/2026\".\nb) No Comunicado n. 170686116, onde se lê \"PREGÃO ELETRÔNICO N. 10/SEHAB/2026\" leia-se \"CONCORRÊNCIA N. 10/SEHAB/2026\".\nII - Os demais atos ficam ratificados.\nSão Paulo, na data da assinatura eletrônica.",
+  "tipo": "ato",
+  "titulo": "Prestação de serviços especiais de tecnologia da informação e comunicação, em lote único: Item 01 - Desenvolvimento e manutenção dos sistemas do ecossistema HabitaSampa; Item 02 - Serviços de apoio à fiscalização de ativos de Habitação de Interesse Social (HIS) e de Habitação de Mercado Popular (HMP",
+  "unidade": "Divisão de Licitação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6mj5YJGMvOqFshk0TAD6DgAIbJSnO3foVhMOHMF9OmdNt-shfZqO5RIEq3ut2sqwk_bpuFaWhF5Lbo-gLbbP8xjRh9FFTFnLK6joeOS1pKaYa5qKc_YA4Xg_nsaT9-_k",
+  "url_pdf": null,
+  "valor": null
+}

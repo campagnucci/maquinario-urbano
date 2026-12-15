@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-15T04:02:24-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma convocação de reunião sobre infraestrutura de transporte, e a menção à tecnologia é tangencial, sem componente de dados, vigilância, software ou compra de TI descrito.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria de Mobilidade convoca uma reunião virtual do conselho de trânsito e transporte para apresentar um novo sistema de transporte sobre trilhos. O encontro discute o traçado, as obras previstas e os desafios de implantação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-15T03:54:47-03:00",
+  "data": "2026-12-14",
+  "documento": "170684723",
+  "edicao": "Ano 71 / 320 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170684723",
+  "orgao_autor": "Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "original": {
+    "texto": "CONVOCAÇÃO DE REUNIÃO - CONSELHO MUNICIPAL DE TRÂNSITO E TRANSPORTE - CMTT\nO Secretário Municipal de Mobilidade Urbana e Transporte, na condição de Presidente do Conselho Municipal de Trânsito e Transporte - CMTT vem pelo presente convocar os conselheiros e convidar toda população interessada para participar da 88ª REUNIÃO ORDINÁRIA DO CONSELHO MUNICIPAL DE TRÂNSITO E TRANSPORTE, que será realizada através da ferramenta Microsoft TEAMS, no dia 18/12/2026, sexta-feira, das 09h30 às 12h30.\nPara participar, encaminhamos o link: https://teams.microsoft.com/meet/26853263590550?p=u2uvbDGWYaiHVddbea\nInformes:\nPauta:\n\"Bonde São Paulo (VLE) - Características do Projeto, Benefícios para a Mobilidade e Intervenções Urbanas\"\nApresentação do projeto Bonde São Paulo (VLE), abordando suas principais características, os motivos que fundamentaram a escolha da tecnologia, os benefícios esperados para o transporte público e sua integração com os demais modais. Serão discutidos também os estudos técnicos que embasam a proposta, as intervenções urbanas previstas ao longo do trajeto e os principais desafios relacionados à implantação e à operação do novo sistema.",
+    "titulo": "CONVOCAÇÃO DE REUNIÃO - CONSELHO MUNICIPAL DE TRÂNSITO E TRANSPORTE - CMTT"
+  },
+  "referencia": "Convocação · doc. 170684723 · Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Convocação",
+  "texto": "CONVOCAÇÃO DE REUNIÃO - CONSELHO MUNICIPAL DE TRÂNSITO E TRANSPORTE - CMTT\nO Secretário Municipal de Mobilidade Urbana e Transporte, na condição de Presidente do Conselho Municipal de Trânsito e Transporte - CMTT vem pelo presente convocar os conselheiros e convidar toda população interessada para participar da 88ª REUNIÃO ORDINÁRIA DO CONSELHO MUNICIPAL DE TRÂNSITO E TRANSPORTE, que será realizada através da ferramenta Microsoft TEAMS, no dia 18/12/2026, sexta-feira, das 09h30 às 12h30.\nPara participar, encaminhamos o link: https://teams.microsoft.com/meet/26853263590550?p=u2uvbDGWYaiHVddbea\nInformes:\nPauta:\n\"Bonde São Paulo (VLE) - Características do Projeto, Benefícios para a Mobilidade e Intervenções Urbanas\"\nApresentação do projeto Bonde São Paulo (VLE), abordando suas principais características, os motivos que fundamentaram a escolha da tecnologia, os benefícios esperados para o transporte público e sua integração com os demais modais. Serão discutidos também os estudos técnicos que embasam a proposta, as intervenções urbanas previstas ao longo do trajeto e os principais desafios relacionados à implantação e à operação do novo sistema.",
+  "tipo": "ato",
+  "titulo": "Convocação de reunião - Conselho Municipal de Trânsito e Transporte - CMTT",
+  "unidade": "Gabinete do Secretário",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?okdcc0AqY2mlD7xr2eseQEGG0ej6-h9Opg_ukPnbGobqZNG6l2uS7155xsC5DMw9rhcKJfdLCvepbpE_JldGPn0v-VEyMR07j4Mf9jZc_kZE52CZOdMXa-yB2hDYmQJv",
+  "url_pdf": null,
+  "valor": null
+}

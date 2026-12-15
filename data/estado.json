@@ -1,29 +1,29 @@
 {
   "camara": {
-    "atualizados": 0,
-    "coletados": 0,
+    "atualizados": 2,
+    "coletados": 83,
     "erro": null,
     "janela": [
-      "2026-12-12",
-      "2026-12-14"
+      "2026-12-13",
+      "2026-12-15"
     ],
-    "novos": 0,
+    "novos": 1,
     "status": "ok",
-    "ultima_coleta": "2026-12-14",
-    "ultima_execucao": "2026-12-14T01:36:56-03:00"
+    "ultima_coleta": "2026-12-15",
+    "ultima_execucao": "2026-12-15T03:50:02-03:00"
   },
   "doc": {
     "atualizados": 0,
-    "coletados": 0,
+    "coletados": 2319,
     "erro": null,
     "janela": [
-      "2026-12-12",
-      "2026-12-14"
+      "2026-12-13",
+      "2026-12-15"
     ],
-    "novos": 0,
+    "novos": 191,
     "status": "ok",
-    "ultima_coleta": "2026-12-14",
-    "ultima_execucao": "2026-12-14T01:37:32-03:00"
+    "ultima_coleta": "2026-12-15",
+    "ultima_execucao": "2026-12-15T03:54:45-03:00"
   },
   "orcamento": {
     "chamadas": 550,
@@ -38,10 +38,10 @@
     "erro": "pncp: servidor indisponível (pncp.gov.br indisponível nesta execução (falhas seguidas))",
     "janela": [
       "2026-12-09",
-      "2026-12-14"
+      "2026-12-15"
     ],
     "status": "erro",
     "ultima_coleta": "2026-12-10",
-    "ultima_execucao": "2026-12-14T01:37:00-03:00"
+    "ultima_execucao": "2026-12-15T03:50:24-03:00"
   }
 }

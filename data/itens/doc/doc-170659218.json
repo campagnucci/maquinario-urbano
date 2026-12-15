@@ -1,0 +1,39 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-15T03:57:43-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de processo individual que só cancela saldo não utilizado, sem criar ou mudar política de dados ou tecnologia, por isso fica de fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O Instituto de Previdência Municipal cancelou o saldo que ainda restava de um contrato de R$ 143 mil com a Dataprev, empresa federal de tecnologia. O contrato era para cruzar dados do sistema de registros civis, mas o ato em si é apenas um ajuste financeiro de rotina.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-15T03:54:52-03:00",
+  "data": "2026-12-15",
+  "documento": "170659218",
+  "edicao": "Ano 71 / 321 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170659218",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "referencia": "Despacho Autorizatório · doc. 170659218 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Processo SEI nº 6310.2024/0006886-0\nAssunto: Cancelamento dos saldos da Nota de Empenho nº 95/2026 - Empresa de Tecnologia e Informações da Previdência S.A. (Dataprev) e da respectiva Nota de Reserva nº 70/2026\nDESPACHO:\nI - À vista dos elementos constantes nos autos, com fundamento no art. 2º do Decreto Municipal nº 65.708, de 12 de novembro de 2026, e nos termos da competência delegada pela Portaria IPREM nº 43/2024, AUTORIZO o cancelamento do saldo da Nota de Empenho nº 95/2026, emitida em favor da Empresa de Tecnologia e Informações da Previdência S.A. (Dataprev), inscrita no CNPJ/MF sob o nº 42.422.253/0001-01, vinculada ao Contrato nº 035/2024.S (doc. SEI nº 111388198) e da respectiva reserva de recursos, cujo objeto é a prestação de serviços estratégicos de solução de tecnologia da informação (TI) para o Batimento de Dados do Sistema de Informações do Registro Civil (SIRC), conforme especificação abaixo:\nNota de Reserva nº 70/2026 (doc. SEI nº 170667525) e Nota de Empenho nº 95/2026 (doc. SEI nº 150147902), no valor total de R$ 143.829,25 (cento e quarenta e três mil, oitocentos e vinte e nove reais e vinte e cinco centavos), em conformidade com o saldo a liquidar constante no extrato de empenho (doc. SEI nº 170660716).\nII - Publique-se.\nIII - Após, ao IPREM/CAF/DOF (Departamento de Orçamento e Finanças) para providências subsequentes.",
+  "tipo": "ato",
+  "titulo": "Cancelamento dos saldos da Nota de Empenho nº 95/2026 - Empresa de Tecnologia e Informações da Previdência S.A. (Dataprev) e da respectiva Nota de Reserva nº 70/2026",
+  "unidade": "Departamento de Contabilidade",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?TYz8SZgUpIAcTVUfEiqz3UF7Cs4hReofKMXOM7PVsadSM4WP7_tgPCdPpLvEQGcpNoRSNvaQLsDSg48g3AcCVAIDb5fMz4Ht3SgnBh0GLkxfeRpcK5D6NqqSa9CQA5Q_",
+  "url_pdf": null,
+  "valor": null
+}

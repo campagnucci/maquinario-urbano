@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-15T04:03:33-03:00",
+    "etiquetas": [
+      "educação",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de equipamento de tecnologia para a rede escolar municipal, mas em escala pequena e sem efeito amplo sobre dados ou direitos da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Educação convocou a empresa JR Utilidades para assinar contrato de compra de 3 tablets para escolas. É uma aquisição pequena, sem valor informado no texto.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-15T03:54:47-03:00",
+  "data": "2026-12-14",
+  "documento": "170731940",
+  "edicao": "Ano 71 / 320 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "conectividade",
+      "tablet*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170731940",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Convocação · doc. 170731940 · Secretaria Municipal da Educação",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Convocação",
+  "texto": "SME/CODAE\nCONVOCAÇÃO\nProcesso SEI 6016.2026/0095777-5\nContratação nº 96/SME/CODAE/2026 - Nota de Empenho nº 128521/2026\nFica convocada a empresa abaixo relacionada para, no prazo de 03 (três) dias úteis, contados da data de publicação desta convocação, para assinatura do Contrato em instrumento substitutivo - Nota de Empenho.\nPara a assinatura, a contratada deverá apresentar as certidões que comprovem a regularidade fiscal, trabalhista e administrativa, conforme exigido na Instrução Normativa TCM/SP nº 02/2019.\nOs documentos poderão ser entregues junto a SME/CODAE - Coordenadoria de Alimentação Escolar, por meio eletrônico nos e-mails:\n- karina.costacurta@sme.prefeitura.sp.gov.br.\n- renata.daraujo@sme.prefeitura.sp.gov.br.\nInformamos que o endereço eletrônico da empresa deve ser o mesmo que consta na proposta apresentada e do Contrato.\nO prazo estabelecido poderá ser prorrogado por igual período, se solicitado, justificado e autorizado pela administração.\nCONTRATADA: JR Utilidades Ltda, CNPJ nº 44.801.853/0001-06.\nOBJETO: aquisição de 03 unidades de Tablet PC, Processador: Octa-Core; Memória RAM: mínimo de 8 GB; Armazenamento interno: mínimo de 256 GB; Tela: mínimo de 11 polegadas; Resolução de imagem: mínimo de 2560 x 1600 pixels; Conectividade: Wi‑Fi e Bluetooth; Conexões: porta USB; Sistema Operacional: Android 9.0 ou superior.",
+  "tipo": "ato",
+  "titulo": "aquisição de 03 unidades de Tablet PC, Processador: Octa-Core; Memória RAM: mínimo de 8 GB; Armazenamento interno: mínimo de 256 GB; Tela: mínimo de 11 polegadas; Resolução de imagem: mínimo de 2560 x 1600 pixels; Conectividade: Wi‑Fi e Bluetooth; Conexões: porta USB; Sistema Operacional: Android 9.",
+  "unidade": "Divisão de Gestão e Contratos da Alimentação Escolar",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wPJN3j8fiXtYU4cSq0iM-nlbRFpV9DtLkXUUFKHgKmnkg4ttun1fLjXDbcau3YRPUmst7ecSyZOutv2JFbQTxbAafQz3IABEa2dFFdWbHArEDHY21Btbznpe6uhkJNQ0",
+  "url_pdf": null,
+  "valor": null
+}

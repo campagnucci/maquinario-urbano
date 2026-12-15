@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-15T03:58:17-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra de tecnologia de inteligência artificial pelo poder público municipal, com efeito real, embora de escala limitada e sem valor informado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Gestão autorizou a compra direta de 30 licenças de uso do Claude, uma ferramenta de inteligência artificial generativa, para a prefeitura. O valor não aparece no despacho e a compra é limitada a 30 usuários.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-15T03:54:52-03:00",
+  "data": "2026-12-15",
+  "documento": "170763520",
+  "edicao": "Ano 71 / 321 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "licencas de uso",
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170763520",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho Autorização · doc. 170763520 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "PROCESSO: 6013.2026/0008447-3\nINTERESSADO: Secretaria Municipal de Gestão.\nASSUNTO: Despacho de abertura de dispensa eletrônica.\nOBJETO: Contratação de 30 licenças de uso da plataforma de inteligência artificial generativa Claude - Plano Team.\nDESPACHO\nI - À vista dos elementos contidos no presente processo, com fundamento na Lei Federal n.º 14.133/2021, nos Decretos Municipais nº 62.100/2022 e n.º 62.208/2023, no exercício da competência a mim delegada pelo artigo 4º, Inciso I, alínea \"b\" da Portaria SEGES nº 110/2024, APROVO o AVISO DE DISPENSA ELETRÔNICA (doc. SEI n.º 170737476) e o Termo de Referência (doc. SEI n.º 169880592), bem como AUTORIZO a abertura de procedimento de contratação direta, na modalidade DISPENSA ELETRÔNICA, visando a contratação de 30 licenças de uso da plataforma de inteligência artificial generativa Claude - Plano Team.\nII - Para a condução da dispensa eletrônica, face a delegação prevista no artigo 4º, inciso I, alínea \"c\", da Portaria SEGES nº 110/2024, indico como responsável o(a) servidor(a), Sandra Santana Sales - RF 748.157-8.\nIII - Publique-se.\nIV - Após, encaminhe-se à SEGES/COBES/CPL-3 para prosseguimento.",
+  "tipo": "ato",
+  "titulo": "Contratação de 30 licenças de uso da plataforma de inteligência artificial generativa Claude - Plano Team.",
+  "unidade": "Coordenadoria de Gestão de Bens e Serviços",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?GTpaf_W4n9cfSXwsKj3uHljKsoqtR2qMvOyuTuU-nfU-pAgqxMce1OPm-nCQ3UN5m8dQTjI7Oljc0WJxecEW2Ke-PA23byQhdp_chHM1pjzShJ6IQ6qRKZ4_63yna0vn",
+  "url_pdf": null,
+  "valor": null
+}

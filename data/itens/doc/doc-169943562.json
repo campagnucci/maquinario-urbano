@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-15T04:01:20-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI com componente de software de gestão de impressão, mas se trata de pagamento de rotina de uma despesa já feita, de valor moderado e efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde autorizou o pagamento de R$ 493 mil à empresa Sonda Procwork por serviços de impressão, cópias e digitalização de novembro de 2025. O pacote inclui impressoras, manutenção e um software que controla quanto cada equipamento imprime.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-15T03:54:47-03:00",
+  "data": "2026-12-14",
+  "documento": "169943562",
+  "edicao": "Ano 71 / 320 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "informatica",
+      "digitalizacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-169943562",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 169943562 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2026/0001532-0, em especial da manifestação do SMS/CTIC e da Coordenadoria Jurídica desta Pasta, com fundamento no artigo 5º do Decreto nº 57.630/17 e no art. 3º do Decreto nº 57.630, de 2017, combinado com o art. 37 da Lei nº 4.320, de 1964, RECONHEÇO e AUTORIZO, a título de Despesa de Exercicio Anterior, o pagamento em favor da pessoa jurídica de direito privado SONDA PROCWORK INFORMATICA LTDA., inscrita no CNPJ sob nº 08.733.698/0001-66, no valor de R$ 493.335,44 (quatrocentos e noventa e três mil trezentos e trinta e cinco reais e quarenta e quatro centavos) (doc. 163306071), referente à prestação de serviços de solução continuada de impressão, cópias e digitalização (OUTSOURCING), com o fornecimento e instalação de equipamentos de impressoras e multifuncionais com tecnologia laser ou led, monocromático (preto e branco), policromático (colorida), bem como solução de softwares de gerenciamento e contabilização (BILHETAGEM) de impressão, com provimento de todos os suprimentos originais, incluindo papel branco e tonner, técnicos em manutenção on-site, manutenção preventiva e corretiva dos equipamentos com substituição de peças, componentes e insumos originais, na modalidade de contratação de locação de equipamento mais página impressa, conforme Fatura de Locação nº 3.892 (148949974) e nº 141.322 (148950148), durante o período do mês de NOVEMBRO de 2025.\nII. Publique-se.\nIII. Condiciona-se o pagamento à atualização e validade de toda a documentação jurídico-fiscal da empresa, caso necessário, observando-se a recomendação da Assessoria Jurídica.\nIV. Após, à CFO para as providências de processamento da DEA, atendendo-se aos apontamentos da COJUR/SMS.\nV. Em seguida, para a unidade de origem, para que providencie o relatório de ocorrência necessário à eventual apuração de responsabilidade por possível despesa sem empenho, nos termos do art. 7º da Portaria SMS nº 66/2018.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2026/0001532-0, em especial da manifestação do SMS/CTIC e da Coordenadoria Jurídica desta Pasta, com fundamento no artigo 5º do Decreto nº 57.630/17 e no art. 3º do Decreto nº 57.630, de 2017, combinado com o art. 37 da Lei nº 4.320, de 1964, RECONHEÇO",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?f6ycwdryXOgQj-kDnuBk8P0v36QZcyncKh3-abOKcro5FInIyOQSE4lW4J4tWIZMQW3HNxHpvr_5sPNYniOXlR-Rz0ZO-uTr7jiIsWwjS5Fa6vb0TP4e2NoWqv10__cR",
+  "url_pdf": null,
+  "valor": null
+}
