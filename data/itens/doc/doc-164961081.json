@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-16T01:28:01-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho individual de rotina sobre processo de multa de uma empresa específica, sem política, compra ou uso de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho da Subprefeitura da Vila Prudente sobre uma multa aplicada a uma empresa de consultoria em informática. A prefeitura aceitou licenças emitidas eletronicamente, mas manteve a multa por falta de licença na data da autuação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-16T01:26:45-03:00",
+  "data": "2026-12-16",
+  "documento": "164961081",
+  "edicao": "Ano 71 / 322 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-164961081",
+  "orgao_autor": "Subprefeitura da Vila Prudente",
+  "referencia": "Despacho Parcialmente Deferido · doc. 164961081 · Subprefeitura da Vila Prudente",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Parcialmente Deferido",
+  "texto": "6060.2026/0003169-4 - Multas: cancelamento\nDespacho Parcialmente Deferido\nInteressados: E-IT TECHNOLOGIES CONSULTORIA DE INFORMATICA LTDA\nDESPACHO: Considerando os elementos constantes no presente, em especial a manifestação da Fiscal de Posturas Municipais (documento 164873576), DEFIRO PARCIALMENTE o pedido inicial, aceitando apresentação dos Autos de Licença de Funcionamento emitidos eletronicamente, considerando atendido o Auto de Fiscalização/Intimação 06-01.015.707-6 nos termos da Lei 16.402/16 e Decreto 57.443/16; indefiro o pedido de cancelamento do AM 06-241.676-6, mantendo-o por não possuir a licença de funcionamento na data da lavratura do Auto de Multa, nos termos da Lei 16.402/16 e Decreto 57.443/16.",
+  "tipo": "ato",
+  "titulo": "6060.2026/0003169-4 - Multas: cancelamento",
+  "unidade": "Supervisão Técnica de Fiscalização",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6uI3rDHJtXYBNkE12PpQyBx30Yu9U43XwnSA5GXd6Sspn0CapbCiB1tVwM_HFEamUiANhC3q5uq9_8-w2Ln0hg8N-XMZFf8gs2bu_Hy-4rw7q2VLNxBqk8TXLorJbV3s",
+  "url_pdf": null,
+  "valor": null
+}

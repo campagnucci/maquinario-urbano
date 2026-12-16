@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-16T01:29:20-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de despacho de processo individual de tributo, sem componente de política pública de tecnologia; a menção ao sistema GBF é apenas o canal de emissão de um documento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Decisão individual da Secretaria da Fazenda que encerra um pedido de isenção de imposto (ITBI) sobre um imóvel específico, com orientações para emitir a declaração pelo sistema online da prefeitura. Não cria nem altera regra geral.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-16T01:26:45-03:00",
+  "data": "2026-12-16",
+  "documento": "170915509",
+  "edicao": "Ano 71 / 322 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170915509",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Decisão · doc. 170915509 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decisão",
+  "texto": "Referência:\nProcesso 6017.2026/0086925-1\nAssunto:\nNão Incidência do ITBI-IV\nInteressado:\nMÁRCIO MILAN AGROPECUÁRIA LTDA.\nCPF/CNPJ:\n69.825.887/0001-53\nFato Gerador:\n2026\nSQL:\n072.012.2172-0\nDECISÃO:\n1. À vista dos elementos e informações constantes dos autos, ENCERRAMOS o pedido de reconhecimento de não incidência do ITBI-IV, efetuado por MÁRCIO MILAN AGROPECUÁRIA LTDA., pelas razões a seguir elencadas:\n1.1 Nos termos da Instrução Normativa SF/SUREM nº 13/2018, a declaração de não incidência do ITBI-IV para os casos previstos em seu art.12, desde 01/10/2018, deverão ser emitidas diretamente pelo Sistema de Gestão de Benefícios Fiscais (GBF) (NÃO CONFUNDIR COM O SISTEMA DE DECLARAÇÃO DE IMUNIDADE - SDI);\n1.2 As declarações de não incidência podem ser emitidas pelo Sistema de Gestão de Benefícios Fiscais (GBF), constante na página da Prefeitura de São Paulo.\n> https://www.capital.sp.gov.br/\n> “Fazenda”\n> “ITBI (Transmissão de Imóveis)”\n> “Não-Incidência”\n1.3 Informamos que o número de cadastro atual do imóvel (SQL) é o 072.012.2172-0, correspondente ao apartamento 31, da Alameda Barros, n. 122.\n1.4 Apresentar a Declaração diretamente no Cartório de Registro de Imóveis.\n1.4 Caso não obtenha sucesso na emissão da declaração, acesse o “Fale Conosco” da prefeitura, no site: https://www.prefeitura.sp.gov.br/cidade/secretarias/fazenda/servicos/itbi/index.php?p=29197.\n2. Fundamento Legal: Arts. 1, 2, 3, 4, 7, 10, 12, 15 e 16 da Lei 11.154/91. Arts. 36 e 37 do Código Tributário Nacional. Ato Declaratório Interpretativo SF/SUREM n. 01/2018.\n3. Intime-se o contribuinte da presente decisão mediante a publicação no Diário Oficial da Cidade-DOC, conforme dispõe o art 28, inciso I, da Lei Municipal nº 14.107, de 12/12/2005 e art. 1º do decreto 54.464/2013.\n4. Prazo para impugnação: 30 dias da data da notificação desta decisão, a ser protocolado por meio do aplicativo “Solução de Atendimento Virtual - SAV” (https://sav.prefeitura.sp.gov.br/);\n5. Decisão exarada nos termos da delegação de competência estabelecida pelo art. 9º da Portaria SF nº 271 de 10 de outubro de 2016.\n6. Anote-se e notifique-se.",
+  "tipo": "ato",
+  "titulo": "Não Incidência do ITBI-IV",
+  "unidade": "Divisão de Imunidades e Isenções A17",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?qBKy_pXdj3Agoil8b-loRSFCOqgOBBqVVE2nyhEkRyeap7-WkofwxgirxVB7YDodQFT12KEBFB-PWxO46Qx1E9aFWSwUZLA17JWacTmF4mYIr1skzxsgYguPQW1cTjtu",
+  "url_pdf": null,
+  "valor": null
+}

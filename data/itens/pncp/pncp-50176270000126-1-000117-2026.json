@@ -1,0 +1,44 @@
+{
+  "abertura_propostas": null,
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-16T01:31:07-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de tecnologia feita pelo poder público municipal, mas de valor baixo e com efeito limitado, por isso entra no radar apenas como registro.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou, sem licitação, um certificado digital que protege a conexão com o sistema federal de cadastros compartilhados da Receita Federal. O valor é pequeno e a compra parece ser de rotina.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-16T01:26:15-03:00",
+  "data": "2026-12-10",
+  "encerramento_propostas": null,
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-50176270000126-1-000117-2026",
+  "numero_controle_pncp": "50176270000126-1-000117/2026",
+  "orgao_autor": "ESP-TRIBUNAL DE CONTAS DO MUN. DE SAO PAULO",
+  "orgao_cnpj": "50176270000126",
+  "processo": "016226/2026",
+  "referencia": "Inexigibilidade 417/2026 · ESP-TRIBUNAL DE CONTAS DO MUN. DE SAO PAULO",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Inexigibilidade",
+  "texto": "Aquisição de certificado digital SSL/TLS para o serviço b-Cadastros (Cadastro Compartilhado da Receita Federal), vinculado ao TC 008075/2026",
+  "tipo": "compra",
+  "titulo": "Aquisição de certificado digital SSL/TLS para o serviço b-Cadastros (Cadastro Compartilhado da Receita Federal), vinculado ao TC 008075/2026",
+  "url_fonte": "https://pncp.gov.br/app/editais/50176270000126/2026/117",
+  "url_origem": null,
+  "url_pdf": null,
+  "valor": 1181.3,
+  "valor_tipo": "homologado"
+}

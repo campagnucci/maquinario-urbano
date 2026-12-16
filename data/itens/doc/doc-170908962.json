@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-16T01:29:09-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "É a compra de uma ferramenta de inteligência artificial por uma empresa pública municipal, com efeito real, embora de valor e alcance limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Parcerias vai contratar diretamente a empresa Anthropic, criadora do assistente de inteligência artificial Claude, com licenças para 39 usuários por 12 meses. O custo estimado é de cerca de R$ 75 mil, pago de uma vez no cartão corporativo.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-16T01:26:45-03:00",
+  "data": "2026-12-16",
+  "documento": "170908962",
+  "edicao": "Ano 71 / 322 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licencas de uso"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170908962",
+  "orgao_autor": "São Paulo Parcerias S/A",
+  "referencia": "Despacho autorizatório (NP) · doc. 170908962 · São Paulo Parcerias S/A",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Despacho autorizatório (NP)",
+  "texto": "Dados da Licitação\nNúmero\n028/SPP/2026\nCotação Eletrônica\nNão\nNatureza\nServiços comuns\nDescrição da natureza\nLicenças de uso de Software\nObjeto da licitação\nFornecimento de (i) 38 (trinta e oito) licenças Claude Team Standard; e (ii) 01 (uma) licença Claude Team Premium, pelo período de 12 (doze) meses.\nProcesso\n7310.2026/0000191-5\nLocal de execução\nSão Paulo - SP\nData da Publicação\n16/12/2026\nTexto do despacho\nDELIBERAÇÃO DA DIRETORIA. À vista dos elementos que instruem o presente processo administrativo, a Diretoria, diante dos poderes e das atribuições que lhe são conferidos pelo Estatuto Social, obedecidas as formalidades legais e normativas, APROVA a contratação direta, por dispensa de licitação, da empresa ANTHROPIC, desenvolvedora oficial da solução, para o fornecimento de 38 (trinta e oito) licenças Claude Team Standard e 01 (uma) licença Claude Team Premium, com fulcro no art. 29, inciso II, da Lei Federal nº 13.303/2016, pelo período de 12 (doze) meses, e AUTORIZA a aquisição das licenças no sítio eletrônico oficial da desenvolvedora.A contratação será realizada diretamente com a desenvolvedora e formalizada mediante pagamento por cartão de crédito corporativo em seu sítio eletrônico oficial (https://claude.com/pricing#team-&-enterprise), e terá o valor global estimado de R$ 75.348,90 (setenta e cinco mil, trezentos e quarenta e oito reais e noventa centavos), incluídos os tributos e encargos estimados incidentes sobre a operação internacional, cujos valores definitivos serão apurados no fechamento da operação, e será paga antecipadamente, em parcela única, por cartão de crédito corporativo, no ato da aquisição.\nArquivo (Número do documento SEI)\n170866459",
+  "tipo": "ato",
+  "titulo": "Fornecimento de (i) 38 (trinta e oito) licenças Claude Team Standard; e (ii) 01 (uma) licença Claude Team Premium, pelo período de 12 (doze) meses.",
+  "unidade": "Núcleo de Aquisições de Bens e Serviços",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?NwVBSuINB9nHb9fPPH8s9qMQfE5ZgLsCuksCRRi1j2vOCi-c2qkulklhcz7EvKkthBbAos1AZrEjZ8c7h-k1Yyuw-XBYsveUhVhbsQQY-eMunNDi713IifpCyfOq2f-Z",
+  "url_pdf": null,
+  "valor": null
+}

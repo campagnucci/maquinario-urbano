@@ -1,0 +1,46 @@
+{
+  "abertura_propostas": "2026-12-16T08:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-16T01:30:51-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra de software de IA generativa pelo poder público municipal, mas com valor pequeno e uso restrito a 30 licenças, por isso o impacto é limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo vai contratar 30 licenças anuais de um assistente de inteligência artificial (Claude, da empresa Anthropic) para uso da Secretaria Municipal de Gestão. O valor estimado é de cerca de R$ 64 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-16T01:26:09-03:00",
+  "data": "2026-12-15",
+  "encerramento_propostas": "2026-12-21T08:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-49269251000165-1-000067-2026",
+  "numero_controle_pncp": "49269251000165-1-000067/2026",
+  "orgao_autor": "PMSP - SEGES - COORD GESTÃO BENS E SERVIÇOS",
+  "orgao_cnpj": "49269251000165",
+  "processo": "6013.2026/0008447-3",
+  "referencia": "Dispensa 224/2026 · PMSP - SEGES - COORD GESTÃO BENS E SERVIÇOS",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Dispensa",
+  "texto": "Contratação de 30 (trinta) licenças nominais de uso da plataforma de inteligência artificial generativa Claude, no plano corporativo Team, desenvolvida pela Anthropic e fornecida como serviço (Software as a Service – SaaS), sendo 28 (vinte e oito) assentos Standard e 2 (dois) Premium, por subscrição anual de 12 (doze) meses, para atendimento das necessidades da Secretaria Municipal de Gestão.",
+  "tipo": "compra",
+  "titulo": "Contratação de 30 (trinta) licenças nominais de uso da plataforma de inteligência artificial generativa Claude, no plano corporativo Team, desenvolvida pela Anthropic e fornecida como serviço (Software as a Service – SaaS), sendo 28 (vinte e oito) assentos Standard e 2 (dois) Premium, por subscrição",
+  "url_fonte": "https://pncp.gov.br/app/editais/49269251000165/2026/67",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92500006002242026",
+  "url_pdf": null,
+  "valor": 64063.9,
+  "valor_tipo": "estimado"
+}

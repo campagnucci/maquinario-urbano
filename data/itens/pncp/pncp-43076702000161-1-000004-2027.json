@@ -1,0 +1,47 @@
+{
+  "abertura_propostas": "2026-12-11T08:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-16T01:31:04-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra de TI pelo poder público municipal acima de R$ 10 milhões, com impacto nos sistemas que a prefeitura usa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Prodam, empresa de tecnologia da Prefeitura de São Paulo, vai contratar por 36 meses licenças de software da Red Hat, com suporte e treinamento. O valor estimado é de cerca de R$ 59,9 milhões.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-16T01:25:30-03:00",
+  "data": "2026-12-10",
+  "encerramento_propostas": "2026-12-29T10:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "suporte tecnico",
+      "Prodam"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-43076702000161-1-000004-2027",
+  "numero_controle_pncp": "43076702000161-1-000004/2027",
+  "orgao_autor": "PMSP - EMPRESA DE TEC. DA INFORMAÇÃO - PRODAM",
+  "orgao_cnpj": "43076702000161",
+  "processo": "7010202600129554",
+  "referencia": "Pregão - Eletrônico 5/2027 · PMSP - EMPRESA DE TEC. DA INFORMAÇÃO - PRODAM",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Pregão - Eletrônico",
+  "texto": "Operacionalização do acordo de software firmado entre a PRODAM-SP e a RED HAT BRASIL LTDA., AC-13.11/2026, para fornecimento continuado de subscrições de tecnologia Red Hat, incluindo o acesso e o direito de uso dos softwares, suporte técnico, manutenções e treinamentos das subscrições Red Hat, pelo período de 36 (trinta e seis) meses, conforme edital e seus anexos.",
+  "tipo": "compra",
+  "titulo": "Operacionalização do acordo de software firmado entre a PRODAM-SP e a RED HAT BRASIL LTDA., AC-13.11/2026, para fornecimento continuado de subscrições de tecnologia Red Hat, incluindo o acesso e o direito de uso dos softwares, suporte técnico, manutenções e treinamentos das subscrições Red Hat, pelo",
+  "url_fonte": "https://pncp.gov.br/app/editais/43076702000161/2027/4",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92509905000052027",
+  "url_pdf": null,
+  "valor": 59859595.87,
+  "valor_tipo": "estimado"
+}

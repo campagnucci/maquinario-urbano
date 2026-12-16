@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-16T01:28:29-03:00",
+    "etiquetas": [],
+    "justificativa": "O contrato financia a produção de um jogo eletrônico por uma empresa privada, sem componente de vigilância, dados, sistemas do governo ou compra de TI, por isso fica fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A SPCINE, empresa municipal de cinema e audiovisual, contratou um investimento de R$ 400 mil para a produção de um jogo digital da empresa MAD MIMIC GAMES. Trata-se de fomento cultural, não de compra ou uso de tecnologia pelo poder público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-16T01:26:45-03:00",
+  "data": "2026-12-16",
+  "documento": "170785861",
+  "edicao": "Ano 71 / 322 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170785861",
+  "orgao_autor": "Empresa de Cinema e Audiovisual de São Paulo",
+  "referencia": "Despacho · doc. 170785861 · Empresa de Cinema e Audiovisual de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "EXTRATO DE CONTRATO\nProcesso Eletrônico nº: 8610.2026/0003213-0\nExtrato do Termo de Contrato nº 448/2026\nContratante: Empresa de Cinema e Audiovisual de São Paulo S.A.-Spcine., inscrita no CNPJ sob o nº 21.278.214/0001-02\nContratada: MAD MIMIC GAMES E SOFTWARES LTDA., inscrita no CNPJ/MF sob o nº 29.235.655/0001-20\nObjeto: Investimento financeiro da SPCINE na produção e finalização do projeto \"SUPER TACKY ASTRO RANGER\".\nValor: R$ 400.000,00 (quatrocentos mil reais)\nPrazo de Vigência: da data de assinatura até a emissão do Termo de Encerramento Contratual, com prazo de execução de até 12 (doze) meses contados do recebimento do recurso financeiro, nos termos da cláusula 4.1.",
+  "tipo": "ato",
+  "titulo": "Investimento financeiro da SPCINE na produção e finalização do projeto \"SUPER TACKY ASTRO RANGER\".",
+  "unidade": "Editais de Fomento",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2Fum7fukCkWf_mMuAOGH8ye5IL7t_J1GRsqMRodxoZhozFWaTUy2Mf9yeiTSZzroiTMtBOwH4fvPXiGDcG5C0XMLp689kki_z8ekBeLLAqBUwoZ64MI42cXKyiE5UMb0",
+  "url_pdf": null,
+  "valor": null
+}

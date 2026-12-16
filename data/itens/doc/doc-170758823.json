@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-16T01:28:26-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Trata da preparação de uma futura compra de infraestrutura de comunicação usada pela Guarda Civil, com sigilo sobre dados técnicos e de localização dos sites.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura autorizou um acordo de sigilo com a empresa American Tower, dona de torres de telecomunicações, para o planejamento de um novo sistema de rádio da Guarda Civil Metropolitana. O acordo não obriga a prefeitura a contratar a empresa e proíbe repassar informações da rede municipal de rádio.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-16T01:26:45-03:00",
+  "data": "2026-12-16",
+  "documento": "170758823",
+  "edicao": "Ano 71 / 322 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170758823",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Despacho · doc. 170758823 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Interessada: Secretaria Municipal de Segurança Urbana\nAssunto: Celebração de Termo de Confidencialidade com a American Tower do Brasil - Cessão de Infraestruturas S.A., no âmbito das tratativas destinadas à expansão e modernização do sistema de radiocomunicação da Guarda Civil Metropolitana.\nI - À vista dos elementos que instruem o presente, em especial as informações de SMSU/CPIP/DTIC (doc. 170720735), a minuta do Termo de Confidencialidade ajustada pela empresa (doc. 170594204) e as manifestações da Assessoria Jurídica desta Pasta (docs. 167586800 e 170636854), diante da competência delegada pela Portaria nº 080/SMSU/2025, AUTORIZO a celebração do Termo de Confidencialidade em favor da AMERICAN TOWER DO BRASIL - CESSÃO DE INFRAESTRUTURAS S.A., CNPJ nº 04.052.108/0001-89, instrumento de natureza unilateral pelo qual a SMSU se obriga a manter sigilo sobre as informações técnicas e de localização dos sites e infraestruturas de telecomunicações fornecidas pela empresa, utilizadas exclusivamente no planejamento da futura contratação relativa ao sistema de radiocomunicação da Guarda Civil Metropolitana, com fundamento no art. 22 da Lei federal nº 12.527/2011 e no art. 18 da Lei federal nº 14.133/2021, observado que o ajuste não gera obrigação de contratar, exclusividade, preferência ou vantagem em futuro procedimento licitatório ou de contratação direta.\nII - Publique-se.\nIII - À SMSU/CPIP/DTIC para as providências necessárias à formalização e à assinatura eletrônica do Termo de Confidencialidade.\nIV - Após, à SMSU/CPIP/DTIC para ciência e continuidade das tratativas técnicas junto à empresa, vedado o fornecimento de informações da rede municipal de radiocomunicação, nos termos da manifestação da Assessoria Jurídica desta Pasta.",
+  "tipo": "ato",
+  "titulo": "Celebração de Termo de Confidencialidade com a American Tower do Brasil - Cessão de Infraestruturas S.A., no âmbito das tratativas destinadas à expansão e modernização do sistema de radiocomunicação da Guarda Civil Metropolitana.",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BNAeKkBz1CXCJ-YeYDSVfdxKi0S3_OGeefeZblY9bQPr4qoV_THsduyT2ae7Z8USC3HznudyfKMbkU48riXY029XTynzFMKNgDKL08BMdaVhMmmPGzrO9vPwg0YUOymG",
+  "url_pdf": null,
+  "valor": null
+}

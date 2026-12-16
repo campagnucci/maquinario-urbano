@@ -1,0 +1,42 @@
+{
+  "abertura_propostas": "2026-12-14T08:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-16T01:31:00-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma compra pequena de insumo de rotina, sem política de tecnologia, vigilância ou tratamento de dados pela população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Fundação Paulistana comprou uma fita de impressão para fazer crachás de identificação, por R$ 389. É um material de consumo de rotina, de valor pequeno.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-16T01:25:56-03:00",
+  "data": "2026-12-11",
+  "encerramento_propostas": "2026-12-17T08:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-07039800000165-1-000020-2026",
+  "numero_controle_pncp": "07039800000165-1-000020/2026",
+  "orgao_autor": "FUNDAÇÃO PAULISTANA DE EDU/TEC/CULTURA",
+  "orgao_cnpj": "07039800000165",
+  "processo": "8110.2026/0000862-1",
+  "referencia": "Dispensa 87/2026 · FUNDAÇÃO PAULISTANA DE EDU/TEC/CULTURA",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Dispensa",
+  "texto": "Aquisição de ribbon colorido HID Fargo DTC1250e YMCKO, com capacidade para 250 impressões, destinado à impressão de crachás de identificação da Fundação Paulistana de Educação, Tecnologia e Cultura.",
+  "tipo": "compra",
+  "titulo": "Aquisição de ribbon colorido HID Fargo DTC1250e YMCKO, com capacidade para 250 impressões, destinado à impressão de crachás de identificação da Fundação Paulistana de Educação, Tecnologia e Cultura.",
+  "url_fonte": "https://pncp.gov.br/app/editais/07039800000165/2026/20",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92651006000872026",
+  "url_pdf": null,
+  "valor": 389.0,
+  "valor_tipo": "estimado"
+}

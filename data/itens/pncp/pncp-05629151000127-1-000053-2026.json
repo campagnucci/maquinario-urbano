@@ -1,0 +1,45 @@
+{
+  "abertura_propostas": "2026-12-15T18:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-16T01:31:03-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI pelo poder público, mas de valor pequeno e rotineira, com impacto limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A subprefeitura de Pirituba/Jaraguá vai comprar 10 notebooks novos por cerca de R$ 90 mil. É uma compra pequena de equipamentos de informática para uso da própria prefeitura.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-16T01:25:27-03:00",
+  "data": "2026-12-10",
+  "encerramento_propostas": "2026-12-28T10:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "computador*",
+      "notebook*"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-05629151000127-1-000053-2026",
+  "numero_controle_pncp": "05629151000127-1-000053/2026",
+  "orgao_autor": "PMSP - SUBPREFEITURA PIRITUBA/JARAGUÁ",
+  "orgao_cnpj": "05629151000127",
+  "processo": "6051.2026/0003964-5",
+  "referencia": "Pregão - Eletrônico 50/2026 · PMSP - SUBPREFEITURA PIRITUBA/JARAGUÁ",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Pregão - Eletrônico",
+  "texto": "Aquisição de 10 (dez) computadores portáteis do tipo notebook, novos e sem uso anterior, sendo:\n05 (cinco) notebooks corporativos com processador Intel Core i7 12 geração ou AMD Ryzen 7 de desempenho equivalente ou superior;\n05 (cinco) notebooks corporativos com processador Intel Core i5 13ª geração ou AMD Ryzen 5 de desempenho equivalente ou superior;",
+  "tipo": "compra",
+  "titulo": "Aquisição de 10 (dez) computadores portáteis do tipo notebook, novos e sem uso anterior, sendo:\n05 (cinco) notebooks corporativos com processador Intel Core i7 12 geração ou AMD Ryzen 7 de desempenho equivalente ou superior;\n05 (cinco) notebooks corporativos com processador Intel Core i5 13ª geração",
+  "url_fonte": "https://pncp.gov.br/app/editais/05629151000127/2026/53",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92508705000502026",
+  "url_pdf": null,
+  "valor": 89744.05,
+  "valor_tipo": "estimado"
+}

@@ -1,0 +1,45 @@
+{
+  "abertura_propostas": "2026-12-14T08:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-16T01:30:57-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "É uma compra de TI do poder público municipal voltada à segurança de sistemas que guardam dados da cidade, embora sem valor informado no trecho e sem impacto direto sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prodam, empresa de tecnologia da Prefeitura de São Paulo, vai contratar serviços de monitoramento de segurança cibernética, incluindo centro de operações e inteligência contra ameaças digitais. O contrato vale por 24 meses.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-16T01:25:30-03:00",
+  "data": "2026-12-12",
+  "encerramento_propostas": "2027-01-06T10:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "cibernetic*"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-43076702000161-1-000006-2027",
+  "numero_controle_pncp": "43076702000161-1-000006/2027",
+  "orgao_autor": "PMSP - EMPRESA DE TEC. DA INFORMAÇÃO - PRODAM",
+  "orgao_cnpj": "43076702000161",
+  "processo": "7010202600133985",
+  "referencia": "Pregão - Eletrônico 4/2027 · PMSP - EMPRESA DE TEC. DA INFORMAÇÃO - PRODAM",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Pregão - Eletrônico",
+  "texto": "ontratação de empresa para prestação de serviços de SOC (Security Operations Center), SIEM (Security Information and Event Management), Implementação, Serviço Técnico Especializado, Serviços de Inteligência de Ameaças Cibernéticas (CTI) e Treinamento, para o período de 24 (vinte e quatro) meses, conforme edital e seus anexos.",
+  "tipo": "compra",
+  "titulo": "ontratação de empresa para prestação de serviços de SOC (Security Operations Center), SIEM (Security Information and Event Management), Implementação, Serviço Técnico Especializado, Serviços de Inteligência de Ameaças Cibernéticas (CTI) e Treinamento, para o período de 24 (vinte e quatro) meses, con",
+  "url_fonte": "https://pncp.gov.br/app/editais/43076702000161/2027/6",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92509905000042027",
+  "url_pdf": null,
+  "valor": 0.0,
+  "valor_tipo": "estimado"
+}

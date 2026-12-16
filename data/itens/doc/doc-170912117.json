@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-16T01:29:17-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI do poder público municipal, mas é manutenção interna de rotina, sem efeito direto sobre dados ou serviços da população e sem valor informado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município autorizou uma licitação para contratar suporte técnico e troca de peças dos equipamentos de informática que mantêm os sistemas internos do próprio tribunal. O contrato dura 12 meses e o valor não aparece no despacho.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-16T01:26:45-03:00",
+  "data": "2026-12-16",
+  "documento": "170912117",
+  "edicao": "Ano 71 / 322 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "suporte tecnico",
+      "data center"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170912117",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Outras (NP) · doc. 170912117 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho de Autorização\nSíntese (Texto do Despacho)\nDESPACHO DO CONSELHEIRO PRESIDENTE Processo TC/015190/2026 Interessado: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO Objeto: Autorização para Abertura de Licitação DESPACHO: À vista dos elementos constantes dos autos, notadamente das manifestações da Assessoria Jurídica, da Secretaria Administrativa e da Secretaria Geral, que acolho como razões de decidir, AUTORIZO, com fundamento no art. 2º, \"caput\", do Decreto Municipal nº 62.100/20221 e respeitadas as disposições da Lei Federal nº 14.133/2021, Lei Complementar nº 123/2006, Decreto Municipal nº 56.475/2015 e Instrução Normativa da Secretaria Municipal de Gestão - SEGES nº 2/2023, a abertura da licitação na modalidade Pregão Eletrônico - Ampla Concorrência (tipo menor preço global), objetivando a contratação de serviços de suporte técnico, com garantia e substituição de peças e componentes, para os equipamentos da marca Cisco Systems que sustentam o ambiente de virtualização convergente do TCMSP, baseado na plataforma VMware, e que operam de forma integrada ao conjunto de soluções de hiperconvergência do Data Center institucional, pelo período de 12 (doze) meses. CONSIGNO haver verba orçamentária disponível na dotação 10.10.01.126.4001.2171.3390.40 - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica, consideradas as reservas e anotações necessárias para os exercícios de 2027 e 2028 (peça 17). APROVO, para que se efetive a abertura da presente licitação, a minuta do Edital constante à peça 21, devendo-se proceder a sua divulgação nos termos do art. 53, §3º da Lei Federal nº 14.133/2021.\nAnexo I (Número do Documento SEI)\n170911974\nData de Publicação\n16/12/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO DO CONSELHEIRO PRESIDENTE Processo TC/015190/2026 Interessado: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO Objeto: Autorização para Abertura de Licitação DESPACHO: À vista dos elementos constantes dos autos, notadamente das manifestações da Assessoria Jurídica, da Secretaria Administrativa",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?uXhZTSlMJH5MTdgyEE_JGqAlfNNtBoD2UuqMvN_ZP13Hlyp0iLFqAoHHlpp5tIXEfQ293hzAdzXjnGz3_KlgN07Q_LqzEJifX8Ohb_lkDL2-7g_hZyqG1h3mu6kjixtr",
+  "url_pdf": null,
+  "valor": null
+}

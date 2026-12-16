@@ -1,0 +1,44 @@
+{
+  "abertura_propostas": null,
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-16T01:30:54-03:00",
+    "etiquetas": [
+      "mobilidade e apps"
+    ],
+    "justificativa": "Tem componente digital na forma de pagamento de estacionamento público, mas o valor é baixo e o efeito sobre a população é limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo contratou, sem licitação, cartões digitais para pagar o estacionamento na Zona Azul usados pelo Setor de Transportes. O valor é pequeno, cerca de R$ 6,4 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-16T01:26:15-03:00",
+  "data": "2026-12-14",
+  "encerramento_propostas": null,
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-50176270000126-1-000118-2026",
+  "numero_controle_pncp": "50176270000126-1-000118/2026",
+  "orgao_autor": "ESP-TRIBUNAL DE CONTAS DO MUN. DE SAO PAULO",
+  "orgao_cnpj": "50176270000126",
+  "processo": "015708/2026",
+  "referencia": "Inexigibilidade 412/2026 · ESP-TRIBUNAL DE CONTAS DO MUN. DE SAO PAULO",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Inexigibilidade",
+  "texto": "Aquisição de CADs (Cartão Azul Digital) para utilização nos serviços do Setor de Transportes nos casos de estacionamento em Zona Azul",
+  "tipo": "compra",
+  "titulo": "Aquisição de CADs (Cartão Azul Digital) para utilização nos serviços do Setor de Transportes nos casos de estacionamento em Zona Azul",
+  "url_fonte": "https://pncp.gov.br/app/editais/50176270000126/2026/118",
+  "url_origem": null,
+  "url_pdf": null,
+  "valor": 6380.1,
+  "valor_tipo": "homologado"
+}

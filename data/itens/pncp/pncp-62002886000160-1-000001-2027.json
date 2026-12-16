@@ -1,0 +1,45 @@
+{
+  "abertura_propostas": "2026-12-10T11:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-16T01:31:15-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É uma compra de software e serviços de TI do poder público municipal, com efeito real, mas de valor e alcance limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A SP Turismo quer contratar uma empresa para manter e atualizar o sistema de gestão interna (ERP TOTVS Protheus), incluindo o financeiro, o fiscal e o RH. O serviço também prevê adaptar o sistema às novas regras de impostos sobre o consumo, com contrato de 12 meses por cerca de R$ 373 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-16T01:25:27-03:00",
+  "data": "2026-12-09",
+  "encerramento_propostas": "2027-01-06T10:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "banco de dados"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-62002886000160-1-000001-2027",
+  "numero_controle_pncp": "62002886000160-1-000001/2027",
+  "orgao_autor": "SAO PAULO TURISMO SA",
+  "orgao_cnpj": "62002886000160",
+  "processo": "7210.2026/0008637-2",
+  "referencia": "Pregão - Eletrônico PE 040/26/2027 · SAO PAULO TURISMO SA",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Pregão - Eletrônico",
+  "texto": "Contratação de empresa especializada, sob o regime de empreitada por preço unitário, para execução de serviços de sustentação, correção, atualização e revitalização do ERP TOTVS Protheus e componentes relacionados, de titularidade da TOTVS S.A., contemplando relatórios Smart View, TOTVS Transmite, TSS, TAF, módulos Financeiro, Fiscal e RH, banco de dados, cadastros mestres e rotinas em produção, bem como o levantamento da situação do ambiente, a adequação à Reforma Tributária do Consumo (IBS e CBS) e à apuração assistida da CBS, e a atualização periódica do ambiente Protheus, remunerados por hora efetivamente trabalhada em cada item, pelo prazo de 12 (doze) meses, prorrogáveis, conforme bases, especificações e condições do Edital e seus Anexos.",
+  "tipo": "compra",
+  "titulo": "Contratação de empresa especializada, sob o regime de empreitada por preço unitário, para execução de serviços de sustentação, correção, atualização e revitalização do ERP TOTVS Protheus e componentes relacionados, de titularidade da TOTVS S.A., contemplando relatórios Smart View, TOTVS Transmite, T",
+  "url_fonte": "https://pncp.gov.br/app/editais/62002886000160/2027/1",
+  "url_origem": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1105404",
+  "url_pdf": null,
+  "valor": 372960.0,
+  "valor_tipo": "estimado"
+}

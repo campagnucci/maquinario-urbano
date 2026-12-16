@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-16T01:28:22-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra de tecnologia de TI pelo poder público municipal com efeito real, mas de valor e alcance limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo contratou a empresa Approach Tecnologia por R$ 740 mil para reforçar a segurança da rede de computadores da Fazenda municipal. O contrato vale por 36 meses e inclui equipamentos, licenças e suporte.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-16T01:26:45-03:00",
+  "data": "2026-12-16",
+  "documento": "170733029",
+  "edicao": "Ano 71 / 322 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "hardware",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170733029",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Homologação (NP) · doc. 170733029 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Homologação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nSECRETARIA MUNICIPAL DA FAZENDA - COMISSÃO PERMANENTE DE CONTRATAÇÃO - PREGÃO ELETRÔNICO nº 54/2026 - PROCESSO: 6017.2026/0068864-8 - DESPACHO: Em face do regular processamento da licitação e da diligente atuação da Pregoeira e da Equipe de Apoio, nos termos da Lei Federal nº 14.133/21, regulamentada pelo Decreto Municipal nº 62.100/22 e em face da competência a mim delegada pela Portaria SF 78/2019, DECIDO: 1) ADJUDICAR e HOMOLOGAR este procedimento licitatório que trata da aquisição de equipamentos firewall PA-560 (incluindo instalação), créditos de licenciamento para firewalls virtuais modelo VM-Series em nuvem e renovação de licença e suporte para o software de gerência centralizada Panorama, com plano de manutenção (subscrição e/ou garantia de hardware e software), pelo período de 36 (trinta e seis) meses, conforme condições e exigências estabelecidas no Termo de Referência, contados a partir da data de assinatura do contrato, à empresa APPROACH TECNOLOGIA LTDA, CNPJ nº 24.376.542/0001-21, pelo valor total de R$ 740.000,00 (setecentos e quarenta mil reais).2) AUTORIZAR, nos termos art. 6º, inc. XLI da Lei 14.133/2021, obedecidas as formalidades legais, regulares e de praxe, a contratação da empresa acima citada a prestar os serviços descritos no Edital do Pregão Eletrônico nº 54/2026 (SEI 169370286), onerando as dotações orçamentárias:a) Itens 1 e 4 (Equipamento e Instalação), na dotação orçamentária nº 17.20.04.126.4002.2.818.4.4.90.52.00.08.1.759.1383.1;b) Itens 2 e 3 (licença software e renovação suporte e licença), na orçamentário na dotação nº 17.10.04.126.4002.2.818.33904000.01.2.754.1911.1.3) AUTORIZAR a emissão da Nota de Empenho na forma do Decreto Municipal nº 64.904/2026. 4) DESIGNAR para gestão do contrato, conforme indicação no documento SEI 168926025, em conformidade com a Portaria nº 56/SG/2019, nos termos do que dispõe o Decreto Municipal nº 54.873/2014, o servidor Gesner Batista Ferreira, RF 633.042.8, como gestor titular, e na sua ausência, o servidor Lincoln de Freitas Almeida, RF 923.744.5. 5) DESIGNAR para fiscalizar e acompanhar a execução do contrato, conforme indicação no documento SEI 164913452, pela SF/COTEC/DEADI/DITEC o servidor Gustavo Grecchi Sarapo, RF nº 818.846.7, como fiscal titular, e na ausência, o servidor Marcelo de Campos Ferraz Filho, RF nº 756.003.6.\nAnexo I (Número do Documento SEI)\n170685165\nData de Publicação\n16/12/2026",
+  "tipo": "ato",
+  "titulo": "SECRETARIA MUNICIPAL DA FAZENDA - COMISSÃO PERMANENTE DE CONTRATAÇÃO - PREGÃO ELETRÔNICO nº 54/2026 - PROCESSO: 6017.2026/0068864-8 - DESPACHO: Em face do regular processamento da licitação e da diligente atuação da Pregoeira e da Equipe de Apoio, nos termos da Lei Federal nº 14.133/21, regulamentad",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?hRi2kwAkK85ksV6Yq4gUe99E04MOxRA5Dd1u9puuCWObbTllRnB3ZaC-U3W_xRbuuThVEPFzqBC7tXLUZodlpIQ3BcFGW_xa_TGZ_DlFlOH4SJUqgJT_R5W4QcARkSAc",
+  "url_pdf": null,
+  "valor": null
+}

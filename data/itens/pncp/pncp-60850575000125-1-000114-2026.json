@@ -1,0 +1,49 @@
+{
+  "abertura_propostas": "2026-12-09T17:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-16T01:31:11-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de câmeras de vigilância adquiridas pelo poder público paulistano, tema do observatório, embora o valor baixo limite o impacto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Companhia Metropolitana de Habitação (COHAB-SP) quer comprar câmeras de segurança por dispensa de licitação, com valor estimado de cerca de R$ 3,9 mil. A compra é pequena, mas amplia a vigilância por imagens em um órgão da prefeitura.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-16T01:25:48-03:00",
+  "data": "2026-12-09",
+  "encerramento_propostas": "2026-12-14T08:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "camera*"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-60850575000125-1-000114-2026",
+  "numero_controle_pncp": "60850575000125-1-000114/2026",
+  "orgao_autor": "PMSP - COMPANHIA METROPOLITANA DE HABITAÇÃO",
+  "orgao_cnpj": "60850575000125",
+  "original": {
+    "texto": "AQUISIÇÃO CÂMERAS DE SEGURANÇA PARA A COHAB-SP, NOS TERMOS DAS ESPECIFICAÇÕES QUE INTEGRAM O PRESENTE TERMO DE REFERÊNCIA.",
+    "titulo": "AQUISIÇÃO CÂMERAS DE SEGURANÇA PARA A COHAB-SP, NOS TERMOS DAS ESPECIFICAÇÕES QUE INTEGRAM O PRESENTE TERMO DE REFERÊNCIA."
+  },
+  "processo": "7610.2026/0005074-7",
+  "referencia": "Dispensa 115/2026 · PMSP - COMPANHIA METROPOLITANA DE HABITAÇÃO",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Dispensa",
+  "texto": "Aquisição câmeras de segurança para a COHAB-SP, nos termos das especificações que integram o presente termo de referência.",
+  "tipo": "compra",
+  "titulo": "Aquisição câmeras de segurança para a COHAB-SP, nos termos das especificações que integram o presente termo de referência.",
+  "url_fonte": "https://pncp.gov.br/app/editais/60850575000125/2026/114",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92509606001152026",
+  "url_pdf": null,
+  "valor": 3956.0,
+  "valor_tipo": "estimado"
+}

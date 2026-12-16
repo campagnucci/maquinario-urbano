@@ -1,0 +1,48 @@
+{
+  "abertura_propostas": "2026-12-16T08:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-16T01:30:49-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Trata de compra de equipamentos de monitoramento de glicose (tecnologia na saúde), mas é uma aquisição pontual decorrente de decisão judicial, com efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo abriu uma licitação para comprar reservatórios de insulina e transmissores de sensores para pessoas com diabetes. A compra atende a uma ação judicial e tem alcance limitado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-16T01:25:37-03:00",
+  "data": "2026-12-15",
+  "encerramento_propostas": "2026-12-29T09:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-13864377000130-1-002003-2026",
+  "numero_controle_pncp": "13864377000130-1-002003/2026",
+  "orgao_autor": "PMSP - SECRETARIA MUNICIPAL DE SAÚDE",
+  "orgao_cnpj": "13864377000130",
+  "original": {
+    "texto": "INSUMOS PARA DIABÉTICOS – MEDTRUM – AÇÃO JUDICIAL: RESERVATÓRIO DE INSULINA 200UI MD8200 e  TRANSMISSOR DO SENSOR MD1158\nCaso haja divergência entre o descritivo lançado no Comprasgov e o do Anexo I, prevalecerá o que consta no Anexo I.",
+    "titulo": "INSUMOS PARA DIABÉTICOS – MEDTRUM – AÇÃO JUDICIAL: RESERVATÓRIO DE INSULINA 200UI MD8200 e  TRANSMISSOR DO SENSOR MD1158"
+  },
+  "processo": "6018.2026/0145007-1",
+  "referencia": "Pregão - Eletrônico 796/2026 · PMSP - SECRETARIA MUNICIPAL DE SAÚDE",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Pregão - Eletrônico",
+  "texto": "INSUMOS PARA DIABÉTICOS – MEDTRUM – AÇÃO JUDICIAL: RESERVATÓRIO DE INSULINA 200UI MD8200 e  TRANSMISSOR DO SENSOR MD1158\nCaso haja divergência entre o descritivo lançado no Comprasgov e o do Anexo I, prevalecerá o que consta no Anexo I.",
+  "tipo": "compra",
+  "titulo": "Insumos para diabéticos – medtrum – ação judicial: reservatório de insulina 200ui md8200 e  transmissor do sensor md1158",
+  "url_fonte": "https://pncp.gov.br/app/editais/13864377000130/2026/2003",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92500305007962026",
+  "url_pdf": null,
+  "valor": 0.0,
+  "valor_tipo": "estimado"
+}

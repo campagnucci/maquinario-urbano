@@ -1,0 +1,47 @@
+{
+  "abertura_propostas": "2026-12-14T08:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-16T01:31:01-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Contrato de TI de cerca de R$ 54,5 milhões que pode ampliar o monitoramento digital de imóveis e o tratamento de dados de famílias atendidas por programas habitacionais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A prefeitura vai contratar empresas para desenvolver e manter os sistemas do HabitaSampa, a plataforma de moradia popular. Também inclui uma solução tecnológica para fiscalizar imóveis de habitação social e de mercado popular.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-16T01:25:12-03:00",
+  "data": "2026-12-11",
+  "encerramento_propostas": "2027-01-20T09:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-46392106000189-1-000001-2027",
+  "numero_controle_pncp": "46392106000189-1-000001/2027",
+  "orgao_autor": "PMSP - SECRETARIA MUNICIPAL DE HABILITAÇÃO",
+  "orgao_cnpj": "46392106000189",
+  "processo": "6014.2026/0008432-0",
+  "referencia": "Concorrência - Eletrônica 1/2027 · PMSP - SECRETARIA MUNICIPAL DE HABILITAÇÃO",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Concorrência - Eletrônica",
+  "texto": "prestação de serviços especiais de tecnologia da informação e comunicação, em lote único: Item 01 – desenvolvimento e manutenção dos sistemas do ecossistema HabitaSampa; Item 02 – serviços de apoio à fiscalização de ativos de Habitação de Interesse Social (HIS) e de Habitação de Mercado Popular (HMP), mediante implantação e operação de solução tecnológica integrada",
+  "tipo": "compra",
+  "titulo": "prestação de serviços especiais de tecnologia da informação e comunicação, em lote único: Item 01 – desenvolvimento e manutenção dos sistemas do ecossistema HabitaSampa; Item 02 – serviços de apoio à fiscalização de ativos de Habitação de Interesse Social (HIS) e de Habitação de Mercado Popular (HMP",
+  "url_fonte": "https://pncp.gov.br/app/editais/46392106000189/2027/1",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92505703000012027",
+  "url_pdf": null,
+  "valor": 54545282.17,
+  "valor_tipo": "estimado"
+}
