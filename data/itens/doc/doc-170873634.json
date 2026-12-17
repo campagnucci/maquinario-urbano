@@ -1,0 +1,40 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-17T06:26:36-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ato de rotina financeira de valor pequeno, e o texto não descreve nenhum componente tecnológico da compra ou do serviço contratado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria de Mobilidade reconhece uma dívida de R$ 1.106,47 com a Prodam, a empresa de tecnologia da prefeitura. O valor é uma compensação por atraso no pagamento de um reajuste de contrato de janeiro de 2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-17T06:24:48-03:00",
+  "data": "2026-12-17",
+  "documento": "170873634",
+  "edicao": "Ano 71 / 324 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170873634",
+  "orgao_autor": "Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "referencia": "Despacho · doc. 170873634 · Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Interessada: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A\nAssunto: Contrato nº 017/2021-SMT - Reconhecimento de dívida - Compensação financeira decorrente de atraso no pagamento de reajuste contratual complementar - competência janeiro/2026.\nDESPACHO\nI. À vista dos elementos de convicção que instruem o presente, em especial as manifestações da Divisão de Finanças e da Assessoria Jurídica deste Gabinete, que acolho, RECONHEÇO A DÍVIDA existente em favor da Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM, no valor de R$ 1.106,47 (um mil, cento e seis reais e quarenta e sete centavos), referente à compensação financeira decorrente do atraso no pagamento dos valores complementares de reajuste do Contrato nº 017/2021-SMT, relativos à competência janeiro de 2026.\nII. PUBLIQUE-SE.\nIII. Após, à SMT/DAF/DF para as providências ulteriores, inclusive quanto à adoção das medidas necessárias ao pagamento e, caso entenda pertinente, ao encaminhamento dos autos à unidade gestora para apresentação de esclarecimentos complementares.",
+  "tipo": "ato",
+  "titulo": "Contrato nº 017/2021-SMT - Reconhecimento de dívida - Compensação financeira decorrente de atraso no pagamento de reajuste contratual complementar - competência janeiro/2026.",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?VwbZDn2VNteraiQ_zHEnxlw7PsLL6r-NukgrJZr7V0Q8naZPfv-7KtPNKiPZcMQoG7Zc9o6P320lAu0aBZFyvStoAdpHD56BqeBYo_h_M8xCuU7rN4O50MQYYY61kViD",
+  "url_pdf": null,
+  "valor": null
+}

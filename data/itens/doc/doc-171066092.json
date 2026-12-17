@@ -1,0 +1,39 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-17T06:28:30-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ato de rotina de pessoal (contratações e desligamentos de estagiários), sem componente tecnológico ou de regulação digital.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Lista de estagiários contratados, desligados e com término de contrato da Secretaria de Infraestrutura Urbana em novembro de 2026. Não há tecnologia, dados ou política pública envolvidos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-17T06:24:48-03:00",
+  "data": "2026-12-17",
+  "documento": "171066092",
+  "edicao": "Ano 71 / 324 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digitais"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171066092",
+  "orgao_autor": "Secretaria Municipal de Infraestrutura Urbana",
+  "referencia": "Comunicado · doc. 171066092 · Secretaria Municipal de Infraestrutura Urbana",
+  "secao": "Servidores",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "Comunicado 012/SIURB-CSE/2026\nA Coordenação de Estágio da Secretaria Municipal de Infraestrutura Urbana e Obras, conforme Portaria 006/SMG/09, divulga a relação dos estagiários CONTRATADOS no período de 1/11/26 a 30/11/26.\nNOME CPF PERIODO DE ESTÁGIO INSTITUIÇÃO DE ENSINO CURSO PRORROGAÇÃO\nGABRIELLY CORDEIRO DE MENDONÇA ***.199.048-** 3/11/25 A 2/11/26 PUC DIREITO 3/11/26 A 02/11/26\nKLEBER GONÇALVES DE SOUZA ***.120.578-** 3/11/26 A 2/11/27 USP ARQUITETURA E URBANISMO\nMURILO SOARES CUBAS ***.777.858-** 3/11/25 A 2/11/26 FATEC TECNOLOGIA EM JOGOS DIGITAIS 3/11/26 A 31/12/26\nTHAYNÁ YNARA DE JESUS SANTOS ***.571.148-** 3/11/26 A 2/11/27 UNIP ARQUITETURA E URBANISMO\nVANESSA SAYURI WATANABE ***.596.438-** 5/11/25 A 4/11/26 SÃO JUDAS DIREITO 5/11/26 A 4/11/27\nVITOR FARIAS MARTINS ***.745.768-** 3/11/26 A 2/11/27 UNINOVE DIREITO\nA Coordenação de Estágio da Secretaria Municipal de Infraestrutura Urbana e Obras, conforme Portaria 006/SMG/09, divulga a relação dos estagiários DESLIGADOS no período de 1/11/26 a 30/11/26\nNOME CPF PERIODO DE ESTÁGIO INSTITUIÇÃO DE ENSINO CURSO DESLIGAMENTO\nBEATRIZ TEJEDA ***.622.798-** 11/5/26 A 10/5/27 SÃO JUDAS TADEU DIREITO 15/11/26\nGABRIEL BARROS PREDELLA ***.426.578-** 5/6/25 A 31/3/27 COLÉGIO NOTRE DAME RAINHA DOS APÓSTOLOS ENSINO MÉDIO 3/11/26\nGABRIEL DUARTE LEMES ***.441.368-** 1/8/25 A 31/7/27 CRUZEIRO DO SUL ADM 5/11/26\nESTAGIÁRIOS COM TÉRMINO DE T.C.\nNOME CPF PERIODO DE ESTÁGIO INSTITUIÇÃO DE ENSINO CURSO DATA DE TÉRMINO\nPEDRO HENRIQUE SANTOS SILVA ***.208.808-** 6/11/24 A 5/11/26 E.E. ORLANDO MENDES DE MORAES PROFESSOR ENSINO MÉDIO 5/11/26",
+  "tipo": "ato",
+  "titulo": "Comunicado 012/SIURB-CSE/2026",
+  "unidade": "Divisão de Gestão de Pessoas",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ww8XGMCtnguuTSIHjkUd-NRqiK1EoGvZdMQZZ_OLIZ3pWsO4MuU220bND5VombE7x5rQMe5kINkpRIpADSEifqhGinb_h-uDe1tJuyAMs0ukYtWJUlsSB01zRfRV5_E1",
+  "url_pdf": null,
+  "valor": null
+}

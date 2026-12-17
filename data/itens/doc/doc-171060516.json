@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-17T06:28:24-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de despacho sobre processo individual de isenção de imposto, sem relação com tecnologia, dados em escala ou políticas digitais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho da Secretaria da Fazenda que cancela a isenção de IPTU de um imóvel específico, após o falecimento do beneficiário. É um ato individual de rotina tributária.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-17T06:24:48-03:00",
+  "data": "2026-12-17",
+  "documento": "171060516",
+  "edicao": "Ano 71 / 324 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171060516",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Decisão · doc. 171060516 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decisão",
+  "texto": "Referência:\n6017.2025/0070069-7\nAssunto:\nIsenção de IPTU\nInteressado:\nMARLENE DANTAS DIAS CHEMLLO\nCPF:\n990.XXX.098-XX\nS.Q.L:\n047.033.0158-1\nD E S P A C H O\n1. À vista dos elementos e informações constantes do processo, DEFERIR o pedido de CANCELAMENTO da isenção no IPTU do imóvel de SQL 047.033.0158-1, tendo em vista o falecimento do beneficiário do benefício, João Antônio Chemello, ocorrida em 06/03/2025.\n2. Base Legal: Lei 11.614/94, Decreto 52.884/11, Decreto municipal 58.420/2018;\n3. Decisão exarada nos termos da delegação de competência estabelecida pelo art. 9º da Portaria SF nº 271 de 10 de outubro de 2016;\n4. Prazo para impugnação: 30 dias da data de publicação desta decisão no DOC (Diário Oficial da Cidade), a ser protocolado por meio do aplicativo Solução de Atendimento Virtual - “SAV” (https://sav.prefeitura.sp.gov.br/);\n5. Intime-se o contribuinte da presente decisão mediante a publicação no Diário Oficial da Cidade, conforme dispõe o art. 28, inciso I, da Lei Municipal nº 14.107, de 12/12/2005 e art. 1º do Decreto 54.464/13;\n6. Propomos arquivamento e encaminhamos ao núcleo FAC para providências.",
+  "tipo": "ato",
+  "titulo": "Isenção de IPTU",
+  "unidade": "Divisão de Imunidades e Isenções A17",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?CY1oP1EnSZ5REzRKySLE32GD9d_KDsGU7akb-a4NNK4NyNfxXWWxNfZdHTHenU1IFJQc_DoTAmd2o_UzwGxQklsrgIo-6lt-emdh7egEWrhLPheliW1ZDw9Lb93yTdFF",
+  "url_pdf": null,
+  "valor": null
+}

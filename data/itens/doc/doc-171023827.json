@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-17T06:27:48-03:00",
+    "etiquetas": [],
+    "justificativa": "Despacho individual sobre processo administrativo de multas de uma empresa, sem componente de tecnologia, dados ou política pública que interesse ao observatório.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Subprefeitura de Guaianases negou um pedido da empresa Monace Tecnologia para cancelar quatro multas antigas. A decisão trata de cobrança de autuações de trânsito ou posturas, sem relação com tecnologia pública.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-17T06:24:48-03:00",
+  "data": "2026-12-17",
+  "documento": "171023827",
+  "edicao": "Ano 71 / 324 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171023827",
+  "orgao_autor": "Subprefeitura de Guaianases",
+  "referencia": "Despacho · doc. 171023827 · Subprefeitura de Guaianases",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "PROCESSO n° 2001-0.161.847-2\nAssunto: Pedido de cancelamento de multa\nInteressado: Monace Tecnologia S/A\nDESPACHO\nI - No uso das atribuições que me foram conferidas pelo artigo 9º da Lei Municipal nº 13.399/2002, regulamentada pelo Decreto nº 42.237/2002, á vista dos elementos constantes nos autos, em especial a manifestação técnica da Unidade de Autos de Infração (CPDU/UNAI) às fls. 169/171 e o parecer da Diretoria Jurídica desta Subprefeitura às fls. 172/176, que acolho integralmente como razões de decidir, DECIDO, DECLARAR PREJUDICADO o pedido de cancelamento referente aos Autos de Multa nº 23-010.118-6, 23-010.138-1, 23-010.144-5 e 23-010.150-0, pela perda superveniente de seu objeto, uma vez que tais penalidades já constam como encerradas/baixadas no âmbito do Departamento Judicial / Dívida Ativa (\"NEGADA EM JUD\"), inexistindo crédito ativo a ser desconstituído na esfera desta Subprefeitura e INDEFERIR o pedido de cancelamento, mantendo-se hígidas as autuações nº 23-011.192-1, 23-011.197-1 e 23-011.199-8 por ausência de nulidade flagrante e por não ter se consumado a prescrição direta da pretensão punitiva (inscrição em Dívida Ativa efetuada em 07/07/2001, dentro do prazo quinquenal previsto no art. 4º do Decreto nº 57.645/2017).\nII - Publique-se.\nIII - À UNAI para cadastramento do despacho.\nIV - Após, retornem os Autos á AJ para as demais providências.",
+  "tipo": "ato",
+  "titulo": "Pedido de cancelamento de multa",
+  "unidade": "Gabinete do Subprefeito",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?AJBK6QtpYIie27muFHAH6f4oS6zAcRo5Xgb22nFt-cFtqeOp7UA0d5df44leQoGnR3S23TbxElyI3iWv9PRqWnrALDtijviRW6UFMPrKERYkglqpqVw8on59-I8fDulO",
+  "url_pdf": null,
+  "valor": null
+}

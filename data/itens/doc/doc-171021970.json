@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-17T06:27:47-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de serviços de TI pela Secretaria de Segurança Urbana, mas o aditivo é de valor moderado e não informa quais sistemas serão desenvolvidos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana aumentou em 910 horas o trabalho de analistas de sistemas contratados da Prodam, com custo adicional de cerca de R$ 213 mil. O contrato total passa a R$ 3,57 milhões e vai até maio de 2027.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-17T06:24:48-03:00",
+  "data": "2026-12-17",
+  "documento": "171021970",
+  "edicao": "Ano 71 / 324 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistema de informacao",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171021970",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Outras (NP) · doc. 171021970 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\n2º TERMO DE ADITAMENTO AO CONTRATO 015/SMSU/2025\nSíntese (Texto do Despacho)\nPelo presente, de um lado, o MUNICÍPIO DE SÃO PAULO, por intermédio da SECRETARIA MUNICIPAL DE SEGURANÇA URBANA, inscrita no CNPJ sob o n. 05.245.375/0001-35, com sede nesta Capital na Rua da Consolação, 1379, 12º andar, Consolação - CEP: 01301-100, neste ato representada pela chefe de Gabinete senhora ANA CAROLINA WOLFF e a EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A., inscrita no CNPJ sob n. 43.076.702/0001-61, com sede nesta Capital na Rua Libero Badaró, nº 425 - Centro - CEP: 01009-000, neste ato representada por seu Diretor de Administração e Finanças - DAF, senhor LUCIANO FELIPE DE PAULA CAPATO, portador da Cédula de Identidade RG n. 22.XXX.XXX-2-SSP/SP e inscrito no CPF sob n. 025.XXX.XXX-54 e, por seu Diretor de Relacionamento e Inteligência de Mercado - DRM, Sr. TIAGO MIGUEL DA SILVA LUZ, portador da Cédula de Identidade RG n. 46.XXXX0-8-SSP/SP e inscrito no CPF sob n. 285.XXX.XXX-93, adiante designada simplesmente CONTRATADA, RESOLVEM, com fulcro no art. 124, inciso I, alínea \"b\", e 125, todos da Lei Federal n. 14.133/2021 e do Decreto Municipal n. 62.100/2022 e nas demais normas municipais de regência, firmar o presente 2º Termo de Aditamento ao Contrato n. 015/SMSU/2025, de acordo com o despacho autorizatório contido no doc. SEI n. 170115945, nos termos da Proposta de Aditivo PA-SMSU-261024-1005 - Versão 4, parte integrante deste instrumento, independentemente de sua transcrição, mediante as seguintes cláusulas e condições: 1. CLÁUSULA PRIMEIRA - OBJETO DO ADITAMENTO1.1. O presente Termo Aditivo tem por objeto a mudança do quantitativo contratado do item Especialista / Analista de Sistema de Informação - hora/homem, de 1.200 (mil e duzentas) hora/homem para 2.110 (duas mil cento e dez) hora/homem, acréscimo de 910 (novecentas e dez) hora/homem, para continuidade da prestação dos serviços, até o vencimento do Contrato em 19/05/2027. 2. CLÁUSULA SEGUNDA - DOS PREÇOS E DO REDIMENSIONAMENTO DOS RECURSOS2.1. O valor deste Aditivo é de R$ 213.185,70 (duzentos e treze mil, cento e oitenta e cinco reais e setenta centavos) para o período de 5 meses, correspondente ao acréscimo aproximado de 6,4453% em relação ao valor inicial do contrato.2.2. Em razão da alteração quantitativa, o valor do contrato passa de R$ 3.355.538,16, (três milhões trezentos e cinquenta e cinco mil quinhentos e trinta e oito reais e dezesseis centavos), para R$ 3.568.723,86 (três milhões quinhentos e sessenta e oito mil, setecentos e vinte e três reais e oitenta e seis centavos), que onerará a Dotação Orçamentária n. 38.10.06.126.4002.2.818.3.3.90.40.00.00.1.501.9001.1, do exercício de 2026, conforme Nota de Empenho nº 127.154/2026.2.3. O Cronograma Físico-Financeiro passa a ser conforme previsto na PA-SMSU-261024-1005 VERSÃO 4.0.2.4. Conforme previsto na PA-SMSU-261024-1005 VERSÃO 4.0, as alterações quantitativas, objeto deste aditamento, são as descritas nos Itens 1 - Aumento do Item, abaixo transcrito: 1- Aumento de Recurso: o 10.050.00001.00 - Especialista/Analista de sistema de informação -910 Horas. Total de horas de desenvolvimento após aditivo: 2110 H/H. 3. CLÁUSULA TERCEIRA - DA RATIFICAÇÃO3.1. Ficam ratificadas todas as demais cláusulas e condições do Termo de Contrato no que não contradite o presente Termo Aditivo, que terá validade e eficácia a contar da data da última assinatura das partes. E, para firmeza e validade de tudo quanto ficou estipulado, lavrou-se eletronicamente o presente termo, que, lido e achado conforme, vai firmado pelas partes na presença das testemunhas abaixo.\nAnexo I (Número do Documento SEI)\n170334109\nData de Publicação\n17/12/2026",
+  "tipo": "ato",
+  "titulo": "Pelo presente, de um lado, o MUNICÍPIO DE SÃO PAULO, por intermédio da SECRETARIA MUNICIPAL DE SEGURANÇA URBANA, inscrita no CNPJ sob o n. 05.245.375/0001-35, com sede nesta Capital na Rua da Consolação, 1379, 12º andar, Consolação - CEP: 01301-100, neste ato representada pela chefe de Gabinete senh",
+  "unidade": "DCC - Licitações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?X4XM1cWj0kcH3iU5sbGMyidkDCxlWnOVTHuKHNVRMJTFYBeWF2gUOyTzD81srxoz8YXeswBDqVkrrCa30kKGT6WcEZBupzJ4WDmt7TRU-Ds593cZyv6Fe1Q1Rnxpdxvr",
+  "url_pdf": null,
+  "valor": null
+}

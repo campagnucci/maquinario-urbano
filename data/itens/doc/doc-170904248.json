@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-17T06:26:41-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Envolve compra de tecnologia pelo poder público com tratamento de dados cadastrais de pessoas físicas, mas com valor e alcance limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou o Serpro para acessar, por meio de uma rede digital compartilhada, dados de CPF, CNPJ e Simples Nacional da Receita Federal. O contrato custa cerca de R$ 182 mil e vale por 60 meses.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-17T06:24:49-03:00",
+  "data": "2026-12-17",
+  "documento": "170904248",
+  "edicao": "Ano 71 / 324 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170904248",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 170904248 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\nS/N\nContratado(a)\nSERVIÇO FEDERAL DE PROCESSAMENTO DE DADOS - SERPRO\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n33.683.111/0001-07\nData da Assinatura\n14/12/2026\nPrazo do Contrato\n60\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO CONTRATO Nº /SN CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: SERVIÇO FEDERAL DE PROCESSAMENTO DE DADOS - SERPRO CNPJ: 33.683.111/0001-07 OBJETO DO CONTRATO: Contratação de serviço especializado de tecnologia da informação para disponibilização, por meio de plataforma de compartilhamento de bases de dados em rede blockchain permissionada (bCadastros), dos dados cadastrais de pessoas físicas (CPF), pessoas jurídicas (CNPJ) e do Simples Nacional (SN), no âmbito do acordo de cooperação técnica celebrado entre o TCMSP e a Receita Federal do Brasil (RFB). VALOR CONTRATUAL: R$ 181.974,30 DOTAÇÃO: 10.10.01.122.4001.2100.3390.39 PROCESSO TC/008075/2026 PRAZO DE VIGÊNCIA: 60 (sessenta) meses DATA DA ASSINATURA: 14/12/2026\nData de Publicação\n17/12/2026\nÍntegra do Contrato (Número do Documento SEI)\n170903588",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO CONTRATO Nº /SN CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: SERVIÇO FEDERAL DE PROCESSAMENTO DE DADOS - SERPRO CNPJ: 33.683.111/0001-07 OBJETO DO CONTRATO: Contratação de serviço especializado de tecnologia da informação para disponibilização, p",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?GliPS1MXrJ3VrfRA9SbcAOk8lhMF903tkjHfQeTjvGTV85LzBsI9sYV-CyiPCzGY-tste1KoC4PMqwmxcdodEXrusDUFH45jBgGRjgAQIwUFuYQZyKCkIgRZrIdT3C8A",
+  "url_pdf": null,
+  "valor": null
+}

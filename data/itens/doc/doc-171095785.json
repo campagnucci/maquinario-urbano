@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-17T06:29:16-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Envolve a terceirização de infraestrutura de TI do poder público municipal, o que pode afetar como servidores acessam sistemas e dados, embora sem valor ou regra definidos no aviso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prodam, empresa de tecnologia da prefeitura, abriu seleção de empresas privadas para criar e explorar um serviço de computadores virtuais (Desktop as a Service) usado por órgãos públicos. Trata-se de parceria comercial sem exclusividade, com interesse de negócio para o setor privado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-17T06:24:49-03:00",
+  "data": "2026-12-17",
+  "documento": "171095785",
+  "edicao": "Ano 71 / 324 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171095785",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "referencia": "Outras (NP) · doc. 171095785 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nABERTURA DE CHAMAMENTO PÚBLICO 007/2026\nSíntese (Texto do Despacho)\nAVISO DE CHAMAMENTO PÚBLICO Nº 007/2026 A EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A., torna pública a realização do Chamamento Público nº 007/2026, destinado a selecionar pessoas jurídicas de direito privado interessadas em firmar, com a PRODAM-SP e sem exclusividade, parceria em oportunidade de negócio para a construção, a operação e a exploração comercial de solução de Desktop as a Service (DaaS) destinada a órgãos e entidades da Administração Pública. O Edital e o Comunicado Oficial encontram-se disponíveis por meio do seguinte link: https://portal.prodam.sp.gov.br/chamamento-público As manifestações de interesse deverão ser encaminhadas para o e-mail institucional: comissaodaas@prodam.sp.gov.br\nAnexo I (Número do Documento SEI)\n171093152\nData de Publicação\n17/12/2026",
+  "tipo": "ato",
+  "titulo": "AVISO DE CHAMAMENTO PÚBLICO Nº 007/2026 A EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A., torna pública a realização do Chamamento Público nº 007/2026, destinado a selecionar pessoas jurídicas de direito privado interessadas em firmar, com a PRODAM-SP e ",
+  "unidade": "Núcleo de Licitações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?dVK1LcvHUog-02_vQmaCNweFAVUo1rA8QTR4Ktw8NQmJeo0dGFgz9mwmXTHgYERAuvpuJx34kad710aqphmgomVeH_PylrVxvgMcjK7vVh4JvHam1b6mcq-UqGIhz2jl",
+  "url_pdf": null,
+  "valor": null
+}

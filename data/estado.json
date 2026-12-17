@@ -1,29 +1,29 @@
 {
   "camara": {
-    "atualizados": 4,
-    "coletados": 104,
+    "atualizados": 1,
+    "coletados": 118,
     "erro": null,
     "janela": [
-      "2026-12-14",
-      "2026-12-16"
+      "2026-12-15",
+      "2026-12-17"
     ],
-    "novos": 0,
+    "novos": 2,
     "status": "ok",
-    "ultima_coleta": "2026-12-16",
-    "ultima_execucao": "2026-12-16T01:24:54-03:00"
+    "ultima_coleta": "2026-12-17",
+    "ultima_execucao": "2026-12-17T06:23:58-03:00"
   },
   "doc": {
-    "atualizados": 191,
-    "coletados": 3463,
+    "atualizados": 183,
+    "coletados": 3518,
     "erro": null,
     "janela": [
-      "2026-12-14",
-      "2026-12-16"
+      "2026-12-15",
+      "2026-12-17"
     ],
-    "novos": 82,
+    "novos": 79,
     "status": "ok",
-    "ultima_coleta": "2026-12-16",
-    "ultima_execucao": "2026-12-16T01:26:35-03:00"
+    "ultima_coleta": "2026-12-17",
+    "ultima_execucao": "2026-12-17T06:24:38-03:00"
   },
   "orcamento": {
     "erro": "API-SOF: desisti de https://gateway.apilib.prefeitura.sp.gov.br/sf/sof/v4/despesas?anoDotacao=2026&mesDotacao=12&codSubFuncao=126: HTTP Error 502: Bad Gateway",
@@ -32,16 +32,13 @@
     "ultima_execucao": "2026-12-16T01:31:33-03:00"
   },
   "pncp": {
-    "atualizados": 1,
-    "coletados": 120,
-    "erro": null,
+    "erro": "pncp: servidor indisponível (pncp.gov.br indisponível nesta execução (falhas seguidas))",
     "janela": [
-      "2026-12-09",
-      "2026-12-16"
+      "2026-12-15",
+      "2026-12-17"
     ],
-    "novos": 12,
-    "status": "ok",
+    "status": "erro",
     "ultima_coleta": "2026-12-16",
-    "ultima_execucao": "2026-12-16T01:25:03-03:00"
+    "ultima_execucao": "2026-12-17T06:24:06-03:00"
   }
 }

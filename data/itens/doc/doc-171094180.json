@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-17T06:29:08-03:00",
+    "etiquetas": [],
+    "justificativa": "É um aviso de rotina sobre o formato de uma reunião do conselho de urbanismo, e o uso do Microsoft Teams é apenas logístico, sem política ou compra de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O Conselho Municipal de Política Urbana avisou que a reunião de 17 de dezembro de 2026 deixa de ser presencial e passa a ser feita por videoconferência, com transmissão ao vivo. A pauta continua a mesma.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-17T06:24:48-03:00",
+  "data": "2026-12-17",
+  "documento": "171094180",
+  "edicao": "Ano 71 / 324 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171094180",
+  "orgao_autor": "Secretaria Municipal de Urbanismo e Licenciamento",
+  "original": {
+    "texto": "ALTERAÇÃO DO FORMATO DA REUNIÃO\nELISABETE FRANÇA, Presidente do Conselho Municipal de Política Urbana - CMPU, no uso de suas atribuições legais e regulamentares, COMUNICA os (as) Senhores (as) Conselheiros (as) a alteração do formato da 97ª Reunião Ordinária do CMPU, que deixará de ser presencial e excepcionalmente será realizada, sem alteração da pauta, no mesmo dia e horário anteriormente convocados, 17 de dezembro de 2026, quinta-feira, às 14h00, através do aplicativo “Microsoft Teams” ou outro que vier a substituí-lo e transmitida ao vivo para a população em geral por um serviço de streaming disponibilizado o site do CMPU, https://prefeitura.sp.gov.br/web/licenciamento/w/desenvolvimento_urbano/participacao_social/conselhos_e_orgaos_colegiados/cmpu/cmpu , nos termos da PORTARIA n° 123/2023/SMUL.G.",
+    "titulo": "ALTERAÇÃO DO FORMATO DA REUNIÃO"
+  },
+  "referencia": "Convocação · doc. 171094180 · Secretaria Municipal de Urbanismo e Licenciamento",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Convocação",
+  "texto": "ALTERAÇÃO DO FORMATO DA REUNIÃO\nELISABETE FRANÇA, Presidente do Conselho Municipal de Política Urbana - CMPU, no uso de suas atribuições legais e regulamentares, COMUNICA os (as) Senhores (as) Conselheiros (as) a alteração do formato da 97ª Reunião Ordinária do CMPU, que deixará de ser presencial e excepcionalmente será realizada, sem alteração da pauta, no mesmo dia e horário anteriormente convocados, 17 de dezembro de 2026, quinta-feira, às 14h00, através do aplicativo “Microsoft Teams” ou outro que vier a substituí-lo e transmitida ao vivo para a população em geral por um serviço de streaming disponibilizado o site do CMPU, https://prefeitura.sp.gov.br/web/licenciamento/w/desenvolvimento_urbano/participacao_social/conselhos_e_orgaos_colegiados/cmpu/cmpu , nos termos da PORTARIA n° 123/2023/SMUL.G.",
+  "tipo": "ato",
+  "titulo": "Alteração do formato da reunião",
+  "unidade": "Conselho Municipal de Política Urbana",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ouxHywJH1yYaruc3AwrdskpdSGEPSC0AgqDJAZqMJUQWQu8mcfKZad63PIMAnGhXzQAAL4J3oJDA_Gs4eu3YCnBICXRxjlZ1W5H5HuJKFtR8htne2-5ZbnIABWftNasq",
+  "url_pdf": null,
+  "valor": null
+}

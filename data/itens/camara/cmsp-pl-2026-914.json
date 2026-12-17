@@ -1,0 +1,40 @@
+{
+  "autores": [
+    "PASTORA SANDRA ALVES"
+  ],
+  "chave_splegis": "569761",
+  "classificacao": {
+    "em": "2026-12-17T06:29:23-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "dados e privacidade"
+    ],
+    "justificativa": "Afeta diretamente as plataformas de transporte por aplicativo na cidade e cria obrigações de tratamento de denúncias, o que toca em trabalho por aplicativo e dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria regras mínimas para as empresas de aplicativo de transporte responderem a denúncias de assédio e violência contra mulheres durante as corridas. Ele trata de plataformas digitais e de como as denúncias são registradas e tratadas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-17T06:24:05-03:00",
+  "data": "2026-12-16",
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2026-914",
+  "orgao_autor": "Pastora Sandra Alves",
+  "referencia": "PL 914/2026",
+  "status": "protocolado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Estabelece o protocolo mínimo de resposta a denúncias de assédio e de violência contra a mulher no serviço de transporte remunerado privado individual de passageiros intermediado por aplicativo, no âmbito do Município de São Paulo, e dá outras providências",
+  "tipo": "pl",
+  "titulo": "Estabelece o protocolo mínimo de resposta a denúncias de assédio e de violência contra a mulher no serviço de transporte remunerado privado individual de passageiros intermediado por aplicativo, no âmbito do Município de São Paulo, e dá outras providências",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0914-2026.pdf",
+  "valor": null
+}

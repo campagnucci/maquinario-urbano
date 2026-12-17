@@ -1,0 +1,40 @@
+{
+  "autores": [
+    "ELY TERUEL"
+  ],
+  "chave_splegis": "569708",
+  "classificacao": {
+    "em": "2026-12-17T06:29:21-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Cria um sistema municipal digital de monitoramento e consulta pública sobre dados de edificações, o que envolve governo digital e transparência, mas com escopo restrito à segurança contra incêndios.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A proposta cria um sistema digital da prefeitura para acompanhar e consultar se prédios e estabelecimentos estão em dia com a segurança contra incêndios. Qualquer cidadão poderá verificar essas informações pela internet.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-17T06:24:05-03:00",
+  "data": "2026-12-16",
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "camara",
+  "id": "cmsp-pl-2026-906",
+  "orgao_autor": "Ely Teruel",
+  "referencia": "PL 906/2026",
+  "status": "protocolado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui o sistema municipal de monitoramento, prevenção e consulta pública da regularidade de segurança contra incêndios, denominado “smart vida sp”, assegura ao cidadão o acesso digital às informações oficiais relativas à segurança das edificações e estabelecimentos públicos e privados e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Institui o sistema municipal de monitoramento, prevenção e consulta pública da regularidade de segurança contra incêndios, denominado “smart vida sp”, assegura ao cidadão o acesso digital às informações oficiais relativas à segurança das edificações e estabelecimentos públicos e privados e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0906-2026.pdf",
+  "valor": null
+}
