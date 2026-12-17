@@ -26,10 +26,13 @@
     "ultima_execucao": "2026-12-17T06:24:38-03:00"
   },
   "orcamento": {
-    "erro": "API-SOF: desisti de https://gateway.apilib.prefeitura.sp.gov.br/sf/sof/v4/despesas?anoDotacao=2026&mesDotacao=12&codSubFuncao=126: HTTP Error 502: Bad Gateway",
-    "status": "erro",
-    "ultima_coleta": "2026-12-15",
-    "ultima_execucao": "2026-12-16T01:31:33-03:00"
+    "chamadas": 374,
+    "erro": null,
+    "fonte": "api",
+    "referencia": "2026-12",
+    "status": "ok",
+    "ultima_coleta": "2026-12-17",
+    "ultima_execucao": "2026-12-17T06:29:48-03:00"
   },
   "pncp": {
     "erro": "pncp: servidor indisponível (pncp.gov.br indisponível nesta execução (falhas seguidas))",
