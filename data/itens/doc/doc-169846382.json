@@ -1,0 +1,39 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-18T06:26:30-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ato de rotina sobre reajuste de preço de compra de material médico-odontológico, sem política de tecnologia, vigilância ou tratamento de dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria Municipal de Saúde negou o pedido de uma empresa para reajustar o preço de sensores digitais de radiografia odontológica. A decisão segue a regra de que o aumento de custo precisa ser comprovado com documentos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-18T06:24:57-03:00",
+  "data": "2026-12-18",
+  "documento": "169846382",
+  "edicao": "Ano 71 / 326 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital",
+      "sensor*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-169846382",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Resolução · doc. 169846382 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Resolução",
+  "texto": "Resolução nº 30/2026\nProcesso: 6018.2025/0001700-3 - Ata de Registro de Preços n.º 162/2025-SMS.G. Detentora: GNATUS PRODUTOS MÉDICOS E ODONTOLÓGICOS LTDA, inscrita no CNPJ nº 09.609.356/0001-00. Objeto: ITEM 01 - SENSOR DIGITAL PARA RADIOGRAFIA ODONTOLÓGICA - TAMANHO T1; ITEM 02 - SENSOR DIGITAL PARA RADIOGRAFIA ODONTOLÓGICA - TAMANHO T2.\nConsiderando os argumentos apresentados, verifica-se que não foi possível acolher o pedido de reequilíbrio econômico-financeiro solicitado pela empresa GNATUS PRODUTOS MÉDICOS E ODONTOLÓGICOS LTDA, visto que a solicitante não atendeu aos requisitos estabelecidos no § 1º do Art. 5º do Decreto Municipal nº 49.286, de 6 de março de 2008, não apresentando os devidos documentos que comprovem o aumento efetivo dos custos, dentre os quais o lucro do produto. Fundamenta a decisão: insuficiência da documentação apresentada (§ 1º do art. 5º do Decreto Municipal nº 49.286/2008); ausência de demonstração de onerosidade excessiva; anuência da detentora com a prorrogação da Ata pelo mesmo preço, quando os custos alegados já eram conhecidos; a eventual defasagem do preço registrado em relação ao mercado não caracteriza, por si só, desequilíbrio, conforme Relatório de Análise constante dos autos. Desta forma, após análise por parte da Comissão, restou INDEFERIDO o pedido.\nA decisão da Comissão de Revisão e Realinhamento de Preços poderá ser objeto de pedido de reconsideração, no prazo de 5 (cinco) dias úteis contados da data da referida publicação, de acordo com o Decreto Municipal nº 49.286, de 6 de março de 2008, e o Decreto Municipal nº 53.309/2021.",
+  "tipo": "ato",
+  "titulo": "Considerando os argumentos apresentados, verifica-se que não foi possível acolher o pedido de reequilíbrio econômico-financeiro solicitado pela empresa GNATUS PRODUTOS MÉDICOS E ODONTOLÓGICOS LTDA, visto que a solicitante não atendeu aos requisitos estabelecidos no § 1º do Art. 5º do Decreto Municip",
+  "unidade": "Comissão de Revisão de Preços e Pedido de Reequilíbrio Econômico Financeiro das Atas de Registro de Preços e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?uk8_9s0OxZRn9C1vv3oeSu9rcqYdQGQy_YSmocQtXG7-UQueFy6MoEWeUHWm93zlU9x1KN_ETnaTJQa-5Cw-LKPHrvC5tkfgL0m35CDucpI165qjdkLtIJXTKu3di4OE",
+  "url_pdf": null,
+  "valor": null
+}

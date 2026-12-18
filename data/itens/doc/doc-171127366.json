@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-18T06:27:59-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de processo individual de correção cadastral imobiliária, sem componente de vigilância, dados pessoais em escala ou tecnologia pública relevante.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho da Secretaria da Fazenda que corrige a posição de dois lotes no mapa digital de imóveis, para bater com as matrículas registradas. Trata de um ajuste cadastral individual, sem efeito sobre a população em geral.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-18T06:24:57-03:00",
+  "data": "2026-12-18",
+  "documento": "171127366",
+  "edicao": "Ano 71 / 326 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171127366",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "original": {
+    "texto": "DESPACHO - ALTERAÇÃO CARTOGRÁFICA DO LOTE DO MAPA DIGITAL\nIDENTIFICAÇÃO\nSQL DO IMÓVEL: 152.336.0057-8\nNOME DO INTERESSADO: FLAVIO ANTONIO LEME\nCPF: XXX.683.448-XX\nPROCURADORA: DINALVA ANDRADE MOREIRA\nCPF: XXX.288.988-XX\nPROCESSO SEI Nº: 6017.2026/0088425-0\nDATA DA DECLARAÇÃO: 17/12/2026\nLEGITIMIDADE\n(X) CADASTRADO EM NOME DO PROPRIETÁRIO OU COMPROMISSÁRIO\n( ) COMPROVADA PELOS DOCUMENTOS ___________\n( ) NÃO COMPROVADA\nDESPACHO\nDECLARAÇÃO ACEITA\nA POSIÇÃO DOS CONTRIBUINTES 152.336.0057-8 E 152.336.0058-6 FOI INVERTIDA NO MAPA DIGITAL, CONFORME DESCRIÇÃO DOS LOTES NAS MATRÍCULAS Nos 66.268 E 66.269 DO 9º CRI.",
+    "titulo": "DESPACHO - ALTERAÇÃO CARTOGRÁFICA DO LOTE DO MAPA DIGITAL"
+  },
+  "referencia": "Despacho · doc. 171127366 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Despacho - alteração cartográfica do lote do mapa digital\nIdentificação\nSQL do imóvel: 152.336.0057-8\nNome do interessado: Flavio Antonio Leme\nCPF: XXX.683.448-XX\nProcuradora: Dinalva Andrade Moreira\nCPF: XXX.288.988-XX\nProcesso SEI nº: 6017.2026/0088425-0\nData da declaração: 17/12/2026\nLegitimidade\n(X) Cadastrado em nome do proprietário ou compromissário\n( ) Comprovada pelos documentos ___________\n( ) Não comprovada\nDespacho\nDeclaração aceita\nA posição dos contribuintes 152.336.0057-8 e 152.336.0058-6 foi invertida no mapa digital, conforme descrição dos lotes nas matrículas Nos 66.268 e 66.269 do 9º CRI.",
+  "tipo": "ato",
+  "titulo": "Despacho - alteração cartográfica do lote do mapa digital",
+  "unidade": "Divisão de Mapas de Valores",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?DPlHOlOULbFvxG1tQ5cHqUpGJthhApdSG7vytettjiMx-STG8REBMw7fWqF8lM0d3_PbYGtSBcDbGHK-i2ypEFpJWYvcjyiwB4dAmfshLiPw7bHQG34JSknMrBPYar9k",
+  "url_pdf": null,
+  "valor": null
+}

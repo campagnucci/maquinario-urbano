@@ -1,0 +1,40 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-18T06:29:29-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de processo individual de licitação, sem mudança de regra, vigilância ou tratamento de dados da população, e o valor não é informado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O Hospital do Servidor Público Municipal negou recursos de duas empresas em uma compra eletrônica de dispensa. A disputa é sobre a compra de licenças do programa de desenho técnico AutoCAD LT, da Autodesk.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-18T06:24:57-03:00",
+  "data": "2026-12-18",
+  "documento": "171186791",
+  "edicao": "Ano 71 / 326 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171186791",
+  "orgao_autor": "Hospital do Servidor Público Municipal",
+  "referencia": "Despacho · doc. 171186791 · Hospital do Servidor Público Municipal",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "PROCESSO SEI nº 6210.2025/0004273-7\nI - À vista dos elementos constantes do presente e no uso das atribuições legais a mim conferidas, considerando as manifestações técnicas da Divisão de Tecnologia da Informação e do Departamento de Engenharia e Manutenção (SEI 170606042) e os termos do parecer da Assessoria Jurídica desta Autarquia, o qual adoto como razão de decidir, CONHEÇO dos requerimentos apresentados pelas empresas ACOMPANY COMÉRCIO DE EQUIPAMENTOS ELETRÔNICOS LTDA. e AX4B SOLUÇÕES CORPORATIVAS LTDA., na Dispensa Eletrônica nº 572/2026 e, no mérito, INDEFIRO-OS, mantida a especificação do software AutoCAD LT, da Autodesk, constante do Termo de Referência (SEI 170038046).\nII - Publique-se.\nIII - Encaminhe-se ao Serviço de Compras para a retomada da Dispensa Eletrônica nº 572/2026, dando-se ciência prévia às interessadas desta decisão, das manifestações técnicas e do parecer jurídico, com a respectiva divulgação no sistema.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos constantes do presente e no uso das atribuições legais a mim conferidas, considerando as manifestações técnicas da Divisão de Tecnologia da Informação e do Departamento de Engenharia e Manutenção (SEI 170606042) e os termos do parecer da Assessoria Jurídica desta Autarquia,",
+  "unidade": "Superintendência",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kPRgdhGSvyG4DrwryuFWEERhHZF1-2hOix8pGduI69PeQcE7nrS4MmOGAdn3Zwll-zaxoO-4erVNz-DFoRGLDrxRzZrHdIogq1g3v-Kh3h32q4bS6sUNmhv7GuINWccH",
+  "url_pdf": null,
+  "valor": null
+}

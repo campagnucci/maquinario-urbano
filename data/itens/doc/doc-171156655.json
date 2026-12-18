@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-18T06:28:45-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "dados e privacidade"
+    ],
+    "justificativa": "Envolve dados biométricos e rastreamento de pacientes em um serviço de saúde, com efeito real, mas em contrato de valor limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura contratou por R$ 1,4 milhão em 12 meses a empresa HOSPLOG para alugar seis armários eletrônicos que guardam e entregam remédios, como os de prevenção à HIV (PrEP e PEP). A retirada exige QR code e leitura biométrica, e cada item fica ligado ao paciente.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-18T06:24:57-03:00",
+  "data": "2026-12-18",
+  "documento": "171156655",
+  "edicao": "Ano 71 / 326 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "computador*",
+      "automatizad*",
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171156655",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Homologação (NP) · doc. 171156655 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Homologação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nDESPACHO DE HOMOLOGAÇÃOI. À vista dos elementos constantes no Processo Administrativo n°. 6018.2025/0103434-3, as quais adoto como razão de decidir, com fundamento nos termos do artigo 2°, § 2°, incisos I e VII, do Decreto n°. 62.100/2022 e do artigo 71, inciso IV, da Lei Federal nº 14.133/2021 e ainda em face da competência delegada pela Portaria n°. 890/2013-SMS-G, e considerando o resultado do certame licitatório realizado por meio do Pregão Eletrônico n°. 91174/2025/SMS.G, e as informações, em SEIs n°. 171135590 e 171135709, cujo objeto é a CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO SOB DEMANDA DE 06 DISPENSÁRIOS ELETRÔNICOS COM NICHOS PERSONALIZADOS PARA ARMAZENAMENTO E DISPENSAÇÃO CONTROLADA DE MEDICAMENTOS, COMPUTADOR EMBARCADO COM MONITOR TOUCH, TECLADO E MOUSE SEM FIO, LEITOR BIOMÉTRICO E LEITOR DE QRCODE, ACIONAMENTO POR PRESCRIÇÃO VIA QRCODE E BIOMETRIA, INTEGRAÇÃO NATIVA E SIMULTÂNEA COM OS SISTEMAS DE GESTÃO DE ESTOQUE E PRESCRIÇÃO DA CONTRATANTE, CONTROLE AUTOMATIZADO DE NÍVEIS MÍNIMOS DE ESTOQUE, RASTREABILIDADE COMPLETA DOS ITENS VINCULADA À PRESCRIÇÃO E AO PACIENTE, GERAÇÃO AUTOMÁTICA DE RELATÓRIOS DETALHADOS E REQUISIÇÕES, OPERAÇÃO REMOTA, SISTEMA DE BACKUP E RECUPERAÇÃO DE DESASTRES, ALÉM DE CERTIFICAÇÕES PARA DISTRIBUIÇÃO AUTOMATIZADA DE MEDICAMENTOS PREP E PEP PRESCRITOS ELETRONICAMENTE PELA COORDENADORIA DE IST/AIDS NO MUNICÍPIO DE SÃO PAULO, processado pela Pregoeira Priscila Luiza Rocha Bertaso da 10ª Comissão Permanente de Licitações, instituída através da Portaria n°. 614/2026-SMS.G, que julgou sob o critério de menor preço global anual, DECIDO:II. ADJUDICAR e HOMOLOGAR, à empresa HOSPLOG LOGISTICA LTDA, inscrita no CNPJ n°. 32.240.883/0001-01, a contratação pelo valor mensal de R$ 120.611,62 (cento e vinte mil seiscentos e onze reais e sessenta e dois centavos) e valor anual de R$ 1.447.339,44 (um milhão, quatrocentos e quarenta e sete mil trezentos e trinta e nove reais e quarenta e quatro centavos), para o período de 12 (doze) meses, contados a partir da data da assinatura do contrato, por apresentar o menor preço, possuir parecer técnico favorável e por atender aos demais requisitos do Edital.III. INÍCIO DOS SERVIÇOS: A contratada deverá iniciar implantação da solução em até 07 (sete) dias úteis, contados do recebimento da Ordem de Início de Serviços, devendo concluir integralmente a implantação do sistema e dos equipamentos, de modo que estejam totalmente operacionais, no prazo máximo de 30 (trinta) dias úteis, contados da mesma data.IV. AUTORIZO, em sequência, a emissão de empenho em favor das citadas empresas, onerando-se a Dotação Orçamentária n°. 84.00.84.10.10.304.4015.2.523.3.3.90.39.00.00.1.500.9001.0V. INDICO os servidores João Victor Ramos da Silva - RF: 8318689-2 e Douglas Brito Lino de Souza - RF: 9382097-1, para atuarem como fiscais do contrato.VI. PUBLIQUE-SE.VII. A seguir, à SMS/CFO, para adoção das providências cabíveis.\nAnexo I (Número do Documento SEI)\n171136369\nData de Publicação\n18/12/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO DE HOMOLOGAÇÃOI. À vista dos elementos constantes no Processo Administrativo n°. 6018.2025/0103434-3, as quais adoto como razão de decidir, com fundamento nos termos do artigo 2°, § 2°, incisos I e VII, do Decreto n°. 62.100/2022 e do artigo 71, inciso IV, da Lei Federal nº 14.133/2021 e ai",
+  "unidade": "Comissão Permanente de Licitação-10",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?zr6MsTD556j43GLgFXiQ9Yoj7Pw9VVR1Xqmf9WD3HofkYSxN1XaAKN4gNxF3gg_qBZzSGC_jf7D9uDzrJ6cQLgE8yH-5Xb4JFLsG3d_tqPAO0XhJBc9GDN_GRO1Bb-OH",
+  "url_pdf": null,
+  "valor": null
+}

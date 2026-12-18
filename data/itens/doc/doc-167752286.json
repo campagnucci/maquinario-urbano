@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-18T06:26:21-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ato de fiscalização individual de uma empresa, sem componente de tecnologia, dados ou política pública, portanto não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Agência Reguladora de Serviços Públicos multou uma clínica particular em R$ 17.920,27 por uma infração não detalhada no extrato publicado. Trata-se de decisão administrativa individual, sem relação com tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-18T06:24:57-03:00",
+  "data": "2026-12-18",
+  "documento": "167752286",
+  "edicao": "Ano 71 / 326 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistema informatizado"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-167752286",
+  "orgao_autor": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "referencia": "Decisão · doc. 167752286 · Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decisão",
+  "texto": "PROCESSO SEI Nº 9310.2026/0004990-5\nAUTO DE INFRAÇÃO Nº 40-000.872.5/SPREGULA/2026\nAUTUADA: CLINICAS YUNA LTDA.\nCNPJ nº 38.121.411/0001-08\nAssunto: Manutenção do Auto de Infração.\nO Gerente de Fiscalização de Serviços e Postura da SP-Regula, no uso de suas atribuições, intima as partes interessadas da decisão proferida nos autos do processo em referência (doc. SEI nº 167748946), cujo extrato ora se publica para conhecimento, facultado o acesso integral aos autos.\nI. No uso das atribuições previstas no artigo 4º, inciso VI, da Resolução da Agência Reguladora de Serviços Públicos do Município de São Paulo - SP Regula nº 30/2024 e nos termos da legislação aplicável à espécie, esta Gerência - GFISP DECIDE por MULTAR a CLINICAS YUNA LTDA., inscrita no CNPJ nº 38.121.411/0001-08, no valor de R$ 17.920,27 (dezessete mil, novecentos e vinte reais e vinte e sete centavos), pela conduta infracional descrita no Auto de Infração nº 40-000.872.5/SPREGULA/2026.\nII. Fica a CLINICAS YUNA LTDA., inscrita no CNPJ nº 38.121.411/0001-08 e a Drª SAMANTA NASCIMENTO DE SOUZA, OAB/SP nº 422.212, intimadas da presente decisão, facultando-lhe vistas de todo o processo.\nIII. Aguarde-se o decurso do prazo recursal de 15 (quinze) dias corridos, contados da publicação no Diário Oficial da Cidade, para interposição de eventual recurso dirigido à Superintendência de Fiscalização da Agência, o qual deverá ser apresentado exclusivamente por meio eletrônico, pelo Sistema Informatizado de Fiscalização.",
+  "tipo": "ato",
+  "titulo": "Manutenção do Auto de Infração.",
+  "unidade": "ICO",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?1YFoW_dq0Wf9IjSmk6PprAgpUZFTusW2bPGexphye2Kivac0hMiZlGqEbn9Xc-K9a3WWOnxFqOwqd2W-LL_e8Ce65aI_7--hOrQFUh8ocXo418_0B2mc7vGtr3fcDC1N",
+  "url_pdf": null,
+  "valor": null
+}

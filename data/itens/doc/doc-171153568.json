@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-18T06:28:37-03:00",
+    "etiquetas": [],
+    "justificativa": "Despacho individual sobre um processo de licenciamento de imóvel, sem componente de tecnologia, dados ou política pública digital.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Documento da Secretaria de Urbanismo que cassa um certificado de conclusão de obra em um imóvel, porque a construção executada não bate com o que foi aprovado. Trata de licenciamento de edificação, sem relação com tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-18T06:24:57-03:00",
+  "data": "2026-12-18",
+  "documento": "171153568",
+  "edicao": "Ano 71 / 326 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171153568",
+  "orgao_autor": "Secretaria Municipal de Urbanismo e Licenciamento",
+  "referencia": "Despacho de Cassação · doc. 171153568 · Secretaria Municipal de Urbanismo e Licenciamento",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho de Cassação",
+  "texto": "6068.2026/0003769-6 - Processo de suspensão, atos de invalidação e revigoração de Alvará\nDespacho de Cassação\nDESPACHO DE CASSAÇÃO:\nÀ vista dos elementos constantes dos autos, especialmente das conclusões da Subprefeitura registradas no processo nº 6067.2026/0010239-5, que apontam divergências significativas entre a edificação executada e o Certificado de Conclusão emitido para o documento nº 2023-61377-00, CASSO o referido documento, com fundamento no artigo 63, inciso II, da Lei Municipal nº 16.642/2017, em razão do desvirtuamento da licença.\nConsidero a manifestação da responsável técnica, Arq. Lúcia de Fátima Neto Manso, que informa ter protocolado pedido de Alvará de Aprovação e Execução de Reforma nº 70558-26/SP-REF, em 30/06/2026, pelo Aprova Digital. O protocolo será analisado no procedimento próprio e, por si só, não comprova a aprovação da reforma nem o saneamento das divergências apuradas nestes autos.\nI - Publique-se.\nII - Encaminhe-se à STEL para as providências cabíveis no sistema de licenciamento.\nIII - Notifiquem-se os proprietários e a responsável técnica.",
+  "tipo": "ato",
+  "titulo": "6068.2026/0003769-6 - Processo de suspensão, atos de invalidação e revigoração de Alvará",
+  "unidade": "Coordenadoria de Aprovação de Edificações de Pequeno Porte",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wPjq4JXajvZ7usl_PDxFt8sjlxp6R3eV8cn-3dylyLHSo72n9fPInoO99Ajf9s8G3S_I9XunblJDjLR7Cs5hDklchKKeBlmzltIRE3aiFexLODzBWMTncQXUMSfOKwEJ",
+  "url_pdf": null,
+  "valor": null
+}

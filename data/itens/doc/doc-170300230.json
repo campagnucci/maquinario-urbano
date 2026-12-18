@@ -1,0 +1,40 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-18T06:26:32-03:00",
+    "etiquetas": [],
+    "justificativa": "É um pagamento pequeno e de rotina a um fornecedor de TI, sem novo sistema, regra ou tratamento de dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Empresa de Cinema e Audiovisual de São Paulo confirmou o pagamento de R$ 455,73 à Prodam, a empresa municipal de tecnologia, por serviços de novembro e dezembro de 2025. É um ato administrativo de rotina, sem mudança de regras ou novo uso de tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-18T06:24:57-03:00",
+  "data": "2026-12-18",
+  "documento": "170300230",
+  "edicao": "Ano 71 / 326 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170300230",
+  "orgao_autor": "Empresa de Cinema e Audiovisual de São Paulo",
+  "referencia": "Despacho Ratificação · doc. 170300230 · Empresa de Cinema e Audiovisual de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Ratificação",
+  "texto": "I - À vista dos elementos constantes do processo em epígrafe, em especial as manifestações dos departamentos técnicos desta Pasta, que adoto com razão de decidir, observadas as formalidades legais e nos termos do artigo 3º do Decreto Municipal n. 57.630, de 17 de março de 2017 RATIFICO a despesa de novembro e dezembro de 2025 para o pagamento referente aos serviços prestado pela Empesa EMPRESA DE TECNOLOGIA DA INFORMACAO E COMUNICACAO DO MUNICIPIO SP - PRODAM, inscrita no CNPJ nº 43.076.702/0001-61, no valor de R$ 455,73 (quatrocentos e cinquenta e cinco reais e setenta e três centavos),Nota Fiscal nº 47481 doc. 149289112 , mediante solicitação de reconhecimento de Despesas de Exercícios Anteriores e abertura de crédito adicional suplementar.\nII- Publique-se.\nIII - À Supervisão de Execução Orçamentária e Financeira para promover procedimento de abertura de crédito adicional suplementar, a fim de cobrir as despesas decorrentes do item I.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos constantes do processo em epígrafe, em especial as manifestações dos departamentos técnicos desta Pasta, que adoto com razão de decidir, observadas as formalidades legais e nos termos do artigo 3º do Decreto Municipal n. 57.630, de 17 de março de 2017 RATIFICO a despesa de ",
+  "unidade": "Núcleo de Contabilidade",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?knMG9u4ODTWHBksRy0YogmRk5Ih_KxK3qWZku8fl2AjYtpBhkulwTi1_Bafjbj37Q3K5bKmNsTCBH8e1nHGSIqaJ0q9nu-PhSISAOHGnE6pvSMUp4p5NrVYh1gByLJBB",
+  "url_pdf": null,
+  "valor": null
+}

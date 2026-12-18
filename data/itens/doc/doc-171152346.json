@@ -1,0 +1,39 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-18T06:28:32-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma correção administrativa sobre aprovação de um projeto cultural de pequeno valor, sem regra, sistema ou compra tecnológica do poder público que mereça acompanhamento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria de Cultura corrigiu uma ata de dezembro de 2025 para dizer que o projeto \"OLYMPIC DEV\" foi aprovado, com valor de R$ 717 mil, na área de cultura digital. O texto não trata de vigilância, dados da população ou compra de sistemas pelo poder público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-18T06:24:57-03:00",
+  "data": "2026-12-18",
+  "documento": "171152346",
+  "edicao": "Ano 71 / 326 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171152346",
+  "orgao_autor": "Secretaria Municipal de Cultura e Economia Criativa",
+  "referencia": "Errata · doc. 171152346 · Secretaria Municipal de Cultura e Economia Criativa",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Errata",
+  "texto": "São Paulo, 17 de dezembro de 2026.\nOnde se lê na publicação do dia 03/12/2025, na Ata da reunião do dia 27/11/2025:\nO Projeto \"OLYMPIC DEV\" como complemento de informações.\nLÊ:SE: O Projeto \"OLYMPIC DEV\" APROVADO.\n2025.07.04/8141147\nOLYMPIC DEV\nVALOR R$ 717.000,00\nDOGS UNDERGROUND CONSULTORIA EM GESTÃO EMPRESARIAL E TECNOLOGIA LTDA\nCultura Digital\nAPROVADO",
+  "tipo": "ato",
+  "titulo": "São Paulo, 17 de dezembro de 2026.",
+  "unidade": "SMC/Programa Municipal de Apoio a Projetos Culturais",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?_9JruceRpdbVUn6G6OEQOF_xsfuKZzwUve5doJaMNUyu0PtenfI32dInPJWatfs8N8ODXqohESHwl22fJhllivnd5da4q2jG24tfqn7lxcTusoyDWG9s3_HwHsYYnqGJ",
+  "url_pdf": null,
+  "valor": null
+}
