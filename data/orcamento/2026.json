@@ -17,8 +17,8 @@
     {
       "cod": "2171",
       "cod_orgao": "84",
-      "empenhado": 754295319.54,
-      "liquidado": 703345437.4,
+      "empenhado": 754290671.46,
+      "liquidado": 711253397.46,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orcado_atualizado": 761688777.52,
       "orcado_inicial": 620500000.0,
@@ -476,14 +476,14 @@
     },
     {
       "documento": "03590952000109",
-      "empenhado": 182200476.2,
+      "empenhado": 182195828.12,
       "empenhos": 20,
       "liquidado": 170586065.98,
       "nome": "LIBERTY COMERCIO E SERVICOS LTDA",
       "orgaos": [
         {
           "cod": "84",
-          "empenhado": 182200476.2,
+          "empenhado": 182195828.12,
           "nome": "Fundo Municipal de Saúde"
         }
       ],
@@ -550,7 +550,7 @@
       "documento": "07432517000107",
       "empenhado": 59479126.13,
       "empenhos": 98,
-      "liquidado": 49904836.08,
+      "liquidado": 53039163.95,
       "nome": "SIMPRESS COMERCIO LOCACAO E SERVICOS LTDA",
       "orgaos": [
         {
@@ -783,7 +783,7 @@
       "documento": "31961361000128",
       "empenhado": 35966179.32,
       "empenhos": 5,
-      "liquidado": 29971816.1,
+      "liquidado": 32968997.71,
       "nome": "TERA SOLUCOES TECNOLOGICAS SLU LTDA",
       "orgaos": [
         {
@@ -1134,7 +1134,7 @@
       "documento": "04238297000189",
       "empenhado": 15160627.99,
       "empenhos": 4,
-      "liquidado": 12586148.25,
+      "liquidado": 13853770.75,
       "nome": "3CORP TECHNOLOGY INFRAESTRUTURA DE TELECOM LTDA",
       "orgaos": [
         {
@@ -1345,7 +1345,7 @@
       "documento": "02558157000162",
       "empenhado": 11613303.19,
       "empenhos": 63,
-      "liquidado": 4862221.02,
+      "liquidado": 4862904.81,
       "nome": "TELEFONICA BRASIL SA",
       "orgaos": [
         {
@@ -1666,9 +1666,9 @@
       ]
     }
   ],
-  "data_base": "2026-12-19",
+  "data_base": "2026-12-20",
   "empenhos_tecnologia": 3073,
-  "extraido_em": "2026-12-19T06:40:30-03:00",
+  "extraido_em": "2026-12-20T06:42:20-03:00",
   "fonte": "API-SOF v4, Secretaria Municipal da Fazenda",
   "mes": 12,
   "por_orgao": [
@@ -1682,8 +1682,8 @@
       },
       "servicos_ti": {
         "congelado": 77143330.28,
-        "empenhado": 716995964.19,
-        "liquidado": 666046082.05,
+        "empenhado": 716991316.11,
+        "liquidado": 673954042.11,
         "orcado_atualizado": 754390425.57,
         "orcado_inicial": 652901994.0,
         "pago": 632218401.8
@@ -1691,8 +1691,8 @@
       "smit": false,
       "ti": {
         "congelado": 82536361.81,
-        "empenhado": 756216737.09,
-        "liquidado": 705166954.95,
+        "empenhado": 756212089.01,
+        "liquidado": 713074915.01,
         "orcado_atualizado": 763612198.47,
         "orcado_inicial": 627896893.0,
         "pago": 670986194.7
@@ -2099,7 +2099,7 @@
       "servicos_ti": {
         "congelado": 15466256.85,
         "empenhado": 6815350.91,
-        "liquidado": 5072415.86,
+        "liquidado": 5073099.65,
         "orcado_atualizado": 22924088.61,
         "orcado_inicial": 23029936.0,
         "pago": 4917599.15
@@ -2108,7 +2108,7 @@
       "ti": {
         "congelado": 15869226.26,
         "empenhado": 7203266.42,
-        "liquidado": 5438651.37,
+        "liquidado": 5439335.16,
         "orcado_atualizado": 24156665.59,
         "orcado_inicial": 23629897.0,
         "pago": 5247630.2
@@ -3441,8 +3441,8 @@
     },
     "servicos_ti": {
       "congelado": 340704107.81,
-      "empenhado": 1801113818.84,
-      "liquidado": 1502817203.13,
+      "empenhado": 1801109170.76,
+      "liquidado": 1510725846.98,
       "orcado_atualizado": 2024028477.53,
       "orcado_inicial": 2071258651.0,
       "pago": 1431508052.91
@@ -3457,8 +3457,8 @@
     },
     "ti": {
       "congelado": 307998757.51,
-      "empenhado": 1968744595.65,
-      "liquidado": 1626268484.83,
+      "empenhado": 1968739947.57,
+      "liquidado": 1634177128.68,
       "orcado_atualizado": 2171805577.18,
       "orcado_inicial": 2006037170.0,
       "pago": 1552390808.24
