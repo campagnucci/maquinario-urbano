@@ -34,19 +34,19 @@
     },
     "2026": {
       "empenhado": 34670822.58,
-      "liquidado": 28586294.23,
-      "pago": 26621279.58,
+      "liquidado": 30790162.53,
+      "pago": 27516690.07,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T01:59:52-03:00",
+  "atualizado_em": "2026-12-21T06:47:37-03:00",
   "cnpj": "46124583000163",
   "contratos": [
     {
       "aditamentos": 54605066.7,
       "assinatura": "2022-10-27",
       "empenhado": 55194917.52,
-      "liquidado": 52625583.18,
+      "liquidado": 53820622.41,
       "modalidade": "Pregão",
       "numero": "170/SMSUB/COGEL/2022",
       "objeto": "Serviços especializados para Implantação e Sustentação do Sistema Integrado de Monitoramento dos Serviços de Zeladoria",
@@ -63,7 +63,7 @@
       "aditamentos": 30105225.36,
       "assinatura": "2022-10-27",
       "empenhado": 31573582.76,
-      "liquidado": 30138514.69,
+      "liquidado": 30805988.21,
       "modalidade": "Pregão",
       "numero": "157/SMSUB/COGEL/2022",
       "objeto": "Serviços de Sustentação de TIC",
@@ -85,7 +85,7 @@
       "numero": "115/SMSUB/COGEL/2024",
       "objeto": "Contratação de Empresa para Prestação de Serviços Tecnológicos de Sustentação, Manutenção e Evolução do Sistema",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 15300670.78,
+      "pago": 15854725.72,
       "processo": "6012202400118697",
       "publicacao": "2024-08-08",
       "reajustes": 646542.67,
@@ -97,12 +97,12 @@
       "aditamentos": 9604456.8,
       "assinatura": "2022-11-08",
       "empenhado": 9797608.78,
-      "liquidado": 9324140.83,
+      "liquidado": 9537094.93,
       "modalidade": "Pregão",
       "numero": "186/SMSUB/COGEL/2022",
       "objeto": "Serviços de suporte no uso, manutenção adaptativa e manutenção evolutiva no sistema informatizado Painel Zeladoria",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 9111186.73,
+      "pago": 9324140.83,
       "processo": "6012202200111516",
       "publicacao": "2022-11-12",
       "reajustes": 287447.36,
@@ -114,12 +114,12 @@
       "aditamentos": 0.0,
       "assinatura": "2025-12-22",
       "empenhado": 5083198.37,
-      "liquidado": 3832354.95,
+      "liquidado": 3960756.4,
       "modalidade": "Concorrência",
       "numero": "115/SMSUB/COGEL/2025",
       "objeto": "Contratação de empresa para monitoramento técnico in loco das obras e serviços de infraestrutura urbana realizados por concessionárias e permissionárias nas vias públicas do Município de São Paulo, com apoio de sistema informatizado de otimização que possibilite o registro, o controle e a análise das intervenções, assegurando a conformidade com as normas técnicas e regulamentações municipais vigentes.",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 3703953.5,
+      "pago": 3832354.95,
       "processo": "6012202500224812",
       "publicacao": "2025-12-26",
       "reajustes": 0.0,
@@ -224,15 +224,15 @@
     {
       "cod": "2171",
       "empenhado": 25022369.61,
-      "liquidado": 20761852.54,
+      "liquidado": 22169845.87,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 18925239.34
+      "pago": 19692248.38
     },
     {
       "cod": "1137",
       "empenhado": 8109803.27,
-      "liquidado": 6674735.2,
+      "liquidado": 7342208.72,
       "nome": "Pavimentação e Recapeamento de Vias",
       "orgao": "Secretaria Municipal das Subprefeituras",
       "pago": 6674735.2
@@ -240,24 +240,24 @@
     {
       "cod": "2341",
       "empenhado": 1538649.7,
-      "liquidado": 1149706.49,
+      "liquidado": 1278107.94,
       "nome": "Manutenção de Vias e Áreas Públicas",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 1021305.04
+      "pago": 1149706.49
     }
   ],
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
       "empenhado": 26561019.31,
-      "liquidado": 21911559.03,
+      "liquidado": 23447953.81,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 19946544.38
+      "pago": 20841954.87
     },
     {
       "cod": "00.1.500.0003",
       "empenhado": 8109803.27,
-      "liquidado": 6674735.2,
+      "liquidado": 7342208.72,
       "nome": "Campo de Marte",
       "pago": 6674735.2
     }
@@ -266,22 +266,22 @@
     {
       "cod": "12",
       "empenhado": 34670822.58,
-      "liquidado": 28586294.23,
+      "liquidado": 30790162.53,
       "nome": "Secretaria Municipal das Subprefeituras",
-      "pago": 26621279.58
+      "pago": 27516690.07
     }
   ],
   "primeiro_empenho": "2026-01-20",
   "tecnologia": {
     "empenhado": 25022369.61,
     "empenhos": 14,
-    "liquidado": 20761852.54,
-    "pago": 18925239.34
+    "liquidado": 22169845.87,
+    "pago": 19692248.38
   },
   "total": {
     "empenhado": 34670822.58,
     "empenhos": 20,
-    "liquidado": 28586294.23,
-    "pago": 26621279.58
+    "liquidado": 30790162.53,
+    "pago": 27516690.07
   }
 }

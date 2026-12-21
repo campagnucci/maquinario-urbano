@@ -28,25 +28,25 @@
       "pago_restos": 909240.21
     },
     "2026": {
-      "empenhado": 12592867.1,
-      "liquidado": 7277418.67,
-      "pago": 6830577.55,
+      "empenhado": 13305852.13,
+      "liquidado": 7630404.4,
+      "pago": 7180454.67,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T02:01:29-03:00",
+  "atualizado_em": "2026-12-21T06:48:37-03:00",
   "cnpj": "57142978000105",
   "contratos": [
     {
       "aditamentos": 6364145.33,
       "assinatura": "2023-05-31",
-      "empenhado": 12637669.85,
-      "liquidado": 11786275.66,
+      "empenhado": 12545194.98,
+      "liquidado": 12139261.39,
       "modalidade": "Pregão",
       "numero": "15/2023",
       "objeto": "Prestação de serviços MICROSOFT AZURE - Plataforma destinada à execução de aplicativos e serviços, baseada nos conceitos de computação em nuvem.",
       "orgao": "Câmara Municipal de São Paulo",
-      "pago": 11436398.54,
+      "pago": 11786275.66,
       "processo": "20220501",
       "publicacao": "2023-06-01",
       "reajustes": 0.0,
@@ -87,6 +87,23 @@
       "tipo": "Termo de Contrato - Serviços",
       "valor_principal": 4367090.24,
       "vigencia": null
+    },
+    {
+      "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 805459.9,
+      "liquidado": 0.0,
+      "modalidade": "Pregão",
+      "numero": "34/2026",
+      "objeto": "Aquisição de licenças por assinatura para direito de uso dos softwares Microsoft Exchange Online e Microsoft Office 365 no modelo SaaS (software como serviço) pelo período de 36 (trinta e seis) meses, respeitando as condições padronizadas do Acordo Corporativo nº 8/2020 do Catálogo de Soluções de TIC com Condições Padronizadas Microsoft da Secretaria de Governo Digital da Secretaria Especial de Desburocratização, Gestão e Governo Digital do Ministério da Economia",
+      "orgao": "Câmara Municipal de São Paulo",
+      "pago": 0.0,
+      "processo": "202600150",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 2416379.7,
+      "vigencia": "2029-12-17"
     },
     {
       "aditamentos": 0.0,
@@ -161,7 +178,7 @@
     },
     {
       "descricao": "2º TA ao TC nº 15/2023, cujo objeto é a prestação de serviços de computação em nuvem denominado Microsoft Azure e serviços de suporte técnico - Item 01 - AzureMonetaryCommit ShrdSrv ALNG Subs VL MVL Commit Enterprise Subscription Addicional Product d Month (s) Non Specific Government - Part Nunber (SKU) - 6QK-00001",
-      "empenhado": 2560124.47,
+      "empenhado": 2467649.6,
       "empenhos": 3,
       "orgaos": [
         "Câmara Municipal de São Paulo"
@@ -186,6 +203,14 @@
     {
       "descricao": "TC nº 02/2026 - cujo o objeto é prestação de serviços de subscrição de licenças por assinatura para direito de uso do software Microsoft Entra ID P1 no modelo SaaS (softwarecomo serviço).",
       "empenhado": 872676.0,
+      "empenhos": 1,
+      "orgaos": [
+        "Câmara Municipal de São Paulo"
+      ]
+    },
+    {
+      "descricao": "TC 34/2026 - Licenças por assinatura para direito de uso de softwares Microsoft Exchange Online e Microsoft Office 365 no modelo SaaS (Software como Serviço).",
+      "empenhado": 805459.9,
       "empenhos": 1,
       "orgaos": [
         "Câmara Municipal de São Paulo"
@@ -235,11 +260,11 @@
   "por_acao": [
     {
       "cod": "2171",
-      "empenhado": 4406743.45,
-      "liquidado": 3555349.26,
+      "empenhado": 5119728.48,
+      "liquidado": 3908334.99,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Câmara Municipal de São Paulo",
-      "pago": 3205472.14
+      "pago": 3555349.26
     },
     {
       "cod": "2818",
@@ -269,10 +294,10 @@
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
-      "empenhado": 5279419.45,
-      "liquidado": 4331061.26,
+      "empenhado": 5992404.48,
+      "liquidado": 4684046.99,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 3884220.14
+      "pago": 4234097.26
     },
     {
       "cod": "08.2.759.8005",
@@ -299,10 +324,10 @@
   "por_orgao": [
     {
       "cod": "18:9",
-      "empenhado": 5279419.45,
-      "liquidado": 4331061.26,
+      "empenhado": 5992404.48,
+      "liquidado": 4684046.99,
       "nome": "Câmara Municipal de São Paulo",
-      "pago": 3884220.14
+      "pago": 4234097.26
     },
     {
       "cod": "23:77",
@@ -321,15 +346,15 @@
   ],
   "primeiro_empenho": "2026-01-19",
   "tecnologia": {
-    "empenhado": 12592867.1,
-    "empenhos": 16,
-    "liquidado": 7277418.67,
-    "pago": 6830577.55
+    "empenhado": 13305852.13,
+    "empenhos": 17,
+    "liquidado": 7630404.4,
+    "pago": 7180454.67
   },
   "total": {
-    "empenhado": 12592867.1,
-    "empenhos": 16,
-    "liquidado": 7277418.67,
-    "pago": 6830577.55
+    "empenhado": 13305852.13,
+    "empenhos": 17,
+    "liquidado": 7630404.4,
+    "pago": 7180454.67
   }
 }

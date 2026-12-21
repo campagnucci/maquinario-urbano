@@ -69,19 +69,19 @@
     },
     "2026": {
       "empenhado": 12601386.02,
-      "liquidado": 10048544.47,
-      "pago": 9522480.4,
+      "liquidado": 10661501.88,
+      "pago": 9908789.17,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T02:01:18-03:00",
+  "atualizado_em": "2026-12-21T06:48:44-03:00",
   "cnpj": "02593165000140",
   "contratos": [
     {
       "aditamentos": 4669700.76,
       "assinatura": "2024-11-08",
       "empenhado": 7419159.01,
-      "liquidado": 6476896.44,
+      "liquidado": 6785320.08,
       "modalidade": "Pregão",
       "numero": "93/SMIT/2024",
       "objeto": "Contratação de serviços técnicos especializados de pesquisa e aconselhamento imparcial em tecnologia da informação, na forma de assinaturas para acesso a bases de conhecimento, bem como serviços complementares de apoio à consulta, interpretação e aplicação das informações contidas nas referidas bases, conforme condições, quantidades e exigências estabelecidas, conforme especificações e quantitativos estabelecidos no Termo de Referência no Anexo I deste Edital.",
@@ -98,12 +98,12 @@
       "aditamentos": 1214252.64,
       "assinatura": "2025-12-30",
       "empenhado": 2619852.75,
-      "liquidado": 2150569.4,
+      "liquidado": 2385211.06,
       "modalidade": "Inexigibilidade",
       "numero": "489/SME/2025",
       "objeto": "Contratação de serviços técnicos especializados de pesquisa e aconselhamento imparcial em Tecnologia da Informação",
       "orgao": "Secretaria Municipal de Educação",
-      "pago": 1915927.74,
+      "pago": 2150569.4,
       "processo": "6016202501337213",
       "publicacao": "2026-01-02",
       "reajustes": 0.0,
@@ -183,12 +183,12 @@
       "aditamentos": 1818104.17,
       "assinatura": "2023-07-19",
       "empenhado": 2730026.49,
-      "liquidado": 2589916.11,
+      "liquidado": 2659808.22,
       "modalidade": "Pregão",
       "numero": "032/SMC-G/2023",
       "objeto": "SMC / Contratação de empresa para serviços técnicos especializados de pesquisa e aconselhamento imparcial em tecnologia da informação, através da Ata de RP nº 01/SMIT/2023",
       "orgao": "Secretaria Municipal de Cultura",
-      "pago": 2520024.0,
+      "pago": 2589916.11,
       "processo": "6025202300103230",
       "publicacao": "2023-07-21",
       "reajustes": 184901.22,
@@ -222,7 +222,7 @@
       "numero": "33181/2025",
       "objeto": "Serviços técnicos especializados de pesquisa e aconselhamento imparcial em Tecnologia da Informação e Comunicação (TIC)",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 883190.0,
+      "pago": 964965.0,
       "processo": "6012202500166570",
       "publicacao": "2025-11-11",
       "reajustes": 0.0,
@@ -352,7 +352,7 @@
     {
       "cod": "2171",
       "empenhado": 3718075.33,
-      "liquidado": 2775812.76,
+      "liquidado": 3084236.4,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Secretaria Municipal de Inovação e Tecnologia",
       "pago": 2775812.76
@@ -360,10 +360,10 @@
     {
       "cod": "2818",
       "empenhado": 2619852.75,
-      "liquidado": 2150569.4,
+      "liquidado": 2385211.06,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal de Educação",
-      "pago": 1915927.74
+      "pago": 2150569.4
     },
     {
       "cod": "2818",
@@ -387,15 +387,15 @@
       "liquidado": 817750.0,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 735975.0
+      "pago": 817750.0
     },
     {
       "cod": "2171",
       "empenhado": 839031.48,
-      "liquidado": 698921.1,
+      "liquidado": 768813.21,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Secretaria Municipal de Cultura",
-      "pago": 629028.99
+      "pago": 698921.1
     },
     {
       "cod": "2818",
@@ -434,9 +434,9 @@
     {
       "cod": "00.1.500.9001",
       "empenhado": 11332247.29,
-      "liquidado": 9140985.72,
+      "liquidado": 9753943.13,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 8614921.65
+      "pago": 9001230.42
     },
     {
       "cod": "08.1.759.1383",
@@ -457,16 +457,16 @@
     {
       "cod": "23",
       "empenhado": 3718075.33,
-      "liquidado": 2775812.76,
+      "liquidado": 3084236.4,
       "nome": "Secretaria Municipal de Inovação e Tecnologia",
       "pago": 2775812.76
     },
     {
       "cod": "16",
       "empenhado": 2619852.75,
-      "liquidado": 2150569.4,
+      "liquidado": 2385211.06,
       "nome": "Secretaria Municipal de Educação",
-      "pago": 1915927.74
+      "pago": 2150569.4
     },
     {
       "cod": "30",
@@ -487,14 +487,14 @@
       "empenhado": 997655.0,
       "liquidado": 817750.0,
       "nome": "Secretaria Municipal das Subprefeituras",
-      "pago": 735975.0
+      "pago": 817750.0
     },
     {
       "cod": "25",
       "empenhado": 839031.48,
-      "liquidado": 698921.1,
+      "liquidado": 768813.21,
       "nome": "Secretaria Municipal de Cultura",
-      "pago": 629028.99
+      "pago": 698921.1
     },
     {
       "cod": "13",
@@ -522,13 +522,13 @@
   "tecnologia": {
     "empenhado": 12601386.02,
     "empenhos": 30,
-    "liquidado": 10048544.47,
-    "pago": 9522480.4
+    "liquidado": 10661501.88,
+    "pago": 9908789.17
   },
   "total": {
     "empenhado": 12601386.02,
     "empenhos": 30,
-    "liquidado": 10048544.47,
-    "pago": 9522480.4
+    "liquidado": 10661501.88,
+    "pago": 9908789.17
   }
 }

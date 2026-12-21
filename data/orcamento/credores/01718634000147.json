@@ -33,19 +33,19 @@
       "pago_restos": 4198560.0
     },
     "2026": {
-      "empenhado": 34841404.82,
+      "empenhado": 30049594.55,
       "liquidado": 28689920.0,
       "pago": 28689920.0,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T01:59:30-03:00",
+  "atualizado_em": "2026-12-21T06:47:27-03:00",
   "cnpj": "01718634000147",
   "contratos": [
     {
       "aditamentos": 49182720.0,
       "assinatura": "2024-06-20",
-      "empenhado": 128306326.07,
+      "empenhado": 123514515.8,
       "liquidado": 122154841.25,
       "modalidade": "Não Aplicável",
       "numero": "TC:01/SMIT/2024",
@@ -65,7 +65,7 @@
   "objetos": [
     {
       "descricao": "Termo colaboração nº 01/SMIT/2024, mantido pela Organização da Sociedade Civil Instituto Conhecer.",
-      "empenhado": 34841404.82,
+      "empenhado": 30049594.55,
       "empenhos": 1,
       "orgaos": [
         "Secretaria Municipal de Inovação e Tecnologia"
@@ -83,7 +83,7 @@
   "por_acao": [
     {
       "cod": "4305",
-      "empenhado": 34841404.82,
+      "empenhado": 30049594.55,
       "liquidado": 28689920.0,
       "nome": "Manutenção e Operação do Programa WIFI Livre",
       "orgao": "Secretaria Municipal de Inovação e Tecnologia",
@@ -93,7 +93,7 @@
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
-      "empenhado": 34841404.82,
+      "empenhado": 30049594.55,
       "liquidado": 28689920.0,
       "nome": "Recursos não vinculados de Impostos",
       "pago": 28689920.0
@@ -102,7 +102,7 @@
   "por_orgao": [
     {
       "cod": "23",
-      "empenhado": 34841404.82,
+      "empenhado": 30049594.55,
       "liquidado": 28689920.0,
       "nome": "Secretaria Municipal de Inovação e Tecnologia",
       "pago": 28689920.0
@@ -110,13 +110,13 @@
   ],
   "primeiro_empenho": "2026-02-06",
   "tecnologia": {
-    "empenhado": 34841404.82,
+    "empenhado": 30049594.55,
     "empenhos": 2,
     "liquidado": 28689920.0,
     "pago": 28689920.0
   },
   "total": {
-    "empenhado": 34841404.82,
+    "empenhado": 30049594.55,
     "empenhos": 2,
     "liquidado": 28689920.0,
     "pago": 28689920.0

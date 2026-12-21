@@ -33,13 +33,13 @@
       "pago_restos": 0.0
     },
     "2026": {
-      "empenhado": 182503408.88,
+      "empenhado": 182195828.12,
       "liquidado": 170586065.98,
       "pago": 158136299.04,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T01:57:47-03:00",
+  "atualizado_em": "2026-12-21T06:45:56-03:00",
   "cnpj": "03590952000109",
   "contratos": [
     {
@@ -62,7 +62,7 @@
     {
       "aditamentos": 252227297.88,
       "assinatura": "2022-05-20",
-      "empenhado": 272010663.77,
+      "empenhado": 271703083.01,
       "liquidado": 260093320.87,
       "modalidade": "Pregão",
       "numero": "065/2022",
@@ -180,7 +180,7 @@
   "por_acao": [
     {
       "cod": "2171",
-      "empenhado": 182503408.88,
+      "empenhado": 182195828.12,
       "liquidado": 170586065.98,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Saúde",
@@ -190,7 +190,7 @@
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
-      "empenhado": 182503408.88,
+      "empenhado": 182195828.12,
       "liquidado": 170586065.98,
       "nome": "Recursos não vinculados de Impostos",
       "pago": 158136299.04
@@ -199,7 +199,7 @@
   "por_orgao": [
     {
       "cod": "84",
-      "empenhado": 182503408.88,
+      "empenhado": 182195828.12,
       "liquidado": 170586065.98,
       "nome": "Fundo Municipal de Saúde",
       "pago": 158136299.04
@@ -207,13 +207,13 @@
   ],
   "primeiro_empenho": "2026-01-23",
   "tecnologia": {
-    "empenhado": 182503408.88,
+    "empenhado": 182195828.12,
     "empenhos": 20,
     "liquidado": 170586065.98,
     "pago": 158136299.04
   },
   "total": {
-    "empenhado": 182503408.88,
+    "empenhado": 182195828.12,
     "empenhos": 20,
     "liquidado": 170586065.98,
     "pago": 158136299.04

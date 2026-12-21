@@ -68,13 +68,13 @@
       "pago_restos": 23194929.85
     },
     "2026": {
-      "empenhado": 35339410.2,
-      "liquidado": 29133495.66,
-      "pago": 26358719.92,
+      "empenhado": 38144671.68,
+      "liquidado": 29176620.66,
+      "pago": 28068775.56,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T01:59:17-03:00",
+  "atualizado_em": "2026-12-21T06:46:46-03:00",
   "cnpj": "62577929000135",
   "contratos": [
     {
@@ -86,7 +86,7 @@
       "numero": "16/SMT/2024",
       "objeto": "Contratação da Companhia de Processamento de Dados do Estado de São Paulo – PRODESP, para Prestação de serviços técnicos especializados de informática, relativos ao acesso/cessão de informações do banco de dados do Departamento Estadual de Trânsito (DETRAN-SP), para o processamento de multas de trânsito sob circunscrição do Município de São Paulo - Autorização da Contratação.",
       "orgao": "Secretaria Municipal de Mobilidade e Trânsito",
-      "pago": 41005884.26,
+      "pago": 42715939.9,
       "processo": "6020202400396844",
       "publicacao": "2024-08-19",
       "reajustes": 6501967.77,
@@ -147,9 +147,26 @@
     },
     {
       "aditamentos": 0.0,
+      "assinatura": null,
+      "empenhado": 2800000.0,
+      "liquidado": 0.0,
+      "modalidade": "Dispensa de Licitação",
+      "numero": "37999/2026",
+      "objeto": "Contratação de solução integrada de tecnologias e serviços para disponibilização, suporte, monitoramento, sustentação e evolução da Plataforma Unificada de Gestão de Dados e Compliance, em modalidade de subscrição e serviços continuados, pelo período de 12 meses, destinada aos órgãos contemplados pela contratação.",
+      "orgao": "Secretaria Municipal de Gestão",
+      "pago": 0.0,
+      "processo": "6013202600096021",
+      "publicacao": null,
+      "reajustes": 0.0,
+      "tipo": "Termo de Contrato - Serviços",
+      "valor_principal": 15197368.91,
+      "vigencia": "2027-12-18"
+    },
+    {
+      "aditamentos": 0.0,
       "assinatura": "2025-12-08",
       "empenhado": 3530625.0,
-      "liquidado": 2949375.0,
+      "liquidado": 2992500.0,
       "modalidade": "Dispensa de Licitação",
       "numero": "37/SEGES/2025",
       "objeto": "Prestação de serviços técnicos para a implantação, documentação e manutenção e suporte de solução tecnológica que combine entre si as funcionalidades de Recadastramento Digital, de Gerenciamento de Informações Organizacionais e de Carteira Eletrônica Funcional para a Prefeitura Municipal de São Paulo (PMSP)",
@@ -165,7 +182,7 @@
     {
       "aditamentos": 275240.0,
       "assinatura": "2023-06-20",
-      "empenhado": 454090.38,
+      "empenhado": 459351.86,
       "liquidado": 416904.45,
       "modalidade": "Inexigibilidade",
       "numero": "186/SMSUB/COGEL/2023",
@@ -217,6 +234,14 @@
       ]
     },
     {
+      "descricao": "Contratação de solução integrada de tecnologias e serviços para disponibilização, suporte, monitoramento, sustentação e evolução da Plataforma Unificada de Gestão de Dados e Compliance, em modalidade de subscrição e serviços continuados, pelo período de 12 meses, destinada aos órgãos contemplados pela contratação.",
+      "empenhado": 2800000.0,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal de Gestão"
+      ]
+    },
+    {
       "descricao": "TC nº 37/SEGES/2025 - Prestação servs técs p/ implantação, documentação e manutenção e suporte de solução tecnológica. Empenho 2026.",
       "empenhado": 2430000.0,
       "empenhos": 2,
@@ -250,8 +275,8 @@
     },
     {
       "descricao": "DZU - Prestação de serviços de processamento no data center da PRODESP para realização de consultas às bases do sistema integrado de multas",
-      "empenhado": 173145.45,
-      "empenhos": 7,
+      "empenhado": 178406.93,
+      "empenhos": 8,
       "orgaos": [
         "Secretaria Municipal das Subprefeituras"
       ]
@@ -288,7 +313,7 @@
       "liquidado": 16798608.16,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Desenvolvimento de Trânsito",
-      "pago": 15088552.52
+      "pago": 16798608.16
     },
     {
       "cod": "2818",
@@ -300,15 +325,15 @@
     },
     {
       "cod": "2818",
-      "empenhado": 2897287.08,
-      "liquidado": 2279692.8,
+      "empenhado": 5697287.08,
+      "liquidado": 2322817.8,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal de Gestão",
       "pago": 2200223.52
     },
     {
       "cod": "2171",
-      "empenhado": 291200.31,
+      "empenhado": 296461.79,
       "liquidado": 254014.38,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Secretaria Municipal das Subprefeituras",
@@ -329,12 +354,12 @@
       "empenhado": 20319629.34,
       "liquidado": 16798608.16,
       "nome": "PMSP-SMT/FUNDO MUNICIPAL DE DESENVOLVIMENTO DE TRANSITO",
-      "pago": 15088552.52
+      "pago": 16798608.16
     },
     {
       "cod": "00.1.500.9001",
-      "empenhado": 15019780.86,
-      "liquidado": 12334887.5,
+      "empenhado": 17825042.34,
+      "liquidado": 12378012.5,
       "nome": "Recursos não vinculados de Impostos",
       "pago": 11270167.4
     }
@@ -345,7 +370,7 @@
       "empenhado": 20319629.34,
       "liquidado": 16798608.16,
       "nome": "Fundo Municipal de Desenvolvimento de Trânsito",
-      "pago": 15088552.52
+      "pago": 16798608.16
     },
     {
       "cod": "16",
@@ -356,14 +381,14 @@
     },
     {
       "cod": "13",
-      "empenhado": 2897287.08,
-      "liquidado": 2279692.8,
+      "empenhado": 5697287.08,
+      "liquidado": 2322817.8,
       "nome": "Secretaria Municipal de Gestão",
       "pago": 2200223.52
     },
     {
       "cod": "12",
-      "empenhado": 291200.31,
+      "empenhado": 296461.79,
       "liquidado": 254014.38,
       "nome": "Secretaria Municipal das Subprefeituras",
       "pago": 241214.58
@@ -378,15 +403,15 @@
   ],
   "primeiro_empenho": "2026-01-20",
   "tecnologia": {
-    "empenhado": 35339410.2,
-    "empenhos": 18,
-    "liquidado": 29133495.66,
-    "pago": 26358719.92
+    "empenhado": 38144671.68,
+    "empenhos": 21,
+    "liquidado": 29176620.66,
+    "pago": 28068775.56
   },
   "total": {
-    "empenhado": 35339410.2,
-    "empenhos": 18,
-    "liquidado": 29133495.66,
-    "pago": 26358719.92
+    "empenhado": 38144671.68,
+    "empenhos": 21,
+    "liquidado": 29176620.66,
+    "pago": 28068775.56
   }
 }

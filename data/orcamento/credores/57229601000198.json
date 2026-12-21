@@ -38,20 +38,20 @@
       "pago_restos": 2946676.32
     },
     "2026": {
-      "empenhado": 17707343.12,
-      "liquidado": 14752637.28,
+      "empenhado": 17474248.6,
+      "liquidado": 15424660.48,
       "pago": 14002829.0,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T02:00:36-03:00",
+  "atualizado_em": "2026-12-21T06:48:14-03:00",
   "cnpj": "57229601000198",
   "contratos": [
     {
       "aditamentos": 15715032.0,
       "assinatura": "2024-09-17",
       "empenhado": 17762115.96,
-      "liquidado": 16418069.56,
+      "liquidado": 17090092.76,
       "modalidade": "Pregão",
       "numero": "104/2024",
       "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE MONITORAMENTO DE AMBIENTE TECNOLÓGICO, ATRAVÉS DE NOC (NETWORK OPERATIONS CENTER) PARA MONITORAMENTO DE EQUIPAMENTOS DE TECNOLOGIA DA REDE DA SECRETARIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE SÃO PAULO.",
@@ -118,7 +118,7 @@
     {
       "aditamentos": 218424.0,
       "assinatura": "2026-07-06",
-      "empenhado": 324840.0,
+      "empenhado": 91745.48,
       "liquidado": 0.0,
       "modalidade": "Pregão",
       "numero": "013/SVMA/2026",
@@ -305,7 +305,7 @@
     {
       "cod": "2171",
       "empenhado": 16744034.4,
-      "liquidado": 14676675.0,
+      "liquidado": 15348698.2,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Saúde",
       "pago": 13953362.0
@@ -320,7 +320,7 @@
     },
     {
       "cod": "2818",
-      "empenhado": 324840.0,
+      "empenhado": 91745.48,
       "liquidado": 0.0,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
@@ -354,8 +354,8 @@
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
-      "empenhado": 17707343.12,
-      "liquidado": 14752637.28,
+      "empenhado": 17474248.6,
+      "liquidado": 15424660.48,
       "nome": "Recursos não vinculados de Impostos",
       "pago": 14002829.0
     }
@@ -364,7 +364,7 @@
     {
       "cod": "84",
       "empenhado": 16744034.4,
-      "liquidado": 14676675.0,
+      "liquidado": 15348698.2,
       "nome": "Fundo Municipal de Saúde",
       "pago": 13953362.0
     },
@@ -377,7 +377,7 @@
     },
     {
       "cod": "27",
-      "empenhado": 324840.0,
+      "empenhado": 91745.48,
       "liquidado": 0.0,
       "nome": "Secretaria Municipal do Verde e do Meio Ambiente",
       "pago": 0.0
@@ -406,15 +406,15 @@
   ],
   "primeiro_empenho": "2026-01-23",
   "tecnologia": {
-    "empenhado": 17707343.12,
+    "empenhado": 17474248.6,
     "empenhos": 28,
-    "liquidado": 14752637.28,
+    "liquidado": 15424660.48,
     "pago": 14002829.0
   },
   "total": {
-    "empenhado": 17707343.12,
+    "empenhado": 17474248.6,
     "empenhos": 28,
-    "liquidado": 14752637.28,
+    "liquidado": 15424660.48,
     "pago": 14002829.0
   }
 }

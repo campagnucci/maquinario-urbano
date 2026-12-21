@@ -44,24 +44,24 @@
     },
     "2026": {
       "empenhado": 21392007.99,
-      "liquidado": 17726535.39,
-      "pago": 15947499.51,
+      "liquidado": 19480675.56,
+      "pago": 17701783.68,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T02:00:55-03:00",
+  "atualizado_em": "2026-12-21T06:48:21-03:00",
   "cnpj": "04238297000189",
   "contratos": [
     {
       "aditamentos": 72666126.0,
       "assinatura": "2024-04-30",
       "empenhado": 31626595.66,
-      "liquidado": 29052115.92,
+      "liquidado": 30319738.42,
       "modalidade": "Pregão",
       "numero": "042/2024",
       "objeto": "CONTRATAÇÃO DE SERVIÇO CORPORATIVO DE TELEFONIA EM NUVEM, ABRANGENDO INSTALAÇÃO DE COMPONENTES NA PREMISSA DO CONTRATANTE, MANUTENÇÃO PREVENTIVA E CORRETIVA DO SISTEMA, TRÁFEGO TELEFÔNICO ATRAVÉS DE ENTRONCAMENTO VOIP(SIP), SOFTWARE DE GESTÃO, APARELHOS TELEFÔNICOS IP, CLIENTES E APLICATIVOS DE COMUNICAÇÃO MULTIMÍDIA E MÓDULOS DE SOBREVIVÊNCIA TELEFÔNICA PARA ATENDER AS NECESSIDADES DE COMUNICAÇÃO E MOBILIDADE CORPORATIVA DAS DEPENDÊNCIAS DA CONTRATADA E SUAS RESPECTIVAS UNIDADES.",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 27784350.42,
+      "pago": 29052115.92,
       "processo": "6018202300868115",
       "publicacao": "2024-05-02",
       "reajustes": 0.0,
@@ -73,12 +73,12 @@
       "aditamentos": 5838236.04,
       "assinatura": "2025-07-30",
       "empenhado": 8270834.39,
-      "liquidado": 7297791.05,
+      "liquidado": 7784308.72,
       "modalidade": "Pregão",
       "numero": "051/2025",
       "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM TECNOLOGIA E SERVIÇOS DE CONTACT CENTER PARA CENTRAL DE REGULAÇÃO DE URGÊNCIAS DO SERVIÇO DE ATENDIMENTO MÓVEL DE URGÊNCIA (SAMU-192 SÃO PAULO)",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 6811272.38,
+      "pago": 7297791.05,
       "processo": "6018202500548041",
       "publicacao": "2025-07-31",
       "reajustes": 0.0,
@@ -259,18 +259,18 @@
     {
       "cod": "2171",
       "empenhado": 15160627.99,
-      "liquidado": 12586148.25,
+      "liquidado": 13853770.75,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 11318382.75
+      "pago": 12586148.25
     },
     {
       "cod": "2514",
       "empenhado": 5838236.04,
-      "liquidado": 4865192.7,
+      "liquidado": 5351710.37,
       "nome": "Manutenção e Operação de Serviço de Atendimento Médico de Urgência (SA",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 4378674.03
+      "pago": 4865192.7
     },
     {
       "cod": "2103",
@@ -317,9 +317,9 @@
     {
       "cod": "00.1.500.9001",
       "empenhado": 17986370.3,
-      "liquidado": 14320898.7,
+      "liquidado": 16075038.87,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 12541862.82
+      "pago": 14296146.99
     },
     {
       "cod": "02.1.600.1168",
@@ -333,9 +333,9 @@
     {
       "cod": "84",
       "empenhado": 20998864.03,
-      "liquidado": 17451340.95,
+      "liquidado": 19205481.12,
       "nome": "Fundo Municipal de Saúde",
-      "pago": 15697056.78
+      "pago": 17451340.95
     },
     {
       "cod": "11",
@@ -363,13 +363,13 @@
   "tecnologia": {
     "empenhado": 15160627.99,
     "empenhos": 4,
-    "liquidado": 12586148.25,
-    "pago": 11318382.75
+    "liquidado": 13853770.75,
+    "pago": 12586148.25
   },
   "total": {
     "empenhado": 21392007.99,
     "empenhos": 19,
-    "liquidado": 17726535.39,
-    "pago": 15947499.51
+    "liquidado": 19480675.56,
+    "pago": 17701783.68
   }
 }

@@ -33,19 +33,19 @@
       "pago_restos": 1554475.16
     },
     "2026": {
-      "empenhado": 20421087.59,
+      "empenhado": 22433129.33,
       "liquidado": 20421087.59,
       "pago": 20421087.59,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T02:00:08-03:00",
+  "atualizado_em": "2026-12-21T06:47:44-03:00",
   "cnpj": "11545952000107",
   "contratos": [
     {
       "aditamentos": 60691855.31,
       "assinatura": "2022-04-07",
-      "empenhado": 67844606.41,
+      "empenhado": 69856648.15,
       "liquidado": 67844606.41,
       "modalidade": "Pregão",
       "numero": "Contr.01/SMIT/2022",
@@ -65,8 +65,8 @@
   "objetos": [
     {
       "descricao": "Contrato nº 01/SMIT/2022 - Prestação de serviços técnicos especializados de planejamento, implantação, operação, gerenciamento de central de atendimento e gestão de atendimento receptivo e ativo. (Global)",
-      "empenhado": 17987631.95,
-      "empenhos": 3,
+      "empenhado": 19816760.8,
+      "empenhos": 4,
       "orgaos": [
         "Secretaria Municipal de Inovação e Tecnologia"
       ]
@@ -89,8 +89,8 @@
     },
     {
       "descricao": "Contrato nº 01/SMIT/2022 - Prestação de serviços técnicos especializados de planejamento, implantação, operação, gerenciamento de central de atendimento e gestão de atendimento receptivo e ativo. (Reajuste)",
-      "empenhado": 128871.98,
-      "empenhos": 1,
+      "empenhado": 311784.87,
+      "empenhos": 2,
       "orgaos": [
         "Secretaria Municipal de Inovação e Tecnologia"
       ]
@@ -107,7 +107,7 @@
   "por_acao": [
     {
       "cod": "4300",
-      "empenhado": 20421087.59,
+      "empenhado": 22433129.33,
       "liquidado": 20421087.59,
       "nome": "Modernização, operação e manutenção dos canais SP156",
       "orgao": "Secretaria Municipal de Inovação e Tecnologia",
@@ -117,7 +117,7 @@
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
-      "empenhado": 20421087.59,
+      "empenhado": 22433129.33,
       "liquidado": 20421087.59,
       "nome": "Recursos não vinculados de Impostos",
       "pago": 20421087.59
@@ -126,7 +126,7 @@
   "por_orgao": [
     {
       "cod": "23",
-      "empenhado": 20421087.59,
+      "empenhado": 22433129.33,
       "liquidado": 20421087.59,
       "nome": "Secretaria Municipal de Inovação e Tecnologia",
       "pago": 20421087.59
@@ -134,14 +134,14 @@
   ],
   "primeiro_empenho": "2026-01-23",
   "tecnologia": {
-    "empenhado": 20421087.59,
-    "empenhos": 7,
+    "empenhado": 22433129.33,
+    "empenhos": 9,
     "liquidado": 20421087.59,
     "pago": 20421087.59
   },
   "total": {
-    "empenhado": 20421087.59,
-    "empenhos": 7,
+    "empenhado": 22433129.33,
+    "empenhos": 9,
     "liquidado": 20421087.59,
     "pago": 20421087.59
   }

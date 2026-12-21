@@ -34,12 +34,12 @@
     },
     "2026": {
       "empenhado": 60629379.52,
-      "liquidado": 57907441.83,
-      "pago": 56903249.46,
+      "liquidado": 59671820.3,
+      "pago": 57907441.83,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T01:58:28-03:00",
+  "atualizado_em": "2026-12-21T06:46:28-03:00",
   "cnpj": "23993897000105",
   "contratos": [
     {
@@ -63,7 +63,7 @@
       "aditamentos": 24965850.0,
       "assinatura": "2025-02-17",
       "empenhado": 38592099.65,
-      "liquidado": 35880977.55,
+      "liquidado": 37645356.02,
       "modalidade": "Pregão",
       "numero": "018/2025",
       "objeto": "Contratação de empresa especializada para implantação e fornecimento de licença de uso de solução de software, na modalidade de locação de Software como Serviço (SaaS – Software as a Service), para disponibilizar um SISTEMA DE GESTÃO DE CONSUMO para a Secretaria Municipal de Saúde do Município de São Paulo.",
@@ -102,7 +102,7 @@
       "numero": "104/2022",
       "objeto": "Serviço de disponibilização de Sistema de Gerenciamento de Contratos Administrativos firmados na Secretaria Municipal de Saúde, no modelo de Software como Serviço (SaaS), no âmbito do Projeto Avança Saúde – São Paulo.",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 2377295.06,
+      "pago": 2423647.59,
       "processo": "6018202100929790",
       "publicacao": "2022-07-08",
       "reajustes": 25303.29,
@@ -119,7 +119,7 @@
       "numero": "000/0000",
       "objeto": "INDENIZAÇÃO REFERENTE A SERVIÇOS DE PLATAFORMA DE PLANEJAMENTO DE COMPRAS/CONTRATOS PARA A ADIMINISTAÇÃO CENTRALIZADA DE SUPRIMENTOS INCLUÍDOS A INSTALAÇÃO DE PAINÉIS SISTÊMICOS E AUTOMATIZADOS PARA GESTÃO E CONTROLE DA REPOSIÇÃO/ABASTECIMENTO DE PRODUTOS NAS UNIDADES, DURANTE O PERÍODO DE: 01/10/2026 a 31/10/2026.",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 0.0,
+      "pago": 320725.85,
       "processo": "6018202601411157",
       "publicacao": "2026-12-08",
       "reajustes": 0.0,
@@ -136,7 +136,7 @@
       "numero": "000/0000",
       "objeto": "INDENIZAÇÃO REFERENTE A SERVIÇOS DE PLATAFORMA DE PLANEJAMENTO DE COMPRAS/CONTRATOS PARA A ADIMINISTAÇÃO CENTRALIZADA DE SUPRIMENTOS INCLUÍDOS A INSTALAÇÃO DE PAINÉIS SISTÊMICOS E AUTOMATIZADOS PARA GESTÃO E CONTROLE DA REPOSIÇÃO/ABASTECIMENTO DE PRODUTOS NAS UNIDADES, DURANTE O PERÍODO DE: 01/08/2026 A 31/08/2026.",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 0.0,
+      "pago": 320097.64,
       "processo": "6018202601133866",
       "publicacao": "2026-12-09",
       "reajustes": 0.0,
@@ -170,7 +170,7 @@
       "numero": "00/0000",
       "objeto": "Indenização referente à prestação dos serviços de plataforma de planejamento de compras/contratos para administração centralizada de suprimentos, incluída a instalação de painéis sistêmicos e automatizados para gestão e controle da reposição/abastecimento de produtos nas unidades, no período de 1º a 30 de setembro de 2026.",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 0.0,
+      "pago": 317016.35,
       "processo": "6018202601306590",
       "publicacao": "2026-12-08",
       "reajustes": 0.0,
@@ -368,10 +368,10 @@
     {
       "cod": "2171",
       "empenhado": 55260103.27,
-      "liquidado": 52538165.58,
+      "liquidado": 54302544.05,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 51533973.21
+      "pago": 52538165.58
     },
     {
       "cod": "2520",
@@ -386,31 +386,31 @@
     {
       "cod": "00.1.500.9001",
       "empenhado": 60629379.52,
-      "liquidado": 57907441.83,
+      "liquidado": 59671820.3,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 56903249.46
+      "pago": 57907441.83
     }
   ],
   "por_orgao": [
     {
       "cod": "84",
       "empenhado": 60629379.52,
-      "liquidado": 57907441.83,
+      "liquidado": 59671820.3,
       "nome": "Fundo Municipal de Saúde",
-      "pago": 56903249.46
+      "pago": 57907441.83
     }
   ],
   "primeiro_empenho": "2026-01-22",
   "tecnologia": {
     "empenhado": 55260103.27,
     "empenhos": 17,
-    "liquidado": 52538165.58,
-    "pago": 51533973.21
+    "liquidado": 54302544.05,
+    "pago": 52538165.58
   },
   "total": {
     "empenhado": 60629379.52,
     "empenhos": 19,
-    "liquidado": 57907441.83,
-    "pago": 56903249.46
+    "liquidado": 59671820.3,
+    "pago": 57907441.83
   }
 }

@@ -24,19 +24,19 @@
     },
     "2026": {
       "empenhado": 35966179.32,
-      "liquidado": 29971816.1,
+      "liquidado": 32968997.71,
       "pago": 26974634.49,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T01:59:06-03:00",
+  "atualizado_em": "2026-12-21T06:47:08-03:00",
   "cnpj": "31961361000128",
   "contratos": [
     {
       "aditamentos": 0.0,
       "assinatura": "2024-07-03",
       "empenhado": 73341033.97,
-      "liquidado": 67346670.75,
+      "liquidado": 70343852.36,
       "modalidade": "Pregão",
       "numero": "074/2024",
       "objeto": "PRESTAÇÃO DE SERVIÇOS DE IMPLANTAÇÃO E MANUTENÇÃO DE REDE DE DADOS DE ALTA PERFORMANCE, SD-WAN (SOFTWARE-DEFINED WIDE AREA NETWORK) PARA MODERNIZAÇÃO DO CONJUNTO DE TECNOLOGIAS DE INFORMAÇÃO QUE VIABILIZAM OS PROCESSOS DIGITAIS DE PLANEJAMENTO, OPERAÇÃO E GESTÃO, ABRANGENDO TODA A REDE DE UNIDADES ADMINISTRATIVAS, HOSPITALARES E DE ATENÇÃO BÁSICA, ADMINISTRADAS PELA SECRETARIA MUNICIPAL DE SAÚDE DA CIDADE DE SÃO PAULO (SMS/PMSP).",
@@ -98,7 +98,7 @@
     {
       "cod": "2171",
       "empenhado": 35966179.32,
-      "liquidado": 29971816.1,
+      "liquidado": 32968997.71,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Saúde",
       "pago": 26974634.49
@@ -108,7 +108,7 @@
     {
       "cod": "00.1.500.9001",
       "empenhado": 35966179.32,
-      "liquidado": 29971816.1,
+      "liquidado": 32968997.71,
       "nome": "Recursos não vinculados de Impostos",
       "pago": 26974634.49
     }
@@ -117,7 +117,7 @@
     {
       "cod": "84",
       "empenhado": 35966179.32,
-      "liquidado": 29971816.1,
+      "liquidado": 32968997.71,
       "nome": "Fundo Municipal de Saúde",
       "pago": 26974634.49
     }
@@ -126,13 +126,13 @@
   "tecnologia": {
     "empenhado": 35966179.32,
     "empenhos": 5,
-    "liquidado": 29971816.1,
+    "liquidado": 32968997.71,
     "pago": 26974634.49
   },
   "total": {
     "empenhado": 35966179.32,
     "empenhos": 5,
-    "liquidado": 29971816.1,
+    "liquidado": 32968997.71,
     "pago": 26974634.49
   }
 }

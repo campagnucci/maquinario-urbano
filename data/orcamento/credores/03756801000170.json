@@ -69,12 +69,12 @@
     },
     "2026": {
       "empenhado": 34818320.82,
-      "liquidado": 19972488.81,
-      "pago": 18915193.96,
+      "liquidado": 21295909.04,
+      "pago": 19096237.01,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T01:59:38-03:00",
+  "atualizado_em": "2026-12-21T06:47:18-03:00",
   "cnpj": "03756801000170",
   "contratos": [
     {
@@ -98,7 +98,7 @@
       "aditamentos": 57551727.4,
       "assinatura": "2022-08-02",
       "empenhado": 56385726.19,
-      "liquidado": 52427968.72,
+      "liquidado": 53667388.95,
       "modalidade": "Pregão",
       "numero": "113/2022",
       "objeto": "Contratação de serviços de infraestrutura de redes para atender à Secretaria Municipal de Saúde e seus respectivos estabelecimentos de saúde, com manutenção preventiva em racks de pontos de rede e execução de projetos em rede lógica e elétrica, por demanda nas dependências dos prédios dos estabelecimentos de saúde da Secretaria Municipal de Saúde (SMS).",
@@ -341,7 +341,7 @@
       "numero": "18/SUB-VP/2026",
       "objeto": "Serviços de infraestrutura com manutenção corretiva, preventiva, instalações, desinstalações, remanejamentos e execução de projetos em rede de telefonia, logica e elétrica, compreendendo o fornecimento e instalação de equipamentos GPON (Gigabit passive optical network), conforme descrições detalhadas no termo de referencia - anexo I da Ata RP 24.10/25",
       "orgao": "Subprefeitura de Vila Prudente",
-      "pago": 0.0,
+      "pago": 181043.05,
       "processo": "6060202600016458",
       "publicacao": "2026-07-21",
       "reajustes": 0.0,
@@ -385,20 +385,20 @@
     },
     {
       "aditamentos": 0.0,
-      "assinatura": null,
+      "assinatura": "2026-11-12",
       "empenhado": 84000.0,
-      "liquidado": 0.0,
+      "liquidado": 84000.0,
       "modalidade": "Pregão",
-      "numero": "33092/2026",
+      "numero": "040/SMSU/2026",
       "objeto": "aquisição de 30 switches de acesso à rede – 24 portas PoE+, através de adesão a Ata de Registro de Preços n. 57/00002/26/05 da Fundação para o Desenvolvimento da Educação (FDE).",
       "orgao": "Secretaria Municipal de Segurança Urbana",
       "pago": 0.0,
       "processo": "6029202600175670",
-      "publicacao": null,
+      "publicacao": "2026-11-16",
       "reajustes": 0.0,
       "tipo": "Termo de Contrato - Serviços",
       "valor_principal": 84000.0,
-      "vigencia": null
+      "vigencia": "2027-06-09"
     },
     {
       "aditamentos": 0.0,
@@ -574,7 +574,7 @@
     {
       "cod": "2171",
       "empenhado": 20142705.85,
-      "liquidado": 16184948.38,
+      "liquidado": 17424368.61,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Saúde",
       "pago": 16184948.38
@@ -657,7 +657,7 @@
       "liquidado": 181043.05,
       "nome": "Administração da Unidade",
       "orgao": "Subprefeitura de Vila Prudente",
-      "pago": 0.0
+      "pago": 181043.05
     },
     {
       "cod": "2818",
@@ -670,7 +670,7 @@
     {
       "cod": "2818",
       "empenhado": 84000.0,
-      "liquidado": 0.0,
+      "liquidado": 84000.0,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal de Segurança Urbana",
       "pago": 0.0
@@ -696,16 +696,16 @@
     {
       "cod": "00.1.500.9001",
       "empenhado": 34818320.82,
-      "liquidado": 19972488.81,
+      "liquidado": 21295909.04,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 18915193.96
+      "pago": 19096237.01
     }
   ],
   "por_orgao": [
     {
       "cod": "84",
       "empenhado": 20142705.85,
-      "liquidado": 16184948.38,
+      "liquidado": 17424368.61,
       "nome": "Fundo Municipal de Saúde",
       "pago": 16184948.38
     },
@@ -777,7 +777,7 @@
       "empenhado": 181043.05,
       "liquidado": 181043.05,
       "nome": "Subprefeitura de Vila Prudente",
-      "pago": 0.0
+      "pago": 181043.05
     },
     {
       "cod": "68",
@@ -789,7 +789,7 @@
     {
       "cod": "38",
       "empenhado": 84000.0,
-      "liquidado": 0.0,
+      "liquidado": 84000.0,
       "nome": "Secretaria Municipal de Segurança Urbana",
       "pago": 0.0
     },
@@ -812,13 +812,13 @@
   "tecnologia": {
     "empenhado": 34053897.91,
     "empenhos": 31,
-    "liquidado": 19713636.15,
+    "liquidado": 21037056.38,
     "pago": 18899004.05
   },
   "total": {
     "empenhado": 34818320.82,
     "empenhos": 39,
-    "liquidado": 19972488.81,
-    "pago": 18915193.96
+    "liquidado": 21295909.04,
+    "pago": 19096237.01
   }
 }

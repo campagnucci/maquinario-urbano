@@ -25,11 +25,11 @@
     "2026": {
       "empenhado": 20338313.76,
       "liquidado": 2033.76,
-      "pago": 0.0,
+      "pago": 2033.76,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T02:00:15-03:00",
+  "atualizado_em": "2026-12-21T06:47:53-03:00",
   "cnpj": "28584157000392",
   "contratos": [
     {
@@ -58,7 +58,7 @@
       "numero": "27976/2026",
       "objeto": "Aquisição de 02 Monitores para Computador LED 27 - Ata de RP. nº 00265/2026 - MD/COMAR/GAP/PA.",
       "orgao": "Subprefeitura Vila Maria/Vila Guilherme",
-      "pago": 0.0,
+      "pago": 2033.76,
       "processo": "6058202600016252",
       "publicacao": "2026-09-12",
       "reajustes": 0.0,
@@ -102,7 +102,7 @@
       "liquidado": 2033.76,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Subprefeitura Vila Maria/Vila Guilherme",
-      "pago": 0.0
+      "pago": 2033.76
     }
   ],
   "por_fonte": [
@@ -111,7 +111,7 @@
       "empenhado": 20338313.76,
       "liquidado": 2033.76,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 0.0
+      "pago": 2033.76
     }
   ],
   "por_orgao": [
@@ -127,7 +127,7 @@
       "empenhado": 2033.76,
       "liquidado": 2033.76,
       "nome": "Subprefeitura Vila Maria/Vila Guilherme",
-      "pago": 0.0
+      "pago": 2033.76
     }
   ],
   "primeiro_empenho": "2026-09-03",
@@ -135,12 +135,12 @@
     "empenhado": 20338313.76,
     "empenhos": 2,
     "liquidado": 2033.76,
-    "pago": 0.0
+    "pago": 2033.76
   },
   "total": {
     "empenhado": 20338313.76,
     "empenhos": 2,
     "liquidado": 2033.76,
-    "pago": 0.0
+    "pago": 2033.76
   }
 }

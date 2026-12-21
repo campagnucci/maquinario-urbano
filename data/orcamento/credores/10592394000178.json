@@ -35,11 +35,11 @@
     "2026": {
       "empenhado": 39884092.54,
       "liquidado": 37451028.39,
-      "pago": 34565225.24,
+      "pago": 34623353.78,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T01:58:37-03:00",
+  "atualizado_em": "2026-12-21T06:46:35-03:00",
   "cnpj": "10592394000178",
   "contratos": [
     {
@@ -68,7 +68,7 @@
       "numero": "176/2022",
       "objeto": "CONTRATAÇÃO DE SUBSCRIÇÃO DE SOFTWARE DE SOLUÇÃO DE VIRTUALIZAÇÃO, MASCARAMENTO, ACESSO E CONTROLE DE DADOS, BEM COMO CONTRATAÇÃO DE SERVIÇOS ESPECIALIZADOS DE CONFIGURAÇÃO, CONSULTORIA E APOIO NA UTILIZAÇÃO DA SOLUÇÃO, PELO PERÍODO DE 12 (DOZE) MESES, NA FORMA DE SERVIÇOS CONTINUADOS, SOB DEMANDA, EXECUTADOS SEM DEDICAÇÃO EXCLUSIVA DE MÃO DE OBRA, CONFORME ESPECIFICAÇÕES ESTABELECIDAS NESTE INSTRUMENTO.",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 33388854.63,
+      "pago": 33446983.17,
       "processo": "6018202200456184",
       "publicacao": "2022-11-23",
       "reajustes": 596953.44,
@@ -160,7 +160,7 @@
       "liquidado": 37451028.39,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 34565225.24
+      "pago": 34623353.78
     }
   ],
   "por_fonte": [
@@ -169,7 +169,7 @@
       "empenhado": 39884092.54,
       "liquidado": 37451028.39,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 34565225.24
+      "pago": 34623353.78
     }
   ],
   "por_orgao": [
@@ -178,7 +178,7 @@
       "empenhado": 39884092.54,
       "liquidado": 37451028.39,
       "nome": "Fundo Municipal de Saúde",
-      "pago": 34565225.24
+      "pago": 34623353.78
     }
   ],
   "primeiro_empenho": "2026-01-23",
@@ -186,12 +186,12 @@
     "empenhado": 39884092.54,
     "empenhos": 10,
     "liquidado": 37451028.39,
-    "pago": 34565225.24
+    "pago": 34623353.78
   },
   "total": {
     "empenhado": 39884092.54,
     "empenhos": 10,
     "liquidado": 37451028.39,
-    "pago": 34565225.24
+    "pago": 34623353.78
   }
 }

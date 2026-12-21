@@ -59,12 +59,12 @@
     },
     "2026": {
       "empenhado": 37965485.67,
-      "liquidado": 25363613.06,
-      "pago": 21807860.15,
+      "liquidado": 26894176.47,
+      "pago": 22987492.21,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T01:58:52-03:00",
+  "atualizado_em": "2026-12-21T06:46:57-03:00",
   "cnpj": "01165671000175",
   "contratos": [
     {
@@ -88,12 +88,12 @@
       "aditamentos": 34484759.56,
       "assinatura": "2024-03-27",
       "empenhado": 39524046.38,
-      "liquidado": 34545647.0,
+      "liquidado": 35771849.03,
       "modalidade": "Pregão",
       "numero": "8871/2024",
       "objeto": "Contratação de empresa especializada em tecnologia da informação para aquisição de capacidade computacional em nuvem Google Cloud Plataform, migração do ambiente legado para a nova plataforma de hospedagem em nuvem e suporte técnico especializado 24x7",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 33366014.94,
+      "pago": 34545647.0,
       "processo": "6012202300282428",
       "publicacao": "2024-04-11",
       "reajustes": 781981.98,
@@ -122,7 +122,7 @@
       "aditamentos": 13097180.06,
       "assinatura": "2024-10-16",
       "empenhado": 11462352.63,
-      "liquidado": 10821508.89,
+      "liquidado": 11125870.27,
       "modalidade": "Pregão",
       "numero": "148/SMSUB/COGEL/2024",
       "objeto": "Prestação de serviços de manutenção evolutiva e adaptativa do Sistema de Gerenciamento de Fiscalização (SGF)",
@@ -300,41 +300,41 @@
     {
       "cod": "2171",
       "empenhado": 37965485.67,
-      "liquidado": 25363613.06,
+      "liquidado": 26894176.47,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 21807860.15
+      "pago": 22987492.21
     }
   ],
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
       "empenhado": 37965485.67,
-      "liquidado": 25363613.06,
+      "liquidado": 26894176.47,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 21807860.15
+      "pago": 22987492.21
     }
   ],
   "por_orgao": [
     {
       "cod": "12",
       "empenhado": 37965485.67,
-      "liquidado": 25363613.06,
+      "liquidado": 26894176.47,
       "nome": "Secretaria Municipal das Subprefeituras",
-      "pago": 21807860.15
+      "pago": 22987492.21
     }
   ],
   "primeiro_empenho": "2026-01-20",
   "tecnologia": {
     "empenhado": 37965485.67,
     "empenhos": 18,
-    "liquidado": 25363613.06,
-    "pago": 21807860.15
+    "liquidado": 26894176.47,
+    "pago": 22987492.21
   },
   "total": {
     "empenhado": 37965485.67,
     "empenhos": 18,
-    "liquidado": 25363613.06,
-    "pago": 21807860.15
+    "liquidado": 26894176.47,
+    "pago": 22987492.21
   }
 }

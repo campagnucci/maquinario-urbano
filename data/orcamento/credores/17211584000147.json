@@ -25,11 +25,11 @@
     "2026": {
       "empenhado": 21346374.99,
       "liquidado": 17862729.53,
-      "pago": 15825559.23,
+      "pago": 17862729.53,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T02:00:00-03:00",
+  "atualizado_em": "2026-12-21T06:47:49-03:00",
   "cnpj": "17211584000147",
   "contratos": [
     {
@@ -41,7 +41,7 @@
       "numero": "017/SMT.GAB/2024",
       "objeto": "Contratação de empresa especializada na prestação de serviços de tecnologia da informação compreendendo disponibilização e implantação do Entorno Online de Relacionamento com o Cidadão para Informatização de Serviços Públicos, abrangendo ainda serviços continuados de Suporte Técnico, Manutenções de Sistemas e Serviços Especializados para Secretaria Municipal de Mobilidade e Trânsito - SMT.",
       "orgao": "Secretaria Municipal de Mobilidade e Trânsito",
-      "pago": 40967111.14,
+      "pago": 43004281.44,
       "processo": "6020202400109373",
       "publicacao": "2024-08-20",
       "reajustes": 4997252.14,
@@ -85,7 +85,7 @@
       "liquidado": 17862729.53,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Desenvolvimento de Trânsito",
-      "pago": 15825559.23
+      "pago": 17862729.53
     }
   ],
   "por_fonte": [
@@ -94,7 +94,7 @@
       "empenhado": 21346374.99,
       "liquidado": 17862729.53,
       "nome": "PMSP-SMT/FUNDO MUNICIPAL DE DESENVOLVIMENTO DE TRANSITO",
-      "pago": 15825559.23
+      "pago": 17862729.53
     }
   ],
   "por_orgao": [
@@ -103,7 +103,7 @@
       "empenhado": 21346374.99,
       "liquidado": 17862729.53,
       "nome": "Fundo Municipal de Desenvolvimento de Trânsito",
-      "pago": 15825559.23
+      "pago": 17862729.53
     }
   ],
   "primeiro_empenho": "2026-01-21",
@@ -111,12 +111,12 @@
     "empenhado": 21346374.99,
     "empenhos": 6,
     "liquidado": 17862729.53,
-    "pago": 15825559.23
+    "pago": 17862729.53
   },
   "total": {
     "empenhado": 21346374.99,
     "empenhos": 6,
     "liquidado": 17862729.53,
-    "pago": 15825559.23
+    "pago": 17862729.53
   }
 }

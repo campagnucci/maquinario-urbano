@@ -68,13 +68,13 @@
       "pago_restos": 8847070.9
     },
     "2026": {
-      "empenhado": 19325070.28,
-      "liquidado": 8189028.56,
-      "pago": 7832506.44,
+      "empenhado": 19055920.97,
+      "liquidado": 8532810.92,
+      "pago": 7920708.22,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T02:02:31-03:00",
+  "atualizado_em": "2026-12-21T06:49:30-03:00",
   "cnpj": "02558157000162",
   "contratos": [
     {
@@ -115,7 +115,7 @@
       "aditamentos": 7800000.0,
       "assinatura": "2018-12-26",
       "empenhado": 5921626.95,
-      "liquidado": 5772186.81,
+      "liquidado": 5775313.81,
       "modalidade": "Dispensa de Licitação",
       "numero": "OUTROS",
       "objeto": "DESPESAS COM SERVIÇO TELEFONICOS DAS UNIDADES DA COORDENAORIA REGIONAL DE SAUDE SUL",
@@ -166,12 +166,12 @@
       "aditamentos": 2045296.76,
       "assinatura": null,
       "empenhado": 2087368.6,
-      "liquidado": 1824335.82,
+      "liquidado": 1828636.29,
       "modalidade": "Dispensa de Licitação",
       "numero": "895/2019",
       "objeto": "Serviços de Telefonia Fixa - TELEFONICA",
       "orgao": "Secretaria Municipal de Educação",
-      "pago": 1817887.86,
+      "pago": 1823547.31,
       "processo": "6016201800800669",
       "publicacao": null,
       "reajustes": 0.0,
@@ -183,12 +183,12 @@
       "aditamentos": 0.0,
       "assinatura": null,
       "empenhado": 255116.04,
-      "liquidado": 118117.58,
+      "liquidado": 125285.92,
       "modalidade": "Não Aplicável",
       "numero": "3728/2026",
       "objeto": "Serviço de Telefonia Fixa",
       "orgao": "Secretaria Municipal de Educação",
-      "pago": 114447.77,
+      "pago": 118117.58,
       "processo": "6016202600052691",
       "publicacao": null,
       "reajustes": 0.0,
@@ -205,7 +205,7 @@
       "numero": "T.C. 009/SEME/2021",
       "objeto": "Contratação da empresa TELEFONICA BRASIL S/A, CNPJ nº 02.558.157/0001-62, pelo período de 12 (doze) meses, com fundamento no art. 24, inc. V, da Lei nº 8.666/1993, cujo objeto é a prestação de serviços de Operação do STFC por meio de linhas diretas, não residenciais, destinado ao tráfego de chamadas locais, longa distância nacional e longa distancia internacional, dentro das periodicidades descritas nos Termos de Referência (027535240 e 027535433).",
       "orgao": "Secretaria Municipal de Esportes e Lazer",
-      "pago": 431716.91,
+      "pago": 443970.53,
       "processo": "6019202000003050",
       "publicacao": "2021-06-17",
       "reajustes": 0.0,
@@ -216,8 +216,8 @@
     {
       "aditamentos": 980000.0,
       "assinatura": null,
-      "empenhado": 1086028.31,
-      "liquidado": 586028.31,
+      "empenhado": 836929.27,
+      "liquidado": 811548.59,
       "modalidade": "Inexigibilidade",
       "numero": "2901/2024",
       "objeto": "PAGAMENTO TELEFONICA",
@@ -251,7 +251,7 @@
       "aditamentos": 0.0,
       "assinatura": "2025-07-23",
       "empenhado": 588288.64,
-      "liquidado": 490117.28,
+      "liquidado": 526632.73,
       "modalidade": "Pregão",
       "numero": "023/SMSU/2025",
       "objeto": "Contratação de empresa especializada na prestação de serviços móveis, fornecimento de solução de acesso móvel à internet por meio de tecnologia móvel sem fio, mediante o comodato de modens, SIM Cards e terminais móveis.",
@@ -290,7 +290,7 @@
       "numero": "058/SMDHC/2020",
       "objeto": "Ata de Registro de Preços nº ATA/RP 008/SG-COBES/2019- Contratação para prestação de Serviço Telefônico Fixo Comutado (STFC) por meio de entroncamentos digitais e serviços de discagem direta a ramal (DDR) (Item I), aos 52 (cinquenta e dois) Conselhos Tutelares do Município de São Paulo.",
       "orgao": "Secretaria Municipal de Direitos Humanos e Cidadania",
-      "pago": 342761.34,
+      "pago": 346526.48,
       "processo": "6074202000035725",
       "publicacao": "2021-01-28",
       "reajustes": 0.0,
@@ -336,7 +336,7 @@
       "aditamentos": 0.0,
       "assinatura": null,
       "empenhado": 297757.2,
-      "liquidado": 81559.52,
+      "liquidado": 83280.82,
       "modalidade": "Inexigibilidade",
       "numero": "5886/2026",
       "objeto": "SP/SR CONTRATAÇÃO DOS SERVIÇOS DE TELEFONIA FIXA PARA AS UNIDADES DA ADM DRE/MP, EMEFS, CMCT I E II, EMEFM, CEIS, EMEIS E CEUS DO MÊS DE JANEIRO A DEZEMBRO DE 2025",
@@ -403,7 +403,7 @@
     {
       "aditamentos": 315211.47,
       "assinatura": "2022-02-21",
-      "empenhado": 22394.49,
+      "empenhado": 22848.69,
       "liquidado": 21294.49,
       "modalidade": "Pregão",
       "numero": "083/SMSU/2021",
@@ -426,7 +426,7 @@
       "numero": "XXXX",
       "objeto": "Contratação de Empresa para Prestação de Telefonia - Exercício 2026",
       "orgao": "Secretaria Municipal de Educação",
-      "pago": 72296.99,
+      "pago": 114667.42,
       "processo": "6016202501504837",
       "publicacao": "2026-01-27",
       "reajustes": 0.0,
@@ -471,8 +471,8 @@
     {
       "aditamentos": 0.0,
       "assinatura": null,
-      "empenhado": 230347.14,
-      "liquidado": 116256.48,
+      "empenhado": 204016.68,
+      "liquidado": 130521.76,
       "modalidade": "Inexigibilidade",
       "numero": "5225/2026",
       "objeto": "TELEFÔNICA",
@@ -489,12 +489,12 @@
       "aditamentos": 0.0,
       "assinatura": null,
       "empenhado": 301600.0,
-      "liquidado": 134124.85,
+      "liquidado": 140834.61,
       "modalidade": "Inexigibilidade",
       "numero": "5607/2026",
       "objeto": "SMC-GAB / TELEFÔNICA - Despesas decorrentes do consumo e serviços telefônicos fornecidos pela empresa VIVO TELEFÔNICA para as linhas do Edifício Sampaio Moreira, no exercício de 2026. (01.01 a 31.12.2026)",
       "orgao": "Secretaria Municipal de Cultura",
-      "pago": 121563.23,
+      "pago": 126193.22,
       "processo": "6025202500294501",
       "publicacao": null,
       "reajustes": 0.0,
@@ -506,12 +506,12 @@
       "aditamentos": 0.0,
       "assinatura": null,
       "empenhado": 8000.0,
-      "liquidado": 4211.2,
+      "liquidado": 4420.18,
       "modalidade": "Dispensa de Licitação",
       "numero": "2246/2026",
       "objeto": "A fim de atender as despesas com a prestação de serviços de telefonia com a empresa concessionária TELEFONICA BRASIL S.A – VIVO, para o exercício de 2026.",
       "orgao": "Subprefeitura Mooca",
-      "pago": 3655.82,
+      "pago": 4211.2,
       "processo": "6046202500137869",
       "publicacao": null,
       "reajustes": 0.0,
@@ -556,8 +556,8 @@
     {
       "aditamentos": 0.0,
       "assinatura": "2025-01-29",
-      "empenhado": 174694.35,
-      "liquidado": 159182.11,
+      "empenhado": 175067.51,
+      "liquidado": 167124.81,
       "modalidade": "Pregão",
       "numero": "002/SP-REGULA/2025",
       "objeto": "Prestação de serviços de SMP (Serviço Móvel Pessoal - telefonia Móvel) com VOZ e DADOS, comodato de aparelhos de telefonia celular e comodato de tablets.",
@@ -664,14 +664,6 @@
       ]
     },
     {
-      "descricao": "Conta telefone fixo",
-      "empenhado": 249099.04,
-      "empenhos": 1,
-      "orgaos": [
-        "Secretaria Municipal de Assistência e Desenvolvimento Social"
-      ]
-    },
-    {
       "descricao": "CONSUMO E TARIFAS DE TELEFONIA FIXA - EMEIS",
       "empenhado": 240538.58,
       "empenhos": 2,
@@ -683,6 +675,14 @@
       "descricao": "INFORMATICA-240/20-CONTINUIDADE-REAJUSTE-COTIC",
       "empenhado": 235847.24,
       "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Educação"
+      ]
+    },
+    {
+      "descricao": "Serviço de Telefonia Fixa",
+      "empenhado": 215116.04,
+      "empenhos": 6,
       "orgaos": [
         "Secretaria Municipal de Educação"
       ]
@@ -699,27 +699,27 @@
     },
     {
       "cod": "2826",
-      "empenhado": 1826634.89,
-      "liquidado": 807908.08,
+      "empenhado": 1825734.89,
+      "liquidado": 820414.09,
       "nome": "Manutenção e Operação de Unidades Educacionais - Escola Municipal de E",
       "orgao": "Secretaria Municipal de Educação",
-      "pago": 658559.39
+      "pago": 682120.06
     },
     {
       "cod": "4362",
-      "empenhado": 1413028.72,
-      "liquidado": 617391.42,
+      "empenhado": 1387598.26,
+      "liquidado": 630487.05,
       "nome": "Manutenção e Operação de Escolas Municipais de Educação Infantil (EMEI",
       "orgao": "Secretaria Municipal de Educação",
-      "pago": 525891.45
+      "pago": 528343.51
     },
     {
       "cod": "4360",
       "empenhado": 696010.28,
-      "liquidado": 273026.74,
+      "liquidado": 286677.67,
       "nome": "Manutenção e Operação de Centros de Educação Infantil (CEI)",
       "orgao": "Secretaria Municipal de Educação",
-      "pago": 243190.34
+      "pago": 256841.53
     },
     {
       "cod": "2520",
@@ -727,20 +727,12 @@
       "liquidado": 133168.74,
       "nome": "Manutenção e Operação em Atenção Básica, Especialidades e de Serviços",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 133083.47
-    },
-    {
-      "cod": "2100",
-      "empenhado": 500000.0,
-      "liquidado": 0.0,
-      "nome": "Administração da Unidade",
-      "orgao": "Secretaria Municipal de Assistência e Desenvolvimento Social",
-      "pago": 0.0
+      "pago": 133168.74
     },
     {
       "cod": "2192",
-      "empenhado": 404720.19,
-      "liquidado": 249027.22,
+      "empenhado": 405428.14,
+      "liquidado": 266281.82,
       "nome": "Manutenção e Operação da Guarda Civil Metropolitana",
       "orgao": "Secretaria Municipal de Segurança Urbana",
       "pago": 249027.22
@@ -748,15 +740,23 @@
     {
       "cod": "2100",
       "empenhado": 286546.8,
-      "liquidado": 114517.68,
+      "liquidado": 117644.68,
       "nome": "Administração da Unidade",
       "orgao": "Fundo Municipal de Saúde",
       "pago": 112306.1
     },
     {
+      "cod": "2100",
+      "empenhado": 250900.96,
+      "liquidado": 225520.28,
+      "nome": "Administração da Unidade",
+      "orgao": "Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "pago": 0.0
+    },
+    {
       "cod": "2112",
       "empenhado": 176227.64,
-      "liquidado": 123852.35,
+      "liquidado": 135570.77,
       "nome": "Manutenção e Operação da Defesa Civil",
       "orgao": "Secretaria Municipal de Segurança Urbana",
       "pago": 123852.35
@@ -771,11 +771,11 @@
     },
     {
       "cod": "2100",
-      "empenhado": 163098.53,
-      "liquidado": 60093.99,
+      "empenhado": 165098.53,
+      "liquidado": 60981.11,
       "nome": "Administração da Unidade",
       "orgao": "Secretaria Municipal de Educação",
-      "pago": 53620.01
+      "pago": 58515.17
     },
     {
       "cod": "2818",
@@ -783,58 +783,58 @@
       "liquidado": 54150.04,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal de Esportes e Lazer",
-      "pago": 41896.42
+      "pago": 54150.04
     },
     {
       "cod": "2703",
       "empenhado": 150000.0,
-      "liquidado": 101230.25,
+      "liquidado": 109103.36,
       "nome": "Manutenção e Operação de Parques Urbanos e Lineares",
       "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
-      "pago": 100331.8
+      "pago": 101003.29
     },
     {
       "cod": "4364",
-      "empenhado": 146774.84,
-      "liquidado": 29856.05,
+      "empenhado": 146943.98,
+      "liquidado": 31219.11,
       "nome": "Manutenção e Operação de Centros Educacionais Unificados (CEU)",
       "orgao": "Secretaria Municipal de Educação",
-      "pago": 28802.67
+      "pago": 29856.05
     },
     {
       "cod": "6355",
       "empenhado": 137653.07,
-      "liquidado": 66072.78,
+      "liquidado": 70015.7,
       "nome": "Manutenção e Operação de Bibliotecas Públicas",
       "orgao": "Secretaria Municipal de Cultura",
-      "pago": 58429.07
+      "pago": 62025.61
     }
   ],
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
-      "empenhado": 11606145.85,
-      "liquidado": 4547311.4,
+      "empenhado": 11357622.36,
+      "liquidado": 4781025.74,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 4547751.36
+      "pago": 4547822.66
     },
     {
       "cod": "00.1.500.9006",
-      "empenhado": 7470368.01,
-      "liquidado": 3511993.01,
+      "empenhado": 7448333.11,
+      "liquidado": 3620310.99,
       "nome": "Recursos destinados ao pagamento de concessionárias",
-      "pago": 3172561.82
+      "pago": 3255518.79
     },
     {
       "cod": "09.1.501.9001",
       "empenhado": 149953.78,
-      "liquidado": 106655.56,
+      "liquidado": 108405.6,
       "nome": "Outros Recursos não Vinculados",
-      "pago": 97749.65
+      "pago": 102923.16
     },
     {
       "cod": "08.1.759.1383",
-      "empenhado": 84686.24,
+      "empenhado": 86095.32,
       "liquidado": 14022.96,
       "nome": "PMSP-SF/Fundo Especial para a Modernização da Adm. Tributária e da Adm",
       "pago": 14022.96
@@ -850,66 +850,66 @@
   "por_orgao": [
     {
       "cod": "16",
-      "empenhado": 15126540.6,
-      "liquidado": 6201846.66,
+      "empenhado": 15102379.28,
+      "liquidado": 6244454.08,
       "nome": "Secretaria Municipal de Educação",
-      "pago": 5908800.98
+      "pago": 5960500.67
     },
     {
       "cod": "84",
       "empenhado": 798906.8,
-      "liquidado": 247686.42,
+      "liquidado": 250813.42,
       "nome": "Fundo Municipal de Saúde",
-      "pago": 245389.57
+      "pago": 245474.84
     },
     {
       "cod": "38",
-      "empenhado": 678098.3,
-      "liquidado": 439855.74,
+      "empenhado": 678806.25,
+      "liquidado": 476371.19,
       "nome": "Secretaria Municipal de Segurança Urbana",
       "pago": 438989.55
     },
     {
+      "cod": "25",
+      "empenhado": 319264.03,
+      "liquidado": 144214.42,
+      "nome": "Secretaria Municipal de Cultura",
+      "pago": 131576.93
+    },
+    {
       "cod": "24",
-      "empenhado": 500000.0,
-      "liquidado": 0.0,
+      "empenhado": 250900.96,
+      "liquidado": 225520.28,
       "nome": "Secretaria Municipal de Assistência e Desenvolvimento Social",
       "pago": 0.0
     },
     {
-      "cod": "25",
-      "empenhado": 319264.03,
-      "liquidado": 137504.66,
-      "nome": "Secretaria Municipal de Cultura",
-      "pago": 126946.94
-    },
-    {
       "cod": "11",
       "empenhado": 223808.7,
-      "liquidado": 160443.97,
+      "liquidado": 162939.97,
       "nome": "Secretaria do Governo Municipal",
       "pago": 160443.97
     },
     {
       "cod": "27",
       "empenhado": 158996.43,
-      "liquidado": 105160.1,
+      "liquidado": 113661.49,
       "nome": "Secretaria Municipal do Verde e do Meio Ambiente",
-      "pago": 104112.59
+      "pago": 104784.08
     },
     {
       "cod": "19",
       "empenhado": 157616.04,
       "liquidado": 54150.04,
       "nome": "Secretaria Municipal de Esportes e Lazer",
-      "pago": 41896.42
+      "pago": 54150.04
     },
     {
       "cod": "83:83",
       "empenhado": 125919.7,
-      "liquidado": 86532.53,
+      "liquidado": 88282.57,
       "nome": "Companhia Metropolitana de Habitação de São Paulo",
-      "pago": 77626.62
+      "pago": 82800.13
     },
     {
       "cod": "23",
@@ -921,9 +921,9 @@
     {
       "cod": "28",
       "empenhado": 116081.31,
-      "liquidado": 88858.27,
+      "liquidado": 96364.27,
       "nome": "Encargos Gerais do Município",
-      "pago": 80472.37
+      "pago": 87978.37
     },
     {
       "cod": "22",
@@ -934,14 +934,14 @@
     },
     {
       "cod": "7:33",
-      "empenhado": 95312.4,
-      "liquidado": 79800.16,
+      "empenhado": 95685.56,
+      "liquidado": 87742.86,
       "nome": "Agência Reg. de Serv. Públicos do Mun de São Paulo",
       "pago": 79800.16
     },
     {
       "cod": "17",
-      "empenhado": 84686.24,
+      "empenhado": 86095.32,
       "liquidado": 14022.96,
       "nome": "Secretaria Municipal da Fazenda",
       "pago": 14022.96
@@ -951,20 +951,20 @@
       "empenhado": 70525.0,
       "liquidado": 51407.32,
       "nome": "Secretaria Municipal de Direitos Humanos e Cidadania",
-      "pago": 47567.18
+      "pago": 51332.32
     }
   ],
   "primeiro_empenho": "2026-01-13",
   "tecnologia": {
-    "empenhado": 11611560.95,
-    "empenhos": 61,
-    "liquidado": 4853207.32,
-    "pago": 4827483.5
+    "empenhado": 11613303.19,
+    "empenhos": 63,
+    "liquidado": 4862904.81,
+    "pago": 4844910.63
   },
   "total": {
-    "empenhado": 19325070.28,
-    "empenhos": 450,
-    "liquidado": 8185308.81,
-    "pago": 7837411.67
+    "empenhado": 19055920.97,
+    "empenhos": 460,
+    "liquidado": 8529091.17,
+    "pago": 7925613.45
   }
 }

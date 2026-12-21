@@ -24,12 +24,12 @@
     },
     "2026": {
       "empenhado": 38783289.05,
-      "liquidado": 27791255.17,
+      "liquidado": 28714593.1,
       "pago": 27791255.17,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T01:58:45-03:00",
+  "atualizado_em": "2026-12-21T06:46:41-03:00",
   "cnpj": "39273768001065",
   "contratos": [
     {
@@ -53,7 +53,7 @@
       "aditamentos": 55215660.24,
       "assinatura": "2024-04-23",
       "empenhado": 41201588.65,
-      "liquidado": 34132346.36,
+      "liquidado": 35155996.43,
       "modalidade": "Pregão",
       "numero": "109/SME/2024",
       "objeto": "Serviços técnicos especializados de opração, sustentação e suporte de infraestrutura por meio do service desk e experiência do usuário (N0/N1) campo logística (N2) serviços de TI projetos (GSTI/EP) - COTIC",
@@ -140,7 +140,7 @@
     {
       "cod": "2818",
       "empenhado": 38783289.05,
-      "liquidado": 27791255.17,
+      "liquidado": 28714593.1,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal de Educação",
       "pago": 27791255.17
@@ -150,7 +150,7 @@
     {
       "cod": "00.1.500.9001",
       "empenhado": 38783289.05,
-      "liquidado": 27791255.17,
+      "liquidado": 28714593.1,
       "nome": "Recursos não vinculados de Impostos",
       "pago": 27791255.17
     }
@@ -159,7 +159,7 @@
     {
       "cod": "16",
       "empenhado": 38783289.05,
-      "liquidado": 27791255.17,
+      "liquidado": 28714593.1,
       "nome": "Secretaria Municipal de Educação",
       "pago": 27791255.17
     }
@@ -168,13 +168,13 @@
   "tecnologia": {
     "empenhado": 38783289.05,
     "empenhos": 6,
-    "liquidado": 27791255.17,
+    "liquidado": 28714593.1,
     "pago": 27791255.17
   },
   "total": {
     "empenhado": 38783289.05,
     "empenhos": 6,
-    "liquidado": 27791255.17,
+    "liquidado": 28714593.1,
     "pago": 27791255.17
   }
 }

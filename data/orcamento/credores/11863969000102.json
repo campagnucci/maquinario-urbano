@@ -23,19 +23,19 @@
       "pago_restos": 1317241.07
     },
     "2026": {
-      "empenhado": 19613516.9,
+      "empenhado": 19483516.9,
       "liquidado": 17496789.92,
-      "pago": 17463167.4,
+      "pago": 17496789.92,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-14T02:00:23-03:00",
+  "atualizado_em": "2026-12-21T06:47:58-03:00",
   "cnpj": "11863969000102",
   "contratos": [
     {
       "aditamentos": 14376369.45,
       "assinatura": "2024-02-07",
-      "empenhado": 21143287.71,
+      "empenhado": 21013287.71,
       "liquidado": 19993595.36,
       "modalidade": "Dispensa de Licitação",
       "numero": "02/SMIT/2024",
@@ -75,7 +75,7 @@
       "numero": "33968/2024",
       "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE LIMPEZA, ASSEIO E CONSERVAÇÃO PREDIAL VISANDO À OBTENÇÃO DE ADEQUADAS CONDIÇÕES DE SALUBRIDADE E HIGIENE COM DISPONIBILIZAÇÃO DE MÃO DE OBRA E COM FORNECIMENTO DE MATERIAIS DE LIMPEZA, SABONETEIRAS, DISPENSER DE PAPEL, MÁQUINAS, UTENSÍLIOS E EQUIPAMENTOS INCLUINDO-SE DESINSETIZAÇÃO E DESRATIZAÇÃO A SEREM EXECUTADOS NAS INSTALAÇÕES DA SEDE DA SUBPREFEITURA DA CASA VERDE/CACHOEIRINHA, SITUADA NA AVENIDA ORDEM E PROGRESSO, 1001 – JARDIM DAS LARANJEIRAS – CEP 02518-130, pelo período de 12 (doze) meses, conforme especificações constantes do Anexo II – Termo de Referência - deste Edital",
       "orgao": "Subprefeitura Casa Verde/Cachoeirinha",
-      "pago": 771990.54,
+      "pago": 805613.06,
       "processo": "6033202400027734",
       "publicacao": null,
       "reajustes": 66750.46,
@@ -120,14 +120,6 @@
       ]
     },
     {
-      "descricao": "Contrato nº 06/SMIT/2021 - Prestação de serviços de atendimento ao público e de apoio administrativo, para a unidade Butantã do Programa Descomplica SP",
-      "empenhado": 312772.75,
-      "empenhos": 2,
-      "orgaos": [
-        "Secretaria Municipal de Inovação e Tecnologia"
-      ]
-    },
-    {
       "descricao": "Nota de Empenho 2026 - Contrato nº 023/SUB-CV/AJ/2024 para a prestação de serviços de limpeza, asseio e conservação predial, para o período de 01.01.2026 a 17.10.2026",
       "empenhado": 277666.61,
       "empenhos": 1,
@@ -138,6 +130,14 @@
     {
       "descricao": "Contrato nº 02/SMIT/2024 - Prestação de serviços continuados para Gestão, Direção Técnica, Assistente de Direção e Atendimento ao Público, para as unidades do Descomplica SP. - (Reajuste)",
       "empenhado": 248475.8,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal de Inovação e Tecnologia"
+      ]
+    },
+    {
+      "descricao": "Contrato nº 06/SMIT/2021 - Prestação de serviços de atendimento ao público e de apoio administrativo, para a unidade Butantã do Programa Descomplica SP",
+      "empenhado": 182772.75,
       "empenhos": 2,
       "orgaos": [
         "Secretaria Municipal de Inovação e Tecnologia"
@@ -187,7 +187,7 @@
   "por_acao": [
     {
       "cod": "2403",
-      "empenhado": 19181803.74,
+      "empenhado": 19051803.74,
       "liquidado": 17160564.72,
       "nome": "Manutenção e Operação do Descomplica SP",
       "orgao": "Secretaria Municipal de Inovação e Tecnologia",
@@ -199,7 +199,7 @@
       "liquidado": 336225.2,
       "nome": "Administração da Unidade",
       "orgao": "Subprefeitura Casa Verde/Limão/Cachoeirinha",
-      "pago": 302602.68
+      "pago": 336225.2
     },
     {
       "cod": "2100",
@@ -213,10 +213,10 @@
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
-      "empenhado": 19613516.9,
+      "empenhado": 19483516.9,
       "liquidado": 17496789.92,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 17463167.4
+      "pago": 17496789.92
     },
     {
       "cod": "00.1.500.9006",
@@ -229,7 +229,7 @@
   "por_orgao": [
     {
       "cod": "23",
-      "empenhado": 19181803.74,
+      "empenhado": 19051803.74,
       "liquidado": 17160564.72,
       "nome": "Secretaria Municipal de Inovação e Tecnologia",
       "pago": 17160564.72
@@ -239,7 +239,7 @@
       "empenhado": 409533.51,
       "liquidado": 336225.2,
       "nome": "Subprefeitura Casa Verde/Limão/Cachoeirinha",
-      "pago": 302602.68
+      "pago": 336225.2
     },
     {
       "cod": "12",
@@ -251,15 +251,15 @@
   ],
   "primeiro_empenho": "2026-01-27",
   "tecnologia": {
-    "empenhado": 19181803.74,
+    "empenhado": 19051803.74,
     "empenhos": 20,
     "liquidado": 17160564.72,
     "pago": 17160564.72
   },
   "total": {
-    "empenhado": 19613516.9,
+    "empenhado": 19483516.9,
     "empenhos": 29,
     "liquidado": 17496789.92,
-    "pago": 17463167.4
+    "pago": 17496789.92
   }
 }
