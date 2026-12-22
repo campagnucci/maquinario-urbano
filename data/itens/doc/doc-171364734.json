@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:33:22-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É uma compra grande de tecnologia pelo poder público municipal, acima de R$ 10 milhões, para sistemas internos de uma secretaria.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Secretaria de Habitação autorizou um contrato de R$ 12,4 milhões com a empresa Angerona Informática para desenvolver, manter e gerenciar softwares e a infraestrutura de tecnologia do órgão. O pagamento começa neste ano e segue no próximo.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:48-03:00",
+  "data": "2026-12-22",
+  "documento": "171364734",
+  "edicao": "Ano 71 / 334 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171364734",
+  "orgao_autor": "Secretaria Municipal de Habitação",
+  "referencia": "Despacho Autorização · doc. 171364734 · Secretaria Municipal de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "TERMO DE CONTRATO Nº 037/2024-SEHAB\nPROCESSO ELETRÔNICO (SEI) Nº 6014.2024/0003427-3\nCONTRATANTE: MUNICÍPIO DE SÃO PAULO, por meio da SECRETARIA MUNICIPAL DE HABITAÇÃO - SEHAB (CNPJ nº 46.392.106/0001-89).\nCONTRATADA: ANGERONA INFORMÁTICA LTDA. inscrita no (CNPJ nº 22.589.981/0001-97).\nOBJETO: Prestação de serviços técnicos especializados em desenvolvimento, implantação, documentação e manutenção de software, com transferẽncia de conhecimento, e gerenciamento de infraestrutura atual da Secretaria Municipal de Habitação de sao Paulo - SEHAB\nDESPACHO\nI - À vista dos elementos contidos nos autos e no uso das atribuições a mim conferidas por Lei, AUTORIZO a emissão de Nota de empenho em favor da empresa ANGERONA INFORMÁTICA LTDA, inscrita no CNPJ n° 22.589.981/0001-97, no valor de R$ 12.422.796,72 (doze milhões, quatrocentos e vinte e dois mil setecentos e noventa e seis reais e setenta e dois centavos) onerando a dotação orçamentária nº 14.10.16.122.3024.2.100.3.3.90.39.00.00.1.500.9001, apropriando-se do valor correspondente ao presente exercício e o restante em dotação apropriada para o exercício subsequente. Outrossim, AUTORIZO eventuais cancelamentos de saldos de empenho não utilizados.\nSão Paulo, na data da assinatura eletrônica.\nJOSÉ CARLOS DOMINGUES LATORRACA\nCHEFE DE GABINETE DA SECRETARIA MUNICIPAL DE HABITAÇÃO| SEHAB\nII - Providências Posteriores:\na) SEHAB/DAF/DIF - para emissão da Nota de Empenho",
+  "tipo": "ato",
+  "titulo": "Prestação de serviços técnicos especializados em desenvolvimento, implantação, documentação e manutenção de software, com transferẽncia de conhecimento, e gerenciamento de infraestrutura atual da Secretaria Municipal de Habitação de sao Paulo - SEHAB",
+  "unidade": "Divisão de Gestão de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-v0-WJ1If1MtGA68TlpD8MehobZe2nFGNYf0UOK5JT2KT11u-Kuz9uIxN4-ytXLNrD3GyBMMQ6jWYbr4wDkuBAWNqeAfy8kZ0qwpLCZ8xBKFzH2RUC_DUY80l2Kw1r9v",
+  "url_pdf": null,
+  "valor": null
+}

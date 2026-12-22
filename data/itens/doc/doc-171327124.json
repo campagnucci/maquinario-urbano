@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:32:13-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho individual sobre isenção de IPTU de um contribuinte, sem qualquer componente de tecnologia, dados abertos ou política pública digital, por isso fica fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho da Secretaria da Fazenda que concede desconto de 25% no IPTU de um imóvel específico, para uma contribuinte identificada, referente a 2025. Trata-se de decisão individual de rotina, sem relação com tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:48-03:00",
+  "data": "2026-12-22",
+  "documento": "171327124",
+  "edicao": "Ano 71 / 334 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171327124",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Decisão · doc. 171327124 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decisão",
+  "texto": "Referência:\n6017.2025/0073600-4\nAssunto:\nIsenção de IPTU\nInteressado:\nROSELI LEANDRO DA SILVA\nCPF:\n125.XXX.298-XX\nS.Q.L:\n057.182.0012-2\nD E S P A C H O\n1. À vista dos elementos e informações constantes do processo, DEFERIR o pedido de isenção/desconto no IPTU do imóvel de SQL 057.182.0012-2, na proporção de 25%, para o exercício 2025, tendo em vista que o(a) requerente atende aos requisitos estabelecidos nos artigos 1º e 2º da Lei 11.614/94 com as alterações da Lei 15.889/13, recebendo proventos de valores entre 3 e 4 salários mínimos, tendo direito a 50% de isenção, mas ocupa aproximadamente metade do imóvel, tendo direito assim a 50% sobre a metade que ocupa, correspondendo a isenção a 25%. Verifica-se que já foi concedido o benefício pelo mesmo percentual, nada havendo a providenciar.\n2. Base Legal: Lei 11.614/94, Decreto 52.884/11, Decreto municipal 58.420/2018;\n3. Decisão exarada nos termos da delegação de competência estabelecida pelo art. 9º da Portaria SF nº 271 de 10 de outubro de 2016;\n4. Prazo para impugnação: 30 dias da data de publicação desta decisão no DOC (Diário Oficial da Cidade), a ser protocolado por meio do aplicativo Solução de Atendimento Virtual - “SAV” (https://sav.prefeitura.sp.gov.br/);\n5. Intime-se o contribuinte da presente decisão mediante a publicação no Diário Oficial da Cidade, conforme dispõe o art. 28, inciso I, da Lei Municipal nº 14.107, de 12/12/2005 e art. 1º do Decreto 54.464/13;\n6. Propomos arquivamento.",
+  "tipo": "ato",
+  "titulo": "Isenção de IPTU",
+  "unidade": "Divisão de Imunidades e Isenções A17",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?4ZSfJkPSwz8L0D0li_WblQUPczU9SAmqfTY5nkPGPo-CKlxSl8HflaU_WqLS_K85sYQt_HUoOGzvLLmtCxEiLd6HwhFxSsOSRwo18HMZQwrpo4CD99Ad1KYsyzwIYZCV",
+  "url_pdf": null,
+  "valor": null
+}

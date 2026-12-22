@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:31:38-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de pagamento de rotina de valor pequeno, sem componente tecnológico novo, então a palavra-chave aparece apenas de forma tangencial.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria de Mobilidade autorizou um pagamento de R$ 1.106,47 à PRODAM, empresa de tecnologia da prefeitura, por atraso em um contrato de serviços de janeiro de 2026. Trata-se de uma quitação de dívida de rotina, sem nova política ou tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:48-03:00",
+  "data": "2026-12-22",
+  "documento": "171195278",
+  "edicao": "Ano 71 / 334 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171195278",
+  "orgao_autor": "Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "referencia": "Despacho Autorizatório · doc. 171195278 · Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Interessada: Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP S/A\nAssunto: Contrato nº 017/2021-SMT - Reconhecimento de dívida - Compensação financeira decorrente de atraso no pagamento de reajuste contratual - competência janeiro/2026.\nDESPACHO\nI - À vista dos elementos contidos no presente em especial as manifestações da Assessoria Juridica e da Divisão de Finanças que adoto como razão de decidir, AUTORIZO a emissão da Nota de Empenho, oneranndo a dotação orçamentária 87.10.26.126.4001.2.171.3.3.90.40.00-08.1.752.0626-0 - Manutenção e Operação de Sistemas de Informação e Comunicação - -Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica - no valor de R$ 1.106,47 (um mil, cento e seis reais e quarenta e sete centavos), conforme Nota de Reserva nº 93.691/2026 (171193159), destinada ao pagamento da dívida junto à Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM, inscrita no CNPJ sob o nº 43.076.702/0001-61, reconhecida através do despacho (170873634), decorrente de compensação financeira por atraso no pagamento da prestação de serviços referente ao período de 01/01/2026 a 31/01/2026, no âmbito do Contrato nº 17/21 SMT/GAB.\nII - Outrossim, sendo certa e líquida a obrigação, AUTORIZO a emissão da respectiva Nota de Liquidação e Pagamento, em favor da empresa citada no item anterior.\nIII - PUBLIQUE-SE.\nV - Após, encaminhe-se à SMT/DAF para as providências subsequentes.\nCELSO JORGE CALDEIRA\nSecretário Municipal de Mobilidade Urbana e Transporte\nSMT",
+  "tipo": "ato",
+  "titulo": "Contrato nº 017/2021-SMT - Reconhecimento de dívida - Compensação financeira decorrente de atraso no pagamento de reajuste contratual - competência janeiro/2026.",
+  "unidade": "Divisão de Finanças",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?EUpzEBf5iF7jFSWFP6neqAdruMN8wP5shpdaa3HeWTJ_TZqztR9jG3BlSHvuUuSF_apbWRZMimzOHFESyzcM_i_6Qz3j7CJNxb6oiAj9MFXMX0kD46mjM-0tGx44SHVu",
+  "url_pdf": null,
+  "valor": null
+}

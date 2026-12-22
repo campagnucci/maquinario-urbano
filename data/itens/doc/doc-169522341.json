@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:30:50-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ato de rotina de fiscalização de um processo individual, e a menção a sistema informatizado é apenas o meio usado para o recurso, sem relação com política de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Agência Reguladora de Serviços Públicos manteve uma multa aplicada ao Hospital Regional Sul, da Secretaria de Estado da Saúde, após recurso. O texto trata de um processo administrativo de fiscalização, sem mudança de regra ou uso de tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:48-03:00",
+  "data": "2026-12-22",
+  "documento": "169522341",
+  "edicao": "Ano 71 / 334 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistema informatizado"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-169522341",
+  "orgao_autor": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "referencia": "Decisão · doc. 169522341 · Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decisão",
+  "texto": "EXTRATO DE DECISÃO NOS AUTOS DO PROCESSO SEI nº 9310.2026/0001952-6\nParte Interessada: Secretaria de Estado da Saúde — Hospital Regional Sul - CNPJ nº: 46.374.500/0112-00\nAssunto: Aplicação de Penalidade.\nO Superintendente de Fiscalização da SP-Regula, no uso de suas atribuições, intima as partes interessadas da decisão nos autos do processo referenciado (doc.169520280), cujo dispositivo publica-se para conhecimento, facultando acesso integral dos autos:\n\"Vistos e analisados os autos do Processo SEI nº 9310.2026/0001952-6, e pelas razões invocadas na decisão constante nos autos, com fundamento no art. 21, § 5º, da Resolução Conjunta SP-Regula/SFMSP nº 18/2023, DECIDO:\nI - Conheço do recurso interposto pela autuada e, no mérito, INDEFIRO e MANTENHO a penalidade imposta;\nII - Publique-se esta decisão para que produza seus efeitos;\nIII - Fica a SECRETARIA DE ESTADO DA SAÚDE — HOSPITAL REGIONAL SUL, CNPJ nº: 46.374.500/0112-00, intimada da presente decisão, facultando vistas de todo o processado;\nIV - Aguarde-se o transcurso do prazo recursal de 15 dias corridos, contados da publicação desta decisão no Diário Oficial da Cidade, para eventual interposição de recurso dirigido à Diretoria Colegiada da Agência, exclusivamente por meio eletrônico, via plataforma oficial FiscSP.online - https://spregula.fisc.online/auth/login; - Sistema Informatizado de Fiscalização;\nV - Em não havendo recurso, encaminhe-se o presente à origem para as providências cabíveis.\"",
+  "tipo": "ato",
+  "titulo": "Aplicação de Penalidade.",
+  "unidade": "Comissão Processante para Apuração de Responsabilidade de Pessoa Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?EaVsr9jGW6QTjJyhhluPHfHEUF682L-O0-jRwQ6ABfKFx3pfNQYpJwLAsSy8U9QZrCC4XjdPuKi7CRfEf-rnO3NOHDTnrTW1kCYpE9UyPOyUIF51NxIJkzRbt9Jcd6Js",
+  "url_pdf": null,
+  "valor": null
+}

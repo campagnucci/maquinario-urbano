@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:33:34-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata-se de renovação de rotina de contrato de TI do poder público, com valor pequeno, mas que envolve a migração de dados de processos para um sistema único.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura autorizou um reajuste de cerca de 3,9% no contrato com a PRODAM para sistemas de licenciamento de obras da Secretaria de Urbanismo. O valor é pequeno, cerca de R$ 66 mil no total, e serve para unificar em uma única base os dados de processos de sistemas antigos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:48-03:00",
+  "data": "2026-12-22",
+  "documento": "171369149",
+  "edicao": "Ano 71 / 334 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "digital",
+      "tecnologia da informacao",
+      "Prodam",
+      "base de dados"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171369149",
+  "orgao_autor": "Secretaria Municipal de Urbanismo e Licenciamento",
+  "referencia": "Despacho Autorizatório · doc. 171369149 · Secretaria Municipal de Urbanismo e Licenciamento",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Processo: 6068.2025/0009393-4\nAssunto: Apostilamento para reajuste definitivo ao Contrato Nº 12/2025/SMUL - PRODAM-SP - S.A.\nI - À vista dos elementos contidos no presente, em especial a manifestação de CAF/DLC em doc. 171328242, que adoto como razão de decidir, com fundamento no art. 136, inciso I, da Lei Federal nº 14.133/2021, no art. 128, § 1º, do Decreto Municipal nº 62.100/2022, nos termos dos itens 7.1 e 7.2 da Cláusula Sétima do Contrato e da competência delegada pelo Inciso X do Art. 6° da Portaria nº 64/2024/SMUL.G e suas alterações, AUTORIZO a formalização do Termo de Apostilamento do Contrato nº 12/2025/SMUL (146400478), celebrado com a empresa EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A., CNPJ nº 43.076.702/0001-61, que tem por objeto a contratação de Prestação de Serviços de Sustentação e Melhorias de Sistemas, pela PRODAM, para a prestação de serviços de Sistemas de Informação para a migração dos dados dos processos protocolados nos sistemas Alvará e Autos, SISACOE, SLCe, SLCII, Portal de Licenciamento, SISSEL, SEI, SIMPROC e Aprova Digital, em uma única base de dados e para o desenvolvimento de uma Solução Única de Licenciamento Edílico e Parcelamento do Solo, compatíveis com a sua finalidade e relacionados na Proposta Comercial PC-SMUL-250904-119 - Versão 2 (146395679), visando o reajuste definitivo de 3,8993% para o período de 18/11/2026 a 17/11/2027, considerando a data de apresentação da proposta em 18/11/2025 (146395679), observada a vigência contratual, sendo o valor total do reajuste definitivo, até o término da atual vigência contratual, em 18/01/2027, de R$ 66.863,49 (sessenta e seis mil oitocentos e sessenta e três reais e quarenta e nove centavos), R$ 54.590,20 (cinquenta e quatro mil quinhentos e noventa reais e vinte centavos) para o exercício de 2026 e R$ 12.273,29 (doze mil duzentos e setenta e três reais e vinte e nove centavos) para o exercício de 2027, conforme demonstrativos apresentados nos documentos 170212430 e 170212758.\nII - AUTORIZO a emissão de Nota de Empenho no valor de R$ 54.590,20 (cinquenta e quatro mil quinhentos e noventa reais e vinte centavos), para a EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A., CNPJ nº 43.076.702/0001-61, para abarcar a despesa referente ao Reajuste definitivo do Contrato em questão no presente exercício, onerando a dotação 29.10.15.126.4002.1.220.4.4.90.40.00.00.1.500.9001, conforme Nota de Reserva nº 93.372/2026 (171136797), devendo no próximo exercício ser onerada dotação própria consignada, em observância ao princípio da anualidade orçamentária.\nIII - AUTORIZO a inscrição em restos a pagar, desde que observadas as disposições do Art. 4° do Decreto nº 65.708, de 12 de Novembro de 2026.\nIV - APROVO a Minuta do Termo de Apostilamento em doc. 171167310.\nV - Após, à CAF/DOF para emissão de respectiva Nota de Empenho.",
+  "tipo": "ato",
+  "titulo": "Apostilamento para reajuste definitivo ao Contrato Nº 12/2025/SMUL - PRODAM-SP - S.A.",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?q-VY3Uk-3gEmrQZyf6EMKdatXs0fV0hKSa9GZD7G5HqwoikWVf3Dn2BTmOkxSG9oYvoR5KhMxt6iqWWBFN_h_PKyVFi_wbAfsjtHDh712FT8OqewkQS86k8IQ17bzwW8",
+  "url_pdf": null,
+  "valor": null
+}

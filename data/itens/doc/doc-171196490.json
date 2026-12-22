@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:35:52-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ajuste burocrático de indicadores de contrato; a menção à telemedicina aparece só como nome de um indicador cadastrado errado, sem política ou compra de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria da Saúde corrige indicadores de metas de um contrato com a organização social SECONCI, que administra serviços de saúde da cidade. A mudança é um ajuste administrativo de cadastro, sem nova regra ou tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:46-03:00",
+  "data": "2026-12-21",
+  "documento": "171196490",
+  "edicao": "Ano 71 / 330 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "telemedicina"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171196490",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 171196490 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Despacho\nPA Nº 2015-0.239.128-3\nI - À vista do noticiado no presente processo administrativo, nos termos da competência designada, TORNO PÚBLICO a lavratura do Termo de Apostilamento nº 014/2026 ao Contrato de Gestão nº R020/2015-SMS.G, firmado entre esta Pasta e a Organização Social SERVIÇO SOCIAL DA CONSTRUÇÃO CIVIL DO ESTADO DE SÃO PAULO - SECONCI - SP, inscrita no CNPJ 61.687.356/0001-30 visando a alteração de situações identificadas por SMS/CPCS/DAMA que demandam tratamento quanto aos indicadores assistenciais.\nTermos Aditivos nº 159/2024, 181/2025 e 183/2025\nCompetências: janeiro a fevereiro e março a agosto\nIndicador: PI 2\nLinha de serviço: Estratégia Saúde da Família (ESF)\nNome do Indicador: Médico Psiquiatra (telemedicina)\nDivergência: Indicador cadastrado errado, é um código (030100307) do P 12, deve ser aglutinado.\nTermos Aditivos nº 159/2024 e 181/2025\nCompetência: janeiro a fevereiro\nIndicadores: PI e P2\nLinha de serviço: Estratégia Saúde da Família (ESF)\nNome do Indicador: Médico generalista ESF e generalista PMM\nDivergência: Os indicadores foram cadastrados de forma somada, quando deveriam constar em linhas separadas.\nTermos Aditivos nº 159/2024 e 181/2025\nCompetência: janeiro a fevereiro\nIndicadores PI e P2\nLinha de serviço: UBS Mista\nNome do Indicador: Médico generalista ESF e generalista PMM\nDivergência: Os indicadores foram cadastrados de forma somada, quando deveriam constar em linhas separadas.\nTermos Aditivos nº 159/2024, 181/2025 e 183/2025\nCompetências: janeiro a fevereiro e março a agosto\nIndicador PI 2\nLinha de serviço: UBS Mista\nNome do Indicador: Médico Psiquiatra (telemedicina).\nDivergência: Indicador cadastrado errado, é um cóc (030100307) do P 12, deve ser aglutinado.\nTermos Aditivos nº 159/2024, 181/2025 e 183/2025\nCompetências: janeiro a fevereiro e março a agosto\nIndicador: PI 2\nLinha de serviço: UBS Tradicional\nNome do Indicador: Médico Psiquiatra (telemedicina)\nDivergência: Indicador cadastrado errado, é um código (030100307) do P 12, deve ser aglutinado.\nAs demais cláusulas contratuais do contrato permanecem inalteradas, bem como seus anexos técnicos, no que não colidirem com o presente termo.\nII - Publique-se.\nIII - A seguir à DPCSS - Sudeste para as providências subsequentes.\n(Datado e assinado digitalmente)\n___________________________",
+  "tipo": "ato",
+  "titulo": "I - À vista do noticiado no presente processo administrativo, nos termos da competência designada, TORNO PÚBLICO a lavratura do Termo de Apostilamento nº 014/2026 ao Contrato de Gestão nº R020/2015-SMS.G, firmado entre esta Pasta e a Organização Social SERVIÇO SOCIAL DA CONSTRUÇÃO CIVIL DO ESTADO DE",
+  "unidade": "CRST SANTO AMARO",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5u36efhiUbnAXK4hxMLdSAXV73cdFkXQ9FDQLIjTPAYpNpiv0l1TBSiFlGxN1cWpAEZKwZn4xFCaSgUQDT1_N2F3efOIVr8EPbmnFWnjwlIzYnjb6UfqWZbCbT4W3rMo",
+  "url_pdf": null,
+  "valor": null
+}

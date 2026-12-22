@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:32:05-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho individual de isenção tributária, sem componente de tecnologia, dados ou políticas digitais, e a palavra-chave apareceu por acaso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho da Secretaria da Fazenda que concede isenção de 100% do IPTU de um imóvel particular referente a 2025. Trata de um caso individual de um contribuinte, sem relação com tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:48-03:00",
+  "data": "2026-12-22",
+  "documento": "171314416",
+  "edicao": "Ano 71 / 334 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171314416",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Decisão · doc. 171314416 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decisão",
+  "texto": "Referência:\n6017.2025/0032466-0\nAssunto:\nIsenção de IPTU\nInteressado:\nROZANA BEATRIZ CIOLA FONSECA\nCPF:\n579.XXX.608-XX\nS.Q.L:\n113.497.0002-8\nD E S P A C H O\n1. À vista dos elementos e informações constantes do processo, DEFERIR o pedido de isenção/desconto no IPTU do imóvel de SQL 113.497.0002-8, na proporção de 100%, para o exercício 2025. Benefício será mantido para exercícios posteriores.\n2. Base Legal: Lei 11.614/94, Decreto 52.884/11, Decreto municipal 58.420/2018;\n3. Decisão exarada nos termos da delegação de competência estabelecida pelo art. 9º da Portaria SF nº 271 de 10 de outubro de 2016;\n4. Prazo para impugnação: 30 dias da data de publicação desta decisão no DOC (Diário Oficial da Cidade), a ser protocolado por meio do aplicativo Solução de Atendimento Virtual - “SAV” (https://sav.prefeitura.sp.gov.br/);\n5. Intime-se o contribuinte da presente decisão mediante a publicação no Diário Oficial da Cidade, conforme dispõe o art. 28, inciso I, da Lei Municipal nº 14.107, de 12/12/2005 e art. 1º do Decreto 54.464/13;\n6. Propomos arquivamento e encaminhamos ao núcleo FAC para providências.",
+  "tipo": "ato",
+  "titulo": "Isenção de IPTU",
+  "unidade": "Divisão de Imunidades e Isenções A17",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?CSSTabQa7NFvmvJCJsG0kWelfQWgvyyVMeJvVT0E9Kr0I-1WV7iciAecrLLAzWysSdWEwUzoy4MwfdojIS6sTknd7WrREwOi5sTiruztW-gy8sMds5G9spMobuh1RBcW",
+  "url_pdf": null,
+  "valor": null
+}

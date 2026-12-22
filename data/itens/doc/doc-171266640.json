@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:37:43-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ajuste administrativo de valor em um despacho de processo individual, sem componente de tecnologia, dados ou política pública.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Subprefeitura de São Miguel Paulista corrigiu o valor de um empenho de despesa, reduzindo de R$ 11.598,06 para R$ 5.000,00. O texto não diz qual serviço ou compra está envolvido.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:46-03:00",
+  "data": "2026-12-21",
+  "documento": "171266640",
+  "edicao": "Ano 71 / 330 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171266640",
+  "orgao_autor": "Subprefeitura de São Miguel Paulista",
+  "referencia": "Despacho Rerratificação · doc. 171266640 · Subprefeitura de São Miguel Paulista",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Rerratificação",
+  "texto": "PROCESSO 6055.2026/0000203-4\nDESPACHO:\nI - À vista do contido no presente processo, dos fatos novos trazidos pela Supervisão de Finanças doc. 171087531, rerratifico o Despacho Autorizatório encartado às doc. 170637924, publicado no D.O.C. em 19/02/2026, página 131 e 132, para constar:\nOnde se lê: [...]\"II - AUTORIZO a emissão da Nota de Empenho para o presente exercício no valor total de R$ 11.598,06 (onze mil quinhentos e noventa e oito reais e seis centavos) onerando a dotação orçamentária nº 15.122.4001.2.1003.3.90.39.00.00.1.500.900- da Nota de Reserva nº 90.983/2026 encartada eletronicamente às fls. 170228770. [...]\"\nLeia-se: [...] “II - AUTORIZO a emissão da Nota de Empenho para o presente exercício no valor total de R$ 5.000,00 (cinco mil reais) onerando a dotação orçamentária nº 15.122.4001.2.1003.3.90.39.00.00.1.500.900- da Nota de Reserva nº 90.983/2026 encartada eletronicamente às fls. 170228770. [...]”\nII - Permanecem inalterados e ratificados os demais termos do Despacho Autorizatório encartado no documento SEI nº 170637924, que não tenham sido expressamente modificados pelo presente ato.\nIII - PUBLIQUE-SE.\nIV - Após, encaminhe-se a Supervisão de Finanças para emissão da Nota de Empenho.\nSão Paulo, na data da assinatura digital.",
+  "tipo": "ato",
+  "titulo": "I - À vista do contido no presente processo, dos fatos novos trazidos pela Supervisão de Finanças doc. 171087531, rerratifico o Despacho Autorizatório encartado às doc. 170637924, publicado no D.O.C. em 19/02/2026, página 131 e 132, para constar:",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?B_tcEUFASfSkp4sfbqtIksh-oeev6ggDPEU-m-7Zjwqqp7d3TRWWLJVYTLkzI8NWk8KXoXlu2Cde3QRiE6uO2x8rtFynLg_4MmqXQubsYFg4yt96PFr_IK7mWUgAew87",
+  "url_pdf": null,
+  "valor": null
+}

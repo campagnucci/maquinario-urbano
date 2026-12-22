@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:32:25-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata de um processo individual de IPTU, sem nenhum componente de tecnologia, dados ou política pública digital, por isso não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho da Secretaria da Fazenda sobre um pedido individual de remissão ou isenção de IPTU de um contribuinte. O pedido foi negado porque o mérito já havia sido analisado em outro processo.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:48-03:00",
+  "data": "2026-12-22",
+  "documento": "171333610",
+  "edicao": "Ano 71 / 334 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171333610",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Decisão · doc. 171333610 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decisão",
+  "texto": "Processo: 6017.2022/0035697-4\nAssunto: Remissão e Isenção de IPTU - Lei 14.125/05\nSQL: 123.178.0028-1\nInteressado: ANTONIA IRENE BARROS SILVA\nD E S P A C H O:\n1. NADA A DEFERIR, uma vez que o mérito já foi analisado através do processo 6510.2022/0000396-6.\n2. Base Legal: Lei 14.125/05, Decreto 52.884/11, Lei 18.095/24;\n3. Prazo para impugnação: 30 dias da data da publicação da decisão no Diário Oficial, a ser protocolada por meio do aplicativo Solução de Atendimento Virtual - SAV (https://sav.prefeitura.sp.gov.br/).\n4. Intime-se o contribuinte da presente decisão mediante a publicação no Diário Oficial da Cidade, conforme dispõe o art. 28, inciso I, da Lei Municipal nº 14.107, de 12/12/2005 e art. 1º do Decreto 54.464/13, o que deverá ocorrer em torno de 10 dias da assinatura do presente;\n5. Decisão exarada nos termos da delegação de competência estabelecida pelos arts. 9º e 13 da Portaria SF nº 271 de 10 de outubro de 2016;\n6. Anote-se, publique-se e arquive-se.",
+  "tipo": "ato",
+  "titulo": "Remissão e Isenção de IPTU - Lei 14.125/05",
+  "unidade": "Divisão de Imunidades e Isenções A21",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JmDnf8byHnrWa5Y75dj_llWNVHTJWw1LOYlLlK2C6D8j0v8H1EiM1hlYssAb-9P6G2XekQjhO8TAmnXD8kj5xLsdKKkQtY6qdQ86X0hSAyemPB86omyJrFHXzpwvOexR",
+  "url_pdf": null,
+  "valor": null
+}

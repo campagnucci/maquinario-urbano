@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:38:09-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software (SaaS) feita por órgão público, mas com valor pequeno e uso restrito aos empregados, sem impacto amplo sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Spcine, empresa municipal de audiovisual, contratou por cerca de R$ 50 mil uma plataforma digital de bem-estar para os próprios funcionários. O acesso cobre academias, estúdios e aplicativos parceiros, em modo presencial e virtual, por cerca de um ano.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:46-03:00",
+  "data": "2026-12-21",
+  "documento": "171278975",
+  "edicao": "Ano 71 / 330 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "aplicativo*",
+      "plataforma digital",
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171278975",
+  "orgao_autor": "Empresa de Cinema e Audiovisual de São Paulo",
+  "referencia": "Despacho · doc. 171278975 · Empresa de Cinema e Audiovisual de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "EXTRATO DE CONTRATO\nProcesso Eletrônico nº: 8610.2025/0002398-8\nExtrato do Termo de Contrato nº 159/2026\nContratante: Empresa de Cinema e Audiovisual de São Paulo S.A.-Spcine., inscrita no CNPJ sob o nº 21.278.214/0001-02\nContratada: GPBR PARTICIPAÇÕES LTDA., inscrita no CNPJ sob o nº 15.664.649/0001-84\nObjeto: O licenciamento de uso de software (SaaS) da plataforma digital Wellhub, que atua como intermediária na disponibilização de acesso a um ecossistema de bem-estar, contemplando academias, estúdios e aplicativos parceiros nas modalidades presencial e virtual, voltado aos empregados da CONTRATANTE\nValor: R$ 49.748,12 (quarenta e nove mil setecentos e quarenta e oito reais e doze centavos)\nPrazo de Vigência: De 18/12/2026 a 19/12/2027",
+  "tipo": "ato",
+  "titulo": "O licenciamento de uso de software (SaaS) da plataforma digital Wellhub, que atua como intermediária na disponibilização de acesso a um ecossistema de bem-estar, contemplando academias, estúdios e aplicativos parceiros nas modalidades presencial e virtual, voltado aos empregados da CONTRATANTE",
+  "unidade": "Diretoria de Representação dos Empregados",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?D-DSc3Uu0Wddc2TTLV6Ced5ZZjmAJdIRAadJEmpYcyGjukP_hvhRXHmZHy4wlpYZ88wMsop5ugAkjw24iuQNyXTwB0CbnkwxgXPN2HXpSl-fz3chGF7BsZ_Nhd5tuPlF",
+  "url_pdf": null,
+  "valor": null
+}

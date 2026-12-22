@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:34:53-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de remanejamento orçamentário de rotina, sem criação de política, vigilância, tratamento de dados ou compra tecnológica relevante, apesar da menção a serviços de TI.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Portaria que remaneja R$ 401 mil entre dotações do Fundo Municipal de Assistência Social. Parte do valor vai para serviços de tecnologia da informação, mas o ato é um ajuste orçamentário de rotina.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:48-03:00",
+  "data": "2026-12-22",
+  "documento": "171391293",
+  "edicao": "Ano 71 / 334 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171391293",
+  "orgao_autor": "Secretaria Municipal de Assistência e Desenvolvimento Social",
+  "original": {
+    "texto": "PORTARIA FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL Nº 32 DE 21 DE DEZEMBRO DE 2026.\nAbre Crédito Adicional de R$ 401.115,87 (Quatrocentos e Um Mil e Cento e Quinze Reais e Oitenta e Sete Centavos) de acordo com a Lei nº 18.377/2025.\nA Secretária Eliana Gomes, da Secretaria Municipal de Assistência e Desenvolvimento Social, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da(o) Fundo Municipal de Assistência Social,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 401.115,87(Quatrocentos e Um Mil e Cento e Quinze Reais e Oitenta e Sete Centavos), às seguintes dotações do orçamento vigente:\nCÓDIGO\nNOME\nNOME\n93.10.08.126.4002.2818\nAquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n33904000.00.1.500.9001.1\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n67.422,72\n93.10.08.244.4018.4308\nManutenção e Operação de Equipamentos de Proteção Social Especial à População em Situação de Rua\n33503900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n333.693,15\n401.115,87\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, das seguintes dotações:\nCÓDIGO\nNOME\nNOME\n93.10.08.241.4023.2902\nManutenção e Operação de Equipamentos de Convivência e Fortalecimento de Vínculos para a Pessoa Idosa\n33503900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n48.953,54\n33503900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n88.293,96\n93.10.08.241.4023.6154\nManutenção e Operação de Equipamentos de Proteção Social Especial à População Idosa\n33503900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n4.327,14\n93.10.08.242.4022.6152\nManutenção e Operação de Equipamentos de Proteção Social Especial à Pessoa com Deficiência\n33503900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n38.167,36\n93.10.08.243.4019.2059\nManutenção e Operação de Equipamentos de Convivência e Fortalecimento de Vínculos para Crianças e Adolescentes\n33503900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n5.781,41\n33503900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n11.129,11\n93.10.08.243.4019.6221\nManutenção e Operação de Equipamentos de Proteção Social Especial a Crianças, Adolescentes e Jovens em Risco Social\n33503900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n37.920,27\n33503900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n38.396,76\n93.10.08.244.4018.4309\nManutenção e Operação de Equipamentos de Proteção Social Básica às Famílias\n33503900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n33.783,36\n93.10.08.244.4018.6206\nManutenção e Operação de Equipamentos Intergeracionais de Convivência e Fortalecimento de Vínculos\n33503900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n94.362,96\n401.115,87\nArtigo 3º Este(a) portaria entrará em vigor na data de sua publicação.",
+    "titulo": "PORTARIA FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL Nº 32 DE 21 DE DEZEMBRO DE 2026."
+  },
+  "referencia": "Portaria · doc. 171391293 · Secretaria Municipal de Assistência e Desenvolvimento Social",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL Nº 32 DE 21 DE DEZEMBRO DE 2026.\nAbre Crédito Adicional de R$ 401.115,87 (Quatrocentos e Um Mil e Cento e Quinze Reais e Oitenta e Sete Centavos) de acordo com a Lei nº 18.377/2025.\nA Secretária Eliana Gomes, da Secretaria Municipal de Assistência e Desenvolvimento Social, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da(o) Fundo Municipal de Assistência Social,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 401.115,87(Quatrocentos e Um Mil e Cento e Quinze Reais e Oitenta e Sete Centavos), às seguintes dotações do orçamento vigente:\nCÓDIGO\nNOME\nNOME\n93.10.08.126.4002.2818\nAquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n33904000.00.1.500.9001.1\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n67.422,72\n93.10.08.244.4018.4308\nManutenção e Operação de Equipamentos de Proteção Social Especial à População em Situação de Rua\n33503900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n333.693,15\n401.115,87\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, das seguintes dotações:\nCÓDIGO\nNOME\nNOME\n93.10.08.241.4023.2902\nManutenção e Operação de Equipamentos de Convivência e Fortalecimento de Vínculos para a Pessoa Idosa\n33503900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n48.953,54\n33503900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n88.293,96\n93.10.08.241.4023.6154\nManutenção e Operação de Equipamentos de Proteção Social Especial à População Idosa\n33503900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n4.327,14\n93.10.08.242.4022.6152\nManutenção e Operação de Equipamentos de Proteção Social Especial à Pessoa com Deficiência\n33503900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n38.167,36\n93.10.08.243.4019.2059\nManutenção e Operação de Equipamentos de Convivência e Fortalecimento de Vínculos para Crianças e Adolescentes\n33503900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n5.781,41\n33503900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n11.129,11\n93.10.08.243.4019.6221\nManutenção e Operação de Equipamentos de Proteção Social Especial a Crianças, Adolescentes e Jovens em Risco Social\n33503900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n37.920,27\n33503900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n38.396,76\n93.10.08.244.4018.4309\nManutenção e Operação de Equipamentos de Proteção Social Básica às Famílias\n33503900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n33.783,36\n93.10.08.244.4018.6206\nManutenção e Operação de Equipamentos Intergeracionais de Convivência e Fortalecimento de Vínculos\n33503900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n94.362,96\n401.115,87\nArtigo 3º Este(a) portaria entrará em vigor na data de sua publicação.",
+  "tipo": "ato",
+  "titulo": "Portaria Fundo Municipal de Assistência Social nº 32 de 21 de dezembro de 2026.",
+  "unidade": "Gabinete",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?HpsmKBYth_OBTsj4Hf2Um-bam8Z9r5U3fmGtDG2nSGeLu3Wn4AUpGyPghAvdvotR9pavG30k_IEmwLOjvtucV_VUEkMlr6tfUPjYtu6bSv7-zZ1gNffjm_L3ZvtJybV5",
+  "url_pdf": null,
+  "valor": null
+}

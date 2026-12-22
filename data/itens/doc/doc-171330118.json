@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:32:22-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ato orçamentário de rotina e de valor pequeno, sem descrição de nenhuma compra ou uso concreto de tecnologia, e a menção a TI aparece apenas como nome de dotação.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Portaria que remaneja R$ 80 mil do orçamento da Secretaria de Urbanismo para despesas com serviços de tecnologia da informação. O texto não detalha nenhuma contratação, sistema ou ferramenta específica.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:48-03:00",
+  "data": "2026-12-22",
+  "documento": "171330118",
+  "edicao": "Ano 71 / 334 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171330118",
+  "orgao_autor": "Secretaria Municipal de Urbanismo e Licenciamento",
+  "original": {
+    "texto": "PORTARIA SECRETARIA MUNICIPAL DE URBANISMO E LICENCIAMENTO Nº 470/2026-SMUL/CAF DE 21 DE DEZEMBRO DE 2026.\nAbre Crédito Adicional de R$ 80.111,54 (oitenta mil cento e onze reais e cinquenta e quatro centavos) de acordo com a Lei nº 18.377/2025.\nA Coordenadora de Administração e Finanças/CAF da Secretaria Municipal de Urbanismo e Licenciamento/SMUL, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no artigo 7º, § 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no artigo 26 do Decreto 64.904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da Secretaria Municipal de Urbanismo e Licenciamento,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 80.111,54 (oitenta mil cento e onze reais e cinquenta e quatro centavos), à seguinte dotação do orçamento vigente:\nCÓDIGO\nNOME\nVALOR\n29.10.15.126.4001.2171\nManutenção e Operação de Sistemas de Informação e Comunicação\n33904000.00.1.500.9001.1\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n80.111,54\nTOTAL\n80.111,54\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO\nNOME\nVALOR\n29.10.15.122.4001.2100\nAdministração da Unidade\n33903000.00.1.500.9001.1\nMaterial de Consumo\n492,72\n33903900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n4.081,82\n33903300.00.1.500.9001.0\nPassagens e Despesas com Locomoção\n75.537,00\nTOTAL\n80.111,54\nArtigo 3º Esta portaria entrará em vigor na data de sua publicação.\nFERNANDA PASSOS VIEIRA\nCoordenadora\nSMUL/CAF",
+    "titulo": "PORTARIA SECRETARIA MUNICIPAL DE URBANISMO E LICENCIAMENTO Nº 470/2026-SMUL/CAF DE 21 DE DEZEMBRO DE 2026."
+  },
+  "referencia": "Portaria · doc. 171330118 · Secretaria Municipal de Urbanismo e Licenciamento",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA SECRETARIA MUNICIPAL DE URBANISMO E LICENCIAMENTO Nº 470/2026-SMUL/CAF DE 21 DE DEZEMBRO DE 2026.\nAbre Crédito Adicional de R$ 80.111,54 (oitenta mil cento e onze reais e cinquenta e quatro centavos) de acordo com a Lei nº 18.377/2025.\nA Coordenadora de Administração e Finanças/CAF da Secretaria Municipal de Urbanismo e Licenciamento/SMUL, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no artigo 7º, § 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no artigo 26 do Decreto 64.904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da Secretaria Municipal de Urbanismo e Licenciamento,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 80.111,54 (oitenta mil cento e onze reais e cinquenta e quatro centavos), à seguinte dotação do orçamento vigente:\nCÓDIGO\nNOME\nVALOR\n29.10.15.126.4001.2171\nManutenção e Operação de Sistemas de Informação e Comunicação\n33904000.00.1.500.9001.1\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n80.111,54\nTOTAL\n80.111,54\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO\nNOME\nVALOR\n29.10.15.122.4001.2100\nAdministração da Unidade\n33903000.00.1.500.9001.1\nMaterial de Consumo\n492,72\n33903900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n4.081,82\n33903300.00.1.500.9001.0\nPassagens e Despesas com Locomoção\n75.537,00\nTOTAL\n80.111,54\nArtigo 3º Esta portaria entrará em vigor na data de sua publicação.\nFERNANDA PASSOS VIEIRA\nCoordenadora\nSMUL/CAF",
+  "tipo": "ato",
+  "titulo": "Portaria Secretaria Municipal de Urbanismo e Licenciamento nº 470/2026-SMUL/CAF de 21 de dezembro de 2026.",
+  "unidade": "Divisão de Orçamento e Finanças",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3XwRtuQJlkQIyWkAsdaDMnVDlSi6s_mR18hBNoPBFcybnOrW1u5pDQHU5IJMaqjuVjAeFzGClj3f0JEiXfDEjWLr4U_snoG8V7AI8W_VvL1pQ0ITDU0lLqA-iL0qr6ca",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:36:35-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata-se de um contrato de TI acima de R$ 10 milhões envolvendo o armazenamento de dados da rede municipal de educação, o que merece acompanhamento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Educação autorizou a contratação direta da PRODAM por R$ 12,4 milhões em 36 meses para guardar cópias de segurança dos dados da pasta em um serviço de nuvem. A ideia é que as informações possam ser recuperadas caso ocorram falhas ou perdas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:46-03:00",
+  "data": "2026-12-21",
+  "documento": "171228265",
+  "edicao": "Ano 71 / 330 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171228265",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Outras (NP) · doc. 171228265 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nContratação Backup as a Service (BaaS) - PRODAM\nSíntese (Texto do Despacho)\nProcesso: 6016.2026/0118284-0Assunto: Contratação direta da PRODAM-SP para prestação de serviço gerenciado de backup de contingência, na modalidade Backup as a Service (BaaS).DESPACHO:I - À vista dos elementos contidos no presente, notadamente a manifestação do SME/COMPS/NUPEM - Núcleo de Pesquisa de Mercado (170759704), o Quadro Comparativo de Preços (170749077), o Encaminhamento SME/COTIC (167978214 - 171168219) e o Parecer SME/AJ (171150211), que acolho como razões de decidir, com fundamento no art. 75, inciso IX, da Lei Federal nº 14.133/2021, e nos termos da competência delegada pela Portaria SME nº 5.318/2020, AUTORIZO a contratação da EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A, CNPJ nº 43.076.702/0001-61, para a prestação de serviço gerenciado de backup de contingência, na modalidade Backup as a Service (BaaS), incluindo serviços técnicos de implantação e de suporte sob demanda, pelo período de 36 (trinta e seis) meses, perfazendo o valor total de R$ 12.400.139,76 (doze milhões, quatrocentos mil, cento e trinta e nove reais e setenta e seis centavos), onerando a Dotação Orçamentária nº 16.10.12.126.4.002.2.818.3.3.90.40.00.00.1.500.9001.1, conforme Nota de Reserva nº 92.376/2026, no valor de R$ 454.801,66 (quatrocentos e cinquenta e quatro mil oitocentos e um reais e sessenta e seis centavos) para o exercício de 2026.II - Nos termos do art. 106, inciso I, da Lei Federal nº 14.133/2021, atesto a maior vantagem econômica da contratação plurianual, considerando que a implantação da solução, com carga inicial de todo o ambiente protegido, demanda investimento concentrado nos três primeiros meses, cuja amortização ao longo de 36 meses resulta em menor custo mensal; que a continuidade da proteção dos dados evita interrupções e novas implantações; e que a contratação por prazo inferior acarretaria custos administrativos e operacionais de repetição do procedimento. Observado o art. 105 da mesma Lei, as despesas dos exercícios seguintes, estimadas em R$ 4.253.765,42 para 2027, R$ 4.012.994,52 para 2028 e R$ 3.678.578,16 para 2029, correrão à conta das dotações próprias consignadas nas respectivas Leis Orçamentárias Anuais, ficando a vigência nos exercícios subsequentes condicionada à sua disponibilidade.III - O gestor e os fiscais do contrato estão designados no Encaminhamento SME/COTIC nº 171226147.IV - PUBLIQUE-SE. Atenciosamente,Silvio Aparecido de Vasconcelos JuniorCoordenadorSME/COTIC\nAnexo I (Número do Documento SEI)\n171223973\nData de Publicação\n21/12/2026",
+  "tipo": "ato",
+  "titulo": "Processo: 6016.2026/0118284-0Assunto: Contratação direta da PRODAM-SP para prestação de serviço gerenciado de backup de contingência, na modalidade Backup as a Service (BaaS).DESPACHO:I - À vista dos elementos contidos no presente, notadamente a manifestação do SME/COMPS/NUPEM - Núcleo de Pesquisa d",
+  "unidade": "Coordenadoria de Tecnologia da Informação e Comunicação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5DRSlBqBFUa3fyIysWCihEPvWZ1z0BSXZampCbFt16xUDvYfoV09epok3HfRX0YbSihdDXsTvwWScpcq8bsLyifq1tXniMvRcHjAJAuS95KWvxku1YYFxRd30xNERr-X",
+  "url_pdf": null,
+  "valor": null
+}

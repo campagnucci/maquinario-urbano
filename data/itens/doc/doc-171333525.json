@@ -1,0 +1,39 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:32:24-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de processo individual de isenção de IPTU, sem componente de tecnologia, dados ou políticas digitais, então não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Decisão individual da Secretaria da Fazenda sobre desconto no IPTU de um imóvel específico. Trata de um caso particular de contribuinte, sem relação com tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:48-03:00",
+  "data": "2026-12-22",
+  "documento": "171333525",
+  "edicao": "Ano 71 / 334 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*",
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171333525",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Decisão · doc. 171333525 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decisão",
+  "texto": "Referência:\n6017.2025/0077499-2\nAssunto:\nIsenção de IPTU\nInteressado:\nROSEMIR RODRIGUES MELINSKI\nCPF:\n021.XXX.658-XX\nS.Q.L:\n113.121.0004-3\nD E S P A C H O\n1. À vista dos elementos e informações constantes do processo, INDEFERIR o pedido de isenção/desconto no IPTU do imóvel de SQL 113.121.0004-3, para o exercício de 2024, por ser intempestivo, e DEFERIR o pedido de isenção/desconto no IPTU do imóvel de SQL 113.121.0004-3 na proporção de 50%, para o exercício 2025, tendo em vista que o(a) requerente é proprietário(a) de metade do imóvel. Benefício será mantido para exercícios posteriores.\n2. Base Legal: Lei 11.614/94, Decreto 52.884/11, Decreto municipal 58.420/2018;\n3. Decisão exarada nos termos da delegação de competência estabelecida pelo art. 9º da Portaria SF nº 271 de 10 de outubro de 2016;\n4. 3. Da presente decisão cabe impugnação no prazo de 30 dias da data de notificação desta decisão, a ser protocolada por meio do aplicativo Solução de Atendimento Virtual - SAV, disponibilizada no endereço eletrônico https://sav.prefeitura.sp.gov.br/, e acessível por meio de Senha Web ou certificado digital. Para a protocolização da impugnação, deverão ser acessados os seguintes menus: IPTU >> Outros Pedidos Administrativos >> Impugnação da Decisão que Indeferiu o PEDIDO DE ISENÇÃO (1ª Instância);\n5. Intime-se o contribuinte da presente decisão mediante a publicação no Diário Oficial da Cidade, conforme dispõe o art. 28, inciso I, da Lei Municipal nº 14.107, de 12/12/2005 e art. 1º do Decreto 54.464/13;\n6. Propomos arquivamento e encaminhamos ao núcleo FAC para providências.",
+  "tipo": "ato",
+  "titulo": "Isenção de IPTU",
+  "unidade": "Divisão de Imunidades e Isenções A17",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?chPzEo5zIcjSTIf6WyCAMh3S3dWepORrhEyxiosqjH37wLmUS2e0H9LQglZur9JX7bqYIaEzF-IXzY7aZBSTi8IvCs2r7mCT-di0yhMK-z5w3FZoCZoBlyeZhxsgU9rP",
+  "url_pdf": null,
+  "valor": null
+}

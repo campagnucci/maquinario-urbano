@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:33:35-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de processo individual de IPTU, sem componente tecnológico, dados pessoais em sentido de política pública ou compra de TI, portanto fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Decisão individual da Prefeitura que concede isenção e remissão de IPTU para um imóvel específico, com base na Lei 14.125/05. Não trata de tecnologia nem de políticas digitais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:48-03:00",
+  "data": "2026-12-22",
+  "documento": "171369323",
+  "edicao": "Ano 71 / 334 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171369323",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Decisão · doc. 171369323 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decisão",
+  "texto": "Processo: 6017.2023/0034786-1\nAssunto: Remissão e Isenção de IPTU - Lei 14.125/05\nSQL: 124.028.0010-1\nInteressado: CLOVES ROQUE XAVIER\nD E S P A C H O:\n1. À vista dos elementos e informações constantes dos autos, em especial o parecer de DIMIS, que acolho como razão de decidir e que passa a integrar a presente decisão:\n1.1. DEFIRO o pedido, concedendo isenção do IPTU do imóvel 124.028.0010-1, dos exercícios de 2006 até o exercício da emissão do Auto de Regularização ou da conclusão do desdobro fiscal da área parcelada, o que primeiro ocorrer;\n1.2. DEFIRO o pedido, concedendo remissão dos créditos tributários referentes ao IPTU dos imóveis 124.028.0010-1, dos exercícios anteriores até o exercício de 2005;\n2. Base Legal: Lei 14.125/05, Decreto 52.884/11, Lei 18.095/24;\n3. Prazo para impugnação: 30 dias da data da publicação da decisão no Diário Oficial, a ser protocolada por meio do aplicativo Solução de Atendimento Virtual - SAV (https://sav.prefeitura.sp.gov.br/).\n4. Intime-se o contribuinte da presente decisão mediante a publicação no Diário Oficial da Cidade, conforme dispõe o art. 28, inciso I, da Lei Municipal nº 14.107, de 12/12/2005 e art. 1º do Decreto 54.464/13, o que deverá ocorrer em torno de 10 dias da assinatura do presente;\n5. Decisão exarada nos termos da delegação de competência estabelecida pelos arts. 9º e 13 da Portaria SF nº 271 de 10 de outubro de 2016;\n6. Anote-se, publique-se e encaminhe-se para aprovação de FAC.",
+  "tipo": "ato",
+  "titulo": "Remissão e Isenção de IPTU - Lei 14.125/05",
+  "unidade": "Divisão de Imunidades e Isenções A21",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?P4iEdQKBGETq3NkPcc4A7vw6m9AH4PKruvE7tVjlfOPYvungiD7p8mfx5Ki19djfx7cFCxlk9r1KFitMh3Y3xhzJl8wwNo3N945HaskG-wLZNjGmBcerOxfJpWEQw5HB",
+  "url_pdf": null,
+  "valor": null
+}

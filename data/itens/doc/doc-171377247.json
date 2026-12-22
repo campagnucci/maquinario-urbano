@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:33:54-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de um sistema que centraliza dados de saúde da população paulistana, mas o ato em si é apenas um reajuste de preço de contrato já existente.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura reajustou o contrato com a PRODAM para manter o e-saudesp, sistema que reúne dados assistenciais de saúde, a teleassistência e o aplicativo usados pela Secretaria da Saúde. O ato trata do reajuste de preços, não de uma mudança nas regras de uso dos dados.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:48-03:00",
+  "data": "2026-12-22",
+  "documento": "171377247",
+  "edicao": "Ano 71 / 334 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "aplicativo*",
+      "tecnologia da informacao",
+      "suporte tecnico",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171377247",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Outras (NP) · doc. 171377247 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO DO TERMO DE APOSTILAMENTO AO TERMO DE CONTRATO\nSíntese (Texto do Despacho)\nExtratoProcesso nº 6018.2025/0126067-0 - Extrato do Termo de Apostilamento nº 01/2026 ao Termo de Contrato nº 105/2025/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 21/12/2026. Contratada: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM, inscrita no CNPJ sob o nº 43.076.702/0001-61. Objeto do contrato: Contratação da prestação de serviços de tecnologia de informação e comunicação para assunção da operacionalização do \"Ecossistema e-saudesp\", incluindo as plataformas de integração de dados assistenciais de saúde (repositório municipal da saúde), a plataforma de teleassistência e o aplicativo e-saúdesp, compreendendo o desenvolvimento, manutenção, hospedagem, suporte técnico e integração de sistemas informatizados utilizados pela Secretaria Municipal da Saúde, de acordo com o descritivo técnico do termo de referência, com vistas a garantir a continuidade, segurança e eficiência das operações administrativas e assistenciais. Objeto do Apostilamento: Aplicação do Reajuste Definitivo de Preços, a partir de 18/11/2026.\nAnexo I (Número do Documento SEI)\n171311274\nData de Publicação\n22/12/2026",
+  "tipo": "ato",
+  "titulo": "ExtratoProcesso nº 6018.2025/0126067-0 - Extrato do Termo de Apostilamento nº 01/2026 ao Termo de Contrato nº 105/2025/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 21/12/2026. Contratada: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO D",
+  "unidade": "Setor de Publicação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?uxTEr1TtAY1mb3ZioDKlQgJY_BD8mufApdMH9ZsQ3cC8lT_Ua_Vl387tWJ7Ov7C75-upLBJIqUVQWR5vJ9Sm64ThbPY3-fa02otG7mP9oEaZNn3vi7CpoIe_bZLW4Ajr",
+  "url_pdf": null,
+  "valor": null
+}

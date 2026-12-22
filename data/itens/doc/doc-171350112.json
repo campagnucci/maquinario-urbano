@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:33:04-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar por ser compra de software de TI pela administração municipal, mas com valor e alcance pequenos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Parcerias está pesquisando preços para comprar licenças de um software de criação de sites (Webflow) por 12 meses. É uma compra pequena de ferramenta digital, sem impacto direto sobre a população.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:48-03:00",
+  "data": "2026-12-22",
+  "documento": "171350112",
+  "edicao": "Ano 71 / 334 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licencas de uso"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171350112",
+  "orgao_autor": "São Paulo Parcerias S/A",
+  "referencia": "Comunicado (NP) · doc. 171350112 · São Paulo Parcerias S/A",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Comunicado (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nAVISO - PESQUISA DE PREÇOS. A São Paulo Parcerias S.A., sociedade de economia mista integrante da Administração Indireta do Município de São Paulo, CNPJ 11.702.587/0001-05, torna público, para ciência dos interessados, que está realizando PESQUISA DE PREÇOS para aquisição de (i) 02 (duas) licenças de uso do software Webflow, versão Premium; e (ii) 01 (um) plano Core da ferramenta Workspace do software Webflow, ambos pelo período de 12 (doze) meses. O Termo de Referência Nº 042/SPP/2026 com as especificações da contratação encontra-se disponível no site da SPP (https://www.spparcerias.com.br/fornecedores). Os interessados deverão enviar a proposta comercial para o e-mail compras@spparcerias.com.br, até o dia 03/01/2027. Eventuais prorrogações de prazo para envio de orçamento serão informadas no site.\nAnexo I (Número do Documento SEI)\n171349625\nData de Publicação\n22/12/2026",
+  "tipo": "ato",
+  "titulo": "AVISO - PESQUISA DE PREÇOS. A São Paulo Parcerias S.A., sociedade de economia mista integrante da Administração Indireta do Município de São Paulo, CNPJ 11.702.587/0001-05, torna público, para ciência dos interessados, que está realizando PESQUISA DE PREÇOS para aquisição de (i) 02 (duas) licenças d",
+  "unidade": "Núcleo de Aquisições de Bens e Serviços",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZYrpLMLw3iQVgs4spj2iaXGFIBFV04d5yO2SwE-VKDQzeT6-dDjyjlOiRiZdI9vWGStQZIy8A13SuTtlUIK5NM5gV2mELg3oEn5JntZfBK4BZ7tUymgOWkAmLvQmOhKT",
+  "url_pdf": null,
+  "valor": null
+}

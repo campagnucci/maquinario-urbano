@@ -1,0 +1,39 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:31:13-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de pagamento de rotina para serviço de alimentação, sem componente tecnológico, e a menção à área de tecnologia aparece apenas como parte do processo administrativo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria Municipal de Saúde autorizou o pagamento de R$ 736 mil a uma empresa de alimentação hospitalar, referente a serviços prestados em outubro de 2026. O texto trata de um pagamento de rotina, com uma possível apuração de responsabilidade funcional.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:48-03:00",
+  "data": "2026-12-22",
+  "documento": "170779562",
+  "edicao": "Ano 71 / 334 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170779562",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 170779562 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2026/0147671-2, em especial manifestação da Coordenadoria de Tecnologia da Informação e Comunicação e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em favor de LBGS GRUPOS DE SERVIÇOS LTDA., inscrita sob CNPJ nº 66.786.047/0001-30, no valor total de R$ 736.192,56 (setecentos e trinta e seis mil, cento e noventa e dois reais e cinquenta e seis centavos), referente aos documentos fiscais nº 17219, nº 17220 e nº 17245 (doc. 170083417), relativos à execução de serviços de alimentação hospitalar, durante o período de 01/10/2026 a 31/10/2026.\nII. O presente pagamento onerará a Dotação Orçamentária nº 84.10.10.302.4016.2.507.3.3.90.39.00.00.1.500.9001.0, conforme Nota de Reserva nº 92.420/2026 (doc. 170774328), havendo ateste de SMS/CFO (doc. 171342979) sobre a subsistência da referida nota de reserva.\nIII. Publique-se;\nIV. Condiciona-se o pagamento à atualização de toda a documentação jurídico-fiscal da entidade, caso necessário.\nV. À CFO para as providências de processamento da Indenização, atendendo-se aos apontamentos da COJUR/SMS.\nVI. Após, à SMS/SMS-1/CONTRATOS/IPP, para ciência da recomendação contida no Parecer 170779241; e, após, à chefia da Unidade Responsável para providenciar a autuação do Relatório de Ocorrência, nos termos do artigo 7º da Portaria 66/2023-SMS.G, para apuração de eventual responsabilidade funcional de quem deu causa ao pagamento de Indenização.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2026/0147671-2, em especial manifestação da Coordenadoria de Tecnologia da Informação e Comunicação e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em fa",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?b9p0ArzO1E57LfaRJrEpw28qBAmxmkN993LFBc5S9aR61APyfFVQk8tBbDeNJ732L_LA2W-gmil_rIwkjS9VshlYnknGN0UkXBWLZAWNB6dHtH9A3uefhQTG3k3sGF8f",
+  "url_pdf": null,
+  "valor": null
+}

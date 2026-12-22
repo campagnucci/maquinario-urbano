@@ -1,0 +1,39 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-22T06:34:44-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho sobre um processo individual de restituição de multa, sem relação com tecnologia, dados em escala ou políticas públicas digitais, apesar da menção a assinatura digital e certificação eletrônica.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Um pedido individual de devolução de multa de trânsito foi negado porque a procuração e o contrato apresentados não atendiam às exigências formais da prefeitura. Trata-se de um caso particular, sem efeito sobre políticas de tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-22T06:28:48-03:00",
+  "data": "2026-12-22",
+  "documento": "171390393",
+  "edicao": "Ano 71 / 334 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital",
+      "digitais"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171390393",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Despacho · doc. 171390393 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Processo SEI nº 6017.2026/0061117-3\nInteressado: Marcelo Santos Salgado\nCPF: XXX.167.208-XX\nAssunto: Pedido de devolução de Multa de Trânsito com alteração de destinatário\nI - À vista dos elementos constantes dos autos, em especial da manifestação técnica e da documentação complementar apresentada, e com fundamento nos artigos 8º, § 2º, 10, 18, 20 e 21 da Instrução Normativa SF/SUTEM/DEFIN nº 1/2025, REINDEFIRO o pedido de alteração de destinatário da restituição pretendida, tendo em vista que a procuração apresentada (SEI 168467112) não atende às formalidades previstas no artigo 10 da referida normativa, especialmente quanto à certificação digital notarizada por meio da plataforma e-Notariado. Ademais, o contrato particular de prestação de serviços juntado aos autos (SEI 169734599) não apresenta assinatura digital com certificado ICP-Brasil, conforme previsto no artigo 8º, § 2º, para documentos nato-digitais, permanecendo não atendidos os requisitos documentais necessários à autorização do pagamento da restituição em conta bancária de terceiro.\nII - Publique-se.\nIII - Após à DIPED/DAT, para as providências quanto ao comunicado ao interessado.",
+  "tipo": "ato",
+  "titulo": "Pedido de devolução de Multa de Trânsito com alteração de destinatário",
+  "unidade": "Divisão de Pagamento Especiais -devoluções e Custódia de Cauções",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?R8leuJT4YRNeLmytD7Qc5RkcT1J3HB5lvq48iilBW8TcmzjAAWqk9eC-wzmh4jJqUH4Tu9L3mGtMWLCa0PHsag9n1xKFICKkh754p_RN8XoRY-bstof6nJXTJndgit4i",
+  "url_pdf": null,
+  "valor": null
+}
