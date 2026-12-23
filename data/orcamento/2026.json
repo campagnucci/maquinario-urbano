@@ -4,48 +4,48 @@
       "cod": "",
       "cod_orgao": "",
       "congelado": 53488707.86,
-      "empenhado": 266789069.06,
-      "liquidado": 227125467.21,
+      "empenhado": 267849203.67,
+      "liquidado": 227191745.23,
       "nome": "ação ",
       "orcado_atualizado": 286975355.77,
       "orcado_inicial": 301245685.0,
       "orgao": "órgão ",
-      "pago": 223888724.43
+      "pago": 224730322.49
     }
   ],
   "acoes_ti": [
     {
       "cod": "2171",
       "cod_orgao": "84",
-      "empenhado": 754451103.26,
-      "liquidado": 711669075.48,
+      "empenhado": 754905702.59,
+      "liquidado": 711671446.81,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orcado_atualizado": 761688777.52,
       "orcado_inicial": 620500000.0,
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 674838054.5
+      "pago": 675346882.58
     },
     {
       "cod": "2818",
       "cod_orgao": "16",
       "empenhado": 195072014.39,
-      "liquidado": 114433477.15,
+      "liquidado": 116927055.2,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
-      "orcado_atualizado": 289410778.68,
+      "orcado_atualizado": 265775335.31,
       "orcado_inicial": 233546475.0,
       "orgao": "Secretaria Municipal de Educação",
-      "pago": 108989927.89
+      "pago": 109962378.91
     },
     {
       "cod": "2171",
       "cod_orgao": "12",
       "empenhado": 106024903.88,
-      "liquidado": 83060124.06,
+      "liquidado": 85111000.55,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orcado_atualizado": 106444895.69,
       "orcado_inicial": 104835475.0,
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 74053610.04
+      "pago": 74066409.84
     },
     {
       "cod": "4300",
@@ -62,7 +62,7 @@
       "cod": "2171",
       "cod_orgao": "87",
       "empenhado": 79158871.39,
-      "liquidado": 65800938.61,
+      "liquidado": 65802045.08,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orcado_atualizado": 79158871.39,
       "orcado_inicial": 69825328.0,
@@ -72,19 +72,19 @@
     {
       "cod": "2403",
       "cod_orgao": "23",
-      "empenhado": 65632863.89,
-      "liquidado": 52054546.15,
+      "empenhado": 66692998.5,
+      "liquidado": 52120824.17,
       "nome": "Manutenção e Operação do Descomplica SP",
       "orcado_atualizado": 67754231.86,
       "orcado_inicial": 69676876.0,
       "orgao": "Secretaria Municipal de Inovação e Tecnologia",
-      "pago": 49993581.57
+      "pago": 50086726.55
     },
     {
       "cod": "2171",
       "cod_orgao": "17",
       "empenhado": 57996442.54,
-      "liquidado": 45590273.08,
+      "liquidado": 47299884.93,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orcado_atualizado": 58026294.43,
       "orcado_inicial": 60660104.0,
@@ -100,7 +100,7 @@
       "orcado_atualizado": 47837039.67,
       "orcado_inicial": 57644826.0,
       "orgao": "Secretaria Municipal de Gestão",
-      "pago": 34581874.29
+      "pago": 34648964.96
     },
     {
       "cod": "4305",
@@ -116,10 +116,10 @@
     {
       "cod": "2171",
       "cod_orgao": "29",
-      "empenhado": 29546802.96,
-      "liquidado": 24978048.49,
+      "empenhado": 29390683.65,
+      "liquidado": 27744025.42,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
-      "orcado_atualizado": 29546802.96,
+      "orcado_atualizado": 29626914.5,
       "orcado_inicial": 30341213.0,
       "orgao": "Secretaria Municipal de Urbanismo e Licenciamento",
       "pago": 24978048.49
@@ -127,8 +127,8 @@
     {
       "cod": "2818",
       "cod_orgao": "17",
-      "empenhado": 24223080.87,
-      "liquidado": 18169937.14,
+      "empenhado": 24264232.4,
+      "liquidado": 18902021.5,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orcado_atualizado": 32128106.72,
       "orcado_inicial": 37521565.0,
@@ -149,8 +149,8 @@
     {
       "cod": "2171",
       "cod_orgao": "21",
-      "empenhado": 24011470.14,
-      "liquidado": 17642485.11,
+      "empenhado": 23723403.54,
+      "liquidado": 17712370.71,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orcado_atualizado": 24011874.89,
       "orcado_inicial": 26413288.0,
@@ -166,7 +166,7 @@
       "orcado_atualizado": 22995929.84,
       "orcado_inicial": 20675806.0,
       "orgao": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
-      "pago": 14612587.32
+      "pago": 16081249.16
     },
     {
       "cod": "2171",
@@ -177,13 +177,13 @@
       "orcado_atualizado": 22342794.58,
       "orcado_inicial": 20769954.0,
       "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
-      "pago": 17876130.01
+      "pago": 17929716.33
     },
     {
       "cod": "1220",
       "cod_orgao": "17",
       "empenhado": 21863837.27,
-      "liquidado": 16858731.69,
+      "liquidado": 18162549.69,
       "nome": "Desenvolvimento de Sistemas de Informação e Comunicação",
       "orcado_atualizado": 40551306.26,
       "orcado_inicial": 48479000.0,
@@ -203,19 +203,8 @@
     },
     {
       "cod": "2171",
-      "cod_orgao": "11",
-      "empenhado": 16407445.0,
-      "liquidado": 11343777.0,
-      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
-      "orcado_atualizado": 17416812.99,
-      "orcado_inicial": 17000000.0,
-      "orgao": "Secretaria do Governo Municipal",
-      "pago": 10285819.65
-    },
-    {
-      "cod": "2171",
       "cod_orgao": "14",
-      "empenhado": 14520317.62,
+      "empenhado": 16590784.3,
       "liquidado": 13564988.45,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orcado_atualizado": 17584678.24,
@@ -225,9 +214,20 @@
     },
     {
       "cod": "2171",
+      "cod_orgao": "11",
+      "empenhado": 16407445.0,
+      "liquidado": 11343777.0,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orcado_atualizado": 17416812.99,
+      "orcado_inicial": 17000000.0,
+      "orgao": "Secretaria do Governo Municipal",
+      "pago": 10423374.97
+    },
+    {
+      "cod": "2171",
       "cod_orgao": "25",
       "empenhado": 14338111.86,
-      "liquidado": 11342202.31,
+      "liquidado": 11787367.29,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orcado_atualizado": 14338230.14,
       "orcado_inicial": 19441951.0,
@@ -254,7 +254,7 @@
       "orcado_atualizado": 13306484.99,
       "orcado_inicial": 9192524.0,
       "orgao": "Secretaria Municipal de Inovação e Tecnologia",
-      "pago": 8808096.67
+      "pago": 9020946.26
     },
     {
       "cod": "2171",
@@ -262,10 +262,10 @@
       "empenhado": 12976865.04,
       "liquidado": 10754547.26,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
-      "orcado_atualizado": 16046100.0,
+      "orcado_atualizado": 15946100.0,
       "orcado_inicial": 16046100.0,
       "orgao": "Câmara Municipal de São Paulo",
-      "pago": 10081391.15
+      "pago": 10092082.65
     },
     {
       "cod": "2818",
@@ -276,7 +276,7 @@
       "orcado_atualizado": 12822454.83,
       "orcado_inicial": 8914127.0,
       "orgao": "Secretaria Municipal de Segurança Urbana",
-      "pago": 7094485.5
+      "pago": 7282350.3
     },
     {
       "cod": "4307",
@@ -287,16 +287,16 @@
       "orcado_atualizado": 14098105.18,
       "orcado_inicial": 4216368.0,
       "orgao": "Secretaria Municipal de Inovação e Tecnologia",
-      "pago": 11362896.4
+      "pago": 11598105.17
     }
   ],
   "ano": 2026,
   "credores": [
     {
       "documento": "43076702000161",
-      "empenhado": 689631820.28,
-      "empenhos": 470,
-      "liquidado": 557606557.08,
+      "empenhado": 689242224.57,
+      "empenhos": 471,
+      "liquidado": 566908173.2,
       "nome": "EMPRESA DE TECNOLOGIA DA INFORMACAO E COMUNICACAO DO MUNICIPIO DE SAO PAULO PRODAMSP SA",
       "orgaos": [
         {
@@ -320,7 +320,7 @@
           "nome": "Secretaria Municipal de Gestão"
         }
       ],
-      "pago": 544973944.61,
+      "pago": 546899341.02,
       "processos": [
         "113512023",
         "1182025",
@@ -549,14 +549,14 @@
     },
     {
       "documento": "07432517000107",
-      "empenhado": 59479126.13,
-      "empenhos": 98,
+      "empenhado": 59894280.3,
+      "empenhos": 99,
       "liquidado": 53454841.97,
       "nome": "SIMPRESS COMERCIO LOCACAO E SERVICOS LTDA",
       "orgaos": [
         {
           "cod": "84",
-          "empenhado": 47165879.88,
+          "empenhado": 47581034.05,
           "nome": "Fundo Municipal de Saúde"
         },
         {
@@ -575,7 +575,7 @@
           "nome": "Secretaria Municipal de Cultura"
         }
       ],
-      "pago": 48902383.25,
+      "pago": 49101799.95,
       "processos": [
         "4772021",
         "6012202400080630",
@@ -593,6 +593,7 @@
         "6018202601118174",
         "6018202601264596",
         "6018202601364116",
+        "6018202601500052",
         "6022202200018855",
         "6023202500013722",
         "6025202300102579",
@@ -687,7 +688,7 @@
       "documento": "39273768001065",
       "empenhado": 38783289.05,
       "empenhos": 6,
-      "liquidado": 28714593.1,
+      "liquidado": 31186496.57,
       "nome": "SPASSU TECNOLOGIA E SERVICOS S A",
       "orgaos": [
         {
@@ -740,7 +741,7 @@
       "documento": "62577929000135",
       "empenhado": 38144671.68,
       "empenhos": 21,
-      "liquidado": 29176620.66,
+      "liquidado": 29197399.83,
       "nome": "COMPANHIA DE PROCESSAMENTO DE DADOS DO ESTADO DE SAO PAULO PRODESP",
       "orgaos": [
         {
@@ -764,7 +765,7 @@
           "nome": "Secretaria Municipal das Subprefeituras"
         }
       ],
-      "pago": 28068775.56,
+      "pago": 29054026.38,
       "processos": [
         "6012202200300270",
         "6012202300049480",
@@ -829,7 +830,7 @@
       "documento": "03756801000170",
       "empenhado": 34053897.91,
       "empenhos": 31,
-      "liquidado": 21037056.38,
+      "liquidado": 21152068.93,
       "nome": "LPM TELEINFORMATICA LTDA",
       "orgaos": [
         {
@@ -1090,7 +1091,7 @@
       "documento": "57229601000198",
       "empenhado": 17474248.6,
       "empenhos": 28,
-      "liquidado": 15424660.48,
+      "liquidado": 15429607.18,
       "nome": "Telesul Telecomunicações Ltda",
       "orgaos": [
         {
@@ -1220,7 +1221,7 @@
       "documento": "02593165000140",
       "empenhado": 12601386.02,
       "empenhos": 30,
-      "liquidado": 10661501.88,
+      "liquidado": 10731387.48,
       "nome": "GARTNER DO BRASIL SERVICOS DE PESQUISAS LTDA",
       "orgaos": [
         {
@@ -1257,6 +1258,28 @@
         "6023202400018200",
         "6025202300103230",
         "6064202300002950"
+      ],
+      "recortes": [
+        "servicos_ti",
+        "ti"
+      ]
+    },
+    {
+      "documento": "22589981000197",
+      "empenhado": 12422798.08,
+      "empenhos": 9,
+      "liquidado": 10352330.9,
+      "nome": "ANGERONA INFORMATICA LTDA",
+      "orgaos": [
+        {
+          "cod": "14",
+          "empenhado": 12422798.08,
+          "nome": "Secretaria Municipal de Habitação"
+        }
+      ],
+      "pago": 10352330.9,
+      "processos": [
+        "6014202400034273"
       ],
       "recortes": [
         "servicos_ti",
@@ -1370,7 +1393,7 @@
           "nome": "Companhia Metropolitana de Habitação de São Paulo"
         }
       ],
-      "pago": 4847607.12,
+      "pago": 4850452.56,
       "processos": [
         "114362025",
         "202200094",
@@ -1436,32 +1459,10 @@
       ]
     },
     {
-      "documento": "22589981000197",
-      "empenhado": 10352331.4,
-      "empenhos": 8,
-      "liquidado": 10352330.9,
-      "nome": "ANGERONA INFORMATICA LTDA",
-      "orgaos": [
-        {
-          "cod": "14",
-          "empenhado": 10352331.4,
-          "nome": "Secretaria Municipal de Habitação"
-        }
-      ],
-      "pago": 10352330.9,
-      "processos": [
-        "6014202400034273"
-      ],
-      "recortes": [
-        "servicos_ti",
-        "ti"
-      ]
-    },
-    {
       "documento": "00454453000198",
       "empenhado": 10124484.39,
       "empenhos": 24,
-      "liquidado": 8042268.06,
+      "liquidado": 8217272.93,
       "nome": "BNP SERVICOS DE INFORMATICA LTDA",
       "orgaos": [
         {
@@ -1552,7 +1553,7 @@
       "documento": "11777162000157",
       "empenhado": 9522991.02,
       "empenhos": 14,
-      "liquidado": 7239321.28,
+      "liquidado": 7260031.34,
       "nome": "BASIS TECNOLOGIA DA INFORMACAO SA",
       "orgaos": [
         {
@@ -1667,9 +1668,9 @@
       ]
     }
   ],
-  "data_base": "2026-12-22",
-  "empenhos_tecnologia": 3082,
-  "extraido_em": "2026-12-22T06:54:56-03:00",
+  "data_base": "2026-12-23",
+  "empenhos_tecnologia": 3103,
+  "extraido_em": "2026-12-23T06:48:45-03:00",
   "fonte": "API-SOF v4, Secretaria Municipal da Fazenda",
   "mes": 12,
   "por_orgao": [
@@ -1678,25 +1679,25 @@
       "nome": "Fundo Municipal de Saúde",
       "prodam": {
         "empenhado": 168374903.27,
-        "liquidado": 161063622.33,
+        "liquidado": 161065993.66,
         "pago": 161063622.33
       },
       "servicos_ti": {
         "congelado": 77143330.28,
-        "empenhado": 717151747.91,
-        "liquidado": 674369720.13,
+        "empenhado": 717606347.24,
+        "liquidado": 674372091.46,
         "orcado_atualizado": 754390425.57,
         "orcado_inicial": 652901994.0,
-        "pago": 637538699.15
+        "pago": 638047527.23
       },
       "smit": false,
       "ti": {
         "congelado": 82536361.81,
-        "empenhado": 756372520.81,
-        "liquidado": 713490593.03,
+        "empenhado": 756827120.14,
+        "liquidado": 713492964.36,
         "orcado_atualizado": 763612198.47,
         "orcado_inicial": 627896893.0,
-        "pago": 676306492.05
+        "pago": 676815320.13
       }
     },
     {
@@ -1710,19 +1711,19 @@
       "servicos_ti": {
         "congelado": 3053018.0,
         "empenhado": 199350124.41,
-        "liquidado": 135555122.26,
+        "liquidado": 138166474.59,
         "orcado_atualizado": 243779278.89,
         "orcado_inicial": 255542138.0,
-        "pago": 128162992.87
+        "pago": 129135443.89
       },
       "smit": false,
       "ti": {
         "congelado": 8053018.0,
         "empenhado": 219195831.96,
-        "liquidado": 134285801.96,
-        "orcado_atualizado": 316102547.68,
+        "liquidado": 136779380.01,
+        "orcado_atualizado": 292467104.31,
         "orcado_inicial": 263291262.0,
-        "pago": 126891270.03
+        "pago": 127863721.05
       }
     },
     {
@@ -1739,16 +1740,16 @@
         "liquidado": 19754546.58,
         "orcado_atualizado": 28601819.6,
         "orcado_inicial": 35005902.0,
-        "pago": 18202829.7
+        "pago": 18527132.54
       },
       "smit": true,
       "ti": {
         "congelado": 52820083.81,
-        "empenhado": 242802165.43,
-        "liquidado": 204704090.08,
+        "empenhado": 243862300.04,
+        "liquidado": 204770368.1,
         "orcado_atualizado": 259934749.35,
         "orcado_inicial": 268008324.0,
-        "pago": 201637376.15
+        "pago": 202425032.74
       }
     },
     {
@@ -1756,13 +1757,13 @@
       "nome": "Secretaria Municipal da Fazenda",
       "prodam": {
         "empenhado": 76316604.93,
-        "liquidado": 59717518.41,
+        "liquidado": 62710238.2,
         "pago": 58999683.54
       },
       "servicos_ti": {
         "congelado": 0.0,
-        "empenhado": 101983775.19,
-        "liquidado": 79555667.87,
+        "empenhado": 102024926.72,
+        "liquidado": 83301182.08,
         "orcado_atualizado": 121891490.04,
         "orcado_inicial": 139917669.0,
         "pago": 77758627.86
@@ -1770,8 +1771,8 @@
       "smit": false,
       "ti": {
         "congelado": 0.0,
-        "empenhado": 104083360.68,
-        "liquidado": 80638205.48,
+        "empenhado": 104124512.21,
+        "liquidado": 84383719.69,
         "orcado_atualizado": 130705707.41,
         "orcado_inicial": 146660669.0,
         "pago": 78841165.47
@@ -1782,25 +1783,25 @@
       "nome": "Secretaria Municipal das Subprefeituras",
       "prodam": {
         "empenhado": 27696564.22,
-        "liquidado": 20101050.38,
+        "liquidado": 22151926.87,
         "pago": 20101050.38
       },
       "servicos_ti": {
         "congelado": 17927222.7,
         "empenhado": 116462740.89,
-        "liquidado": 92111247.63,
+        "liquidado": 94162124.12,
         "orcado_atualizado": 117031936.49,
         "orcado_inicial": 116180241.0,
-        "pago": 82562379.62
+        "pago": 82580369.37
       },
       "smit": false,
       "ti": {
         "congelado": 18583886.63,
         "empenhado": 116737267.16,
-        "liquidado": 92235111.72,
+        "liquidado": 94285988.21,
         "orcado_atualizado": 117395281.16,
         "orcado_inicial": 116834291.0,
-        "pago": 82682763.71
+        "pago": 82700753.46
       }
     },
     {
@@ -1808,13 +1809,13 @@
       "nome": "Fundo Municipal de Desenvolvimento de Trânsito",
       "prodam": {
         "empenhado": 37492867.06,
-        "liquidado": 31139600.92,
+        "liquidado": 31140707.39,
         "pago": 31139600.92
       },
       "servicos_ti": {
         "congelado": 0.0,
         "empenhado": 88642247.07,
-        "liquidado": 74575534.07,
+        "liquidado": 74576640.54,
         "orcado_atualizado": 88643247.07,
         "orcado_inicial": 93210709.0,
         "pago": 72380875.47
@@ -1823,7 +1824,7 @@
       "ti": {
         "congelado": 0.0,
         "empenhado": 88642247.07,
-        "liquidado": 74575534.07,
+        "liquidado": 74576640.54,
         "orcado_atualizado": 88643247.07,
         "orcado_inicial": 94310709.0,
         "pago": 72380875.47
@@ -1843,7 +1844,7 @@
         "liquidado": 131359754.61,
         "orcado_atualizado": 146603913.77,
         "orcado_inicial": 244970746.0,
-        "pago": 130880043.56
+        "pago": 131067908.36
       },
       "smit": false,
       "ti": {
@@ -1852,7 +1853,7 @@
         "liquidado": 13215476.99,
         "orcado_atualizado": 20117493.37,
         "orcado_inicial": 17654066.0,
-        "pago": 12651765.94
+        "pago": 12839630.74
       }
     },
     {
@@ -1861,24 +1862,24 @@
       "prodam": {
         "empenhado": 47649032.1,
         "liquidado": 37408401.05,
-        "pago": 34581874.29
+        "pago": 34648964.96
       },
       "servicos_ti": {
         "congelado": 5647072.87,
         "empenhado": 56756744.96,
-        "liquidado": 42701357.66,
+        "liquidado": 42715135.06,
         "orcado_atualizado": 57164060.63,
         "orcado_inicial": 62397615.0,
-        "pago": 39505573.53
+        "pago": 39572664.2
       },
       "smit": false,
       "ti": {
         "congelado": 6951408.67,
         "empenhado": 56769044.96,
-        "liquidado": 42701357.66,
+        "liquidado": 42715135.06,
         "orcado_atualizado": 58137392.53,
         "orcado_inicial": 62397615.0,
-        "pago": 39505573.53
+        "pago": 39572664.2
       }
     },
     {
@@ -1911,52 +1912,26 @@
       "cod": "29",
       "nome": "Secretaria Municipal de Urbanismo e Licenciamento",
       "prodam": {
-        "empenhado": 35832266.56,
-        "liquidado": 29755199.75,
+        "empenhado": 35730737.45,
+        "liquidado": 33012682.72,
         "pago": 29755199.75
       },
       "servicos_ti": {
         "congelado": 466118.68,
-        "empenhado": 37093039.38,
-        "liquidado": 30691728.6,
-        "orcado_atualizado": 37147629.58,
+        "empenhado": 36991510.27,
+        "liquidado": 33949211.57,
+        "orcado_atualizado": 37227741.12,
         "orcado_inicial": 31542213.0,
         "pago": 30663781.47
       },
       "smit": false,
       "ti": {
         "congelado": 782768.61,
-        "empenhado": 38443391.88,
-        "liquidado": 31268984.85,
-        "orcado_atualizado": 38497982.08,
+        "empenhado": 38341862.77,
+        "liquidado": 34526467.82,
+        "orcado_atualizado": 38578093.62,
         "orcado_inicial": 32042213.0,
         "pago": 31241037.72
-      }
-    },
-    {
-      "cod": "18:9",
-      "nome": "Câmara Municipal de São Paulo",
-      "prodam": {
-        "empenhado": 189223.23,
-        "liquidado": 167322.69,
-        "pago": 151761.63
-      },
-      "servicos_ti": {
-        "congelado": 8469445.48,
-        "empenhado": 19141021.69,
-        "liquidado": 16635831.51,
-        "orcado_atualizado": 27823100.0,
-        "orcado_inicial": 23486100.0,
-        "pago": 15693740.76
-      },
-      "smit": false,
-      "ti": {
-        "congelado": 22521014.98,
-        "empenhado": 19840745.13,
-        "liquidado": 17269453.65,
-        "orcado_atualizado": 36748822.5,
-        "orcado_inicial": 32353883.0,
-        "pago": 16327362.9
       }
     },
     {
@@ -1964,39 +1939,39 @@
       "nome": "Secretaria do Governo Municipal",
       "prodam": {
         "empenhado": 27152332.58,
-        "liquidado": 21661188.2,
-        "pago": 20085390.38
+        "liquidado": 21821201.31,
+        "pago": 20475034.28
       },
       "servicos_ti": {
         "congelado": 7030435.89,
         "empenhado": 23992892.21,
-        "liquidado": 18196692.01,
+        "liquidado": 18367888.68,
         "orcado_atualizado": 25183151.49,
         "orcado_inicial": 25951240.0,
-        "pago": 16262340.15
+        "pago": 16651984.05
       },
       "smit": false,
       "ti": {
         "congelado": 8045542.04,
         "empenhado": 30077057.44,
-        "liquidado": 23364746.42,
+        "liquidado": 23375929.98,
         "orcado_atualizado": 31301667.54,
         "orcado_inicial": 26451240.0,
-        "pago": 21430450.27
+        "pago": 21820094.17
       }
     },
     {
       "cod": "21",
       "nome": "Procuradoria Geral do Município - PGM",
       "prodam": {
-        "empenhado": 26759060.59,
+        "empenhado": 26470993.99,
         "liquidado": 16219439.93,
         "pago": 16216777.0
       },
       "servicos_ti": {
         "congelado": 14968379.28,
-        "empenhado": 28971887.33,
-        "liquidado": 17901911.87,
+        "empenhado": 28683820.73,
+        "liquidado": 17971797.47,
         "orcado_atualizado": 28972308.86,
         "orcado_inicial": 49378793.0,
         "pago": 17738630.48
@@ -2004,8 +1979,8 @@
       "smit": false,
       "ti": {
         "congelado": 8463467.03,
-        "empenhado": 24302567.63,
-        "liquidado": 17901911.87,
+        "empenhado": 24014501.03,
+        "liquidado": 17971797.47,
         "orcado_atualizado": 25418069.9,
         "orcado_inicial": 29849624.0,
         "pago": 17738630.48
@@ -2043,7 +2018,7 @@
       "prodam": {
         "empenhado": 18391949.46,
         "liquidado": 14717852.32,
-        "pago": 13249190.48
+        "pago": 14717852.32
       },
       "servicos_ti": {
         "congelado": 1074792.76,
@@ -2051,7 +2026,7 @@
         "liquidado": 17566127.89,
         "orcado_atualizado": 25247984.16,
         "orcado_inicial": 26299954.0,
-        "pago": 16097466.05
+        "pago": 17566127.89
       },
       "smit": false,
       "ti": {
@@ -2060,7 +2035,33 @@
         "liquidado": 20979386.97,
         "orcado_atualizado": 28661243.24,
         "orcado_inicial": 26299954.0,
-        "pago": 19510203.5
+        "pago": 20978865.34
+      }
+    },
+    {
+      "cod": "18:9",
+      "nome": "Câmara Municipal de São Paulo",
+      "prodam": {
+        "empenhado": 189223.23,
+        "liquidado": 167322.69,
+        "pago": 151761.63
+      },
+      "servicos_ti": {
+        "congelado": 8469445.48,
+        "empenhado": 19141021.69,
+        "liquidado": 16635831.51,
+        "orcado_atualizado": 24773100.0,
+        "orcado_inicial": 23486100.0,
+        "pago": 15704432.26
+      },
+      "smit": false,
+      "ti": {
+        "congelado": 22521014.98,
+        "empenhado": 19840745.13,
+        "liquidado": 17269453.65,
+        "orcado_atualizado": 27398822.5,
+        "orcado_inicial": 32353883.0,
+        "pago": 16338054.4
       }
     },
     {
@@ -2075,18 +2076,18 @@
         "congelado": 3527604.22,
         "empenhado": 23569963.95,
         "liquidado": 20482938.89,
-        "orcado_atualizado": 24079776.4,
+        "orcado_atualizado": 24033095.47,
         "orcado_inicial": 22279733.0,
-        "pago": 18695696.68
+        "pago": 18762585.42
       },
       "smit": false,
       "ti": {
         "congelado": 5611325.34,
         "empenhado": 24431141.95,
         "liquidado": 21344116.89,
-        "orcado_atualizado": 25200091.82,
+        "orcado_atualizado": 25158583.82,
         "orcado_inicial": 24324550.0,
-        "pago": 19556874.68
+        "pago": 19623763.42
       }
     },
     {
@@ -2120,25 +2121,25 @@
       "nome": "Secretaria Municipal de Cultura",
       "prodam": {
         "empenhado": 6668830.81,
-        "liquidado": 4958532.63,
+        "liquidado": 5403697.61,
         "pago": 4958532.63
       },
       "servicos_ti": {
         "congelado": 13205651.9,
         "empenhado": 22365650.68,
-        "liquidado": 17025528.73,
+        "liquidado": 17695427.5,
         "orcado_atualizado": 22448518.96,
         "orcado_inicial": 33404906.0,
-        "pago": 16300836.22
+        "pago": 16359631.22
       },
       "smit": false,
       "ti": {
         "congelado": 15871001.73,
         "empenhado": 22852630.6,
-        "liquidado": 17130520.81,
+        "liquidado": 17800419.58,
         "orcado_atualizado": 22935498.88,
         "orcado_inicial": 34321273.0,
-        "pago": 16405828.3
+        "pago": 16464623.3
       }
     },
     {
@@ -2177,7 +2178,7 @@
       },
       "servicos_ti": {
         "congelado": 9062.1,
-        "empenhado": 17294657.62,
+        "empenhado": 19365124.3,
         "liquidado": 15995771.45,
         "orcado_atualizado": 20359018.24,
         "orcado_inicial": 8557611.0,
@@ -2186,7 +2187,7 @@
       "smit": false,
       "ti": {
         "congelado": 1816729.69,
-        "empenhado": 18776156.26,
+        "empenhado": 20846622.94,
         "liquidado": 17389407.47,
         "orcado_atualizado": 21840516.88,
         "orcado_inicial": 11474373.0,
@@ -2203,7 +2204,7 @@
       },
       "servicos_ti": {
         "congelado": 4303551.81,
-        "empenhado": 9859621.68,
+        "empenhado": 9861391.56,
         "liquidado": 6572839.33,
         "orcado_atualizado": 11835447.42,
         "orcado_inicial": 14201000.0,
@@ -2212,7 +2213,7 @@
       "smit": false,
       "ti": {
         "congelado": 7962267.81,
-        "empenhado": 9859621.68,
+        "empenhado": 9861391.56,
         "liquidado": 6572839.33,
         "orcado_atualizado": 11835447.42,
         "orcado_inicial": 19790159.0,
@@ -2233,7 +2234,7 @@
         "liquidado": 6669254.28,
         "orcado_atualizado": 11306019.79,
         "orcado_inicial": 8033549.0,
-        "pago": 6094996.59
+        "pago": 6098194.53
       },
       "smit": false,
       "ti": {
@@ -2242,7 +2243,7 @@
         "liquidado": 6683127.2,
         "orcado_atualizado": 11319892.71,
         "orcado_inicial": 8063549.0,
-        "pago": 6108869.51
+        "pago": 6112067.45
       }
     },
     {
@@ -2278,7 +2279,7 @@
       "servicos_ti": {
         "congelado": 42278.14,
         "empenhado": 6671871.91,
-        "liquidado": 5050418.1,
+        "liquidado": 5165430.65,
         "orcado_atualizado": 8168794.39,
         "orcado_inicial": 5061667.0,
         "pago": 5049193.1
@@ -2287,7 +2288,7 @@
       "ti": {
         "congelado": 519331.92,
         "empenhado": 8385064.43,
-        "liquidado": 6740382.07,
+        "liquidado": 6855394.62,
         "orcado_atualizado": 9881986.91,
         "orcado_inicial": 5590045.0,
         "pago": 6680966.61
@@ -2305,7 +2306,7 @@
         "congelado": 2927439.3,
         "empenhado": 8211884.9,
         "liquidado": 4455165.31,
-        "orcado_atualizado": 8277070.3,
+        "orcado_atualizado": 8260731.64,
         "orcado_inicial": 3268714.0,
         "pago": 4411991.28
       },
@@ -2350,13 +2351,13 @@
       "nome": "Secretaria Municipal de Direitos Humanos e Cidadania",
       "prodam": {
         "empenhado": 6677210.07,
-        "liquidado": 5650700.89,
+        "liquidado": 6020833.09,
         "pago": 5650700.89
       },
       "servicos_ti": {
         "congelado": 1723589.97,
         "empenhado": 6862514.73,
-        "liquidado": 5549487.25,
+        "liquidado": 5919619.45,
         "orcado_atualizado": 6867554.73,
         "orcado_inicial": 7477333.0,
         "pago": 5409382.35
@@ -2365,7 +2366,7 @@
       "ti": {
         "congelado": 1564399.04,
         "empenhado": 7336586.5,
-        "liquidado": 6149318.5,
+        "liquidado": 6519450.7,
         "orcado_atualizado": 7341626.5,
         "orcado_inicial": 7038729.0,
         "pago": 6022985.92
@@ -2382,7 +2383,7 @@
       "servicos_ti": {
         "congelado": 3930140.11,
         "empenhado": 6660840.44,
-        "liquidado": 5498420.96,
+        "liquidado": 5527763.0,
         "orcado_atualizado": 6663084.89,
         "orcado_inicial": 7840867.0,
         "pago": 5126317.66
@@ -2391,7 +2392,7 @@
       "ti": {
         "congelado": 3930140.11,
         "empenhado": 6723194.23,
-        "liquidado": 5560774.75,
+        "liquidado": 5590116.79,
         "orcado_atualizado": 6733084.89,
         "orcado_inicial": 7840867.0,
         "pago": 5188671.45
@@ -2524,13 +2525,13 @@
       "nome": "Fundação Paulistana de Educação Tecnologia e Cultura",
       "prodam": {
         "empenhado": 900204.06,
-        "liquidado": 707203.88,
+        "liquidado": 728952.66,
         "pago": 672512.58
       },
       "servicos_ti": {
         "congelado": 4596840.94,
         "empenhado": 900204.06,
-        "liquidado": 707203.88,
+        "liquidado": 728952.66,
         "orcado_atualizado": 900204.06,
         "orcado_inicial": 3033000.0,
         "pago": 672512.58
@@ -2539,7 +2540,7 @@
       "ti": {
         "congelado": 6737040.94,
         "empenhado": 1160004.06,
-        "liquidado": 967003.88,
+        "liquidado": 988752.66,
         "orcado_atualizado": 1160004.06,
         "orcado_inicial": 4233000.0,
         "pago": 932312.58
@@ -2582,7 +2583,7 @@
       "servicos_ti": {
         "congelado": 0.0,
         "empenhado": 379479.12,
-        "liquidado": 364479.12,
+        "liquidado": 314750.2,
         "orcado_atualizado": 860000.0,
         "orcado_inicial": 284500.0,
         "pago": 265107.45
@@ -2591,7 +2592,7 @@
       "ti": {
         "congelado": 0.0,
         "empenhado": 379479.12,
-        "liquidado": 364479.12,
+        "liquidado": 314750.2,
         "orcado_atualizado": 960000.0,
         "orcado_inicial": 360000.0,
         "pago": 265107.45
@@ -2648,7 +2649,7 @@
       "servicos_ti": {
         "congelado": 427414.75,
         "empenhado": 554249.66,
-        "liquidado": 90278.68,
+        "liquidado": 99542.87,
         "orcado_atualizado": 554249.66,
         "orcado_inicial": 135000.0,
         "pago": 90278.68
@@ -2657,7 +2658,7 @@
       "ti": {
         "congelado": 431334.75,
         "empenhado": 556283.42,
-        "liquidado": 92312.44,
+        "liquidado": 101576.63,
         "orcado_atualizado": 556283.42,
         "orcado_inicial": 140000.0,
         "pago": 92312.44
@@ -2762,7 +2763,7 @@
       "servicos_ti": {
         "congelado": 96430.01,
         "empenhado": 465733.99,
-        "liquidado": 376902.01,
+        "liquidado": 380472.96,
         "orcado_atualizado": 465733.99,
         "orcado_inicial": 562164.0,
         "pago": 339612.72
@@ -2771,7 +2772,7 @@
       "ti": {
         "congelado": 96430.01,
         "empenhado": 465733.99,
-        "liquidado": 376902.01,
+        "liquidado": 380472.96,
         "orcado_atualizado": 465733.99,
         "orcado_inicial": 562164.0,
         "pago": 339612.72
@@ -2787,7 +2788,7 @@
         "liquidado": 87062.67,
         "orcado_atualizado": 395279.56,
         "orcado_inicial": 400000.0,
-        "pago": 72935.83
+        "pago": 79775.44
       },
       "smit": false,
       "ti": {
@@ -2796,7 +2797,7 @@
         "liquidado": 92545.8,
         "orcado_atualizado": 410576.56,
         "orcado_inicial": 432855.0,
-        "pago": 78418.96
+        "pago": 85258.57
       }
     },
     {
@@ -2809,7 +2810,7 @@
         "liquidado": 268208.49,
         "orcado_atualizado": 333822.61,
         "orcado_inicial": 378193.0,
-        "pago": 239177.73
+        "pago": 241365.75
       },
       "smit": false,
       "ti": {
@@ -2818,7 +2819,7 @@
         "liquidado": 268208.49,
         "orcado_atualizado": 333822.61,
         "orcado_inicial": 378193.0,
-        "pago": 239177.73
+        "pago": 241365.75
       }
     },
     {
@@ -2850,7 +2851,7 @@
       "servicos_ti": {
         "congelado": 101735.45,
         "empenhado": 283704.61,
-        "liquidado": 237813.64,
+        "liquidado": 242216.5,
         "orcado_atualizado": 283704.61,
         "orcado_inicial": 498606.0,
         "pago": 214523.23
@@ -2859,7 +2860,7 @@
       "ti": {
         "congelado": 117503.66,
         "empenhado": 326436.72,
-        "liquidado": 280545.75,
+        "liquidado": 284948.61,
         "orcado_atualizado": 327828.88,
         "orcado_inicial": 553606.0,
         "pago": 257255.34
@@ -3091,7 +3092,7 @@
       "servicos_ti": {
         "congelado": 276342.76,
         "empenhado": 150685.63,
-        "liquidado": 82672.2,
+        "liquidado": 94561.04,
         "orcado_atualizado": 150685.63,
         "orcado_inicial": 250000.0,
         "pago": 80324.92
@@ -3100,7 +3101,7 @@
       "ti": {
         "congelado": 371796.7,
         "empenhado": 166338.39,
-        "liquidado": 98324.96,
+        "liquidado": 110213.8,
         "orcado_atualizado": 166338.39,
         "orcado_inicial": 277000.0,
         "pago": 95977.68
@@ -3270,7 +3271,7 @@
         "liquidado": 68614.65,
         "orcado_atualizado": 87015.86,
         "orcado_inicial": 100000.0,
-        "pago": 63323.46
+        "pago": 68035.75
       },
       "smit": false,
       "ti": {
@@ -3279,7 +3280,7 @@
         "liquidado": 91995.4,
         "orcado_atualizado": 110396.61,
         "orcado_inicial": 222500.0,
-        "pago": 86704.21
+        "pago": 91416.5
       }
     },
     {
@@ -3436,33 +3437,33 @@
   },
   "totais": {
     "prodam": {
-      "empenhado": 690790103.74,
-      "liquidado": 558510765.54,
-      "pago": 545878153.07
+      "empenhado": 690400508.03,
+      "liquidado": 567812381.66,
+      "pago": 547803549.48
     },
     "servicos_ti": {
       "congelado": 340704107.81,
-      "empenhado": 1801641025.78,
-      "liquidado": 1516054569.43,
-      "orcado_atualizado": 2024028477.53,
+      "empenhado": 1803819417.49,
+      "liquidado": 1529163665.16,
+      "orcado_atualizado": 2020995569.48,
       "orcado_inicial": 2071258651.0,
-      "pago": 1440923236.72
+      "pago": 1445013382.72
     },
     "smit": {
       "congelado": 53488707.86,
-      "empenhado": 266789069.06,
-      "liquidado": 227125467.21,
+      "empenhado": 267849203.67,
+      "liquidado": 227191745.23,
       "orcado_atualizado": 286975355.77,
       "orcado_inicial": 301245685.0,
-      "pago": 223888724.43
+      "pago": 224730322.49
     },
     "ti": {
       "congelado": 307998757.51,
-      "empenhado": 1968525560.76,
-      "liquidado": 1639556155.88,
-      "orcado_atualizado": 2171805577.18,
+      "empenhado": 1971764087.08,
+      "liquidado": 1652453742.24,
+      "orcado_atualizado": 2138858737.35,
       "orcado_inicial": 2006037170.0,
-      "pago": 1562168829.61
+      "pago": 1566722329.36
     }
   }
 }

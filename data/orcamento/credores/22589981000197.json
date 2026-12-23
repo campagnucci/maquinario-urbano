@@ -1,0 +1,146 @@
+{
+  "ano": 2026,
+  "anos": {
+    "2015": null,
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": {
+      "empenhado": 1061777.78,
+      "liquidado": 0.0,
+      "pago": 0.0,
+      "pago_restos": 193678.3
+    },
+    "2025": {
+      "empenhado": 11116236.7,
+      "liquidado": 9486469.96,
+      "pago": 9486469.96,
+      "pago_restos": 995416.13
+    },
+    "2026": {
+      "empenhado": 12422798.08,
+      "liquidado": 10352330.9,
+      "pago": 10352330.9,
+      "pago_restos": 0.0
+    }
+  },
+  "atualizado_em": "2026-12-23T06:49:33-03:00",
+  "cnpj": "22589981000197",
+  "contratos": [
+    {
+      "aditamentos": 955600.0,
+      "assinatura": "2024-11-14",
+      "empenhado": 23098362.47,
+      "liquidado": 21027895.29,
+      "modalidade": "Não Aplicável",
+      "numero": "037/2024-SEHAB",
+      "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS EM DESENVOLVIMENTO, IMPLANTAÇÃO, DOCUMENTAÇÃO E MANUTENÇÃO DE SOFTWARE, COM TRANSFERÊNCIA DE CONHECIMENTO, E GERENCIAMENTO DE INFRAESTRUTURA ATUAL DA SECRETARIA MUNICIPAL DE HABITAÇÃO DE SÃO PAULO - SEHAB",
+      "orgao": "Secretaria Municipal de Habitação",
+      "pago": 21027895.29,
+      "processo": "6014202400034273",
+      "publicacao": "2024-11-18",
+      "reajustes": 0.0,
+      "tipo": "Nota de Empenho para Fornecimento de Serviços",
+      "valor_principal": 23890000.0,
+      "vigencia": "2026-12-10"
+    }
+  ],
+  "mes": 12,
+  "nome": "ANGERONA INFORMATICA LTDA",
+  "objetos": [
+    {
+      "descricao": "SERVIÇOS TÉCNICOS HABITASAMPA - CT.037/24",
+      "empenhado": 4977083.35,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Habitação"
+      ]
+    },
+    {
+      "descricao": "CT 037/2024 - SEHAB - SERVIÇO TÉCNICO - HABITASAMPA",
+      "empenhado": 4140933.36,
+      "empenhos": 3,
+      "orgaos": [
+        "Secretaria Municipal de Habitação"
+      ]
+    },
+    {
+      "descricao": "CT 014/2024 - PRODAMSP - SUSTENTAÇÃO TIC",
+      "empenhado": 1035233.34,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Habitação"
+      ]
+    },
+    {
+      "descricao": "CT 037/2024 - SERVIÇO TECNICO - HABITASAMPA",
+      "empenhado": 1035233.34,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Habitação"
+      ]
+    },
+    {
+      "descricao": "CT 037/2024 - SERVIÇO TÉCNICO - HABITASAMPA",
+      "empenhado": 1035231.34,
+      "empenhos": 2,
+      "orgaos": [
+        "Secretaria Municipal de Habitação"
+      ]
+    },
+    {
+      "descricao": "SERVIÇO TÉCNICO - HABITASAMPA - CT.037/24",
+      "empenhado": 199083.35,
+      "empenhos": 1,
+      "orgaos": [
+        "Secretaria Municipal de Habitação"
+      ]
+    }
+  ],
+  "por_acao": [
+    {
+      "cod": "2171",
+      "empenhado": 12422798.08,
+      "liquidado": 10352330.9,
+      "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
+      "orgao": "Secretaria Municipal de Habitação",
+      "pago": 10352330.9
+    }
+  ],
+  "por_fonte": [
+    {
+      "cod": "00.1.500.9001",
+      "empenhado": 12422798.08,
+      "liquidado": 10352330.9,
+      "nome": "Recursos não vinculados de Impostos",
+      "pago": 10352330.9
+    }
+  ],
+  "por_orgao": [
+    {
+      "cod": "14",
+      "empenhado": 12422798.08,
+      "liquidado": 10352330.9,
+      "nome": "Secretaria Municipal de Habitação",
+      "pago": 10352330.9
+    }
+  ],
+  "primeiro_empenho": "2026-02-27",
+  "tecnologia": {
+    "empenhado": 12422798.08,
+    "empenhos": 9,
+    "liquidado": 10352330.9,
+    "pago": 10352330.9
+  },
+  "total": {
+    "empenhado": 12422798.08,
+    "empenhos": 9,
+    "liquidado": 10352330.9,
+    "pago": 10352330.9
+  }
+}
