@@ -1,0 +1,46 @@
+{
+  "abertura_propostas": "2026-12-18T08:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-23T06:33:02-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Entra no radar por ser compra de tecnologia com software pelo poder público, mas o valor é pequeno e não há indicação de coleta de dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Direitos Humanos e Cidadania quer contratar, por dispensa de licitação, o aluguel de três totens digitais interativos de 32 polegadas, com instalação, operação e software. O valor estimado é de cerca de R$ 44 mil, e o texto não diz quais dados os totens coletam.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-23T06:27:06-03:00",
+  "data": "2026-12-17",
+  "encerramento_propostas": "2026-12-23T08:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "digital"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-07420613000127-1-000215-2026",
+  "numero_controle_pncp": "07420613000127-1-000215/2026",
+  "orgao_autor": "PMSP - SECRETARIA DE DIR. HUMANOS E CIDADANIA",
+  "orgao_cnpj": "07420613000127",
+  "processo": "6074.2026/0008944-3",
+  "referencia": "Dispensa 228/2026 · PMSP - SECRETARIA DE DIR. HUMANOS E CIDADANIA",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Dispensa",
+  "texto": "Contratação de empresa especializada em locação de 03 (três) Unidades de Totem Digital de 32 polegadas, instalação, configuração e operação de totem digital interativo, incluindo mão de obra, Impressão de arte definida pela contratante, Envelopamento/adesivagem total dos totens (frente, verso e base), software e serviços necessários ao pleno funcionamento.",
+  "tipo": "compra",
+  "titulo": "Contratação de empresa especializada em locação de 03 (três) Unidades de Totem Digital de 32 polegadas, instalação, configuração e operação de totem digital interativo, incluindo mão de obra, Impressão de arte definida pela contratante, Envelopamento/adesivagem total dos totens (frente, verso e base",
+  "url_fonte": "https://pncp.gov.br/app/editais/07420613000127/2026/215",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92506206002282026",
+  "url_pdf": null,
+  "valor": 44199.99,
+  "valor_tipo": "estimado"
+}

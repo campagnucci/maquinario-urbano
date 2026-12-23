@@ -1,0 +1,39 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-23T06:31:04-03:00",
+    "etiquetas": [],
+    "justificativa": "Despacho individual sobre um pedido de isenção de IPTU, sem componente tecnológico, de vigilância ou de dados, portanto fora do escopo do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Decisão da Secretaria da Fazenda que negou o pedido de isenção de IPTU de um imóvel específico, por ter sido apresentado fora do prazo e por causa da renda declarada. Trata-se de caso individual, sem efeito sobre tecnologia ou sobre a população em geral.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-23T06:28:51-03:00",
+  "data": "2026-12-23",
+  "documento": "171412122",
+  "edicao": "Ano 71 / 335 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*",
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171412122",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Decisão · doc. 171412122 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decisão",
+  "texto": "Referência:\n6017.2026/0004313-2\nAssunto:\nIsenção de IPTU\nInteressado:\nYUZO HOSODA\nCPF:\n516.XXX.238-XX\nS.Q.L:\n062.105.1124-4\nD E S P A C H O\n1. À vista dos elementos e informações constantes do processo, INDEFERIR o pedido de isenção/desconto no IPTU do imóvel de SQL 062.105.1124-4 para o exercício 2025, tendo em vista que o pedido é INTEMPESTIVO, conforme Art. 45, §3º do Decreto 52.884/11 - Regulamento do IPTU. Ainda que o pedido fosse apresentado dentro do prazo, o requerente não faria juz ao benefício por obter rendimentos superiores ao limite legal de cinco salários mínimos, conforme Declaração do Imposto de Renda de Pessoa Física apresentada.\n2. 2. Base Legal: Lei 11.614/94, Decreto 52.884/11, Decreto municipal 58.420/2018;\n3. Decisão exarada nos termos da delegação de competência estabelecida pelo art. 9º da Portaria SF nº 271 de 10 de outubro de 2016;\n4. Da presente decisão cabe impugnação no prazo de 30 dias da data de notificação desta decisão, a ser protocolada por meio do aplicativo Solução de Atendimento Virtual - SAV, disponibilizada no endereço eletrônico https://sav.prefeitura.sp.gov.br/, e acessível por meio de Senha Web ou certificado digital. Para a protocolização da impugnação, deverão ser acessados os seguintes menus: IPTU >> Outros Pedidos Administrativos >> Impugnação da Decisão que Indeferiu o PEDIDO DE ISENÇÃO (1ª Instância).;\n5. Intime-se o contribuinte da presente decisão mediante a publicação no Diário Oficial da Cidade, conforme dispõe o art. 28, inciso I, da Lei Municipal nº 14.107, de 12/12/2005 e art. 1º do Decreto 54.464/13;\n6. Propomos arquivamento.",
+  "tipo": "ato",
+  "titulo": "Isenção de IPTU",
+  "unidade": "Divisão de Imunidades e Isenções A17",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?sFFEHawszCQ8kZKtx6WjzNNHkW58u6Vly1kWFDm8WffQPhMVafdTkbu2UABc3MJosKgd9VB80Xe-mONUSiTrt7Bo21o98fs6FICnZsJdrTq9JRUZLXUBOk01Wde9eTAE",
+  "url_pdf": null,
+  "valor": null
+}

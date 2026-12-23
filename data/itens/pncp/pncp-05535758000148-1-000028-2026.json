@@ -1,0 +1,45 @@
+{
+  "abertura_propostas": "2026-12-21T08:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-23T06:32:43-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de câmeras e monitoramento eletrônico pelo poder público, que é vigilância, mas com valor e alcance limitados a um único prédio.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Subprefeitura de São Miguel Paulista quer contratar uma empresa para monitorar 24 horas por dia as câmeras de segurança de sua sede, com equipamentos emprestados e instalação incluídos. O valor estimado é de cerca de R$ 26 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-23T06:27:26-03:00",
+  "data": "2026-12-18",
+  "encerramento_propostas": "2026-12-28T09:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "monitoramento eletronico"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-05535758000148-1-000028-2026",
+  "numero_controle_pncp": "05535758000148-1-000028/2026",
+  "orgao_autor": "PMSP - SUBPREFEITURA SÃO MIGUEL",
+  "orgao_cnpj": "05535758000148",
+  "processo": "6055.2026/0003100-0",
+  "referencia": "Dispensa 32/2026 · PMSP - SUBPREFEITURA SÃO MIGUEL",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Dispensa",
+  "texto": "Contratação de empresa especializada em monitoramento eletrônico contínuo (24h/7 dias por semana) de circuito fechado de televisão (CFTV), com fornecimento de equipamentos em regime de comodato, materiais, instalação e prestação de serviços de infraestrutura, visando atender às necessidades de segurança patrimonial da sede da Subprefeitura de São Miguel Paulista.\nConforme termo de referência.",
+  "tipo": "compra",
+  "titulo": "Contratação de empresa especializada em monitoramento eletrônico contínuo (24h/7 dias por semana) de circuito fechado de televisão (CFTV), com fornecimento de equipamentos em regime de comodato, materiais, instalação e prestação de serviços de infraestrutura, visando atender às necessidades de segur",
+  "url_fonte": "https://pncp.gov.br/app/editais/05535758000148/2026/28",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92509006000322026",
+  "url_pdf": null,
+  "valor": 26448.84,
+  "valor_tipo": "estimado"
+}

@@ -1,0 +1,42 @@
+{
+  "abertura_propostas": "2026-12-22T08:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-23T06:32:57-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de compra rotineira de exames laboratoriais de vigilância sanitária animal, sem qualquer componente tecnológico, de dados ou de sistemas do poder público, por isso não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Prefeitura de São Paulo contrata um laboratório veterinário para fazer exames de anemia infecciosa equina e mormo em cavalos e outros equídeos cuidados pela vigilância de zoonoses. É um serviço de saúde animal sem componente de tecnologia, dados ou vigilância digital.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-23T06:27:26-03:00",
+  "data": "2026-12-18",
+  "encerramento_propostas": "2026-12-28T08:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "vigilancia"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-13864377000130-1-000028-2027",
+  "numero_controle_pncp": "13864377000130-1-000028/2027",
+  "orgao_autor": "PMSP - SECRETARIA MUNICIPAL DE SAÚDE",
+  "orgao_cnpj": "13864377000130",
+  "processo": "6018.2026/0081058-9",
+  "referencia": "Dispensa 40/2027 · PMSP - SECRETARIA MUNICIPAL DE SAÚDE",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Dispensa",
+  "texto": "Contratação de Laboratório de Análises Clínicas Veterinárias para realização de exames de Anemia Infecciosa Equina (AIE) e Mormo de equídeos alojados na Divisão de Vigilância de Zoonoses (DVZ) da Coordenadoria de Vigilância em Saúde (COVISA) e na Coordenadoria de Saúde e Proteção ao Animal Doméstico (COSAP), da Secretaria Municipal da Saúde do Município de São Paulo, localizadas à Rua Santa Eulália, 86, Santana, São Paulo/SP, CEP: 02031-020.\nSolicitamos que para a formação da proposta de preço e seu registro no sistema, o(a) fornecedor(a) baseie-se EXCLUSIVAMENTE nas informações do Edital, especialmente nas ESPECIFICAÇÕES TÉCNICAS DO OBJETO e demais condições do TERMO DE REFERÊNCIA - TR",
+  "tipo": "compra",
+  "titulo": "Contratação de Laboratório de Análises Clínicas Veterinárias para realização de exames de Anemia Infecciosa Equina (AIE) e Mormo de equídeos alojados na Divisão de Vigilância de Zoonoses (DVZ) da Coordenadoria de Vigilância em Saúde (COVISA) e na Coordenadoria de Saúde e Proteção ao Animal Doméstico",
+  "url_fonte": "https://pncp.gov.br/app/editais/13864377000130/2027/28",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92500306000402027",
+  "url_pdf": null,
+  "valor": 0.0,
+  "valor_tipo": "estimado"
+}

@@ -1,0 +1,48 @@
+{
+  "abertura_propostas": "2026-12-18T13:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-23T06:32:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI, mas de suprimentos rotineiros e de valor baixo, sem efeito relevante sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Jaçanã/Tremembé vai comprar, sem licitação, materiais de informática para repor estoque e manter equipamentos funcionando. É uma compra de rotina, de valor pequeno.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-23T06:27:26-03:00",
+  "data": "2026-12-18",
+  "encerramento_propostas": "2026-12-23T08:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-05655070000100-1-000052-2026",
+  "numero_controle_pncp": "05655070000100-1-000052/2026",
+  "orgao_autor": "PMSP - SUBPREFEITURA JAÇANÃ/TREMEMBÉ",
+  "orgao_cnpj": "05655070000100",
+  "original": {
+    "texto": "AQUISIÇÃO DE MATERIAIS DE INFORMÁTICA\nA presente demanda justifica-se pela necessidade de reposição de estoque e fornecimento contínuo de suprimentos. A disponibilidade imediata desses materiais é vital para o funcionamento ininterrupto dos setores, permitindo a manutenção preventiva, substituição de peças defeituosas e o atendimento adequado às demandas da instituição.",
+    "titulo": "AQUISIÇÃO DE MATERIAIS DE INFORMÁTICA"
+  },
+  "processo": "6043.2026/0003210-8",
+  "referencia": "Dispensa 51/2026 · PMSP - SUBPREFEITURA JAÇANÃ/TREMEMBÉ",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Dispensa",
+  "texto": "AQUISIÇÃO DE MATERIAIS DE INFORMÁTICA\nA presente demanda justifica-se pela necessidade de reposição de estoque e fornecimento contínuo de suprimentos. A disponibilidade imediata desses materiais é vital para o funcionamento ininterrupto dos setores, permitindo a manutenção preventiva, substituição de peças defeituosas e o atendimento adequado às demandas da instituição.",
+  "tipo": "compra",
+  "titulo": "Aquisição de materiais de informática",
+  "url_fonte": "https://pncp.gov.br/app/editais/05655070000100/2026/52",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92507906000512026",
+  "url_pdf": null,
+  "valor": 35217.75,
+  "valor_tipo": "estimado"
+}

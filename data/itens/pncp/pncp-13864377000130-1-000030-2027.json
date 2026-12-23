@@ -1,0 +1,46 @@
+{
+  "abertura_propostas": "2026-12-21T09:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-23T06:32:41-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de compra de medicamentos sem componente de tecnologia, dados ou sistemas, e a menção a Vigilância Sanitária é apenas um requisito burocrático de fornecedores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Pregão para comprar medicamentos inalatórios (sprays para asma e rinite) destinados a atender ações judiciais de pacientes. O texto trata de compra de remédios comuns, sem componente tecnológico.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-23T06:26:20-03:00",
+  "data": "2026-12-19",
+  "encerramento_propostas": "2027-01-06T08:59:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "vigilancia"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-13864377000130-1-000030-2027",
+  "numero_controle_pncp": "13864377000130-1-000030/2027",
+  "orgao_autor": "PMSP - SECRETARIA MUNICIPAL DE SAÚDE",
+  "orgao_cnpj": "13864377000130",
+  "original": {
+    "texto": "REGISTRO DE PREÇOS PARA O FORNECIMENTO DE AÇÃO JUDICIAL MEDICAMENTO: SALMETEROL 25\nMCG + FLUTICASONA, PROPIONATO 125 MCG, FRASCO C/ 120 DOSES (SERETIDE SPRAY),\nSALMETEROL 25 MCG + FLUTICASONA, PROPIONATO 250 MCG, FRASCO C/ 120 DOSES\n(SERETIDE SPRAY), PROPIONATO DE FLUTICASONA 50 MCG C/ 120 DOSES (FLIXOTIDE\nSPRAY), FUROATO DE FLUTICASONA 27,5 MCG (AVAMYS)\n15.2.2.2\tLicença de funcionamento (Alvará Sanitário) atualizada ou cadastramento definitivo, da fabricante ou detentora do registro, emitidos por órgão da Vigilância Sanitária local;",
+    "titulo": "REGISTRO DE PREÇOS PARA O FORNECIMENTO DE AÇÃO JUDICIAL MEDICAMENTO: SALMETEROL 25\nMCG + FLUTICASONA, PROPIONATO 125 MCG, FRASCO C/ 120 DOSES (SERETIDE SPRAY),\nSALMETEROL 25 MCG + FLUTICASONA, PROPIONATO 250 MCG, FRASCO C/ 120 DOSES\n(SERETIDE SPRAY), PROPIONATO DE FLUTICASONA 50 MCG C/ 120 DOSES (FL"
+  },
+  "processo": "6018.2026/0120414-3",
+  "referencia": "Pregão - Eletrônico 45/2027 · PMSP - SECRETARIA MUNICIPAL DE SAÚDE",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Pregão - Eletrônico",
+  "texto": "REGISTRO DE PREÇOS PARA O FORNECIMENTO DE AÇÃO JUDICIAL MEDICAMENTO: SALMETEROL 25\nMCG + FLUTICASONA, PROPIONATO 125 MCG, FRASCO C/ 120 DOSES (SERETIDE SPRAY),\nSALMETEROL 25 MCG + FLUTICASONA, PROPIONATO 250 MCG, FRASCO C/ 120 DOSES\n(SERETIDE SPRAY), PROPIONATO DE FLUTICASONA 50 MCG C/ 120 DOSES (FLIXOTIDE\nSPRAY), FUROATO DE FLUTICASONA 27,5 MCG (AVAMYS)\n15.2.2.2\tLicença de funcionamento (Alvará Sanitário) atualizada ou cadastramento definitivo, da fabricante ou detentora do registro, emitidos por órgão da Vigilância Sanitária local;",
+  "tipo": "compra",
+  "titulo": "Registro de preços para o fornecimento de ação judicial medicamento: salmeterol 25\nmcg + fluticasona, propionato 125 mcg, frasco c/ 120 doses (seretide spray),\nsalmeterol 25 mcg + fluticasona, propionato 250 mcg, frasco c/ 120 doses\n(seretide spray), propionato de fluticasona 50 mcg c/ 120 doses (fl",
+  "url_fonte": "https://pncp.gov.br/app/editais/13864377000130/2027/30",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92500305000452027",
+  "url_pdf": null,
+  "valor": 0.0,
+  "valor_tipo": "estimado"
+}

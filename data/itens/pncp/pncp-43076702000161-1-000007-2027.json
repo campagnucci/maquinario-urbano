@@ -1,0 +1,46 @@
+{
+  "abertura_propostas": "2026-12-21T08:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-23T06:32:59-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É compra de software de TI pelo poder público municipal, com efeito real nos sistemas digitais, mas sem valor informado e com impacto limitado sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prodam, empresa de tecnologia da prefeitura, vai contratar por 12 meses uma ferramenta online que monitora o funcionamento e a segurança dos sistemas da cidade. Também inclui suporte técnico e serviços especializados sob demanda.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-23T06:26:06-03:00",
+  "data": "2026-12-18",
+  "encerramento_propostas": "2027-01-08T10:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-43076702000161-1-000007-2027",
+  "numero_controle_pncp": "43076702000161-1-000007/2027",
+  "orgao_autor": "PMSP - EMPRESA DE TEC. DA INFORMAÇÃO - PRODAM",
+  "orgao_cnpj": "43076702000161",
+  "processo": "7010.2026/0009059-3",
+  "referencia": "Pregão - Eletrônico 7/2027 · PMSP - EMPRESA DE TEC. DA INFORMAÇÃO - PRODAM",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Pregão - Eletrônico",
+  "texto": "Contratação de subscrição SaaS da solução Dynatrace, no modelo de licenciamento Classic, para observabilidade, Application Performance Management (APM), monitoramento de experiência digital, ingestão de dados de observabilidade e segurança de aplicações, incluindo manutenção, suporte técnico\ne serviços técnicos especializados sob demanda por meio de Flexpoints, pelo período inicial de 12 (doze) meses. Conforme Edital e seus Anexos.\nContratação de subscrição SaaS da solução Dynatrace, no modelo de licenciamento Classic, para observabilidade, Application Performance Management (APM), monitoramento de experiência digital, ingestão de dados de observabilidade e segurança de aplicações, incluindo manutenção, suporte técnico\ne serviços técnicos especializados sob demanda por meio de Flexpoints, pelo período inicial de 12 (doze) meses. Conforme Edital e seus Anexos.",
+  "tipo": "compra",
+  "titulo": "Contratação de subscrição SaaS da solução Dynatrace, no modelo de licenciamento Classic, para observabilidade, Application Performance Management (APM), monitoramento de experiência digital, ingestão de dados de observabilidade e segurança de aplicações, incluindo manutenção, suporte técnico\ne servi",
+  "url_fonte": "https://pncp.gov.br/app/editais/43076702000161/2027/7",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92509905000072027",
+  "url_pdf": null,
+  "valor": 0.0,
+  "valor_tipo": "estimado"
+}

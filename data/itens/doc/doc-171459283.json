@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-23T06:31:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É um reajuste de rotina de contrato de TI do poder público com valor pequeno, mas trata de sistemas que unificam a base de dados de processos de licenciamento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura, pela Secretaria de Urbanismo, aumentou em 3,9% o contrato com a PRODAM para manter e melhorar os sistemas de licenciamento de obras. O reajuste soma cerca de R$ 66,9 mil até janeiro de 2027.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-23T06:28:51-03:00",
+  "data": "2026-12-23",
+  "documento": "171459283",
+  "edicao": "Ano 71 / 335 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "digital",
+      "tecnologia da informacao",
+      "Prodam",
+      "base de dados"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171459283",
+  "orgao_autor": "Secretaria Municipal de Urbanismo e Licenciamento",
+  "referencia": "Extrato · doc. 171459283 · Secretaria Municipal de Urbanismo e Licenciamento",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "EXTRATO DO TERMO DE APOSTILAMENTO Nº 23/2026/SMUL (171451158)\nAO CONTRATO Nº 12/2025/SMUL (146504219)\nPROCESSO SEI Nº: 6068.2025/0009393-4\nCONTRATANTE: SECRETARIA MUNICIPAL DE URBANISMO E LICENCIAMENTO - SMUL.\nCNPJ: 33.840.043/0001-34\nCONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A.\nCNPJ: 43.076.702/0001-61\nOBJETO DO CONTRATO: Contratação de Prestação de Serviços de Sustentação e Melhorias de Sistemas, pela PRODAM, para a prestação de serviços de Sistemas de Informação para a migração dos dados dos processos protocolados nos sistemas Alvará e Autos, SISACOE, SLCe, SLCII, Portal de Licenciamento, SISSEL, SEI, SIMPROC e Aprova Digital, em uma única base de dados e para o desenvolvimento de uma Solução Única de Licenciamento Edílico e Parcelamento do Solo, compatíveis com a sua finalidade e relacionados na Proposta Comercial PC-SMUL-250904-119 - Versão 2 (146395679).\nOBJETO DO APOSTILAMENTO: Reajuste definitivo de 3,8993% para o período de 18/11/2026 a 17/11/2027, considerando a data de apresentação da proposta em 18/11/2025 (146395679), observada a vigência contratual.\nVALOR DO APOSTILAMENTO: O valor total do reajuste definitivo, até o término da atual vigência contratual, em 18/01/2027, é de R$ 66.863,49 (sessenta e seis mil oitocentos e sessenta e três reais e quarenta e nove centavos), sendo R$ 54.590,20 (cinquenta e quatro mil quinhentos e noventa reais e vinte centavos) para o exercício de 2026 e R$ 12.273,29 (doze mil duzentos e setenta e três reais e vinte e nove centavos) para o exercício de 2027, conforme demonstrativos apresentados nos documentos 170212430 e 170212758.\nDOTAÇÃO ORÇAMENTÁRIA: 29.10.15.126.4002.1.220.4.4.90.40.00.00.1.500.9001.1\nDATA DA LAVRATURA: 22/12/2026.",
+  "tipo": "ato",
+  "titulo": "Contratação de Prestação de Serviços de Sustentação e Melhorias de Sistemas, pela PRODAM, para a prestação de serviços de Sistemas de Informação para a migração dos dados dos processos protocolados nos sistemas Alvará e Autos, SISACOE, SLCe, SLCII, Portal de Licenciamento, SISSEL, SEI, SIMPROC e Apr",
+  "unidade": "Divisão de Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Ia5nvNRxG3kV69f8B59HdTU0sCPb5EGFqg_irJxyJlBMBJQZv4b9jmzXcGKLRfbzSQZEce8ZpKomM9KyBHk_29pBjZg5vUvBvdZfXpXnue4bx9lghm7qJbMxFJrWAHC3",
+  "url_pdf": null,
+  "valor": null
+}

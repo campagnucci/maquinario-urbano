@@ -1,0 +1,44 @@
+{
+  "abertura_propostas": "2026-12-21T08:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-23T06:32:55-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Trata de tecnologia assistiva gerida por empresa contratada na saúde municipal, o que pode envolver dados de pacientes, mas o valor e o detalhe do componente digital não aparecem no texto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo quer contratar uma empresa para levar equipamentos de apoio, como camas, cadeiras e aparelhos assistivos, para pacientes em casa, com instalação, manutenção e troca. O edital também pode envolver gestão e acompanhamento desses equipamentos por sistema, o que pode gerar dados sobre a saúde dos usuários.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-23T06:26:06-03:00",
+  "data": "2026-12-18",
+  "encerramento_propostas": "2027-01-08T10:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-13864377000130-1-000027-2027",
+  "numero_controle_pncp": "13864377000130-1-000027/2027",
+  "orgao_autor": "PMSP - SECRETARIA MUNICIPAL DE SAÚDE",
+  "orgao_cnpj": "13864377000130",
+  "processo": "6018.2026/0102713-6",
+  "referencia": "Pregão - Eletrônico 43/2027 · PMSP - SECRETARIA MUNICIPAL DE SAÚDE",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Pregão - Eletrônico",
+  "texto": "Contratação de empresa especializada para a prestação de serviços integrados e continuados de apoio ao cuidado domiciliar de usuários com necessidade assistencial decorrente de condição clínica, limitação funcional ou redução de mobilidade, temporária ou permanente, residentes no Município de São Paulo, mediante solução integrada que compreende a implantação, disponibilização e gestão de tecnologias assistivas, incluindo instalação, higienização, manutenção preventiva e corretiva, substituição,\nConsiderando AUSÊNCIA DE CÓDIGO ESPECÍFICO para CADA ITEM no\nCOMPRASGOV, solicitamos que para a formação da proposta de preço e seu registro\nno sistema, o Licitante baseie-se EXCLUSIVAMENTE nas informações do Edital,\nespecialmente nas ESPECIFICAÇÕES TÉCNICAS E CONDIÇÕES DE PRESTAÇÃO\nDOS SERVIÇOS e demais condições do ANEXO I.\nCaso haja divergência entre o descritivo lançado no Comprasgov e o do Anexo I,\nprevalecerá o que consta no Anexo I.",
+  "tipo": "compra",
+  "titulo": "Contratação de empresa especializada para a prestação de serviços integrados e continuados de apoio ao cuidado domiciliar de usuários com necessidade assistencial decorrente de condição clínica, limitação funcional ou redução de mobilidade, temporária ou permanente, residentes no Município de São Pa",
+  "url_fonte": "https://pncp.gov.br/app/editais/13864377000130/2027/27",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92500305000432027",
+  "url_pdf": null,
+  "valor": 0.0,
+  "valor_tipo": "estimado"
+}

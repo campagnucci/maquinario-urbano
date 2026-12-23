@@ -1,0 +1,39 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-23T06:30:30-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho individual de rotina sobre um processo tributário, sem qualquer componente de tecnologia, dados em escala ou política pública.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Decisão administrativa que negou a um contribuinte isenção ou desconto no IPTU de 2025 de um imóvel específico. O motivo foi ele ter mais de um imóvel, segundo a declaração do Imposto de Renda.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-23T06:28:51-03:00",
+  "data": "2026-12-23",
+  "documento": "171398651",
+  "edicao": "Ano 71 / 335 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*",
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171398651",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Decisão · doc. 171398651 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decisão",
+  "texto": "Referência:\n6017.2025.0084587-3\nAssunto:\nIsenção de IPTU\nInteressado:\nJOEL ILLOZ\nCPF:\n052.XXX.678-XX\nSQL:\n010.078.0184-0\nD E S P A C H O\n1. À vista dos elementos e informações constantes do processo, INDEFERIR o pedido de isenção/desconto no IPTU do imóvel de SQL 010.078.0184-0, para o exercício 2025, uma vez que o(a) interessado(a) possui mais de um imóvel no território nacional, conforme Declaração do Imposto de Renda, não fazendo jus ao benefício fiscal, nos termos dos requisitos estabelecidos nos artigos 1º e 2º da Lei 11.614/94 com as alterações da Lei 15.889/13Base Legal: Lei 11.614/94, Decreto 52.884/11, Decreto municipal 58.420/2018;\n2. Decisão exarada nos termos da delegação de competência estabelecida pelo art. 9º da Portaria SF nº 271 de 10 de outubro de 2016;\n3. Da presente decisão cabe impugnação no prazo de 30 dias da data de notificação desta decisão, a ser protocolada por meio do aplicativo Solução de Atendimento Virtual - SAV, disponibilizada no endereço eletrônico https://sav.prefeitura.sp.gov.br/, e acessível por meio de Senha Web ou certificado digital. Para a protocolização da impugnação, deverão ser acessados os seguintes menus: IPTU >> Outros Pedidos Administrativos >> Impugnação da Decisão que Indeferiu o PEDIDO DE ISENÇÃO (1ª Instância);\n4. Intime-se o contribuinte da presente decisão mediante a publicação no Diário Oficial da Cidade, conforme dispõe o art. 28, inciso I, da Lei Municipal nº 14.107, de 12/12/2005 e art. 1º do Decreto 54.464/13;\n5. Propomos arquivamento.",
+  "tipo": "ato",
+  "titulo": "Isenção de IPTU",
+  "unidade": "Divisão de Imunidades e Isenções A17",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Ibasosc0b-e8wjRSWsLStXQrn3Zk5tOsX6BFRMqt3o_Q85iogdcNpUTZGD56ql0KFE-nRO44bI-3gPUK2qsnDaek7E7mM7MgYw2vXHQj9_Uxi4CoicwNd6p0KR62RtMg",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-23T06:30:24-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ato de rotina sobre cancelamento de multa por prescrição, sem envolver política, compra ou uso de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Subprefeitura da Vila Prudente cancelou uma multa aplicada à Telefônica porque o prazo para cobrança já tinha vencido. Outras multas contra a empresa também já estão marcadas como prescritas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-23T06:28:51-03:00",
+  "data": "2026-12-23",
+  "documento": "171374276",
+  "edicao": "Ano 71 / 335 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171374276",
+  "orgao_autor": "Subprefeitura da Vila Prudente",
+  "referencia": "Despacho · doc. 171374276 · Subprefeitura da Vila Prudente",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "6021.2026/0071522-1 - Multa - Cancelamento\nInteressado: TELEFONICA TELECOMUNICACOES DE SAO PAULO/TELEFONICA BRASIL S.A.\nDESPACHO: Considerando o Despacho Autorizatório da PGM/FISC/AJ (documento 169889158), e (documento 171330437) da Supervisão Técnica de Fiscalização, CANCELE-SE o AM 06-197.267-3, pelo código 84 (Ementa 11.617 - Prescrição). Os demais autos de multa já encontram-se com a fase \"PRESCRITA\" no SCF.",
+  "tipo": "ato",
+  "titulo": "6021.2026/0071522-1 - Multa - Cancelamento",
+  "unidade": "Coordenadoria de Planejamento e Desenvolvimento Urbano",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?k6inrAhLFinzIRyreociukfIetBrIjw_7AFMBXI7a1WXr_uwnadVxAc11byQYCAz9xltoyJwu_AuNNsyAsQDHWdUD6gal8ZyzB8SepZRxYcHC8k6Jn5hhz5a70T86i_X",
+  "url_pdf": null,
+  "valor": null
+}

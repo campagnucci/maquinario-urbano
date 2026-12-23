@@ -1,0 +1,44 @@
+{
+  "abertura_propostas": "2026-12-21T09:30:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-23T06:33:05-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Compra de tecnologia de identificação (RFID) pelo poder público, com impacto limitado e possível uso para controle de acesso de servidores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A CET quer comprar, sob demanda, crachás de identificação de funcionários feitos de plástico com chip de radiofrequência, que funcionam sem contato. É uma compra pequena de tecnologia de identificação interna.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-23T06:25:57-03:00",
+  "data": "2026-12-17",
+  "encerramento_propostas": "2027-01-08T09:30:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-47902648000117-1-000009-2027",
+  "numero_controle_pncp": "47902648000117-1-000009/2027",
+  "orgao_autor": "PMSP - COMPANHIA DE ENGENHARIA DE TRÁFEGO-CET",
+  "orgao_cnpj": "47902648000117",
+  "processo": "7410.2026/0008363-0",
+  "referencia": "Pregão - Eletrônico 9/2027 · PMSP - COMPANHIA DE ENGENHARIA DE TRÁFEGO-CET",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Pregão - Eletrônico",
+  "texto": "Fornecimento, sob demanda, de cartões de identificação funcional (crachás) em PVC com tecnologia de rádio frequência integrada (smart card sem contato), customizados com impressão colorida frente e verso.",
+  "tipo": "compra",
+  "titulo": "Fornecimento, sob demanda, de cartões de identificação funcional (crachás) em PVC com tecnologia de rádio frequência integrada (smart card sem contato), customizados com impressão colorida frente e verso.",
+  "url_fonte": "https://pncp.gov.br/app/editais/47902648000117/2027/9",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92509505000092027",
+  "url_pdf": null,
+  "valor": 0.0,
+  "valor_tipo": "estimado"
+}

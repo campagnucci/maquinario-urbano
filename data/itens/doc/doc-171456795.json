@@ -1,0 +1,39 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-23T06:31:47-03:00",
+    "etiquetas": [],
+    "justificativa": "É um aviso de rotina sobre relatório mensal de compras, sem componente tecnológico nem mudança de regra, e a menção à Lei Geral de Proteção de Dados é apenas formal.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria da Pessoa com Deficiência publicou o relatório mensal de compras e contratações de novembro de 2026. O documento completo fica disponível em outro sistema da prefeitura, e o texto não traz detalhes sobre tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-23T06:28:51-03:00",
+  "data": "2026-12-23",
+  "documento": "171456795",
+  "edicao": "Ano 71 / 335 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "dados pessoais",
+      "protecao de dados"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171456795",
+  "orgao_autor": "Secretaria Municipal da Pessoa com Deficiência",
+  "referencia": "Demonstrativo de Compras · doc. 171456795 · Secretaria Municipal da Pessoa com Deficiência",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Demonstrativo de Compras",
+  "texto": "São Paulo, 22 de dezembro 2026\nPROCESSO Nº 6065.2025/0000026-3\nASSUNTO: Relatório de Compras Efetuadas e Serviços Contratados - novembro de 2026\nART. 116 DA L.O.M.S.P.\nU. O. - 36.10 - SMPED - GABINETE DO SECRETÁRIO\nNos termos do artigo 116 da Lei Orgânica do Município de São Paulo - L.O.M.S.P., torna-se público o Relatório de Compras Efetuadas e Serviços Contratados no mês de novembro de 2026, pela Secretaria Municipal da Pessoa com Deficiência - SMPED, órgão 36.10.\nO referido relatório encontra-se disponível para consulta no documento SEI!Relatório SOF de Compras Efetuadas e Serv. Contratados (Nov/26) (171456713)\n* Lei Geral de Proteção de Dados Pessoais - Lei Federal nº 13.709/2018.",
+  "tipo": "ato",
+  "titulo": "Relatório de Compras Efetuadas e Serviços Contratados - novembro de 2026",
+  "unidade": "Divisão de Orçamento e Finanças",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?VE-3Tw0hwCqYKBnkcRIUudj2_UuAU86gxsfkJlw1-Nvn51SmU65smi-Rn1RU3bL03iQlVW5OzYVE0waaSJxht2ABgnOEVkL9SxnyOrl4kyz5P1Eg2XC03a89yfGCidIW",
+  "url_pdf": null,
+  "valor": null
+}

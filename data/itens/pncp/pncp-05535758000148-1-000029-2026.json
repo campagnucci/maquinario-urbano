@@ -1,0 +1,45 @@
+{
+  "abertura_propostas": "2026-12-21T08:00:00",
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-23T06:32:47-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Compra de tecnologia com software e registro de identificação de quem entra, mas de escopo limitado a uma subprefeitura e de valor pequeno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Subprefeitura São Miguel vai contratar, sem licitação completa, um sistema de controle de acesso de veículos com três cancelas automáticas, cartões de proximidade e uma plataforma web para gerenciar a entrada. O valor estimado é de cerca de R$ 51 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-23T06:27:26-03:00",
+  "data": "2026-12-18",
+  "encerramento_propostas": "2026-12-28T10:00:00",
+  "esfera": "M",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "pncp",
+  "id": "pncp-05535758000148-1-000029-2026",
+  "numero_controle_pncp": "05535758000148-1-000029/2026",
+  "orgao_autor": "PMSP - SUBPREFEITURA SÃO MIGUEL",
+  "orgao_cnpj": "05535758000148",
+  "processo": "6055.2026/0003140-9",
+  "referencia": "Dispensa 33/2026 · PMSP - SUBPREFEITURA SÃO MIGUEL",
+  "status": "Divulgada no PNCP",
+  "subtipo": "Dispensa",
+  "texto": "Contratação de empresa especializada para prestação de serviços de controle de acesso veicular, mediante disponibilização, instalação e implantação de solução integrada composta por 03 (três) cancelas automáticas, dispositivos de identificação por cartões de proximidade e plataforma de gerenciamento em ambiente web, incluindo equipamentos, componentes, acessórios, licenças, adequações de infraestrutura, configuração, treinamento, suporte técnico e manutenção preventiva e corretiva.\nConforme Termo de Referência",
+  "tipo": "compra",
+  "titulo": "Contratação de empresa especializada para prestação de serviços de controle de acesso veicular, mediante disponibilização, instalação e implantação de solução integrada composta por 03 (três) cancelas automáticas, dispositivos de identificação por cartões de proximidade e plataforma de gerenciamento",
+  "url_fonte": "https://pncp.gov.br/app/editais/05535758000148/2026/29",
+  "url_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92509006000332026",
+  "url_pdf": null,
+  "valor": 51382.08,
+  "valor_tipo": "estimado"
+}

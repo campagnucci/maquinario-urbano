@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-23T06:31:51-03:00",
+    "etiquetas": [],
+    "justificativa": "É um demonstrativo de rotina em que as menções a software e computadores são pequenas e aparecem junto de muitos gastos comuns, sem componente tecnológico relevante.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "É a lista mensal de compras e serviços pagos pela Subprefeitura Sé em novembro de 2026, com limpeza, manejo de árvores, elevadores e aluguel de veículos. Entre os itens há apenas algumas compras pequenas de software e de computadores, sem mudança de regras ou de uso de dados.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-23T06:28:51-03:00",
+  "data": "2026-12-23",
+  "documento": "171459019",
+  "edicao": "Ano 71 / 335 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "informatica",
+      "digitais",
+      "tecnologia da informacao",
+      "computador*",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171459019",
+  "orgao_autor": "Subprefeitura Sé",
+  "referencia": "Demonstrativo de Compras · doc. 171459019 · Subprefeitura Sé",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Demonstrativo de Compras",
+  "texto": "São Paulo, 22 de dezembro de 2026.\nSUPERVISÃO DE FINANÇAS\nDemonstrativo de Compras Efetuadas e dos Serviços contratados pela Sub-SÉ relativo ao mês de novembro/26, de acordo com artigo 16 da Lei 8.666/93 e artigo 116 LOMSP - 49.10\nN.E TIPO DE EMPENHO FORNECEDOR/OBJETO PREÇO\nSERVIÇOS\n03/11/2026 114285/2026 G RPF COMERCIAL EIRELI Outras Máquinas e Equipamentos 15.920,00\n04/11/2026 114785/2026 E RAZON MAXFILTER INDUSTRIA E LOCACAO DE PUR Outras Máquinas e Equipamentos em Geral 100,87\n12/11/2026 117411/2026 G CONSTRUTORA ANASTACIO SA Limpeza com Hidrojato 314.532,91\n12/11/2026 117417/2026 E CONSTRUTORA ANASTACIO SA Limpeza com Hidrojato 38.704,38\n12/11/2026 117690/2026 G FLORESTANA CONSTRUCOES E SERVICOS LTDA Manejo de Árvores 1.607.423,28\n12/11/2026 117712/2026 G FBF CONSTRUCOES E SERVICOS LTDA Conservação Manual de Áreas Urbanizadas, Ajardinadas e Prague 937.001,84\n17/11/2026 121146/2026 G GRAND TECH ELEVADORES LTDA Elevadores 1.300,27\n17/11/2026 121157/2026 E GRAND TECH ELEVADORES LTDA Elevadores 41,71\n18/11/2026 122341/2026 E D3 FACILITYS LTDA Veículos Leves com Motorista 88.174,99\n23/11/2026 122999/2026 E GRAND TECH ELEVADORES LTDA Elevadores 2,78\nTotal SERVIÇOS: R$ 3.003.203,03\nMATERIAIS\n03/11/2026 114559/2026 G 34676159 WILSON TONON LAZARIM Mobiliário em Geral 25.394,40\nTotal MATERIAIS: R$ 25.394,40\nINFORMÁTICA\n06/11/2026 115836/2026 O ELEVATE TECH EMPREENDIMENTOS DIGITAIS LTDA Locação de Software 1.193,22\n06/11/2026 115838/2026 O ELEVATE TECH EMPREENDIMENTOS DIGITAIS LTDA Locação de Software 706,78\n24/11/2026 123440/2026 E FND TELECOMUNICACAO LTDA Locação de Equipamentos - Computadores 984,67\nTotal INFORMÁTICA 2.884,67\nCANCELAMENTOS\n26/01/2026 9370/2026 G LIDER SERVICO DE LOCACAO DE VEICULOS EIRELI Veículos Leves com Motorista 1.341,98\n26/01/2026 9370/2026 G LIDER SERVICO DE LOCACAO DE VEICULOS EIRELI Veículos Leves com Motorista 88.174,99\n28/01/2026 11289/2026 E TELEFONICA BRASIL SA Telefonia Fixa 2,78\n05/02/2026 16849/2026 E EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS Postagem de Correspondências 6.942,35\n06/05/2026 51399/2026 G SILCON AMBIENTAL SA Outros Serviços de Incineração e Destruição de Material 8.038,46\n11/05/2026 52582/2026 E IMPORTINVEST IMPORTACAO E COMERCIO Outros Serviços de Tecnologia da Informação e Comunicação - PJ 941,86\n11/05/2026 52582/2026 E IMPORTINVEST IMPORTACAO E COMERCIO Outros Serviços de Tecnologia da Informação e Comunicação - PJ 42,81\n20/10/2026 110477/2026 O ALMERIO DA SILVA JUNIOR CCD- Pq Vulto Manut Bens Móveis Conserv Adapt Bens Imóveis Art2ºL10513 436,96\n26/10/2026 112142/2026 E BRAZON MAXFILTER INDUSTRIA E LOCACAO DE PURIFICADORES DE AGUA LTDA vale 9,96\nTOTALIZAÇÃO CANCELAMENTOS: R$ 105.932,15",
+  "tipo": "ato",
+  "titulo": "São Paulo, 22 de dezembro de 2026.",
+  "unidade": "Unidade Técnica de Controle Orçamentário",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?4P6vkMmEhKpIYD6OVpeLgdYJuhryseHaYbwdIJ7AS6210W814d9-668ADWu8k_jlYEdL_9UipOrI8YDsKgfjohQPFG0ube5crVB5lZhwoFKm5EWAxPGPyM9uVMZZiPrm",
+  "url_pdf": null,
+  "valor": null
+}

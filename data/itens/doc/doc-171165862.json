@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-23T06:30:00-03:00",
+    "etiquetas": [],
+    "justificativa": "Despacho de processo individual de IPTU, sem componente tecnológico nem impacto em dados ou vigilância, por isso fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Decisão individual da Secretaria da Fazenda sobre pedido de isenção e remissão de IPTU de um imóvel específico. Não trata de tecnologia nem de políticas públicas gerais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-23T06:28:51-03:00",
+  "data": "2026-12-23",
+  "documento": "171165862",
+  "edicao": "Ano 71 / 335 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171165862",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Decisão · doc. 171165862 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decisão",
+  "texto": "Processo: 6017.2024/0031057-9\nAssunto: Remissão e Isenção de IPTU - Lei 14.125/05\nSQL: 131.181.0007-8\nInteressado: ANTONIO MATIAS LIMA\nProcurador: Fabio da Silva Taranta, OAB/SP 325.054\nD E S P A C H O:\n1. À vista dos elementos e informações constantes dos autos, em especial o parecer de DIMIS, que acolho como razão de decidir e que passa a integrar a presente decisão:\n1.1. NADA A DEFIRIR quanto ao pedido de isenção do IPTU do imóvel 131.181.0007-8. A lei estabelece isenção até o exercício da emissão do Auto de Regularização ou da conclusão do desdobro fiscal da área parcelada, o que primeiro ocorrer. O Auto de Regularização foi emitido em 2011, anteriormente ao início da vida do contribuinte, em 2012;\n1.2. NADA A DEFIRIR quanto ao pedido de remissão dos créditos tributários referentes ao IPTU do imóvel 131.181.0007-8. A lei estabelece remissão dos créditos tributários relativos ao IPTU dos exercícios anteriores até o exercício de 2005, quando o contribuinte ainda não existia;\n2. Base Legal: Lei 14.125/05, Decreto 52.884/11, Lei 18.095/24;\n3. Prazo para impugnação: 30 dias da data da publicação da decisão no Diário Oficial, a ser protocolada por meio do aplicativo Solução de Atendimento Virtual - SAV (https://sav.prefeitura.sp.gov.br/).\n4. Intime-se o contribuinte da presente decisão mediante a publicação no Diário Oficial da Cidade, conforme dispõe o art. 28, inciso I, da Lei Municipal nº 14.107, de 12/12/2005 e art. 1º do Decreto 54.464/13, o que deverá ocorrer em torno de 10 dias da assinatura do presente;\n5. Decisão exarada nos termos da delegação de competência estabelecida pelos arts. 9º e 13 da Portaria SF nº 271 de 10 de outubro de 2016;\n6. Anote-se, publique-se e arquive-se.",
+  "tipo": "ato",
+  "titulo": "Remissão e Isenção de IPTU - Lei 14.125/05",
+  "unidade": "Divisão de Imunidades e Isenções A08",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?nAX1znLv1sQ6D_KAsRj9FpMdF3HlrSbVYpjdMtN3guR1Z5b4TxfjS21Hgj6RRzFCB40XWmwxwGQKu3GC__S25MWQ3VnImyUFQS9fgXFrVbS2VI0LH5K7l613tdQYDQ9Y",
+  "url_pdf": null,
+  "valor": null
+}
