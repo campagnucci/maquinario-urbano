@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de uma compra de sistema de TI da prefeitura para monitorar e planejar obras, e a suspensão altera o andamento desse software.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura suspendeu por 120 dias um contrato de tecnologia para criar um painel que acompanha a situação das pontes e viadutos da cidade. A execução e o prazo do serviço ficam parados até o fim desse período.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:31-03:00",
+  "data": "2026-10-29",
+  "documento": "167685443",
+  "edicao": "Ano 71 / 279 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167685443",
+  "orgao_autor": "Secretaria Municipal de Infraestrutura Urbana",
+  "referencia": "Despacho Autorizatório · doc. 167685443 · Secretaria Municipal de Infraestrutura Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Processo SEI nº 6022.2023/0001999-3\nInteressado: ARC COMÉRCIO CONSTRUÇÃO E ADMINISTRAÇÃO DE SERVIÇOS LTDA.\nAssunto: Suspensão do Prazo Contratual - Contrato n° 238/SIURB/23 - contratação de empresa de engenharia especializada em tecnologia da informação e integração de sistemas, para fornecimento, instalação e manutenção de solução de gestão e visão situacional das Obras de Arte Especiais (OAES) para a Secretaria Municipal de Infraestrutura Urbana e Obras da Prefeitura de São Paulo - SIURB.\nDESPACHO\nI - Ante os elementos constantes no presente processo, em especial da solicitação de SIURB/OBRAS/NUCLEO-SP no doc. SEI nº 167589854, no uso das atribuições a mim conferidas por Lei, com fulcro nos dispositivos da Lei Federal nº 14.133/2021, SUSPENDO o prazo e a execução do Contrato nº 238/SIURB/23, pelo prazo de 120 (cento e vinte) dias corridos, a contar da assinatura do despacho, anotadas tais circunstâncias mediante simples apostila, nos termos do artigo 115, §5º da Lei Federal nº 14.133/2021.\nII - Publique-se;\nIII - À SIURB/DAF/DL para registro em apostila e, posteriormente, à SIURB/OBRAS/NUCLEO-SP para adoção das demais providências.",
+  "tipo": "ato",
+  "titulo": "Suspensão do Prazo Contratual - Contrato n° 238/SIURB/23 - contratação de empresa de engenharia especializada em tecnologia da informação e integração de sistemas, para fornecimento, instalação e manutenção de solução de gestão e visão situacional das Obras de Arte Especiais (OAES) para a Secretaria",
+  "unidade": "Assessoria Técnica e Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?S2gKZNZJR3h5xho5aHSCtMBuxxwTvtOB6_vh-vCt0Q-HLZ7psPKbq2ZgBdggtVHzVDZnVr_UVXYwcZDGtGqZOOTu-dZ3x8UHwrWs3X6brOYwIhfhLZzArV20shzfwWAi",
+  "url_pdf": null,
+  "valor": null
+}

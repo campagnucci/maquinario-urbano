@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Envolve a contratação de serviço de armazenamento em nuvem para dados pessoais de servidores (folha de pagamento), com exigências de segurança e proteção de dados, mas com alcance limitado a um órgão.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Obras está contratando uma empresa para guardar cópias de segurança de seus sistemas internos, como folha de pagamento e financeiro, em nuvem. O edital traz regras de criptografia, local de armazenamento no Brasil e proteção contra perda de dados.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:12-03:00",
+  "data": "2026-10-07",
+  "documento": "166464877",
+  "edicao": "Ano 71 / 255 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "suporte tecnico",
+      "datacenter",
+      "nuvem",
+      "LGPD",
+      "radar*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166464877",
+  "orgao_autor": "São Paulo Obras",
+  "referencia": "Comunicado · doc. 166464877 · São Paulo Obras",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "PREGÃO ELETRÔNICO n.º 04/2026\nPROCESSO SEI n.º 7910.2026/0001380-0\nOBJETO: Contratação de empresa especializada para contratação de solução corporativa de backup em nuvem privada (saas), incluindo armazenamento, licenciamento, implantação, suporte, manutenção e garantia, conforme especificações constantes do Anexo I - Termo de Referência, deste Edital.\nBOLETIM DE ESCLARECIMENTO Nº 02\nPergunta 1:\nEscopo do backup: quais ambientes, sistemas, servidores, máquinas virtuais, bancos de dados, aplicações, arquivos e caixas de e-mail deverão ser protegidos? Solicito detalhamento do escopo.\nResposta 1\nAmbiente: Windows Server\nSistemas: Intranet, Datamace (Sistema de Folha de Pagamento) e Radar (Financeiro)\nServidores: Windows Server\nMáquinas virtuais: Windows Server\nBanco de dados: SQL Server\nAplicações: mencionado no item acima (Sistemas)\nArquivos: pastas do Windows Server\nCaixas de e-mail: não faz parte do escopo\nPergunta 2:\nVolumetria: qual o volume total de dados a ser armazenado (em TB), a quantidade de servidores físicos e virtuais, o número de bancos de dados e a quantidade de usuários/estações a serem contemplados?\nResposta2:\nVolume total: 25 TB, conforme edital\n10 Servidores físicos\n06 Servidores virtuais\n01 Banco de dados - Servidor SQL Server\nquantidade de usuários/estações a serem contemplados - serão efetuados os backups somente dos servidores mencionados acima.\nPergunta 3:\nFrequência e retenção: qual a periodicidade de backup exigida (diária, contínua, etc.) e qual o prazo mínimo de retenção dos dados?\nResposta 3:\nBackup total + incremental com suas 5 versões, sendo configurável mais versões de acordo com demandas.\nQual o prazo mínimo de retenção dos dados - 30 dias\nPergunta 4:\nRTO/RPO e SLA: quais os tempos máximos de recuperação (RTO) e de perda máxima de dados (RPO) exigidos? Qual o SLA de backup e de restauração?\nResposta 4:\nTIPO\nRPO MÁXIMO\nRTO MÁXIMO\nCrítico (definido pela contratante)\n15 min\n4h\nAlto\n4h\n12h\nMédio\n24h\n48h\nSLA:\nGRAVIDADE\nRESPOSTA\nSOLUÇÃO\nCrítica (serviço indisponível)\n1h\n4h úteis\nAlta (falha parcial)\n4h\n24h\nMédia/baixa\n1 dia útil\n5 dias úteis\nPergunta 5:\nInfraestrutura de destino: a nuvem privada deverá ser hospedada em datacenter no Brasil? Há exigência de certificação Tier III ou superior? A solução será dedicada ou compartilhada?\nResposta 5:\nSim, a nuvem deverá ser hospedada em datacenter no Brasil.\nSim, a solução deverá ter certificação Tier III ou superior.\nA solução será dedicada ou compartilhada? A solução poderá ter segregação lógica criptografada.\nPergunta 6:\nSegurança e conformidade: quais requisitos mínimos de criptografia, deduplicação, imutabilidade, proteção contra ransomware, autenticação multifator e conformidade com a LGPD deverão ser atendidos?\nResposta 6:\n· requisitos mínimos de criptografia - ter criptografia AES 256 ponta a ponta\n· deduplicação - conforme LGPD.\n· imutabilidade - Sim, durante todo o período de retenção\n· proteção contra ransomware - conforme LGPD.\n· autenticação multifator - conforme LGPD.\nPergunta 7:\nLicenciamento: o licenciamento será por servidor, por usuário, por volume de dados ou outro modelo? Há previsão de inclusão de backup para Microsoft 365, Google Workspace ou similares?\nResposta 7:\nEm questão de licenciamento, estamos contratando a solução, ficando a cargo da licitante as responsabilidades de licenciamentos. O objeto do contrato é de 25 TB.\nHá somente previsão de backups apenas no sistema de arquivos Windows Server, locais da SPObras.\nPergunta 8:\nImplantação e treinamento: qual o prazo máximo de implantação e qual o escopo do treinamento exigido?\nResposta 8:\nEm relação aos treinamentos, o prazo de implantação é para os operadores estarem aptos a operar a ferramenta, na fase de implantação.\nPergunta 9:\nSuporte técnico: o suporte deverá ser 24x7 em português? Haverá exigência de profissional residente ou atendimento presencial?\nResposta 9:\nSuporte técnico deverá estar disponível em horário comercial, nos dias úteis da semana, sendo suficiente atendimento remoto, sem necessidade de atendimento presencial, na língua portuguesa, do Brasil.\nPergunta 10:\nGarantia contratual: confirmar o percentual de 5% do valor total do contrato, o prazo de prestação e as modalidades aceitas.\nResposta 10 : O percentual de 5% do valor total do Contrato, modalidades são da Lei, conforme consta no Contrato.\nPergunta 11:\nPagamento e medição: confirmar a forma de medição mensal e os critérios de aceite dos serviços.\nResposta 11: Sim, medição aceita somente após o aceite dos serviços.\nPergunta 12:\nProrrogação: confirmar a possibilidade de prorrogação por até 5 anos adicionais, conforme item 16.1.2 do Edital.\nResposta 12: Sim até 5(cinco) anos.\nPergunta 13:\nValor máximo estimado: há valor mensal máximo estimado divulgado? Caso positivo, solicito informar onde consta, pois não localizei no Edital.\nResposta 13: Valor sigiloso\nPergunta 14:\nAtestados técnicos: solicito esclarecer se os atestados de capacidade técnica devem comprovar quantitativos mínimos específicos e, em caso positivo, quais são.\nResposta 14:\nConforme edital, não há previsão de quantitativos mínimos, porém o atestado deve comprovar e ser compatível com o objeto desta licitação, independentemente de quantitativos, com caracterização do bom desempenho da licitante.\nPergunta 15:\nAcesso ao Termo de Referência: solicito, se possível, o link direto e atualizado para o Anexo I - Termo de Referência, caso não esteja acessível no portal.\nResposta 15:\nO Termo de Referência encontra-se dentro da pasta zipada Edital e anexos, desconsiderar o Checklist de Aceitação (Anexo I) doTermo de Referência.\nPergunta 16:\nPara quantos dispositivos seriam disponibilizados os agentes para 25 TB de Backup pedidos no edital PREGÃO ELETRÔNICO n.º 04/2026, PROCESSO SEI n.º 7910.2026/0001380-0.\nResposta16:\nOs agentes devem atender aos nossos servidores que serão efetuados backups, no caso, 17 agentes, segue abaixo:\n10 Servidores físicos\n06 Servidores virtuais\n01 Banco de dados - Servidor SQL Server",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada para contratação de solução corporativa de backup em nuvem privada (saas), incluindo armazenamento, licenciamento, implantação, suporte, manutenção e garantia, conforme especificações constantes do Anexo I - Termo de Referência, deste Edital.",
+  "unidade": "Gerência de Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?IfHnrUj5iDgeRgJtAqGvim6Uq4L3j3fN4pFc81N_KtyqDEfTUhaQSC9z5MHMWy0YEd8q564RnzOusVTsgPxxn2UZgRZEsja6la74ro4nFeITHcup5yOXQwUeBCXhVZ1o",
+  "url_pdf": null,
+  "valor": null
+}

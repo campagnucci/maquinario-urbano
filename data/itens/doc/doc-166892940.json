@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI do poder público com componente de segurança e acesso a sistemas internos, mas de efeito limitado sobre os cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou por R$ 148,9 mil, por 12 meses, licenças de programas usados para criar e manter os próprios sistemas de informação do órgão. Entre elas há ferramentas para gerenciar o diretório de acesso dos servidores e atualizações de segurança de computadores.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:57-03:00",
+  "data": "2026-10-15",
+  "documento": "166892940",
+  "edicao": "Ano 71 / 263 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "sistemas de informacao",
+      "digitais",
+      "desenvolvimento de sistema*",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166892940",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 166892940 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n40/2026\nContratado(a)\nSW10 SOLUÇÕES DIGITAIS LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n57.423.507/0001-75\nData da Assinatura\n13/10/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO CONTRATO Nº 40/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: SW10 SOLUÇÕES DIGITAIS LTDA CNPJ: 57.423.507/0001-75 OBJETO DO CONTRATO: Contratação de Licenças de softwares para o ciclo de desenvolvimento de sistemas de informação, abrangendo as ferramentas JetBrains All Products Pack, Telerik DevCraft Ultimate, Figma Full Seat, Docker Desktop, Mailtrap Email Sandbox, AjTek WSUS Automated Maintenance (WAM) e Softerra LDAP Administrator, com garantia, atualizações e suporte técnico pelo período de 12 (doze) meses. VALOR CONTRATUAL: R$ 148.990,00 DOTAÇÃO: 77.10.01.126.4002.2818.3390.40 PROCESSO TC/005575/2026 PRAZO DE VIGÊNCIA: 12 (doze) meses DATA DA ASSINATURA: 13/10/2026\nData de Publicação\n15/10/2026\nÍntegra do Contrato (Número do Documento SEI)\n166892840",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO CONTRATO Nº 40/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: SW10 SOLUÇÕES DIGITAIS LTDA CNPJ: 57.423.507/0001-75 OBJETO DO CONTRATO: Contratação de Licenças de softwares para o ciclo de desenvolvimento de sistemas de informação, abrangendo a",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ukoVSMskLYAr3Ww7ipt_01VwnKRhofHB_5GPFx3hTb1RfSAThtBCS03TzCxslhxH80Q-5jxk1Vj8c2lT51zH7KDc85iipGidpbx2_5U_Cyi_VvWttj93Mvv5UATu3XoF",
+  "url_pdf": null,
+  "valor": null
+}

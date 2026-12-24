@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de pagamento de rotina por serviço de TI já prestado pela PRODAM, sem detalhar qual sistema ou tecnologia está em uso, por isso tem baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura reconhece uma dívida de R$ 2.369,86 com a PRODAM, empresa municipal de tecnologia, por um reajuste de contrato de serviços já prestados entre novembro e dezembro de 2025. O despacho também manda apurar por que essa diferença não tinha reserva de dinheiro prevista.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:47:37-03:00",
+  "data": "2026-10-01",
+  "documento": "165545807",
+  "edicao": "Ano 71 / 249 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165545807",
+  "orgao_autor": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "referencia": "Despacho Ratificação · doc. 165545807 · Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Ratificação",
+  "texto": "6064.2026/0000819-8\nÀ vista dos elementos que instruem o presente processo, especialmente o ateste constante do documento SEI n. 160088710, a análise técnico-orçamentária constante do documento SEI n. 164443465, bem como o entendimento jurídico firmado pela Assessoria Jurídica na Informação n. 191/2026/AJ/SMDET, documento SEI n. 165392749, exarada no processo SEI n. 6064.2025/0001434-0, aplicável ao presente caso por identidade de objeto, fundamento e circunstâncias, e no exercício das competências previstas no artigo 3º do Decreto Municipal n. 57.630/2017:\nI - RATIFICO a despesa no valor de R$ 2.369,86 (dois mil trezentos e sessenta e nove reais e oitenta e seis centavos), em favor da Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP S/A, inscrita no CNPJ sob o n. 43.076.702/0001-61, correspondente à diferença decorrente do reajuste do Contrato n. 025/2023/SMDET, relativa aos serviços prestados no período de 21/11/2025 a 20/12/2025, a ser processada como Despesa de Exercícios Anteriores - DEA;\nII - Publique-se, o presente ato decisório no Diário Oficial da Cidade, em observância ao artigo 3º do Decreto Municipal n. 57.630/2017;\nIII - DETERMINO, diante da ausência de prévio empenho específico da diferença decorrente do reajuste, a adoção das providências necessárias à instauração de procedimento próprio de apuração de responsabilidade, nos termos do artigo 4º do Decreto Municipal n. 57.630/2017, sem prejuízo do regular processamento do pagamento reconhecido neste ato;\nIV - Providências posteriores:\na) ao Departamento de Administração e Finanças, para que, por suas unidades competentes, confirme a regularidade formal do ateste constante do doc. 160088710 e, após, adote as providências orçamentárias e financeiras necessárias ao processamento da despesa, observados o Decreto Municipal n. 57.630/2017, o Decreto Municipal n. 64.904/2026 e as demais normas aplicáveis.",
+  "tipo": "ato",
+  "titulo": "À vista dos elementos que instruem o presente processo, especialmente o ateste constante do documento SEI n. 160088710, a análise técnico-orçamentária constante do documento SEI n. 164443465, bem como o entendimento jurídico firmado pela Assessoria Jurídica na Informação n. 191/2026/AJ/SMDET, docume",
+  "unidade": "Gabinete do Secretário",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Sw_FyDMmxMlat2sU9_IwPMpH7aeEhnc1yHmY38DC-rfHjJXUh7Ap-Oh4YRx8m0VU-90iJ0HFtvlXFRGeoed-lDMK_ZPuPNba48ZU3wnjcfsXbjSXX0_TUo7EKBTtR5BR",
+  "url_pdf": null,
+  "valor": null
+}

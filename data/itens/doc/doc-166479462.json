@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Está no radar porque envolve a guarda e a recuperação de dados da prefeitura por um sistema centralizado de compra de TI, com componente de segurança digital, embora sem indicação de valor nem de uso de dados pessoais em larga escala.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo, pela Secretaria da Fazenda, vai contratar por 36 meses a renovação de um sistema central que faz cópias de segurança e recupera dados da administração. Trata-se de uma licitação por menor preço, com sessão pública marcada para 22/10/2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:12-03:00",
+  "data": "2026-10-07",
+  "documento": "166479462",
+  "edicao": "Ano 71 / 255 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166479462",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Abertura (NP) · doc. 166479462 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Abertura (NP)",
+  "texto": "Dados da Licitação\nNúmero\n72/2026\nRegistro de preço\nNão\nTipo\nMenor preço\nNatureza\nServiços comuns\nDescrição da natureza\nInformática\nObjeto da licitação\nContratação de serviços de renovação de solução centralizada de proteção e cópia de segurança (backup) e recuperação (recovery), pelo período de 36 meses, conforme as condições estabelecidas no Termo de Referência.\nProcesso\n6017.2026/0047681-0\nLocal de execução\nSão Paulo - SP\nData da sessão\n22/10/2026\nHora do sessão\n10:00\nData da Publicação\n07/10/2026\nTexto do despacho\nSECRETARIA MUNICIPAL DA FAZENDA - COMISSÃO PERMANENTE DE CONTRATAÇÃO - COMUNICADO DE ABERTURA DE LICITAÇÃO Nº 18/2026 - PREGÃO ELETRÔNICO nº 72/2026 - PROCESSO SEI Nº 6017.2026/0047681-0 - OBJETO: Contratação de serviços de renovação de solução centralizada de proteção e cópia de segurança (backup) e recuperação (recovery), pelo período de 36 meses, conforme as condições estabelecidas no Termo de Referência.ENDEREÇO ELETRÔNICO: https://www.gov.br/compras/pt-br/UASG: 925011DATA E HORA DA ABERTURA DA SESSÃO PÚBLICA: 22/10/2026 às 10h00MODO DE DISPUTA: Aberto e FechadoCRITÉRIO DE JULGAMENTO: MENOR PREÇO TOTALEDITAL: O Edital consta no documento SEI 166348617, e poderá ser consultado também gratuitamente no site: https://www.gov.br/compras/pt-br/.\nArquivo (Número do documento SEI)\n166364308",
+  "tipo": "ato",
+  "titulo": "Contratação de serviços de renovação de solução centralizada de proteção e cópia de segurança (backup) e recuperação (recovery), pelo período de 36 meses, conforme as condições estabelecidas no Termo de Referência.",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?sadLldn7FwZyuoRG9-1OEl56S41MkVEf4hGfs9dpeuoWkUfFWnXPKfyS7SVbr6wI6rAXuIhIFbkBEwq62gIdDc-vDCha0DVBlZDouqLrz5JsBMkCFaTekjJH0OQ4e3er",
+  "url_pdf": null,
+  "valor": null
+}

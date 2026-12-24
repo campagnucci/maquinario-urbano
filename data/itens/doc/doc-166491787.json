@@ -1,0 +1,51 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "dados e privacidade"
+    ],
+    "justificativa": "A portaria estabelece normas gerais para sistemas digitais do poder público e trata do cadastro de pessoas atendidas pela rede de direitos humanos, o que envolve dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Secretaria de Direitos Humanos define regras para os servidores usarem as plataformas digitais internas, como a de gestão de parcerias com entidades sociais e o sistema de registro de atendimentos. O texto também prevê que esses sistemas tenham integração com os sistemas centrais da prefeitura e cuidados com os dados pessoais das pessoas atendidas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:21-03:00",
+  "data": "2026-10-08",
+  "documento": "166491787",
+  "edicao": "Ano 71 / 257 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "plataforma digital",
+      "plataformas digitais",
+      "digital",
+      "digitais",
+      "tecnologia da informacao",
+      "seguranca da informacao",
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166491787",
+  "orgao_autor": "Secretaria Municipal de Direitos Humanos e Cidadania",
+  "referencia": "Portaria · doc. 166491787 · Secretaria Municipal de Direitos Humanos e Cidadania",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "nº 093/SMDHC/2026\nDispõe sobre a utilização de plataformas digitais no âmbito da Secretaria Municipal de Direitos Humanos e Cidadania.\nREGINA CÉLIA DA SILVEIRA SANTANA, Secretária Municipal de Direitos Humanos e Cidadania, no uso das atribuições que lhe são conferidas por lei,\nCONSIDERANDO o Decreto Municipal nº 58.079, de 24 de janeiro de 2018, o Decreto Municipal nº 58.123, de 8 de março de 2018, e o Decreto Municipal nº 64.327, de 17 de junho de 2025, que dispõem sobre a reorganização da Secretaria Municipal de Direitos Humanos e Cidadania;\nCONSIDERANDO o Decreto Municipal nº 61.718, de 18 de agosto de 2022, que instituiu o Programa Municipal de Transformação Digital, no âmbito da Administração Direta e Indireta;\nCONSIDERANDO a Lei Federal nº 13.460, de 26 de junho de 2017, que dispõe sobre participação, proteção e defesa dos direitos do usuário dos serviços públicos, e o Decreto Municipal nº 58.426, de 18 de setembro de 2018, que instituiu a Política Municipal de Atendimento ao Cidadão no âmbito do Município de São Paulo;\nCONSIDERANDO o Decreto Municipal nº 60.663, de 25 de outubro de 2021, que institui o Cadastro Base de Pessoas, os Cadastros de Uso Geral, o \"Login Único\" e o Comitê Central de Governança de Dados e dispõe sobre a governança e o compartilhamento de dados no âmbito da Administração Pública Municipal Direta e Indireta;\nCONSIDERANDO a Lei Federal nº 13.019, de 31 de julho de 2014, com redação alterada pela Lei Federal nº 13.204, de 14 de dezembro de 2015, que estabeleceu novo regime jurídico das parcerias entre a administração pública e as organizações da sociedade civil, e o Decreto Municipal nº 57.575, de 29 de dezembro de 2016, que o regulamentou no âmbito do Município de São Paulo;\nCONSIDERANDO a existência de sistemas corporativos de uso obrigatório no âmbito da Administração Pública Municipal, instituídos por legislação municipal específica, entre os quais se incluem, exemplificativamente, o Sistema Eletrônico de Informações - SEI, regulamentado pelo Decreto Municipal nº 55.838, de 15 de janeiro de 2015, o Sistema de Orçamento e Finanças - SOF, o Sistema Integrado de Gestão de Pessoas e Competências - SIGPEC, o Sistema de Bens Patrimoniais Móveis - SBPM, o Mapa Digital da Cidade de São Paulo - GEOSampa, o Sistema Municipal de Processos - SIMPROC, o Cadastro Informativo Municipal - CADIN e o sistema eletrônico do Serviço de Informação ao Cidadão - e-SIC, com os quais as plataformas digitais de que trata esta Portaria devem manter integração e compatibilidade, se possível, sem prejuízo de sua utilização obrigatória;\nCONSIDERANDO a Lei Federal nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais - LGPD) e o Decreto Municipal nº 59.767, de 15 de setembro de 2020, quanto ao tratamento de dados pessoais no âmbito da utilização das plataformas digitais;\nCONSIDERANDO a Portaria nº 012/SMDHC/2026, que instituiu o Grupo de Trabalho para o Diagnóstico de Maturidade em Proteção de Dados Pessoais - GT-LGPD no âmbito da Secretaria Municipal de Direitos Humanos e Cidadania, com atribuições relacionadas à análise e revisão das práticas e processos internos de tratamento de dados pessoais e à proposição de políticas, fluxos e boas práticas de governança de dados pessoais e segurança da informação;\nCONSIDERANDO a Lei Federal nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação - LAI) e o Decreto Municipal nº 53.623, de 12 de dezembro de 2012, quanto ao direito de acesso a informações públicas e às hipóteses de sigilo e restrição de acesso;\nCONSIDERANDO a necessidade de conferir segurança jurídica, padronização e eficiência aos atos praticados por meio eletrônico no âmbito das atividades administrativas, operacionais e de atendimento da SMDHC;\nRESOLVE:\nCAPÍTULO I DISPOSIÇÕES GERAIS\nArt. 1º Esta Portaria estabelece normas gerais para a utilização, pelos servidores e demais usuários, das plataformas digitais disponibilizadas pela Secretaria Municipal de Direitos Humanos e Cidadania (SMDHC) no desenvolvimento de suas atividades administrativas, operacionais e de atendimento, abrangendo, exemplificativamente, a gestão de parcerias com Organizações da Sociedade Civil (OSCs) e o atendimento da rede de direitos humanos.\nArt. 2º Para fins desta Portaria, considera-se:\nI - plataforma digital: sistema eletrônico institucional disponibilizado pela SMDHC para a prática de atos administrativos, operacionais, de gestão ou de atendimento no âmbito de suas atividades;\nII - usuário: servidor público, gestor de parceria, representante de Organização da Sociedade Civil ou qualquer outra pessoa autorizada a acessar e operar plataforma digital de que trata esta Portaria;\nIII - público-alvo: pessoas físicas ou jurídicas destinatárias das atividades, serviços ou procedimentos disponibilizados por meio das plataformas digitais, incluindo as Organizações da Sociedade Civil e as pessoas atendidas pela rede da SMDHC.\nArt. 3º As plataformas digitais constituem instrumentos destinados ao apoio das atividades administrativas, operacionais e de atendimento da SMDHC, podendo ser utilizadas, entre outras finalidades, na gestão de parcerias com Organizações da Sociedade Civil e no registro de atendimentos e informações da rede.\nArt. 4º A utilização das plataformas digitais observará as disposições desta Portaria, bem como as normas, manuais, orientações técnicas e demais atos complementares expedidos pela SMDHC.\nCAPÍTULO II DAS PLATAFORMAS DIGITAIS\nSeção I Das Plataformas Institucionais\nArt. 5º São plataformas digitais específicas da área de direitos humanos e cidadania, para fins desta Portaria:\nI - Central de Direitos Humanos: plataforma destinada ao gerenciamento e à interação entre a SMDHC, as Organizações da Sociedade Civil e as pessoas gestoras para instrução, acompanhamento e execução dos procedimentos relacionados às parcerias, entre outras operações da Secretaria e suas áreas;\nII - FParcerias: plataforma destinada à gestão administrativa, operacional e de controle das parcerias celebradas pela SMDHC com Organizações da Sociedade Civil;\nIII - SIAD (Sistema Integrado de Atendimentos em Direitos Humanos): plataforma destinada ao registro de atendimentos e atividades da rede da SMDHC, ao cadastro de pessoas atendidas, de equipamentos e de organizações vinculadas, e ao planejamento de projetos, nos termos de sua documentação técnica;\nIV - HelpDesk (GLPI): plataforma de gestão de chamados técnicos, destinada ao registro, acompanhamento e resolução de incidentes e requisições relacionados a equipamentos, sistemas e demais recursos de tecnologia da informação no âmbito da SMDHC;\nV - outras plataformas ou sistemas específicos da área de direitos humanos e cidadania que venham a ser disponibilizados pela SMDHC.\nArt. 6º A SMDHC poderá disponibilizar novas plataformas digitais, alterar funcionalidades ou descontinuar sistemas, conforme as necessidades operacionais específicas de suas diversas áreas, observadas as disposições desta Portaria.\nSeção II Da Integração com os Sistemas Corporativos Municipais\nArt. 7º As plataformas digitais de que trata esta Portaria são específicas da área de direitos humanos e cidadania e não substituem nem dispensam a utilização dos sistemas corporativos de uso obrigatório no âmbito da Administração Pública Municipal, instituídos por legislação municipal específica, entre os quais se incluem, exemplificativamente, o SEI, o SOF, o SIGPEC, o SBPM, o GEOSampa, o SIMPROC, o CADIN e o e-SIC.\n§ 1º A utilização das plataformas digitais de direitos humanos deverá ser complementar e integrada, sempre que couber, à dos sistemas corporativos referidos no caput, de modo a evitar retrabalho, duplicidade de registros e conflito de informações entre sistemas.\n§ 2º Constatada sobreposição ou conflito de finalidade entre uma plataforma digital de direitos humanos e um sistema corporativo municipal, prevalecerá a utilização deste último, cabendo à SMDHC adequar a plataforma digital ou orientar os usuários quanto ao fluxo correto a se",
+  "tipo": "ato",
+  "titulo": "Dispõe sobre a utilização de plataformas digitais no âmbito da Secretaria Municipal de Direitos Humanos e Cidadania.",
+  "unidade": "Assessoria Técnica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2aR4o6mhbG7AyIWQnAlUhDU0iHSpOEouWMFp0tV7HTwPF3t4LzV8XzDg6825IQ9WI055RawGmj3yN3zM_SfpmbjWpDKmOi2grMvxo5ghy4GCfhvwCwA8zHhA7XXX83qR",
+  "url_pdf": null,
+  "valor": null
+}

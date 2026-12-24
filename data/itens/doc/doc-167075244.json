@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software de gestão do poder público, mas se trata de manutenção genérica de sistema interno, com valor baixo e sem efeito direto sobre dados ou serviços dos cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Parcerias contratou a empresa Sankhya para manter o sistema interno de gestão (ERP) da empresa por 24 meses, por cerca de R$ 239 mil. É um contrato de manutenção de rotina, sem uso direto com o público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:49:16-03:00",
+  "data": "2026-10-19",
+  "documento": "167075244",
+  "edicao": "Ano 71 / 266 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167075244",
+  "orgao_autor": "São Paulo Parcerias S/A",
+  "referencia": "Despacho autorizatório (NP) · doc. 167075244 · São Paulo Parcerias S/A",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Despacho autorizatório (NP)",
+  "texto": "Dados da Licitação\nNúmero\n023/SPP/2026\nNatureza\nServiços comuns\nDescrição da natureza\nSistema de Planejamento de Recursos Empresariais\nObjeto da licitação\nPrestação dos serviços de suporte e manutenção da Solução ERP (Enterprise Resource Planning), pelo período de 24 (vinte e quatro) meses.\nProcesso\n7310.2026/0000145-1\nLocal de execução\nSão Paulo - SP\nData da Publicação\n19/10/2026\nTexto do despacho\nDELIBERAÇÃO DA DIRETORIA. À vista dos elementos que instruem o presente Processo Administrativo, a Diretoria, diante dos poderes e das atribuições que lhe são conferidos pelo Estatuto Social, obedecidas as formalidades legais e normativas, AUTORIZA, com fulcro no art. 30, caput, inciso I, da Lei Federal nº 13.303/2016, a contratação firmada com a empresa SANKHYA S.A., inscrita no CNPJ sob o nº 26.314.062/0001-61, cujo objeto consiste na prestação dos serviços de suporte e manutenção da Solução ERP (Enterprise Resource Planning), pelo período de 24 (vinte e quatro) meses, contados a partir de 9 de outubro de 2026. O valor mensal estimado da presente contratação é de R$ 9.626,67 (nove mil seiscentos e vinte e seis reais e sessenta e sete centavos). A esse montante acresce-se o banco de horas de suporte técnico, correspondente a 40 (quarenta) horas, ao valor unitário de R$ 200,00 (duzentos reais), totalizando R$ 8.000,00 (oito mil reais). Assim, o valor global estimado da contratação é de R$ 239.040,08 (duzentos e trinta e nove mil, quarenta reais e oito centavos).\nArquivo (Número do documento SEI)\n166844706",
+  "tipo": "ato",
+  "titulo": "Prestação dos serviços de suporte e manutenção da Solução ERP (Enterprise Resource Planning), pelo período de 24 (vinte e quatro) meses.",
+  "unidade": "Núcleo de Aquisições de Bens e Serviços",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ESCTklunlIpU497sVWHUTbmkTmC7FZRhMPBX5bMKAS1t-NS804mZ_WPUwiITLUhSyuQWs4LAV9k8vFlNgiu6uLy9kXXFgit9_8wpLpRaP6vwAYuA0PQnS0xjx948vE8A",
+  "url_pdf": null,
+  "valor": null
+}

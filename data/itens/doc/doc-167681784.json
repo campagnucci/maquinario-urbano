@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "É um sorteio de rotina que usa dados de notas fiscais dos cidadãos e um sistema online da prefeitura, mas não muda regras nem amplia a coleta de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura realizou o sorteio 183 do programa Nota Fiscal Paulistana, gerando 3,5 milhões de bilhetes ligados aos CPFs de quem pediu nota com identificação. A lista pode ser consultada online, e um código de verificação (MD5) garante que o arquivo não foi alterado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:22-03:00",
+  "data": "2026-10-28",
+  "documento": "167681784",
+  "edicao": "Ano 71 / 277 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "algoritm*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167681784",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Portaria · doc. 167681784 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria SF/SUREM nº 73, de 26 de outubro de 2026\nDispõe sobre o sorteio de prêmios para tomador de serviço identificado na NFS-e\nO SUBSECRETÁRIO DA RECEITA MUNICIPAL , no uso das atribuições que lhe são conferidas por lei, e considerando o disposto no artigo 3º-A da Lei nº 14.097/2005, e no artigo 8°, I, a, da Instrução Normativa SF/SUREM nº 09, de 01 de agosto de 2011,\nRESOLVE:\nArt. 1º Para o sorteio número 183 do Programa Nota Fiscal Paulistana, foram gerados 3.540.498 bilhetes eletrônicos, os quais podem ser consultados no endereço eletrônico http://notadomilhao.prefeitura.sp.gov.br.\nParágrafo único. Com o objetivo de assegurar a integridade do arquivo eletrônico que contém a relação de todos os números dos bilhetes e seus respectivos titulares, foi gerado o hash 9d86bc5afbe61c323b71b061f93199e9.\nArt. 2º O código hash mencionado no artigo 1° refere-se à codificação gerada pelo algoritmo público denominado Message Digest Algorithm 5 - MD5.\nArt. 3º Esta Portaria entrará em vigor na data da sua publicação.\nThiago Rubio Salvioni\nSubsecretário da Receita Municipal",
+  "tipo": "ato",
+  "titulo": "Portaria SF/SUREM nº 73, de 26 de outubro de 2026",
+  "unidade": "Subsecretaria da Receita Municipal",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3C2zI-HEefU_CdPL2LLoyMH8-A8Vb2YiUd5JB5MgnQ1cuuCqxMzoAj9nViQ00tOUHceKubMofTeyCK5pIlRQwR1mk7Q1datSj4xTqNMUfxzzkavkakTgD1cA0C-u1d9l",
+  "url_pdf": null,
+  "valor": null
+}

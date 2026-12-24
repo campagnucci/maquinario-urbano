@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de serviços de TI pela prefeitura, mas é um cancelamento de rotina de sustentação de sistemas, sem novo uso de dados ou vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Gestão cancelou parte de um valor reservado (R$ 2,02 milhões) para serviços de manutenção e desenvolvimento de sistemas de informação com a Prodam. O texto não explica o motivo além de citar o uso mais eficiente de recursos públicos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:49:35-03:00",
+  "data": "2026-10-21",
+  "documento": "167023168",
+  "edicao": "Ano 71 / 269 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "TIC",
+      "tecnologia da informacao",
+      "manutencao de sistema*",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167023168",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho Autorizatório · doc. 167023168 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "INTERESSADO: SECRETARIA MUNICIPAL DE GESTÃO E EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DE SÃO PAULO - PRODAM-SP S/A, CNPJ nº 43.076.702/0001-61.\nASSUNTO: Termo de Contrato nº 11/SEGES/2026 (SEI nº 155576151), que tem por objeto a prestação de serviços de desenvolvimento, melhorias e manutenção de sistemas de informação e infraestrutura de TIC para a Secretaria Municipal de Gestão - SEGES. Cancelamento Parcial de Empenho.\nD E S P A C H O A U T O R I Z A T Ó R I O\nI - À vista do contido no Processo nº 6013.2026/0003144-2, em especial a manifestação de SEGES/COTIC e SEGES/CAF/DOF (SEI nº 165422442), que acolho, e no exercício da competência a mim delegada pelo artigo 2º, do Decreto Municipal nº 62.100/2022, AUTORIZO o cancelamento parcial do saldo da Nota de Empenho nº 49.465/2026 (SEI nº 155601358), no valor de R$ 2.024.953,00 (dois milhões, vinte e quatro mil novecentos e cinquenta e três reais), emitida em favor da EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DE SÃO PAULO - PRODAM-SP S/A, inscrita no CNPJ sob o nº 43.076.702/0001-61, para a prestação de serviços de desenvolvimento, melhorias e manutenção de sistemas de informação e infraestrutura de TIC para a Secretaria Municipal de Gestão - SEGES, visando a melhor utilização dos recursos públicos.\nII - Publique-se. Após, encaminhem os autos à SEGES/CAF/DOF para providências em prosseguimento.",
+  "tipo": "ato",
+  "titulo": "Termo de Contrato nº 11/SEGES/2026 (SEI nº 155576151), que tem por objeto a prestação de serviços de desenvolvimento, melhorias e manutenção de sistemas de informação e infraestrutura de TIC para a Secretaria Municipal de Gestão - SEGES. Cancelamento Parcial de Empenho.",
+  "unidade": "Núcleo de Gestão de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?knh-oGmn99nOMChjllvV4K3Onfoq5Evw7LokEEsIThRPEuCanTqtRHg4KNylai8uowiFGLoZBRFD5yT2cOSvx1GdhMaYIQ4zCxcA-ewLN_aAk4T0YbNQXKtLH46Hwrl8",
+  "url_pdf": null,
+  "valor": null
+}

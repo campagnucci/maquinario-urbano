@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software de escritório com pagamento de serviço já prestado, então tem pouco efeito sobre a cidade, mas segue como registro de gasto público com tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Desenvolvimento Econômico e Trabalho autorizou o pagamento de R$ 1.172,28 à Prodam pela diferença de reajuste de licenças do pacote Microsoft Office 365. O valor é pequeno e se refere a um serviço já prestado em 2025.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:12-03:00",
+  "data": "2026-10-27",
+  "documento": "167464002",
+  "edicao": "Ano 71 / 275 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167464002",
+  "orgao_autor": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "referencia": "Despacho Autorizatório · doc. 167464002 · Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "6064.2025/0001434-0\nI - À vista dos elementos constantes do presente processo, especialmente da análise SMDET/DAF/SEOF 164424270, da Informação nº 191/2026/AJ/SMDET (165392749), do Despacho de Ratificação 165392749, publicado no Diário Oficial da Cidade em 01/10/2026, da manifestação SMDET/DAF/STIC 166107838, do encaminhamento SMDET/DAF/SEOF 167419460 e da Nota de Reserva n. 77.966/2026 (167419327), no exercício das atribuições conferidas pelo artigo 2º, inciso VII, da Portaria SMDET n. 22, de 4 de abril de 2025, com fundamento no artigo 37 da Lei Federal n. 4.320/1964, no Decreto Municipal n. 57.630/2017 e no artigo 30 do Decreto Municipal n. 64.904/2026, AUTORIZO a emissão de Notas de Empenho, Pagamento e Liquidação no valor de R$ 1.172,28 (um mil cento e setenta e dois reais e vinte e oito centavos), em favor da Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo — PRODAM-SP S/A, inscrita no CNPJ n. 43.076.702/0001-61, para atendimento da despesa já ratificada, correspondente à diferença decorrente do reajuste do Contrato n. 025/2023/SMDET, relativo à contratação de licenças da suíte Microsoft Office 365, referente ao período de 06/09/2025 a 20/09/2025, objeto da NFS-e n. 48.715 (160064758), a ser processada como Despesa de Exercícios Anteriores — DEA, competência 2025.\nII - A despesa onerará a dotação orçamentária nº 30.10.11.126.4002.2.818.3.3.90.92.00.00.1.500.9001, do orçamento vigente, conforme a Nota de Reserva n. 77.966/2026.\nIII - O processamento da despesa deverá observar as formalidades e cautelas legais, sem prejuízo do cumprimento da determinação de apuração de responsabilidade constante do item III do Despacho de Ratificação..\nIV - Publique-se.\nV - Após, encaminhem-se os autos à SMDET/DAF, para que, por intermédio da SEOF, providencie a emissão da Nota de Empenho e adote as demais medidas necessárias à liquidação e ao pagamento, observadas as exigências legais e regulamentares aplicáveis.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos constantes do presente processo, especialmente da análise SMDET/DAF/SEOF 164424270, da Informação nº 191/2026/AJ/SMDET (165392749), do Despacho de Ratificação 165392749, publicado no Diário Oficial da Cidade em 01/10/2026, da manifestação SMDET/DAF/STIC 166107838, do encami",
+  "unidade": "Gabinete do Secretário",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?jV-Yc3aR5jniOzYAVUBhI1TdjUmFm87Rmae4qp47BRvrBgXnxRdvOBe2Qx6ZSlY3XKLIMPVVODLDjIpNv-ic_jtmWrUeRHQMjxAHCpUNCfoMNG6m3iAajspcplXBHEW0",
+  "url_pdf": null,
+  "valor": null
+}

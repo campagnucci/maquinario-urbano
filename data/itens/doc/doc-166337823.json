@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Remanejamento que muda a destinação de dinheiro em linhas de tecnologia identificadas da Secretaria de Segurança Urbana, então vale acompanhar, mas com efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana remanejou R$ 211 mil dentro do próprio orçamento de tecnologia, tirando de serviços de manutenção de sistemas e pondo em materiais e equipamentos de informática. Não há criação de novo sistema nem mudança de serviço para o cidadão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:04-03:00",
+  "data": "2026-10-06",
+  "documento": "166337823",
+  "edicao": "Ano 71 / 253 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166337823",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "original": {
+    "texto": "PORTARIA SECRETARIA MUNICIPAL DE SEGURANÇA URBANA Nº 093/SMSU - GAB/2026 DE 5 DE OUTUBRO DE 2026.\nAbre Crédito Adicional de R$ 211.844,33 (Duzentos e Onze Mil e Oitocentos e Quarenta e Quatro Reais e Trinta e Três Centavos) de acordo com a Lei nº 18.377/2025.\nAna Carolina Wolff, Chefe de Gabinete da Secretaria Municipal de Segurança Urbana, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º, § 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da(o) Secretaria Municipal de Segurança Urbana,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 211.844,33(Duzentos e Onze Mil e Oitocentos e Quarenta e Quatro Reais e Trinta e Três Centavos), à seguinte dotação do orçamento vigente:\nCÓDIGO\nNOME\nVALOR\n38.10.06.126.4002.2818\nAquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n33903000.00.1.500.9001.1\nMaterial de Consumo\n211.844,33\n211.844,33\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO\nNOME\nVALOR\n38.10.06.126.4001.2171\nManutenção e Operação de Sistemas de Informação e Comunicação\n33904000.00.1.500.9001.0\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n211.844,33\n211.844,33\nArtigo 3º - Este(a) portaria entrará em vigor na data de sua publicação.\nAna Carolina Wolff\nChefe de Gabinete da Secretaria Municipal de Segurança Urbana",
+    "titulo": "PORTARIA SECRETARIA MUNICIPAL DE SEGURANÇA URBANA Nº 093/SMSU - GAB/2026 DE 5 DE OUTUBRO DE 2026."
+  },
+  "referencia": "Portaria · doc. 166337823 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA SECRETARIA MUNICIPAL DE SEGURANÇA URBANA Nº 093/SMSU - GAB/2026 DE 5 DE OUTUBRO DE 2026.\nAbre Crédito Adicional de R$ 211.844,33 (Duzentos e Onze Mil e Oitocentos e Quarenta e Quatro Reais e Trinta e Três Centavos) de acordo com a Lei nº 18.377/2025.\nAna Carolina Wolff, Chefe de Gabinete da Secretaria Municipal de Segurança Urbana, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º, § 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da(o) Secretaria Municipal de Segurança Urbana,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 211.844,33(Duzentos e Onze Mil e Oitocentos e Quarenta e Quatro Reais e Trinta e Três Centavos), à seguinte dotação do orçamento vigente:\nCÓDIGO\nNOME\nVALOR\n38.10.06.126.4002.2818\nAquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n33903000.00.1.500.9001.1\nMaterial de Consumo\n211.844,33\n211.844,33\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO\nNOME\nVALOR\n38.10.06.126.4001.2171\nManutenção e Operação de Sistemas de Informação e Comunicação\n33904000.00.1.500.9001.0\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n211.844,33\n211.844,33\nArtigo 3º - Este(a) portaria entrará em vigor na data de sua publicação.\nAna Carolina Wolff\nChefe de Gabinete da Secretaria Municipal de Segurança Urbana",
+  "tipo": "ato",
+  "titulo": "Portaria secretaria municipal de segurança urbana nº 093/smsu - gab/2026 de 5 de outubro de 2026.",
+  "unidade": "Núcleo de Gestão de Orçamento",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?TGWh7xFfvK0iNesb0SjD8hQZ6AVA298Y035zoa42INX8wvpGMpHgoz_su1Yx8YcxYONaGSIpZ2K4I1ikOyitlMYEAO6BbaJ-x0RxyOreZjGyWAR-XXoX3rgbUtaQCrQg",
+  "url_pdf": null,
+  "valor": null
+}

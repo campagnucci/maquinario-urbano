@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI do poder público com a Prodam, mas o valor do aditivo é pequeno e o extrato não descreve o que a tecnologia faz.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeituras aumentou em cerca de R$ 382 mil um contrato de tecnologia com a Prodam, que passa a somar R$ 34 milhões. O texto não diz qual serviço de informática é contratado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:22-03:00",
+  "data": "2026-10-28",
+  "documento": "167745589",
+  "edicao": "Ano 71 / 277 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167745589",
+  "orgao_autor": "Secretaria Municipal das Subprefeituras",
+  "referencia": "Extrato de Aditamento (NP) · doc. 167745589 · Secretaria Municipal das Subprefeituras",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n01/SMSUB/COGEL/2026\nContratado(a)\nEMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM/SP\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n43.076.702/0001-61\nData da Assinatura\n26/10/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nO contrato fica acrescido em aproximadamente 1,13% (um inteiro e treze centésimos por cento), equivalente a R$ 382.104,96 (trezentos e oitenta e dois mil cento e quatro reais e noventa e seis centavos). Com o acréscimo, o valor total do contrato passa a ser de R$ 34.065.841,57 (trinta e quatro milhões, sessenta e cinco mil oitocentos e quarenta e um reais e cinquenta e sete centavos), onerando a dotação orçamentária n°12.10.15.126.4001.2.171.33904000.00.1.500.9001.0, através da Nota de Empenho nº 112.237/2026.\nData de Publicação\n28/10/2026\nÍntegra do Contrato (Número do Documento SEI)\n167696033",
+  "tipo": "ato",
+  "titulo": "O contrato fica acrescido em aproximadamente 1,13% (um inteiro e treze centésimos por cento), equivalente a R$ 382.104,96 (trezentos e oitenta e dois mil cento e quatro reais e noventa e seis centavos). Com o acréscimo, o valor total do contrato passa a ser de R$ 34.065.841,57 (trinta e quatro milhõ",
+  "unidade": "Divisão de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?TODDSm1eo1GV5dQzNyR-8LNww7wUqkLQxdyFHIHuv98SNbcg2vtCgk1yHir6BB_NZmCHEHm5gQIlSY00FHm6UTtbWlSxZnccDABZNTXcsonHstILvJRuqd1Ts6ftsbCT",
+  "url_pdf": null,
+  "valor": null
+}

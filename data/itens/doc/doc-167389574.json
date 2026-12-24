@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI pelo poder público, mas de infraestrutura comum de escritório, com impacto baixo para quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura de M'Boi Mirim autorizou a compra eletrônica de memórias RAM para notebooks usados pela fiscalização, com valor estimado de R$ 28 mil. É uma compra rotineira de peças de informática, sem mudança em serviços ou dados dos moradores.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:49:44-03:00",
+  "data": "2026-10-22",
+  "documento": "167389574",
+  "edicao": "Ano 71 / 271 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "notebook*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167389574",
+  "orgao_autor": "Subprefeitura de M'Boi Mirim",
+  "referencia": "Despacho autorizatório (NP) · doc. 167389574 · Subprefeitura de M'Boi Mirim",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Despacho autorizatório (NP)",
+  "texto": "Dados da Licitação\nNúmero\n925081-48/2026\nCotação Eletrônica\nSim\nNatureza\nMateriais e equipamentos\nDescrição da natureza\nMódulo de memória Ram\nObjeto da licitação\nAquisição de módulos de memória RAM DDR4, frequência de 3200 MHz, capacidade de 16 GB, SO-DIMM (Notebook)\nProcesso\n6045.2026/0003661-9\nLocal de execução\nSão Paulo - SP\nData da Publicação\n22/10/2026\nTexto do despacho\nAUTORIZAÇÃO DISPENSA ELETRÔNICA COM DISPUTAINTERESSADO: SUBPREFEITURA M? BOI MIRIMASSUNTO: Aquisição de módulos de memória RAM DDR4, frequência de 3200MHz, capacidade de 16 GB, SO-DIMM (Notebook), destinado a atender àsnecessidades operacionais de fiscalização da Subprefeitura do M'BOI MIRIM.PROCESSO SEI Nº: 6045.2026/0003661-9DESPACHOA vista dos elementos contidos do presente, e em conformidade com a LeiMunicipal nº 13.399 de 01/08/02, e Portaria Inter secretarialnº 06/SMSP/SGM/SGP de 21/12/02, e com fundamento no artigo 75, inciso II,da Lei Federal nº 14.133/2021, regulamentada pelo Decreto Municipalnº 62.100/2022 e considerando a instrução do presente processo, que trata danecessidade de Contração de empresa para Aquisição de módulos dememória RAM DDR4, frequência de 3200 MHz, capacidade de 16 GB, SODIMM (Notebook) . com valor estimado a R$ 28.352,40 (Vinte E Oito MilTrezentos e Cinquenta e dois Reais e Quarenta Centavos), e com base noinciso II do art. 75 da Lei nº 14.133/2021:I. AUTORIZO a realização da Dispensa Eletrônica com Disputa, nos termos daLei nº 14.133/2021, utilizando o sistema ComprasGov.br.II. Após a conclusão da etapa competitiva, deverá ser submetido novo despachopara adjudicação e homologação.III. Publique-se.IV. Encaminhe-se a CAF/Supervisão de Administração e Suprimentos, para astratativas administrativas cabíveis.\nArquivo (Número do documento SEI)\n167385466",
+  "tipo": "ato",
+  "titulo": "Aquisição de módulos de memória RAM DDR4, frequência de 3200 MHz, capacidade de 16 GB, SO-DIMM (Notebook)",
+  "unidade": "Supervisão de Administração e Suprimentos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?_k6W4Z7iSuAlMFz-w5VAFj2447kQjw5EAztDd_rjVJtZv5hE57VHBj8VDPDAbPFONAooIPInsAqlDxxFKwuR8L4JmIb_HVquHzOcPpTSfvqVWuzPPMbMTv_eXaLGdjQE",
+  "url_pdf": null,
+  "valor": null
+}

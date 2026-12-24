@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Trata de pagamento por manutenção de câmeras de vigilância mantidas pelo poder público, o que fica no radar mesmo sendo um ato de rotina e com efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Subprefeitura de Guaianases corrigiu o número da nota fiscal de um pagamento de abril de 2026. O pagamento é pela manutenção das 61 câmeras de monitoramento da região.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:49:44-03:00",
+  "data": "2026-10-22",
+  "documento": "167361620",
+  "edicao": "Ano 71 / 271 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "camera*",
+      "monitoramento eletronico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167361620",
+  "orgao_autor": "Subprefeitura de Guaianases",
+  "referencia": "Despacho Rerratificação · doc. 167361620 · Subprefeitura de Guaianases",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Despacho Rerratificação",
+  "texto": "Processo Pagamento:6038.2026/0001425-0\nI - Rerratifico a publicação do Despacho Pagamento SEI 166735648 exarado em 14/10/2026 a página 608 no Diário Oficial da Cidade de São Paulo, referente a Medição de Fornecimento SEI 157342267 do período de 01/04/2026 A 30/04/2026 referente ao serviço de manutenção preventiva e corretiva das 61 câmeras do sistema CFTV de monitoramento eletrônico - Contrato nº 049/SUB-G/AJ/2023 executados pela empresa QR SERVICOS E SEGURANCA LTDA inscrita sob C.N.P.J Nº41.742.724/0001-98, para fazer constar:\nONDE SE LÊ: \"... Nota Fiscal Eletrônica de Serviços e Fatura - NF-e nº 00218 de 16/04/2026 SEI 154574196...\"\nLEIA-SE: \"... Nota Fiscal Eletrônica de Serviços e Fatura - NF-e nº 00221 de 16/04/2026 SEI 157342266 ...\";\nII- Publique-se;\nIII - À seguir a SUB-G/CAF/SF para as demais providências complementares quanto a liquidação/pagamento do complemento da despesa.",
+  "tipo": "ato",
+  "titulo": "I - Rerratifico a publicação do Despacho Pagamento SEI 166735648 exarado em 14/10/2026 a página 608 no Diário Oficial da Cidade de São Paulo, referente a Medição de Fornecimento SEI 157342267 do período de 01/04/2026 A 30/04/2026 referente ao serviço de manutenção preventiva e corretiva das 61 câmer",
+  "unidade": "Unidade de Execução Orçamentária",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?x7wgpmf1ISwAjeOoa4blYu3uJv2jXyvEBJ6bWBg9oPoIX9Ua-htcAvL0mGxWbg6rwE8Vv9CGjdSamyGxY1eLZVaOoNeWogXFpn9aLvBXNRiqBtkHbmPU9QXXoI8uvb8C",
+  "url_pdf": null,
+  "valor": null
+}

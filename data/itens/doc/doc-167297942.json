@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de serviço de TI pelo poder público, mas de valor pequeno, sem detalhes do que foi feito e sem efeito direto sobre dados ou serviços da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A prefeitura aditou em R$ 21 mil um contrato com a empresa de informática Innersystem para pagar horas técnicas extras. O extrato não diz qual sistema ou serviço de tecnologia foi reforçado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:49:35-03:00",
+  "data": "2026-10-21",
+  "documento": "167297942",
+  "edicao": "Ano 71 / 269 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167297942",
+  "orgao_autor": "São Paulo Obras",
+  "original": {
+    "texto": "PROCESSO SEI Nº 7910.2024/0000893-4\nEXTRATO DO ADITAMENTO Nº 03 AO CONTRATO Nº 094/SPOBRAS/2024\nOBJETO DO ADITAMENTO: de acréscimo de horas técnicas.\nCONTRATADA: INNERSYSTEM - INFORMATICA LTDA - ME\nCNPJ: 10.353.029/0001-00\nVALOR: R$ 21.000,00\nDATA DA ASSINATURA: 19/10/2026",
+    "titulo": "de acréscimo de horas técnicas."
+  },
+  "referencia": "Extrato · doc. 167297942 · São Paulo Obras",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo sei nº 7910.2024/0000893-4\nextrato do aditamento nº 03 ao contrato nº 094/spobras/2024\nobjeto do aditamento: de acréscimo de horas técnicas.\nContratada: innersystem - informatica ltda - me\nCNPJ: 10.353.029/0001-00\nvalor: r$ 21.000,00\ndata da assinatura: 19/10/2026",
+  "tipo": "ato",
+  "titulo": "de acréscimo de horas técnicas.",
+  "unidade": "Gerência de Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?dIyJixQ-ef1jjRZqVk2FuFhfS_O93Lfrgu8JvycY8QFMfWzebCzd1SIYbcbdZN-xL8E5ZhIAHdzwbtOK7Ldu0AjUxPHaMEzZxkIUJFVcsd3MR4PHgG_UL-VxGBm0Aj30",
+  "url_pdf": null,
+  "valor": null
+}

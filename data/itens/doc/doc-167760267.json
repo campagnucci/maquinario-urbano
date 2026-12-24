@@ -1,0 +1,49 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "ia e algoritmos",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Entra no radar porque inclui licenças de inteligência artificial e pontos de Wi-Fi público dentro de um contrato de tecnologia da prefeitura, embora o impacto financeiro e a escala sejam pequenos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Procuradoria Geral do Município ajustou um contrato de serviços de tecnologia com a Prodam, incluindo 20 licenças do Microsoft 365 Copilot, uma ferramenta de inteligência artificial. No total, o valor do contrato cai apenas R$ 0,97.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:22-03:00",
+  "data": "2026-10-28",
+  "documento": "167760267",
+  "edicao": "Ano 71 / 277 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "software*",
+      "sistema de informacao",
+      "inovacao",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167760267",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "referencia": "Outras (NP) · doc. 167760267 · Procuradoria Geral do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDESPACHO AUTORIZATÓRIO\nSíntese (Texto do Despacho)\nDespachoSEI: 6021.2024/0070335-1 INTERESSADA: Procuradoria Geral do Município - Coordenadoria de Inovação Tecnológica (PGM/CIT).OBJETO: Contrato nº 015/PGM/2024 - EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A. Prestação de serviços técnicos especializados de Tecnologia da Informação, para sustentação e melhorias de Tecnologia da Informação e Comunicação, para o suporte dos negócios da Procuradoria Geral do Município - PGM, compatíveis com a sua finalidade.ASSUNTO: Alteração quantitativa do objeto, mediante inclusão, aumento, redução e exclusão de recursos, conforme Proposta de Aditivo PA-PGM-260804-907.DESPACHO Nº 1366/2026 - PGM/CGGMI - Em face dos elementos que instruem o presente, notadamente a Proposta de Aditivo PA-PGM-260804-907, versão Q-00907-5 (doc. SEI nº 167296988), a manifestação técnica da Coordenadoria de Inovação Tecnológica (doc. SEI nº 167308081 e 167546834), a Informação da Divisão de Compras e Contratos (doc. SEI nº 167455695) e o parecer da Assessoria Técnica (doc. SEI nº 167534836), que acolho como razões de decidir, no uso das atribuições que me foram conferidas pelo artigo 19, incisos V e VI, do Decreto nº 57.263/2016 e pelo artigo 3º, inciso XI, da Portaria PGM.G nº 24/2017, com a redação que lhe atribuiu a Portaria PGM.G nº 71/2023, relativamente ao Contrato nº 015/PGM/2024, firmado com a EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A, inscrita no CNPJ sob nº 43.076.702/0001-61, AUTORIZO o quanto segue:1) Com fundamento no artigo 124, inciso I, alíneas \"a\" e \"b\", da Lei Federal nº 14.133/2021, combinado com o artigo 127 do Decreto Municipal nº 62.100/2022, as seguintes alterações quantitativas do objeto, pelo prazo de até 2 (dois) meses, a contar da assinatura do Termo de Aditamento:a) Inclusão de serviços:- VIRTUALIZAÇÃO DE DADOS FAIXA C - CPU TIME 271 A 600 MINUTOS E LOTE DE REGISTROS 75.001 A 166.000 LOTES - inclusão de 1 (um) pacote/mês;- CENTRAL DE SERVIÇOS (LOTE DE 25 CHAMADOS) - ATENDIMENTO 16 X 5 - inclusão de 1 (um) lote de chamado/mês;- MIDDLEWARE - DIREITO DE USO DE SOFTWARE - MICROSOFT 365 COPILOT - inclusão de 20 (vinte) unidades;- INTEGRAPRODAM - STARTER - ATÉ 25.000 - inclusão de 1 (uma) faixa/mês, perfazendo o valor total de R$ 39.828,46 (trinta e nove mil, oitocentos e vinte e oito reais e quarenta e seis centavos).b) Aumento de recursos:- ARMAZENAMENTO DE DADOS - BAIXA PLATAFORMA - SAN - acréscimo de 220 GB/mês;- DISPONIBILIZAÇÃO DE PONTO DE ACESSO WIRELESS - PÚBLICO E CORPORATIVO - acréscimo de 1 (um) ponto de acesso/mês;- PÁGINAS IMPRESSAS A4 BRANCO AUTOENVELOPE - acréscimo de 594,15 milheiros, resultando em acréscimo no valor total de R$ 361.645,84 (trezentos e sessenta e um mil, seiscentos e quarenta e cinco reais e oitenta e quatro centavos).c) Redução de recursos:- ESPECIALISTA / ANALISTA DE SISTEMA DE INFORMAÇÃO - redução de 1.051,88 hora/homem;- PERFIL OFFICE 365 - EXECUTIVE E1 - redução de 100 (cem) licenças ativas/mês;- CONEXÃO INTERNET COM 100% DE BANDA GARANTIDA PARA DOWNLOAD E UPLOAD - COM REDUNDÂNCIA DE OPERADORAS - redução de 20 (vinte) Mbps/mês;- DISPONIBILIZAÇÃO DE vRAM ADICIONAL - redução de 20 (vinte) vRAM/mês;- MONITORAMENTO DE SISTEMA - redução de 3 (três) sistemas/mês;- HOSPEDAGEM DE APLICAÇÃO - TIPO C - GERENCIADA (4 vCPU, 8 GB RAM, 60 GB HD) - WINDOWS - redução de 1 (uma) unidade;- HOSPEDAGEM DE APLICAÇÃO - TIPO C - GERENCIADA (4 vCPU, 8 GB RAM, 30 GB HD) - LINUX - redução de 4 (quatro) unidades, resultando em redução no valor total de R$ 369.327,75 (trezentos e sessenta e nove mil, trezentos e vinte e sete reais e setenta e cinco centavos).d) Exclusão de serviços:- CENTRAL DE SERVIÇOS (LOTE DE 100 CHAMADOS) - ATENDIMENTO 16 X 5 - exclusão de 1 (um) lote de chamado/mês;- GERENCIAMENTO DA DISPONIBILIZAÇÃO DE PONTO DE ACESSO WIRELESS - PÚBLICO E CORPORATIVO - exclusão de 2 (dois) pontos de acesso/mês;- PERFIL DE CORREIO - STANDARD P1 - exclusão de 100 (cem) licenças ativas/mês;- MIDDLEWARE - DIREITO DE USO DE SOFTWARE - LICENÇA POWER BI PREMIUM USL SUB PER USER - exclusão de 5 (cinco) unidades, resultando em redução no valor total de R$ 32.147,52 (trinta e dois mil, cento e quarenta e sete reais e cinquenta e dois centavos). II - Com as alterações ora autorizadas, haverá redução de R$ 0,97 (noventa e sete centavos) sobre o valor atual do contrato, que passará de R$ 25.744.741,81 (vinte e cinco milhões, setecentos e quarenta e quatro mil, setecentos e quarenta e um reais e oitenta e um centavos) para R$ 25.744.740,84 (vinte e cinco milhões, setecentos e quarenta e quatro mil, setecentos e quarenta reais e oitenta e quatro centavos).III - O Cronograma Físico-Financeiro passa a ser conforme previsto na referida Proposta de Aditivo.IV - LAVRE-SE o competente termo de aditamento, nos moldes da minuta anexada sob doc. SEI nº 167455541, que aprovo.V - PUBLIQUE-SE e, a seguir, encaminhe-se à Divisão de Contabilidade (SAF/DC) para as anotações pertinentes no empenho e, após, à Divisão de Compras e Contratos (SAF/DCC) para formalização do Termo de Aditamento e coleta de assinaturas.\nAnexo I (Número do Documento SEI)\n167627374\nData de Publicação\n28/10/2026",
+  "tipo": "ato",
+  "titulo": "DespachoSEI: 6021.2024/0070335-1 INTERESSADA: Procuradoria Geral do Município - Coordenadoria de Inovação Tecnológica (PGM/CIT).OBJETO: Contrato nº 015/PGM/2024 - EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A. Prestação de serviços técnicos especializado",
+  "unidade": "PGM/CGGM/SAF/Divisão de Compras e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?R5tL2MyWFa1QUxR750or0D4MdV7-NZyFe4FIDZjA_PSW7L-RngGfBEDGSH3kXUSJrEf5cGYs6Uuk8F9j_3iJR0Trsct5ADJROhEFb9npAt2sFdqJqAQoff_7OBSiWhqd",
+  "url_pdf": null,
+  "valor": null
+}

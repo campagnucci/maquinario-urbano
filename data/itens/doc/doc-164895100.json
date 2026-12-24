@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata do pagamento de serviços de tecnologia contratados junto à PRODAM, mas é um pagamento por serviço já prestado, sem mudança de regra, uso novo ou dado pessoal envolvido.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura reconheceu uma dívida de R$ 429 mil com a PRODAM, a empresa municipal de tecnologia, por serviços de dezembro de 2025 que foram pagos fora do prazo. Também abriu uma apuração interna para entender por que a conta foi processada dessa forma.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:47:37-03:00",
+  "data": "2026-10-01",
+  "documento": "164895100",
+  "edicao": "Ano 71 / 249 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-164895100",
+  "orgao_autor": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "referencia": "Despacho Ratificação · doc. 164895100 · Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Ratificação",
+  "texto": "7010.2026/0003708-0\nI - À vista dos elementos constantes dos autos, em especial do ateste da execução dos serviços e do recebimento da documentação, conforme documento 160473460, da manifestação da Supervisão de Execução Orçamentária e Financeira sob doc. 164837127, com fundamento no art. 37 da Lei Federal nº 4.320/1964, no art. 3º do Decreto Municipal nº 57.630/2017 e no art. 30 do Decreto Municipal nº 64.904/2026, RATIFICO, o reconhecimento da Despesa de Exercícios Anteriores, no valor de R$ 429.374,65 (quatrocentos e vinte e nove mil, trezentos e setenta e quatro reais e sessenta e cinco centavos), em favor da Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP S/A, referente aos serviços prestados no período de 01/12/2025 a 31/12/2025, no âmbito do Contrato n. 005/2024/SMDET, objeto da Nota Fiscal n. 48.732 (160354209).\nII - DETERMINO, sem prejuízo do reconhecimento da despesa e de seu regular processamento, a abertura de apuração preliminar, em procedimento próprio, destinada à verificação das circunstâncias que deram causa ao processamento da despesa como DEA, inclusive quanto à cronologia da medição, validação, aceite, faturamento e demais atos administrativos pertinentes, bem como à identificação, se for o caso, de eventual responsabilidade.\nIII - Publique-se.\nIV - Providências posteriores:\na-) Remetam-se os autos ao DAF, para prosseguimento das providências orçamentárias e financeiras cabíveis relativas à DEA; e\nb) À CAP, para adoção das providências necessárias à instauração e regular processamento da apuração preliminar, com a juntada das peças estritamente necessárias à compreensão dos fatos.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos constantes dos autos, em especial do ateste da execução dos serviços e do recebimento da documentação, conforme documento 160473460, da manifestação da Supervisão de Execução Orçamentária e Financeira sob doc. 164837127, com fundamento no art. 37 da Lei Federal nº 4.320/196",
+  "unidade": "Gabinete do Secretário",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BMyOEnGF3n-43Jm3kRJ9RTv2nHYmAOABAaCzuBodQ6GXDP62OPfprLs3mXIVMrOgirE0qk2QopjWEII_3rOTmhmHX0HwKKX1b_g2MGJK8z3uK-mFbDioGR8ELlTYhE0B",
+  "url_pdf": null,
+  "valor": null
+}

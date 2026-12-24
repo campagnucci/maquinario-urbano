@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "É contratação nova de TI que armazena dados de órgão municipal em nuvem de terceiros, com exigências de segurança, mas sem valor informado e com efeito limitado ao próprio órgão.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Obras vai contratar uma empresa para guardar cópias de segurança dos seus servidores em nuvem, com pelo menos 25 TB. Este comunicado responde dúvidas dos interessados sobre a licitação, como onde os dados ficarão e quais certificados de segurança serão exigidos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:47:46-03:00",
+  "data": "2026-10-02",
+  "documento": "166211845",
+  "edicao": "Ano 71 / 250 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "datacenter",
+      "data center",
+      "nuvem",
+      "seguranca da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166211845",
+  "orgao_autor": "São Paulo Obras",
+  "referencia": "Comunicado · doc. 166211845 · São Paulo Obras",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "PREGÃO ELETRÔNICO n.º 04/2026\nPROCESSO SEI n.º 7910.2026/0001380-0\nOBJETO: Contratação de empresa especializada para contratação de solução corporativa de backup em nuvem privada (saas), incluindo armazenamento, licenciamento, implantação, suporte, manutenção e garantia, conforme especificações constantes do Anexo I - Termo de Referência, deste Edital.\nBOLETIM DE ESCLARECIMENTO Nº 01\nPergunta 1:\nSoftware de gestão \"de propriedade da contratada\"\nO Termo de Referência (Anexo I) dispõe que \"o software de gestão do backup deve ser de propriedade da contratada\". A exigência se refere à titularidade da propriedade intelectual do software, ou é atendida por solução de mercado licenciada em nome da contratada, fornecida por fabricante com o qual ela mantenha parceria, sendo a contratada responsável pela operação, pelas melhorias contínuas e pelo atendimento das demandas pontuais?\nResposta: Solução de mercado com licenças em nome da contratada\nPergunta 2:\nDrive \"proprietário\" para mapeamento\nA Minuta de Contrato (Anexo II, item 5.1.4.1) dispõe que \"A Contratada deve possuir um drive proprietário para acesso via mapeamento\". Esse requisito é atendido pelo agente ou cliente de mapeamento de rede da própria solução ofertada, licenciado à contratada?\nResposta: Precisa ser de propriedade/licenciado da contratada\nPergunta 3:\n\"Datacenter Tier III (IBM)\"\nO Termo de Referência indica como local dos dados \"Datacenter Tier III (IBM)\" no Brasil.\n(a) A menção a \"IBM\" exige data center ou infraestrutura de um fornecedor específico, ou apenas descreve o ambiente de referência?\nResposta: Ambiente com nível Tier III\n(b) Exige-se certificação formal de Tier por entidade certificadora? Se sim, qual, e em que momento é comprovada: proposta, habilitação, assinatura ou execução?\nResposta: Exige que o ambiente tenha essa certificação para atender ao item acima no que tange a disponibilidade, proposta\n(c) É aceito data center próprio da contratada, localizado no Brasil, projetado e operado em padrão Tier III ou superior?\nResposta: Sim\nPergunta 4:\nCertificados de segurança e ISO 27001.\nO Termo de Referência menciona \"Certificados de segurança do ambiente Datacenter\" e, entre as obrigações da contratada, \"ISO 27001\". Quais certificados são exigidos? Recaem sobre a licitante, sobre o data center ou sobre o fabricante da solução? São condição de habilitação ou de aceitação da proposta, ou obrigação a ser observada durante a execução? É aceita comprovação de controles equivalentes de segurança da informação?\nResposta: DataCenter.\nPergunta 5:\nInfraestrutura \"baremetal\" dedicada\nO Termo de Referência exige que \"A infraestrutura deve ser baseada em baremetal com máquinas dedicadas exclusivamente da empresa contratada, para processar o ambiente da SPObras\". O entendimento correto é de servidores físicos dedicados exclusivamente à SPObras, no data center da contratada, sem compartilhamento com outros clientes? O armazenamento também precisa ser físico e exclusivo, ou basta segregação lógica e criptográfica sobre discos dedicados?\nResposta: Basta segregação lógica criptografada\nPergunta 6:\nDimensionamento\nQuanto a \"Capacidade contratada: Mínimo 25 TB, com possibilidade de expansão\", solicita-se informar:\n(a) se os 25 TB são capacidade útil de armazenamento ou volume de dados protegidos (antes de deduplicação e compressão);\nResposta: Capacidade útil\n(b) a política de retenção e o número de versões esperados;\nResposta: Backup total + incremental com suas 5 versões, sendo configurável mais versões de acordo com demandas\n(c) a quantidade atual de servidores, máquinas virtuais, estações de trabalho e usuários a proteger;\nResposta: 10 Servidores físicos e\n06 Servidores virtuais, os backups serão feitos somente dos servidores.\n(d) a banda do link de internet da SPObras disponível para as rotinas de backup e restauração. Esses dados são necessários à formulação de preço e à aferição do RPO e do RTO exigidos.\nResposta: Temos um link redundante, de 300 Mbps.\nPergunta 7:\nO Edital relaciona como Anexo I o \"Termo de Referência - Especificações Técnicas, Condições de Prestação do Serviço, Planilhas\", e o Termo de Referência prevê o aceite mediante o \"Checklist de Aceitação (Anexo I)\". As Planilhas e o Checklist de Aceitação não constam dos arquivos publicados no PNCP. Solicita-se a sua disponibilização.\nResposta: Desconsiderar\nPergunta 8:\nO Edital (item 1) fundamenta o certame na Lei Federal nº 14.133/2021 e no Decreto Municipal nº 62.100/2022. A Minuta de Contrato fundamenta a contratação no Regulamento Interno de Licitações e Contratos da São Paulo Obras - SPObras e na aplicação subsidiária da Lei Federal nº 13.303/2016. Qual regime rege o contrato, inclusive quanto a sanções e recursos?\nResposta: Para efetuarmos o Pregão Eletrônico, O sistema Compras-Gov é somente com a Lei 14.133/21, e nossa empresa por ser publica da sociedade de economia mista se utiliza da Lei 13.303/2016.\nPergunta 9:\nQualificação técnica.\nO item 11.5.4, \"a\", exige atestado de \"fornecimento anterior pertinente e compatível com o objeto desta licitação, independentemente de quantitativos\". Será aceito atestado de prestação de serviço de backup ou armazenamento de dados em nuvem, ainda que com solução ou fabricante diferente do ofertado?\nResposta: Sim, poderá ser apresentado um atestado referente a uma solução diferente daquela que está sendo ofertada pelo licitante, que sejam compatíveis com as práticas profissionais de mercado.\nPergunta 10:\nCanal, horário e tratamentode ME/EPP\n(a) O item 4.1 determina o envio dos esclarecimentos para licitacoes@spobras.sp.gov.br, e o item 4.3.1 dispõe que \"Não serão respondidos os pedidos de esclarecimento por email\". Entende-se que o pedido é enviado pelo e-mail do item 4.1 e que a resposta não vem por e-mail, sendo publicada no Diário Oficial da Cidade e no Compras.gov.br, como \"Boletim de Esclarecimentos\" (item 4.3). O entendimento está correto?\nResposta: Sim está correto.\n(b) A sessão está marcada para 13/10/2026 às 9h30 no Edital, e o PNCP registra 9h25 como encerramento do recebimento de propostas. Confirma-se o horário-limite para cadastro das propostas?\nResposta: Sim, colocar no máximo até 9h20, caso queira colocar em cima da hora e não perder o horário que as vezes não estão ajustados com o de São Paulo.\n(c) A capa indica \"PREFERÊNCIA ME/EPP/EQUIPARADAS: (NÃO)\". Confirma-se que se aplicam o empate ficto (item 8.8.1) e a regularização fiscal tardia (item 11.7.1.1) previstos na LC 123/2006?\nResposta: Sim\nPergunta 11:\nImplantação e treinamento\nAs etapas de implantação e o \"Treinamento (administrador + usuários)\" (Termo de Referência, item 5) devem ser realizados presencialmente em São Paulo ou podem ser remotos?\nResposta: Pode ser remoto.",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada para contratação de solução corporativa de backup em nuvem privada (saas), incluindo armazenamento, licenciamento, implantação, suporte, manutenção e garantia, conforme especificações constantes do Anexo I - Termo de Referência, deste Edital.",
+  "unidade": "Gerência de Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?1H5YdRFezJmhKd4yq27T5MncCae7wIMmwJWrvTN5BdsRUtk_AlucGAMlu9ASn_hETNu2R7N-SlzYsZ1lvUzmxkTQ66-20zONIob4Me3sSf2P4pzD16hGdD4VtUmgrKFl",
+  "url_pdf": null,
+  "valor": null
+}

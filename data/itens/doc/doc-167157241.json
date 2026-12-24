@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de gasto da prefeitura com serviços de TI, mas é um remanejamento genérico de orçamento, sem política tecnológica identificada.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Controladoria Geral do Município remaneja R$ 129 mil de outras despesas para pagar serviços de tecnologia da informação e manutenção de sistemas internos. É um ajuste de orçamento de rotina, sem mudança de regras ou de serviços para o público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:49:35-03:00",
+  "data": "2026-10-21",
+  "documento": "167157241",
+  "edicao": "Ano 71 / 269 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167157241",
+  "orgao_autor": "Controladoria Geral do Município",
+  "original": {
+    "texto": "PORTARIA CONTROLADORIA GERAL DO MUNICÍPIO Nº 09 DE 19 DE OUTUBRO DE 2026.\nAbre Crédito Adicional de R$ 129.313,60 (Cento e Vinte e Nove Mil e Trezentos e Treze Reais e Sessenta Centavos) de acordo com a Lei nº 18.377/2025.\nO Controlador Geral da Controladoria Geral do Município, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64.904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da Controladoria Geral do Município,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 129.313,60(Cento e Vinte e Nove Mil e Trezentos e Treze Reais e Sessenta Centavos), às seguintes dotações do orçamento vigente:\nCÓDIGO\nNOME\nNOME\n32.10.04.122.4001.2100\nAdministração da Unidade\n33903300.00.1.500.9001.1\nPassagens e Despesas com Locomoção\n5.000,00\n32.10.04.126.4001.2171\nManutenção e Operação de Sistemas de Informação e Comunicação\n33904000.00.1.500.9001.1\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n124.313,60\n129.313,60\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO\nNOME\nNOME\n32.10.04.122.4001.2100\nAdministração da Unidade\n33903900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n129.313,60\n129.313,60\nArtigo 3º Este(a) portaria entrará em vigor na data de sua publicação.\nDANIEL FALCÃO\nCONTROLADOR GERAL DO MUNICÍPIO",
+    "titulo": "PORTARIA CONTROLADORIA GERAL DO MUNICÍPIO Nº 09 DE 19 DE OUTUBRO DE 2026."
+  },
+  "referencia": "Portaria · doc. 167157241 · Controladoria Geral do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA CONTROLADORIA GERAL DO MUNICÍPIO Nº 09 DE 19 DE OUTUBRO DE 2026.\nAbre Crédito Adicional de R$ 129.313,60 (Cento e Vinte e Nove Mil e Trezentos e Treze Reais e Sessenta Centavos) de acordo com a Lei nº 18.377/2025.\nO Controlador Geral da Controladoria Geral do Município, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64.904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da Controladoria Geral do Município,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 129.313,60(Cento e Vinte e Nove Mil e Trezentos e Treze Reais e Sessenta Centavos), às seguintes dotações do orçamento vigente:\nCÓDIGO\nNOME\nNOME\n32.10.04.122.4001.2100\nAdministração da Unidade\n33903300.00.1.500.9001.1\nPassagens e Despesas com Locomoção\n5.000,00\n32.10.04.126.4001.2171\nManutenção e Operação de Sistemas de Informação e Comunicação\n33904000.00.1.500.9001.1\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n124.313,60\n129.313,60\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO\nNOME\nNOME\n32.10.04.122.4001.2100\nAdministração da Unidade\n33903900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n129.313,60\n129.313,60\nArtigo 3º Este(a) portaria entrará em vigor na data de sua publicação.\nDANIEL FALCÃO\nCONTROLADOR GERAL DO MUNICÍPIO",
+  "tipo": "ato",
+  "titulo": "Portaria controladoria geral do município nº 09 de 19 de outubro de 2026.",
+  "unidade": "Divisão de Execução Orçamentária e Financeira",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?XKEJa9nH6QEaOXwqz9rYezeF039C4m_DHXLCHSxEbCrn3vtxgUT57CAqqcU8xyB4ZRHZi6y3lHzFPCoe3YnyE8Z5o4rnknhYn1NhRON1cC3PxIqLfWd2ZHtZ7n6N1j2X",
+  "url_pdf": null,
+  "valor": null
+}

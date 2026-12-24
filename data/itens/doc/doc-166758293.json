@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de serviços de TI pelo poder público, mas se trata de sustentação genérica de sistemas e redes, sem novo uso de dados pessoais nem de inteligência artificial.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Cohab-SP contratou direto a Prodam, empresa de tecnologia da prefeitura, por R$ 1,88 milhão em 30 meses para manter seus sistemas, redes, internet interna e data center. É manutenção de rotina da infraestrutura de TI, sem sinal de vigilância ou novo uso de dados pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:12-03:00",
+  "data": "2026-10-27",
+  "documento": "166758293",
+  "edicao": "Ano 71 / 275 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "TIC",
+      "tecnologia da informacao",
+      "data center",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166758293",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorizatório · doc. 166758293 · Companhia Metropolitana de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "DESPACHO AUTORIZATÓRIO\n1. À vista das informações constantes do Processo SEI nº 7610.2026/0003355-9, e considerando os elementos apresentados pela Diretoria Administrativa e o parecer jurídico que acolho, AUTORIZO, com fundamento no caput do artigo 30 da Lei Federal nº 13.303/2016, combinado com o caput do artigo 108 do RILC da COHAB-SP e com o artigo 12 do Decreto Municipal nº 57.653/2017, a contratação direta, por inexigibilidade de licitação, da EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S.A., inscrita no CNPJ sob o nº 43.076.702/0001-61, para prestação de serviços técnicos especializados de Sustentação e Melhorias de Tecnologia da Informação e Comunicação - TIC para a COHAB-SP, abrangendo: Sistemas de Informação; Serviços de Redes e Conectividades; Soluções de Serviços de Comunicação / SD-WAN e Rede Aura; e Data Center / Colocation e Gerenciamento de Acesso, pelo prazo de 30 (trinta) meses, ao valor total estimado de R$ 1.881.318,60 (um milhão, oitocentos e oitenta e um mil, trezentos e dezoito reais e sessenta centavos). Em decorrência, emita-se a respectiva Nota de Empenho, observando-se o Princípio da Anualidade, onerando a dotação orçamentária nº 83.00 83.10. 16.126.4001.2.171. 3.3.90.40.00 09.1.501.9001 0;\n2. À GJADM, para publicação deste despacho;\n3. À GPCFI, para emissão da competente Nota de Empenho; e\n4. À GJADM, para a formalização do Contrato.",
+  "tipo": "ato",
+  "titulo": "1. À vista das informações constantes do Processo SEI nº 7610.2026/0003355-9, e considerando os elementos apresentados pela Diretoria Administrativa e o parecer jurídico que acolho, AUTORIZO, com fundamento no caput do artigo 30 da Lei Federal nº 13.303/2016, combinado com o caput do artigo 108 do R",
+  "unidade": "SUJUR/Gerência Jurídica Administrativa/PROCURADOR D",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JKtLcWs54WTznNf-VCR-RpMgTXuxCXuiFzGCl3g18V8gTNBOLvg4FFm-1cLxb7RmZdmxRU2eKL7NHh4gxAplOj8tHlJVUNTiqBONpXttritnw7Vv9YX81iqd5JKLGpUh",
+  "url_pdf": null,
+  "valor": null
+}

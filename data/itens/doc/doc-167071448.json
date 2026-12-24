@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI com software de gestão, mas trata de impressão e digitalização de rotina, sem uso de dados pessoais em larga escala nem vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Agência Reguladora contratará uma empresa para alugar e manter 10 impressoras e copiadoras, com software de controle de uso, por 48 meses. É tecnologia comum de escritório, com pouco impacto direto sobre os cidadãos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:49:06-03:00",
+  "data": "2026-10-16",
+  "documento": "167071448",
+  "edicao": "Ano 71 / 264 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "digitalizacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167071448",
+  "orgao_autor": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "referencia": "Comunicado (NP) · doc. 167071448 · Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Comunicado (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nPREGÃO ELETRÔNICO Nº: 001/SP-REGULA/2026 PROCESSO: 9310.2026/0001173-8 CRITÉRIO DE JULGAMENTO: MAIOR DESCONTO OBJETO: O presente Termo de Referência tem como objeto Contratação de empresa especializada na prestação de serviços de impressão, digitalização de documentos e reprografia corporativa (outsourcing de impressão), com disponibilização, instalação e manutenção de 10 (dez) equipamentos físicos ? sendo 9 (nove) multifuncionais policromáticas A3 e 1 (uma) impressora de cartões ?, instalação de software de gerenciamento e bilhetagem, inventário, contabilização e prestação de serviços de manutenção preventiva e corretiva, com substituição de peças, componentes e materiais, fornecimento e reposição de suprimentos e consumíveis novos, originais ou homologados/certificados pelo fabricante dos equipamentos, inclusive papel, cartões PVC e ribbons, pelo prazo de 48 (quarenta e oito) meses, para atender à Agência Reguladora de Serviços Públicos do Município de São Paulo - SP Regula, com fundamento na Lei Federal nº 14.133/2021.PUBLICAÇÃO DE ESCLARECIMENTOS.\nAnexo I (Número do Documento SEI)\n167071348\nData de Publicação\n16/10/2026",
+  "tipo": "ato",
+  "titulo": "PREGÃO ELETRÔNICO Nº: 001/SP-REGULA/2026 PROCESSO: 9310.2026/0001173-8 CRITÉRIO DE JULGAMENTO: MAIOR DESCONTO OBJETO: O presente Termo de Referência tem como objeto Contratação de empresa especializada na prestação de serviços de impressão, digitalização de documentos e reprografia corporativa (outs",
+  "unidade": "Licitação e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?_FCvZkS8DU0nbQpPOhA4fIHrTAkQMoK26hGG1cvC7TNHtjD4YbaNzh6Gyew22nxFYpdpv0F_E6sajnYaJ0Kg53Hz7B1hJ7_oBFmtuNw6xG35dksQluasMcZUYFZfHbQ4",
+  "url_pdf": null,
+  "valor": null
+}

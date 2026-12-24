@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de telefonia e internet móvel pela prefeitura, mas o ato só corrige datas de um contrato de infraestrutura de rotina, sem mudar serviços ao público nem dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura do Ipiranga corrigiu o prazo de um contrato com a operadora TIM para celulares, chips e internet móvel 5G. O contrato passa a valer de 27/09/2026 a 26/09/2027, podendo ser prorrogado até cinco anos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:32-03:00",
+  "data": "2026-10-29",
+  "documento": "167841206",
+  "edicao": "Ano 71 / 279 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "banda larga",
+      "5G"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167841206",
+  "orgao_autor": "Subprefeitura do Ipiranga",
+  "referencia": "Outras (NP) · doc. 167841206 · Subprefeitura do Ipiranga",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nApostilamento Contratual\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE APOSTILAMENTO Nº 001/SUB-IP/2026 PROCESSO ELETRÔNICO Nº 6039.2026/0003264-5CONTRATANTE: PMSP / SUBPREFEITURA IPIRANGA CONTRATADA: TIM S/A.TERMO DE CONTRATO Nº 027/SUB-IP/2026OBJETO: Prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda larga móvel sem fio e encaminhamento de ligações de longa distância (STFC-LD), de acordo com as normas e regulamentos expedidos pela ANATEL, com a disponibilização de MICRO SIM CARDS ou NANO SIM CARDS GSM, com serviço móvel de tecnologia 5G ou superior e de terminais móveis em regime de comodato, com serviço móvel de tecnologia 5G ou superior, conforme condições e exigências estabelecidas no Anexo I - Termo de Referência.OBJETO DO APOSTILAMENTO: CORREÇÃO DA CLÁUSULA TERCEIRA - DO PRAZO CONTRATUAL CLÁUSULA PRIMEIRA 1.1. O presente Termo de Apostilamento tem por objeto corrigir a vigência do Termo do Contrato n° 027/SUB-IP/2026.1.1.1. A cláusula terceira passa a ter a seguinte redação: CLÁUSULA TERCEIRA - DO PRAZO CONTRATUAL 3.1 O prazo de execução do contrato terá duração de 12 meses, de 27/09/2026 (inclusive) a 26/09/2027, podendo ser prorrogado sucessivamente até o prazo limite de 05 (cinco) anos, na forma do artigo 106 caput e parágrafo 2º da Lei Federal n° 14.133, de 2021, e do artigo 116 do Decreto Municipal n.º 62.100, de 2022, desde que haja concordância das partes e a contratada haja cumprido satisfatoriamente suas obrigações, bem como a pesquisa prévia revele que os preços são compatíveis com os de mercado.\nAnexo I (Número do Documento SEI)\n167837569\nData de Publicação\n29/10/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE APOSTILAMENTO Nº 001/SUB-IP/2026 PROCESSO ELETRÔNICO Nº 6039.2026/0003264-5CONTRATANTE: PMSP / SUBPREFEITURA IPIRANGA CONTRATADA: TIM S/A.TERMO DE CONTRATO Nº 027/SUB-IP/2026OBJETO: Prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda larga móv",
+  "unidade": "Unidade de Compras",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?oEt8Mw5S6FGtNDIvnYdsmwwxnwomJTMlZWCm_f1sFbFnWQY72n6fjmMUmg-7gyVZlK54arykoGnMX3CytQ8SDjVFHPcAxxQSQInS4gTUT_pUpwIYDbZuJr1Xn1Fk8YOe",
+  "url_pdf": null,
+  "valor": null
+}

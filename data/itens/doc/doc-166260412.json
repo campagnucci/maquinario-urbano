@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de infraestrutura de TI comum, sem uso de vigilância, dados pessoais ou IA, e sem contrato, por isso entra no radar só como registro de compra de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria do Verde e do Meio Ambiente tentou comprar servidores de rede para processar dados, mas a licitação fracassou porque nenhuma empresa aceitou o preço de referência. Não há contrato assinado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:47:55-03:00",
+  "data": "2026-10-05",
+  "documento": "166260412",
+  "edicao": "Ano 71 / 251 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166260412",
+  "orgao_autor": "Secretaria Municipal do Verde e do Meio Ambiente",
+  "referencia": "Ata da Licitação (NP) · doc. 166260412 · Secretaria Municipal do Verde e do Meio Ambiente",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Ata da Licitação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nATA DA SESSÃO PÚBLICA PREGÃO ELETRÔNICO Nº 011/SVMA/2026 COMPRASGOV Nº 412/2026 PROCESSO ADMINISTRATIVO Nº 6027.2026/0004642-0 OBJETO: Aquisição de servidores de rack, incluindo fornecimento, instalação, configuração e garantia com atendimento on-site, destinados ao processamento de dados e suporte às atividades de Tecnologia da Informação da Secretaria Municipal do Verde e do Meio Ambiente SVMA, conforme condições e exigências estabelecidas no Termo de Referência (Anexo II deste Edital). Ao vigésimo nono dia do mês de Setembro de 2026 às 10:00 horas, reuniram-se a Pregoeira Raquel Oliveira da Silva e respectivo(s) membro(s) da equipe de apoio: Ana Carolina Garcia Barros, Andreia Marcelino Moreira e Luzia Kazuyo Lemmi para realizar os procedimentos do Pregão Eletrônico nº 011/SVMA/2026 comprasgov 412/2026, conforme relatórios informados abaixo.Ressalta-se que, não houve impugnação e os pedidos de esclarecimentos foram respondidos conforme SEI 165624958.Participaram deste pregão eletrônico, 06 (seis) empresas do ramo.A empresa V. DE MELO A. NEGOCIOS DF CNPJ: 47.104.689/0001-68 foi convocada para envio da Proposta mas foi desclassificada pois não anexou o arquivo, em seguida foi convocada para negociação a empresa T.D.A.S. CNPJ: 49.264.057/0001-97 pois sua oferta estava exatamente igual nosso valor referencial, após a recusa a empresa foi convocada para envio da proposta e desclassificada pelo mesmo motivo da anterior, não anexou o arquivo. As demais empresas foram convocadas para negociação na ordem de sua classificação, mas todas foram desclassificadas porque nenhuma aceitou reduzir sua oferta, que estava acima do nosso valor referencial.Assim, o objeto foi fracassado, conforme Relatório de Julgamento da Sessão Pública, SEI 166108722.Não houve registro de intenção de recurso.Nada mais havendo, eu Raquel Oliveira da Silva, lavrei a presente Ata, que lida e achada conforme, segue assinada por mim e pelos membros presentes da Comissão, instituída pela Portaria nº 045/SVMA.G/2023 (SEI 164796712).\nAnexo I (Número do Documento SEI)\n166157467\nData de Publicação\n05/10/2026",
+  "tipo": "ato",
+  "titulo": "ATA DA SESSÃO PÚBLICA PREGÃO ELETRÔNICO Nº 011/SVMA/2026 COMPRASGOV Nº 412/2026 PROCESSO ADMINISTRATIVO Nº 6027.2026/0004642-0 OBJETO: Aquisição de servidores de rack, incluindo fornecimento, instalação, configuração e garantia com atendimento on-site, destinados ao processamento de dados e suporte ",
+  "unidade": "Comissão Permanente de Licitação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?b6kiz0YRHiV7CKNvO30uKu-3UIiVpKrUYwQt0N11SPc_Jn1dNMUpkZRxQNt9-O4aQQ7F8bzpajdNLk1W-YUOPD8QXLXnEuT_3i2ysVjNQgpw5VAjKXlUIWr19oyj8aug",
+  "url_pdf": null,
+  "valor": null
+}

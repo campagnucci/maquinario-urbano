@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI pelo poder público, mas de ferramentas de desenvolvimento de baixo valor e sem impacto direto sobre os direitos ou serviços de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou por R$ 73,9 mil licenças de programas usados por equipes que desenvolvem sistemas internos, pelo prazo de 12 meses. É uma compra comum de ferramentas de software, sem uso de dados pessoais nem de inteligência artificial.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:57-03:00",
+  "data": "2026-10-15",
+  "documento": "166892763",
+  "edicao": "Ano 71 / 263 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "sistemas de informacao",
+      "desenvolvimento de sistema*",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166892763",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 166892763 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n39/2026\nContratado(a)\nCYBER WAN TECNOLOGIA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n47.247.764/0001-40\nData da Assinatura\n13/10/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO CONTRATO Nº 39/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: CYBER WAN TECNOLOGIA LTDA CNPJ: 47.247.764/0001-40 OBJETO DO CONTRATO: Contratação de Licenças de softwares para o ciclo de desenvolvimento de sistemas de informação, abrangendo as ferramentas JetBrains All Products Pack, Telerik DevCraft Ultimate, Figma Full Seat, Docker Desktop, Mailtrap Email Sandbox, AjTek WSUS Automated Maintenance (WAM) e Softerra LDAP Administrator, com garantia, atualizações e suporte técnico pelo período de 12 (doze) meses. VALOR CONTRATUAL: R$ 73.892,00 DOTAÇÃO: 77.10.01.126.4002.2818.3390.40 PROCESSO TC/005575/2026 PRAZO DE VIGÊNCIA: 12 (doze) meses DATA DA ASSINATURA: 13/10/2026\nData de Publicação\n15/10/2026\nÍntegra do Contrato (Número do Documento SEI)\n166892651",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO CONTRATO Nº 39/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: CYBER WAN TECNOLOGIA LTDA CNPJ: 47.247.764/0001-40 OBJETO DO CONTRATO: Contratação de Licenças de softwares para o ciclo de desenvolvimento de sistemas de informação, abrangendo as ",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5lLTQ0eIVAoqnz4uRs0HqpE2LKs31AvYHxLzwQRLAVpUlLqI6VlgSIAfisWJLsQRbOCNqYrTm7J9fj9mLr_Oij8LwNfpt-E1qZ4w7PqSevWTaGlQ0vX7d_Kvdmq1u1ky",
+  "url_pdf": null,
+  "valor": null
+}

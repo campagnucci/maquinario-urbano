@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra pública de serviços de TI, mas se trata de sustentação genérica de sistemas internos e de um reempenho de rotina, sem efeito direto sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Governo cancelou e refez a reserva de R$ 3,77 milhões para a Prodam manter e desenvolver sistemas internos, redes, conexão e o datacenter do órgão em 2026. É uma despesa de rotina de tecnologia, sem mudança direta nos serviços ou nos dados dos moradores.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:04-03:00",
+  "data": "2026-10-26",
+  "documento": "167555518",
+  "edicao": "Ano 71 / 274 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao",
+      "datacenter",
+      "Prodam",
+      "conectividade",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167555518",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Outras (NP) · doc. 167555518 · Secretaria de Governo Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatorio\nSíntese (Texto do Despacho)\nPROCESSO N°: 6011.2025/0001368-9INTERESSADOS: SGM/CAF/DTIASSUNTO: Cancelamento e Emissão de Empenho - EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S.A. 1. À vista dos elementos contidos no processo, especialmente a informação sob documento nº 167372528, AUTORIZO, com base na delegação de competência promovida pela Portaria nº 219/2018-SGM, observadas as formalidades legais e cautelas de estilo, o cancelamento do saldo das Notas de Empenho nº 24.155/2026 e nº 24.176/2026 no valor de R$ 3.766.844,93 (três milhões, setecentos e sessenta e seis mil oitocentos e quarenta e quatro reais e noventa e três centavos), emitidas em favor de EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S.A., inscrita no CNPJ sob nº 43.076.702/0001-61, cujo objeto é a contratação de empresa para prestação de serviço técnico especializado de Tecnologia da Informação e Comunicação e de consultoria, abrangendo manutenção, sustentação e desenvolvimento dos sistemas de informação corporativos, redes e conectividade, telecomunicações, gerenciamento de contratações de terceiros e datacenter para a Secretaria de Governo Municipal, conforme especificações do Termo de Referência constante no Edital e AUTORIZO, consequentemente, a emissão de Nota de Empenho no valor de R$ 3.766.844,93 (três milhões, setecentos e sessenta e seis mil oitocentos e quarenta e quatro reais e noventa e três centavos), onerando as dotações orçamentárias nº 26.10.04.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0 e 11.20.04.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0, para fins de sua utilização no exercício financeiro de 2026.\nAnexo I (Número do Documento SEI)\n167402396\nData de Publicação\n26/10/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO N°: 6011.2025/0001368-9INTERESSADOS: SGM/CAF/DTIASSUNTO: Cancelamento e Emissão de Empenho - EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S.A. 1. À vista dos elementos contidos no processo, especialmente a informação sob documento nº 167372528, AUT",
+  "unidade": "Departamento de Compras, Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?qFYF_mFjYCkD2AsDb6DLUnZWz0M2H8yKctmJ1hFwLTQ9kKchL5dlVDF4m1Y8NYf8qT5KoOqfCV9j2pPS2nqXXD6QElBmSzt-o8ivtuYkQ7s4JALK-_nY7_8lV1X4h0NP",
+  "url_pdf": null,
+  "valor": null
+}

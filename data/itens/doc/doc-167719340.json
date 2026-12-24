@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra de tecnologia pelo poder público, mas de material comum de escritório e infraestrutura, sem componente de vigilância, dados pessoais ou IA.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana abriu uma licitação para comprar cabos, equipamentos de proteção elétrica, HDs externos e projetores usados em seus computadores e na rede interna. É compra de material de informática de rotina, sem uso de dados pessoais ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:22-03:00",
+  "data": "2026-10-28",
+  "documento": "167719340",
+  "edicao": "Ano 71 / 277 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "computador*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167719340",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Comunicado (NP) · doc. 167719340 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Comunicado (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nCOMUNICADO DE ABERTURA DE LICITAÇÃO Acha-se aberta na SECRETARIA MUNICIPAL DE SEGURANÇA URBANA, licitação na modalidade PREGÃO ELETRÔNICO N° 926079-107/2026 - Processo SEI nº 6029.2026/0013046-4, de participação AMPLA/RESERVADA E EXCLUSIVA, com dada prevista para o dia 12/11/2026 às 09h00, cujo objeto é Aquisição de materiais de informática para manutenção de rede lógica, atualização e proteção elétrica de computadores, unidades de armazenamento externos e exibição/projeção de imagens para unidades de estrutura organizacional da Secretaria Municipal de Segurança Urbana - SMSU, da cidade de São Paulo, conforme especificações constantes do Anexo I deste Edital. EMBASAMENTO LEGAL: O procedimento licitatório e os atos dele decorrentes observarão as disposições da Lei Federal nº 14.133/21, do Decreto Municipal nº 62.100/2022, Decreto Municipal nº 56.475/2015 e da Complementar nº 123/2006, alterada pela Lei Complementar nº 147/2014, e das demais normas complementares aplicáveis. Links de acesso:www.gov.br/compras/pt-brhttps://diariooficial.prefeitura.sp.gov.br/md_epubli_controlador.php?acao=inicio Id contratação PNCP: 05245375000135-1-000038/2026\nAnexo I (Número do Documento SEI)\n167717918\nData de Publicação\n28/10/2026",
+  "tipo": "ato",
+  "titulo": "COMUNICADO DE ABERTURA DE LICITAÇÃO Acha-se aberta na SECRETARIA MUNICIPAL DE SEGURANÇA URBANA, licitação na modalidade PREGÃO ELETRÔNICO N° 926079-107/2026 - Processo SEI nº 6029.2026/0013046-4, de participação AMPLA/RESERVADA E EXCLUSIVA, com dada prevista para o dia 12/11/2026 às 09h00, cujo obje",
+  "unidade": "DCC - Licitações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6bt0DKEPNqxj0aF7NpxRBslEpXQK9Uit8tFTIZnPwDsr39A66VVAu1FM1dAZ95Od1O8UkVRoxWyfM-wSuid5rABDW9naE_EDQR_HhRl3gF8HEwm-w1zxCCsJ_tBJsxDc",
+  "url_pdf": null,
+  "valor": null
+}

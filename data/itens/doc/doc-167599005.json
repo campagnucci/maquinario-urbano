@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra de tecnologia por um órgão de segurança, mas o despacho não detalha o objeto, e a relevância fica baixa até que o edital mostre se há câmeras, biometria ou outros sistemas de vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura abre uma licitação para comprar equipamentos eletrônicos e acessórios para a Guarda Civil Metropolitana, por meio de uma ata de preços. O texto não diz quais equipamentos serão comprados, então não dá para saber se incluem câmeras ou outras ferramentas de vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:12-03:00",
+  "data": "2026-10-27",
+  "documento": "167599005",
+  "edicao": "Ano 71 / 275 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167599005",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Despacho · doc. 167599005 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I - No exercício das atribuições a mim conferidas por lei e pelos atos regulamentares vigentes, à vista dos elementos que instruem o processo administrativo nº 6029.2026/0007299-5, com fundamento na Lei Federal nº 14.133/2021 e no Decreto Municipal nº 62.100/2022, acolho o parecer da Assessoria Jurídica e AUTORIZO a abertura de procedimento licitatório na modalidade Pregão Eletrônico, com critério de julgamento de menor preço por item, visando à Constituição de Ata de Registro de Preços para a aquisição de equipamentos eletrônicos, tecnológicos e acessórios destinados à Guarda Civil Metropolitana.\nII - Designo, para atuar como Pregoeira, a servidora Simone Cristina Tobias, apoiada pela respectiva equipe de apoio formalmente designada nos autos.\nIII - Publique-se.\nIV - Remeta-se o presente feito à SMSU/CAF/DCC para a correção prévia dos erros materiais e formais apontados no item \"E\" e na conclusão do parecer jurídico, em especial a correção ortográfica e a inserção da subcláusula obrigatória d.1 na cláusula 13.5.2 da Minuta de Edital Retificada (SEI 167430380), bem como o alinhamento definitivo das remissões e cabeçalhos dos anexos, para a adoção das demais providências saneadoras e medidas em prosseguimento.",
+  "tipo": "ato",
+  "titulo": "I - No exercício das atribuições a mim conferidas por lei e pelos atos regulamentares vigentes, à vista dos elementos que instruem o processo administrativo nº 6029.2026/0007299-5, com fundamento na Lei Federal nº 14.133/2021 e no Decreto Municipal nº 62.100/2022, acolho o parecer da Assessoria Jurí",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JcpoDTsDldiFLhGMm-rWTmVllZt2F5ef3rQ1Jz4tN87kE5kUuOWUNq_uzw2gG_Uxfecvc_medCosMpMYyvJjopb3pyE9M6O3rmb2Saf0_JuJCdg-XqD4yyNI193-fhch",
+  "url_pdf": null,
+  "valor": null
+}

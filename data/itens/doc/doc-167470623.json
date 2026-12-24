@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software de escritório pelo poder público, mas de valor pequeno e uso administrativo comum, sem efeito direto sobre dados ou serviços da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura autorizou o pagamento de R$ 2.369,86 à Prodam pela diferença de reajuste em licenças do pacote Microsoft Office 365 usadas pela Secretaria de Desenvolvimento Econômico. O valor se refere a um período já passado e o despacho também determina apuração de responsabilidade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:12-03:00",
+  "data": "2026-10-27",
+  "documento": "167470623",
+  "edicao": "Ano 71 / 275 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167470623",
+  "orgao_autor": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "referencia": "Despacho Autorizatório · doc. 167470623 · Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "6064.2026/0000225-4\nI - À vista dos elementos constantes do presente processo, especialmente da análise SMDET/DAF/SEOF 164444748, do Despacho de Ratificação 165544250, publicado no Diário Oficial da Cidade em 01/10/2026, da manifestação SMDET/DAF/STIC 166104698, dos encaminhamentos SMDET/DAF/SEOF 167421703 e SMDET/DAF 167424795, e da Nota de Reserva n. 77.974/2026 (167421575), no exercício das atribuições conferidas pela Portaria SMDET n. 22, de 4 de abril de 2025, especialmente seu artigo 2º, incisos VII e IX, alínea “a”, com fundamento no artigo 37 da Lei Federal nº 4.320/1964, no Decreto Municipal nº 57.630/2017 e no artigo 30 do Decreto Municipal nº 64.904/2026, AUTORIZO a emissão da Nota de Empenho e o posterior processamento da liquidação e do pagamento, no valor de R$ 2.369,86 (dois mil trezentos e sessenta e nove reais e oitenta e seis centavos), em favor da Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP S/A, inscrita no CNPJ nº 43.076.702/0001-61, para atendimento da despesa já ratificada, correspondente à diferença decorrente do reajuste do Contrato nº 025/2023/SMDET, relativo à contratação de licenças da suíte Microsoft Office 365, referente ao período de 21/12/2025 a 20/01/2026, objeto da NFS-e nº 48.719 (160071598), a ser processada como Despesa de Exercícios Anteriores - DEA, conforme o referido Despacho de Ratificação.\nII - A despesa onerará a dotação orçamentária nº 30.10.11.126.4002.2.818.3.3.90.92.00.00.1.500.9001, do orçamento vigente, conforme a Nota de Reserva nº 77.974/2026.\nIII - O processamento da despesa deverá observar as formalidades e cautelas legais, sem prejuízo do cumprimento da determinação de apuração de responsabilidade constante do item III do Despacho de Ratificação.\nIV - Publique-se.\nV - Após, encaminhem-se os autos à SMDET/DAF, para que, por intermédio da SEOF, providencie a emissão da Nota de Empenho e adote as demais medidas necessárias à liquidação e ao pagamento, observadas as exigências legais e regulamentares aplicáveis e previamente saneadas as divergências de referências documentais e de registro da competência apontadas na instrução.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos constantes do presente processo, especialmente da análise SMDET/DAF/SEOF 164444748, do Despacho de Ratificação 165544250, publicado no Diário Oficial da Cidade em 01/10/2026, da manifestação SMDET/DAF/STIC 166104698, dos encaminhamentos SMDET/DAF/SEOF 167421703 e SMDET/DAF ",
+  "unidade": "Gabinete do Secretário",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?gPCM58-6Q5OCWIZHMPhk9JRDRAkWB5UIHiwVDbCR3a3c0mBXa3dsMLQJpH4c6PS1kkEfp7ZGtPpfX_3UyRxhPtkRP8dnToOfJbcCb7Gj_CXUqPyV9kuQBkrg9QFU239J",
+  "url_pdf": null,
+  "valor": null
+}

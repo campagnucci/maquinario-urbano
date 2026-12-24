@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É compra de telefonia e internet móvel pelo poder público, mas de valor e escopo pequenos, sem vigilância, dados pessoais em larga escala ou decisão automatizada.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Vila Prudente contratou a TIM por 12 meses para celulares, chips com internet 5G e ligações, com valor estimado de R$ 12.204. É uma compra de telefonia de rotina, de pequeno porte.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:49:25-03:00",
+  "data": "2026-10-20",
+  "documento": "167195837",
+  "edicao": "Ano 71 / 268 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "banda larga",
+      "5G"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167195837",
+  "orgao_autor": "Subprefeitura da Vila Prudente",
+  "referencia": "Extrato de Compras (NP) · doc. 167195837 · Subprefeitura da Vila Prudente",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Compras (NP)",
+  "texto": "Principal\nNúmero do Contrato\n22/SUB-VP/2026\nContratado(a)\nTIM S/A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n02.421.421/0001-11\nData da Assinatura\n25/09/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nTERMO DE CONTRATO Nº 22/SUB-VP/2026 PROCESSO: 6060.2026/0002858-8 PREGÃO ELETRÔNICO: 90001/2026-COBES ATA DE REGISTRO DE PREÇOS: 006/SEGES-COBES/2026 PROCESSO ORIGINAL: 6013.2024/0001958-9 OBJETO: Prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda larga móvel sem fio e encaminhamento de ligações de longa distância (STFC-LD), de acordo com as normas e regulamentos expedidos pela ANATEL, com a disponibilização de MICRO SIM CARDS ou NANO SIM CARDS GSM, com serviço móvel de tecnologia 5G ou superior e de terminais móveis em regime de comodato, com serviço móvel de tecnologia 5G ou superior, conforme condições e exigências estabelecidas no Anexo I - Termo de Referência. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - SUBPREFEITURA VILA PRUDENTE CONTRATADA: TIM S/A - C.N.P.J. nº 02.421.421/0001-11 VALOR MENSAL ESTIMADO DO CONTRATO : R$ 1.017,00 (MIL E DEZESSETE REAIS) VALOR TOTAL ESTIMADO DO CONTRATO: R$ 12.204,00 ( DOZE MIL E DUZENTOS E QUATRO REAIS) DOTAÇÃO A SER ONERADA: 69.00.69.10.15.122.4001.2100.3.3.90.39.00.00.1.500.9001.0 NOTA DE EMPENHO: 100675/2026\nData de Publicação\n20/10/2026\nÍntegra do Contrato (Número do Documento SEI)\n167193453",
+  "tipo": "ato",
+  "titulo": "TERMO DE CONTRATO Nº 22/SUB-VP/2026 PROCESSO: 6060.2026/0002858-8 PREGÃO ELETRÔNICO: 90001/2026-COBES ATA DE REGISTRO DE PREÇOS: 006/SEGES-COBES/2026 PROCESSO ORIGINAL: 6013.2024/0001958-9 OBJETO: Prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda larga móvel se",
+  "unidade": "Unidade de Compras",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?po87Qc-Fd9N_fYGaxI1tj12Gda9vrszM8h3VKakVAL8I4yBRvAIS3_aD2Wj2nsyJyf_AUb83FL29mz9ibj3E3VOtCYzBm8ORNZIMJYLGHepPplYvVhYImMrX_f-qseFQ",
+  "url_pdf": null,
+  "valor": null
+}

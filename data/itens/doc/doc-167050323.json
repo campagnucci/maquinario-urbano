@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "O item trata de compra pública de vigilância eletrônica com software e hardware para gerar dados e fiscalizar, mas o texto é um esclarecimento procedimental sem valor nem detalhes tecnológicos, por isso a relevância é média.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura, pela Secretaria de Infraestrutura Urbana, vai contratar empresas de vigilância que incluem monitoramento eletrônico à distância e software e equipamentos para gerar dados e fiscalizar os serviços. Esta ata apenas esclarece como os lotes da licitação foram organizados e precificados.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:49:06-03:00",
+  "data": "2026-10-16",
+  "documento": "167050323",
+  "edicao": "Ano 71 / 264 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "software*",
+      "hardware"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167050323",
+  "orgao_autor": "Secretaria Municipal de Infraestrutura Urbana",
+  "referencia": "Ata · doc. 167050323 · Secretaria Municipal de Infraestrutura Urbana",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Ata",
+  "texto": "PROCESSO SEI Nº 6022.2026/0000485-1\nPREGÃO ELETRÔNICO Nº 90005/SIURB/2026\nOBJETO: Registro de Preço para a contratação de empresa para prestação de serviços de vigilância e segurança patrimonial desarmada e/ou motorizada e, vigilância eletrônica através do monitoramento remoto, com apoio administrativo e suporte tecnológico (software e Hardware) para geração de dados, fiscalização e controle de qualidade dos serviços conforme demanda a serem prestados por razões de interesse público, sob a responsabilidade da Secretaria Municipal de Infraestrutura Urbana e Obras - SIURB.\nATA DE RESPOSTA À ESCLARECIMENTO\nTrata-se de resposta ao esclarecimento do edital de PREGÃO ELETRÔNICO Nº 90005/SIURB/2026, interposta pela empresa RDC SEGURANÇA LTDA, que tem por objeto a registro de Preço para a contratação de empresa para prestação de serviços de vigilância e segurança patrimonial desarmada e/ou motorizada e, vigilância eletrônica através do monitoramento remoto, com apoio administrativo e suporte tecnológico (software e Hardware) para geração de dados, fiscalização e controle de qualidade dos serviços conforme demanda a serem prestados por razões de interesse público, sob a responsabilidade da Secretaria Municipal de Infraestrutura Urbana e Obras - SIURB.\nSolicitante: RDC SEGURANÇA LTDA\n1 - Em análise ao edital, notamos que no anexo de proposta, onde deveria constar a quantidade de postos a serem contratados, os postos são divididos em 8 itens, além dos itens referente à vigilância eletrônica, contudo, os agrupamentos no sistema totalizam apenas 5.\nNosso entendimento é de que a quantidade de postos será a mesma para cada agrupamento, de acordo com a quantidade constante em anexo de proposta. Portanto, cada agrupamento possui o mesmo valor referencial. Está correto nosso entendimento?\nResposta: O critério de julgamento será MENOR PREÇO GLOBAL POR AGRUPAMENTO, sendo assim 5 lotes no geral, por isso no sistema consta 5 itens cadastrados, a composição das planilhas encontra-se disponível no link: https://l1nq.com/W8UiDGV .",
+  "tipo": "ato",
+  "titulo": "Registro de Preço para a contratação de empresa para prestação de serviços de vigilância e segurança patrimonial desarmada e/ou motorizada e, vigilância eletrônica através do monitoramento remoto, com apoio administrativo e suporte tecnológico (software e Hardware) para geração de dados, fiscalizaçã",
+  "unidade": "Divisão de Licitações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2_gcbSqA1UeMRoPBE0IcgKdKVS8vu9xlyj40rUTBHd9ZUAFP9ouoA0va0Oaoo0gMgAOPXTWYqGoefWMGSko9r1wlVYMQEL62XTcAy9UndmmXeLpntjIXHhXm1KAIE6Ao",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra de software de segurança e governança de dados pessoais pelo poder público municipal, com efeito real, embora limitado, sobre a proteção de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município vai contratar a empresa ARVVO por R$ 1,64 milhão para uma ferramenta que localiza e protege dados sensíveis guardados em arquivos e sistemas do órgão. A compra inclui 170 licenças por 36 meses, com instalação e treinamento.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:22-03:00",
+  "data": "2026-10-08",
+  "documento": "166569879",
+  "edicao": "Ano 71 / 257 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166569879",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Outras (NP) · doc. 166569879 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDESPACHO DO CHEFE DE GABINETE DA PRESIDÊNCIA\nSíntese (Texto do Despacho)\nDESPACHO DO CHEFE DE GABINETE DA PRESIDÊNCIA Processo TC/009401/2026 Interessado: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO / ARVVO TECNOLOGIA, CONSULTORIA E SERVIÇOS LTDA. Objeto: Despacho de Autorização DESPACHO: Considerando os elementos constantes dos autos, notadamente as manifestações dessa Secretaria, da Assessoria Jurídica e da Secretaria Geral, que adoto como razões de decidir, nos termos da competência delegada pelo inciso VII do art. 1º da Portaria SG/GAB nº 05/2026, AUTORIZO, com fundamento no art. 86, §2º e §3º, inciso I, da Lei Federal nº 14.133/2021, no art. 112 do Decreto Municipal nº 62.100/2022, e na subcláusula 4.1 da Ata de Registro de Preços nº 18/2025, do Ministério Público do Estado do Piauí (MPPI), a adoção das seguintes providências: I - Contratação da empresa ARVVO TECNOLOGIA, CONSULTORIA E SERVIÇOS LTDA., detentora da Ata de Registro de Preços nº 18/2025, do Ministério Público do Estado do Piauí (MPPI), para o fornecimento de 170 licenças da solução de segurança e governança de dados não estruturados (Data Security Posture Management - DSPM) Varonis, com suporte técnico e garantia por 36 (trinta e seis) meses, incluindo serviços de instalação, configuração e treinamento; II - Emissão das Notas de Empenho, Pagamentos e Cancelamentos do saldo, se houver, em nome da referida empresa, inscrita no CNPJ sob nº 25.359.140/0001-81, no valor total de R$ 1.642.617,85 (um milhão, seiscentos e quarenta e dois mil, seiscentos e dezessete reais e oitenta e cinco centavos), para atender às despesas desta contratação, onerando a dotação orçamentária nº 77.10.01.126.4002.2.818.3390.40 - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica do Fundo Especial de Despesas deste Tribunal; III - Lavratura do Termo de Contrato conforme minuta de peça 46 e anexo de peça 47.\nAnexo I (Número do Documento SEI)\n166569640\nData de Publicação\n08/10/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO DO CHEFE DE GABINETE DA PRESIDÊNCIA Processo TC/009401/2026 Interessado: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO / ARVVO TECNOLOGIA, CONSULTORIA E SERVIÇOS LTDA. Objeto: Despacho de Autorização DESPACHO: Considerando os elementos constantes dos autos, notadamente as manifestações dessa",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?VL4azANm7N4c500Vf6XiLzlWUKU94o_hX6eo7xTqsqMt4GYslnLl1KXRD2HM8mZ1doV3P6x7vNW4za0qmpSLrrzKgyRFhXNwM5yAK1AWktsyNx-Gqxq5GJKnPBLbdFoR",
+  "url_pdf": null,
+  "valor": null
+}

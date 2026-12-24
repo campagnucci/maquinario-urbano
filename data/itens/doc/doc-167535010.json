@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É um crédito orçamentário geral que só cita serviços de TI entre outras despesas, o que o deixa no radar apenas como relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A prefeitura abriu R$ 9,7 milhões em crédito extra para pagar despesas de vários órgãos, como serviços de terceiros, eventos e campanhas. Parte pequena vai para manutenção de sistemas de informação e serviços de tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:12-03:00",
+  "data": "2026-10-27",
+  "documento": "167535010",
+  "edicao": "Ano 71 / 275 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167535010",
+  "orgao_autor": "Gabinete do Prefeito",
+  "referencia": "Decreto · doc. 167535010 · Gabinete do Prefeito",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decreto",
+  "texto": "Decreto Nº 65.660, DE 26 DE OUTUBRO DE 2026\nAbre Crédito Adicional Suplementar de R$ 9.710.099,34 de acordo com a Lei nº 18.377, de 29 de dezembro de 2025.\nRICARDO NUNES, Prefeito do Município de São Paulo, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida na Lei nº 18.377, de 29 de dezembro de 2025, e visando possibilitar despesas inerentes às atividades das unidades,\nD E C R E T A :\nArtigo 1º - Fica aberto crédito adicional de R$ 9.710.099,34 (nove milhões e setecentos e dez mil e noventa e nove reais e trinta e quatro centavos), suplementar às seguintes dotações do orçamento vigente:\nCODIGO\nNOME\nVALOR\n14.10.16.122.4001.2100\nAdministração da Unidade\n33903900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n2.221.777,29\n33903900.00.1.500.9006.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n64.000,00\n33913900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n784.355,80\n14.10.16.126.4001.2171\nManutenção e Operação de Sistemas de Informação e Comunicação\n33904000.00.1.500.9001.1\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n1.532.185,31\n14.10.16.126.4002.2818\nAquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n33904000.00.1.500.9001.1\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n171.778,50\n25.10.13.392.4032.6354\nProgramação de Atividades Culturais\n33903900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n2.500.000,00\n26.10.04.122.4001.2100\nAdministração da Unidade\n33903900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n36.002,44\n74.10.23.695.4009.2118\nPromoção de Campanhas e Eventos de Interesse do Município\n33903900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n2.400.000,00\n9.710.099,34\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes do excesso de arrecadação:\n9.710.099,34\nArtigo 3º - Este decreto entrará em vigor na data de sua publicação.\nPREFEITURA DO MUNICÍPIO DE SÃO PAULO, aos 26 de outubro de 2026, 473º da fundação de São Paulo.\nRICARDO NUNES\nPREFEITO\nCIBELE ALMEIDA MOLINA\nSecretária Municipal de Planejamento e Eficiência\nLUIS FELIPE VIDAL ARELLANO\nSecretário Municipal da Fazenda\nPublicado na Secretaria do Governo Municipal, em 26 de outubro de 2026.\nDocumento original assinado nº 167479013",
+  "tipo": "ato",
+  "titulo": "Decreto Nº 65.660, DE 26 DE OUTUBRO DE 2026",
+  "unidade": "DECRETOS",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kaHKLXaa9dqk0RPAmJib9wRobAjG89SlsShMFjxhBKFEe1uqKj_1XutPJge4yi-npefzQMZcVVklKMjRu2bcxu5XrZPwGxwFzjn33RyebwrNYgsFKKiHBToNOHpy2Vtn",
+  "url_pdf": null,
+  "valor": null
+}

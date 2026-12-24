@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "ia e algoritmos",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de vigilância por câmeras e reconhecimento facial da população pela prefeitura, com parceria com empresa privada, o que muda diretamente como a cidade é monitorada.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A PRODAM reabriu um chamamento para escolher empresa privada que vai explorar uma solução de monitoramento e análise avançada de imagens da cidade para segurança pública. O edital inclui reconhecimento facial com registros de confiança e câmeras.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:30-03:00",
+  "data": "2026-10-09",
+  "documento": "166674089",
+  "edicao": "Ano 71 / 259 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digital",
+      "tecnologia da informacao",
+      "Prodam",
+      "camera*",
+      "reconhecimento facial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166674089",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "referencia": "Outras (NP) · doc. 166674089 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAVISO DE REPUBLICAÇÃO DO EDITAL - CHAMAMENTO PÚBLICO Nº 001/2026\nSíntese (Texto do Despacho)\nAVISO DE REPUBLICAÇÃO DO EDITAL - CHAMAMENTO PÚBLICO Nº 001/2026 A EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A., torna pública a REABERTURA do Chamamento Público nº 001/2026, anteriormente suspenso em 10/09/2026, destinado a selecionar pessoa jurídica de direito privado, adiante chamada(s) de interessada(s), para, em parceria com a PRODAM-SP, explorar SOLUÇÃO DE MONITORAMENTO E ANÁLISE AVANÇADA DE IMAGENS VOLTADA À SEGURANÇA PÚBLICA MUNICIPAL, nos termos do Anexo I - Plano de Negócio Preliminar da Oportunidade de Negócio. O Edital foi atualizado, contemplando ajustes de identidade visual, correções formais e adequações em seus anexos, incluindo duas alterações no Anexo II - Critérios da PoC, quais sejam: a) no item referente ao reconhecimento facial, inclusão da seguinte previsão:\"(c) logs com score de confiança ≥ 85%, timestamp e ID da câmera (...)\"; b) na Nota 1, ao final do documento: \"Padrões de integração. Para os requisitos que envolvam integração com API, endpoint ou sistemas externos, aplicam-se os seguintes padrões gerais: API REST sobre HTTPS, com TLS 1.2 ou superior, e troca de dados em formato JSON, codificado em UTF-8, utilizando os métodos HTTP GET, POST, PUT e DELETE, conforme a operação a ser executada. A autenticação será realizada por meio de Bearer Token, fornecido pela PRODAM exclusivamente para a realização da POC e invalidado após sua conclusão. Permanecem reservados, até a realização da prova, o endpoint concreto, o certificado digital, a massa de dados de teste e o cenário operacional, que serão disponibilizados pela PRODAM no momentoprevisto para a execução da POC\". As demais disposições e anexos do Edital permaneceram inalteradas. A documentação jurídica, fiscal e de regularidade, bem como a apresentação da proposta de modelo de negócio e a Qualificação da Proposta (Anexos III, IV e V), poderão ser enviadas no prazo de até 30 (trinta) dias úteis, contados da republicação do Edital.\nAnexo I (Número do Documento SEI)\n166623209\nData de Publicação\n09/10/2026",
+  "tipo": "ato",
+  "titulo": "AVISO DE REPUBLICAÇÃO DO EDITAL - CHAMAMENTO PÚBLICO Nº 001/2026 A EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A., torna pública a REABERTURA do Chamamento Público nº 001/2026, anteriormente suspenso em 10/09/2026, destinado a selecionar pessoa jurídica ",
+  "unidade": "Núcleo de Licitações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?iQU319pWAYFb8lSnI035iCSlzhaQPFgdkZCwWTbWHy240Na7QzXuHgOgjvpOrd7I8LfXRYk1nYIb5fZ0mPJo8Qby-rGz6jDzIRDNhhBJO1lxVAOSoCqxSYYrIqd9n8hw",
+  "url_pdf": null,
+  "valor": null
+}

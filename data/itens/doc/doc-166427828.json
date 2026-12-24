@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "saúde digital"
+    ],
+    "justificativa": "É compra de TI do poder público com serviços de geolocalização, mas se trata de renovação de contrato sem mudança clara no uso de dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde prorrogou por 12 meses um contrato de R$ 861 mil por ano com a empresa GeoAmbiente para usar mapas, geolocalização e roteamento do Google Maps. O aditivo mantém um serviço já existente e não cria novas funções.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:22-03:00",
+  "data": "2026-10-08",
+  "documento": "166427828",
+  "edicao": "Ano 71 / 257 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "app",
+      "suporte tecnico",
+      "wifi",
+      "antena*",
+      "sensor*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166427828",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato · doc. 166427828 · Secretaria Municipal de Saúde",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo 6018.2022/0066742-8 - Extrato do Termo Aditivo nº 03/2026/SMS-1/Contratos ao Termo de Contrato nº 154/2023. Contratante: SECRETARIA MUNICIPAL DA SAÚDE DA PREFEITURA DO MUNÍCIPIO DE SÃO PAULO. Data de Assinatura: 06/10/2025. Contratada: GEOAMBIENTE SENSORIAMENTO REMOTO LTDA, CNPJ nº 00.033.757/0001-81. Objeto do Contrato: Contratação de empresa especializada para a prestação de serviços de processamento, armazenamento e visualização de dados georreferenciados na web/app, com acesso à base de imagens de alta resolução e arruamentos com cobertura global, vista de rua, serviços de geolocalização de endereços, geocodificação, roteamento, matriz de distância e de elevação, localização baseada em antena de celular e/ou wifi, localização de pontos de interesse e demais serviços técnicos especializados, incluindo chave de uso, garantia, manutenção e suporte técnico; com disponibilidade de acesso à plataforma google maps nas modalidades api (application programming interface) e sdk (software development kit) da solução de gis (sistema de informações geográficas) de tecnologia google e dos serviços da plataforma google maps. OBJETO DO ADITAMENTO: Prorrogação do Termo de Contrato n° 154/2023/SMS-1 pelo período de 12 (doze) meses, a partir de 29/09/2026. VALOR MENSAL: R$ 71.815,61 (setenta e um mil oitocentos e quinze reais e sessenta e um centavos).VALOR TOTAL ANUAL: R$ 861.787,32 (oitocentos e sessenta e um mil setecentos e oitenta e sete reais e trinta e dois centavos). NOTA DE EMPENHO: nº 103.137/2026 no valor de R$ 217.840,68 (duzentos e dezessete mil, oitocentos e quarenta reais e sessenta e oito centavos). DOTAÇÃO ORÇAMENTÁRIA Nº: 84.10.10.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0.",
+  "tipo": "ato",
+  "titulo": "Processo 6018.2022/0066742-8 - Extrato do Termo Aditivo nº 03/2026/SMS-1/Contratos ao Termo de Contrato nº 154/2023. Contratante: SECRETARIA MUNICIPAL DA SAÚDE DA PREFEITURA DO MUNÍCIPIO DE SÃO PAULO. Data de Assinatura: 06/10/2025. Contratada: GEOAMBIENTE SENSORIAMENTO REMOTO LTDA, CNPJ nº 00.033.7",
+  "unidade": "Setor de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?0s382opWhJWyj_3zjFJPGLGTdw2OmdX0U7YZK1cmjmxwwqI6hqdRu-fbyzF2cz9Z1fGCeJ9svV7E8SPgGGvHsLUP-fMNHunPhlHXBZITy2KU0KgXVGHKrJFevXjhQf9t",
+  "url_pdf": null,
+  "valor": null
+}

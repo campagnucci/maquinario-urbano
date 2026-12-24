@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de tecnologia pela prefeitura, mas o comunicado é um trâmite burocrático sem detalhes sobre o que será adquirido, então o impacto é baixo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde convoca uma empresa de equipamentos de tecnologia para assinar o contrato 124/2026. O texto não diz quais equipamentos serão comprados nem quanto custam.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:47:37-03:00",
+  "data": "2026-10-01",
+  "documento": "166110109",
+  "edicao": "Ano 71 / 249 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166110109",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "DIVISÃO DE ADMINISTRAÇÃO E FINANÇAS - COORDENADORIA REGIONAL DE SAÚDE SUDESTE - COMUNICADO\nFica convocada a empresa KOLSEN COM. E MAN. DE EQUIP. DE TECNOLOGIA LTDA., CNPJ 38.727.942/0001-10, para assinatura do Termo de Contrato nº 124/2026, (166078890) Processo SEI 6018.2026/0120936-6, no prazo de 05 (Cinco) dias úteis após a publicação, na Unidade de Contabilidade, localizada na Rua Padre Marchetti, 557 - 1º andar - Ipiranga, no horário das 9:00 às 14:00 horas.\nAlém do Termo de Contrato devidamente assinado, deverão ser apresentados os seguintes documentos:\n- CADIN Municipal ou Declaração informando a situação da empresa, perante a Prefeitura de São Paulo (em papel timbrado, assinado e datado);\n- Inscrição no cadastro Nacional de Pessoa Jurídica do Ministério da Fazenda - CNPJ/MF;\n- Certidão negativa conjunta de débitos relativos a Tributos Federais e a Dívida Ativa da União;\n- Certidão de Regularidade para com a Fazenda Estadual;\n- CNDT;\n- Certificado de Regularidade do FGTS;\n- Certidão de Tributos Mobiliários;\n- Comprovante de conta corrente junto ao Banco do Brasil para pagamento",
+    "titulo": "DIVISÃO DE ADMINISTRAÇÃO E FINANÇAS - COORDENADORIA REGIONAL DE SAÚDE SUDESTE - COMUNICADO"
+  },
+  "referencia": "Comunicado · doc. 166110109 · Secretaria Municipal de Saúde",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "DIVISÃO DE ADMINISTRAÇÃO E FINANÇAS - COORDENADORIA REGIONAL DE SAÚDE SUDESTE - COMUNICADO\nFica convocada a empresa KOLSEN COM. E MAN. DE EQUIP. DE TECNOLOGIA LTDA., CNPJ 38.727.942/0001-10, para assinatura do Termo de Contrato nº 124/2026, (166078890) Processo SEI 6018.2026/0120936-6, no prazo de 05 (Cinco) dias úteis após a publicação, na Unidade de Contabilidade, localizada na Rua Padre Marchetti, 557 - 1º andar - Ipiranga, no horário das 9:00 às 14:00 horas.\nAlém do Termo de Contrato devidamente assinado, deverão ser apresentados os seguintes documentos:\n- CADIN Municipal ou Declaração informando a situação da empresa, perante a Prefeitura de São Paulo (em papel timbrado, assinado e datado);\n- Inscrição no cadastro Nacional de Pessoa Jurídica do Ministério da Fazenda - CNPJ/MF;\n- Certidão negativa conjunta de débitos relativos a Tributos Federais e a Dívida Ativa da União;\n- Certidão de Regularidade para com a Fazenda Estadual;\n- CNDT;\n- Certificado de Regularidade do FGTS;\n- Certidão de Tributos Mobiliários;\n- Comprovante de conta corrente junto ao Banco do Brasil para pagamento",
+  "tipo": "ato",
+  "titulo": "Divisão de administração e finanças - coordenadoria regional de saúde sudeste - comunicado",
+  "unidade": "CRS Sudeste ? Setor de Compras",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Hc77lLSBbAXCUYzJhRtrTB0Lt5gNyrkq4WLuEFCm2ou887QTSUwt2FD6D8c2K0XmOV5Dt7ttynayGbfYfv9ntsDDbQ5iwB9u5r9wWWRGoufljJeI8xgYqHmQTyzqP_rv",
+  "url_pdf": null,
+  "valor": null
+}

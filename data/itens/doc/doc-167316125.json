@@ -1,0 +1,50 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de contratação de conectividade e segurança de rede da prefeitura, mas é apenas a correção de uma quantidade num contrato já existente, com efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prodam corrigiu a quantidade de equipamentos de rede previstos em um contrato de internet e conexão entre órgãos públicos, com filtro de conteúdo e segurança. A mudança é um ajuste técnico de números, sem alterar o serviço prestado à população.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:49:35-03:00",
+  "data": "2026-10-21",
+  "documento": "167316125",
+  "edicao": "Ano 71 / 269 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam",
+      "conectividade",
+      "banda larga"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167316125",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "original": {
+    "texto": "Principal\nEspecificação de Outras\nEXTRATO DE TERMO DE APOSTILAMENTO correção de erro material em contrato\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE APOSTILAMENTO. APOSTILAMENTO Nº AP-11.10/2026 AO CONTRATO DE PRESTAÇÃO DE SERVIÇOS DE CONECTIVIDADE INTRANET E INTERNET COM SEGURANÇA, FILTRO DE CONTEÚDO E FUNCIONALIDADES DE SD-WAN, UTILIZANDO UM EQUIPAMENTO CPE COM UM LINK DE CONECTIVIDADE SIMÉTRICO (LCS) MAIS UM LINK DE INTERNET BANDA LARGA (LIB), MONITORADOS E GERENCIADOS (CO-12.03/2025). PROCESSO SEI Nº 7010.2024/0013878-9. MODALIDADE DE CONTRATAÇÃO: REGISTRO DE PREÇOS Nº 01.003/2025 - ADESÃO A ATA DE REGISTRO DE PREÇOS Nº 16.10/2023. CONTRATANTE: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A. CONTRATADA: TELEFONICA BRASIL S.A. (CNPJ: 02.558.157/0001-62). OBJETO DO TERMO DE APOSTILAMENTO: RETIFICAÇÃO DO ITEM B - EQUIPAMENTOS CPE-SD-WAN TIPO 2 (PARA LOCAIS ATÉ 150 USUÁRIOS E THROUGHPUT DE 300MBPS SIMULTÂNEO NOS SERVIÇOS DE SEGURANÇA), DO LOTE 1, DA TABELA CONSTANTE NO ITEM 4.1, DA CLÁUSULA IV - PREÇO, DO CONTRATO CO-12.03/2025, REFERENTE A QUANTIDADE DE EQUIPAMENTOS MENSAIS (QM). INALTERABILIDADE: PERMANECEM INALTERADAS AS DEMAIS CLÁUSULAS DO CONTRATO CO-12.03/2025, QUE NÃO CONFRONTEM COM O DISPOSTO NESTE APOSTILAMENTO. ASSINATURA: 20/10/2026\nAnexo I (Número do Documento SEI)\n167297350\nData de Publicação\n21/10/2026",
+    "titulo": "EXTRATO DE TERMO DE APOSTILAMENTO. APOSTILAMENTO Nº AP-11.10/2026 AO CONTRATO DE PRESTAÇÃO DE SERVIÇOS DE CONECTIVIDADE INTRANET E INTERNET COM SEGURANÇA, FILTRO DE CONTEÚDO E FUNCIONALIDADES DE SD-WAN, UTILIZANDO UM EQUIPAMENTO CPE COM UM LINK DE CONECTIVIDADE SIMÉTRICO (LCS) MAIS UM LINK DE INTERN"
+  },
+  "referencia": "Outras (NP) · doc. 167316125 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nespecificação de outras\nextrato de termo de apostilamento correção de erro material em contrato\nsíntese (texto do despacho)\nextrato de termo de apostilamento. Apostilamento nº ap-11.10/2026 ao contrato de prestação de serviços de conectividade intranet e internet com segurança, filtro de conteúdo e funcionalidades de sd-wan, utilizando um equipamento cpe com um link de conectividade simétrico (lcs) mais um link de internet banda larga (lib), monitorados e gerenciados (co-12.03/2025). Processo sei nº 7010.2024/0013878-9. Modalidade de contratação: registro de preços nº 01.003/2025 - adesão a ata de registro de preços nº 16.10/2023. Contratante: empresa de tecnologia da informação e comunicação do município de são paulo - prodam-sp s/a. Contratada: telefonica brasil s.a. (CNPJ: 02.558.157/0001-62). Objeto do termo de apostilamento: retificação do item b - equipamentos cpe-sd-wan tipo 2 (para locais até 150 usuários e throughput de 300mbps simultâneo nos serviços de segurança), do lote 1, da tabela constante no item 4.1, da cláusula IV - preço, do contrato co-12.03/2025, referente a quantidade de equipamentos mensais (qm). Inalterabilidade: permanecem inalteradas as demais cláusulas do contrato co-12.03/2025, que não confrontem com o disposto neste apostilamento. Assinatura: 20/10/2026\nanexo i (número do documento sei)\n167297350\ndata de publicação\n21/10/2026",
+  "tipo": "ato",
+  "titulo": "Extrato de termo de apostilamento. Apostilamento nº ap-11.10/2026 ao contrato de prestação de serviços de conectividade intranet e internet com segurança, filtro de conteúdo e funcionalidades de sd-wan, utilizando um equipamento cpe com um link de conectividade simétrico (lcs) mais um link de intern",
+  "unidade": "Gerência de Compras e Contratações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?81j9YFhPg4KV30nGuHN8ciQQAsRIzTHPK124mm2oW4brZ_gnetqC3nwGE7fRUkNS6USFOrcN15ugJV0jSw73gU0TVJ992VFofOi5uNJcPE53gGwFw1rv-p4C_sMvyPZD",
+  "url_pdf": null,
+  "valor": null
+}

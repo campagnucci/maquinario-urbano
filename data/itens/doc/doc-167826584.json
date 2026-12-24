@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de TI pela prefeitura, mas é aluguel de equipamentos e licenças de rotina, sem componente que mude direitos ou dados dos moradores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura da Capela do Socorro abriu uma licitação para alugar computadores, notebooks e monitores, com instalação, manutenção e licenças do Windows e do Office. É uma compra de infraestrutura comum de escritório, sem vigilância nem uso de dados pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:32-03:00",
+  "data": "2026-10-29",
+  "documento": "167826584",
+  "edicao": "Ano 71 / 279 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "suporte tecnico",
+      "notebook*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167826584",
+  "orgao_autor": "Subprefeitura da Capela do Socorro",
+  "referencia": "Despacho Autorizatório de Abertura de Licitação · doc. 167826584 · Subprefeitura da Capela do Socorro",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório de Abertura de Licitação",
+  "texto": "Despacho de Abertura de Licitação\nI - À vista dos elementos contidos no presente e, no exercício da atribuição que me confere a Lei Municipal n.º 13.399/02, Artigo 9º, § XX, AUTORIZO a abertura do certame licitatório na modalidade “Pregão Eletrônico”, do tipo “Menor Preço Total Mensal do Grupo”, modo de disputa aberto/fechado nº083/SUB-CS/2026, com base no parecer da Assessoria Jurídica em fl. 167661228 e 167738969 aprovo o Estudo Técnico Preliminar contido em fls. 167290389, Termo de Referência contido em fls.167684481 e a Minuta do Edital contido em fls. 167686591, objetivando a “Contratação de empresa para locação de equipamentos de informática - desktops, estações de trabalho de alto desempenho, notebooks e monitores -, com prestação de serviços de instalação e configuração, teleatendimento técnico, manutenção on-site, gestão informatizada com suporte técnico especializado e manutenção preventiva e corretiva, incluindo o licenciamento do sistema operacional Microsoft Windows e da suíte Microsoft Office, nos quantitativos e especificações constantes deste Termo de Referência e de seu Anexo I. deste Edital.”\nII - Com fundamento na Lei Municipal nº 13.278 de 07 de janeiro de 2002, no Decreto Municipal nº 62.100, de 27 de dezembro de 2022, e na Lei Federal nº 14.133, de 01 de abril de 2021.\nIII - Fica designada para condução do certame a Sra. Regiane Caldas dos Santos, RF: 930.706-1, da Comissão de Pregão instituída através da Portaria nº16/SUB-CS/GAB/2026.\nIV - Publique-se",
+  "tipo": "ato",
+  "titulo": "Despacho de Abertura de Licitação",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?YBK0mshPEdqYhAVPyOQbN3xwT_2Rj2eFFVevmyOrVMFLNLdtKa3s6WfLKoYC3WXSK8_TYaQ48dF2Y1Hjbu8TbeKm0MBjYuGRwdcgTU_7hDqWTkgarpMxEFNTBFTjvtwp",
+  "url_pdf": null,
+  "valor": null
+}

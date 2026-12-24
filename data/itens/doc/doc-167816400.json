@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de conectividade de TI pelo poder público, mas de infraestrutura de rotina e valor baixo, sem efeito direto sobre dados pessoais ou serviços ao público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Governo Municipal prorrogou por 12 meses, a partir de 31/01/2027, o contrato de um link de internet por fibra óptica de 500 Mbps usado como reserva. O custo previsto é de cerca de R$ 34,7 mil, com reajuste.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:32-03:00",
+  "data": "2026-10-29",
+  "documento": "167816400",
+  "edicao": "Ano 71 / 279 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "fibra otica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167816400",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Outras (NP) · doc. 167816400 · Secretaria de Governo Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatorio\nSíntese (Texto do Despacho)\nPROCESSO: 6011.2023/0002897-6INTERESSADO: SGM/Coordenadoria de Administração e Finanças.ASSUNTO: Prorrogação Contratual - Contrato n° 01/2024-SGM. Contratação de 1 (um) link dedicado de comunicação de fibra ótica Ethernet para atender como redundância, com velocidade de 500 Mbps de banda, о link deverá ser instalado, configurado e atender aos níveis de serviço e especificações técnicas constantes no Termo de Referência. - RDS TECNOLOGIA LTDA - ME. 1. À vista dos elementos contidos no processo, em especial as informações de docs.: 166973221, 167056792, 167147418 e a manifestação da Assessoria Jurídica desta Pasta sob doc. n.º 167533494, AUTORIZO, com base na delegação de competência promovida pela Portaria 219/2018-SGM, observadas as formalidades legais e cautelas de estilo, com fundamento artigo 107, da Lei Federal nº 14.133/21, e art. 116 do Decreto nº 62.100/22, o aditamento do Contrato n.º 01/2024-SGM, celebrado com a empresa RDS TECNOLOGIA LTDA - ME, inscrita no CNPJ: 18.136.012/0001-03, cujo objeto é a contratação de 1 (um) link dedicado de comunicação de fibra ótica Ethernet para atender como redundância, com velocidade de 500 Mbps de banda, о link deverá ser instalado, configurado e atender aos níveis de serviço e especificações técnicas constantes no Termo de Referência, para fazer constar o que segue:I. Prorrogação do prazo contratual, pelo período de 12 (doze) meses, contados a partir de 31/01/2027, com aplicação de reajuste de preços.2. Em consequência, à luz do contido na informação SGM/CAF/DEOF - doc. 167236387, AUTORIZO a emissão de Nota de Empenho tão logo seja processada a correspondente Nota de Reserva em favor da empresa RDS TECNOLOGIA LTDA - ME, inscrita no CNPJ: 18.136.012/0001-03, no valor total para o período de 12 meses de R$ 34.752,84 (trinta e quatro mil setecentos e cinquenta e dois reais e oitenta e quatro centavos), mais reajuste de preços, sendo que no exercício 2027 o valor de R$ 31.953,31 (trinta e um mil novecentos e cinquenta e três reais e trinta e um centavos), mais reajuste de preços, onerará a Dotação Orçamentária 11.20.04.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0, e o restante onerará a dotação orçamentária do exercício subsequente, respeitando o princípio da anualidade orçamentária.\nAnexo I (Número do Documento SEI)\n167701434\nData de Publicação\n29/10/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO: 6011.2023/0002897-6INTERESSADO: SGM/Coordenadoria de Administração e Finanças.ASSUNTO: Prorrogação Contratual - Contrato n° 01/2024-SGM. Contratação de 1 (um) link dedicado de comunicação de fibra ótica Ethernet para atender como redundância, com velocidade de 500 Mbps de banda, о link dev",
+  "unidade": "Departamento de Compras, Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2GcLZ_ucXNLwX843B3PFqjcbOdekVL8SvtL-jIDnH2zFD6K7EV5NvJipHwyKv2qzaB29KN-jr-U6UnOcP-XdMirHAjv5Yk0a9fWieyQewgOXtwtsSt51THHc16bvtIeJ",
+  "url_pdf": null,
+  "valor": null
+}

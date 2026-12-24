@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "Há uso de inteligência artificial (Copilot) em órgão público, o que passa do nível de rotina, embora o valor e o alcance do contrato sejam limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas de São Paulo contratou por 24 meses licenças de programas da Microsoft, de escritório a ferramentas de dados, por cerca de R$ 4,4 milhões. O pacote inclui o Microsoft 365 Copilot, um assistente com inteligência artificial.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:57-03:00",
+  "data": "2026-10-15",
+  "documento": "166915639",
+  "edicao": "Ano 71 / 263 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "apps",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166915639",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 166915639 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n382026\nContratado(a)\nBRASOFTWARE INFORMÁTICA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n57.142.978/0001-05\nData da Assinatura\n13/10/2026\nPrazo do Contrato\n24\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO CONTRATO Nº 38/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: BRASOFTWARE INFORMÁTICA LTDA CNPJ: 57.142.978/0001-05 OBJETO DO CONTRATO: Fornecimento de licenças Microsoft (Office 365 E3, Microsoft 365 Copilot, Microsoft 365 F3, Visual Studio Pro, Visual Studio Enterprise, Win Server DC Core, SQL Server Standard, Power Apps Premium, Power Automate Premium, Power Automate Process, Power BI, Planner), pelo período de 24 (vinte e quatro) meses. VALOR CONTRATUAL: R$ 4.367.090,24 DOTAÇÕES: 77.10.01.126.4002.2818.4490.40/ 77.10.01.126.4002.2818.3390.40 PROCESSO TC/008434/2026 PRAZO DE VIGÊNCIA: 24 (vinte e quatro) meses DATA DA ASSINATURA: 13/10/2026\nData de Publicação\n15/10/2026\nÍntegra do Contrato (Número do Documento SEI)\n166915352",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO CONTRATO Nº 38/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: BRASOFTWARE INFORMÁTICA LTDA CNPJ: 57.142.978/0001-05 OBJETO DO CONTRATO: Fornecimento de licenças Microsoft (Office 365 E3, Microsoft 365 Copilot, Microsoft 365 F3, Visual Studio P",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-IvBFesVCgyhMNzOqdVyiRK-nTGCPtkYy7SHT4wa8qDesWZRldzq7PCbq-ctT7Vl7_2wN-il3nSWU95sAp9tfBvV37d8UEBOOkeIm3iC3i6UiHcCnZtIG6rmaIsKp-NT",
+  "url_pdf": null,
+  "valor": null
+}

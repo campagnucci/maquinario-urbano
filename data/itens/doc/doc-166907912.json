@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata da captura e do compartilhamento de placas de veículos (dados pessoais) por câmeras para alertas de segurança, o que amplia a vigilância da população pela prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A prefeitura abriu chamamento para receber de empresas propostas de integrar ao Programa Smart Sampa leituras de placas de veículos feitas por câmeras em motos elétricas de uma empresa privada. A cooperação não custa dinheiro público, mas os dados de localização de veículos passariam a alimentar a vigilância urbana.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:49:25-03:00",
+  "data": "2026-10-20",
+  "documento": "166907912",
+  "edicao": "Ano 71 / 268 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "Smart Sampa",
+      "leitura de placa*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166907912",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Despacho · doc. 166907912 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "DESPACHO\nProcesso SEI n. 6029.2026/0017600-6\nAssunto: Chamamento público para manifestação de interesse em cooperação tecnológica — integração de dados de leitura de placas veiculares ao Programa Smart Sampa.\nI. À vista dos elementos constantes dos autos, considerando a proposta apresentada pela empresa GUIPA S.A., destinada ao compartilhamento de informações relativas às leituras de placas veiculares provenientes de dispositivos embarcados em sua frota de motocicletas elétricas, para integração ao Programa Smart Sampa, sem repasse de recursos orçamentários ou financeiros municipais, DETERMINO, com fundamento no artigo 5º do Decreto Municipal nº 40.384/2001 e em observância aos princípios da publicidade, da impessoalidade e da isonomia, a publicação de comunicado de chamamento público no Diário Oficial da Cidade, nos seguintes termos:\nCOMUNICADO DE CHAMAMENTO PÚBLICO\nA SECRETARIA MUNICIPAL DE SEGURANÇA URBANA - SMSU torna pública a proposta de cooperação apresentada pela empresa GUIPA S.A., cujo objeto consiste na integração tecnológica de informações de leitura de placas veiculares LPR (License Plate Recognition) captadas por dispositivos embarcados em sua frota de motocicletas elétricas ao Programa Smart Sampa, para geração de alertas operacionais e apoio às ações de segurança urbana, sem repasse de recursos orçamentários ou financeiros municipais.\nCom a finalidade de assegurar igualdade de oportunidade aos demais interessados, ficam convidadas outras pessoas jurídicas interessadas em desenvolver cooperação de mesma natureza a apresentar manifestação de interesse no prazo de 5 dias úteis, contado da publicação deste comunicado, por meio do e-mail smsudpc@prefeitura.sp.gov.br, com referência ao Processo SEI n. 6029.2026/0017600-6\nA manifestação deverá conter a identificação da pessoa jurídica e de seu representante, os dados de contato e a descrição da solução proposta, incluindo as condições técnicas para disponibilização e integração dos dados ao Programa Smart Sampa.\nAs manifestações serão submetidas à análise técnica e jurídica, segundo condições uniformes e critérios objetivos de compatibilidade com o Programa.\nII. Encerrado o prazo, encaminhem-se os autos à unidade técnica competente para análise das manifestações eventualmente recebidas ou certificação de sua ausência, com posterior retorno para deliberação acerca da celebração do Termo de Cooperação.\nIII. Publique-se. Após, à SMSU/CPIP/DPC para as providências cabíveis.",
+  "tipo": "ato",
+  "titulo": "Chamamento público para manifestação de interesse em cooperação tecnológica — integração de dados de leitura de placas veiculares ao Programa Smart Sampa.",
+  "unidade": "Divisão de Parcerias e Cooperação Técnica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JJLSexx7UfHPy1Sg9_TePDSgQRBxEoIPeNFMCecepVQRGNJvOn4MJg8A6hrbtKWL0W8ctytRZeGtpqPHU2kEPVQeuJd6zglsOxexPonCfZrk8HKxYJKNtGOgQO5kCAeO",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de serviços de TI pelo poder público, mas se limita à sustentação genérica de sistemas de um órgão, com valor modesto e sem componente de vigilância ou dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Fundação Theatro Municipal prorrogou por 12 meses um contrato com a Prodam para manter e melhorar seus sistemas de tecnologia, por cerca de R$ 148 mil. É uma renovação de manutenção de rotina, sem mudança clara no uso de dados ou na relação com o público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:57-03:00",
+  "data": "2026-10-15",
+  "documento": "166949318",
+  "edicao": "Ano 71 / 263 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "TIC",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166949318",
+  "orgao_autor": "Fundação Theatro Municipal de São Paulo",
+  "referencia": "Outras (NP) · doc. 166949318 · Fundação Theatro Municipal de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nProrrogação contratual\nSíntese (Texto do Despacho)\nI - À vista dos elementos constantes do presente, em especial à informação de fl. 166351089, na competência a mim atribuída por meio da Portaria de Designação n.º 15, de 18 de janeiro de 2023, publicada no D.O.C. de 19/01/2023 e com fundamento no art. 28, inciso XVII do Anexo I integrante do Decreto Municipal N.º 53.225/2012, AUTORIZO, com fundamento nos artigos 75, inciso IX e 106 da Lei Federal N.º 14.133/2021 e no §1º do artigo 2º do Decreto Municipal N. º 62.100/2022, a prorrogação do Termo de Contrato n.º 094/FTMSP/2024, firmado com a Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP S/A, inscrita no CNPJ sob o n.º 43.076.702/0001-61, para a prestação de serviços de sustentação e melhorias TIC para a Fundação Theatro Municipal de São Paulo (FTMSP), bem como a alteração quantitativa do objeto contratual, pelo período de 12 (doze) meses, contatos de 28/10/2026, perfazendo o valor total de R$ 148.581,96 (cento e quarenta e oito mil quinhentos e oitenta e um reais e noventa e seis centavos), sendo que a despesa no presente exercício será no montante de R$ 26.891,42 (vinte e seis mil oitocentos e noventa e um reais e quarenta e dois centavos) onerando a dotação orçamentária n.º 85.10.13.126.4001.2.171.3.3.90.40.00.00, conforme nota de reserva de recursos de fl. 166857814. II. Ficam designados como fiscais da presente prorrogação os servidores: Ricardo Martins da Silva Serufo, R.F.: 753.897.9 (Fiscal); e Edson Alves de Oliveira, R.F.: 791.847-0 (Suplente).\nAnexo I (Número do Documento SEI)\n166944807\nData de Publicação\n15/10/2026",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos constantes do presente, em especial à informação de fl. 166351089, na competência a mim atribuída por meio da Portaria de Designação n.º 15, de 18 de janeiro de 2023, publicada no D.O.C. de 19/01/2023 e com fundamento no art. 28, inciso XVII do Anexo I integrante do Decreto",
+  "unidade": "Assistência Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?AudyER0XGtr0qLMhrJabVDgNMpPt92LiSTNBfff19yXdrncmS6p9N_Czya6HpXzaesqSYWkJ5-_CiALpyUyF8noVoV-BGdVnz0wcXkZ0fvBJFiH3OJalsIJ6Of7sHXZs",
+  "url_pdf": null,
+  "valor": null
+}

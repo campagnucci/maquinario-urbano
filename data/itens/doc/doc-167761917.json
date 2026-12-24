@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Há um componente tecnológico (plataforma digital de pedidos) na compra, mas o foco é logística de materiais, sem dados pessoais nem serviço direto ao público, por isso a relevância é baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Educação abriu consulta pública para contratar uma empresa que vai fornecer materiais, produtos de higiene e itens de primeiros socorros às escolas municipais por uma plataforma online. A entrega seria feita porta a porta, sob demanda.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:22-03:00",
+  "data": "2026-10-28",
+  "documento": "167761917",
+  "edicao": "Ano 71 / 277 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167761917",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Ata da Consulta (NP) · doc. 167761917 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Ata da Consulta (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nCONSULTA PÚBLICA Nº 90010/SME/2026 - PROCESSO ELETRÔNICO: 6016.2025/0128738-0- OBJETO: Consulta Pública - Registro de Preços para futura contratação de serviços continuados de outsourcing para operação de almoxarifado virtual, sob demanda, com vistas ao suprimento de materiais, itens de higiene e itens de primeiros socorros - via plataforma tecnológica disponibilizada pela CONTRATADA, sob demanda, com entrega porta a porta às Unidades Escolares da Rede Municipal de Educação de São Paulo, conforme condições, exigências e estimativas estabelecidas em Termo de Referência e Edital. - Em resposta a sugestão do Munícipe Sr. Leandro Damasceno de Campos, formamos que os esclarecimentos prestados se encontram em documento SEI nº 167757788, anexo a este comunicado.\nArquivo (Número do Documento SEI)\n167757788",
+  "tipo": "ato",
+  "titulo": "CONSULTA PÚBLICA Nº 90010/SME/2026 - PROCESSO ELETRÔNICO: 6016.2025/0128738-0- OBJETO: Consulta Pública - Registro de Preços para futura contratação de serviços continuados de outsourcing para operação de almoxarifado virtual, sob demanda, com vistas ao suprimento de materiais, itens de higiene e it",
+  "unidade": "Núcleo de Licitação e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?XGLELWI0WRmnq5xSsHnpHgHFxUEtrmHDlYaDfVn2iONiEwHvxYP71Dg_K1fynVCkZK0Np8LiWtnfO-iZfe5D6M3M03to9hGI4_V6WytMPga8dw0HrMNVTdAUCHDPeCxp",
+  "url_pdf": null,
+  "valor": null
+}

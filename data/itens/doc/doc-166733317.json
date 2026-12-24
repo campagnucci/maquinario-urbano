@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI com empresa de tecnologia, mas o extrato não descreve o serviço, então o efeito sobre a cidade é limitado e incerto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A prefeitura aumentou em 25% o valor de um contrato com a empresa Frazillio Soluções de Tecnologia, da São Paulo Obras, que passa de R$ 2,67 milhões para R$ 3,34 milhões. O extrato não diz qual serviço de tecnologia está sendo contratado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:40-03:00",
+  "data": "2026-10-13",
+  "documento": "166733317",
+  "edicao": "Ano 71 / 260 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166733317",
+  "orgao_autor": "São Paulo Obras",
+  "referencia": "Extrato · doc. 166733317 · São Paulo Obras",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "PROCESSO SEI Nº 7910.2024/0002622-3\nEXTRATO DO ADITAMENTO Nº 01 AO CONTRATO Nº 014/SPOBRAS/2025\nPregão Eletrônico N° 90001/2025\nContratada: FRAZILLIO SOLUÇÕES DE TECNOLOGIA LTDA.\nCNPJ: Nº 00.510.077/0001-01\nObjeto do Aditamento nº 01: Aditamento de valor ao contrato nº 014-SPOBRAS-25, alterando o valor do contrato de R$2.674.500,50 para R$3.343.125,62, ou seja, acréscimo de 25% do valor contratual originalmente pactuado.\nData: 09/10/2026",
+  "tipo": "ato",
+  "titulo": "Aditamento de valor ao contrato nº 014-SPOBRAS-25, alterando o valor do contrato de R$2.674.500,50 para R$3.343.125,62, ou seja, acréscimo de 25% do valor contratual originalmente pactuado.",
+  "unidade": "Gerência de Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?jzRXLu_fRmS2VPjEU1Bsa6l9Q30mSe8Au4Qvyp0jcRdECxCUUbN4k5vDmqQY6QHwqZOkk-DKYoSfpx6Gd1LQY45J0us97ybbAL6IzrsuU79ZCD0vpWBr2yJOstkDoGWa",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de decisão do Tribunal de Contas que suspende uma compra de tecnologia, mas o escopo é limitado a equipamentos internos de áudio e vídeo, sem dados pessoais ou vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município suspendeu uma licitação para manter e dar suporte aos sistemas de áudio e vídeo do plenário e de um auditório do próprio tribunal, por 36 meses. O órgão diz que os documentos técnicos da contratação precisam ser revisados e que a retomada será divulgada depois.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:04-03:00",
+  "data": "2026-10-26",
+  "documento": "167560271",
+  "edicao": "Ano 71 / 274 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167560271",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Suspensão (NP) · doc. 167560271 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Suspensão (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nPREGÃO ELETRÔNICO Nº 90.020/2026 - CONTRATAÇÃO Nº 925462-356/2026 - TC/015133/2025 - Objeto: Contratação de empresa especializada para prestação de serviços de manutenção preventiva, corretiva e suporte técnico dos sistemas de áudio e vídeo que atendem o Plenário do TCMSP e o Auditório da Escola Superior de Gestão e Contas Públicas, pelo período de 36 (trinta e seis) meses.O Tribunal de Contas do Município de São Paulo comunica a suspensão do Pregão Eletrônico nº 90.020/2026, em razão da necessidade superveniente de revisão dos documentos técnicos que fundamentam a contratação. Eventual retomada do certame será oportunamente divulgada.\nData de Publicação\n26/10/2026",
+  "tipo": "ato",
+  "titulo": "PREGÃO ELETRÔNICO Nº 90.020/2026 - CONTRATAÇÃO Nº 925462-356/2026 - TC/015133/2025 - Objeto: Contratação de empresa especializada para prestação de serviços de manutenção preventiva, corretiva e suporte técnico dos sistemas de áudio e vídeo que atendem o Plenário do TCMSP e o Auditório da Escola Sup",
+  "unidade": "Comissão de Licitação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6fBqEZaBP1RVcGzjWWQVInvV51mvKuKN4G7KH8_YbNYoJtp08YdFYbG-JhiO7jo_oZpKI5jhAractgr7-IKrC3F_VhdCiMaEiJd46yYoxYwL_8zSGWszG0KWuJ7QIndj",
+  "url_pdf": null,
+  "valor": null
+}

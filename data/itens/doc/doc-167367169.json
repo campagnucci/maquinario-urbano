@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata da fiscalização de um contrato de TI da prefeitura e do descumprimento da entrega de uma rede Wi-Fi, o que tem efeito real, mas limitado, sobre o serviço de conectividade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Gestão aplicou uma advertência à Prodam por atraso na instalação de um novo Wi-Fi previsto em contrato de serviços de TI. Segundo o despacho, a empresa começou o serviço sem ter os equipamentos necessários.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:12-03:00",
+  "data": "2026-10-27",
+  "documento": "167367169",
+  "edicao": "Ano 71 / 275 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "TIC",
+      "tecnologia da informacao",
+      "manutencao de sistema*",
+      "Prodam",
+      "wi-fi"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167367169",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho de Penalização · doc. 167367169 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho de Penalização",
+  "texto": "INTERESSADAS: SECRETARIA MUNICIPAL DE GESTÃO - SEGES / EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S.A, CNPJ nº 43.076.702/0001-61.\nASSUNTO: Termo de Contrato nº 24/SEGES/2025 (SEI nº 142868029) - Prestação de serviços de desenvolvimento, melhorias e manutenção de sistemas de informação e infraestrutura de TIC para a Secretaria Municipal de Gestão - SEGES. Aplicação de penalidade, referente a 01/07/2025 a 20/07/2025.\nDESPACHO DE PENALIZAÇÃO\nI - À vista do exposto no processo SEI nº 6013.2025/0006760-7, as manifestações da Fiscalização (SEI nº 130922391), da Divisão de Gestão de Contratos (SEI nº 142725027), Assessoria Jurídica (SEI nº 152622702), e em face da competência delegada pelo artigo 3º, inciso II, alínea 'b', da Portaria SEGES nº 110/2024, as quais acolho e adoto como razão de decidir, rejeito a defesa administrativa apresentada e APLICO a penalidade de ADVERTÊNCIA à EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S.A, CNPJ nº 43.076.702/0001-61, com fundamento nos artigos 155, inciso I, e 156, inciso I, da Lei Federal nº 14.133/2021, artigos 118, inciso XIII, e 145, inciso II, do Decreto Municipal nº 62.100/2022, e na Cláusula Décima Terceira, item 13.1, alínea \"a\", do Termo de Contrato nº 24/SEGES/2025 (SEI nº 142868029), em razão do descumprimento da implementação do novo Wi-Fi previsto no item C3 da Proposta Comercial (SEI nº 142868277), caracterizando a entrega/execução parcial dos serviços, tendo em vista que a empresa assumiu a obrigação de início imediato sem dispor dos pontos de acesso.\nII - Outrossim, fica concedido o prazo de 15 (quinze) dias úteis, contados a partir da publicação no Diário Oficial da Cidade, para a interposição de RECURSO contra a penalidade imposta, o qual poderá ser apresentado presencialmente no protocolo da Secretaria Municipal de Gestão, localizado no Viaduto do Chá, nº 15, Centro - São Paulo/SP, no horário das 8h às 17h, ou, alternativamente, de forma eletrônica, por meio do e-mail: smgcontratos@prefeitura.sp.gov.br, nos termos do artigo 166, parágrafo único, da Lei Federal nº 14.133/2021 e artigo 145 do Decreto Municipal nº 62.100/2022.\nIII - Vistas do processo administrativo SEI nº 6013.2025/0006760-7 poderão ser obtidas com a indicação deste número por meio do link: https://sei.prefeitura.sp.gov.br/consulta. (Para a interposição desse recurso, é dispensado o recolhimento de preço público/preparo, nos termos do Decreto nº 64.877/2025).\nIV- PUBLIQUE-SE.",
+  "tipo": "ato",
+  "titulo": "Termo de Contrato nº 24/SEGES/2025 (SEI nº 142868029) - Prestação de serviços de desenvolvimento, melhorias e manutenção de sistemas de informação e infraestrutura de TIC para a Secretaria Municipal de Gestão - SEGES. Aplicação de penalidade, referente a 01/07/2025 a 20/07/2025.",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?NB3bVpucnC1NKKNdV9pVNZajyoseEQvc77v78dISBQd1fmxOg6dnpcZClJE1zj8Rq8eMKfGjgGAQ504J7w20bP-5Hc4QTanfDtM6bGhvzEcMejZpRpLVuZ181Zee6wZf",
+  "url_pdf": null,
+  "valor": null
+}

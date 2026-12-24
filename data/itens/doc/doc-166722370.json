@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Renova um contrato de software que integra dados pessoais de aposentados entre órgãos públicos, com efeito real mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município prorrogou por mais 12 meses um contrato de R$ 177 mil com a Prodam para manter um sistema que conecta dados de aposentadorias do IPREM ao novo módulo de gestão de pessoas. Na prática, informações de servidores aposentados passam a circular entre órgãos por meio desse sistema.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:40-03:00",
+  "data": "2026-10-13",
+  "documento": "166722370",
+  "edicao": "Ano 71 / 260 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166722370",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Outras (NP) · doc. 166722370 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho autorizatório\nSíntese (Texto do Despacho)\nDESPACHO DO PRESIDENTE Processo TC/008591/2025 Interessados: TCMSP / EMPRESA DE TECNOLOGIA DA INFORMACAO E COMUNICAÇÃO DO MUNICIPIO DE SAO PAULO - PRODAM-SP S/A. Objeto: Despacho de Autorização DESPACHO: À vista das informações constantes do presente, nos termos das manifestações da Assessoria Jurídica, da Secretaria Administrativa e da Secretaria Geral, que adoto como razões de decidir, AUTORIZO, com fundamento no art. 107 da Lei Federal nº 14.133/2021, no art. 116 do Decreto Municipal nº 62.100/2022, e na subcláusula 6.1 do Termo de Contrato nº 35/2025, referente à contratação de empresa especializada para desenvolvimento, manutenção e sustentação de software, na modalidade hora-homem, sem dedicação exclusiva de mão de obra, sob demanda, com vistas a execução de projeto de implementação, construção, testes e sustentação de web service para consulta e consolidação dos dados dos processos aposentaria do Instituto de Previdência Municipal - IPREM, permitindo a interoperabilidade e integração dos sistemas informatizados do TCMSP ao novo módulo de aposentarias do Sistema Integrado de Gestão de Pessoas e Competências - SIGPEC, com vigência atual programada até 22/10/2026, a adoção das seguintes medidas: I - Prorrogação do prazo de vigência do Termo de Contrato nº 35/2025, lavrado com a EMPRESA DE TECNOLOGIA DA INFORMACAO E COMUNICAÇÃO DO MUNICIPIO DE SAO PAULO - PRODAM-SP S/A., no valor total de R$ 177.599,25, por mais um período de 12 (doze) meses, compreendidos entre 23/10/2026 e 22/10/2027; III - Emissão de Notas de Empenho, Pagamentos e Cancelamentos do saldo, se houver, em nome da referida empresa, inscrita no CNPJ sob nº 43.076.702/0001-61, no valor total de R$ 177.599,25 (cento e setenta e sete mil, quinhentos e noventa e nove reais e vinte e cinco centavos), onerando-se a dotação orçamentária 10.10.01.126.4001.2171.3390.40 - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica, sem prejuízo de ajustes necessários à adequação dos saldos empenhados ao longo do exercício; IV - Lavratura do Termo de Aditamento, conforme minuta de peça 196.\nAnexo I (Número do Documento SEI)\n166722163\nData de Publicação\n13/10/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO DO PRESIDENTE Processo TC/008591/2025 Interessados: TCMSP / EMPRESA DE TECNOLOGIA DA INFORMACAO E COMUNICAÇÃO DO MUNICIPIO DE SAO PAULO - PRODAM-SP S/A. Objeto: Despacho de Autorização DESPACHO: À vista das informações constantes do presente, nos termos das manifestações da Assessoria Juríd",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?HJRW3FPKbQspaKrcxpW1-e6hMZotzS46COJSn8OYjsS_oGn5QCbRtQaFgF_SU3YP8cStOVVKM3IAnHLGKnh16NYVjKfCMf9uRJ1DVsClszo00kI77s_mO0qIDzmTps3R",
+  "url_pdf": null,
+  "valor": null
+}

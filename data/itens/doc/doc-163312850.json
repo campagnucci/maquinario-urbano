@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata-se de compra de tecnologia de segurança digital usada pelo poder público para assinar e acessar sistemas online, com efeito real, mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Agência Reguladora de Serviços Públicos contratou a compra de três certificados digitais e-CNPJ, que funcionam como uma identidade eletrônica para autenticar documentos e acessos online do órgão. O contrato tem validade de 24 meses e inclui validação presencial.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:12-03:00",
+  "data": "2026-10-27",
+  "documento": "163312850",
+  "edicao": "Ano 71 / 275 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digitais"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163312850",
+  "orgao_autor": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 163312850 · Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n211/2026\nContratado(a)\nALVES & OLIVEIRA SOLUÇÕES DIGITAIS E VENDA DE EQUIPAMENTO LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n46.504.481/0001-73\nData da Assinatura\n18/08/2026\nPrazo do Contrato\n15\nTipo do Prazo\nDia\nSíntese (Texto do Despacho)\nAquisição de 3 (três) de Certificados Digitais ICP-Brasil do tipo A3 em tokens criptográficos para pessoas jurídicas (e-CNPJ) e serviços de validação \"on site\" - validade de 24 (vinte e quatro) meses.\nData de Publicação\n19/08/2026\nÍntegra do Contrato (Número do Documento SEI)\n163312141",
+  "tipo": "ato",
+  "titulo": "Aquisição de 3 (três) de Certificados Digitais ICP-Brasil do tipo A3 em tokens criptográficos para pessoas jurídicas (e-CNPJ) e serviços de validação \"on site\" - validade de 24 (vinte e quatro) meses.",
+  "unidade": "Licitação e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?RY7VNwcvPRVTrMcq_lmPkhnRmhv4hB89WMVln2SCiHyV4PGoKH9zbyIDw9nrmsyUqPuurBktyzWIiUIJ9TGT9fXY5EU7n0ltrRI7qF4PXP1blvqfNXkuXEnBRceArI7K",
+  "url_pdf": null,
+  "valor": null
+}

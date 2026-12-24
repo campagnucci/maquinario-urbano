@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de consultoria de TI pelo poder público, mas de valor baixo e sem uso direto de tecnologia sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Spcine contratou a empresa ECDLS Digital Works por R$ 50 mil para fazer um diagnóstico sobre as necessidades de tecnologia da empresa. O trabalho serve para preparar futuras compras de TI, sem criar sistemas nem coletar dados da população.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:49:53-03:00",
+  "data": "2026-10-23",
+  "documento": "167465379",
+  "edicao": "Ano 71 / 273 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digital",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167465379",
+  "orgao_autor": "Empresa de Cinema e Audiovisual de São Paulo",
+  "referencia": "Despacho · doc. 167465379 · Empresa de Cinema e Audiovisual de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "EXTRATO DE CONTRATO\nProcesso Eletrônico nº: 8610.2026/0002245-2\nExtrato do Termo de Contrato nº 322/2026/Spcine\nContratante: Empresa de Cinema e Audiovisual de São Paulo S.A.- Spcine, inscrita no CNPJ sob o nº 21.278.214/0001-02\nContratada: ECDLS DIGITAL WORKS LTDA, inscrita no CNPJ sob o nº 60.003.247/0001-93\nObjeto: Prestação de serviços de consultoria técnica especializada para diagnóstico e levantamento de demandas necessárias ao Planejamento de Contratações de Tecnologia da Informação da Spcine\nValor: R$ 50.000,00 (cinquenta mil reais)\nPrazo de Vigência: A partir de 01/10/2026 e permanecerá em vigor até 31/03/2027 ou até a entrega integral e a contento do serviço",
+  "tipo": "ato",
+  "titulo": "Prestação de serviços de consultoria técnica especializada para diagnóstico e levantamento de demandas necessárias ao Planejamento de Contratações de Tecnologia da Informação da Spcine",
+  "unidade": "Tecnologia da Informação e Inovação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?N832NJvapl19U5bA25_8QFZWqq-qGz8ixNhhryCZqaQVTQ4TgCXK5mJXggPRlNgqshMvSXgP1VHKZz7BydyYvNLEJZOleUS2jKAngbxM_kT3p-9Z6MO7LIXGEIvY9DAk",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "O despacho habilita entidades privadas a integrar imagens de câmeras ao sistema municipal de vigilância, o que amplia a vigilância da população e o tratamento de dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Prefeitura autorizou nove empresas e uma instituição de ensino a participar do Programa SMART SAMPA, que vai integrar imagens de câmeras privadas ao sistema de segurança da cidade. Na prática, mais câmeras particulares passam a alimentar a vigilância pública.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:12-03:00",
+  "data": "2026-10-07",
+  "documento": "165904332",
+  "edicao": "Ano 71 / 255 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica",
+      "Smart Sampa",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165904332",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Despacho · doc. 165904332 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Interessado: Secretaria Municipal de Segurança Urbana (SMSU)\nAssunto: Processamento das Propostas - Cadastramento no Programa SMART SAMPA\nI- À vista de todos os elementos de instrução constantes do presente processo administrativo, em especial a aprofundada análise, a fundamentação técnica e o parecer conclusivo exarado pela Assessoria Jurídica desta Pasta, e atuando no exercício regular da competência que me foi delegada nos termos da portaria nº 80/SMSU/2025, DEFIRO, com fundamento expresso no item 6.1, alínea \"d\", do Edital de Chamamento Público nº 01/SMSU-GAB/2024, o pedido de cadastramento das seguintes empresas e entidades para participação ativa e gratuita no Programa SMART SAMPA:\na) YAMAM SEGURANCA PATRIMONIAL LTDA (CNPJ: 10.785.185/0001-40);\nb) CENTURE CFTV INFORMATICA LTDA (CNPJ: 36.563.538/0001-51);\nc) TECHSHARP SOLUCOES EM TECNOLOGIA E TELECOMUNICACOES LTDA / M.P TORRES TELECOMUNICAÇÃO (CNPJ: 37.296.083/0001-18);\nd) IMPACTUS SERVICOS DE SEGURANCA E EVENTOS LTDA (CNPJ: 36.400.108/0001-19);\ne) CVB SERVICOS DE TECNOLOGIA LTDA / OVNI TECH SOLUTIONS (CNPJ: 64.780.824/0001-04);\nf) WITEZAK INTELIGENCIA & TECNOLOGIA LTDA (CNPJ: 32.818.407/0001-17);\ng) INSPER - INSTITUTO DE ENSINO E PESQUISA (CNPJ: 06.070.152/0001-47);\nh) ESB SISTEMAS LTDA (CNPJ: 39.705.452/0001-04);\ni) JJS CLEAN PRESTACAO DE SERVICOS PROFISSIONAIS, MONITORAMENTO E LIMPEZA LTDA (CNPJ: 30.083.565/0001-40).\nII- PUBLIQUE-SE;\nIII- Encaminhamento dos autos, logo após a publicação referida no item anterior, à Coordenadoria de Tecnologia, Integração e Segurança (CTIS) para a adoção das providências operacionais subsequentes, notadamente a efetiva inserção dos dados das entidades ora homologadas e habilitadas no site oficial e nos sistemas do Programa SMART SAMPA, bem como para a realização das demais comunicações pertinentes e necessárias à plena consecução da integração das imagens.",
+  "tipo": "ato",
+  "titulo": "Processamento das Propostas - Cadastramento no Programa SMART SAMPA",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Q12Q-gsPi8eadR1TmMaPSy3Q_YMBfEAe2bt6W4SyzfYuk_XMZxt4lQKAzLterFkfBuMboy0eZAmi8xNoZO0tH7RxmZHFeqYbcRM-D_iOhk3GITWcDEz6MdT6KGhmc4c1",
+  "url_pdf": null,
+  "valor": null
+}

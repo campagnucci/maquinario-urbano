@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de conectividade pelo poder público, mas se trata de infraestrutura de rotina de um único órgão, sem mudança de regras, dados ou serviços para a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura do Jabaquara vai contratar uma empresa para instalar e manter uma conexão de internet dedicada de 100 Mbps, por 36 meses. O edital será feito por pregão eletrônico.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:49:44-03:00",
+  "data": "2026-10-22",
+  "documento": "167433900",
+  "edicao": "Ano 71 / 271 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "hardware",
+      "suporte tecnico",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167433900",
+  "orgao_autor": "Subprefeitura do Jabaquara",
+  "referencia": "Despacho Autorizatório de Abertura de Licitação · doc. 167433900 · Subprefeitura do Jabaquara",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório de Abertura de Licitação",
+  "texto": "DESPACHO DE ABERTURA DE LICITAÇÃO\nPROCESSO SEI Nº 6042.2026/0002341-3\nDESPACHO Nº 387/2026\nOBJETO: Contratação de empresa especializada na prestação de serviços de telecomunicações para a implantação, operação, instalação e manutenção de um link de acesso, síncrono, dedicado à internet, na velocidade de 100 Mbps (cem megabits por segundo), com disponibilidade 24 (vinte e quatro) horas por dia, durante 07 (sete) dias da semana, a partir de sua ativação até o término do contrato, a ser instalado na Subprefeitura Jabaquara, com fornecimento dos equipamentos necessários à execução do serviço, suporte técnico e ferramenta para medição do serviço prestado (mão de obra, software e hardware), pelo prazo de 36 (trinta e seis) meses.\nDESPACHO\nEm face da competência a mim delegada através da Lei Municipal nº 13.399/02 e à vista dos elementos presentes neste processo SEI, especialmente a manifestação da Assessoria Jurídica (167425043), que acolho, e, com fundamento na Lei nº 14.133/2021 e o Decreto nº 62.100/2022 e demais legislações correlatas:\nI. AUTORIZO a abertura de procedimento licitatório na modalidade PREGÃO ELETRÔNICO objetivando a contratação de empresa especializada na prestação de serviços de telecomunicações para a implantação, operação, instalação e manutenção de um link de acesso, síncrono, dedicado à internet, na velocidade de 100 Mbps (cem megabits por segundo), com disponibilidade 24 (vinte e quatro) horas por dia, durante 07 (sete) dias da semana, a partir de sua ativação até o término do contrato, a ser instalado na Subprefeitura Jabaquara, com fornecimento dos equipamentos necessários à execução do serviço, suporte técnico e ferramenta para medição do serviço prestado (mão de obra, software e hardware), pelo prazo de 36 (trinta e seis) meses.\nII. APROVO a minuta do edital e seus anexos sob o documento SEI nº 167419176.\nIII. DESIGNO O Servidor DANIEL VENTURA, R.F. nº 732.770.6, para, na qualidade de Pregoeiro, conduzir o procedimento licitatório, tendo o apoio da equipe relacionada na Portaria nº 47/2026/SUB-JA/GAB.\nIV. PUBLIQUE-SE.\nV. ENCAMINHE-SE ao Pregoeiro para as providências cabíveis.",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada na prestação de serviços de telecomunicações para a implantação, operação, instalação e manutenção de um link de acesso, síncrono, dedicado à internet, na velocidade de 100 Mbps (cem megabits por segundo), com disponibilidade 24 (vinte e quatro) horas por dia, du",
+  "unidade": "Comissão Permanente de Licitação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Yrs1ThPvgd6l0wcOGe5vr7vwIClUO1co8h3pyISeSHIEAkNSYkyxtwqQISh01IkID3KvEuBYudy0n-pTHEG6Ix13R7mI0qgjRPtALbfM_kNsKmqa9L6N-GzZev0u5jNl",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,50 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "transparência e dados abertos",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de um sistema digital de acesso público do próprio órgão de controle, com regras de transparência, proteção de dados e responsabilidades de tecnologia, por isso entra no radar com relevância média.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município cria regras para um repositório digital que reúne e disponibiliza publicamente estudos, artigos e materiais produzidos por ele e pela sua escola. O texto define quem cuida do sistema e como o acervo deve ser organizado e protegido.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:22-03:00",
+  "data": "2026-10-08",
+  "documento": "166540583",
+  "edicao": "Ano 71 / 257 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "digital",
+      "digitais",
+      "inovacao",
+      "tecnologia da informacao",
+      "seguranca da informacao",
+      "dados pessoais",
+      "protecao de dados"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166540583",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "[TCM] Ata · doc. 166540583 · Tribunal de Contas do Município",
+  "secao": "Atos do TCM-SP",
+  "status": "Publicado",
+  "subtipo": "[TCM] Ata",
+  "texto": "RESOLUÇÃO nº 21/2026\nDispõe sobre a Política de Gestão do Repositório Institucional do Tribunal de Contas do Município de São Paulo e dá outras providências.\nO TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO, no uso das atribuições que lhe são conferidas por lei e, especialmente, pelo artigo 190, alínea “a” do seu Regimento Interno,\nCONSIDERANDO a necessidade de criar um ambiente institucional digital provido de critérios e de fluxos operacionais padronizados relacionados aos acessos da produção técnico-científica e acadêmica, organizada e mantida pela Unidade Técnica de Biblioteca e Documentação (UTBD);\nCONSIDERANDO a conveniência de instituir uma instância de governança própria, além da delimitação de competência da Unidade Técnica de Biblioteca e Documentação (UTBD), do Núcleo de Tecnologia da Informação (NTI) e da Escola Superior de Gestão e Contas Públicas (EGC) na gestão integrada do Repositório Institucional, garantindo a celeridade na solução de eventuais questões, observando-se os princípios da transparência e da proteção de dados.\nRESOLVE:\nCAPÍTULO I\nDas Disposições Gerais\nArt. 1º Fica instituída, nos termos dispostos nesta Resolução, a Política de Gestão do Repositório Institucional do Tribunal de Contas do Município de São Paulo, aplicando-se à produção acadêmica, intelectual e técnica:\nI - de autoria individual ou coletiva de servidores e colaboradores do TCMSP, e de servidores e discentes dos cursos de pós-graduação da EGC;\nII - concernente aos artigos publicados na “Revista Simetria”;\nIII - elaborada com recursos físicos ou financeiros do TCMSP e da EGC ou, ainda, envolvendo seus servidores ou produzidas no exercício de sua função, ainda que em parcerias com outras pessoas jurídicas ou físicas, públicas ou privadas.\nArt. 2º O Repositório Institucional tem por missão armazenar, disponibilizar e dar visibilidade à produção técnico-científica e acadêmica do TCMSP e da Escola de Gestão e Contas Públicas (EGC) mediante um único ponto de acesso aberto, reafirmando o compromisso institucional com os princípios da transparência e do acesso à informação.\n§1º Este ambiente institucional digital atua de forma complementar às demais fontes de informação e ao website do TCMSP, não lhes sendo substitutos.\n§2º A documentação inserida no Repositório Institucional será organizada, tratada, preservada e disponibilizada pela Unidade Técnica de Biblioteca e Documentação (UTBD).\n§3º O software de gerenciamento do Repositório Institucional, bem como as demais questões relacionadas à tecnologia e inovação, ficará sob responsabilidade do Núcleo de Tecnologia da Informação (NTI).\nArt. 3º São objetivos do Repositório Institucional:\nI - organizar, preservar e disponibilizar a produção técnica e científica, em acesso aberto, do TCMSP e da Escola de Gestão e Contas Públicas (EGC), segundo padrões internacionais para compartilhamento de informações em rede e tratamento da informação, conforme determina a Política de Catalogação da Unidade Técnica de Biblioteca e Documentação (UTBD);\nII - ampliar a visibilidade e o acesso à pesquisa técnica e científica desenvolvida pelo TCMSP e pela EGC, em conformidade com a Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação);\nIII- aumentar a interoperabilidade de toda a produção do TCMSP e da EGC em rede;\nIV- preservar e armazenar a memória institucional do TCMSP e da EGC em qualquer formato eletrônico;\nV - permitir a recuperação da produção do TCMSP e da EGC pelo texto completo ou por meio de buscas simples e avançadas em seus metadados;\nVI - disponibilizar informações estatísticas de acesso e de “download” da produção do TCMSP e da EGC;\nVII - identificar as publicações mais acessadas;\nVIII - evidenciar a vinculação entre versões ou formatos distintos de um mesmo conteúdo disponibilizado pelo TCMSP e pela EGC, nos diversos suportes eletrônicos.\nArt. 4º Para os fins desta Resolução, considera-se:\nI - Acesso aberto: disponibilização pública, gratuita e não exclusiva dos conteúdos, respeitados os direitos morais dos autores, a legislação de direitos autorais e as restrições contratuais eventualmente aplicáveis.\nII - Metadados: conjunto de descritores, padrões e elementos de dados aplicados à representação, interoperabilidade, recuperação e preservação dos objetos digitais;\nIII- Objetos digitais: arquivos em formatos textuais, visuais, sonoros e audiovisuais que compõem o acervo do Repositório Institucional;\nIV- Produção intelectual: corresponde ao conjunto de registros e de documentos, de autoria individual ou coletiva, oriundos de vídeos, cursos, palestras e outros eventos, artigos, capítulos de livros, teses, conferências, dissertações, Trabalhos de Conclusão de Cursos (TCCs), ensaios e demais materiais de apoio educacional, produzidos, ministrados e/ou organizados no âmbito do TCMSP e da EGC;\nV - Repositório Institucional do Tribunal de Contas do Município de São Paulo (RI-TCMSP): é uma biblioteca digital que centraliza a produção intelectual do corpo técnico e administrativo do TCMSP; do corpo social (docente, discente e técnico-administrativo) da EGC, e de autoridades, palestrantes e professores externos, que complementam as demais fontes de informação e o website do TCMSP;\nArt. 5º São princípios da Política de Gestão do Repositório Institucional do TCMSP:\nI - transparência e acesso à informação;\nII - interoperabilidade e padronização de metadados;\nIII- preservação da memória institucional;\nIV- respeito à legislação de direitos autorais e propriedade intelectual;\nV - proteção de dados pessoais e segurança da informação;\nVI- qualidade, integridade e ética da informação disponibilizada;\nVII - neutralidade quanto a conteúdos de natureza política ou partidária;\nVIII - melhoria contínua dos processos e serviços do repositório.\nCAPÍTULO II\nDa Governança e das Competências\nArt. 6º Fica instituído o Comitê Gestor do Repositório Institucional do TCMSP, composto por:\nI - 1 (um) representante titular e 1 (um) suplente da UTBD, que exercerá a presidência;\nII - 1 (um) representante titular, sendo um coordenador técnico, e 1 (um) suplente da EGC;\nIII- 1 (um) representante titular, sendo o(a) chefe da Unidade Técnica de Administração de Redes e Banco de Dados, e 1 (um) suplente do NTI.\nParágrafo único. Os representantes titulares e suplentes de cada unidade serão indicados pelos respectivos responsáveis e formalizados por Portaria do Presidente do Tribunal.\nArt. 7º Compete ao Comitê Gestor a atuação integrada aos interesses institucionais e por ações como:\nI - estabelecer diretrizes gerais de funcionamento do repositório, atendendo às necessidades e objetivos institucionais;\nII - manter atualizada a política que abranja todas as diretrizes necessárias ao funcionamento adequado do Repositório Institucional;\nIII- dirimir eventuais conflitos de depósito, publicação e validação de conteúdo dos objetos digitais no Repositório Institucional;\nIV- monitorar constantemente o desempenho e propor aperfeiçoamentos no Repositório Institucional;\nV- propor melhorias nos processos;\nVI- propor identidade visual para fixar a marca do Repositório Institucional.\n§1º O Comitê Gestor se reunirá anualmente para discutir questões concernentes ao Repositório Institucional e, extraordinariamente, para resolver eventuais conflitos de depósito, publicação e validação de objetos digitais.\n§2º As atividades do Comitê Gestor do Repositório Institucional serão reduzidas a termo, em Ata ou documento equivalente, o qual deverá registrar as decisões, recomendações e demais encaminhamentos do Comitê, sendo encaminhada ao Presidente do Tribunal de Contas do Município de São Paulo para análise e deliberação, quando necessário.\nArt. 8º Compete à Unidade Técnica de Biblioteca e Documentação (UTBD):\nI - adequar ao Repositório Institucional as ferramentas de automação adotadas;\nII - definir os tipos de documentos e de materiais a serem disponibilizados no Repositório Institucional;\nIII- definir as estratégias de alimentação e o padrão de metadados do Repositório Ins",
+  "tipo": "ato",
+  "titulo": "Dispõe sobre a Política de Gestão do Repositório Institucional do Tribunal de Contas do Município de São Paulo e dá outras providências.",
+  "unidade": "Unidade Técnica de Redação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?qyy3-Ccju16mPOqglK4bHRP-JKMuMPSKwe-9Ck27fVdvaHsofUIoaXFPofBbYzLUMDToMfBKSvoBjSNC9gUfFSIA1orTF-Ew8Nz9FfyWGcKF6nLaehme3oy_hTFKTND3",
+  "url_pdf": null,
+  "valor": null
+}

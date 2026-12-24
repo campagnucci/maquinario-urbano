@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Entra no radar por ser contratação de operação de um sistema de software do poder público que trata dados de estagiários, embora seja de impacto limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura contratou o CIEE para administrar o sistema que organiza os estágios de estudantes na administração municipal, por cerca de R$ 8,6 mil por ano. É um contrato pequeno de gestão de sistema interno, sem vigilância ou uso de dados em larga escala.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:57-03:00",
+  "data": "2026-10-15",
+  "documento": "166912513",
+  "edicao": "Ano 71 / 263 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166912513",
+  "orgao_autor": "Fundação Paulistana de Educação e Tecnologia",
+  "referencia": "Extrato · doc. 166912513 · Fundação Paulistana de Educação e Tecnologia",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo nº 8110.2026/0000557-6 - Termo de Contrato nº 11/FPTEC/2026.\nContratante: Fundação Paulistana de Educação e Tecnologia e Cultura.\nData de Assinatura: 09/10/2026.\nContratada: CENTRO DE INTEGRAÇÃO EMPRESA-ESCOLA (CIEE)\nCNPJ: 61.600.839/0001-55\nObjeto: Agente de Integração de Estágios especializado em Administração de Sistema de Estágio para a Prefeitura de São Paulo (PMSP), conforme especificações estabelecidas no Termo de Referência - Anexo I do Edital.\nFundamento Legal: Lei nº 14.133/2021, dos Decretos Municipais nº 62.100/2022 e nº 56.475/2015, além da Lei Complementar nº 123/2006, atualizada pela Lei Complementar nº 147/2014, e demais normas aplicáveis. Todo o processo foi conduzido com base nos princípios da legalidade, eficiência e vantajosidade para a Administração Pública, que deverão ser observados durante toda a vigência do contrato.\nElemento de Despesa: 80.10.12.122.4001.2.106.3.3.90.39.00.00.1.500.9001.0\nValor Total: O valor global estimado da contratação será de R$ 8.640,00 (oito mil seiscentos e quarenta reais)\nVigência do Termo de Contrato: 15/10/2026 a 14/10/2027",
+  "tipo": "ato",
+  "titulo": "Agente de Integração de Estágios especializado em Administração de Sistema de Estágio para a Prefeitura de São Paulo (PMSP), conforme especificações estabelecidas no Termo de Referência - Anexo I do Edital.",
+  "unidade": "Núcleo Administrativo",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?qP9IQbsT5R7ejPM1QsiCWp5RQMu4FKaRmi2ZQ5g1A8Nk0XZ2N3frd1s3e2N9QUnM6fVvsq4FDvltKVt7LRT8dPk_JktlIwEZYijqMPIHopZ6y5rxc4U_Zrd_jnFTz2l4",
+  "url_pdf": null,
+  "valor": null
+}

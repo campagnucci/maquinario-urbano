@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de contratação de infraestrutura de internet e rede de TI do poder público municipal, mas é manutenção de rotina com efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Assistência Social prorrogou por 12 meses o contrato com a Prodam para a internet e a rede de dados de duas unidades de atendimento, com custo mensal de cerca de R$ 14,7 mil. Parte dos equipamentos antigos foi retirada porque foi trocada durante um projeto piloto de modernização da rede.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:30-03:00",
+  "data": "2026-10-09",
+  "documento": "166677121",
+  "edicao": "Ano 71 / 259 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "Prodam",
+      "rede de dados"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166677121",
+  "orgao_autor": "Secretaria Municipal de Assistência e Desenvolvimento Social",
+  "referencia": "Outras (NP) · doc. 166677121 · Secretaria Municipal de Assistência e Desenvolvimento Social",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAditamento do Contrato nº 93/SMADS/2023\nSíntese (Texto do Despacho)\n6024.2023/0009699-9 - 1. À vista dos dados e elementos noticiados no presente, em especial da manifestação da Coordenadoria Jurídica, e com fundamento no artigo 24, VIII e XVI da Lei Federal nº 8.666/93, AUTORIZO o aditamento do Contrato nº 93/SMADS/2023, firmado entre SMADS e a empresa Companhia de Processamento de Dados do Município de São Paulo - PRODAM - SP, inscrita no CNPJ sob o nº 43.076.702/0001-61, cujo escopo é a Prestação de Serviços de infraestrutura de TI para as unidades da Vila Reencontro Pari e Santo Amaro, para nele fazer constar:a) Fica prorrogado o prazo de vigência do Contrato nº 93/SMADS/2023 por mais 12 meses, a partir de 29/12/2026, com cláusula resolutiva para possibilitar o encerramento do contrato a medida que os links e serviços forem instalados na contratação que se pretende firmar via Processo SEI 6024.2024/0011591-0;b) Ficam suprimidos os componentes constantes da tabela (SEI 166027428) que foram substituídos durante a execução da fase piloto do projeto de atualização tecnológica da rede de dados e acesso à internet;c) O valor estimado da presente supressão é de R$2.116.325,74, correspondendo a uma redução de aproximadamente 92,31%.d) O dispêndio mensal deste aditamento é de R$14.691,93, totalizando para os 12 meses o montante de R$176.303,17.2. AUTORIZO, outrossim, o empenhamento dos recursos necessários ao atendimento da despesa para o presente exercício, onerando-se a dotação orçamentária nº 93.10.08.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0, através da Nota de Reserva nº 74.355/2026.3. PUBLIQUE-SE no DOC para os devidos fins e efeitos legais.4. A seguir, à CAF/COF para as providências contábeis. Após, à CAF/CSCL, para lavratura do competente Termo de Aditamento, condicionando sua assinatura à entrega, pela Contratada, de todos os documentos necessários devidamente atualizados, constantes da Instrução 02/2019 do TCMSP.\nAnexo I (Número do Documento SEI)\n166586169\nData de Publicação\n09/10/2026",
+  "tipo": "ato",
+  "titulo": "6024.2023/0009699-9 - 1. À vista dos dados e elementos noticiados no presente, em especial da manifestação da Coordenadoria Jurídica, e com fundamento no artigo 24, VIII e XVI da Lei Federal nº 8.666/93, AUTORIZO o aditamento do Contrato nº 93/SMADS/2023, firmado entre SMADS e a empresa Companhia de",
+  "unidade": "Grupo de Publicações Oficiais",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?rX2yzqxs3ya3pnd9mMYeHQ_j99pRFf1JKaUewU7iAuOjhCQaStGFSSXOPE93U4-LJ12KaIZ6WP6ad7A-bhfrehz2-VJvcB7c3GsAKttY1B4iNgZFuQzRqKpc4ScbcqGn",
+  "url_pdf": null,
+  "valor": null
+}

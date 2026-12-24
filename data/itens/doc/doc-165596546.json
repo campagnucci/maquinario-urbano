@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de pagamento por serviço de impressão já prestado, tecnologia de escritório de rotina, mas inclui software de inventário e contagem de cópias, por isso entrou no radar como baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde autorizou o pagamento de R$ 38 mil à empresa SIMPRESS por serviços de impressão, com equipamentos, manutenção e suprimentos, prestados em julho de 2026. Também inclui a instalação de um software para controlar os equipamentos e contar as cópias.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:47:55-03:00",
+  "data": "2026-10-05",
+  "documento": "165596546",
+  "edicao": "Ano 71 / 251 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165596546",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 165596546 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2026/0098669-5, em especial da manifestação do Setor de Contratos/Instrução de Pagamentos e Penalidades (SMS/SMS-1/CONTRATOS/IPP), com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em favor da empresa SIMPRESS COMÉRCIO, LOCAÇÃO E SERVIÇOS LTDA., inscrita sob CNPJ nº 07.432.517/0001-07, no valor total de R$ 38.059,07 (trinta e oito mil cinquenta e nove reais e sete centavos), referente à Nota Fiscal nº 444.946 (doc. 162809415), relativa ao Termo de Contrato nº 053/2025/SMS.1/Contratos (doc. 141864121), correspondente à prestação de serviços especializados de impressão departamentalizada (sistema outsourcing) por meio de disponibilidade de equipamentos (multifuncionais, impressoras, e multifuncionais de grande formato plotters), da instalaçao de software de gerenciamento para a realização de inventario dos equipamentos disponibilizados e contabilização das cópias produzidas. contemplam, ainda, o objeto da contratação a devida manutenção e fornecimento de suprimentos nas dependencias da contratante, (exceto papel), bem como todos os consumíveis necessários ao bom funcionamento da solução, durante o período de 1º a 31 de julho 2026.\nII. A presente despesa será suportada pela Dotação Orçamentária nº 84.10.10.126.4001.2.171.33904000.00.1.500.9001.0 - Nota de Reserva 69.297/2026 (165544882).\nIII. Publique-se.\nIV. Condiciona-se o pagamento à atualização e validade de toda a documentação jurídico-fiscal da empresa, caso necessário.\nV. À CFO para as providências de processamento da Indenização, atendendo-se aos apontamentos da COJUR/SMS.\nVI. Após, à SMS-1 - Contratos, para ciência das recomendações contidas no Parecer 165596475; e, após, à chefia da Unidade Responsável para providenciar a autuação do Relatório de Ocorrência, nos termos do artigo 7º da Portaria 66/2023-SMS.G, para apuração de eventual responsabilidade funcional de quem deu causa ao pagamento de Indenização.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2026/0098669-5, em especial da manifestação do Setor de Contratos/Instrução de Pagamentos e Penalidades (SMS/SMS-1/CONTRATOS/IPP), com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em favor da emp",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Jji6jIGDrhpU14d7U0AGC66c6L-3oVLdi5J0todlTT3a1gKnsmvWXfnAAU5rUNHujCywcDmzRpH2o9thBi_0SsQ1AtY0vmL4AhotKm1uXFH6I8FTIgucj3vW7hbCbhiL",
+  "url_pdf": null,
+  "valor": null
+}

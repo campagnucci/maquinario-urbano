@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra nova de software de gestão de equipamentos e de identidades digitais usada pelo poder público, o que afeta como o acesso e os dados internos são controlados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura vai abrir uma licitação para comprar licenças de softwares que controlam computadores da administração e o acesso de servidores a sistemas, com 36 meses de manutenção. O Tribunal de Contas autorizou a abertura do processo, e o valor não aparece no despacho.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:12-03:00",
+  "data": "2026-10-07",
+  "documento": "166472318",
+  "edicao": "Ano 71 / 255 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166472318",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Outras (NP) · doc. 166472318 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho\nSíntese (Texto do Despacho)\nDESPACHO DO PRESIDENTE Processo TC/011005/2026 Interessados: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO Objeto: Autorização DESPACHO: À vista dos elementos constantes dos autos, notadamente das manifestações da Assessoria Jurídica, da Coordenadoria de Contratos, da Secretaria Administrativa e da Secretaria Geral, que acolho como razões de decidir, AUTORIZO, com fundamento no art. 2º, \"caput\", do Decreto Municipal nº 62.100/20221 e respeitadas as disposições da Lei Federal nº 14.133/2021, Lei Complementar nº 123/2006, Decreto Municipal nº 56.475/2015 e Instrução Normativa da Secretaria Municipal de Gestão - SEGES nº 2/2023, a abertura da licitação na modalidade Pregão Eletrônico - Ampla Concorrência (tipo menor preço global), objetivando o Fornecimento de licenças perpétuas dos softwares Micro Focus/OpenText, abrangendo as soluções ZENworks Configuration Management e Identity Manager Standard Edition, acompanhadas de manutenção oficial do fabricante pelo período de 36 (trinta e seis) meses. CONSIGNO haver verba orçamentária disponível, tendo sido reservados os recursos necessários na dotação 10.10.01.126.4002.2818.4490.40 - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica (peça 35). APROVO, para que se efetive a abertura da presente licitação, a minuta do Edital constante à peça 38, devendo-se proceder a sua divulgação nos termos do art. 53, §3º da Lei Federal nº 14.133/2021.\nAnexo I (Número do Documento SEI)\n166471383\nData de Publicação\n07/10/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO DO PRESIDENTE Processo TC/011005/2026 Interessados: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO Objeto: Autorização DESPACHO: À vista dos elementos constantes dos autos, notadamente das manifestações da Assessoria Jurídica, da Coordenadoria de Contratos, da Secretaria Administrativa e da S",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Qo5b23NocU7_YUmTxMgdYOaDtiFEm7IfYtXNcSU0qhNrdzKskPo6NS2hRf_cnE7_uzCF2G8n_5BQ2iD_7KvdDyMsIbzOgZIpKtwlxIaUbXtP6EOAoWJj3OJz6YSu8G-l",
+  "url_pdf": null,
+  "valor": null
+}

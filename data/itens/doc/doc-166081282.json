@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Cancelamento de saldos de um contrato de TI com a Prodam, sem detalhes sobre o serviço, então tem pouco efeito sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana cancelou R$ 400 mil que estavam reservados para um contrato de tecnologia com a Prodam, porque o dinheiro não será mais usado. O documento não diz qual serviço era esse.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:47:37-03:00",
+  "data": "2026-10-01",
+  "documento": "166081282",
+  "edicao": "Ano 71 / 249 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166081282",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Outras (NP) · doc. 166081282 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nCancelamento dos saldos das Notas de Empenho.\nSíntese (Texto do Despacho)\nNo uso de minhas atribuições legais, com fundamento na Portaria nº 080/SMSU/2025, diante dos elementos informativos que instruem o presente, especialmente as manifestações da Divisão de Orçamento e Finanças (SEI 165518153 e 165785410) e a manifestação da Divisão de Tecnologia da Informação e Comunicação (SEI 165779002): - I - AUTORIZO, observadas as formalidades legais e cautelas de estilo, o cancelamento dos saldos das Notas de Empenho n 8.397/2026 (165515828), no valor de R$ 257.607,92 (Duzentos e cinquenta e sete mil seiscentos e sete reais e noventa e dois centavos), e n° 49.020/2026 (165516572), no valor de R$ 142.065,74 (cento e quarenta e dois mil e sessenta e cinco reais e setenta e quatro centavos) emitido em favor da EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM SP - S/A, inscrita sob o CNPJ nº 43.076.702/0001-61 referente ao Termo de Contrato n° 015/SMSU/2025, vez que os mesmos não mais serão utilizados. - II - Encaminhe-se, a seguir, à CAF, para adoção das providências subsequentes.\nAnexo I (Número do Documento SEI)\n165851287\nData de Publicação\n01/10/2026",
+  "tipo": "ato",
+  "titulo": "No uso de minhas atribuições legais, com fundamento na Portaria nº 080/SMSU/2025, diante dos elementos informativos que instruem o presente, especialmente as manifestações da Divisão de Orçamento e Finanças (SEI 165518153 e 165785410) e a manifestação da Divisão de Tecnologia da Informação e Comunic",
+  "unidade": "Setor de Publicação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?WFklW1zS26lEzlJ5vxDIMyc3a2OR0MwfhxflI9ZCsyC5HsaDR5NDrhu6QHftqnaWbPpCpIWtj3RU6-d-vD1UwboYClNByT91Q2W1KZ2UsDMSWxa4ltrCgO4ucTVX_J3J",
+  "url_pdf": null,
+  "valor": null
+}

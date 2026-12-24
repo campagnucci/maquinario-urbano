@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra pública de tecnologia de conectividade móvel, mas de infraestrutura comum, sem vigilância, dados pessoais ou efeito direto sobre os moradores, por isso entra com relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Cidade Tiradentes contratou a operadora TIM por 30 meses para fornecer celulares, chips e acesso móvel à internet em rede 5G. É uma compra de rotina de telefonia e conexão para os servidores da subprefeitura.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:49:44-03:00",
+  "data": "2026-10-22",
+  "documento": "167365191",
+  "edicao": "Ano 71 / 271 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "banda larga",
+      "5G"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167365191",
+  "orgao_autor": "Subprefeitura Cidade Tiradentes",
+  "referencia": "Extrato de Compras (NP) · doc. 167365191 · Subprefeitura Cidade Tiradentes",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Compras (NP)",
+  "texto": "Principal\nNúmero do Contrato\n09/SUB-CT/2026 (163030308)\nContratado(a)\nTIM S/A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n02.421.421/0001-11\nData da Assinatura\n01/09/2026\nPrazo do Contrato\n30\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nObjeto: Prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda larga móvel sem fio, e encaminhamento de ligações de longa distância (STFC-LD), de acordo com as normas e regulamentos expedidos pela ANATEL, com a disponibilização de MICRO SIM CARDS ou NANO SIM CARDS GSM, com serviço móvel de tecnologia 5G ou superior e de terminais móveis em regime de comodato, com serviço móvel de tecnologia 5G ou superior, através da Ata de Registro de Preços 006/SEGES-COBES/2026 (159490337), conforme as especificações contidas no Anexo I do Edital que precedeu este ajuste e na proposta apresentada pela contratada, partes integrantes do presente termo para todos os seus efeitos.\nData de Publicação\n22/10/2026\nÍntegra do Contrato (Número do Documento SEI)\n163030308",
+  "tipo": "ato",
+  "titulo": "Prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda larga móvel sem fio, e encaminhamento de ligações de longa distância (STFC-LD), de acordo com as normas e regulamentos expedidos pela ANATEL, com a disponibilização de MICRO SIM CARDS ou NANO SIM CARDS GSM, com ",
+  "unidade": "CAF/Supervisão de Administração e Suprimentos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?1fJmnKNWK5dF-5WWV07eGHRjrIkx9wn8wj3Mce-dkv7fwdLfIOW3r0V9Qv5fi-fvkh3JZEgUSIGduw83TMMCgygP2kbob_4l5WC1amHSZeovlP2G-bcuiloN6haih_VK",
+  "url_pdf": null,
+  "valor": null
+}

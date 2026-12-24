@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "saúde digital"
+    ],
+    "justificativa": "Envolve dados pessoais e de saúde mental de servidores tratados por uma empresa privada, com regras de fiscalização da proteção de dados, mas em escala pequena e restrita aos funcionários.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Urbanismo vai contratar uma plataforma digital de saúde física e mental para os próprios funcionários, por 12 meses, com adesão voluntária. Respostas do edital tratam de como a prefeitura poderá fiscalizar a empresa que guarda os dados pessoais dos usuários.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:32-03:00",
+  "data": "2026-10-29",
+  "documento": "167870667",
+  "edicao": "Ano 71 / 279 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "plataforma digital",
+      "digital",
+      "seguranca da informacao",
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167870667",
+  "orgao_autor": "São Paulo Urbanismo",
+  "referencia": "Comunicado · doc. 167870667 · São Paulo Urbanismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "DISPENSA DE LICITAÇÃO Nº 030/SP-URB/2026\nPROCESSO SEI Nº 7810.2026/0000602-8\nOBJETO: Contratação de empresa especializada para disponibilização de plataforma digital integrada de qualidade de vida no trabalho e bem-estar, contemplando serviços voltados à saúde física e saúde mental, destinada aos colaboradores da São Paulo Urbanismo - SPUrbanismo, mediante modelo de benefício corporativo de adesão pelos empregados, pelo prazo de 12 (doze) meses, conforme condições, quantidades e exigências estabelecidas no Termo de Referência\nBOLETIM DE ESCLARECIMENTOS Nº 04/2026 - RESPOSTAS À QUESTIONAMENTOS\nPERGUNTA:\nCláusula 20.8 da Minuta de Contrato: o dispositivo assegura à SP-URBANISMO o direito de acompanhar, monitorar, auditar e fiscalizar a conformidade da CONTRATADA com as obrigações de proteção de dados pessoais. A redação, contudo, não estabelece periodicidade, forma de comunicação prévia, tampouco limites objetivos para o exercício dessa prerrogativa, o que compromete a previsibilidade da rotina operacional da CONTRATADA, que atua como Controladora autônoma dos dados pessoais de elegibilidade dos usuários (nome e/ou e-mail corporativo), dispondo de estrutura própria de segurança da informação e de governança em conformidade com a LGPD. Solicitamos a confirmação de que o exercício do direito de acompanhamento, monitoramento, auditoria e fiscalização previsto na Cláusula 20.8 observará, cumulativamente:\n(i) comunicação prévia e formal, por escrito, com antecedência mínima de 30 (trinta) dias; R: A comunicação será prévia e formal, por escrito.\n(ii) periodicidade anual, ou mediante justificada motivação; R: Haverá justificada motivação.\n(iii) a forma remota, mediante questionários e evidências documentais. R: Poderá ser adotada a forma remota, mediante questionários e evidências documentais",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada para disponibilização de plataforma digital integrada de qualidade de vida no trabalho e bem-estar, contemplando serviços voltados à saúde física e saúde mental, destinada aos colaboradores da São Paulo Urbanismo - SPUrbanismo, mediante modelo de benefício corpor",
+  "unidade": "Núcleo de Licitações e Compras",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?CL33RvNHWZKvpp9G2n7W5gmvaYysy_Ac3hm-FEPnC2vehLCw_2Hj4s-dA-doYW651UlNm1a6hvgAnItnhigPR55Kp3nLXp25anZzyLe7UkQVGN9ypxm37JE9kFSYdtQg",
+  "url_pdf": null,
+  "valor": null
+}

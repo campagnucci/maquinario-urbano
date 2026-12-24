@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata-se de compra de TI pelo poder público com componente de segurança digital e controle de identidades de acesso, mas sem vigilância da população, IA ou valor que indique grande alcance.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município vai comprar licenças de programas que gerenciam computadores da instituição e controlam quem acessa seus sistemas, com 36 meses de suporte do fabricante. A compra é feita por pregão eletrônico marcado para 23 de outubro de 2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:12-03:00",
+  "data": "2026-10-07",
+  "documento": "166478610",
+  "edicao": "Ano 71 / 255 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166478610",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Abertura (NP) · doc. 166478610 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Abertura (NP)",
+  "texto": "Dados da Licitação\nNúmero\n90.017/2026\nRegistro de preço\nNão\nTipo\nMenor preço\nNatureza\nServiços comuns\nDescrição da natureza\nInformática\nObjeto da licitação\nContratação visando ao fornecimento de licenças perpétuas dos softwares Micro Focus/OpenText, abrangendo as soluções ZENworks Configuration Management e Identity Manager Standard Edition, acompanhadas de manutenção oficial do fabricante pelo período de 36 (trinta e seis) meses.\nProcesso\nTC/011005/2026\nLocal de execução\nSão Paulo - SP\nData da sessão\n23/10/2026\nHora do sessão\n09h00\nData da Publicação\n07/10/2026\nTexto do despacho\nAVISO DE ABERTURA - PREGÃO ELETRÔNICO Nº 90.017/2026 Processo: TC/011005/2026 - Objeto: Contratação visando ao fornecimento de licenças perpétuas dos softwares Micro Focus/OpenText, abrangendo as soluções ZENworks Configuration Management e Identity Manager Standard Edition, acompanhadas de manutenção oficial do fabricante pelo período de 36 (trinta e seis) meses. Acha-se aberta a licitação, na modalidade PREGÃO ELETRÔNICO - AMPLA CONCORRÊNCIA, a realizar-se no dia 23 de outubro de 2026 às 9h00 no endereço eletrônico https://www.gov.br/compras/pt-br/. O licitante deverá encaminhar a proposta por meio do sistema eletrônico até a data e horário marcados para abertura da sessão, quando, então, encerrar-se-á automaticamente a fase de recebimento de propostas. O edital poderá ser obtido gratuitamente, na Internet, por meio do Portal do TCMSP (https://portal.tcm.sp.gov.br/) ou pelo Portal de Compras do Governo Federal (https://www.gov.br/compras/pt-br/) - CONTRATAÇÃO: 925462-135/2026.\nArquivo (Número do documento SEI)\n166477867",
+  "tipo": "ato",
+  "titulo": "Contratação visando ao fornecimento de licenças perpétuas dos softwares Micro Focus/OpenText, abrangendo as soluções ZENworks Configuration Management e Identity Manager Standard Edition, acompanhadas de manutenção oficial do fabricante pelo período de 36 (trinta e seis) meses.",
+  "unidade": "Comissão de Licitação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BRoqhEsvZAhvAW4oHcwKjVCZFL6bgD5o8K7x-ZPwV7-55YpgwZ3KwpX0-us_Hc9nXfvkcaPTpSUZ1Zh7mQxH7tI8ds4f-TKmQDbQkp7jYKmRT1d_ogkYPFSc7pBvK7AW",
+  "url_pdf": null,
+  "valor": null
+}

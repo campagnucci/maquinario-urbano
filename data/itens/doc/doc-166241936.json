@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É uma compra nova de software de mapas com imagens de rua e geolocalização de endereços pelo poder público, embora o valor não tenha sido divulgado e o alcance pareça limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Educação contratou uma empresa para fornecer o acesso ao Google Maps, com imagens de rua, localização de endereços e cálculo de rotas. A ferramenta pode ser usada em sites e aplicativos da prefeitura.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:47:55-03:00",
+  "data": "2026-10-05",
+  "documento": "166241936",
+  "edicao": "Ano 71 / 251 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "aplicativo*",
+      "apps"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166241936",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Ata da Licitação (NP) · doc. 166241936 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Ata da Licitação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nAta do Pregão Eletrônico Nº 158/2026 - Às 09h30 horas do dia 23 de setembro de 2026, reuniram-se o Pregoeiro Oficial deste Órgão e respectivos membros da Equipe de Apoio, designados pelo instrumento legal Portaria nº 10.053 de 07/11/2024, páginas 14 a 20, D.O. 08/11/2024 e Portaria nº 10.058 de 29/11/2024, páginas 26 e 27, D.O. 02/12/2024, em atendimento às disposições contidas na Lei nº 14.133 de 01 de abril de 2021 e no Decreto nº 62.100 de 27 de dezembro de 2022, referente ao Processo Eletrônico SEI nº 6016.2026/0067971-6, para realizar os procedimentos relativos ao Pregão nº 158/2026. Modo de disputa: Aberto. Critério de Julgamento: Menor preço. Objeto: Contratação de empresa para prestação de serviços de licenciamento de interface de Programação de aplicativos (API) da Plataforma Google Maps, com acesso à base de imagens de alta resolução e arruamentos com cobertura global, vista da rua, serviços de geolocalização de endereços, geocodificação, roteamento, matriz de distância e de elevação, localização de pontos de interesse e funcionalidade para complementação automática de endereços e/ou pontos de interesse, tanto para ambiente web quanto para aplicações móveis (apps), com compatibilidade com as plataformas Android e IOS, por meio das respectivas linguagens e frameworks suportados. Após análise dos documentos de habilitação da licitante mais bem classificada, foi declarada vencedora a empresa TELEFONICA CLOUD E TECNOLOGIA DO BRASIL S.A. primeira classificada para o item 1. Foi divulgado o resultado da sessão pública, sendo concedido o prazo para registro de intenção de recurso, nos termos do Edital. Transcorrido o prazo, não houve manifestação por parte das licitantes. Nada mais havendo a declarar, foi encerrada a sessão às 09:43 horas do dia 02 de outubro de 2026, sendo a presente Ata lavrada e assinada pelo Pregoeiro e Equipe de Apoio. A íntegra da Ata da Licitação, encontram-se disponibilizadas em documento SEI nº 166239624.\nAnexo I (Número do Documento SEI)\n166239624\nData de Publicação\n05/10/2026",
+  "tipo": "ato",
+  "titulo": "Ata do Pregão Eletrônico Nº 158/2026 - Às 09h30 horas do dia 23 de setembro de 2026, reuniram-se o Pregoeiro Oficial deste Órgão e respectivos membros da Equipe de Apoio, designados pelo instrumento legal Portaria nº 10.053 de 07/11/2024, páginas 14 a 20, D.O. 08/11/2024 e Portaria nº 10.058 de 29/1",
+  "unidade": "Núcleo de Licitação e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2hRCKG57dQQW2TMR8bAh_seNm22Z9BlNl9AlOM-9-1HDicaah3s9z6Ljr8A13tz1YbbEJ1i_05EVXkbHL3g0ojKIgHBzWQN5Ou-d4qL-qRd28z3-Iou6hWp8Y9kbIn5b",
+  "url_pdf": null,
+  "valor": null
+}

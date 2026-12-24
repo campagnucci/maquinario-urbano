@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra de software de segurança digital pelo poder público, uma categoria de efeito real mas limitado, e não de rotina comum de escritório.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município vai contratar, por cinco anos, uma ferramenta de segurança usada para testar falhas em sites e sistemas online. A compra será feita por pregão eletrônico marcado para 29 de outubro de 2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:40-03:00",
+  "data": "2026-10-13",
+  "documento": "166725283",
+  "edicao": "Ano 71 / 260 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166725283",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Abertura (NP) · doc. 166725283 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Abertura (NP)",
+  "texto": "Dados da Licitação\nNúmero\n900182026\nRegistro de preço\nNão\nTipo\nMenor preço\nNatureza\nServiços comuns\nDescrição da natureza\nInformática\nObjeto da licitação\nContratação, pelo período de 60 (sessenta) meses, de licença da plataforma Burp Suite Professional, incluindo atualizações e suporte técnico.\nProcesso\nTC/006617/2026\nLocal de execução\nSão Paulo - SP\nData da sessão\n29/10/2026\nHora do sessão\n09h00\nData da Publicação\n13/10/2026\nTexto do despacho\nAVISO DE ABERTURA - PREGÃO ELETRÔNICO Nº 90.018/2026 - Processo: TC/006617/2026 - Objeto: Contratação, pelo período de 60 (sessenta) meses, de licença da plataforma Burp Suite Professional, incluindo atualizações e suporte técnico. Acha-se aberta a licitação, na modalidade PREGÃO ELETRÔNICO - EXCLUSIVO ME/EPP, a realizar-se no dia 29 de outubro de 2026 às 9h00 no endereço eletrônico https://www.gov.br/compras/pt-br/. O licitante deverá encaminhar a proposta por meio do sistema eletrônico até a data e horário marcados para abertura da sessão, quando, então, encerrar-se-á automaticamente a fase de recebimento de propostas. O edital poderá ser obtido gratuitamente, na Internet, por meio do Portal do TCMSP (http://www.tcm.sp.gov.br) ou pelo Portal de Compras do Governo Federal (https://www.gov.br/compras/pt-br/) - CONTRATAÇÃO: 925462-277/2026.\nArquivo (Número do documento SEI)\n166725066",
+  "tipo": "ato",
+  "titulo": "Contratação, pelo período de 60 (sessenta) meses, de licença da plataforma Burp Suite Professional, incluindo atualizações e suporte técnico.",
+  "unidade": "Comissão de Licitação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?vVBbATYvbBl6oJnYZNFngBHJMCZXfyUmLef0AoDPLXOhb_VxrUtu0Ujmpwft9kyKyNZPhpBmbCBoq4vDthAR5CwWtBgPKOycueYytIrdL7Q4t_nzKfdLw-jt4r8wYFM6",
+  "url_pdf": null,
+  "valor": null
+}

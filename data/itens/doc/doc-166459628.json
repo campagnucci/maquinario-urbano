@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de Wi-Fi público pago pela prefeitura e de rastreamento de acessos de cidadãos, o que envolve dados pessoais, mas o valor e o alcance são limitados e o ato é apenas o pagamento de um contrato já executado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Cultura pagou R$ 78,9 mil à empresa Vogel por internet sem fio nas suas unidades, serviço que inclui rastrear o acesso dos usuários pelas redes sociais. O pagamento é de um período de dezembro de 2024 a janeiro de 2025, e a secretaria também decidiu abrir apuração de responsabilidade funcional.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:49:06-03:00",
+  "data": "2026-10-16",
+  "documento": "166459628",
+  "edicao": "Ano 71 / 264 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166459628",
+  "orgao_autor": "Secretaria Municipal de Cultura e Economia Criativa",
+  "referencia": "Despacho Autorizatório · doc. 166459628 · Secretaria Municipal de Cultura e Economia Criativa",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I - Em vista da comprovada execução da despesa constante neste processo, e nos termos do disposto no artigo 3º do Decreto nº 57.630/2017, Decreto nº 58.606/2019 e Decreto nº 58.576/2018, RATIFICO e autorizo, o empenho, pagamento e a liquidação da despesa realizada no período de 16/12/2024 a 11/01/2025 (117918673), no valor de R$ 78.887,11 (setenta e oito mil oitocentos e oitenta e sete reais e onze centavos) - 117918665, em favor da empresa VOGEL SOLUCOES EM TELECOMUNICACOES E INFORMATICA S.A, inscrita no CNPJ nº 05.872.814/0001-30, decorrente do Termo de Contrato nº 036/SMC-G/2022 (165661617), cujo objeto é contratação de empresa especializada em prestação de serviços para o provimento de acesso internet via rede sem fio, incluindo: instalação, manutenção, suporte, mão de obra, cabeamento, link internet e demais equipamentos necessários, bem como a gestão de conteúdo e rastreamento de acesso através de redes sociais, para todas as unidades da Secretaria Municipal de Cultura. Assim, DETERMINO os encaminhamentos visando à abertura de crédito adicional suplementar, no elemento de despesas “Despesas de Exercícios Anteriores”.\nII - Publique-se.\nIII - Os documentos de regularidade fiscal do interessado deverão estar atualizados quando do efetivo pagamento.\nIV - A seguir, encaminhe-se à SMC/CAF/SCO/CONT para adoção das providências contábeis subsequentes.\nV - Ao fim, devolvam-se os autos à Chefia de Gabinete para avaliação da abertura de procedimento de apuração de responsabilidade funcional.",
+  "tipo": "ato",
+  "titulo": "I - Em vista da comprovada execução da despesa constante neste processo, e nos termos do disposto no artigo 3º do Decreto nº 57.630/2017, Decreto nº 58.606/2019 e Decreto nº 58.576/2018, RATIFICO e autorizo, o empenho, pagamento e a liquidação da despesa realizada no período de 16/12/2024 a 11/01/20",
+  "unidade": "Supervisão de Gestão de Pessoas",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?7DgUDqPwPUt_VKM2cl736fb0w-cfrCg9mT-40KxMUNrCdX8puY_lvomvtIoFdI9YjfsW3R2NjurJu4vMBPgnimRsVqTgh6ae7XOYaq1I_CAr_gf3iplKTOcsb4oxph_F",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "É uma compra nova de software e armazenamento em nuvem para dados do poder público, o que envolve segurança digital e a guarda de informações da prefeitura, mas com efeito limitado ao próprio órgão.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Obras quer contratar uma empresa para guardar cópias de segurança de dados do órgão em nuvem, com 20 TB e retenção de 30 dias. O pagamento será mensal, e a empresa escolherá a forma de licenciamento.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:12-03:00",
+  "data": "2026-10-07",
+  "documento": "166468008",
+  "edicao": "Ano 71 / 255 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "hardware",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166468008",
+  "orgao_autor": "São Paulo Obras",
+  "referencia": "Comunicado · doc. 166468008 · São Paulo Obras",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "PREGÃO ELETRÔNICO n.º 04/2026\nPROCESSO SEI n.º 7910.2026/0001380-0\nOBJETO: Contratação de empresa especializada para contratação de solução corporativa de backup em nuvem privada (saas), incluindo armazenamento, licenciamento, implantação, suporte, manutenção e garantia, conforme especificações constantes do Anexo I - Termo de Referência, deste Edital.\nBOLETIM DE ESCLARECIMENTO Nº 03\nPergunta 1:\nO ambiente contemplará appliance/hardware físico dedicado para backup ou a solução deverá ser integralmente em nuvem?\nResposta 1: Solução deverá ser integralmente na nuvem.\nPergunta 2:\nQual a quantidade estimada de servidores, máquinas virtuais e endpoints que deverão ser protegidos pela Solução?\nResposta 2:\n10 Servidores físicos\n06 Servidores virtuais\n01 Banco de dados - Servidor SQL Server\nEndpoints - não temos necessidade de proteção desse item.\nPergunta 3:\nO licenciamento deverá ser considerado por volume de armazenamento (GB/TB) ou por workload (servidores, VMs, Microsoft 365, endpoints, etc.)?\nResposta 3: a questão de licenciamento deverá ficar a cargo da empresa contratada.\nPergunta 4:\nQual o volume inicial estimado de dados a serem protegidos? Favor informar a capacidade aproximada em GB ou TB.\nResposta 4 : 20 TB\nPergunta 5:\nQual o período de retenção dos backups deverá ser considerado?\nResposta 5: 30 dias\nPergunta 6:\nQual o prazo e a forma de pagamento da contratação? O pagamento será realizado mensalmente ou em parcela única?\nResposta 6: Os pagamentos serão conforme Anexo II Minuta de Contrato, pagamentos mensais.",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada para contratação de solução corporativa de backup em nuvem privada (saas), incluindo armazenamento, licenciamento, implantação, suporte, manutenção e garantia, conforme especificações constantes do Anexo I - Termo de Referência, deste Edital.",
+  "unidade": "Gerência de Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?yYwIxpkEld6B53aPswvZiTJZSBMrYDyzn5Vcqhrbo8DInloWaD7Q1MGzZd7k_5furhOfn1ukECWgOvVEKvf6GJNxEUeIQ-wNrOLdRZwEjFWkKbZOjDFqc0Ap5-LW2lUv",
+  "url_pdf": null,
+  "valor": null
+}

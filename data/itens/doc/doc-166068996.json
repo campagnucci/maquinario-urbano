@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É compra e renovação de conectividade pelo poder público paulistano, mas de infraestrutura comum, sem vigilância, dados pessoais em larga escala ou IA, e com valor abaixo de R$ 10 milhões.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A SPTrans renovou por 24 meses o contrato com a Telefônica para a rede de dados, voz e imagem que liga suas unidades, terminais e órgãos públicos na cidade. O valor é de R$ 960 mil, e a renovação segue a infraestrutura de rotina.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:47:37-03:00",
+  "data": "2026-10-01",
+  "documento": "166068996",
+  "edicao": "Ano 71 / 249 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166068996",
+  "orgao_autor": "São Paulo Transporte S/A",
+  "referencia": "Extrato de Aditamento (NP) · doc. 166068996 · São Paulo Transporte S/A",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n2023/0417-01-02\nContratado(a)\nTELEFÔNICA BRASIL S/A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n02.558.157/0001-62\nData da Assinatura\n22/09/2026\nPrazo do Contrato\n24\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nRESUMO DE TERMO ADITIVO REGISTRADO NA GERÊNCIA DE CONTRATAÇÕES ADMINISTRATIVAS - DA/SAM/GCA DA SÃO PAULO TRANSPORTE S/A CONTRATADA: - TELEFÔNICA BRASIL S/A Execução de serviços de comunicação de dados, voz e imagem, serviços que englobam a conservação na rede, baseada na tecnologia MPLS (Multi Protocol Label Switching) em uma rede de IP multiserviços que suporta um conjunto de aplicações e sistemas corporativos da contratante (SPTrans), através da interligação da sede (Rua Boa Vista 136, Centro) com todas as unidades (filiais da SPTrans), terminais, órgãos governamentais e privados no município de São Paulo; e prestação de serviços de comunicação de dados, por meio de uma rede IP. - Objeto do termo aditivo: prorrogação do prazo de execução e do prazo de vigência - VALOR: R$ 960.320,40 - base setembro/2025 - PRAZO: 24 (vinte e quatro) meses, iniciando-se em 28 de setembro de 2026 e encerrando-se em 27 de setembro de 2028 - REGISTRO: 2023/0417-01-02\nData de Publicação\n01/10/2026\nÍntegra do Contrato (Número do Documento SEI)\n166068404",
+  "tipo": "ato",
+  "titulo": "RESUMO DE TERMO ADITIVO REGISTRADO NA GERÊNCIA DE CONTRATAÇÕES ADMINISTRATIVAS - DA/SAM/GCA DA SÃO PAULO TRANSPORTE S/A CONTRATADA: - TELEFÔNICA BRASIL S/A Execução de serviços de comunicação de dados, voz e imagem, serviços que englobam a conservação na rede, baseada na tecnologia MPLS (Multi Proto",
+  "unidade": "Gerência de Contratações Administrativas",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Zl7YB64oRuKgq7DOLPhiDiyxndiFnwOU7ktWdFH7xHiEpFWhgAl0Q8f9aCqWqHOndnWyTOfFELyz52udCev_uvTOE4YxjMSg01uSDamoN-n4Zga5NaE-rHeYgm8p775G",
+  "url_pdf": null,
+  "valor": null
+}

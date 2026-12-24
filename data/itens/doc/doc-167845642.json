@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria acesso de outro órgão público às câmeras de videomonitoramento da cidade, o que amplia a vigilância sobre a população e o compartilhamento de imagens entre órgãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A prefeitura passa a permitir que o Ministério Público, por meio do GAECO, use a plataforma de câmeras SmartSampa para investigar crimes. Isso amplia o acesso a imagens de vigilância da cidade por outro órgão, por 12 meses.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:50:31-03:00",
+  "data": "2026-10-29",
+  "documento": "167845642",
+  "edicao": "Ano 71 / 279 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "Smart Sampa"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167845642",
+  "orgao_autor": "Gabinete do Prefeito",
+  "referencia": "Extrato de Acordo de Cooperação Técnica · doc. 167845642 · Gabinete do Prefeito",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato de Acordo de Cooperação Técnica",
+  "texto": "Processo: 6075.2026/0000720-5\nPartícipes e Signatários:\nPrefeitura do Município de São Paulo, neste ato representada por seu Prefeito, Ricardo Luis Reis Nunes\nMinistério Público do Estado de São Paulo, neste ato representado por seu Procurados-Geral de Justiça, Dr. Paulo Sérgio de Oliveira Costa\nSecretaria Municipal de Segurança Urbana, neste ato representada por sua Secretária, Juliana Lopes Bussacos\nSecretaria Municipal de Justiça, neste ato representada por seu Secretário, André Lemos Jorge\nContorladoria Geral do Município, neste ato representada por seu Controlador-Geral, Daniel Gustavo Falcão Pimentel dos Reis\nObjeto:\nestabelecer as diretrizes para o acesso e a utilização, pelo MPSP, por intermédio do GAECO, da Plataforma SMARTSAMPA, sistema de videomonitoramente integrante do Programa Smart Sampa, disponibilizado pelo Município de São Paulo, visando apoiar as atividades institucionais do Ministério Público relacionadas à investigação, prevenção e repressão de ilícitos, observadas as atribuições legais de cada instituição.\nData da Assinatura:\n26.10.2026\nVigência:\nVigorará por 12 (doze) meses contados de sua assinatura\nDos Recursos:\nNão implicará transferência voluntária de recursos financeiros entre os partícipes",
+  "tipo": "ato",
+  "titulo": "estabelecer as diretrizes para o acesso e a utilização, pelo MPSP, por intermédio do GAECO, da Plataforma SMARTSAMPA, sistema de videomonitoramente integrante do Programa Smart Sampa, disponibilizado pelo Município de São Paulo, visando apoiar as atividades institucionais do Ministério Público relac",
+  "unidade": "Despachos do Prefeito",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?vKWqZgT3v_EiupFse8uvXUSGput21I-U3r2fNT8dvf6-6Mn0XdihwfG898T0fL4ICXVs0JZ6QCrc3n-NDJtZX5476MSUOe_UEE_ywKhgHETCDifdTOUKtmNQygWcpxwW",
+  "url_pdf": null,
+  "valor": null
+}

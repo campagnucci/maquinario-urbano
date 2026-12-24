@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria uma nova vigilância da circulação de veículos na cidade, com dados de placas tratados por uma empresa privada dentro de um programa de segurança pública.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Prefeitura autorizou um acordo com a empresa GUIPA para ligar leitores de placas de carros ao programa Smart Sampa, sem gasto do município. O acordo só vale se a empresa não vender ou compartilhar os dados e entregar um relatório sobre a proteção de dados pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:48:30-03:00",
+  "data": "2026-10-09",
+  "documento": "166091718",
+  "edicao": "Ano 71 / 259 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "dados pessoais",
+      "protecao de dados",
+      "Smart Sampa"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166091718",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Despacho · doc. 166091718 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "INTERESSADOS: Secretaria Municipal de Segurança Urbana e Empresa GUIPA S.A.\nASSUNTO: Celebração de Termo de Cooperação e Plano de Trabalho para integração de tecnologia de reconhecimento óptico de placas veiculares (LPR) ao Programa Smart Sampa.\nI. No uso das atribuições que me foram conferidas por lei, em especial pelo art. 2º, inciso VII, e pelo art. 5º, inciso II, da Lei Municipal nº 13.396/2002, bem como à vista dos elementos constantes deste processo administrativo, acolho as manifestações técnicas da CTIS (doc. SEI 164813428) e da DPC (doc. SEI 165847990), além do parecer conclusivo exarado pela Assessoria Jurídica desta Pasta no Parecer SMSU/AJ (doc. SEI 165915210.\nII. Em consequência, AUTORIZO a celebração do Termo de Cooperação entre a Secretaria Municipal de Segurança Urbana e a empresa GUIPA S.A., destinado à integração de dados de leitura óptica de placas veiculares (LPR) ao Programa Smart Sampa, sem repasse de recursos orçamentários ou financeiros municipais, bem como a subsequente publicação do respectivo extrato no Diário Oficial da Cidade .\nIII. A formalização do ajuste e o início de seus efeitos ficam expressamente condicionados ao integral cumprimento das recomendações e salvaguardas apontadas no Parecer SMSU/AJ (doc. SEI 165915210), consistentes em:\na) adoção da minuta revisada do Termo de Cooperação (doc. SEI 165857869), contendo a cláusula anticorrupção prevista no Decreto Municipal nº 56.633/2015 e a vedação expressa à exploração comercial, cessão, compartilhamento privado ou monetização dos dados;\nb) juntada prévia pela proponente da documentação societária regularizada com comprovação de poderes, certidões cabíveis e declaração formal de gratuidade à municipalidade;\nc) publicação de comunicado de chamamento no Diário Oficial da Cidade, consoante o art. 5º do Decreto Municipal nº 40.384/2001, em homenagem aos princípios da impessoalidade e da isonomia perante outros eventuais interessados;\nd) fixação expressa no Plano de Trabalho de prazo formal para entrega, pela parceira privada, do Relatório de Impacto à Proteção de Dados Pessoais (RIPD), com posterior deliberação do Encarregado de Proteção de Dados da Pasta.\nIV. Publique-se e encaminhem-se os autos à Divisão de Parcerias e Cooperação Técnica - DPC para as providências operacionais cabíveis",
+  "tipo": "ato",
+  "titulo": "Celebração de Termo de Cooperação e Plano de Trabalho para integração de tecnologia de reconhecimento óptico de placas veiculares (LPR) ao Programa Smart Sampa.",
+  "unidade": "Gabinete do Secretário",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Kp6-uOcqHA7pUV3SFyyiPWOEuDRg1EoWL_7qk_wsXJJrUML317dBMJEnEbzsbVV9C5OD0cM8WHHJTbWEIMbqNOIbVU3gK0XrNs7RjAWD_lg5C9vMSv7TfA15t_WE-RMQ",
+  "url_pdf": null,
+  "valor": null
+}

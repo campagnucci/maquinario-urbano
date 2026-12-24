@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de software do poder público, mas com efeito limitado: a personalização atinge um sistema interno de RH e o valor é pequeno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A SPTrans aditou em 205 horas um contrato de software de gestão de pessoal, para personalizar o sistema usado no seu RH. O acréscimo custa cerca de R$ 84,7 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:47:46-03:00",
+  "data": "2026-10-02",
+  "documento": "166205790",
+  "edicao": "Ano 71 / 250 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "TIC",
+      "tecnologia da informacao",
+      "suporte tecnico",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166205790",
+  "orgao_autor": "São Paulo Transporte S/A",
+  "referencia": "Extrato de Aditamento (NP) · doc. 166205790 · São Paulo Transporte S/A",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n2025/0229-01-01\nContratado(a)\nGLR CONSULTORIA EM SISTEMAS LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n62.450.028/0001-88\nData da Assinatura\n23/09/2026\nPrazo do Contrato\n0\nTipo do Prazo\nDia\nSíntese (Texto do Despacho)\nRESUMO DE TERMO ADITIVO REGISTRADO NA GERÊNCIA DE CONTRATAÇÕES ADMINISTRATIVAS - DA/SAM/GCA DA SÃO PAULO TRANSPORTE S/A CONTRATADA: GLR CONSULTORIA EM SISTEMAS LTDA Prestação de serviços técnicos integrados de tecnologia da informação e comunicação (TIC) para sistema de administração de recursos humanos na modalidade SaaS (Software como Serviço), em nuvem, sob demanda, com manutenção e suporte técnico contínuos, desenvolvimento de funcionalidades exclusivas e treinamento de pessoal. Objeto do termo aditivo: acréscimo quantitativo de 205 horas de consultoria técnica, destinadas a customização do Sistema PopulisWeb de gestão de pessoal da SPTrans, correspondente à 7,14%, do valor total atualizado do contrato.VALOR: R$ 84.736,75 - base maio/2026REGISTRO: 2025/0229-01-01\nData de Publicação\n02/10/2026\nÍntegra do Contrato (Número do Documento SEI)\n166205478",
+  "tipo": "ato",
+  "titulo": "RESUMO DE TERMO ADITIVO REGISTRADO NA GERÊNCIA DE CONTRATAÇÕES ADMINISTRATIVAS - DA/SAM/GCA DA SÃO PAULO TRANSPORTE S/A CONTRATADA: GLR CONSULTORIA EM SISTEMAS LTDA Prestação de serviços técnicos integrados de tecnologia da informação e comunicação (TIC) para sistema de administração de recursos hum",
+  "unidade": "Gerência de Contratações Administrativas",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?U31tgcHYO3H9j8XLUJFgREFVU6GWo5L3KStB-m9t9ESyNzMO2yA1qTk-0teGI63P8D5aVBbk5DRtNIjG9WkidxAtE5Srzq52dc3ozZUXrP7gu-UT6ZkiMk697DS1Uwae",
+  "url_pdf": null,
+  "valor": null
+}

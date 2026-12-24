@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:53:52-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "educação"
+    ],
+    "justificativa": "É compra de software em formato de nuvem pelo poder público, mas com valor baixo, uso interno e sem dados pessoais em larga escala nem vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Procuradoria Geral do Município contratou por R$ 2.775 uma licença de plataforma de streaming e estúdio virtual na nuvem, por 12 meses. Ela será usada pelo centro de estudos jurídicos do órgão para produzir e transmitir conteúdo de formação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:49:53-03:00",
+  "data": "2026-10-23",
+  "documento": "167524342",
+  "edicao": "Ano 71 / 273 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licenca de uso",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167524342",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 167524342 · Procuradoria Geral do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n035\nContratado(a)\nSOLUGOV COMÉRCIO E SERVIÇOS LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n51487626000105\nData da Assinatura\n22/10/2026\nPrazo do Contrato\n12\nTipo do Prazo\nDia\nSíntese (Texto do Despacho)\nROCESSO SEI Nº 6021.2026/0042427-8 FUNDAMENTAÇÃO LEGAL: Artigo 75, inciso II, da Lei Federal nº 14.133/2021, combinado com o artigo 1º do Decreto Municipal nº 62.100/2022.OBJETO: Aquisição de 1 (uma) licença de uso de plataforma de streaming e estúdio virtual, em modelo Software as a Service - SaaS, baseada em nuvem e operável diretamente por meio de navegador de internet, pelo período de 12 (doze) meses, destinada a atender às necessidades do Centro de Estudos Jurídicos da Procuradoria Geral do Município de São Paulo - CEJUR/PGM-SP, conforme especificações e condições constantes no Anexo II - Termo de Referência da Dispensa Eletrônica que precedeu a contratação.CONTRATANTE: PROCURADORIA GERAL DO MUNICÍPIO.CONTRATADA: \"SOLUGOV COMÉRCIO E SERVIÇOS LTDA\" - CNPJ nº 51.487.626/0001-05.VALOR TOTAL DO CONTRATO: R$ 2.775,00 (dois mil, setecentos e setenta e cinco reais).DOTAÇÃO A SER ONERADA: 39.30.03.128.4.002.2.111.3.3.90.39.00.08.1.759.1656.0.01.05 (Fundo Especial da Procuradoria Geral do Município - FEPGMSP / Escola Superior de Direito Público Municipal - ESDPM)NOTA DE EMPENHO: nº 107.814/2026\nData de Publicação\n23/10/2026\nÍntegra do Contrato (Número do Documento SEI)\n167523868",
+  "tipo": "ato",
+  "titulo": "ROCESSO SEI Nº 6021.2026/0042427-8 FUNDAMENTAÇÃO LEGAL: Artigo 75, inciso II, da Lei Federal nº 14.133/2021, combinado com o artigo 1º do Decreto Municipal nº 62.100/2022.OBJETO: Aquisição de 1 (uma) licença de uso de plataforma de streaming e estúdio virtual, em modelo Software as a Service - SaaS,",
+  "unidade": "PGM/CGGM/SAF/Divisão de Compras e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?7xBjWwIEjHufSKyVHIrukpbJOj8N2saehDtw5pkwg932gA4Nuh4RLNbA_vQwwdnvUB-UrjZkE7PjJoYItosI1i7b1uuqu4t4CsAY5lO7GO6mzhPi1FkeWXaEtiBM6q9E",
+  "url_pdf": null,
+  "valor": null
+}
