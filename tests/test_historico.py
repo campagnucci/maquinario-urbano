@@ -14,9 +14,10 @@ RAIZ = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(RAIZ), str(RAIZ / "site")]
 FIX = RAIZ / "tests" / "fixtures"
 
+import autoria  # noqa: E402  (site/autoria.py)
 import build  # noqa: E402  (site/build.py)
 import projetos  # noqa: E402  (site/projetos.py)
-from maquinario import classificar, common, historico, pipeline  # noqa: E402
+from maquinario import classificar, common, historico, pipeline, vereadores  # noqa: E402
 
 
 def falso_http(url, params=None, **_):
@@ -102,6 +103,31 @@ class TestHistorico(unittest.TestCase):
             with mock.patch.object(pipeline, "MAX_HISTORICO", 0):
                 pipeline.classificar_pendentes()
         self.assertEqual(ordem, ["novo"])
+
+
+class TestAutoria(unittest.TestCase):
+    CADASTRO = [
+        {"nome": "FULANA DE TAL", "mandatos": [["2017-01-01", "2028-12-31"]], "filiacoes": [["2016-01-01", "2024-03-01", "PSDB"], ["2024-03-02", None, "UNIÃO"]]},
+        {"nome": "SICRANO", "mandatos": [["2017-01-01", "2020-12-31"]], "filiacoes": [["2016-01-01", None, "PT"]]},
+        {"nome": "HOMÔNIMO", "mandatos": [["1993-01-01", "1996-12-31"]], "filiacoes": [["1983-01-01", None, "MDB"]]},
+        {"nome": "HOMONIMO", "mandatos": [["2017-01-01", "2028-12-31"]], "filiacoes": [["2017-01-01", None, "PL"]]},
+    ]
+
+    def test_partido_atual_e_da_epoca(self):
+        it = {"data": "2019-05-01", "autores": ["FULANA DE TAL", "SICRANO", "Homônimo", "COMISSÃO DE SAÚDE"]}
+        a = autoria.autores(it, self.CADASTRO, hoje="2026-12-24")
+        self.assertEqual([(x["nome"], x["partido"], x["atual"], x["na_epoca"]) for x in a], [
+            ("Fulana de Tal", "União", True, "PSDB"), ("Sicrano", "PT", False, "PT"),
+            ("Homônimo", "PL", True, "PL"), ("Comissão de Saúde", None, False, None)])
+
+    def test_coautor_que_assumiu_depois_do_projeto(self):
+        a = autoria.autores({"data": "2015-05-01", "autores": ["SICRANO"]}, self.CADASTRO, hoje="2026-12-24")[0]
+        self.assertEqual((a["partido"], a["depois"]), ("PT", True))
+
+    def test_cadastro_incompleto_nao_substitui_o_anterior(self):
+        with mock.patch.object(vereadores, "http_json", return_value=[]), mock.patch.object(vereadores, "gravar_json") as gravar:
+            self.assertRaises(common.ErroColeta, vereadores.atualizar)
+        gravar.assert_not_called()
 
 
 if __name__ == "__main__":

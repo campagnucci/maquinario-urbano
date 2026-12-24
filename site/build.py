@@ -32,6 +32,7 @@ sys.path.insert(0, str(RAIZ))
 from maquinario.common import CONFIG, ESTADO, FUSO_SP, carregar_itens, hoje_sp, ler_json  # noqa: E402
 
 sys.path.insert(0, str(RAIZ / "site"))
+import autoria  # noqa: E402  (site/autoria.py)
 import analises as A  # noqa: E402  (site/analises.py)
 from projetos import andamento, rotulo_local, situacao  # noqa: E402  (site/projetos.py)
 
@@ -354,19 +355,46 @@ def trilho(fase: int) -> str:
     return '<span class="trilho" aria-hidden="true">' + "".join('<i class="on"></i>' if n < fase else "<i></i>" for n in range(5)) + "</span>"
 
 
+VEREADORES = ler_json(RAIZ / "data" / "vereadores.json", []) or []
+
+
+def autoria_html(it: dict, limite: int = 3) -> str:
+    """Autores com o partido em destaque; nas listas, só os primeiros."""
+    lista = autoria.autores(it, VEREADORES)
+    if not lista:
+        return e(it.get("orgao_autor") or "autoria não informada")
+    nomes = ", ".join(f'<span class="autor">{e(a["nome"])}{f" <b>{e(a['partido'])}</b>" if a["partido"] else ""}</span>' for a in lista[:limite])
+    resto = len(lista) - limite
+    return nomes + (f" e mais {resto}" if resto > 0 else "")
+
+
+def autoria_ficha(it: dict) -> str:
+    """Todos os autores; diz quando o partido é o da época ou mudou desde o projeto."""
+    linhas = []
+    for a in autoria.autores(it, VEREADORES):
+        nota, quando = "", "ao assumir o mandato" if a["depois"] else "na época do projeto"
+        if a["partido"] and not a["atual"]:
+            nota = f" {quando}"
+        elif a["na_epoca"] and a["na_epoca"] != a["partido"]:
+            nota = f" hoje; {a['na_epoca']} {quando}"
+        linhas.append(f'<span class="autor">{e(a["nome"])}{f" <b>{e(a['partido'])}</b>" if a["partido"] else ""}{e(nota)}</span>')
+    return "<br>".join(linhas) or e(it.get("orgao_autor") or "não informada")
+
+
 def cartao_pl(it: dict) -> str:
     a = andamento(it)
-    return (f'<a class="pl" href="{url_item(it)}"><span class="pl-num">{e(it.get("referencia"))}</span><span class="item-titulo">{e(titulo(it))}</span>'
+    return (f'<a class="pl" href="{url_item(it)}"><span class="pl-num">{e(it.get("referencia"))}</span><span class="item-titulo">{e(titulo(it))}</span><span class="meta"><span>{autoria_html(it)}</span></span>'
             f'<span class="pl-fase">{trilho(a["fase"])}<b>{e(rotulo_local(a))}</b><br>{e(a["ultimo"])}</span></a>')
 
 
 def linha_pl(it: dict) -> str:
     """Projeto na página de acompanhamento: do que trata, à esquerda; onde está e o último movimento, à direita."""
     a = andamento(it)
-    busca = " ".join([it.get("titulo", ""), resumo(it), it.get("orgao_autor") or "", it.get("referencia", "")]).lower()
-    return f"""<a class="item item-pl" href="{url_item(it)}" data-rel="{e(nivel_rel(it))}" data-local="{slug_tema(a['local'])}" data-situacao="{situacao(a)}" data-tema="{e('|'.join(slug_tema(t) for t in etiquetas(it)))}" data-busca="{e(busca)}">
+    partidos = sorted({x["partido"] for x in autoria.autores(it, VEREADORES) if x["partido"]})
+    busca = " ".join([it.get("titulo", ""), resumo(it), it.get("orgao_autor") or "", it.get("referencia", ""), *partidos]).lower()
+    return f"""<a class="item item-pl" href="{url_item(it)}" data-rel="{e(nivel_rel(it))}" data-local="{slug_tema(a['local'])}" data-situacao="{situacao(a)}" data-partido="{e('|'.join(map(slug_tema, partidos)))}" data-tema="{e('|'.join(slug_tema(t) for t in etiquetas(it)))}" data-busca="{e(busca)}">
 <span class="pl-que"><span class="pl-num">{e(it.get('referencia'))}</span><span class="item-titulo">{e(chamada(it))}</span>
-<span class="meta">{marca_rel(it)}<span>{e(it.get('orgao_autor') or 'autoria não informada')}</span></span></span>
+<span class="meta">{marca_rel(it)}<span>{autoria_html(it)}</span></span></span>
 <span class="pl-onde"><b>{e(rotulo_local(a))}</b><span>{e(a['ultimo'])}</span><span class="pl-data">Último movimento: {dmy(a['data'])}</span></span></a>"""
 
 
@@ -398,6 +426,8 @@ def projetos(itens: list[dict], acervo_completo: bool = True) -> str:
     op_sit = "".join(f'<option value="{k}"{" selected" if k == "tramitando" else ""}>{r} ({grupos[k]})</option>' for k, r in SITUACOES.items() if grupos[k])
     indice = "".join(f'<a href="projetos.html?local={slug_tema(n)}#lista"><span>{e(n)}</span><b>{q}</b></a>' for n, q in locais)
     op_local = "".join(f'<option value="{slug_tema(n)}">{e(n)}</option>' for n, _ in locais)
+    siglas = sorted({x["partido"] for it in pls for x in autoria.autores(it, VEREADORES) if x["partido"]}, key=str.lower)
+    op_partido = "".join(f'<option value="{slug_tema(p)}">{e(p)}</option>' for p in siglas)
     usados = {t for it in pls for t in etiquetas(it)}
     op_tema = "".join(f'<option value="{slug_tema(t)}">{e(t)}</option>' for t in ETIQUETAS if t in usados)
     corpo = f"""
@@ -409,10 +439,11 @@ def projetos(itens: list[dict], acervo_completo: bool = True) -> str:
 <label class="campo campo-busca"><span>Buscar</span><input type="search" placeholder="palavra, autoria ou número" data-filtro-busca></label>
 <label class="campo"><span>Situação</span><select data-filtro="situacao" data-inicial="tramitando">{op_sit}<option value="">todas</option></select></label>
 <label class="campo"><span>Onde está</span><select data-filtro="local"><option value="">em qualquer lugar</option>{op_local}</select></label>
+<label class="campo"><span>Partido</span><select data-filtro="partido"><option value="">todos</option>{op_partido}</select></label>
 <label class="campo"><span>Tema</span><select data-filtro="tema"><option value="">todos</option>{op_tema}</select></label>
 </div>
 {semaforo(Counter(nivel_rel(it) for it in pls), abrir_com=())}
-<p class="aviso"><span data-contagem aria-live="polite">{len(pls)} itens</span>. Os títulos são resumos automáticos, feitos por IA. O andamento é estimado a partir dos registros da Câmara e pode ter atraso.</p>
+<p class="aviso"><span data-contagem aria-live="polite">{len(pls)} itens</span>. Os títulos são resumos automáticos, feitos por IA. O andamento é estimado a partir dos registros da Câmara e pode ter atraso. O partido é o atual, para quem tem mandato, ou o da época do projeto, para os demais.</p>
 <div class="lista" data-lista>{"".join(linha_pl(it) for it in pls)}</div>
 <p class="vazio" data-vazio hidden>Nenhum projeto com esses filtros.</p>
 <button type="button" class="btn" data-mais hidden>Mostrar mais</button>
@@ -574,7 +605,7 @@ def ficha(it: dict, todos: list[dict]) -> str:
         botoes = f'<a class="btn" href="{e(it["url_fonte"])}">ver no PNCP ↗</a>'
         if it.get("url_origem"):
             botoes += f'<a class="btn btn-contorno" href="{e(it["url_origem"])}">sistema de origem ↗</a>'
-    dl_html = "".join(f"<dt>{e(k)}</dt><dd>{e(v)}</dd>" for k, v in dl)
+    dl_html = "".join(f"<dt>{e(k)}</dt><dd>{autoria_ficha(it) if k == 'Autoria' else e(v)}</dd>" for k, v in dl)
     correcao = f'<a class="btn btn-contorno" href="{e(URL_CORRECOES)}" >sugerir correção</a>' if URL_CORRECOES else ""
 
     corpo = f"""

@@ -148,7 +148,9 @@ main > .faixa-cor:last-child { margin-bottom: calc(clamp(64px, 8vw, 112px) * -1)
 
 /* filtros do Radar e dos projetos */
 .filtros { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); gap: 16px 20px; }
-.filtros-4 { grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr)); }
+.filtros-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.filtros-4 .campo-busca { grid-column: 1 / -1; }
+.autor b { padding: 1px 6px; border: 1px solid currentColor; color: var(--tinta); font-size: .86em; font-weight: 600; white-space: nowrap; }
 .por-ano { display: flex; align-items: flex-end; gap: clamp(2px, .7vw, 10px); margin: 32px 0 0; padding: 0; list-style: none; }
 .por-ano li { flex: 1; min-width: 0; text-align: center; font-size: clamp(11px, 1.2vw, 15px); line-height: 1.6; }
 .por-ano b { font-weight: 600; }

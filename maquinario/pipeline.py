@@ -15,7 +15,7 @@ import os
 import sys
 from datetime import date, timedelta
 
-from . import camara, classificar, doc, filtro, pncp
+from . import camara, classificar, doc, filtro, pncp, vereadores
 from .common import DADOS, ESTADO, ErroColeta, agora_sp, caminho_item, carregar_itens, gravar_json, hoje_sp, ler_json, log
 
 FONTES = {"camara": camara, "pncp": pncp, "doc": doc}
@@ -177,6 +177,10 @@ def main(argv: list[str] | None = None) -> int:
                 registro.update(status="erro", erro=str(e), ultima_coleta=(estado.get(nome) or {}).get("ultima_coleta"))
                 falhas.append(nome)
             estado[nome] = registro
+        try:
+            log.info("cadastro de vereadores: %d", vereadores.atualizar())
+        except (ErroColeta, KeyError, TypeError) as e:
+            log.warning("cadastro de vereadores não atualizado (fica o anterior): %s", e)
 
     repeneirar()
     corrigir_caixa_alta()

@@ -97,6 +97,7 @@ class TestColetores(unittest.TestCase):
             mock.patch.object(common, "ITENS", self.tmp / "itens"),
             mock.patch.object(pipeline, "ESTADO", self.tmp / "estado.json"),
             mock.patch.object(pipeline, "DADOS", self.tmp),
+            mock.patch("maquinario.vereadores.atualizar", return_value=55),
             mock.patch("maquinario.camara.http_json", falso_http),
             mock.patch("maquinario.pncp.http_json", falso_http),
             mock.patch("maquinario.doc.http_texto", falso_texto),
