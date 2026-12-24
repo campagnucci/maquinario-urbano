@@ -108,6 +108,16 @@ class TestPaginas(unittest.TestCase):
         self.assertIn("Maiores fornecedores", orcamento.painel_inicio(RAIZ / "data" / "orcamento"))
         self.assertEqual(orcamento.painel_inicio(RAIZ / "tests"), "")
 
+    def test_icones_e_previa_para_redes_sociais(self):
+        estaticos = RAIZ / "site" / "static"
+        for html, imagem in ((build.home([item("a1")]), "inicio"), (build.radar([item("a1")]), "radar"), (build.ficha({**item("a1"), "url_fonte": "https://exemplo.sp.gov.br"}, []), "radar")):
+            self.assertIn(f'property="og:image" content="{build.SITE["url"]}/previa-{imagem}.png?v=', html)
+        self.assertIn('href="../favicon.ico"', html)
+        self.assertIn(f'property="og:title" content="{build.e(build.chamada(item("a1")))}"', html)
+        for nome in ("inicio", *build.PREVIAS.values()):
+            cabecalho = (estaticos / f"previa-{nome}.png").read_bytes()[:24]
+            self.assertEqual((int.from_bytes(cabecalho[16:20], "big"), int.from_bytes(cabecalho[20:24], "big")), (1200, 630))
+
     def test_enderecos_antigos_mantem_os_filtros(self):
         self.assertIn('location.replace("radar.html" + location.search)', build.redireciona("radar.html"))
 
