@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de equipamentos de TI pela prefeitura, mas se trata de infraestrutura de rotina de escritório, sem vigilância, dados pessoais ou mudança de serviço ao público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Sé confirmou o recebimento de 45 computadores de mesa alugados por 24 meses, com monitor, teclado, mouse e suporte técnico no local. É um aluguel de equipamento de escritório, com possibilidade de renovação por mais 24 meses.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:31-03:00",
+  "data": "2026-07-21",
+  "documento": "161354368",
+  "edicao": "Ano 71 / 176 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161354368",
+  "orgao_autor": "Subprefeitura Sé",
+  "referencia": "Extrato · doc. 161354368 · Subprefeitura Sé",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "EXTRATO - TERMO DE RECEBIMENTO DEFINITIVO\nPUBLICAÇÃO POR OMISSÃO\nProcesso nº: 6056.2021/0004491-4\nContrato nº: 029/SUB-SÉ/2021\nContratante: Prefeitura do Munícipio de São Paulo - Subprefeitura Sé\nContratada: Fundamental Locação de Equipamentos de Informática e Eventos LTDA - ME\nObjeto: Contratação de empresa especializada na prestação de serviços de locação de 45 (quarenta e cinco) microcomputadores desktops (Estação de Trabalho), novos e sem uso, incluindo, monitor, teclado, mouse, software, instalação e serviços de assistência técnica integral “on site”, pelo prazo de 24 (vinte e quatro) meses, podendo ser renovado por igual período.\nTermo de Recebimento Definitivo: SEI nº 160240542",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada na prestação de serviços de locação de 45 (quarenta e cinco) microcomputadores desktops (Estação de Trabalho), novos e sem uso, incluindo, monitor, teclado, mouse, software, instalação e serviços de assistência técnica integral “on site”, pelo prazo de 24 (vinte ",
+  "unidade": "Assessoria de Gestão e Tecnologia de Informação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?knD58nY20eR5vAOdpjYY_9XXvHbbmIMmjIXawkuCrn2OrPflQURPeAWopC_3meCiueq8Lxrk4v-bP9jhkUXU72VIFrnc8IZoAsE3mdaCTwBojkHQGMUh83nXaON5qQ-G",
+  "url_pdf": null,
+  "valor": null
+}

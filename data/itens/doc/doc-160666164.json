@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Contratação de nuvem e serviços online que a Prodam passará a oferecer a seus clientes, o que afeta onde e como dados da cidade ficam armazenados, embora o valor e os detalhes não estejam no extrato.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prodam, empresa de tecnologia da Prefeitura, firmou acordo com a Microsoft para contratar serviços de nuvem Azure e programas online que ela oferece a outros órgãos da cidade, por 60 meses. O extrato não informa o valor.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:46-03:00",
+  "data": "2026-07-07",
+  "documento": "160666164",
+  "edicao": "Ano 71 / 168 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao",
+      "nuvem",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160666164",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "referencia": "Extrato · doc. 160666164 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "EXTRATO DE ACORDO\nPROCESSO SEI Nº 7010.2026/0002627-5\nACORDO Nº AC-04.05/2026-A que, entre si, celebram a MICROSOFT DO BRASIL IMPORTAÇÃO E COMÉRCIO DE SOFTWARE E VIDEO GAMES LTDA. (CNPJ 04.712.500/0001-07), doravante denominada simplesmente “MICROSOFT” ou “FABRICANTE”, e EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-S/A, inscrita no CNPJ sob o nº 43.076.702/0001-61, doravante denominada “PRODAM-SP”.\nOBJETO: Por ocasião do presente Acordo, as partes assinam o “Contrato da Microsoft com o Cliente”, de modo a contratar o programa MCA-e Direto e viabilizar a aquisição de Serviços de Nuvem Microsoft Azure, Serviços Online Microsoft e licenciamento on premises, na modalidade subscrição anual de licenciamento ou subscrição mensal no Microsoft Azure, diretamente junto à MICROSOFT, para atendimento das demandas da PRODAM-SP junto a seus clientes finais. Mediante a assinatura do “Contrato da Microsoft com o Cliente”, os Produtos e Serviços Microsoft passarão a ser contratados, pela PRODAM-SP para atendimento a seus Clientes, por meio do programa MCA-e Direto, haja vista a flexibilidade operacional e outras características já mencionadas.\nVIGÊNCIA DO ACORDO: O Acordo permanecerá em vigor por 60 (sessenta) meses, contados a partir de sua assinatura.\nDATA DE ASSINATURA: 15/05/2026.",
+  "tipo": "ato",
+  "titulo": "Por ocasião do presente Acordo, as partes assinam o “Contrato da Microsoft com o Cliente”, de modo a contratar o programa MCA-e Direto e viabilizar a aquisição de Serviços de Nuvem Microsoft Azure, Serviços Online Microsoft e licenciamento on premises, na modalidade subscrição anual de licenciamento",
+  "unidade": "Gerência de Compras e Contratações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?sW7QO8VHJFXRhHg1ZT2wpw-DEApIWMPAOFaWG21cIRPyx37JH-uMPeBIDdFpQl0aYxGXZ2ctyE0IQhzQRw8KTetgXoDXEnISwN3V5Q0z34Fty7tieISneyMiUFz5YHrk",
+  "url_pdf": null,
+  "valor": null
+}

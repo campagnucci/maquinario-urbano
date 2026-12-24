@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata da estrutura de proteção de dados pessoais dentro da prefeitura, prevista pela LGPD, por isso entra no radar como tema de média relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Planejamento nomeou uma servidora como responsável pelo cuidado com dados pessoais dos cidadãos no órgão, com uma substituta para os períodos de ausência. Os contatos dela devem ficar públicos no site da Secretaria.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:46-03:00",
+  "data": "2026-07-07",
+  "documento": "160597918",
+  "edicao": "Ano 71 / 168 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160597918",
+  "orgao_autor": "Secretaria Municipal de Planejamento e Eficiência",
+  "referencia": "Portaria · doc. 160597918 · Secretaria Municipal de Planejamento e Eficiência",
+  "secao": "Servidores",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria nº 0013/2026 - SEPLAN\nRETIFICAÇÃO DE PORTARIA PUBLICADA NO ATOS DO EXECUTIVO nº 2132110 , DE 26 DE JUNHO DE 2026,\nno art. 1º, onde se lê: \"Debora Bernardes de Souza, RF nº 835.916.4\";\nleia-se: \"Debora Bernardes de Souza, RF nº 801051-0\".\nI - Os demais itens permanecem inalterados, para fazer constar a seguinte redação:\nDesigna o Encarregado pelo Tratamento de Dados Pessoais no âmbito da Secretaria Municipal de Planejamento e Eficiência.\nO Secretário Municipal de Planejamento e Eficiência, no uso de suas atribuições legais e regulamentares,\nCONSIDERANDO o disposto nos Arts. 23, III, e 41 da Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD) e nos Arts. 5º e 10, I, do Decreto Municipal nº 59.767/2020, que estabelecem a obrigatoriedade de indicação de Encarregado pelo Tratamento de Dados Pessoais pelos órgãos e entidades da Administração Pública Municipal,\nRESOLVE:\nArt. 1º Designar Debora Bernardes de Souza - RF 835.916.4, como Encarregada pelo Tratamento de Dados Pessoais no âmbito desta Secretaria.\nParágrafo único. Nas ausências, impedimentos, vacâncias e demais afastamentos legais do Encarregado, a função será exercida por Talita da Costa Bezerra - RF 890.948.2, como substituta.\nArt. 2º Cabe ao encarregado as competências previstas no art. 6º do Decreto nº 59.767, de 2020.\nArt. 3º A identidade e as informações de contato do Encarregado e de seu substituto deverão ser divulgadas publicamente no sítio eletrônico da Secretaria.\nArt. 4° Esta Portaria entrará em vigor na data de sua publicação.",
+  "tipo": "ato",
+  "titulo": "Portaria nº 0013/2026 - SEPLAN",
+  "unidade": "SEPLAN/Gabinete do Secretário",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?paLZAlb-66TdkuQj0yjcMVbx7i6MrsWN0pejlP8VgLETpcZtybNPCKlqyw-1855oA5ZJbVt9aVbkyrhxhuP_1pdTu-YaQeIO_iWvNKqYAgZiiRdnWFwBcF4pEW75-Fic",
+  "url_pdf": null,
+  "valor": null
+}

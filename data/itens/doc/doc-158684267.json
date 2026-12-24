@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Define quem responde pela proteção de dados pessoais em um órgão municipal de tecnologia, o que afeta a forma como a prefeitura trata dados, embora seja um ato administrativo de efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Fundação Paulistana de Educação, Tecnologia e Cultura escolheu uma servidora para cuidar dos dados pessoais que o órgão guarda e usa, com um substituto para os períodos de ausência. Os contatos dela devem ficar públicos no site da fundação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:29-03:00",
+  "data": "2026-07-02",
+  "documento": "158684267",
+  "edicao": "Ano 71 / 165 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158684267",
+  "orgao_autor": "Fundação Paulistana de Educação e Tecnologia",
+  "referencia": "Portaria · doc. 158684267 · Fundação Paulistana de Educação e Tecnologia",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria nº 31/ FPETC/2026\nDesigna a Encarregada pelo Tratamento de Dados Pessoais no âmbito da Fundação Paulistana de Educação, Tecnologia e Cultura - FPETC.\nDIOGO TELLES MARTINS PEREIRA, Diretor Geral da Fundação Paulistana de Educação, Tecnologia e Cultura (FPETC), vinculada à Secretaria do Governo Municipal, no exercício das atribuições que lhe foram conferidas por lei, conforme o inciso I, do artigo 14, da Lei Municipal nº 16.115/2015, regulamentada pelo Decreto Municipal nº 56.507/2015:\nCONSIDERANDO o disposto nos Artigo 23, inciso III e Artigo 41 da Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD) e nos Artigos. 5º e 10º, inciso I, do Decreto Municipal nº 59.767/2020, que estabelecem a obrigatoriedade de indicação de Responsável pelo Tratamento de Dados Pessoais pelos órgãos e entidades da Administração Pública Municipal;\nRESOLVE:\nArt. 1º - Designar a servidora Carolina Maria da Silva Lima, RF: 9473131 como Encarregada pelo Tratamento de Dados Pessoais no âmbito da Fundação Paulistana de Educação, Tecnologia e Cultura.\nParágrafo único - Nas ausências, impedimentos, vacâncias e demais afastamentos legais da Encarregada, a função será exercida pelo Sr. Renato Hernandez RF: 854.466.2, como suplente.\nArt. 2º - Cabe a responsável as competências previstas no Artigo 6º do Decreto nº 59.767/2020.\nArt. 3º - A identidade e as informações de contato da Encarregada e de seu suplente deverão ser divulgadas publicamente no sítio eletrônico da Fundação Paulistana de Educação, Tecnologia e Cultura.\nArt. 4° - Esta Portaria entrará em vigor na data de sua publicação.\nSão Paulo, 01 de Julho de 2026.",
+  "tipo": "ato",
+  "titulo": "Portaria nº 31/ FPETC/2026",
+  "unidade": "Gabinete",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?AfeXo1AGzpqxIMqQgzEq9EODsXhOvx_am_xFj9cKWVm9NSGVoBwiJebvlr8-FxbdPmC6NXBM-Z6iFyy3M7_F5V4E_yc9Zi1OEQY_p8j5izyO27oyFb-OVP8baLC-NLsl",
+  "url_pdf": null,
+  "valor": null
+}

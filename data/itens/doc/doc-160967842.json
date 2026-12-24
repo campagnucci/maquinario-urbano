@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de conectividade oferecida ao poder público, mas é um serviço pequeno, de uso restrito e de rotina, sem efeito direto sobre dados ou sobre o atendimento ao público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Biblioteca Mário de Andrade quer receber, como doação, um serviço de internet por satélite Starlink por 18 meses, para a área de obras raras. O valor estimado é de cerca de R$ 4,2 mil e a prefeitura abriu 5 dias úteis para outros interessados.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:10-03:00",
+  "data": "2026-07-15",
+  "documento": "160967842",
+  "edicao": "Ano 71 / 172 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "conectividade"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160967842",
+  "orgao_autor": "Secretaria Municipal de Cultura e Economia Criativa",
+  "referencia": "Comunicado · doc. 160967842 · Secretaria Municipal de Cultura e Economia Criativa",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "São Paulo, 13 de julho de 2026.\nCOMUNICADO\nI - A Biblioteca Mário de Andrade, nos termos dos arts. 20 e 23 do Decreto Municipal nº 58.102/2018, comunica que tem interesse em receber, em doação do Sr. Gerson Tung, serviço de conexão à internet via satélite Starlink, compreendendo o fornecimento do equipamento necessário à sua operação e a prestação do serviço pelo período de 18 (dezoito) meses, destinado à Coleção de Obras Raras e Acervos Especiais da Biblioteca Mário de Andrade.\nA proposta contempla:\nPrestação do serviço de conectividade via satélite pelo período de 18 (dezoito) meses.\nValor estimado da doação: R$ 4.239,36 (quatro mil, duzentos e trinta e nove reais e trinta e seis centavos).\nA proposta de doação foi registrada nos documentos SEI nº 159717678 e nº 159811369, apresentados pelo Sr. Gerson Tung, inscrito no CPF nº 201.xxx.xxx-52, na qualidade de proponente da doação.\nII - Fica aberto o prazo de 5 (cinco) dias úteis para manifestação de outros interessados em realizar doação de bens ou serviços congêneres, bem como para eventual impugnação da proposta apresentada.\nIII - Publique-se e encaminhe-se à SMC/BMA para custódia dos autos até o encerramento do prazo referido.\nAtenciosamente,\nJoana Andrade\nCoordenadora da Coleção de Obras Raras e Especiais\nBruna Pimentel Lopes\nSupervisora de Acervo\nLuiza Helena Thesin\nDiretora - Biblioteca Mário de Andrade",
+  "tipo": "ato",
+  "titulo": "São Paulo, 13 de julho de 2026.",
+  "unidade": "Supervisão de Acervo",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?QANwyOFO51iB19jD4E9JafrSVEHhHEDlfXBSda1K5gHHe-FWYc7FaYUk_4CNo5IJb8HOxWwHI2s-gh9GZfsoU2xxxSjrGqv7a1zpCDnzgB0Psz8qJyBg8SY1laA49xwU",
+  "url_pdf": null,
+  "valor": null
+}

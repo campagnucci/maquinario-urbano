@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de penalidade por falhas em contrato de câmeras de vigilância da cidade, o que mostra como a prefeitura fiscaliza um serviço de monitoramento, mas o efeito é limitado a um caso de multa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana aplicou multa à empresa Consórcio Smart City SP, de cerca de R$ 34 mil, porque parte das câmeras da cidade ficou fora do ar em abril de 2026. A empresa pode apresentar defesa em 15 dias úteis.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:58-03:00",
+  "data": "2026-07-13",
+  "documento": "160897978",
+  "edicao": "Ano 71 / 170 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "camera*",
+      "smart city"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160897978",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Outras (NP) · doc. 160897978 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nProposta de Penalidade\nSíntese (Texto do Despacho)\nI - No exercício das atribuições a mim conferidas, nos termos da Lei nº 14.133/2021 e Portaria nº 080/SMSU/2025, à vista dos elementos presentes nos autos SEI 6029.2026/0009427-1, especialmente as manifestações do responsável pelo acompanhamento da execução do Contrato (SEI 156884889) e da Assessoria Jurídica desta Pasta, ACOLHO A PROPOSTA DE APLICAÇÃO DE PENALIDADE consistente na aplicação de pena pecuniária, nos termos da Cláusula 10.2.4, Tabela 3, Item 1, limitada a 20% (vinte por cento) sobre o valor da parcela não executada, com base nos princípios da razoabilidade e proporcionalidade, do Termo de Contrato nº 032/SMSU/2023 (156877149), em razão da disponibilidade de câmeras inferior ao definido no Contrato, com 11.042.023 minutos offline, referente ao mês de abril de 2026, no montante de R$ 34.619,23 (trinta e quatro mil seiscentos e dezenove reais e vinte e três centavos), a ser aplicada à empresa CONSÓRCIO SMART CITY SP, inscrita no CNPJ sob o nº 51.604.560/0001-96; II - Fica intimada a empresa acerca da respectiva penalidade, para apresentação de defesa, se assim entender, no prazo de 15 (quinze) dias úteis, a contar da publicação deste despacho no Diário Oficial da Cidade de São Paulo ou do recebimento do e-mail a ser encaminhado à empresa, iniciando-se a contagem do prazo para manifestação da empresa a partir do que ocorrer por último.\nAnexo I (Número do Documento SEI)\n159542755\nData de Publicação\n13/07/2026",
+  "tipo": "ato",
+  "titulo": "I - No exercício das atribuições a mim conferidas, nos termos da Lei nº 14.133/2021 e Portaria nº 080/SMSU/2025, à vista dos elementos presentes nos autos SEI 6029.2026/0009427-1, especialmente as manifestações do responsável pelo acompanhamento da execução do Contrato (SEI 156884889) e da Assessori",
+  "unidade": "Setor de Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?pHunkZJZKseJVhEZ8EtHLQ5vN92tMK_h4qGh_XUjKCNWAi9NeMWsAM6YC3NQi6cfVJRHODXvZfFYoOyzhXjguQ7f7AdcZMGP-7-fTAZxKPCvrAqdBUkcgKgqnryH3aMS",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de um sistema de software que lida com dados previdenciários de servidores e de um contrato de TI do poder público, embora o ajuste em si só redistribua horas sem mudar o valor.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura, pelo Instituto de Previdência Municipal, aprovou um ajuste no contrato com a PRODAM para desenvolver o COMPREV, sistema que compensa contas entre regimes de previdência. O total de horas, o valor e o prazo do contrato não mudam; só são remanejadas horas entre etapas do projeto.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:11:01-03:00",
+  "data": "2026-07-28",
+  "documento": "161734020",
+  "edicao": "Ano 71 / 183 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161734020",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "referencia": "Despacho · doc. 161734020 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Processo SEI nº 6310.2023/0002601-4\nInteressado: Instituto de Previdência Municipal de São Paulo - IPREM\nAssunto: Prestação de serviços de desenvolvimento do projeto de Compensação Previdenciária entre regimes previdenciários - COMPREV - Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM S/A - Aditamento Contratual.\nDESPACHO:\nI - À vista dos elementos contidos no processo, em especial as manifestações precedentes da Coordenadoria de Administração e Finanças (doc. SEI nº 160550323) e da Assessoria Técnica Previdenciária (doc. SEI nº 160629483) e da Fiscalização do Contrato (doc. 161704458), deste Instituto, as quais acolho como razão de decidir, com fundamento no artigo 124, I, alínea \"a\", da Lei Federal nº 14.133/2021, que rege o presente ajuste, e aprovação da Diretoria Executiva (doc. 160911200), AUTORIZO o aditamento do Termo de Contrato nº 19/IPREM/2023, firmado com a Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM S/A, inscrita no CNPJ nº 43.076.702/0001-61, objetivando a readequação e a redistribuição do quantitativo de horas previstas na Proposta PC-IPREM-230126-9 v1.2, conforme as necessidades de execução do escopo dos pacotes envolvidos devidamente justificadas pela fiscalização (doc. 161704458), sem alteração do quantitativo total de horas originalmente contratado, do valor global do ajuste e de sua vigência.\nII - APROVO a Minuta de Termo Aditivo em (doc. SEI nº 160547704).\nIII - Publique-se.",
+  "tipo": "ato",
+  "titulo": "Prestação de serviços de desenvolvimento do projeto de Compensação Previdenciária entre regimes previdenciários - COMPREV - Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM S/A - Aditamento Contratual.",
+  "unidade": "Superintendência",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?N6NgZDaKM6W7o80ULjK3-GGjrmrPPeROyRCWusz3SRne4kkcfQSTmTo-Gdm1sQStunR1IzyO67ewqcsDNl1HRU2DpAIZpoetjvHvvXKrRZh-4DuAmCourCelciTkUFtB",
+  "url_pdf": null,
+  "valor": null
+}

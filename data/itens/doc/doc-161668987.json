@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de compra e manutenção de segurança digital da rede da prefeitura, o que tem efeito real, mas limitado, sobre os serviços e dados da cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda aditou um contrato para manter um equipamento de segurança que filtra o tráfego da rede da prefeitura contra ataques e sites perigosos. O aditivo altera o contrato firmado com a empresa Approach Tecnologia, sem informar o valor.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:49-03:00",
+  "data": "2026-07-24",
+  "documento": "161668987",
+  "edicao": "Ano 71 / 180 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "computador*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161668987",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 161668987 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO DE ADITAMENTO\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO ADITIVO 01 AO CONTRATO SF 43/2024PROCESSO 6017.2024/0033820-1OBJETO: Aquisição de solução de segurança em redes de computadores, com alta disponibilidade HA (HighAvailability) do tipo Firewall NGFW - Appliance (Next-Genaration Firewall) da marca Palo Alto, modelo PA-3410, contendo instalação e configuração, além de garantia, suporte, e subscrições \"Advanced Threat Prevention\", \"Advanced URL Filtering\", \"Advanced WildFire\" e \"DNS Security\", pelo período de 36 (trinta e seis) meses, conforme condições e quantidades estabelecidas no Termo de Referência - Anexo II.CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18CONTRATADA: APPROACH TECNOLOGIA LTDA - CNPJ nº 24.376.542/0001-21OBJETO DO ADITAMENTO: Alteração ContratualDATA DA ASSINATURA: 22/07/2026Termo Aditivo assinado 161609277.\nAnexo I (Número do Documento SEI)\n161609294\nData de Publicação\n24/07/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO ADITIVO 01 AO CONTRATO SF 43/2024PROCESSO 6017.2024/0033820-1OBJETO: Aquisição de solução de segurança em redes de computadores, com alta disponibilidade HA (HighAvailability) do tipo Firewall NGFW - Appliance (Next-Genaration Firewall) da marca Palo Alto, modelo PA-3410, contendo i",
+  "unidade": "Equipe",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?U4uQuU6RAX8X_FmYv2kEqPWpDb5NcZT8dKdT4BAqgzHN7xkYFU1VPetJ1-d-dOxJmKTnr9v9Z0L35q_ubpLXcwbbV9KMripm6NWRcJE55-KaUdOlovPohj3jOCHfp-gK",
+  "url_pdf": null,
+  "valor": null
+}

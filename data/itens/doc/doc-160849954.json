@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Compartilha dados pessoais de usuários do transporte público entre órgãos públicos, o que muda como a prefeitura trata a privacidade dos cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A SPTrans vai dar ao Tribunal Regional do Trabalho acesso, pelos seus sistemas, a dados cadastrais e ao histórico de uso do Bilhete Único das pessoas. O acesso vale por 60 meses e será feito quando houver ordem judicial.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:58-03:00",
+  "data": "2026-07-13",
+  "documento": "160849954",
+  "edicao": "Ano 71 / 170 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "bilhete unico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160849954",
+  "orgao_autor": "São Paulo Transporte S/A",
+  "original": {
+    "texto": "RESUMO DE ACORDO DE COOPERAÇÃO TÉCNICA REGISTRADO NA GERÊNCIA DE CONTRATAÇÕES ADMINISTRATIVAS - DA/SAM/GCA DA SÃO PAULO TRANSPORTE S/A\nPARTÍCIPES: TRIBUNAL REGIONAL DO TRABALHO DA 2ª REGIÃO - TRT-2 e SÃO PAULO TRANSPORTE S/A - SPTrans\nAcordo de Cooperação Técnica com o Tribunal Regional do Trabalho da 2ª Região, para estabelecer a cooperação recíproca entre as partes, visando viabilizar o acesso, via sistemas da SPTrans, a dados cadastrais e informações de utilização de cartões/bilhetes (Bilhete Único), para fins jurisdicionais, embasada em uma ordem judicial, proferida nos autos do respectivo processo.\nPRAZO: 60 (sessenta) meses, contados a partir da sua assinatura.\nREGISTRO:2026/0228-01-00\n(doc. 160849802)",
+    "titulo": "RESUMO DE ACORDO DE COOPERAÇÃO TÉCNICA REGISTRADO NA GERÊNCIA DE CONTRATAÇÕES ADMINISTRATIVAS - DA/SAM/GCA DA SÃO PAULO TRANSPORTE S/A"
+  },
+  "referencia": "Comunicado · doc. 160849954 · São Paulo Transporte S/A",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "RESUMO DE ACORDO DE COOPERAÇÃO TÉCNICA REGISTRADO NA GERÊNCIA DE CONTRATAÇÕES ADMINISTRATIVAS - DA/SAM/GCA DA SÃO PAULO TRANSPORTE S/A\nPARTÍCIPES: TRIBUNAL REGIONAL DO TRABALHO DA 2ª REGIÃO - TRT-2 e SÃO PAULO TRANSPORTE S/A - SPTrans\nAcordo de Cooperação Técnica com o Tribunal Regional do Trabalho da 2ª Região, para estabelecer a cooperação recíproca entre as partes, visando viabilizar o acesso, via sistemas da SPTrans, a dados cadastrais e informações de utilização de cartões/bilhetes (Bilhete Único), para fins jurisdicionais, embasada em uma ordem judicial, proferida nos autos do respectivo processo.\nPRAZO: 60 (sessenta) meses, contados a partir da sua assinatura.\nREGISTRO:2026/0228-01-00\n(doc. 160849802)",
+  "tipo": "ato",
+  "titulo": "Resumo de acordo de cooperação técnica registrado na gerência de contratações administrativas - da/sam/gca da são paulo transporte s/a",
+  "unidade": "Gerência de Contratações Administrativas",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Dzup-XjfhMnbULTbIYlxVPMVn7a84vBsTav8KjPokxJ4hTj6ySm-jy8jzyva9WsEyHcohbF4WfqLP5bsVH-qw3Zs78MoLxWIN81gr3wsdfnFOGvYYEZKjJEL33oc2nkd",
+  "url_pdf": null,
+  "valor": null
+}

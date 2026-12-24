@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "Embora seja uma compra de equipamentos, o uso declarado é deep learning, um tipo de inteligência artificial, em um órgão que cuida do trânsito, o que justifica acompanhar o caso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Companhia de Engenharia de Tráfego comprou três computadores potentes por cerca de R$ 236 mil, usados para editar vídeos e imagens e para treinar sistemas de inteligência artificial. O contrato vale por seis meses.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:29-03:00",
+  "data": "2026-07-02",
+  "documento": "160327241",
+  "edicao": "Ano 71 / 165 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "computador*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160327241",
+  "orgao_autor": "Companhia de Engenharia de Tráfego",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 160327241 · Companhia de Engenharia de Tráfego",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n372026\nContratado(a)\nSOLUÇÕES COMÉRCIO E SERVIÇOS LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n59.648.072/0001-92\nData da Assinatura\n01/07/2026\nPrazo do Contrato\n06\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nPROCESSO SEI Nº 7410.2025/0020405-2Formalização do Contrato nº 37/26, celebrado com a empresa SOLUÇÕES COMÉRCIO E SERVIÇOS LTDA, inscrita no CNPJ sob o nº 59.648.072/0001-92, para o fornecimento de 03 (três) computadores (desktop e monitor) para serem utilizados como estação de trabalho para edição de vídeos e imagens e deep learning versão 1.0, pelo valor total de R$ 236.131,47 (duzentos e trinta e seis mil, cento e trinta e um reais e quarenta e sete centavos) e prazo total de 06 (seis) meses, em conformidade com o Pregão Eletrônico nº 02/26, nos termos do disposto no Regulamento Interno de Licitações, Contratos e Convênios - RILCC da CET, com o Código de Conduta e Integridade da CET, com a Lei Federal nº 13.303/16, Decreto Municipal nº 56.475/15, com a Lei Complementar nº 123/2006 e suas alterações posteriores. Formalizado em 01/07/2026. Publicação do DOC em 02/07/2026.\nData de Publicação\n02/07/2026\nÍntegra do Contrato (Número do Documento SEI)\n160327075",
+  "tipo": "ato",
+  "titulo": "PROCESSO SEI Nº 7410.2025/0020405-2Formalização do Contrato nº 37/26, celebrado com a empresa SOLUÇÕES COMÉRCIO E SERVIÇOS LTDA, inscrita no CNPJ sob o nº 59.648.072/0001-92, para o fornecimento de 03 (três) computadores (desktop e monitor) para serem utilizados como estação de trabalho para edição ",
+  "unidade": "Departamentode Aquisições de Bens e Serviços Padronizados",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Osinch785QtR_pCNYUPDQG-W81xJZgBMqpS_tXTUUBP6LT89hfj4eksCrfrXibb-BMe_sFAXCqH1eW2KXfl-xWEbI7S-onavN7S7hF-SXKxLlU3KBcNd99xE2avQqnfH",
+  "url_pdf": null,
+  "valor": null
+}

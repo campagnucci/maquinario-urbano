@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Contrato de segurança digital para um órgão público de controle, com valor abaixo de R$ 10 milhões, o que o torna relevante, mas de efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou a empresa EM2 IT Solutions por R$ 2,015 milhões, por 36 meses, para reforçar a segurança digital do próprio órgão. O pacote inclui equipamentos de proteção de rede, programas, suporte técnico e horas de especialistas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:51-03:00",
+  "data": "2026-07-08",
+  "documento": "160724651",
+  "edicao": "Ano 71 / 169 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "software*",
+      "tecnologia da informacao",
+      "hardware",
+      "ciberseguranca",
+      "seguranca da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160724651",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 160724651 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n272026\nContratado(a)\nEM2 IT SOLUTIONS SERVIÇOS EM TECNOLOGIA DA INFORMAÇÃO LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n05.699.150/0001-59\nData da Assinatura\n06/07/2026\nPrazo do Contrato\n36\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO CONTRATO Nº 27/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: EM2 IT SOLUTIONS SERVIÇOS EM TECNOLOGIA DA INFORMAÇÃO LTDA. CNPJ: 05.699.150/0001-59 OBJETO DO CONTRATO: Contratação de solução tecnológica de segurança da informação, composta por hardware, software e serviços especializados, para fortalecimento da infraestrutura de cibersegurança do TCMSP, incluindo fornecimento de equipamentos FortiGate 201G ou superior e componentes integrados, serviços de suporte, instalação, configuração, manutenção e banco de horas técnicas, conforme especificações e quantitativos previstos no Termo de Referência. VALOR CONTRATUAL: R$ 2.015.000,00 DOTAÇÃO: 10.10.01.126.4001.2171.3390.40 - 77.10.01.126.4002.2818.4490.52 - 77.10.01.126.4002.2818.3390.40 PROCESSO TC/001321/2026 PRAZO DE VIGÊNCIA: 36 (trinta e seis) meses DATA DA ASSINATURA: 06/07/2026.\nData de Publicação\n08/07/2026\nÍntegra do Contrato (Número do Documento SEI)\n160721938",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO CONTRATO Nº 27/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: EM2 IT SOLUTIONS SERVIÇOS EM TECNOLOGIA DA INFORMAÇÃO LTDA. CNPJ: 05.699.150/0001-59 OBJETO DO CONTRATO: Contratação de solução tecnológica de segurança da informação, composta por ",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?bcSTgsDcROFwn0p6fHd0SNW54dY3HpHSIhwaTaRRALkRXqFh7baYE-NGPE93jZ3TjZFA96BJNeU2vjHb-h0jPP9Gh8Y7hTfLSF0uIlrRmoPNh1wcxVUHtTowmaKNQ8rK",
+  "url_pdf": null,
+  "valor": null
+}

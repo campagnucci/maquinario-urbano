@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "compras de ti"
+    ],
+    "justificativa": "Está no radar porque a licitação inclui licença de software e ferramenta online para gerir leitos de terapia intensiva e escalas médicas, mas o comunicado só adia a abertura e não traz valor nem detalhes do sistema.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura adiou sem data a licitação de um hospital municipal que contrataria serviços hospitalares e um programa online para acompanhar leitos de UTI em tempo real e controlar as escalas médicas. O adiamento ocorreu por causa de impugnações ainda não respondidas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:27-03:00",
+  "data": "2026-07-20",
+  "documento": "161310900",
+  "edicao": "Ano 71 / 175 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161310900",
+  "orgao_autor": "Hospital do Servidor Público Municipal",
+  "original": {
+    "texto": "COMUNICADO DE ADIAMENTO DE ABERTURA\nPregão Eletrônico nº. 90387/2025 do Processo Eletrônico nº. 6210.2025/0009425-7\nI - Fica adiado “SINE DIE” a abertura do Pregão Eletrônico nº. 90387/2025, cujo objeto é CONTRATAÇÃO DE EMPRESA(S) ESPECIALIZADA(S) PARA PRESTAÇÃO DE SERVIÇOS HOSPITALARES DESTINADOS A ATENDER A DEMANDA DE PACIENTES NA ÁREA DE URGÊNCIA E EMERGÊNCIA CLÍNICA, CIRÚRGICA, PSIQUIÁTRICA, ORTOPÉDICA DE ADULTOS, URGÊNCIA E EMERGÊNCIA GINECOLÓGICA E PEDIÁTRICA, TERAPIA INTENSIVA ADULTO, PEDIÁTRICA E ATENDIMENTO NEUROCIRÚRGICO, COM FORNECIMENTO DE SERVIÇO PARA CONTROLE DE ESCALAS MÉDICAS E DA SAÚDE, COM UTILIZAÇÃO DE FERRAMENTA ONLINE PARA ATENDER ÀS NECESSIDADES DO SERVIDOR PÚBLICO MUNICIPAL DA CIDADE DE SÃO PAULO (HSPM) DE MONITORIZAÇÃO EM TEMPO REAL DE LEITOS DE TERAPIA INTENSIVA INCLUINDO UTILIZAÇÃO DE LICENÇA DE SOFTWARE PARA SUBSIDIAR O PLANEJAMENTO, A GESTÃO DA SUA UTILIZAÇÃO E PERMITIR O ACOMPANHAMENTO DO DESEMPENHO E DA QUALIDADE ASSISTENCIAL, ATRAVÉS DE UM SISTEMA DE MONITORAMENTO DE INDICADORES DE QUALIDADE E DESEMPENHO HOSPITALAR E FORNECIMENTO DE SERVIÇO PARA CONTROLE DE ESCALAS MÉDICAS E DA SAÚDE, COM UTILIZAÇÃO DE FERRAMENTA ONLINE PARA ATENDER ÀS NECESSIDADES DO SERVIDOR PÚBLICO MUNICIPAL DA CIDADE DE SÃO PAULO (HSPM), que estava designado para as 09hs00 (nove horas) do dia 21 (vinte e um) de julho de 2026, tendo em vista impugnações e esclarecimentos apresentados e ainda não respondidos.\nII - Publique-se.",
+    "titulo": "COMUNICADO DE ADIAMENTO DE ABERTURA"
+  },
+  "referencia": "Comunicado · doc. 161310900 · Hospital do Servidor Público Municipal",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "Comunicado de adiamento de abertura\npregão eletrônico nº. 90387/2025 do processo eletrônico nº. 6210.2025/0009425-7\ni - fica adiado “sine die” a abertura do pregão eletrônico nº. 90387/2025, cujo objeto é contratação de empresa(s) especializada(s) para prestação de serviços hospitalares destinados a atender a demanda de pacientes na área de urgência e emergência clínica, cirúrgica, psiquiátrica, ortopédica de adultos, urgência e emergência ginecológica e pediátrica, terapia intensiva adulto, pediátrica e atendimento neurocirúrgico, com fornecimento de serviço para controle de escalas médicas e da saúde, com utilização de ferramenta online para atender às necessidades do servidor público municipal da cidade de são paulo (hspm) de monitorização em tempo real de leitos de terapia intensiva incluindo utilização de licença de software para subsidiar o planejamento, a gestão da sua utilização e permitir o acompanhamento do desempenho e da qualidade assistencial, através de um sistema de monitoramento de indicadores de qualidade e desempenho hospitalar e fornecimento de serviço para controle de escalas médicas e da saúde, com utilização de ferramenta online para atender às necessidades do servidor público municipal da cidade de são paulo (hspm), que estava designado para as 09hs00 (nove horas) do dia 21 (vinte e um) de julho de 2026, tendo em vista impugnações e esclarecimentos apresentados e ainda não respondidos.\nII - publique-se.",
+  "tipo": "ato",
+  "titulo": "Comunicado de adiamento de abertura",
+  "unidade": "DIVISÃO DE ADMINISTRAÇÃO DE CONTRATOS / EQUIPE DE APOIO",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?SYSdgXKuVJ2ahvkjtyCqx_P8c1qUmNYxPEdxdWPurmP-E2JZFoTG3hX0W3znen0klBuoOrd_cONXZqtNeRGu4pLMP2rRmE5ShnLCx3IlnFlwG_XJ6CqBTMRvxK3lfBCp",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra de TI pelo poder público, mas é um reajuste pequeno de licença de software de escritório, sem vigilância, dados pessoais ou efeito direto sobre o público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana reajustou em 3,54% o contrato de uso do programa Power BI, usado para montar painéis de dados e relatórios internos. O valor mensal passou de R$ 1.960,48 para R$ 2.029,88.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:11:17-03:00",
+  "data": "2026-07-31",
+  "documento": "162069621",
+  "edicao": "Ano 71 / 188 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162069621",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Outras (NP) · doc. 162069621 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nTermo de Apostilamento\nSíntese (Texto do Despacho)\nPROCESSO SEI N. 6029.2024/0017936-2CONTRATANTE: Secretaria Municipal de Segurança Urbana - SMSUCONTRATADA: Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP - S/A.OBJETO DO CONTRATO: Prestação de serviços de Direito de Uso de Software Microsoft Power BI Premium, classificado como Middleware, e o respectivo Gerenciamento de Middleware para o suporte aos negócios da Secretaria Municipal de Segurança Urbana - SMSU.Objeto do Apostilamento: Aplicação de reajuste de preços, em consonância com o inciso I do art. 136 da Lei Federal n. 14.133/2021. 1. CLÁUSULA PRIMEIRA - DO REAJUSTE1.1. Informa-se o percentual de 3,54% (IPC-FIPE), para fins de cálculo de reajuste de preços ao Termo de Contrato n. 002/SMSU/2025, aplicado a partir de 07 de fevereiro de 2026, conforme demonstrativo de reajuste constante no doc. nº 161732750, elaborado pela Divisão de Orçamento e Finanças, da Coordenação de Administração e Finanças - CAF.1.2. Em razão ao reajuste aplicado, a partir de 07 de fevereiro de 2026, o valor mensal do contrato passa de R$ 1.960,48 (um mil novecentos e sessenta reais e quarenta e oito centavos) para R$ 2.029,88 (dois mil vinte e nove reais e oitenta e oito centavos).1.3. Tendo em vista o término da vigência contratual aos 13.03.2026, o valor do reajuste definitivo para o período compreendido entre 07.02.2026 à 13.03.2026 é de R$ 2.503,51 (três mil quinhentos e três reais e cinquenta e um centavos) 2. CLÁUSULA SEGUNDA - DA RATIFICAÇÃO2.1. Ficam ratificadas e inalteradas as demais cláusulas e condições do Contrato n. 02/SMSU/2025, que por este Apostilamento não foram alteradas ou modificadas.\nAnexo I (Número do Documento SEI)\n162021361\nData de Publicação\n31/07/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO SEI N. 6029.2024/0017936-2CONTRATANTE: Secretaria Municipal de Segurança Urbana - SMSUCONTRATADA: Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP - S/A.OBJETO DO CONTRATO: Prestação de serviços de Direito de Uso de Software Microsoft Power BI Premium,",
+  "unidade": "DCC - Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?vTlFieoNnPcfbNyl-THjkjdlv-8pSK85wC8WhLLVLMUT7bUcfStFFX8_122dLFvgGXXPV_ENofjfkYOwp1sG-uNv_IHslSpwawEQMN3XC4rMTfDtt-HvjQTO54FEukPk",
+  "url_pdf": null,
+  "valor": null
+}

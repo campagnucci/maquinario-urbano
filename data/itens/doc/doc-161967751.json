@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de sistema que atende o público diretamente, e o reajuste mexe no custo de manutenção de um serviço digital da prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A prefeitura autorizou um reajuste de preço no contrato de manutenção do Descomplica SP, programa que reúne serviços municipais em 32 unidades. O valor é atualizado pelo índice IPC/FIPE, sem mudança no serviço em si.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:11:10-03:00",
+  "data": "2026-07-30",
+  "documento": "161967751",
+  "edicao": "Ano 71 / 187 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "inovacao",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161967751",
+  "orgao_autor": "Secretaria Municipal de Inovação e Tecnologia",
+  "referencia": "Outras (NP) · doc. 161967751 · Secretaria Municipal de Inovação e Tecnologia",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAutorização de pagamento\nSíntese (Texto do Despacho)\nDESPACHOI - À vista dos elementos contidos no presente, com fundamento no art. 92, V e art. 136, ambos da Lei Federal nº 14.133/21, art. 128º, §1º do Decreto Municipal nº 62.100/22 e Portaria SF nº 389/17. SMIT/CAF/SEOF, AUTORIZO o apostilamento ao Contrato de Locação nº 25/SMIT/2024, firmado com a EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S/A, CNPJ nº 43.076.70-612/0001, cujo objeto é a prestação de Serviços de SUSTENTAÇÃO DO PROJETO DESCOMPLICA SP para as 32 unidades do Descomplica SP para a Secretaria Municipal de Inovação e Tecnologia, objetivando a alteração do valor contratual mediante a aplicação de índice de reajuste IPC / FIPE previsto em contrato.II - PUBLIQUE-SEIII - Após, a SMIT/CAF/SGC, para providências posteriores\nData de Publicação\n30/07/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHOI - À vista dos elementos contidos no presente, com fundamento no art. 92, V e art. 136, ambos da Lei Federal nº 14.133/21, art. 128º, §1º do Decreto Municipal nº 62.100/22 e Portaria SF nº 389/17. SMIT/CAF/SEOF, AUTORIZO o apostilamento ao Contrato de Locação nº 25/SMIT/2024, firmado com a ",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?YHCdr5AZrZmwkUFD9A8hUuFYNbioa-iO2ZAGVteQPQroDUadxKRQi5NZIFG0tsw5q6zW-QuCvHD37Xp99OvdfUceh_U-U62jZ7fxr5z3hFQkYaGJVzs-lAuvRmM_pAQ_",
+  "url_pdf": null,
+  "valor": null
+}

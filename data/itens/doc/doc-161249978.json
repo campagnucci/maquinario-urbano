@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de computadores pelo poder público, mas é tecnologia de escritório sem efeito direto sobre dados, serviços ou vigilância da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Procuradoria do Município passou a exigir garantia mínima de três anos na compra de notebooks e computadores de mesa. É uma regra de compra de equipamentos comuns de escritório.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:27-03:00",
+  "data": "2026-07-20",
+  "documento": "161249978",
+  "edicao": "Ano 71 / 175 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "computador*",
+      "notebook*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161249978",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "referencia": "Portaria · doc. 161249978 · Procuradoria Geral do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA PGM.G nº 141, de 17 de julho de 2026\nAltera o parágrafo único do art. 12 da Portaria PGM nº 34, de 12 de março de 2026.\nA PROCURADORA GERAL DO MUNICÍPIO DE SÃO PAULO, no uso de suas atribuições que lhe são conferidas por lei,\nRESOLVE:\nArt. 1º O parágrafo único do art. 12 da Portaria PGM nº 34, de 12 de março de 2026, passa a vigorar com a seguinte redação:\n\"Parágrafo único. Notebooks e computadores de mesa (desktops) devem ser adquiridos com garantia de, no mínimo, 3 (três) anos.\"\nArt. 2º Esta Portaria entra em vigor na data de sua publicação.",
+  "tipo": "ato",
+  "titulo": "PORTARIA PGM.G nº 141, de 17 de julho de 2026",
+  "unidade": "PGM/Gabinete do Procurador Geral",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?DWCcfIwF0Tgp5A9_EfXdk345PlH9wXdc54yKB_BTNvgArtWgphf8H49RjyTsHOoXqAALTotwCU-P2OW8x84ZfLd6QqUHMrZopl_icunZHgXJc6Te_Mc_GmJ-OcELutdD",
+  "url_pdf": null,
+  "valor": null
+}

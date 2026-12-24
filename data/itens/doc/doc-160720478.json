@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Embora seja um ato de rotina, o despacho envolve documentos de saúde com possíveis dados pessoais entregues a uma empresa privada, com recomendação jurídica expressa de mitigação de riscos de privacidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde aceitou, como doação, um serviço de trituração de papéis antigos da Coordenadoria de Vigilância em Saúde, avaliado em R$ 4 mil. A Coordenadoria Jurídica pediu medidas para proteger dados pessoais contidos nesses documentos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:58-03:00",
+  "data": "2026-07-13",
+  "documento": "160720478",
+  "edicao": "Ano 71 / 170 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "dados pessoais",
+      "protecao de dados"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160720478",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 160720478 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista dos elementos contidos do Processo SEI nº 6018.2026/0019457-8, em especial da manifestação da Coordenadoria de Vigilância em Saúde (SMS/COVISA) e da Coordenadoria Jurídica da Pasta, pela competência a mim conferida por Lei, AUTORIZO, nos termos do Decreto Municipal n° 58.102/2018, o recebimento em DOAÇÃO dos serviços de coleta e fragmentação de documentos inativos à Administração Pública Municipal, especificamente à Coordenadoria de Vigilância em Saúde, durante o exercício de 2026, no valor de R$ 4.000,00 (quatro mil reais), sem ônus à Municipalidade, conforme as especificações contidas no doc. 153291376, proposto pela empresa COMÉRCIO DE PAPEIS SÃO JUDAS TADEU LTDA, inscrita no CNPJ nº 61.038.047/0002-82, convalidando o recebimento do serviço em doação.\nII. PUBLIQUE-SE.\nIII. A seguir, à Coordenadoria de Vigilância em Saúde (SMS/COVISA) para as providências subsequentes, observada a necessidade de adoção das providências recomendadas pela Coordenadoria Jurídica (159541320) para a mitigação de riscos quanto à proteção de dados pessoais.",
+  "tipo": "ato",
+  "titulo": "I. À vista dos elementos contidos do Processo SEI nº 6018.2026/0019457-8, em especial da manifestação da Coordenadoria de Vigilância em Saúde (SMS/COVISA) e da Coordenadoria Jurídica da Pasta, pela competência a mim conferida por Lei, AUTORIZO, nos termos do Decreto Municipal n° 58.102/2018, o receb",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?WTQfZ8GdF97JlwQ2Ixf4_GhUfrc19xjOOu1pkB8r0jZIAZVhF6dNgGTggbxsU9qTjulirzsa4as6tWCDh3xSeBubOqwEP7lTppttu94hxapPEMR_10zvlb6NwGZrKhjr",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de cancelamento de saldo de um contrato de TI com a PRODAM, mas sem detalhar o que a tecnologia faz, então tem baixo impacto para a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Urbanismo cancelou saldos não usados de compromissos de dinheiro ligados a um contrato com a PRODAM, a empresa de tecnologia da prefeitura. O texto não descreve qual serviço de tecnologia era esse.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:49-03:00",
+  "data": "2026-07-24",
+  "documento": "161551601",
+  "edicao": "Ano 71 / 180 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161551601",
+  "orgao_autor": "Secretaria Municipal de Urbanismo e Licenciamento",
+  "referencia": "Despacho Autorizatório · doc. 161551601 · Secretaria Municipal de Urbanismo e Licenciamento",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Processo: 6068.2025/0000085-5\nAssunto: Cancelamento parcial de saldos de Empenhos - PRODAM - CT 03/2025/SMUL\nI - À vista dos elementos contidos no presente, em especial a manifestação de CAF/DLC em doc. 161541132, que adoto como razão de decidir, e nos termos da competência delegada pela Portaria nº 64/2024/SMUL, AUTORIZO a o cancelamento do saldo não utilizado das seguintes Notas de Empenho:\nNE 8/2026 (149558353), cancelamento no valor de R$ 350.010,99 (trezentos e cinquenta mil, dez reais e noventa e nove centavos);\nNE 11.710/2026 (150220992), cancelamento parcial no valor de R$ 1.207.208,21 (um milhão, duzentos e sete mil duzentos e oito reais e vinte e um centavos);\nNE 51.287/2026 (156869567), cancelamento no valor de R$ 8.185,23 (oito mil, cento e oitenta e cinco reais e vinte e três centavos);\nNE 11.727/2026 (150221181), cancelamento parcial no valor de R$ 78.947,02 (setenta e oito mil, novecentos e quarenta e sete reais e dois centavos).\nII - PUBLIQUE-SE.\nIII - Após, à CAF/DOF para providências.",
+  "tipo": "ato",
+  "titulo": "Cancelamento parcial de saldos de Empenhos - PRODAM - CT 03/2025/SMUL",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?vstZFyaI9kHAX09ILYDUDYfKcD0_uUc87kKYkq0N0m5o1BT_yzNnN0lLMyAUSZre_U5c1kmq39MgovQJoUIK5mal3MpUh7ev0wFsKBllOo2hCE_60fhDJcfQxo8wlcbx",
+  "url_pdf": null,
+  "valor": null
+}

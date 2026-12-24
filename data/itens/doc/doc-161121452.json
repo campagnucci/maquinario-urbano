@@ -1,0 +1,50 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de compra de tecnologia pela empresa municipal de TI, envolvendo o armazenamento de dados da Prodam, o que é de interesse para o acompanhamento de compras de TI, mas com efeito limitado sobre os cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prodam contratou por emergência, sem licitação, uma empresa para guardar cópias de segurança dos dados do próprio órgão, com parte em nuvem. O contrato custa cerca de R$ 3,9 milhões e dura 180 dias.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:15-03:00",
+  "data": "2026-07-16",
+  "documento": "161121452",
+  "edicao": "Ano 71 / 173 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica",
+      "tecnologia da informacao",
+      "nuvem",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161121452",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "original": {
+    "texto": "Principal\nNúmero do Contrato\nCO-03.07/2026\nContratado(a)\nIOS INFORMATICA, ORGANIZACAO E SISTEMAS LTDA.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n38.056.404/0001-70\nData da Assinatura\n03/07/2026\nPrazo do Contrato\n180\nTipo do Prazo\nDia\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO. CONTRATO Nº CO-03.07/2026. PROCESSO SEI Nº 7010.2026/0006367-7. DISPENSA DE LICITAÇÃO Nº 07.003/2026, COM FULCRO NO ARTIGO 29, INCISO XV, DA LEI 13.303/16. CONTRATANTE: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A. CONTRATADA: IOS INFORMATICA, ORGANIZACAO E SISTEMAS LTDA. (CNPJ: 38.056.404/0001-70). OBJETO: CONTRATAÇÃO EMERGENCIAL DE PRESTAÇÃO DE SERVIÇO DE BACKUP LOCAL COM CONTINGÊNCIA EM NUVEM, COMPOSTA POR EQUIPAMENTOS E SISTEMAS E DESTINADOS À REALIZAÇÃO DO ARMAZENAMENTO E RECUPERAÇÃO DE DADOS DA PRODAM, PARA OS AMBIENTES DE PLATAFORMA BAIXA E ALTA (MAINFRAME), CONTEMPLANDO ATUALIZAÇÕES E GARANTIA TOTAL. VIGÊNCIA: 180 (CENTO E OITENTA) DIAS, CONTADOS A PARTIR DE 06 DE JULHO DE 2026. VALOR: O VALOR TOTAL DO PRESENTE CONTRATO É DE R$ 3.892.149,28 (TRÊS MILHÕES, OITOCENTOS E NOVENTA E DOIS MIL, CENTO E QUARENTA E NOVE REAIS E VINTE E OITO CENTAVOS).\nData de Publicação\n16/07/2026\nÍntegra do Contrato (Número do Documento SEI)\n161119073",
+    "titulo": "EXTRATO DE TERMO DE CONTRATO. CONTRATO Nº CO-03.07/2026. PROCESSO SEI Nº 7010.2026/0006367-7. DISPENSA DE LICITAÇÃO Nº 07.003/2026, COM FULCRO NO ARTIGO 29, INCISO XV, DA LEI 13.303/16. CONTRATANTE: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A. CONTRATA"
+  },
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 161121452 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nnúmero do contrato\nco-03.07/2026\ncontratado(a)\nios informatica, organizacao e sistemas ltda.\nTipo de pessoa\njurídica\nCPF /CNPJ/ rne\n38.056.404/0001-70\ndata da assinatura\n03/07/2026\nprazo do contrato\n180\ntipo do prazo\ndia\nsíntese (texto do despacho)\nextrato de termo de contrato. Contrato nº co-03.07/2026. Processo sei nº 7010.2026/0006367-7. Dispensa de licitação nº 07.003/2026, com fulcro no artigo 29, inciso XV, da lei 13.303/16. Contratante: empresa de tecnologia da informação e comunicação do município de são paulo - prodam-sp s/a. Contratada: ios informatica, organizacao e sistemas ltda. (CNPJ: 38.056.404/0001-70). Objeto: contratação emergencial de prestação de serviço de backup local com contingência em nuvem, composta por equipamentos e sistemas e destinados à realização do armazenamento e recuperação de dados da PRODAM, para os ambientes de plataforma baixa e alta (mainframe), contemplando atualizações e garantia total. Vigência: 180 (cento e oitenta) dias, contados a partir de 06 de julho de 2026. Valor: o valor total do presente contrato é de r$ 3.892.149,28 (três milhões, oitocentos e noventa e dois mil, cento e quarenta e nove reais e vinte e oito centavos).\nData de publicação\n16/07/2026\níntegra do contrato (número do documento sei)\n161119073",
+  "tipo": "ato",
+  "titulo": "Extrato de termo de contrato. Contrato nº co-03.07/2026. Processo sei nº 7010.2026/0006367-7. Dispensa de licitação nº 07.003/2026, com fulcro no artigo 29, inciso XV, da lei 13.303/16. Contratante: empresa de tecnologia da informação e comunicação do município de são paulo - prodam-sp s/a. Contrata",
+  "unidade": "Gerência Jurídico-Consultiva e Governança Corporativa",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?SoePGGQg-TwufUs0lzXjf9QDWAVo3cNHTG4zWeF0bI8EOyJ6-aCGVVcoaWzu4wQwG1WMP6jpv1V-wouP71YTZeLlRVatfmNYL-EIW_NgjH6huVG9LDL-3hO-Q7v8qOGX",
+  "url_pdf": null,
+  "valor": null
+}

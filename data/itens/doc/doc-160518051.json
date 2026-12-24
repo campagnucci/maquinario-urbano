@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "O item amplia o compartilhamento de imagens de câmeras da cidade e de dados pessoais entre órgãos públicos, o que muda diretamente a vigilância sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Prefeitura designou servidores para fiscalizar um acordo que permite ao Ministério Público acessar e usar o sistema Smart Sampa, de videomonitoramento da cidade. O acordo também trata do compartilhamento de dados com um sistema nacional de localização de desaparecidos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:58-03:00",
+  "data": "2026-07-13",
+  "documento": "160518051",
+  "edicao": "Ano 71 / 170 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "videomonitoramento",
+      "Smart Sampa"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160518051",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Despacho Autorizatório · doc. 160518051 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Interessado: Secretaria Municipal de Segurança Urbana.\nAssunto: Designação Gestor/Fiscal\nDESPACHO\nI - De acordo com as atribuições legais a mim conferidas, nos termos do artigo 121 do Decreto Municipal 62.100/22, DESIGNO os servidores abaixo descritos, para atuarem na fiscalização e acompanhamento do Acordo de Cooperação Técnica que entre si celebram a Secretaria Municipal de Segurança Urbana do Município de São Paulo - SMSU e o Ministério Público do Estado de São Paulo, Conselho Nacional do Ministério Público e o Ministério Público do Estado do Rio de Janeiro, cujo objetivo é estabelecer as diretrizes para o compartilhamento de dados, a acesso e utilização à Plataforma SMART SAMPA, sistema software de videomonitoramento, pertencente ao Programa Smart Sampa e o Sistema Nacional de Localização e Identificação de Desaparecidos, sistema de software gerido pelo Ministério Público brasileiro através de Comitê Nacional, mantido/hospedado no MPRJ.\nGestor - Pâmella Cecarelli Candido / RF 951.291-8\nFiscais - Fiscal titular: Fabio Bassi Arca / RF 954.056-3\nFiscal suplente: Fabiana Cristina de Almeida / RF 740.952-4\nII - Publique-se.\nIII - Encaminhe-se a SMSU/CTIS e SMSU/CPIP/DPC para ciência.",
+  "tipo": "ato",
+  "titulo": "Designação Gestor/Fiscal",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?UECMXu7lJWQHWHZBAVlD0F6oHVT8_18SW4l_gvCxTa9R69GicTeXMucYwVC_d-kE-aM9bpCnzdNptaIeSftxZ_8-Bt1td-5M2pa52CawD9C1wuSMvBjF-WLkkTjcHfb2",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata-se de um ato de designação de fiscais, mas o contrato envolve o cruzamento de dados pessoais entre órgãos, o que justifica acompanhar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Instituto de Previdência Municipal designou servidores para fiscalizar um contrato com a Dataprev. O contrato cruza dados do registro civil com a base de benefícios da previdência municipal.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:51-03:00",
+  "data": "2026-07-08",
+  "documento": "160613415",
+  "edicao": "Ano 71 / 169 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160613415",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "referencia": "Despacho Autorizatório · doc. 160613415 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Processo SEI nº 6310.2024/0006886-0\nInteressadas: Instituto de Previdência Municipal de São Paulo - IPREM/SP e a Empresa de Tecnologia e Informações da Previdência S/A - DATAPREV.\nAssunto: Prestação de serviços estratégicos de solução de tecnologia da informação (TI) para fornecimento do serviço de Batimento de Dados do Sistema de Informações do Registro Civil - SIRC pela DATAPREV.\nDESPACHO:\nI - À vista dos elementos contidos no presente processo, em especial a manifestação da Coordenadoria de Gestão de Benefícios, conforme e-mail (doc. SEI nº 160613182), com fundamento na Lei nº 14.133/2021, e com base na delegação de competência que me foi atribuída pela Portaria IPREM nº 43/2024, art. 2º, alínea \"b\", DESIGNO os servidores abaixo relacionados para a fiscalização do Termo de Contrato nº 035/2024.S, firmado com a Empresa de Tecnologia e Informações da Previdência S.A - Dataprev, inscrita no CNPJ nº 42.422.253/0001-01, em substituição aos fiscais anteriormente nomeados pelo Despacho SEI nº 143141955.\nFiscal Titular: Rafael Santos Marques da Silva, RF nº 949.674-2\nFiscal Suplente: Ricardo Quilles de Oliveira, RF nº 793.502-1\nII - Ratifico o presente ato nos termos do artigo 2º, caput, da Portaria IPREM nº 43/2024.\nIII - Publique-se e encaminhe-se aos servidores designados para ciência de suas atribuições legais.",
+  "tipo": "ato",
+  "titulo": "Prestação de serviços estratégicos de solução de tecnologia da informação (TI) para fornecimento do serviço de Batimento de Dados do Sistema de Informações do Registro Civil - SIRC pela DATAPREV.",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?XU0jVBckSNIab8jqbrbwSt5SFY_7m2EXQ2-J0pnl0jhJPik3mOAeN9wo7ZHHALKMgh-Rjeu-_EubwmojAt4tBaFkFnZzmMIaupvH_Of7wUv_tT8R7agvLJaD_qpy-FG7",
+  "url_pdf": null,
+  "valor": null
+}

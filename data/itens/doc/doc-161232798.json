@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de software encomendado pelo poder público para um sistema de benefícios que organiza o acesso a um serviço, com valor pequeno e efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda aditou em R$ 82,8 mil um contrato com a Prodam para ampliar o desenvolvimento de um sistema de benefícios financeiros e creditícios. O aditivo estende a vigência do contrato até novembro de 2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:20-03:00",
+  "data": "2026-07-17",
+  "documento": "161232798",
+  "edicao": "Ano 71 / 174 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161232798",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Extrato de Aditamento (NP) · doc. 161232798 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n502024\nContratado(a)\nEMPRESA DE TECNOLOGIA DA INFORMACAO E COMUNICACAO DO MUNICIPIO DE SAO PAULO - PRODAM?SP S/A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n43.076.702/0001-61\nData da Assinatura\n08/07/2026\nPrazo do Contrato\n94\nTipo do Prazo\nDia\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO ADITIVO 01 AO CONTRATO SF 50/2024 PROCESSO: 6017.2024/0035905-5 OBJETO: Contratação o desenvolvimento do sistema de Benefícios Financeiros e Creditícios. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMACAO E COMUNICACAO DO MUNICIPIO DE SAO PAULO - PRODAM?SP S/A - CNPJ 43.076.702/0001-61 OBJETO DO ADITAMENTO: Alteração quantitativa do objeto do Contrato nº 50/2024, consistente na Inclusão de recursos para prestação de desenvolvimento do sistema de Benefícios Financeiros e Creditícios conforme Especificação Técnica VN-SOF- D21525-v7 SEI (107072297), Especificação Técnica VN-CAB- D21525-v2 SEI (107072525) e Termo de referência Beneficios Fin. Crediticios V3 SEI (108689580), com incremento contratual pelo período, a contar da assinatura do ajuste até o vencimento do contrato em 11/11/2026, nos termos previstos na Proposta de Aditivo PA-SF-250901-113 - Versão 2.0. NOTA DE EMPENHO: 66.267/2026 DOTAÇÃO A SER ONERADA: 17.20.04.126.4002.1220.4.4.90.40.00.08.1.759.1383 VALOR DO ADITAMENTO: R$ 82.842,28 (oitenta e dois mil oitocentos e quarenta e dois reais e vinte e oito centavos). DATA DA ASSINATURA: 08/07/2026 INÍCIO VIGÊNCIA: 08/07/2026 TÉRMINO VIGÊNCIA: 11/11/2026. Termo Aditivo assinado (160888668).\nData de Publicação\n17/07/2026\nÍntegra do Contrato (Número do Documento SEI)\n160888671",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO ADITIVO 01 AO CONTRATO SF 50/2024 PROCESSO: 6017.2024/0035905-5 OBJETO: Contratação o desenvolvimento do sistema de Benefícios Financeiros e Creditícios. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: EMPRESA",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?IdtY76ErtbvSMEnWRLeJQIm70F7ffbRxUagP307A-Z5uKgHrcI1IPdszfeLekeyqscVgtifQGOu-RqsJOmg1rPqF97ULtoEuycEFnDdZmY4c6Cd2bscHrR5ZcGcHZMRi",
+  "url_pdf": null,
+  "valor": null
+}

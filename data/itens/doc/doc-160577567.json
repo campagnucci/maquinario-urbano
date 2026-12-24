@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de renovação de contrato de tecnologia da prefeitura com empresa de sensoriamento remoto, que pode envolver imagens da cidade, embora o documento não esclareça o uso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Educação renovou por 12 meses um contrato com a empresa Geoambiente, de sensoriamento remoto, por cerca de R$ 305 mil. O texto não detalha o serviço, mas sensoriamento remoto costuma envolver imagens captadas de satélite ou avião.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:40-03:00",
+  "data": "2026-07-06",
+  "documento": "160577567",
+  "edicao": "Ano 71 / 167 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "sensor*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160577567",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Outras (NP) · doc. 160577567 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nProrrogação do Termo de Contrato nº 173/SME/2021\nSíntese (Texto do Despacho)\nInteressado: SME/COTIC - Coordenadoria de Tecnologia da Informação e ComunicaçãoAssunto: Prorrogação do Termo de Contrato nº 173/SME/2021, GEOAMBIENTE SENSORIAMENTO REMOTO LTDA, CNPJ: 00.033.77/0001-81, pelo período de 12 (doze) meses, com cláusula resolutiva, em caráter de excepcionalidade.I - À vista dos elementos contidos no presente, notadamente a solicitação e informações da SME/COTIC - Coordenadoria da Tecnologia da Informação e Comunicação (159921198), a manifestação da SME/COMPS/NUPEM - Núcleo de Pesquisa de Mercado (160039054), bem como o Parecer da Assessoria Jurídica a respeito (160512913) que acolho, e nos termos da competência delegada pela Portaria nº 5.318/2020 pelo artigo 3º, pelo inciso IV da LEI 8.666/93 no seu art. 57, inciso II, e §§ 2º e 4º e por sua vez o art. 46 e seu parágrafo único do o Decreto Municipal 44.279/2023 no seu art.46, AUTORIZO mediante a apresentação de documentação de regularidade fiscal pertinente com prazo de validade em vigor, a prorrogação com GEOAMBIENTE SENSORIAMENTO REMOTO LTDA, CNPJ nº 00.033.757/0001-81, pelo período adicional de 12 (doze) meses, a partir de 07/07/2026, em caráter de excepcionalidade e com cláusula resolutiva, VALOR MENSAL ESTIMADO: R$ 52.592,83 (cinquenta e dois mil quinhentos e noventa e dois reais e oitenta e três centavos), perfazendo o VALOR TOTAL ESTIMADO: R$ 305.038,41 (trezentos e cinco mil trinta e oito reais e quarenta e um centavos), onerando a dotação 16.10.12.126.4002.2.818.4.4.90.40.00.00.1.500.9001.0., através da Nota de Reserva nº 28.269/2026 (153814682).II - PUBLIQUE-SEAtenciosamente,Silvio VasconcelosCoordenador - SME/COTIC\nAnexo I (Número do Documento SEI)\n160576471\nData de Publicação\n06/07/2026",
+  "tipo": "ato",
+  "titulo": "Interessado: SME/COTIC - Coordenadoria de Tecnologia da Informação e ComunicaçãoAssunto: Prorrogação do Termo de Contrato nº 173/SME/2021, GEOAMBIENTE SENSORIAMENTO REMOTO LTDA, CNPJ: 00.033.77/0001-81, pelo período de 12 (doze) meses, com cláusula resolutiva, em caráter de excepcionalidade.I - À vi",
+  "unidade": "Coordenadoria de Tecnologia da Informação e Comunicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ux1Txpin6QyiGtMAxV7f141HpOsI0v1Ut00Crk0XRfv2BDe6rdo52vVAb0HGgYz8WbxRwCHpgPEAcH5ezgZ9Z7i1oOrR1JFnUHQ4u8F4Ya89PaAg7bbILe_vYVbGpihk",
+  "url_pdf": null,
+  "valor": null
+}

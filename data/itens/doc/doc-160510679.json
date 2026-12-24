@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de equipamentos e sistema de TI pela prefeitura, mas se trata de infraestrutura de escritório com impacto baixo para quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda autorizou uma licitação para alugar impressoras e copiadoras, com manutenção, suprimentos e treinamento, incluindo um sistema para controlar as impressões. É um serviço de escritório de rotina, sem uso de dados pessoais dos cidadãos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:46-03:00",
+  "data": "2026-07-07",
+  "documento": "160510679",
+  "edicao": "Ano 71 / 168 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digitalizacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160510679",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 160510679 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatório de Abertura de Licitação\nSíntese (Texto do Despacho)\nSECRETARIA MUNICIPAL DA FAZENDA - ATOS E DESPACHOS DO CHEFE DE GABINETE SUBSTITUTO - PROCESSO: 6017.2026/0043295-3 - OBJETO: Contratação de serviços de impressão corporativa (Outsourcing), para atender às necessidades de impressão, cópia e digitalização da Secretaria Municipal da Fazenda, compreendendo o fornecimento de equipamentos em regime de comodato, sistema de gerenciamento de impressões, manutenção preventiva e corretiva, fornecimento de insumos (exceto papel), bem como treinamento e suporte aos usuários, conforme especificações do Termo de Referência.DESPACHO: I - AUTORIZO, obedecidas as formalidades legais, na modalidade PREGÃO ELETRÔNICO.\nAnexo I (Número do Documento SEI)\n160378445\nData de Publicação\n06/07/2026",
+  "tipo": "ato",
+  "titulo": "SECRETARIA MUNICIPAL DA FAZENDA - ATOS E DESPACHOS DO CHEFE DE GABINETE SUBSTITUTO - PROCESSO: 6017.2026/0043295-3 - OBJETO: Contratação de serviços de impressão corporativa (Outsourcing), para atender às necessidades de impressão, cópia e digitalização da Secretaria Municipal da Fazenda, compreende",
+  "unidade": "Divisão de Compras e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?eU0earmnHM4Ii7gGu7p88M4Wzq_BUu-cvJjPAfb4SIzJNcWl8s9qSAwL__zwDEaMRWJ3Z03wRDoVcbSwlvd3r4XqsHw50dV8-VlCisRe3g0ABzhHOx8pwoDWh7a_xSpG",
+  "url_pdf": null,
+  "valor": null
+}

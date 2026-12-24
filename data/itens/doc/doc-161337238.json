@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de contrato com biometria facial usada pelo poder público, embora o ato em si seja um cancelamento de saldo de rotina.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Governo cancelou R$ 56 mil que sobravam de um contrato de aluguel de catracas eletrônicas e leitores de biometria facial, já totalmente executado. O despacho mostra que a prefeitura usa reconhecimento facial para controlar acesso em algum de seus espaços.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:27-03:00",
+  "data": "2026-07-20",
+  "documento": "161337238",
+  "edicao": "Ano 71 / 175 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161337238",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Outras (NP) · doc. 161337238 · Secretaria de Governo Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatorio\nSíntese (Texto do Despacho)\nPROCESSO N°: 6011.2025/0002762-0INTERESSADOS: SGM/CAF /DAPASSUNTO: Cancelamento de Empenho Contrato nº 34/2025-SGM - IMAGEM SERVIÇOS E COMÉRCIO DE EQUIPAMENTOS DE SEGURANÇA LTDA. 1. À vista dos elementos contidos no processo, especialmente as informações de docs.: 161175066 e 161029775 com base na delegação de competência promovida pela Portaria nº 219/2018-SGM, observadas as formalidades legais e cautelas de estilo, AUTORIZO o cancelamento do saldo da Nota de Empenho nº 27.659/2026 doc. (159906173), no valor de R$ 56.308,35 (cinquenta e seis mil trezentos e oito reais e trinta e cinco centavos), considerando que o objeto do Contrato nº 34/2025 - SGM foi integralmente executado, a qual foi emitida em favor a empresa IMAGEM SERVIÇOS E COMÉRCIO DE EQUIPAMENTOS DE SEGURANÇA, inscrita no CNPJ sob nº 08.324.965/0001-41, cujo objeto é a contratação de empresa especializada na prestação de serviços de locação de catracas eletrônicas e leitores de biometria facial.\nAnexo I (Número do Documento SEI)\n161305486\nData de Publicação\n17/07/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO N°: 6011.2025/0002762-0INTERESSADOS: SGM/CAF /DAPASSUNTO: Cancelamento de Empenho Contrato nº 34/2025-SGM - IMAGEM SERVIÇOS E COMÉRCIO DE EQUIPAMENTOS DE SEGURANÇA LTDA. 1. À vista dos elementos contidos no processo, especialmente as informações de docs.: 161175066 e 161029775 com base na d",
+  "unidade": "Departamento de Compras, Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZHAP8_8pGm8prRk_Y_7B51-LTNIdjqR5PQBTPx7UyzWH3VK9WjJo0k5DILD9flQlojcA-Godx4df8B-9N6arVmutDI3_wYnUlqQHhYDer1FHYjcKnbcWMkJkk8_2tum4",
+  "url_pdf": null,
+  "valor": null
+}

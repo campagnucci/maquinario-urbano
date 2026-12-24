@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Trata de compra de software e infraestrutura de TI pelo poder público para gerir o trânsito da cidade, mas o texto não informa valor nem detalha o uso de dados ou câmeras.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A CET quer contratar uma empresa para fornecer equipamentos, programas e atualizações do sistema que controla o trânsito na sua central de operações. O edital foi republicado com o Termo de Referência e reabriu o prazo para manifestações da sociedade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:20-03:00",
+  "data": "2026-07-17",
+  "documento": "161244401",
+  "edicao": "Ano 71 / 174 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "hardware"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161244401",
+  "orgao_autor": "Companhia de Engenharia de Tráfego",
+  "original": {
+    "texto": "Principal\nSíntese (Texto do Despacho)\nPREGÃO ELETRÔNICO Nº 014/2026 Consulta Pública nº 01/2026 OBJETO: PRESTAÇÃO DE SERVIÇO DE INFRAESTRUTURA, HARDWARE E LICENCIAMENTO DE USO DO SOFTWARE DE SISTEMA DE CONTROLE OPERACIONAL COM SERVIÇOS DE ATUALIZAÇÃO E ADIÇÃO DE FUNCIONALIDADES NA CENTRAL DE OPERAÇÕES DA CET. A COMPANHIA DE ENGENHARIA DE TRÁFEGO - CET, comunica em atenção à manifestação recebida em 14.07.2026, apontando a ausência do Termo de Referência, que a Consulta Pública está sendo republicada para constar o Termo de Referência com a reabertura do prazo para apresentação de manifestação, saneando então o procedimento.\nData de Publicação\n17/07/2026",
+    "titulo": "PREGÃO ELETRÔNICO Nº 014/2026 Consulta Pública nº 01/2026 OBJETO: PRESTAÇÃO DE SERVIÇO DE INFRAESTRUTURA, HARDWARE E LICENCIAMENTO DE USO DO SOFTWARE DE SISTEMA DE CONTROLE OPERACIONAL COM SERVIÇOS DE ATUALIZAÇÃO E ADIÇÃO DE FUNCIONALIDADES NA CENTRAL DE OPERAÇÕES DA CET. A COMPANHIA DE ENGENHARIA D"
+  },
+  "referencia": "Comunicado (NP) · doc. 161244401 · Companhia de Engenharia de Tráfego",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Comunicado (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nPREGÃO ELETRÔNICO Nº 014/2026 Consulta Pública nº 01/2026 OBJETO: PRESTAÇÃO DE SERVIÇO DE INFRAESTRUTURA, HARDWARE E LICENCIAMENTO DE USO DO SOFTWARE DE SISTEMA DE CONTROLE OPERACIONAL COM SERVIÇOS DE ATUALIZAÇÃO E ADIÇÃO DE FUNCIONALIDADES NA CENTRAL DE OPERAÇÕES DA CET. A COMPANHIA DE ENGENHARIA DE TRÁFEGO - CET, comunica em atenção à manifestação recebida em 14.07.2026, apontando a ausência do Termo de Referência, que a Consulta Pública está sendo republicada para constar o Termo de Referência com a reabertura do prazo para apresentação de manifestação, saneando então o procedimento.\nData de Publicação\n17/07/2026",
+  "tipo": "ato",
+  "titulo": "Pregão eletrônico nº 014/2026 consulta pública nº 01/2026 objeto: prestação de serviço de infraestrutura, hardware e licenciamento de uso do software de sistema de controle operacional com serviços de atualização e adição de funcionalidades na central de operações da CET. A companhia de engenharia d",
+  "unidade": "Departamento de Aquisição de Bens e Serviços Especializados",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?W5Wf9NnKpoj6g_MC95sBQmG_vtIY59n14lmwMT0loiTh9UfS50RU7tah6ucKQ0itufkJlI9RcqFoTOn-SbsCDNcXr1UUUBho4fhdnGq3XQqVRUTrDPrAQesJitc40Srd",
+  "url_pdf": null,
+  "valor": null
+}

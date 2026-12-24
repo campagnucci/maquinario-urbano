@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Traz um efeito real, mas limitado, ao prever a integração automatizada de sistemas de software que alimentam o balanço e as contas públicas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Procuradoria-Geral cria um grupo de trabalho para organizar como os processos judiciais contra a prefeitura entram na contabilidade. O grupo também deve propor a ligação automática entre o sistema de ações judiciais e o sistema de finanças do município.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:55-03:00",
+  "data": "2026-07-27",
+  "documento": "161659409",
+  "edicao": "Ano 71 / 182 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "digital",
+      "inovacao",
+      "tecnologia da informacao",
+      "Prodam",
+      "automatizad*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161659409",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "referencia": "Portaria · doc. 161659409 · Procuradoria Geral do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA PGM nº 145, de 23 de Julho de 2026.\nInstitui Grupo de Trabalho no âmbito da Procuradoria Geral do Município de São Paulo, destinado a estudar, planejar e propor as diretrizes, fluxos e procedimentos para a consolidação de informações necessárias ao registro contábil de provisões e à evidenciação de passivos contingentes decorrentes de demandas judiciais\nA PROCURADORA-GERAL DO MUNICÍPIO DE SÃO PAULO, no uso de suas atribuições legais,\nRESOLVE:\nArt. 1º Instituir, no âmbito da Procuradoria Geral do Município de São Paulo, o Grupo de Trabalho para a Elaboração do Passivo Contingente Judicial (GT-Passivo Contingente), com a finalidade de discutir, planejar e propor as diretrizes, os fluxos internos e os procedimentos operacionais e tecnológicos necessários para a elaboração de relatório consolidado e para o fidedigno registro contábil das provisões e evidenciação dos passivos contingentes decorrentes de ações judiciais.\nArt. 2º O Grupo de Trabalho será composto por 1 (um) membro representante de cada uma das seguintes unidades:\nI - Gabinete da Procuradoria Geral do Município, que exercerá a coordenação dos trabalhos;\nII - Departamento Fiscal (FISC);\nIII - Departamento Judicial (JUD);\nIV - Departamento de Defesa do Meio Ambiente e do Patrimônio (DEMAP);\nV - Departamento de Desapropriações (DESAP);\nVI - Departamento de Procedimentos Disciplinares (PROCED);\nVII - Coordenadoria de Inovação Tecnológica (CIT);\nVIII - Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo (PRODAM-SP).\n§ 1º A designação dos integrantes do Grupo de Trabalho dar-se-á sem prejuízo de suas atribuições ordinárias e regulares em suas respectivas unidades de lotação.\n§ 2º A Procuradoria Geral do Município, por intermédio do Coordenador do Grupo de Trabalho, poderá solicitar a colaboração ou convidar servidores de outros órgãos e secretarias do Município de São Paulo, inclusive da Secretaria Municipal da Fazenda, para participar das reuniões e contribuir com o desenvolvimento dos trabalhos.\nArt. 3º Compete ao Grupo de Trabalho propor as ações, os procedimentos e os cronogramas necessários para a implementação dos procedimentos contábeis patrimoniais relativos aos passivos decorrentes de demandas judiciais, observando os seguintes parâmetros:\nI - Mapeamento e filtragem das ações judiciais em andamento com base em um piso de valor financeiro expressivo (Filtro de Materialidade), a ser sugerido conjuntamente com a Secretaria Municipal da Fazenda, nos termos do artigo 2º da Portaria PGM nº 16/2021;\nII - Padronização do fluxo para a aplicação dos critérios de classificação de probabilidade de perda em ações judiciais pelas unidades contenciosas da Procuradoria Geral do Município, divididas em risco provável, possível e remoto, conforme o artigo 3º da Portaria PGM nº 16/2021;\nIII - Definição dos critérios técnicos para a estimativa do impacto financeiro de perda de cada processo selecionado, abrangendo juros, correção monetária e demais encargos legais;\nIV - Estabelecimento da periodicidade e rotina de atualização dos dados cadastrais dos processos judiciais no Sistema Integrado de Ações Judiciais Digital (SIAJ-d), garantindo o envio tempestivo das informações para o encerramento do Balanço Patrimonial e das notas explicativas municipais;\nV - Especificação de requisitos técnicos e funcionais para a integração sistêmica e automatizada entre o sistema SIAJ-d e o Sistema de Orçamento e Finanças (SOF), viabilizando o envio automatizado dos dados contábeis patrimoniais diretamente à contabilidade do Município.\nArt. 4º Incumbirá ao Coordenador do Grupo de Trabalho:\nI - Convocar e presidir as reuniões do colegiado;\nII - Coordenar as atividades e orientar o andamento dos trabalhos;\nIII - Aprovar o cronograma interno de execução das tarefas;\nIV - Representar o Grupo de Trabalho perante os demais órgãos da Administração Municipal e o Gabinete da Procuradoria Geral do Município;\nV - Solicitar a convocação de colaboradores convidados para as sessões de trabalho.\nArt. 5º As reuniões do Grupo de Trabalho serão realizadas, preferencialmente, por meio de plataforma de videoconferência, com periodicidade definida pelo Coordenador.\nParágrafo único. Os debates, as deliberações e as propostas técnicas do colegiado deverão ser documentados, de modo a assegurar o registro histórico dos trabalhos realizados.\nArt. 6º O Grupo de Trabalho deverá apresentar o relatório final com a proposta de Plano de Ação consolidado no prazo de 60 (sessenta) dias, contados a partir da publicação desta Portaria.\nParágrafo único. O prazo estabelecido no “caput” poderá ser prorrogado pela Procuradora Geral do Município, mediante justificativa formal apresentada pelo Coordenador do Grupo de Trabalho.\nArt. 7º Esta Portaria entrará em vigor na data de sua publicação.\nLUCIANA SANT'ANA NARDI\nProcuradora-Geral do Município",
+  "tipo": "ato",
+  "titulo": "PORTARIA PGM nº 145, de 23 de Julho de 2026.",
+  "unidade": "PGM/Gabinete do Procurador Geral",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?WMGlYy0NBvI2Irrk3STH2G7ivnygkz38KMlQPjLF4QhJfY2Yt4Wk5gxtdq3hH-J1KpgpWBaVxz0ISC7XzMRy6o57dihxzUEF3UvzLmAL6zSZZAALQNWaLZwdkEINlOIy",
+  "url_pdf": null,
+  "valor": null
+}

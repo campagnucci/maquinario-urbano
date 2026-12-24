@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de uma plataforma de observação e controle usada pela prefeitura, o que pode envolver vigilância, mas o escopo e a escala do teste não estão descritos no extrato.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana fechou um acordo de teste gratuito e de 15 dias com a empresa HBR Aviação para avaliar uma plataforma chamada 'Plataforma de Observação e Controle'. O texto não detalha quais dados ela usaria nem o que ela faria com eles.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:40-03:00",
+  "data": "2026-07-06",
+  "documento": "160509385",
+  "edicao": "Ano 71 / 167 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160509385",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Extrato · doc. 160509385 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo: SEI N° 6029.2026/0012118-0\nTERMO DE COOPERAÇÃO TÉCNICA PARA REALIZAÇÃO DE PROVA DE CONCEITO (PоC)\nPARTÍCIPES: MUNICÍPIO DE SÃO PAULO, por intermédio da SECRETARIA MUNICIPAL DE SEGURANÇA URBANA - SMSU, inscrita no CNPJ nº 05.245.375/0001-35 e HBR AVIAÇÃO S.A., inscrita no CNPJ n° 07.418.547/0001-50.\nObjeto: O presente Termo tem por objeto a realização de Prova de Conceito (Proof of Concept - PoC), de caráter gratuito, experimental, temporário e não vinculante, destinada à avaliação da viabilidade técnica, operacional, funcional e de interoperabilidade da solução tecnológica denominada POC - Plataforma de Observação e Controle, disponibilizada pela EMPRESA.\nVigência: 15 (quinze) dias a partir de sua assinatura.\nData de assinatura: 26.06.2026",
+  "tipo": "ato",
+  "titulo": "O presente Termo tem por objeto a realização de Prova de Conceito (Proof of Concept - PoC), de caráter gratuito, experimental, temporário e não vinculante, destinada à avaliação da viabilidade técnica, operacional, funcional e de interoperabilidade da solução tecnológica denominada POC - Plataforma ",
+  "unidade": "Divisão de Parcerias e Cooperação Técnica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?eKN2X0xnkZp7UKxWNv4WtR4DhvhoI4FKzdaAbZkEa2dDaDcYcrID6Qo_EnEloJOGGQOA9yFFdS0cgVgUtn0zL9pNT7GiNcl2JXE9JDTzp1fLtgJznXnMoqOOUtm1xmsQ",
+  "url_pdf": null,
+  "valor": null
+}

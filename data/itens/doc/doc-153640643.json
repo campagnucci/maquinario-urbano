@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de um sistema terceirizado que atende o público na compra de ingressos, o que organiza o acesso da população a um serviço municipal, embora o efeito seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Cultura pagou uma empresa de tecnologia pelo sistema que vende e distribui ingressos online e presencialmente para espetáculos da cidade. O pagamento é referente ao serviço de fevereiro de 2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:31-03:00",
+  "data": "2026-07-21",
+  "documento": "153640643",
+  "edicao": "Ano 71 / 176 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatizacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153640643",
+  "orgao_autor": "Secretaria Municipal de Cultura e Economia Criativa",
+  "referencia": "Despacho Autorizatório · doc. 153640643 · Secretaria Municipal de Cultura e Economia Criativa",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "São Paulo, 27 de março de 2026.\nEm conformidade com as exigências legais da portaria SF 275/2024 e ateste da realização da despesa pelo fiscal do contrato em documento SEI 152875009, Autorizo a liquidação e pagamento da despesa, conforme segue:\nCredor: BAR FACIL DO BRASIL SOLUCOES EM TI LTDA\nCPF/CNPJ: 15.097.979/0001-35\nNota(s) de Empenho(s): 16893/2026\nPeríodo de Realização: 01.02 a 28.02.2026\nVencimento do Pagamento: 29/03/2026\nData de Recebimento na Unidade: 25/03/2026\nServiços/Compras Realizados: CCSP/BAR FACIL/NF 53 Ref. 02/2026 - Serviço de informatização e gerenciamento da bilheteria com serviços de reserva, emissão, venda e distribuição de ingressos online e presencial para espetáculos e eventos em geral, e mão de obra especializada\nDemonstrativo de Pagamento\nValor Bruto\nR$ 78.166,66\nDescontos:\nImposto de Renda Retido na Fonte:\nR$ 3.752,00\nISS:\nR$ 1.563,33\nINSS:\nR$ 8.598,33\nMultas:\nR$\nTotal Descontos:\nR$ 13.913,67\nValor Líquido:\nR$ 64.252,99\nROGÉRIO CUSTÓDIO DE OLIVEIRA\nChefe de Gabinete\nSMC",
+  "tipo": "ato",
+  "titulo": "São Paulo, 27 de março de 2026.",
+  "unidade": "Núcleo de Custeio e Obras - Liquidações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?m-B0_SatjqvAVGEDws4ewHmRYiGqCLBhed-RxtMifypRHEQs8pksFJDLutqWI3d4s7h_paSGMibzrir0Wi_4njaMRqvBYkNBYpnZ4vd2EKy_hHU3hWEWwDeo8Ow6RGA9",
+  "url_pdf": null,
+  "valor": null
+}

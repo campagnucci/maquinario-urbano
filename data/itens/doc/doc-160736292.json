@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Mexe no dinheiro de manutenção de um serviço digital da prefeitura, o que afeta quem usa a plataforma, embora o efeito seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A prefeitura remanejou R$ 430 mil do orçamento do Descomplica SP, plataforma de serviços públicos online, que passa a pagar mais por locação de mão de obra e menos por serviços de tecnologia. O valor total não muda, mas a verba muda de destino.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:58-03:00",
+  "data": "2026-07-13",
+  "documento": "160736292",
+  "edicao": "Ano 71 / 170 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "inovacao",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160736292",
+  "orgao_autor": "Secretaria Municipal de Inovação e Tecnologia",
+  "original": {
+    "texto": "PORTARIA SECRETARIA MUNICIPAL DE INOVAÇÃO E TECNOLOGIA Nº 15 DE 7 DE JULHO DE 2026.\nAbre Crédito Adicional de R$ 430.003,95 (Quatrocentos e Trinta Mil e Três Reais e Noventa e Cinco Centavos) de acordo com a Lei nº 18.377/2025.\nSenhor Humberto de Alencar Pizza da Silva, Secretário Municipal da Secretaria Municipal de Inovação e Tecnologia, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da(o) Secretaria Municipal de Inovação e Tecnologia,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 430.003,95(Quatrocentos e Trinta Mil e Três Reais e Noventa e Cinco Centavos), à seguinte dotação do orçamento vigente:\nCÓDIGO\nNOME\nNOME\n23.10.04.126.4002.2403\nManutenção e Operação do Descomplica SP\n33903700.00.1.500.9001.1\nLocação de Mão-de-Obra\n430.003,95\n430.003,95\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:CÓDIGO\nNOME\nNOME\n23.10.04.126.4002.2403\nManutenção e Operação do Descomplica SP\n33904000.00.1.500.9001.0\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n430.003,95\n430.003,95\nArtigo 3º Este(a) portaria entrará em vigor na data de sua publicação.\nHumberto de Alencar Pizza da Silva\nSecretário Municipal de Inovação e Tecnogia",
+    "titulo": "PORTARIA SECRETARIA MUNICIPAL DE INOVAÇÃO E TECNOLOGIA Nº 15 DE 7 DE JULHO DE 2026."
+  },
+  "referencia": "Portaria · doc. 160736292 · Secretaria Municipal de Inovação e Tecnologia",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA SECRETARIA MUNICIPAL DE INOVAÇÃO E TECNOLOGIA Nº 15 DE 7 DE JULHO DE 2026.\nAbre Crédito Adicional de R$ 430.003,95 (Quatrocentos e Trinta Mil e Três Reais e Noventa e Cinco Centavos) de acordo com a Lei nº 18.377/2025.\nSenhor Humberto de Alencar Pizza da Silva, Secretário Municipal da Secretaria Municipal de Inovação e Tecnologia, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da(o) Secretaria Municipal de Inovação e Tecnologia,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 430.003,95(Quatrocentos e Trinta Mil e Três Reais e Noventa e Cinco Centavos), à seguinte dotação do orçamento vigente:\nCÓDIGO\nNOME\nNOME\n23.10.04.126.4002.2403\nManutenção e Operação do Descomplica SP\n33903700.00.1.500.9001.1\nLocação de Mão-de-Obra\n430.003,95\n430.003,95\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:CÓDIGO\nNOME\nNOME\n23.10.04.126.4002.2403\nManutenção e Operação do Descomplica SP\n33904000.00.1.500.9001.0\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n430.003,95\n430.003,95\nArtigo 3º Este(a) portaria entrará em vigor na data de sua publicação.\nHumberto de Alencar Pizza da Silva\nSecretário Municipal de Inovação e Tecnogia",
+  "tipo": "ato",
+  "titulo": "Portaria secretaria municipal de inovação e tecnologia nº 15 de 7 de julho de 2026.",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xrOQTuAoAHBVJO03fmyI6wGZE1atWsxI0IuxJHtpzkX_uNtWGP7u0HzcwAjj9hKnhX6bkmDz_2sgquu5LpFl-rknQAm7MaUChT2vTQh5-tLHOANHgfDT8i5TZGuU80_V",
+  "url_pdf": null,
+  "valor": null
+}

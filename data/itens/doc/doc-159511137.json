@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de serviços de TI pelo poder público, mas o texto não detalha sistemas, dados ou usos que afetem diretamente a população, então o impacto é limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A agência reguladora de serviços públicos da cidade contratou, sem licitação, a empresa municipal de tecnologia Prodam por R$ 666 mil em 12 meses. O contrato é para serviços gerais de tecnologia e manutenção de sistemas internos, sem detalhes sobre o que será feito.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:24-03:00",
+  "data": "2026-07-01",
+  "documento": "159511137",
+  "edicao": "Ano 71 / 164 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159511137",
+  "orgao_autor": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 159511137 · Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n006/SP-REGULA/2026\nContratado(a)\nEMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n43.076.702/0001-61\nData da Assinatura\n03/06/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\n1. À vista dos elementos constantes do processo, os quais acolhem-se como razão de decidir, no exercício das atribuições delegadas pelo art. 10 da Lei nº 17.433/2020 c.c. art. 6º, inciso XII do Decreto Municipal nº 61.425/2022 e com fundamento no art. 75, inciso IX da Lei Federal nº 14.133/2021, c/c Decreto Municipal nº 62.100/2022, AUTORIZA-SE a contratação direta da EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM/SP S/A, inscrita no CNPJ sob n.º 43.076.702/0001-61, por 12 (doze) meses, no valor total de anual de R$ 666.377,54 (seiscentos e sessenta e seis mil, trezentos e setenta e sete reais e cinquenta e quatro centavos), visando atender as necessidades da SP-Regula, conforme proposta PC-SP REGULA-260521-818 (doc. 158000269).2. Outrossim, APROVA-SE a minuta de contrato juntado em doc. 158407766. II - DESPACHO DIRETOR - PRESIDENTE 1. AUTORIZA-SE, com fundamento na deliberação da Diretoria Colegiada, no exercício das atribuições delegadas pelo art. 9º da Lei nº 17.433/2020 c.c. Decreto Municipal nº 61.425/2022, a emissão da Nota de Empenho em favor da empresa acima mencionada, para atendimento das despesas, onerando a dotação nº 33.10.15.126.4001.2.171.33904000.00.1.500.9001.0 - Manutenção e Operação de Sistemas de Informação e Comunicação - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica, conforme Nota de Reserva n° 101/2026, em atendimento ao princípio da anualidade. 2. Em atenção aos arts. 117 e 118 da Lei 14.133/2021 e do Decreto Municipal nº 62.100/2022, DESIGNAM-SE como Gestor do contrato, o Empregado Fernando Fortes Bissacot, RF 000074, como gestor do contrato, sendo designado como fiscal titular o empregado Alexandre Augusto Gorgulho Lamelas, RF 000105.\nData de Publicação\n18/06/2026\nÍntegra do Contrato (Número do Documento SEI)\n158745656",
+  "tipo": "ato",
+  "titulo": "1. À vista dos elementos constantes do processo, os quais acolhem-se como razão de decidir, no exercício das atribuições delegadas pelo art. 10 da Lei nº 17.433/2020 c.c. art. 6º, inciso XII do Decreto Municipal nº 61.425/2022 e com fundamento no art. 75, inciso IX da Lei Federal nº 14.133/2021, c/c",
+  "unidade": "Gerência de Tecnologia da Informação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?a6mb3wLk7fVuHPjvY1yVhMIQkva4h1SS12LqmuisvMZdgL-KV1p0sE1dJ2b1QTs2uJtWpXgjuW2iurBeb0onHWQ06x1ZJntS9pMtNi7zSWXlQplOJpaXm2gqSaapW0pw",
+  "url_pdf": null,
+  "valor": null
+}

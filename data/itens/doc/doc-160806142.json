@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de tecnologia feita pelo poder público municipal para software e infraestrutura de dados, mas com efeito limitado ao funcionamento interno do próprio tribunal e sem valor informado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município vai abrir uma licitação para contratar um novo sistema de data center, que guarda e organiza os dados internos do próprio órgão. O sistema reaproveita os equipamentos que já existem e a disputa eletrônica está marcada para 31/07/2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:58-03:00",
+  "data": "2026-07-13",
+  "documento": "160806142",
+  "edicao": "Ano 71 / 170 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "software*",
+      "informatica",
+      "hardware",
+      "data center"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160806142",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Abertura (NP) · doc. 160806142 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Abertura (NP)",
+  "texto": "Dados da Licitação\nNúmero\n90.013/2026\nRegistro de preço\nNão\nTipo\nMenor preço\nNatureza\nServiços comuns\nDescrição da natureza\nInformática\nObjeto da licitação\nContratação de solução tecnológica de Data Center baseada em arquitetura hiperconvergente, composta por software, licenciamento e serviços especializados, com reaproveitamento integral do hardware existente.\nProcesso\nTC/004836/2026\nLocal de execução\nSão Paulo - SP\nData da sessão\n31/07/2026\nHora do sessão\n9h00\nData da Publicação\n13/07/2026\nTexto do despacho\nAVISO DE ABERTURA - PREGÃO ELETRÔNICO Nº 90.013/2026 Processo: TC/004836/2026 - Objeto: Contratação de solução tecnológica de Data Center baseada em arquitetura hiperconvergente, composta por software, licenciamento e serviços especializados, com reaproveitamento integral do hardware existente.Acha-se aberta a licitação, na modalidade PREGÃO ELETRÔNICO - AMPLA CONCORRÊNCIA, a realizar-se no dia 31 de julho de 2026 às 9h00 no endereço eletrônico https://www.gov.br/compras/pt-br/. O licitante deverá encaminhar a proposta por meio do sistema eletrônico até a data e horário marcados para abertura da sessão, quando, então, encerrar-se-á automaticamente a fase de recebimento de propostas. O edital poderá ser obtido gratuitamente, na Internet, por meio do Portal do TCMSP (http://www.tcm.sp.gov.br) ou pelo Portal de Compras do Governo Federal (https://www.gov.br/compras/pt-br/) - CONTRATAÇÃO: 925462-363/2026.\nArquivo (Número do documento SEI)\n160805430",
+  "tipo": "ato",
+  "titulo": "Contratação de solução tecnológica de Data Center baseada em arquitetura hiperconvergente, composta por software, licenciamento e serviços especializados, com reaproveitamento integral do hardware existente.",
+  "unidade": "Comissão de Licitação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?gUWvf69MpJdUHp5C8Q5AR2A1F8ulnO5bjqV6zGVbOIKojEzQ63e40mMVbhN3YnD6REF3yeSQyEkdgmMJGi98p1ZaIdXE84h5KUkea14ClNufJwKiUHOP-ierS3etfXf2",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software de TI pelo poder público, mas de manutenção rotineira de um sistema interno, com valor baixo e sem efeito direto sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A agência reguladora autorizou o pagamento de R$ 31,5 mil à empresa Senior Sistemas por um software de gestão de pessoas (RH) usado internamente. Trata-se de manutenção de um contrato já existente, sem mudança de regras para a população.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:04-03:00",
+  "data": "2026-07-14",
+  "documento": "160549444",
+  "edicao": "Ano 71 / 171 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "sistemas de informacao",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160549444",
+  "orgao_autor": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "referencia": "Despacho Autorizatório · doc. 160549444 · Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "DESPACHO AUTORIZATÓRIO\nI - À vista dos elementos contidos no presente e na qualidade de Ordenador de Despesa desta Agência Reguladora de Serviços Públicos do Município de São Paulo - SP-REGULA, AUTORIZO a emissão da(s) nota(s) de empenho(s) em favor da empresa SENIOR SISTEMAS S.A., inscrita no CNPJ sob o nº 80.680.093/0001-81, referente ao Contrato nº 008/SP-REGULA/2023, que tem como objeto a solução de software especializado e integrado para área de gestão de pessoas (RH), no valor de R$ 31.518,56 (trinta e um mil quinhentos e dezoito reais e cinquenta e seis centavos), onerando a dotação 33.10.04.126.3024.2.171.3.3.90.40.00.00 - Manutenção e Operação de Sistemas de Informação e Comunicação - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica, e demais empenhamentos e cancelamentos que vierem a ocorrer no exercício de 2026, onerando a mesma dotação, respeitando-se o princípio da anualidade;\nII - PUBLIQUE-SE\nIII - Após, a SAF/GCOF para emissão de respectiva Nota de Empenho e demais providências.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos contidos no presente e na qualidade de Ordenador de Despesa desta Agência Reguladora de Serviços Públicos do Município de São Paulo - SP-REGULA, AUTORIZO a emissão da(s) nota(s) de empenho(s) em favor da empresa SENIOR SISTEMAS S.A., inscrita no CNPJ sob o nº 80.680.093/000",
+  "unidade": "Gerência de Contabilidade, Orçamento e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?0A6kIILTpp2RvkX9Fo9_E3ClbTGShp7C3YIgBRH6vR4l2jevqDC77ceMZ5ohubsnZWLlCrQF6odmX9N9Na2DTaeokFLhNtxs24ElRu_ETkhye8QJ4g_DJNHyVGLHtS5D",
+  "url_pdf": null,
+  "valor": null
+}

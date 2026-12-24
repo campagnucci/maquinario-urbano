@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar porque é compra de tecnologia de controle de acesso (possivelmente biométrico) por um órgão público, embora seja uma aquisição pequena e de uso interno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Companhia Metropolitana de Habitação comprou, por R$ 3.021,21, kits eletrônicos de controle de acesso para a sala da Presidência. O modelo Hikvision DS-K1T343MWX é um terminal que pode usar reconhecimento facial, mas o texto não confirma esse uso.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:34-03:00",
+  "data": "2026-07-03",
+  "documento": "160390729",
+  "edicao": "Ano 71 / 166 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160390729",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorização · doc. 160390729 · Companhia Metropolitana de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "DESPACHO\nÀ vista no constante no Processo SEI nº 7610.2026/0001931-9, AUTORIZO, a aquisição de 02 Kit´s de Controle de Acesso, conforme quadro demonstrativo e proposta (160355192), que serão instalados na sala da Presidência, nos termos do inciso II, artigo 29 da Lei nº 13.303/2016. Em decorrência, emita-se a Nota de Empenho no valor de R$ 3.021,21 (três mil, vinte e um reais e vinte e um centavos), em favor da empresa SISTECNICA INFORMATICA E SERVIÇOS LTDA, inscrita no CNPJ 53.249.470/0001-50, onerando a dotação orçamentária nº 83.10.16.122.4001.2.100.3.3.90.30.00.09.1.501.9001.0.\nQUANTIDADE\nDESCRIÇÃO\nVALOR UNITÁRIO\n02 unid.\nControlador de Acesso - HIKVISION DS-K1T343MWX\nR$ 1.070,00\n02 unid.\nBotoeira - NO TOUCH HIKVISION DS-K7P07\nR$ 130,00\n02 unid\nFechadura Solenoide - HIKVISION DS-K4T108\nR$ 129,00\n02 unid.\nFonte e Bateria 12V - INTELBRAS FA 1220S.\nR$ 160,00\n01 rolo\nCabo manga 4 vias 26AWG - 50 mts.\nR$ 43,21",
+  "tipo": "ato",
+  "titulo": "À vista no constante no Processo SEI nº 7610.2026/0001931-9, AUTORIZO, a aquisição de 02 Kit´s de Controle de Acesso, conforme quadro demonstrativo e proposta (160355192), que serão instalados na sala da Presidência, nos termos do inciso II, artigo 29 da Lei nº 13.303/2016. Em decorrência, emita-se ",
+  "unidade": "Gerência de Serviço Administrativo",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?VF9e1_wIT7FH477F9OhPEiXf54oiAhLT0z2hy-EWkQEMfQrHgENoziJa7bE9OKhsQbWWZguUR__6yTwVSVDg-LLs_3YCp5YB1r7TuSlz7_akFuCt9tHeK2FRcPyGRgxL",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de segurança digital e de compra de TI do poder público, com efeito real mas limitado, pois são poucas unidades e o valor não é informado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Agência Reguladora de Serviços Públicos de São Paulo vai comprar 3 certificados digitais, que funcionam como uma identidade eletrônica para assinar documentos online com segurança. A compra tem validade de 24 meses e é feita por dispensa eletrônica de licitação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:27-03:00",
+  "data": "2026-07-20",
+  "documento": "161329160",
+  "edicao": "Ano 71 / 175 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital",
+      "digitais"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161329160",
+  "orgao_autor": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "referencia": "Abertura (NP) · doc. 161329160 · Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Abertura (NP)",
+  "texto": "Dados da Licitação\nNúmero\n011/SP-REGULA/2026\nCotação Eletrônica\nSim\nNatureza\nServiços comuns\nDescrição da natureza\nAQUISIÇÃO DE CERTIFICADOS DIGITAL - A3\nObjeto da licitação\nAquisição de 3 (três) de Certificados Digitais ICP-Brasil do tipo A3 em tokens criptográficos para pessoas jurídicas (e-CNPJ) e serviços de validação \"on site\" - validade de 24 (vinte e quatro) meses.\nProcesso\n9310.2026/0001521-0\nLocal de execução\nSão Paulo - SP\nData da Publicação\n20/07/2027\nTexto do despacho\nA AGÊNCIA DE REGULADORA SERVIÇOS PÚBLICOS DO MUNICÍPIO DE SÃO PAULO (SP Regula) torna pública a abertura de Dispensa Eletrônica de Licitação nº 011/SP-REGULA/2026 para a aquisição de certificados digitais.A disputa eletrônica ocorrerá no Compras.gov em 23/07/2027. O aviso de abertura da dispensa de licitação e seus anexos poderão ser obtidos no Portal Nacional de Contratações Públicas (PNCP). Id.: 41814509000155-1-000015/2026.\nArquivo (Número do documento SEI)\n161325440",
+  "tipo": "ato",
+  "titulo": "Aquisição de 3 (três) de Certificados Digitais ICP-Brasil do tipo A3 em tokens criptográficos para pessoas jurídicas (e-CNPJ) e serviços de validação \"on site\" - validade de 24 (vinte e quatro) meses.",
+  "unidade": "Licitação e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?_pDl7pL2O9JC6dWVLRS_fwj-tr2HfbyZitT_ebjM0t6usGeoTUbSxxaBVWx7hILR1DZ225zQoTxJXvval6xTF4BcRoDhaD7rK_iZphVAl9PjaLOJk_QYka6t6-SSnuHF",
+  "url_pdf": null,
+  "valor": null
+}

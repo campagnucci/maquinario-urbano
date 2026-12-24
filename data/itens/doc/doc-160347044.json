@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata da informatização de um sistema de software usado por uma unidade pública de saúde para registrar a dispensação de medicamentos, o que afeta o atendimento e os dados dos pacientes, mas em escala limitada.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Vigilância Sanitária autorizou a UPA III Rio Pequeno a substituir os livros de papel usados para registrar a entrega de remédios por um sistema de computador (Tasy). Os registros passam a ser digitais, o que muda a forma como a unidade de saúde controla os medicamentos entregues aos pacientes.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:29-03:00",
+  "data": "2026-07-02",
+  "documento": "160347044",
+  "edicao": "Ano 71 / 165 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistemas de informacao",
+      "informatizacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160347044",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Comunicado · doc. 160347044 · Secretaria Municipal de Saúde",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "COMUNICADO: Nº 12/2026\nA Divisão de Vigilância de Produtos e Serviços de Interesse da Saúde - COVISA/SMS, no uso de suas atribuições, conferidas pelo Código Sanitário Municipal, Lei 13.725/2004, comunica:\nDEFERIMENTO DA SOLICITAÇÃO DE INFORMATIZAÇÃO DE LIVROS PARA DISPENSAÇÃO DE MEDICAMENTOS INDUSTRIALIZADOS DAS PORTARIAS SVS/MS 344/98 e 6/99.\nProtocolo: 6018.2026/0079219-0\nEmpresa: PMSP - UNIDADE DE SAÚDE - UPA III RIO PEQUENO\nCNPJ: 46.392.130/0003-80\nEndereço: RUA JOSÉ VICENTE DA CRUZ Nº 90 - VILA ANTÔNIO - CEP: 05376-000\nResponsável Técnico: JULIANA DE OLIVEIRA PICU- CRF/SP: 59609\nPrograma: Tasy HTML 5.02\nVersão: 5.02.1838.300\nDesenvolvedor: Phillips Clinical Informatics - Sistemas de Informação Ltda - CNPJ: 01.950.338/0001-77",
+  "tipo": "ato",
+  "titulo": "A Divisão de Vigilância de Produtos e Serviços de Interesse da Saúde - COVISA/SMS, no uso de suas atribuições, conferidas pelo Código Sanitário Municipal, Lei 13.725/2004, comunica:",
+  "unidade": "Divisão de Vigilância de Produtos e Serviços de Interesse da Saúde",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?L5fsIUeOVWIweGvMl-e1p6nJXpLU2swCuALERhD0SB4u64pZiiQ_nfnjDMosZE8smhX12N09ipxelvlu4xnogGeuIqLzB06aV_vYNK0siSZkk3ulGGa33R8BVrclDTM2",
+  "url_pdf": null,
+  "valor": null
+}

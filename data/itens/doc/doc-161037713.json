@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de compra de tecnologia pelo poder público, mas é uma renovação pequena de telefonia e internet móvel, sem componente de vigilância ou dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Cohab-SP vai renovar por 12 meses, com a Telefônica, o contrato de internet móvel, modems e 10 tablets, por cerca de R$ 32 mil. É uma compra comum de conectividade, sem uso de dados pessoais ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:36-03:00",
+  "data": "2026-07-22",
+  "documento": "161037713",
+  "edicao": "Ano 71 / 177 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "wi-fi",
+      "tablet*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161037713",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorizatório · doc. 161037713 · Companhia Metropolitana de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "DESPACHO AUTORIZATÓRIO\n1. À vista das informações constantes do Processo SEI nº 7610.2023/0002976-9, e considerando o pedido da contratada e as justificativas apresentadas pela Diretoria Administrativa, bem como o parecer jurídico que acolho, AUTORIZO, com fundamento nos artigos 68, 71 e 72 da Lei Federal nº 13.303/2016, e com amparo na Cláusula Quarta do ajuste, a formalização de Termo de Aditamento ao Contrato nº 068/2023, firmado com a empresa TELEFÔNICA BRASIL S.A., inscrita no CNPJ sob o nº 02.558.157/0001-62, tendo por objeto a prestação de serviços de internet móvel de 40 GB de dados, modem wi-fi para utilização de internet móvel e aquisição de 10 (dez) tablets, para prorrogação do prazo de vigência do ajuste, por 12 (doze) meses, com inicio em 4.8.2026 e término previsto para 3.8.2027, ao valor total estimado de R$ 32.359,79 (trinta e dois mil, trezentos e cinquenta e nove reais e setenta e nove centavos), reajustado provisoriamente pelo IPC-FIPE. Em decorrência, observado o Princípio da Anualidade, emita-se a respectiva Nota de Empenho, onerando a dotação orçamentária nº 83.10.16.126.4001.2.171.3.3.90.40.00.09.1.501.9001.0.\n2. À GJADM, para providenciar a publicação deste Despacho;\n3. À GPCFI, para emissão da competente Nota de Empenho; e\n4. A GJADM, para formalização do Termo Aditivo.",
+  "tipo": "ato",
+  "titulo": "1. À vista das informações constantes do Processo SEI nº 7610.2023/0002976-9, e considerando o pedido da contratada e as justificativas apresentadas pela Diretoria Administrativa, bem como o parecer jurídico que acolho, AUTORIZO, com fundamento nos artigos 68, 71 e 72 da Lei Federal nº 13.303/2016, ",
+  "unidade": "SUJUR/Gerência Jurídica Administrativa/PROCURADOR D",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ckcy3TrX324YWZgiSpkMSos9AoG35VR6WKSwIk0BtSXpunl5Xhy-k-deqOp_3AEopp2R4Z0VljTfi7Ojmk42qsyUSJ4dwfOT1oNSDyG3dNYeV4F4fOlrRYYFDYP_0PtJ",
+  "url_pdf": null,
+  "valor": null
+}

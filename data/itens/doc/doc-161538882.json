@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma contratação nova de software do poder público acima de R$ 10 milhões, com migração de sistema e troca de versão, o que muda como a Secretaria das Subprefeituras gerencia seus ativos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo contratou a empresa Almavilva por R$ 21,3 milhões para atualizar o sistema IBM Maximo, usado para gerenciar bens e manutenções, e renovar suas licenças por 24 meses. A atualização inclui instalar a versão mais nova e migrar os dados do sistema atual.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:42-03:00",
+  "data": "2026-07-23",
+  "documento": "161538882",
+  "edicao": "Ano 71 / 178 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161538882",
+  "orgao_autor": "Secretaria Municipal das Subprefeituras",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 161538882 · Secretaria Municipal das Subprefeituras",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n92/SMSUB/COGEL/2026\nContratado(a)\nALMAVIVA SOLUTIONS S.A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n01.165.671/0001-75\nData da Assinatura\n21/07/2026\nPrazo do Contrato\n24\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nContratação de empresa especializada em tecnologia da informaçao para modernizaçao das licenças (trade-up) da plataforma ibm maximo eam para ibm maximo application suite e renovaçao das subscriçoes, compreendendo serviços especializados de instalaçao e migraçao do ambiente atual maximo eam 7.6 para a mais recente versao do mas (maximo application suite) pelo periodo contratual de 24 (vinte e quatro) meses, conforme especificações deste termo de referencia, decorrente do acionamento do PREGÃO ELETRÔNICO Nº 006/SMSUB/COGEL/2026, pelo período de 24 (vinte e quatro) meses contados da data de assinatura, pelo valor de R$ 21.285.161,60 (vinte e um milhões, duzentos e oitenta e cinco mil cento e sessenta e um reais e sessenta centavos), onerando a dotação orçamentária nº 12.00.12.10.12.10.15.126.4001.2171.3.3.90.40.00.00.1.500.9001, nota de empenho nº 71.702/2026.\nData de Publicação\n23/07/2026\nÍntegra do Contrato (Número do Documento SEI)\n161537964",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada em tecnologia da informaçao para modernizaçao das licenças (trade-up) da plataforma ibm maximo eam para ibm maximo application suite e renovaçao das subscriçoes, compreendendo serviços especializados de instalaçao e migraçao do ambiente atual maximo eam 7.6 para ",
+  "unidade": "Divisão de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ur37Vl50BZsHoxtJwvOpfq-EgVqJiRKtEG4x-Ow8Ixfb4WxKWuh9bGmvhwahyGe_HLgaNiVLW9-G2z44F8B67tBCYC_vLn9VqlGebPRNbNYmDIidtKYZwwuiXHru3mq-",
+  "url_pdf": null,
+  "valor": null
+}

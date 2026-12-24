@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de rescisão de contrato de proteção de dados pessoais de um órgão municipal, mas sem detalhes que mudem a situação de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo encerrou de forma amigável o contrato com a empresa 9NET, que cuidava da adequação à Lei Geral de Proteção de Dados. O documento não explica o motivo nem o que acontece com o trabalho já feito.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:49-03:00",
+  "data": "2026-07-24",
+  "documento": "161641181",
+  "edicao": "Ano 71 / 180 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "suporte tecnico",
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161641181",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Extrato de Aditamento (NP) · doc. 161641181 · São Paulo Turismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n086\nContratado(a)\n9NET, TI Telecom e Serviços Ltda\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n12.247.352/0001-25\nData da Assinatura\n16/07/2026\nPrazo do Contrato\n0\nTipo do Prazo\nDia\nSíntese (Texto do Despacho)\nEXTRATO TERMO DE RESCISÃO. Processo de compras SEI 7210.2025/0005870-9. Contrato GLC/CLC 086/25. Contratante: São Paulo Turismo S/A. Contratada: 9NET, TI Telecom e Serviços Ltda. CNPJ: 12.247.352/0001-25. Objeto do Contrato: Prestação de serviços de especializado para levantamento, mapeamento de processos, implementação, elaboração de políticas internas e acompanhamento do programa de conformidade à Lei Geral de Proteção de Dados Pessoais (LGPD), incluindo suporte técnico. Objeto do termo: Rescisão amigável do Contrato GLC/CLC nº. 086/25. Data da assinatura:16/07/2026.\nData de Publicação\n24/07/2026\nÍntegra do Contrato (Número do Documento SEI)\n161461731",
+  "tipo": "ato",
+  "titulo": "EXTRATO TERMO DE RESCISÃO. Processo de compras SEI 7210.2025/0005870-9. Contrato GLC/CLC 086/25. Contratante: São Paulo Turismo S/A. Contratada: 9NET, TI Telecom e Serviços Ltda. CNPJ: 12.247.352/0001-25. Objeto do Contrato: Prestação de serviços de especializado para levantamento, mapeamento de pro",
+  "unidade": "Coordenadoria de Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?r2SlBeVlginDydSnxY6FUlIIBgB1eK8pPJQaBOyopCBMd6Y2I_7PmFab0bQ8KZJuAkOpVJJ9jUkUVQJaHOHJ3srh9oaVjqynu3S32CF3v4KNS2hK5_ozE1NxXzNPKVs7",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software de uso comum pelo poder público, sem vigilância, dados pessoais ou inteligência artificial mencionados, por isso entra no radar só como compra de TI de baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Pessoa com Deficiência comprou por dispensa de licitação uma licença do Canva Pro+, uma ferramenta de criação de design, por R$ 500,00. A compra é pequena e não envolve dados pessoais nem vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:20-03:00",
+  "data": "2026-07-17",
+  "documento": "161174761",
+  "edicao": "Ano 71 / 174 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161174761",
+  "orgao_autor": "Secretaria Municipal da Pessoa com Deficiência",
+  "referencia": "Ata · doc. 161174761 · Secretaria Municipal da Pessoa com Deficiência",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Ata",
+  "texto": "Ata da Dispensa de Licitação n° 48/2026.\nProcesso Administrativo n° 6065.2026/0000388-4.\nObjeto: Aquisição de licenças do Canva Pro+.\nLocal: ambiente eletrônico https://www.gov.br/compras/pt-br/\nUASG nº 925127\nData: Abertura da Sessão dia 15/07/2026 às 8:00\nPreferência ME/EPP/Equiparadas: SIM\nModo de Disputa: aberto\nCritério de Julgamento: menor preço\nValor estimado para o item 1 (único item): R$ 629,11 (seiscentos e vinte e nove reais e onze centavos)\nValor aceito/negociado: R$ 500,00 (quinhentos reais).\nA empresa T&M Soluções em Tecnologias LTDA, inscrita no CNPJ nº 63.403.255/0001-15, com sede na Avenida Juazeiro, nº 84 - bairro Tabuleiro do Martins, Maceió/AL, CEP 57.080-000, teve sua proposta aceita e habilitada, no valor total de R$ 500,00 (quinhentos reais), sendo declarada habilitada.\nProposta de Preços: 161171606; Documentos de Habilitação: 161174165 e 161174489; Autorização Revenda e Originalidade do Software: 161174165.\nFundamentação Legal: Artigo 75, inciso II, da Lei Federal n° 14.133, de 2021.\nJustificativa: Aquisição com valor inferior a R$ 65.492,11 Decreto Nº 12807/2025\nParecer Jurídico: dispensado em razão do valor conforme documento nº 158331673.\nParticipantes: No Relatório de Declarações Nº 161124966 consta a listagem de todos os participantes.",
+  "tipo": "ato",
+  "titulo": "Aquisição de licenças do Canva Pro+.",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kYjSHKrz4KrEL7YCNZWicH4ogIkBadFh7SzpjCcoQ2BUAh2THRhCZsYgKw8aCOZvZhdE3m0-E-PcTsoCR1PbTM_K8l6hdTNXiHR-3TPY-lRsEY0KO3KWaeIzcNz4EzNu",
+  "url_pdf": null,
+  "valor": null
+}

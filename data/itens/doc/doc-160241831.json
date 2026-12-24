@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade",
+      "ia e algoritmos"
+    ],
+    "justificativa": "O acordo cria compartilhamento de imagens de videomonitoramento e de dados pessoais da população entre órgãos de estados diferentes, o que muda como a cidade é vigiada.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo fez um acordo com os Ministérios Públicos do Rio e de São Paulo para compartilhar dados e imagens da Plataforma Smart Sampa, sistema de videomonitoramento, com um banco nacional de desaparecidos. O acordo vale por 24 meses e amplia o uso das câmeras da cidade por outros órgãos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:29-03:00",
+  "data": "2026-07-02",
+  "documento": "160241831",
+  "edicao": "Ano 71 / 165 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "videomonitoramento",
+      "Smart Sampa"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160241831",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Extrato · doc. 160241831 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "SMSU/CAF/Publicação\nSenhora Coordenadora,\nConforme anuência segue informações abaixo para publicação:\nINSTRUMENTO: ACORDO DE COOPERAÇÃO TÉCNICA.\nProcesso Eletrônico SEI: 6029.2025/0018461-9.\nPARTES: MINISTÉRIO PÚBLICO DO ESTADO DO RIO DE JANEIRO, SECRETARIA DE SEGURANÇA URBANA DO MUNICÍPIO DE SÃO PAULO e MINISTÉRIO PÚBLICO DO ESTADO DE SÃO PAULO.\nOBJETO: Cooperação para estabelecer as diretrizes para o compartilhamento de dados, o acesso e a utilização da Plataforma SMART SAMPA, sistema de software de videomonitoramento pertencente ao Programa Smart Sampa, e o Sistema Nacional de Localização e Identificação de Desaparecidos, sistema de software gerido pelo Ministério Público brasileiro através de Comitê Nacional, mantido/hospedado no MPRJ, visando a fortalecer a colaboração entre as partes, promovendo a integração de informações e a utilização de tecnologias avançadas para aprimorar, entre outras, ações de segurança pública voltadas à localização e identificação de pessoas declaradas desaparecidas e submetidas a fenômenos correlatos.\nFUNDAMENTO: Art. 184, caput, da Lei nº 14.133/2021.\nPRAZO: 24 (vinte e quatro) meses.\nDATA: 18.6.2026.\nCordialmente,",
+  "tipo": "ato",
+  "titulo": "Cooperação para estabelecer as diretrizes para o compartilhamento de dados, o acesso e a utilização da Plataforma SMART SAMPA, sistema de software de videomonitoramento pertencente ao Programa Smart Sampa, e o Sistema Nacional de Localização e Identificação de Desaparecidos, sistema de software geri",
+  "unidade": "Divisão de Parcerias e Cooperação Técnica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5miYgjbiSqSyY2t8hsW2bwoYB-JWJmea3gyVaQ-Sovny24xMESFCFshK6QyYroTXV7qYDyYwsiOjKWUlr-aU_uP7ZoSJhvKSobEQ9JUSbSQgdN2Pc0fNGlPfQ0J063e2",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É um remanejamento de verba para serviços genéricos de TI na saúde, sem política tecnológica específica nem mudança de regras ou de dados dos cidadãos, por isso a relevância é baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde remaneja R$ 672 mil do próprio orçamento para pagar serviços de tecnologia da informação e comunicação. O dinheiro vem da redução de outras despesas com serviços de terceiros da área.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:55-03:00",
+  "data": "2026-07-27",
+  "documento": "161766879",
+  "edicao": "Ano 71 / 182 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161766879",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "PORTARIA FUNDO MUNICIPAL DE SAÚDE N° 459 DE 24 DE JULHO DE 2026.\nAbre Crédito Adicional Suplementar de R$ 672.100,00 (seiscentos e setenta e dois mil e cem reais), de acordo com a Lei n° 18.377/2025.\nO Secretário do Fundo Municipal de Saúde, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7°, § 2° da Lei n° 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64.904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades do Fundo Municipal de Saúde,\nRESOLVE:\nArtigo 1° - Fica aberto crédito adicional suplementar no valor de R$ 672.100,00 (seiscentos e setenta e dois mil e cem reais), à seguinte dotação do orçamento vigente:\nCÓDIGO\nNOME\nVALOR\n84.10.10.126.4002.2.818\nAquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n33904000.00.1.500.9001.1\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\nR$ 672.100,00\nTOTAL\nR$ 672.100,00\nArtigo 2° - A cobertura do crédito de que trata o artigo 1° far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO\nNOME\nVALOR\n84.10.10.122.4001.2.100\nAdministração da Unidade\n33903900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\nR$ 423.099,68\n84.10.10.303.4015.2.519\nManutenção e Operação em Atenção Básica, Especialidades e Vigilância da Assistência Farmacêutica\n33903900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\nR$ 249.000,32\nTOTAL\nR$ 672.100,00\nArtigo 3° - Esta Portaria entrará em vigor na data de sua publicação.",
+    "titulo": "PORTARIA FUNDO MUNICIPAL DE SAÚDE N° 459 DE 24 DE JULHO DE 2026."
+  },
+  "referencia": "Portaria · doc. 161766879 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA FUNDO MUNICIPAL DE SAÚDE N° 459 DE 24 DE JULHO DE 2026.\nAbre Crédito Adicional Suplementar de R$ 672.100,00 (seiscentos e setenta e dois mil e cem reais), de acordo com a Lei n° 18.377/2025.\nO Secretário do Fundo Municipal de Saúde, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7°, § 2° da Lei n° 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64.904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades do Fundo Municipal de Saúde,\nRESOLVE:\nArtigo 1° - Fica aberto crédito adicional suplementar no valor de R$ 672.100,00 (seiscentos e setenta e dois mil e cem reais), à seguinte dotação do orçamento vigente:\nCÓDIGO\nNOME\nVALOR\n84.10.10.126.4002.2.818\nAquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n33904000.00.1.500.9001.1\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\nR$ 672.100,00\nTOTAL\nR$ 672.100,00\nArtigo 2° - A cobertura do crédito de que trata o artigo 1° far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO\nNOME\nVALOR\n84.10.10.122.4001.2.100\nAdministração da Unidade\n33903900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\nR$ 423.099,68\n84.10.10.303.4015.2.519\nManutenção e Operação em Atenção Básica, Especialidades e Vigilância da Assistência Farmacêutica\n33903900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\nR$ 249.000,32\nTOTAL\nR$ 672.100,00\nArtigo 3° - Esta Portaria entrará em vigor na data de sua publicação.",
+  "tipo": "ato",
+  "titulo": "Portaria fundo municipal de saúde n° 459 de 24 de julho de 2026.",
+  "unidade": "Alterações Orçamentárias",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?S8UzpVmjud5vrAty7J0LAFqTsmNxzuBxxRW3-iYeH1SgHwUZOMDQciFGLL8G2bUC6iPcBRBOp_o4fowekHbd2L_TNJtWui2oRAhUQ3qlwWqrReGKyJQGvgBpkl-4P7AF",
+  "url_pdf": null,
+  "valor": null
+}

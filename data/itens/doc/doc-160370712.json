@@ -1,0 +1,49 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "O item trata de compra pública de controle de acesso com biometria facial e armazenamento de dados pessoais, mas o valor e a escala do contrato não aparecem no texto, o que limita a relevância a média.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura quer contratar empresa para instalar catracas com reconhecimento facial e um sistema que guarda os dados de quem entra em prédios da Secretaria de Infraestrutura Urbana. Este comunicado apenas adia a sessão de abertura da licitação para 3 de julho de 2026, por problemas no sistema de compras do governo federal.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:29-03:00",
+  "data": "2026-07-02",
+  "documento": "160370712",
+  "edicao": "Ano 71 / 165 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "reconhecimento facial",
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160370712",
+  "orgao_autor": "Secretaria Municipal de Infraestrutura Urbana",
+  "original": {
+    "texto": "PROCESSO SEI Nº 6022.2026/0002737-1\nPREGÃO ELETRÔNICO Nº 90003/26/SIURB\nOBJETO: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO, INSTALAÇÃO, CONFIGURAÇÃO, LOCAÇÃO, MANUTENÇÃO PREVENTIVA E CORRETIVA DE SOLUÇÃO INTEGRADA DE CONTROLE DE ACESSO, COMPOSTA POR CATRACAS ELETRÔNICAS, TERMINAIS BIOMÉTRICOS DE RECONHECIMENTO FACIAL, PORTINHOLA, FECHADURA ELETROMAGNÉTICA, LEITORES DE CARTÃO DE PROXIMIDADE, ESTAÇÕES DE CADASTRO DE USUÁRIOS, SOFTWARE DE GERENCIAMENTO DE ACESSOS E SERVIDOR DEDICADO PARA ARMAZENAMENTO E PROCESSAMENTO DAS INFORMAÇÕES.\ncomunicado\nA PREFEITURA DO MUNICÍPIO DE SÃO PAULO por meio da SECETARIA MUNICIPAL DE INFRAESTRUTURA URBANA E OBRAS - SIURB comunica aos interessados que, em decorrência de instabilidades na rede desta Secretaria, que impossibilitam o acesso à plataforma compras.gov, a Sessão Pública de Abertura do certame fica ADIADA para o dia 03/07/2026 às 11h.",
+    "titulo": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO, INSTALAÇÃO, CONFIGURAÇÃO, LOCAÇÃO, MANUTENÇÃO PREVENTIVA E CORRETIVA DE SOLUÇÃO INTEGRADA DE CONTROLE DE ACESSO, COMPOSTA POR CATRACAS ELETRÔNICAS, TERMINAIS BIOMÉTRICOS DE RECONHECIMENTO FACIAL, PORTINHOLA, FECHADURA ELETROMAGNÉTICA, LEITORES "
+  },
+  "referencia": "Comunicado · doc. 160370712 · Secretaria Municipal de Infraestrutura Urbana",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "PROCESSO SEI Nº 6022.2026/0002737-1\nPREGÃO ELETRÔNICO Nº 90003/26/SIURB\nOBJETO: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO, INSTALAÇÃO, CONFIGURAÇÃO, LOCAÇÃO, MANUTENÇÃO PREVENTIVA E CORRETIVA DE SOLUÇÃO INTEGRADA DE CONTROLE DE ACESSO, COMPOSTA POR CATRACAS ELETRÔNICAS, TERMINAIS BIOMÉTRICOS DE RECONHECIMENTO FACIAL, PORTINHOLA, FECHADURA ELETROMAGNÉTICA, LEITORES DE CARTÃO DE PROXIMIDADE, ESTAÇÕES DE CADASTRO DE USUÁRIOS, SOFTWARE DE GERENCIAMENTO DE ACESSOS E SERVIDOR DEDICADO PARA ARMAZENAMENTO E PROCESSAMENTO DAS INFORMAÇÕES.\ncomunicado\nA PREFEITURA DO MUNICÍPIO DE SÃO PAULO por meio da SECETARIA MUNICIPAL DE INFRAESTRUTURA URBANA E OBRAS - SIURB comunica aos interessados que, em decorrência de instabilidades na rede desta Secretaria, que impossibilitam o acesso à plataforma compras.gov, a Sessão Pública de Abertura do certame fica ADIADA para o dia 03/07/2026 às 11h.",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada para fornecimento, instalação, configuração, locação, manutenção preventiva e corretiva de solução integrada de controle de acesso, composta por catracas eletrônicas, terminais biométricos de reconhecimento facial, portinhola, fechadura eletromagnética, leitores ",
+  "unidade": "Divisão de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?jJV8V38m5cn-h6JCy_CIn3YaA_jOjhIjRSvbdHKPS_IzFB6_RFz4Zs-tEubmZM8AED8UVn0MlEN2CfboK1m9ZyVaPLuFEZ4BoeCEkPGYi9wF3Jo20fbIL5fJJBv8IVIH",
+  "url_pdf": null,
+  "valor": null
+}

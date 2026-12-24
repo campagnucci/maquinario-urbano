@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de compra de software que faz verificação de antecedentes e due diligence sobre terceiros, o que envolve dados pessoais, mas o alcance e o valor não estão informados no aviso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda vai contratar um sistema para checar fornecedores e outras pessoas e empresas antes de fechar negócios, incluindo verificação de antecedentes. A dispensa eletrônica está marcada para 4 de agosto de 2026, pelo portal Compras.gov.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:11:10-03:00",
+  "data": "2026-07-30",
+  "documento": "161942400",
+  "edicao": "Ano 71 / 187 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161942400",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Abertura (NP) · doc. 161942400 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Abertura (NP)",
+  "texto": "Dados da Licitação\nNúmero\n11/2026\nCotação Eletrônica\nNão\nNatureza\nServiços comuns\nDescrição da natureza\nInformática\nObjeto da licitação\nContratação de solução tecnológica para gerenciamento de riscos de terceiros, incluindo funcionalidades de due diligence e background check, visando subsidiar os processos de avaliação de riscos de fornecedores e terceiros da Secretaria Municipal da Fazenda de São Paulo, conforme especificação no Termo de Referência.\nProcesso\n6017.2026/0024016-7\nLocal de execução\nSão Paulo - SP\nData da Publicação\n30/07/2026\nTexto do despacho\nSECRETARIA MUNICIPAL DA FAZENDA - COORDENADORIA DE ADMINISTRAÇÃO - SEI 6017.2026/0024016-7 - AVISO DE CONTRATAÇÃO DIRETA N° 11/2026 - ATOS E DESPACHOS DO COORDENADOR - DESPACHO DE ABERTURA DE DISPENSA ELETRÔNICA: A SECRETARIA MUNICIPAL DA FAZENDA (SF - PMSP), através da DIVISÃO DE COMPRAS E CONTRATOS (SF/COADM/DICOM), torna público que no dia 04/08/2026, a partir das 08h00, fará realizar DISPENSA ELETRÔNICA, com critério de julgamento de MENOR PREÇO ANUAL, para a contratação de solução tecnológica para gerenciamento de riscos de terceiros, incluindo funcionalidades de due diligence e background check, visando subsidiar os processos de avaliação de riscos de fornecedores e terceiros da Secretaria Municipal da Fazenda de São Paulo, conforme especificação no Termo de Referência, de acordo com o AVISO DE CONTRATAÇÃO DIRETA 11/2026 (SEI 161916814).A participação na presente Dispensa Eletrônica dar-se-á no sistema COMPRAS.GOV através do endereço eletrônico www.gov.br/compras.\nArquivo (Número do documento SEI)\n161923575",
+  "tipo": "ato",
+  "titulo": "Contratação de solução tecnológica para gerenciamento de riscos de terceiros, incluindo funcionalidades de due diligence e background check, visando subsidiar os processos de avaliação de riscos de fornecedores e terceiros da Secretaria Municipal da Fazenda de São Paulo, conforme especificação no Te",
+  "unidade": "Divisão de Compras e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?sKfAuL5GzOOcn_INwT3v3-gTDhxIUIBLHOkv7brxDTOL_VZPurDa9sciHnLilIUjBERlGHU4NDwE3KEPqzCF_iYuVcSE_9aboQKnApbZ7hJmH8ffW6dgeKjXuH7WGFmE",
+  "url_pdf": null,
+  "valor": null
+}

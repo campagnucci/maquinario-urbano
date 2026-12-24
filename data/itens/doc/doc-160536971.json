@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Está no radar porque o relógio biométrico coleta dados biométricos de servidores, embora a doação seja pequena e de rotina.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Educação recebeu uma doação que inclui um relógio de ponto com leitor biométrico, usado para registrar a presença de funcionários. A doação também traz liquidificador e mesas infantis, que não têm relação com tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:42-03:00",
+  "data": "2026-07-23",
+  "documento": "160536971",
+  "edicao": "Ano 71 / 178 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160536971",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Extrato · doc. 160536971 · Secretaria Municipal da Educação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "EXTRATO DE TERMO DE DOAÇÃO\nPROCESSO ELETRÔNICO Nº: 6016.2026/0008049-0\nDOADOR: Instituto Cantinho Feliz Eduardo Mota Pereira Bueno CNPJ: 27.530.762/0003-18\nDONATÁRIO: Secretaria Municipal da Educação de São Paulo\nOBJETO: 1 Relógio de PontoRep IDClass Prox. 125KHZ; marca: Control ID; modelo: Biométrico / 1 Liquidificador Alta Rotação 220V; marca: KD Eletro; modelo: Industrial 2l / 3 Conjuntos de mesa Infantil c/ 4 cadeiras PinusVe. Verniz 0,40x0,40x0,40m; marca: M&B comércio e produtos; modelo: Poltrona Mad\nDATA DA LAVRATURA:14 de maio de 2026\nSIGNATÁRIO: Sr. José Eduardo Alves dos Santos Sr. RONALDO ALVES TENORIO",
+  "tipo": "ato",
+  "titulo": "1 Relógio de PontoRep IDClass Prox. 125KHZ; marca: Control ID; modelo: Biométrico / 1 Liquidificador Alta Rotação 220V; marca: KD Eletro; modelo: Industrial 2l / 3 Conjuntos de mesa Infantil c/ 4 cadeiras PinusVe. Verniz 0,40x0,40x0,40m; marca: M&B comércio e produtos; modelo: Poltrona Mad",
+  "unidade": "Divisão de Insumos, Administração e Logística",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?M06bi5dC1XzaTP7GvyfKgWUWc1DMyNYPD0aCwl69QWRyD4dxrD1fHis4NJ2LwUQ8AvwlWCfb0m3y07A37yFk3jsMHwXq3U8qkcFdF78v3qXmoeDIO9CJsMBC8pvppqlO",
+  "url_pdf": null,
+  "valor": null
+}

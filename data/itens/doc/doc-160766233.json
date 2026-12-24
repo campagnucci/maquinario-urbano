@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de um cancelamento de compra de tecnologia pelo poder público e de um sistema que registra o acesso de pessoas a um prédio municipal.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura cancelou o saldo de uma compra de R$ 42.240 para manutenção e suporte de um sistema de controle de acesso no Edifício Matarazzo, usado pela Secretaria de Governo. O sistema registra quem entra no prédio, por isso lida com dados de pessoas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:51-03:00",
+  "data": "2026-07-08",
+  "documento": "160766233",
+  "edicao": "Ano 71 / 169 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160766233",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Outras (NP) · doc. 160766233 · Secretaria de Governo Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatorio\nSíntese (Texto do Despacho)\nPROCESSO N°: 6011.2024/0001722-4INTERESSADOS: SGM/CAF/DTIASSUNTO: Cancelamento de Empenho - IMAGEM SERVIÇOS E COMÉRCIO DE EQUIPAMENTOS DE SEGURANÇA LTDA. 1. À vista dos elementos contidos no processo, especialmente as informações de docs.: 159963880 e 160612520 com base na delegação de competência promovida pela Portaria nº 219/2018-SGM, observadas as formalidades legais e cautelas de estilo, AUTORIZO o cancelamento do saldo da Nota de Empenho nº 2.036/2026 doc. (159961912), no valor R$ 42.240,00 (quarenta e dois mil duzentos e quarenta reais), onerando a dotação orçamentária 11.20.04.126.4002.2818. 33904000.00.1.500.9001, a qual foi emitida em favor a empresa IMAGEM SERVIÇOS E COMÉRCIO DE EQUIPAMENTOS DE SEGURANÇA, inscrita no CNPJ sob nº 08.324.965/0001-41, cujo objeto é a contratação de empresa especializada para fornecimento de serviços técnicos de manutenção preventiva, manutenção corretiva, suporte técnico, customização e sustentação para o sistema de controle de acesso IControlSmart, implementando no Edifício Matarazzo.\nAnexo I (Número do Documento SEI)\n160642242\nData de Publicação\n08/07/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO N°: 6011.2024/0001722-4INTERESSADOS: SGM/CAF/DTIASSUNTO: Cancelamento de Empenho - IMAGEM SERVIÇOS E COMÉRCIO DE EQUIPAMENTOS DE SEGURANÇA LTDA. 1. À vista dos elementos contidos no processo, especialmente as informações de docs.: 159963880 e 160612520 com base na delegação de competência p",
+  "unidade": "Departamento de Compras, Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?1oNa1mEgzqqcqkI1Ab6YlssNDuPxB4ylB1xe6xG1I3pgH9JDGVetVmZOKuESTyUGJQ-T2fo6s_zHP1JPQFSV2JC546wYZv0VM-4P_etzzfGOcV-fApjPr1OSsKRHV4my",
+  "url_pdf": null,
+  "valor": null
+}

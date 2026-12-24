@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Mostra um contrato de software do poder público que trata dados pessoais de servidores, e a troca de fiscais indica quem vai acompanhar essa tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura designou novos servidores para fiscalizar um contrato com a Prodesp, empresa pública estadual, para uma plataforma digital que reúne o recadastramento, as informações organizacionais e a carteira funcional dos servidores municipais. O sistema vai tratar dados pessoais de funcionários da Prefeitura.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:34-03:00",
+  "data": "2026-07-03",
+  "documento": "160430606",
+  "edicao": "Ano 71 / 166 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160430606",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho · doc. 160430606 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "INTERESSADAS: Secretaria Municipal de Gestão - SEGES e Companhia de Processamento de Dados do Estado de São Paulo - PRODESP, CNPJ nº 62.577.929/0001-35.\nASSUNTO: Termo de Contrato nº 37/SEGES/2025 (SEI nº 144838406), que tem por objeto a Prestação de serviços técnicos para a implantação, documentação e manutenção e suporte de uma solução tecnológica que combine entre si as funcionalidades de Recadastramento Digital, de Gerenciamento de Informações Organizacionais e de Carteira Eletrônica Funcional para a Prefeitura Municipal de São Paulo (PMSP). Designação fiscal.\nd e s p a c h o\nI - À vista dos elementos contidos no Processo nº 6013.2025/0005980-9, em especial no documento SEI nº 160430397, e com fundamento no art. 117 da Lei Federal nº 14.133/2023 e no art. 121 do Decreto nº 62.100/2022, combinada com a delegação de competência prevista no artigo 3º, inciso II, alínea “d”, da Portaria nº 110/SEGES/2024, revogo as indicações dos servidores da Coordenadoria de Gestão de Desenvolvimento Institucional - COGEDI do Despacho publicado no dia 24/10/2025 (SEI nº 144841303), e em substituição, DESIGNO o novo fiscal setorial técnicos do Termo de Contrato nº 37/SEGES/2025 (SEI nº 144838406), firmado com da COMPANHIA DE PROCESSAMENTO DE DADOS DO ESTADO DE SÃO PAULO - PRODESP, inscrita no CNPJ sob nº 62.577.929/0001-35, que tem por objeto prestação de serviços técnicos para a implantação, documentação e manutenção e suporte de solução tecnológica que combine entre si as funcionalidades de Recadastramento Digital, de Gerenciamento de Informações Organizacionais e de Carteira Eletrônica Funcional para a Prefeitura Municipal de São Paulo (PMSP), conforme a seguir:\nTitular: José Augusto Souza e Silva Bianchini (SEGES/COGEDI) - RF: 891.524-5 e\nSuplente: Debora Maria Mustapha Coelho (SEGES/COGEDI) - RF: 815.796-1.\nII - Permanecem inalteradas as demais designações fiscais do Contrato nº 37/SEGES/2025 conforme constam nos despachos deste processo (SEI nº 144841303):\nTitular: Alisson Rodrigues Pinheiro (SEGES/COGEP) - RF 841.167.1;\nSuplente: Cecilia Isabel Ferraz Cordeiro (SEGES/COGEP) - RF 619.174.6;\nTitular: Jefferson Leite dos Santos Olivato (SEGES/COTIC) - RF 920.696.5;\nSuplente: Wagner Santana Silveira (SEGES/COTIC) - RF 841.183.2;\nTitular: Kleber de Souza Yamakado (IPREM) - RF 949.006.0; e\nSuplente: Gustavo Nunes Soares (IPREM) - RF 921.841.6.\nII - PUBLIQUE-SE.",
+  "tipo": "ato",
+  "titulo": "Termo de Contrato nº 37/SEGES/2025 (SEI nº 144838406), que tem por objeto a Prestação de serviços técnicos para a implantação, documentação e manutenção e suporte de uma solução tecnológica que combine entre si as funcionalidades de Recadastramento Digital, de Gerenciamento de Informações Organizaci",
+  "unidade": "Núcleo de Gestão de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?RHHTp0w32bJWw-SfkF89zvhY5LFyUW_G1MEthLBd2Q2zJotWefNZJ2tTYsBdlZ4cxtfEpRGrZJf7L8uobH3QKPRuA70fax_QB9uWkI-m6fk_uc1Ysp6ooKOylQezxeZI",
+  "url_pdf": null,
+  "valor": null
+}

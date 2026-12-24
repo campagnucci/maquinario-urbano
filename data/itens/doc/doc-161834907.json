@@ -1,0 +1,50 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "educação",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Trata da renovação de um sistema de software de geolocalização que atende aplicativos usados pela Secretaria da Educação, o que o torna um serviço digital de efeito real, mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Educação renovou por 12 meses, por R$ 631 mil, a licença do Google Maps usada em aplicativos e sistemas da pasta. O serviço inclui localização de endereços, rotas e imagens de rua.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:11:01-03:00",
+  "data": "2026-07-28",
+  "documento": "161834907",
+  "edicao": "Ano 71 / 183 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*",
+      "apps",
+      "suporte tecnico",
+      "sensor*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161834907",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "original": {
+    "texto": "Principal\nNúmero do Contrato\n112/SME/2026\nContratado(a)\nGEOAMBIENTE SENSORIAMENTO REMOTO LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n00.033.757/0001-81\nData da Assinatura\n06/07/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE ADITAMENTO Nº 112/SME/2026.TERMO DE CONTRATO Nº 173/SME/2021. PROCESSO ELETRÔNICO Nº 6016.2020/0035464-6. EDITAL DE PREGÃO ELETRÔNICO Nº 39/SME/2021.CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO através da Secretaria Municipal de Educação.CONTRATADA: GEOAMBIENTE SENSORIAMENTO REMOTO LTDA - CNPJ Nº 00.033.757/0001-81. OBJETO: Contratação de empresa para prestação de serviços de licenciamento de interface de programação de aplicativos (API) da Plataforma Google Maps, com acesso à base de imagens de alta resolução e arruamentos com cobertura global, vista da rua, serviços de geolocalização de endereços, geocodificação, roteamento, matriz de distância e de elevação, localização de pontos de interesse e funcionalidade para complementação automática de endereços e/ou pontos de interesse, tanto para ambiente web quanto para aplicações móveis (APPs), através de linguagem para plataforma Android e IOS; serviços técnicos especializados incluindo chave de uso, como também garantia, manutenção, suporte técnico, treinamento e consultoria, durante o período de 12 (doze) meses. OBJETO DO ADITAMENTO: Prorrogação da vigência do Termo de Contrato nº 173/SME/2021, em caráter de excepcionalidade, por 12 (doze) meses, a partir de 07/07/2026, com cláusula resolutiva. VALOR MENSAL ESTIMADO: R$ 52.592,83 (cinquenta e dois mil quinhentos e noventa e dois reais e oitenta e três centavos). VALOR TOTAL DO CONTRATO: R$ 631.113,96 (seiscentos e trinta e um mil cento e treze reais e noventa e seis centavos). DOTAÇÃO ORÇAMENTÁRIA: 16.10.12.126.4002.2.818.4.4.90.40.00.00.1.500.9001.0. DATA DA LAVRATURA 06/07/2026. VIGÊNCIA: 12 (doze) meses.SIGNATÁRIOS: Sra. Gabriela Manzolli Rowlands Lopes, Coordenadora em Substituição da COTIC da Secretaria Municipal de Educação e Sr. Felipe Luis Del Nero, Diretor Comercial da empresa GEOAMBIENTE SENSORIAMENTO REMOTO LTDA.\nData de Publicação\n28/07/2026\nÍntegra do Contrato (Número do Documento SEI)\n160680706",
+    "titulo": "EXTRATO DO TERMO DE ADITAMENTO Nº 112/SME/2026.TERMO DE CONTRATO Nº 173/SME/2021. PROCESSO ELETRÔNICO Nº 6016.2020/0035464-6. EDITAL DE PREGÃO ELETRÔNICO Nº 39/SME/2021.CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO através da Secretaria Municipal de Educação.CONTRATADA: GEOAMBIENTE SENSORIAMENTO"
+  },
+  "referencia": "Extrato de Aditamento (NP) · doc. 161834907 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n112/SME/2026\nContratado(a)\nGEOAMBIENTE SENSORIAMENTO REMOTO LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n00.033.757/0001-81\nData da Assinatura\n06/07/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE ADITAMENTO Nº 112/SME/2026.TERMO DE CONTRATO Nº 173/SME/2021. PROCESSO ELETRÔNICO Nº 6016.2020/0035464-6. EDITAL DE PREGÃO ELETRÔNICO Nº 39/SME/2021.CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO através da Secretaria Municipal de Educação.CONTRATADA: GEOAMBIENTE SENSORIAMENTO REMOTO LTDA - CNPJ Nº 00.033.757/0001-81. OBJETO: Contratação de empresa para prestação de serviços de licenciamento de interface de programação de aplicativos (API) da Plataforma Google Maps, com acesso à base de imagens de alta resolução e arruamentos com cobertura global, vista da rua, serviços de geolocalização de endereços, geocodificação, roteamento, matriz de distância e de elevação, localização de pontos de interesse e funcionalidade para complementação automática de endereços e/ou pontos de interesse, tanto para ambiente web quanto para aplicações móveis (APPs), através de linguagem para plataforma Android e IOS; serviços técnicos especializados incluindo chave de uso, como também garantia, manutenção, suporte técnico, treinamento e consultoria, durante o período de 12 (doze) meses. OBJETO DO ADITAMENTO: Prorrogação da vigência do Termo de Contrato nº 173/SME/2021, em caráter de excepcionalidade, por 12 (doze) meses, a partir de 07/07/2026, com cláusula resolutiva. VALOR MENSAL ESTIMADO: R$ 52.592,83 (cinquenta e dois mil quinhentos e noventa e dois reais e oitenta e três centavos). VALOR TOTAL DO CONTRATO: R$ 631.113,96 (seiscentos e trinta e um mil cento e treze reais e noventa e seis centavos). DOTAÇÃO ORÇAMENTÁRIA: 16.10.12.126.4002.2.818.4.4.90.40.00.00.1.500.9001.0. DATA DA LAVRATURA 06/07/2026. VIGÊNCIA: 12 (doze) meses.SIGNATÁRIOS: Sra. Gabriela Manzolli Rowlands Lopes, Coordenadora em Substituição da COTIC da Secretaria Municipal de Educação e Sr. Felipe Luis Del Nero, Diretor Comercial da empresa GEOAMBIENTE SENSORIAMENTO REMOTO LTDA.\nData de Publicação\n28/07/2026\nÍntegra do Contrato (Número do Documento SEI)\n160680706",
+  "tipo": "ato",
+  "titulo": "Extrato do termo de aditamento nº 112/SME/2026.termo de contrato nº 173/SME/2021. Processo eletrônico nº 6016.2020/0035464-6. Edital de pregão eletrônico nº 39/SME/2021.contratante: prefeitura do município de são paulo através da secretaria municipal de educação.contratada: geoambiente sensoriamento",
+  "unidade": "Núcleo de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?DBTnCQV2zcIwUzSyM_k7ED_3hGjekd2adno6CCnDkc15bG63p70dzLO9bYrXGsDLChIMZ7eQ6SHj9WyzdVE6ycKowoQDYoAj5UaBuzSmaG-3sXbC62vdyXOPitnP5gdg",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Mexe no dinheiro de uma linha identificada de tecnologia da prefeitura, tirando recursos de desenvolvimento de sistemas, o que tem efeito real mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda tirou R$ 1,37 milhão de verbas para desenvolver sistemas e pagar serviços de TI e colocou esse dinheiro na compra de equipamentos de informática. É uma troca de dinheiro dentro do orçamento, sem anúncio de um novo sistema.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:49-03:00",
+  "data": "2026-07-24",
+  "documento": "161366182",
+  "edicao": "Ano 71 / 180 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao",
+      "desenvolvimento de sistema*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161366182",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "original": {
+    "texto": "PORTARIA SECRETARIA MUNICIPAL DA FAZENDA Nº 189 DE 22 DE JULHO DE 2026\nAbre Crédito Adicional de R$ 1.370.566,44 (um milhão, trezentos e setenta mil quinhentos e sessenta e seis reais e quarenta e quatro centavos) de acordo com a Lei nº 18.377/2025.\nO SECRETÁRIO MUNICIPAL DA FAZENDA SUBSTITUTO, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64.904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da(o) Secretaria Municipal da Fazenda,\nRESOLVE:\nArt. 1º Fica aberto crédito adicional de R$ 1.370.566,44 (um milhão, trezentos e setenta mil quinhentos e sessenta e seis reais e quarenta e quatro centavos), suplementar à seguinte dotação do orçamento vigente:\nCÓDIGO\nNOME\nVALOR\n17.20.04.126.4002.2818\nAquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n44905200.08.1.759.1383.1\nEquipamentos e Material Permanente\nR$ 1.370.566,44\nArt. 2º A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação parcial, em igual importância, da seguinte dotação:\nCÓDIGO\nNOME\nVALOR\n17.20.04.126.4002.1220\nDesenvolvimento de Sistemas de Informação e Comunicação\n44904000.08.1.759.1383.0\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\nR$ 1.370.566,44\nArt. 3º Esta portaria entrará em vigor na data de sua publicação.",
+    "titulo": "PORTARIA SECRETARIA MUNICIPAL DA FAZENDA Nº 189 DE 22 DE JULHO DE 2026"
+  },
+  "referencia": "Portaria · doc. 161366182 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA SECRETARIA MUNICIPAL DA FAZENDA Nº 189 DE 22 DE JULHO DE 2026\nAbre Crédito Adicional de R$ 1.370.566,44 (um milhão, trezentos e setenta mil quinhentos e sessenta e seis reais e quarenta e quatro centavos) de acordo com a Lei nº 18.377/2025.\nO SECRETÁRIO MUNICIPAL DA FAZENDA SUBSTITUTO, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64.904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da(o) Secretaria Municipal da Fazenda,\nRESOLVE:\nArt. 1º Fica aberto crédito adicional de R$ 1.370.566,44 (um milhão, trezentos e setenta mil quinhentos e sessenta e seis reais e quarenta e quatro centavos), suplementar à seguinte dotação do orçamento vigente:\nCÓDIGO\nNOME\nVALOR\n17.20.04.126.4002.2818\nAquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n44905200.08.1.759.1383.1\nEquipamentos e Material Permanente\nR$ 1.370.566,44\nArt. 2º A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação parcial, em igual importância, da seguinte dotação:\nCÓDIGO\nNOME\nVALOR\n17.20.04.126.4002.1220\nDesenvolvimento de Sistemas de Informação e Comunicação\n44904000.08.1.759.1383.0\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\nR$ 1.370.566,44\nArt. 3º Esta portaria entrará em vigor na data de sua publicação.",
+  "tipo": "ato",
+  "titulo": "Portaria secretaria municipal da fazenda nº 189 de 22 de julho de 2026",
+  "unidade": "Divisão de Execução Orçamentária e Financeira",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BI031jH3Syyhz-vHBYLXgnEAtMtFkXn1uLrVK3QMzFRB0PEqjU3BS6cWmimT_D-CqYhq-BDI_6MzaDi-6H2qAZZqUf1aqgKwwM60OqNOCkeA20fyQ5cc6ZiT3TezgDAW",
+  "url_pdf": null,
+  "valor": null
+}

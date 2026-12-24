@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "É uma compra pública de tecnologia na saúde com componente digital, mas de um único equipamento e sem mudança em regras, dados ou serviços digitais da cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde comprou um aparelho para medir o ganho sonoro de aparelhos auditivos, ligado a computador e com armazenamento de dados. É uma compra pontual de um único equipamento, de valor modesto.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:58-03:00",
+  "data": "2026-07-13",
+  "documento": "160860900",
+  "edicao": "Ano 71 / 170 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digitais"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160860900",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Julgamento (NP) · doc. 160860900 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Julgamento (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nPREGÃO ELETRÔNICO nº 90035/2026-CRSSE realizado em 02/07/2026 - Ata integral (Relatório de Julgamento) sei nº 160450999/160451217 anexada ao processo SEI nº 6018.2026/0028686-3Objeto: AQUISIÇÃO DE GANHO DE INSERÇÃOResultado: O Pregoeiro declarou vencedoras as seguintes empresas, por atenderem ao edital e apresentarem preços de acordo com os praticados no mercado, conforme pesquisas juntadas ao processo:AUDISERVICE - ASSISTENCIA DE APARELHOS AUDITIVOS LTDA, CNPJ 00.497.262/0001-03 - proposta e documentação folhas/SEI nº 160450999/160451217ITEM 1 - GANHO DE INSERÇÃO - Sistema de medição do ganho de inserção acústica, para avaliação da amplificação sonora individual. O equipamento deve possuir caixa e amplificador para campo livre. Também deve permitir a análise de aparelhos adutivos; mensuração da RECD e apresentar simuladores de perdas auditivas. Realizar testes automáticos; possuir conexão com PC e capacidade para armazenar os dados. Deve acompanhar o equipamento os seguintes acessórios: fone, microfone, cabos e demais acessórios necessários para o funcionamento do aparelho. Além da descrição básica, deve conter características e/ou informações referentes a(o): Ter fácil manuseio; Ser construído em material compatível, resistente e leve composto de: Gerador de sinais e caixas acústicas; Microfone sonda (miniaturizado e ligado a uma sonda de silicone, para ser inserida no meato acústico externo); Microfone de referência (para comparação do sinal com o microfone sonda, que permita posicionamento próximo à orelha); Unidade microprocessadora; Caixa de prova integrada (câmara anecóica ou test box). Permitir a obtenção da resposta de ressonância da orelha externa (REUR), de oclusão na orelha externa (REOR), do ganho de inserção do AASI (REIR ou REIG), resposta do ganho do AASI-(REAR) e diferença da orelha para o acoplador (RECD); Permitir a obtenção de curvas de ganho do AASI em diferentes níveis de intensidade, bem como a avaliação da amplicação do espectro de fala, permitindo uma avaliação mais precisa de AASI não lineares e digitais e estar de acordo com os padrões ANSI (American National Standard Institute) ou IEC (International Eletrotechinic Commission); Possuir os seguintes sinais disponíveis para teste: Tons puros e warble, na faixa de 200 a 8.000 Hz; Ruído branco (white noise) e ruído de fala (speech noise). Alimentação: 110/220 V - 60 Hz. (01 unidade) - Valor unitário: R$ 77.500,00 (Setenta e sete mil quinhentos reais), valor total: R$ 77.500,00 (Setenta e sete mil quinhentos reais);Valor total do item R$ 77.500,00 (Setenta e sete mil quinhentos reais).Informamos que não houve recurso.\nAnexo I (Número do Documento SEI)\n160812386\nData de Publicação\n13/07/2026",
+  "tipo": "ato",
+  "titulo": "PREGÃO ELETRÔNICO nº 90035/2026-CRSSE realizado em 02/07/2026 - Ata integral (Relatório de Julgamento) sei nº 160450999/160451217 anexada ao processo SEI nº 6018.2026/0028686-3Objeto: AQUISIÇÃO DE GANHO DE INSERÇÃOResultado: O Pregoeiro declarou vencedoras as seguintes empresas, por atenderem ao edi",
+  "unidade": "CRS Sudeste ? Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?8rbVR942eNZdtkxN7MRH2C5FPge4FVMWeV5wJMTsngJuYClExvi1Duje6F6vJsLI5sb9q5HKEj3EZJGoXTuX7Z_AQuY42vTyVx_FbKZ_pwQC6yM7Xryby3Gy4c-pv4Di",
+  "url_pdf": null,
+  "valor": null
+}

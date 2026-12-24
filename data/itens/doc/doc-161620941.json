@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É um contrato de TI com a PRODAM, mas o valor é pequeno, a prorrogação é de rotina e o texto não descreve o uso de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Turismo prorrogou por um ano seu contrato com a PRODAM, empresa de tecnologia da prefeitura, por cerca de R$ 54 mil. O extrato não informa qual serviço de tecnologia é prestado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:49-03:00",
+  "data": "2026-07-24",
+  "documento": "161620941",
+  "edicao": "Ano 71 / 180 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161620941",
+  "orgao_autor": "Secretaria Municipal de Turismo",
+  "referencia": "Extrato de Aditamento (NP) · doc. 161620941 · Secretaria Municipal de Turismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n0112023\nContratado(a)\nEmpresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM S/A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n43076702000161\nData da Assinatura\n23/07/2026\nPrazo do Contrato\n1\nTipo do Prazo\nAno\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO ADITIVO Nº 04 AO CONTRATO Nº 011/2023 - SMTUR PROCESSO Nº: 6076.2023/0000392-7 CONTRATANTE: Secretaria Municipal de Turismo - SMTURCONTRATADA: Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM S/A OBJETO: Prorrogação contratual. VALOR DO ADITAMENTO: R$ 53.979,12 (cinquenta e três mil, novecentos e setenta e nove reais e doze centavos). SIGNATÁRIOS:a) Giselly Vieira dos Santos - Chefe de Gabinete Substituta - Secretaria Municipal de Turismo - SMTURb) Francisco de Padovan Forbes - Diretor Presidente - PRODAM S/Ac) Tiago Miguel da Silva Luz - Diretor de Administração e Finanças - PRODAM S/A VIGÊNCIA: 25/07/2026 a 24/07/2027DATA DA ASSINATURA: 23/07/2026\nData de Publicação\n24/07/2026\nÍntegra do Contrato (Número do Documento SEI)\n161225902",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO ADITIVO Nº 04 AO CONTRATO Nº 011/2023 - SMTUR PROCESSO Nº: 6076.2023/0000392-7 CONTRATANTE: Secretaria Municipal de Turismo - SMTURCONTRATADA: Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM S/A OBJETO: Prorrogação contratual. VALOR DO ADITAMENTO",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Q95CcYWg9sXSV5GLW-oD-i9ngNytnkPrxZPKVnKDyVQp2GeSTYG7ukXzc_G-IcI1zOgFYE4p2YfKJxAXZ9KgTriwl2msXbrL1Qj6th7mPeYOQ3WJCaSeKAeQgUJnWXzH",
+  "url_pdf": null,
+  "valor": null
+}

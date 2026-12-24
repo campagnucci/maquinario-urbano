@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de infraestrutura de rede de TI pelo poder público, mas é uma manutenção de rotina sem mudança relevante em dados pessoais ou serviços ao público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Desenvolvimento Econômico e Trabalho ajustou um contrato com a Prodam para a rede de internet que liga suas unidades. Foram reduzidos os equipamentos maiores e acrescido um equipamento menor, e o valor mensal caiu de R$ 21.546 para R$ 20.638.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:04-03:00",
+  "data": "2026-07-14",
+  "documento": "160928519",
+  "edicao": "Ano 71 / 171 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160928519",
+  "orgao_autor": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "referencia": "Extrato de Aditamento (NP) · doc. 160928519 · Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n07/2024/SMDET\nContratado(a)\nEmpresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP-S.A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n43.076.702/0001-61\nData da Assinatura\n26/06/2026\nPrazo do Contrato\n20/12/2024 à 20/10/2026\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nExtrato Aditamento 2º Processo Administrativo: 6064.2024/0000870-4 Contrato: 07/2024/SMDET Contratante: Secretaria Municipal de Desenvolvimento Econômico e Trabalho, CNPJ 04.537.740/0001-12 Contratada: Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP - S.A., CNPJ 43.076.702/0001-61 Objeto contratual: Prestação de Serviços de Comunicação de Dados - SD-WAN, pela PRODAM, atendendo as necessidades de SMDET. Objeto do aditamento: Aumento e Redução de Recursos para o Serviços de Comunicação de Dados - SD WAN, no contrato 07/2024/SMDET, até o seu vencimento em 20/10/2026, para continuidade da Prestação de Serviços de Sistemas de Informação e Infraestrutura. Fundamentação legal: Art. 124, inciso I, alínea \"a\" c/c Art. 125. Vigência: 20/12/2024 à 20/10/2026. Cláusula Primeira - Do Objeto: Consiste na supressão e acréscimo ao Contrato 07/2024/SMDET; Da Supressão: Serviço: 12.074.00006.00 - disponibilização de equipamento cpe-sd-wan tipo 2 (para locais até 150 usuários e throughput de 300 mbps simultâneo nos serviços de segurança). DE: 3 unidades PARA: 2 unidades - SOLUÇÕES DE SERVIÇOS DE COMUNICAÇÃO. Do Acréscimo: Serviço: 12.074.00005.00 - disponibilização de equipamento cpe-sd-wan tipo 1 (para locais até 50 usuários e throughput de 150 mbps simultâneo nos serviços de segurança). DE: 6 unidades PARA: 7 unidades. Cláusula Segunda - Do valor e da Dotação Orçamentária: Valor mensal estimado do contrato passará de R$ 21.546,39 (vinte e um mil quinhentos e quarenta e seis reais e trinta e nove centavos), para R$ 20.638,43 (vinte mil seiscentos e trinta e oito reais e quarenta e três centavos), sendo que o valor total estimado passará de R$ 237.010,29 (duzentos e trinta e sete mil dez reais e vinte e nove centavos) para o valor total estimado de R$ 232.470,49 (duzentos e trinta e dois mil quatrocentos e setenta reais e quarenta e nove centavos). O que equivale a redução de 1.92% do valor inicial contratado. Dotação orçamentária: 30.10.11.126.3024.2171.33904000.00. Ficam ratificadas as demais cláusulas e condições do Termo de Contrato 07/2024/SMDET. Data de assinatura: 26/06/2026. Signatários: Rodrigo Hayashi Goulart, Secretaria Municipal de Desenvolvimento Econômico e Trabalho - SMDET; Thiago Miguel da Silva Luz e Luciano Felipe de Paula Capato, Diretores, DRM e Administração e Finanças, Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP - S.A.\nData de Publicação\n14/07/2026\nÍntegra do Contrato (Número do Documento SEI)\n159951711",
+  "tipo": "ato",
+  "titulo": "Extrato Aditamento 2º Processo Administrativo: 6064.2024/0000870-4 Contrato: 07/2024/SMDET Contratante: Secretaria Municipal de Desenvolvimento Econômico e Trabalho, CNPJ 04.537.740/0001-12 Contratada: Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP - S.A., CN",
+  "unidade": "Núcleo de Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Zz2VXxQBOxx8C5fYXJk-wzdIvnVIJjp4JiRr8T0HMYK1nqaxlCTLyRpqBEpt_9aNPs5lDxegX3KJpc4vfHubPz435Qp3pkdXzoWoRWbCtep-Qnu8qPM9lyijcQHXZizx",
+  "url_pdf": null,
+  "valor": null
+}

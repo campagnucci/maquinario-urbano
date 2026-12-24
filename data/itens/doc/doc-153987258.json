@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI pelo poder público, mas genérica e sem detalhes sobre dados, sistemas ou uso de tecnologia que afetem a população, por isso fica no radar como baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A SPCINE, empresa de cinema e audiovisual da prefeitura, autorizou o pagamento de cerca de R$ 244 mil a uma empresa de informática por um serviço de tecnologia da informação. O documento não detalha o que o serviço faz.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:11:06-03:00",
+  "data": "2026-07-29",
+  "documento": "153987258",
+  "edicao": "Ano 71 / 185 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153987258",
+  "orgao_autor": "Empresa de Cinema e Audiovisual de São Paulo",
+  "referencia": "Despacho Autorizatório · doc. 153987258 · Empresa de Cinema e Audiovisual de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I -À vista dos elementos contidos no presente processo, em especial as informações em docs 153275825 e 153275845 que adoto como razão de decidir, observadas as formalidades legais e cautelas de estilo com fundamento na Lei Federal nº 13.303/2016 AUTORIZO a emissão da (s) Nota (s) de Reserva (s) e da (s) Nota (s) de Empenho (s) em favor da BNP SERVIÇOS DE INFORMATICA LTDA ME, inscrita no CNPJ sob o nº 00.454.453/0001-98, referente ao pagamento do serviço de T.I. no valor estimado de R$ 244.800,00 (duzentos e quarenta e quatro mil e oitocentos reais), onerando a dotação orçamentária 15.10.13.126.4001.2.171.33904000.09.1.501.9001.0, e demais empenhamentos e cancelamentos que vierem a ocorrer no exercício de 2026, onerando a mesma dotação, respeitando-se o princípio da anualidade\nII - O controle de execução será exercido pelos servidores JOSÉ MANUEL JORGE DOS SANTOS X124717 na qualidade de Gestor e GABRIELA DOS SANTOS LIMA X496574 na qualidade de Fiscal.\nIII - PUBLIQUE-SE; encaminhando-se, a seguir, à SPCINE/ADM-TI, para adoção das providências subsequentes cabíveis e após à SPCINE/CONT.",
+  "tipo": "ato",
+  "titulo": "I -À vista dos elementos contidos no presente processo, em especial as informações em docs 153275825 e 153275845 que adoto como razão de decidir, observadas as formalidades legais e cautelas de estilo com fundamento na Lei Federal nº 13.303/2016 AUTORIZO a emissão da (s) Nota (s) de Reserva (s) e da",
+  "unidade": "Administrativo",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?aPYSDzig-8uvU0HbbQ7OL19tQu9GTFNEmE1gM1Bguvh0NpmcaUs8h9bDxB9BkXrfhdaBtPLKCKsdixG6TDexNwYi10W_AuUksW5Ncp2ZU0MS0Pv_HFS06Jbg8OppjAq_",
+  "url_pdf": null,
+  "valor": null
+}

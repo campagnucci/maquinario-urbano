@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata da governança de um sistema de software da prefeitura, mas é só uma troca de integrante sem mudança de regras, dados ou gastos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda incluiu mais um servidor no grupo que coordena o Sistema de Gestão de Débitos Municipais (GDM), mantido pela PRODAM. A mudança apenas troca integrantes e não altera regras do sistema.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:58-03:00",
+  "data": "2026-07-13",
+  "documento": "160844424",
+  "edicao": "Ano 71 / 170 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160844424",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "original": {
+    "texto": "ATOS E DESPACHOS DO GABINETE\nPORTARIA SF Nº 185, DE 08 DE JULHO DE 2026\nAltera a Portaria SF nº 137, de 29 de maio de 2026, que constituiu o Grupo de Trabalho para governança e coordenação estratégica, no âmbito desta Secretaria, das iniciativas relacionadas a Sistema de Gestão de Débitos Municipais - GDM, mantido pela Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP.\nO SECRETÁRIO MUNICIPAL DA FAZENDA SUBSTITUTO, no uso de suas atribuições legais,\nRESOLVE:\nArt. 1º O artigo 2º da Portaria SF nº 137, de 29 de maio de 2026, passa a vigorar acrescido do inciso VIII, com a seguinte redação:\n\"Art. 2º ...........................................\n...........................................\nVIII - Lair Cesar Figueiredo Pirajá Filho, RF 816.809-1 (SUTEM).\"\nArt. 2º Esta Portaria entrará em vigor na data de sua publicação.\nPublicação referente ao doc. SEI! nº 160638138",
+    "titulo": "ATOS E DESPACHOS DO GABINETE"
+  },
+  "referencia": "Portaria · doc. 160844424 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "ATOS E DESPACHOS DO GABINETE\nPORTARIA SF Nº 185, DE 08 DE JULHO DE 2026\nAltera a Portaria SF nº 137, de 29 de maio de 2026, que constituiu o Grupo de Trabalho para governança e coordenação estratégica, no âmbito desta Secretaria, das iniciativas relacionadas a Sistema de Gestão de Débitos Municipais - GDM, mantido pela Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP.\nO SECRETÁRIO MUNICIPAL DA FAZENDA SUBSTITUTO, no uso de suas atribuições legais,\nRESOLVE:\nArt. 1º O artigo 2º da Portaria SF nº 137, de 29 de maio de 2026, passa a vigorar acrescido do inciso VIII, com a seguinte redação:\n\"Art. 2º ...........................................\n...........................................\nVIII - Lair Cesar Figueiredo Pirajá Filho, RF 816.809-1 (SUTEM).\"\nArt. 2º Esta Portaria entrará em vigor na data de sua publicação.\nPublicação referente ao doc. SEI! nº 160638138",
+  "tipo": "ato",
+  "titulo": "Atos e despachos do gabinete",
+  "unidade": "Coordenadoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?WOaOuDAMYe6zlqoXexhsQbOG46aqbI62dzQxCu8Wqk-bh5aNrNME0pJEcar4YbAHZl1oxJ0RgsAwmOvIWCirPFPy76LvCmq5fIZKr3axHMdeNZ9XoBlZDawVqilt3_-M",
+  "url_pdf": null,
+  "valor": null
+}

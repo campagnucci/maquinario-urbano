@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata da estrutura de proteção de dados pessoais dentro de um órgão da prefeitura, então entra no radar como efeito real mas limitado, sem mudança direta de serviços.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Subprefeitura de Pinheiros nomeou uma pessoa responsável por cuidar dos dados pessoais que o órgão recolhe, com um substituto para os períodos de ausência. O contato dessa pessoa deve ser publicado no site da subprefeitura.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:42-03:00",
+  "data": "2026-07-23",
+  "documento": "160483773",
+  "edicao": "Ano 71 / 178 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160483773",
+  "orgao_autor": "Subprefeitura de Pinheiros",
+  "referencia": "Portaria · doc. 160483773 · Subprefeitura de Pinheiros",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria nº 24/SUB-PI/GAB/2026\nDesigna o Encarregado pelo Tratamento de Dados Pessoais no âmbito da SUBPREFEITURA DE PINHEIROS.\nYGOR LUCAS GOMES DA COSTA, Subprefeito de Pinheiros, no uso de suas atribuições legais e regulamentares,\nCONSIDERANDO o disposto nos Arts. 23, III, e 41 da Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD) e nos Arts. 5º e 10, I, do Decreto Municipal nº 59.767/2020, que estabelecem a obrigatoriedade de indicação de Encarregado pelo Tratamento de Dados Pessoais pelos órgãos e entidades da Administração Pública Municipal,\nRESOLVE:\nArt. 1º Designar TATIANE APARECIDA MORENO HAHNE LATORRE, RF: 931.668.0, como Encarregado pelo Tratamento de Dados Pessoais no âmbito desta Subprefeitura de Pinheiros.\nParágrafo único. Nas ausências, impedimentos, vacâncias e demais afastamentos legais do Encarregado, a função será exercida por CARLOS DANIEL RIBEIRO DA SILVA, RF: 951.672.7, como substituto.\nArt. 2º Cabe ao encarregado as competências previstas no art. 6º do Decreto nº 59.767, de 2020.\nArt. 3º A identidade e as informações de contato do Encarregado e de seu substituto deverão ser divulgadas publicamente no sítio eletrônico da Subprefeitura de Pinheiros.\nArt. 4° Esta Portaria entrará em vigor na data de sua publicação.",
+  "tipo": "ato",
+  "titulo": "Portaria nº 24/SUB-PI/GAB/2026",
+  "unidade": "Gabinete do Subprefeito",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?qGrY7zUZgJdN1ECvXPFUxxYGyx2AaMgIbg5QBeIAJ-I2afaN8ha-ISxKXMSk2VgS1f4bvFpcRaruu9K76cwU5v-tRH6WJKL-EqR62l7uXNtFRxl2tCnT1ishCtH2tJSp",
+  "url_pdf": null,
+  "valor": null
+}

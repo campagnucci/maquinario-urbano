@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Traz compras rotineiras de telefonia, impressoras e computadores, tecnologia comum de escritório, sem vigilância, dados pessoais ou inteligência artificial.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Sé publicou a lista de compras e serviços de junho de 2026, com contratos de telefonia móvel e aluguel de equipamentos. Também constam cancelamentos de 2026, entre eles locação de computadores, impressoras e serviços de tecnologia da informação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:58-03:00",
+  "data": "2026-07-13",
+  "documento": "160661985",
+  "edicao": "Ano 71 / 170 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "computador*",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160661985",
+  "orgao_autor": "Subprefeitura Sé",
+  "referencia": "Demonstrativo de Compras · doc. 160661985 · Subprefeitura Sé",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Demonstrativo de Compras",
+  "texto": "São Paulo, 06 de julho de 2026.\nSUPERVISÃO DE FINANÇAS\nDemonstrativo de Compras Efetuadas e dos Serviços contratados pela Sub-SÉ relativo ao mês de junho/26, de acordo com artigo 16 da Lei 8.666/93 e artigo 116 LOMSP - 49.10\nN.E TIPO DE EMPENHO FORNECEDOR/OBJETO PREÇO\nSERVIÇOS\n09/06/2026 61319/2026 E TIM S A Telefonia Móvel 24.637,32\n11/06/2026 61564/2026 O ALMERIO DA SILVA JUNIOR CCD- Pq Vulto Manut Bens Móveis Conserv Adapt Bens Imóveis Art 2.000,00\n30/06/2026 69433/2026 G HIDRO JUNIOR MANUTENCAO COMERCIO E SERVICO Outras Máquinas e Equipamentos 15.014,40\n30/06/2026 69439/2026 E HIDRO JUNIOR MANUTENCAO COMERCIO E SERVICO Outras Máquinas e Equipamentos 1.299,05\n30/06/2026 69470/2026 E MULTISERVICE NACIONAL DE SERVICOS EIRELI Limpeza de Ambientes 6.003,60\n30/06/2026 69507/2026 E MULTISERVICE NACIONAL DE SERVICOS EIRELI Serviços de Copa e Cozinha 728,40\nTotal dos serviços: 49.682,77\nMATERIAIS\n30/06/2026 69715/2026 G DISTRIBUIDORA DE SUPRIMENTOS ETICA LTDA Diversos Materiais de Expediente 3.465,50\nTotal dos materiais: 3.465,50\nCANCELAMENTOS\n27/01/2026 10044/2026 G ACJS SANEAMENTO E CONTROLE AMBIENTAL LTDA Limpeza de Reservatórios de Água 2.502,97\n28/01/2026 11472/2026 E TURBO SYSTEM COMERCIO REPRESENTACOES E SERVICOS LTDA Coffee Break 96.313,50\n28/01/2026 11488/2026 E TURBO SYSTEM COMERCIO REPRESENTACOES E SERVICOS LTDA Coffee Break 11.922,13\n28/01/2026 11634/2026 G BON GOURMET SERVICOS LTDA Serviços de Recepção e Portaria 43.931,88\n28/01/2026 11634/2026 G BON GOURMET SERVICOS LTDA Serviços de Recepção e Portaria 147.888,00\n28/01/2026 11669/2026 E BON GOURMET SERVIÇOS LTDA serviços de Recepção e Portaria 9740,56\n05/02/2026 16826/2026 E COMPANHIA DE SANEAMENTO BASICO DO ESTADO DE SAO PAULO SABESP Água e Esgoto 14.400,00\n05/02/2026 17027/2026 G FND TELECOMUNICACAO LTDA ocação de Equipamentos - Computadores 13.406,85\n06/02/2026 17384/2026 E ELETROPAULO METROPOLITANA ELETRICIDADE DE SAO PAULO SA Energia Elétrica de Prédios Públicos 48.000,00\n11/03/2026 31441/2026 O ALMERIO DA SILVA JUNIOR CCD- Pq Vulto Manut Bens Móveis Conserv Adapt Bens Imóveis Art2ºL10513 1.073,12\n13/04/2026 41562/2026 O ALMERIO DA SILVA JUNIOR CCD- Pq Vulto Manut Bens Móveis Conserv Adapt Bens Imóveis Art2ºL10513 3.413,88\n05/05/2026 51065/2026 G MULTISERVICE NACIONAL DE SERVICOS EIRELI Limpeza de Ambientes 68.555,16\n11/05/2026 52570/2026 G IMPORTINVEST IMPORTACAO E COMERCIO LTDA Locação de Equipamentos - Impressoras 13.406,85\n14/05/2026 55304/2026 G LICENTECH GLOBAL TECHNOLOGIES 002 LTDA Outros Serviços de Tecnologia da Informação e Comunicação - PJ 27.760,00\n20/05/2026 56619/2026 E HIPLAN CONSTRUCOES E SERVICOS DE MANUTENCAO URBANA LTDA Pintura de Superfícies Pichadas 1.719,21\nTotal Cancelado: R$ 504.034,11",
+  "tipo": "ato",
+  "titulo": "São Paulo, 06 de julho de 2026.",
+  "unidade": "Unidade Técnica de Controle Orçamentário",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?cG17g1D1zuPSL7sHI1bNUobYJ6zF6QKdIyTfTwjRnyM0GH1QxeJoF1mYunbniJDIHCD9rRMsaRkZNcLTaFNws_Pil1eISlCR6IYoO6UhTR287RqZpNyxCRpTfzNjP_mY",
+  "url_pdf": null,
+  "valor": null
+}

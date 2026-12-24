@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI da prefeitura, mas se trata de infraestrutura de rede interna de baixo valor e sem efeito direto sobre os dados ou serviços dos cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Agência Reguladora de Serviços Públicos autorizou a compra direta, de R$ 62 mil, de equipamentos de rede da empresa Clear Tecnologia da Informação. São switches, cabos e itens de segurança para modernizar a rede interna do órgão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:10:31-03:00",
+  "data": "2026-07-21",
+  "documento": "151232162",
+  "edicao": "Ano 71 / 176 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151232162",
+  "orgao_autor": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "original": {
+    "texto": "I - DESPACHO DIRETORIA COLEGIADA\nÀ vista dos elementos constantes do processo, notadamente as manifestações da Superintendência Administrativa e Financeira, por meio do Setor de Licitação e Contratos (docs. 149386981, 149396109 e 150164921) e da Gerência de Contabilidade, Orçamento e Finanças (doc. 150982560), bem como da Superintendência Jurídica (doc. 151231086), os quais se acolhem como razão de decidir, no exercício das atribuições delegadas pelo art. 10 da Lei Municipal nº 17.433/2020 c.c inciso XII, art. 6º do Decreto Municipal nº 61.425/2022, AUTORIZA-SE, com fulcro no art. 56, § 1º, inciso III, do Decreto Municipal nº 62.100/2022, a contratação direta em decorrência de procedimento fracassado, da empresa CLEAR TECNOLOGIA DA INFORMAÇÃO S.A., pessoa jurídica de direito privado, inscrita no CNPJ sob o nº 30.088.923/0001-08, tendo por objeto o fornecimento de switches de acesso e de distribuição, transceptores ópticos, cabos DAC e equipamentos de gestão e segurança de rede virtual, bem como a prestação dos correspondentes serviços de garantia estendida, visando à modernização da infraestrutura de rede cabeada da Agência, pelo valor total de R$ 62.353,79 (sessenta e dois mil, trezentos e cinquenta e três reais e setenta e nove centavos).\nII - DESPACHO DIRETOR-PRESIDENTE\n1. No exercício das atribuições a mim conferidas pelo art. 9º da Lei Municipal nº 17.433/2020 c.c. inciso X, art. 12 do Decreto Municipal nº 61.425/2022, AUTORIZA-SE, em consequência do Despacho Autorizatório da Diretoria Colegiada da SP Regula, a emissão da correspondente Nota de Empenho em nome da credora mencionada acima para suportar as despesas, onerando a dotação orçamentária nº 33.10.15.126.4002.2.818.44905200.06.2.501.9001.1 - Aquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação - Equipamentos e Material Permanente, conforme a Nota de Reserva nº 56/2026, respeitando-se o princípio da anualidade.\n2. DESIGNAM-SE, para fins de gestão e fiscalização da contratação, em conformidade com o disposto na Lei Federal nº 14.133/2021 e no Decreto Municipal nº 62.100/2022, o empregado Alexandre Augusto Gorgulho Lamelas (RF 000105), na qualidade de fiscal titular/responsável pelo recebimento, e o empregado Carlos Henrique Araujo Alves (RF 000151), na qualidade de fiscal suplente.\nIII - PROVIDÊNCIAS POSTERIORES\n1. Publique-se e, em seguida, à SAF/GCOF, para as devidas providências subsequentes, seguindo à SAF/LIC.",
+    "titulo": "I - DESPACHO DIRETORIA COLEGIADA"
+  },
+  "referencia": "Despacho · doc. 151232162 · Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I - DESPACHO DIRETORIA COLEGIADA\nÀ vista dos elementos constantes do processo, notadamente as manifestações da Superintendência Administrativa e Financeira, por meio do Setor de Licitação e Contratos (docs. 149386981, 149396109 e 150164921) e da Gerência de Contabilidade, Orçamento e Finanças (doc. 150982560), bem como da Superintendência Jurídica (doc. 151231086), os quais se acolhem como razão de decidir, no exercício das atribuições delegadas pelo art. 10 da Lei Municipal nº 17.433/2020 c.c inciso XII, art. 6º do Decreto Municipal nº 61.425/2022, AUTORIZA-SE, com fulcro no art. 56, § 1º, inciso III, do Decreto Municipal nº 62.100/2022, a contratação direta em decorrência de procedimento fracassado, da empresa CLEAR TECNOLOGIA DA INFORMAÇÃO S.A., pessoa jurídica de direito privado, inscrita no CNPJ sob o nº 30.088.923/0001-08, tendo por objeto o fornecimento de switches de acesso e de distribuição, transceptores ópticos, cabos DAC e equipamentos de gestão e segurança de rede virtual, bem como a prestação dos correspondentes serviços de garantia estendida, visando à modernização da infraestrutura de rede cabeada da Agência, pelo valor total de R$ 62.353,79 (sessenta e dois mil, trezentos e cinquenta e três reais e setenta e nove centavos).\nII - DESPACHO DIRETOR-PRESIDENTE\n1. No exercício das atribuições a mim conferidas pelo art. 9º da Lei Municipal nº 17.433/2020 c.c. inciso X, art. 12 do Decreto Municipal nº 61.425/2022, AUTORIZA-SE, em consequência do Despacho Autorizatório da Diretoria Colegiada da SP Regula, a emissão da correspondente Nota de Empenho em nome da credora mencionada acima para suportar as despesas, onerando a dotação orçamentária nº 33.10.15.126.4002.2.818.44905200.06.2.501.9001.1 - Aquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação - Equipamentos e Material Permanente, conforme a Nota de Reserva nº 56/2026, respeitando-se o princípio da anualidade.\n2. DESIGNAM-SE, para fins de gestão e fiscalização da contratação, em conformidade com o disposto na Lei Federal nº 14.133/2021 e no Decreto Municipal nº 62.100/2022, o empregado Alexandre Augusto Gorgulho Lamelas (RF 000105), na qualidade de fiscal titular/responsável pelo recebimento, e o empregado Carlos Henrique Araujo Alves (RF 000151), na qualidade de fiscal suplente.\nIII - PROVIDÊNCIAS POSTERIORES\n1. Publique-se e, em seguida, à SAF/GCOF, para as devidas providências subsequentes, seguindo à SAF/LIC.",
+  "tipo": "ato",
+  "titulo": "I - despacho diretoria colegiada",
+  "unidade": "Superintendência Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?lgS-iAHBBjPaX5lSSq5ERNzc-vVTgGnr4tbSKooQhSXNLm0mo84D6mkEUXLI8dbrkzYo2waiizTO5zuENnLKNY_ecG4qBa0ukdUZ-BcxHpwXK4ijtDXlFRGFKyU90JlS",
+  "url_pdf": null,
+  "valor": null
+}

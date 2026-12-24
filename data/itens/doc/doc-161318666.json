@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "A compra cria uma nova capacidade de vigilância aérea da população pela equipe de segurança de um órgão público, mesmo com valor pequeno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Companhia Metropolitana de Habitação vai comprar um drone profissional com duas baterias, por cerca de R$ 34 mil, para a equipe de segurança fazer monitoramentos aéreos. Isso cria uma nova forma de a prefeitura observar áreas da cidade de cima, e o despacho não diz quais locais serão filmados nem como as imagens serão guardadas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:11:06-03:00",
+  "data": "2026-07-29",
+  "documento": "161318666",
+  "edicao": "Ano 71 / 185 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "drone*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161318666",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorização · doc. 161318666 · Companhia Metropolitana de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "São Paulo, 17 de julho de 2026.\nDESPACHO\nÀ vista do constante no Processo SEI nº 7610.2026/00001341-8, AUTORIZO, a aquisição de 01 (um) Drone Profissional Multirrotor DJI MATRICE 4E e 02 (duas) Baterias para Drone DJI MATRICE 4E, conforme quadro demonstrativo e proposta (159552113),que serão utilizados em monitoramentos aéreos realizados pelos funcionários da GSEGU, nos termos do inciso II, artigo 29 da Lei nº 13.303/2016. Em decorrência, emita-se a Nota de Empenho no valor de R$ 34.140,00 (trinta e quatro mil, cento e quarenta reais), em favor da empresa BS SOLUÇÕES AGROAMBIENTAIS LTDA, inscrita no CNPJ 30.680.041/0001-37, onerando a dotação orçamentária nº 83.10.16.122.3024.2.100.4.4.90.52.00.09.1.501.9001.1.\nQuantidade\nDescrição\nValor Unitário\n01 unid.\nDrone DJI Matrice 4E\nR$ 30.240,00\n02 unid.\nBateria para Drone DJI Matrice 4E\nR$ 1.950,00",
+  "tipo": "ato",
+  "titulo": "São Paulo, 17 de julho de 2026.",
+  "unidade": "Gerência de Serviço Administrativo",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?TrDXa89ekxqctxjC-UJfZLESqgzxK-38HEF-4VhrI3OJwXEMqmEpHNgOoROxOfPyWPXHVM4ADFSls60BhDbwJU0E3xpJfAL_wXW-hnzzMVU8dgEAkPMcxn1Fq9W-2gvc",
+  "url_pdf": null,
+  "valor": null
+}

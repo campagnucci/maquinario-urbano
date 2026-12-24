@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata da estrutura de proteção de dados pessoais dentro da prefeitura, o que é tema do radar, mas é um ato administrativo de designação e não muda regras nem práticas de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Casa Civil da Prefeitura escolheu uma servidora responsável por cuidar dos dados pessoais que o órgão usa, com uma substituta para os períodos de ausência. Quem precisar tirar dúvidas ou fazer reclamações sobre dados nesse órgão deve procurar essa encarregada, cujos contatos precisam ser divulgados no site da Casa Civil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:34-03:00",
+  "data": "2026-07-03",
+  "documento": "160485911",
+  "edicao": "Ano 71 / 166 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160485911",
+  "orgao_autor": "Gabinete do Prefeito",
+  "referencia": "Portaria · doc. 160485911 · Gabinete do Prefeito",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria CASA CIVIL 03, de 02 de julho de 2026\nProcesso SEI 6010.2025/0002786-2\nDesigna o Encarregado pelo Tratamento de Dados Pessoais no âmbito da Casa Civil, do Gabinete do Prefeito.\nPAULO JESUS FRANGRE, Secretário Municipal da Casa Civil, usando das atribuições que lhe são conferidas por lei,\nCONSIDERANDO o disposto nos artigos 23, inciso III, e 41 da Lei Federal nº 13.709, 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais - LGPD) e nos artigos 5º e 10 do Decreto nº 59.767, de 15 de setembro de 2020, que estabelecem a obrigatoriedade de indicação de Encarregado pelo Tratamento de Dados Pessoais pelos órgãos e entidades da Administração Pública Municipal;\nRESOLVE:\nArt. 1º Designar Patrícia Marques dos Santos, RF 844.104.9, como Encarregada pelo Tratamento de Dados Pessoais no âmbito desta Casa Civil.\nParágrafo único. Nas ausências, impedimentos, vacâncias e demais afastamentos legais do Encarregado, a função será exercida por Roberto de Oliveira Fernandes, RF 942.774.1, como substituto.\nArt. 2º Cabe ao encarregado exercer as competências previstas no art. 6º do Decreto nº 59.767, de 15 de setembro de 2020.\nArt. 3º A identidade e as informações de contato do Encarregado e de seu substituto deverão ser divulgadas publicamente no sítio eletrônico da Casa Civil.\nArt. 4° Esta Portaria entra em vigor na data de sua publicação.\nCASA CIVIL, aos 02 de junho de 2026.\nPAULO JESUS FRANGRE\nSecretário da Casa Civil\no seguinte documento público integra este ato 159251912",
+  "tipo": "ato",
+  "titulo": "Portaria CASA CIVIL 03, de 02 de julho de 2026",
+  "unidade": "Casa Civil",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?WOx983Wu46OBIdNrW2VpMjDAHmj2F8LPgK0DHkkg_y9UJN3ZrNo8sTrbx_n3FoI7klnwWMfLT8CHka_h68pOpmbppCVMqsNipgUzxl0K6-osno5C9rsNhUIc3fFvqAB0",
+  "url_pdf": null,
+  "valor": null
+}

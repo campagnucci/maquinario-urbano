@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "O sorteio trata dados pessoais de milhões de contribuintes cadastrados nas notas fiscais eletrônicas, o que justifica acompanhar, mesmo que o efeito seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A prefeitura fez o sorteio 179 do Nota Fiscal Paulistana, com mais de 3 milhões de bilhetes ligados a quem pediu nota com CPF. A portaria também usa um código de verificação (hash) para garantir que a lista de titulares não foi alterada.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:24-03:00",
+  "data": "2026-07-01",
+  "documento": "160175600",
+  "edicao": "Ano 71 / 164 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "algoritm*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160175600",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Portaria · doc. 160175600 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria SF/SUREM nº 36, de 26 de junho de 2026\nDispõe sobre o sorteio de prêmios para tomador de serviço identificado na NFS-e\nO SUBSECRETÁRIO DA RECEITA MUNICIPAL , no uso das atribuições que lhe são conferidas por lei, e considerando o disposto no artigo 3º-A da Lei nº 14.097/2005, e no artigo 8°, I, a, da Instrução Normativa SF/SUREM nº 09, de 01 de agosto de 2011,\nRESOLVE:\nArt. 1º Para o sorteio número 179 do Programa Nota Fiscal Paulistana, foram gerados 3.222.118 bilhetes eletrônicos, os quais podem ser consultados no endereço eletrônico http://notadomilhao.prefeitura.sp.gov.br.\nParágrafo único. Com o objetivo de assegurar a integridade do arquivo eletrônico que contém a relação de todos os números dos bilhetes e seus respectivos titulares, foi gerado o hash 8ffb59b77bb948ada14e6d41b7d29562.\nArt. 2º O código hash mencionado no artigo 1° refere-se à codificação gerada pelo algoritmo público denominado Message Digest Algorithm 5 - MD5.\nArt. 3º Esta Portaria entrará em vigor na data da sua publicação.\nThiago Rubio Salvioni\nSubsecretário da Receita Municipal",
+  "tipo": "ato",
+  "titulo": "Portaria SF/SUREM nº 36, de 26 de junho de 2026",
+  "unidade": "Subsecretaria da Receita Municipal",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?J9CK1_KPg2GPAFtqdFLDfhz176rvAYB1T7hCdHHz1DEfj5XYbEH6JzldaCSENW0R0oGn1WLOxiVo0gO7Aa8LHLUnQvWepZwfrFBTTQEe7ROOWdQ6EOKuivn1kwpxwgh3",
+  "url_pdf": null,
+  "valor": null
+}

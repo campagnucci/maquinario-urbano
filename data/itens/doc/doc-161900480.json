@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "É uma compra de dispositivo médico com componente eletrônico na saúde, mas se trata de um ato de rotina de registro de preços, com impacto limitado para os usuários e sem dados pessoais tratados em larga escala.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde homologou um pregão para registro de preços de sensores de monitoramento contínuo de glicose, usados para atender uma decisão judicial. O processo foi devolvido à área técnica para ser refeito.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:11:06-03:00",
+  "data": "2026-07-29",
+  "documento": "161900480",
+  "edicao": "Ano 71 / 185 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161900480",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Homologação (NP) · doc. 161900480 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Homologação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nHOMOLOGAÇÃO PREGÃO ELETRÔNICO - PROCESSO Nº 6018.2026/0075785-8 - PREGÃO ELETRÔNICO: 118/2026/SMS.G - OBJETO: REGISTRO DE PREÇOS PARA O FORNECIMENTO DE SENSOR GUARDIAN 4 MMT 7040C8 - AÇÃO JUDICIAL. Informamos que a homologação do procedimento licitatório do Pregão Eletrônico referido, se encontra juntado em seu processo sob SEI 161898963. Após encaminhe-se para ciência da área técnica com retorno à SMS/CG/CPL-8, para prosseguimento e providências quanto ao reprocessamento do pregão eletrônico.\nAnexo I (Número do Documento SEI)\n161898963\nData de Publicação\n29/07/2026",
+  "tipo": "ato",
+  "titulo": "HOMOLOGAÇÃO PREGÃO ELETRÔNICO - PROCESSO Nº 6018.2026/0075785-8 - PREGÃO ELETRÔNICO: 118/2026/SMS.G - OBJETO: REGISTRO DE PREÇOS PARA O FORNECIMENTO DE SENSOR GUARDIAN 4 MMT 7040C8 - AÇÃO JUDICIAL. Informamos que a homologação do procedimento licitatório do Pregão Eletrônico referido, se encontra ju",
+  "unidade": "Comissão Permanente de Licitação-8",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?8CnB11W0J4MWCWtiRlMG19zBgxP0YaM0KyfPTyelvqV5myCu9ZwipArUgoGxs1FwdjRdYDOYx9JNhJoDg4LBq6gfp0dKAKZvR78ZnGayJkkfLYP2Cb2LHZcM2Kiy1JBC",
+  "url_pdf": null,
+  "valor": null
+}

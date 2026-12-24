@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É pagamento de dívida de tecnologia do poder público, com valor alto, mas o despacho não descreve o serviço, então o efeito sobre a cidade é limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana reconhece e manda pagar cerca de R$ 273 mil à PRODAM, empresa de tecnologia da prefeitura, por notas fiscais de serviços anteriores. O texto não detalha qual serviço de tecnologia foi prestado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:34-03:00",
+  "data": "2026-07-03",
+  "documento": "160299395",
+  "edicao": "Ano 71 / 166 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160299395",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Despacho · doc. 160299395 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. Na qualidade de Ordenadora de Despesa, à vista dos elementos que instruem o presente, notadamente a decisão de arbitramento da Procuradoria Geral do Município (SEI 091776457) e o Parecer da Assessoria Jurídica desta Pasta, e com fundamento na competência delegada e no artigo 3º do Decreto nº 57.630/2017, RATIFICO a despesa no valor original total de R$ 273.119,37 (duzentos e setenta e três mil, cento e dezenove reais e trinta e sete centavos), correspondente à emissão da Nota Fiscal nº 5.569, no valor original de R$ 36.937,75 (trinta e seis mil, novecentos e trinta e sete reais e setenta e cinco centavos); da Nota Fiscal nº 21.326, no valor original de R$ 232.533,50 (duzentos e trinta e dois mil, quinhentos e trinta e três reais e cinquenta centavos); e do pagamento residual da Nota Fiscal nº 10.028, no valor original de R$ 3.648,12 (três mil, seiscentos e quarenta e oito reais e doze centavos), cujos valores atualizados e dados estão devidamente especificados no documento SEI 109960105, RECONHEÇO a dívida como efetivamente ocorrida em favor da Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM (CNPJ nº 43.076.702/0001-61), para os fins do disposto no art. 3º do Decreto Municipal nº 57.630/2017, devendo o valor original ser atualizado até a data do efetivo pagamento segundo o previsto na Portaria SF nº 5/2012 (compensação financeira), bem como para a abertura de crédito adicional suplementar no elemento “Despesas de Exercícios Anteriores”.\nII. Com a publicação deste despacho, fica ATESTADA a regularidade do procedimento para solicitação de abertura de crédito adicional suplementar, no elemento de despesa “Despesas de Exercícios Anteriores”, nos termos do art. 3º do Decreto Municipal nº 57.630/2017.\nIII. Publique-se.\nIV. Encaminhe-se à SMSU/CAF/DOF para as providências cabíveis de natureza orçamentária e financeira, visando à abertura de elemento 92 e posterior liquidação da despesa, observando-se o Parecer da Assessoria Jurídica e a necessidade de verificação da vigência de autorização da JOF para processamento de DEAs relativos à PRODAM no exercício de 2026.",
+  "tipo": "ato",
+  "titulo": "I. Na qualidade de Ordenadora de Despesa, à vista dos elementos que instruem o presente, notadamente a decisão de arbitramento da Procuradoria Geral do Município (SEI 091776457) e o Parecer da Assessoria Jurídica desta Pasta, e com fundamento na competência delegada e no artigo 3º do Decreto nº 57.6",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?dopXY6zJZAvhVo0a3R7Nx-U_TZ9a_fgmRpyxp0tr8x3evy4ykHnckfBsypLAHXvxYsIce9WREv95wTIFSvOIHiwNvCnr_Rpfmfznizzzj_VVe-xy-Sm4DMy26DuhrJiL",
+  "url_pdf": null,
+  "valor": null
+}

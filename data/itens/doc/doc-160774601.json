@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:15:32-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de inteligência artificial aplicada à fiscalização de fraudes pelo poder público, embora seja uma contratação pequena de capacitação para um único servidor.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda contratou, por dispensa de licitação e por R$ 1.199, um curso de IA generativa para um servidor aprender a detectar fraudes. O caso mostra inteligência artificial entrando na fiscalização da prefeitura, em escala pequena.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:09:51-03:00",
+  "data": "2026-07-08",
+  "documento": "160774601",
+  "edicao": "Ano 71 / 169 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "IA generativa"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160774601",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 160774601 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatório\nSíntese (Texto do Despacho)\nSECRETARIA MUNICIPAL DA FAZENDA - COORDENADORIA DE ADMINISTRAÇÃO - ATOS E DESPACHOS DO COORDENADOR - DESPACHO: Em face dos elementos constantes do processo, em especial os sumariados na manifestação jurídica que subsidia este despacho; com fundamento no caput do art. 74, I da Lei 14.133 de 2021, com regulamentação dada, no âmbito municipal, pelo Decreto 62.100\\2022, e nos termos do art. 4º, II, \"l\" da Portaria SF nº 78/2019, AUTORIZO a contratação direta da empresa empresa Sucesso Tecnologia e Informação Ltda (CNPJ 13.183.890/0001-66), visando a participação de 01 (um) servidor desta Secretaria no curso \"Auditoria e Detecção de Fraudes com IA Generativa\", conforme aprovado no Plano de Capacitação de 2026, SEI nº 159415864, Estudo Técnico Preliminar em SEI 159416046 e Termo de Referência em SEI 159416266, pelo preço total de R$ 1.199,00 (um mil cento e noventa e nove reais), 2. Autorizo ainda empenhar o respectivo valor ao fornecedor acima citado, onerando a dotação n.º 17.20.04.128.4002.2.180.33903900.08.1.759.1383.0. 3. Indico como Fiscal e Suplente, respectivamente, Tatiana Nascimento Cassiano, RF 784.986-9 e Solange Cirelli Lopes Monteiro, RF 730.427.7. Designados gestores os servidores Anderson Costa Bandeira - RF 789.434-1, como titular, e Marcelo Tadeu Ribeiro - RF 928.231-9, como suplente..\nAnexo I (Número do Documento SEI)\n160733460\nData de Publicação\n08/07/2026",
+  "tipo": "ato",
+  "titulo": "SECRETARIA MUNICIPAL DA FAZENDA - COORDENADORIA DE ADMINISTRAÇÃO - ATOS E DESPACHOS DO COORDENADOR - DESPACHO: Em face dos elementos constantes do processo, em especial os sumariados na manifestação jurídica que subsidia este despacho; com fundamento no caput do art. 74, I da Lei 14.133 de 2021, com",
+  "unidade": "Coordenadoria de Administração",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?s6ByHYtOv0GJ8gIQvlcMl_kEIpj-z7fLsoEpHH8_OiH_ikyNE4q79ajMvgtRcEaSTZ_YyhZiXwfUNVQvnO_kKJDqM-_FwUFZfUKOFYu7bTesH4kYN2-UkWNSZAxurxHo",
+  "url_pdf": null,
+  "valor": null
+}
