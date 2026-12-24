@@ -1,0 +1,75 @@
+name: acervo do Diário Oficial
+
+# Traz um mês anterior ao início da coleta diária. Só roda à mão: Actions › "acervo do Diário Oficial" › Run workflow.
+# Se o lote demorar mais que a espera, rode de novo com o mesmo mês: ele retoma o lote já pago.
+on:
+  workflow_dispatch:
+    inputs:
+      mes:
+        description: "Mês (AAAA-MM)"
+        required: true
+      teto:
+        description: "Custo máximo, em dólares"
+        default: "1"
+      simular:
+        description: "Só simular: coleta, filtra e estima o custo"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: acervo
+  cancel-in-progress: false
+
+jobs:
+  acervo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      MES: ${{ inputs.mes }}
+      TETO: ${{ inputs.teto }}
+      PASTA: ${{ github.workspace }}/../acervo-coleta
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Simular
+        if: inputs.simular
+        run: python -m maquinario.acervo_doc "$MES" --pasta "$PASTA" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Coletar, filtrar e enviar o lote
+        if: ${{ !inputs.simular }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODELO_LLM: ${{ vars.MODELO_LLM }}
+        run: python -m maquinario.acervo_doc "$MES" --pasta "$PASTA" --enviar --teto "$TETO"
+      # Antes de esperar: se a execução cair, o id do lote já está salvo e o mês não é pago de novo.
+      - name: Salvar o id do lote
+        if: ${{ !inputs.simular }}
+        run: |
+          bash scripts/salvar_dados.sh "acervo: lote do Diário Oficial de $MES" data/acervo
+      - name: Esperar o lote e gravar
+        if: ${{ !inputs.simular }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODELO_LLM: ${{ vars.MODELO_LLM }}
+        run: |
+          python -m maquinario.acervo_doc "$MES" --pasta "$PASTA" --receber --esperar 270
+          python -m maquinario.acervo_doc "$MES" --resumo >> "$GITHUB_STEP_SUMMARY"
+      - name: Salvar os itens
+        if: ${{ !inputs.simular }}
+        run: |
+          bash scripts/salvar_dados.sh "acervo: Diário Oficial de $MES" data/acervo data/itens/doc
+
+  publicar:
+    needs: acervo
+    if: ${{ !inputs.simular }}
+    uses: ./.github/workflows/publicar.yml
