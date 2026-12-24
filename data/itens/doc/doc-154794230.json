@@ -8,7 +8,7 @@
     ],
     "justificativa": "Mesmo sendo renovação, o contrato mantém o compartilhamento mensal de dados pessoais de munícipes entre dois órgãos públicos, o que pesa na privacidade de quem vive na cidade.",
     "modelo": "claude-haiku-5-5",
-    "relevancia": "alta",
+    "relevancia": "média",
     "relevante": true,
     "resumo": "A Procuradoria Geral do Município renovou por mais 12 meses, por cerca de R$ 270 mil, um sistema que controla o pagamento de precatórios. Todo mês, dados de credores, incluindo herdeiros e cessionários, são transferidos do Tribunal de Justiça para a prefeitura.",
     "revisado": false

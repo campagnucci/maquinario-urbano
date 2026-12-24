@@ -8,7 +8,7 @@
     ],
     "justificativa": "A portaria muda as regras de como órgãos municipais contratam transporte por aplicativo e cria um registro eletrônico de viagens com dados pessoais de servidores em toda a administração.",
     "modelo": "claude-haiku-5-5",
-    "relevancia": "alta",
+    "relevancia": "média",
     "relevante": true,
     "resumo": "A prefeitura passa a dar prioridade a contratar carros por meio de aplicativos para o transporte de servidores. As viagens precisam ficar registradas eletronicamente, com dados como nome do condutor, placa e motivo da viagem.",
     "revisado": false

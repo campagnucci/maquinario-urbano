@@ -8,7 +8,7 @@
     ],
     "justificativa": "Há compartilhamento de dados pessoais de munícipes entre órgãos públicos (TJSP e Prefeitura), o que justifica acompanhar, mesmo se tratando de uma prorrogação.",
     "modelo": "claude-haiku-5-5",
-    "relevancia": "alta",
+    "relevancia": "média",
     "relevante": true,
     "resumo": "A Procuradoria do Município renovou por 12 meses o contrato de um software que controla pagamentos de precatórios, com custo estimado de R$ 270 mil. O sistema recebe mensalmente dados de credores, herdeiros e cessionários vindos do Tribunal de Justiça.",
     "revisado": false
