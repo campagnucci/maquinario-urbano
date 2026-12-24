@@ -1,5 +1,6 @@
 """Páginas do site: títulos em linguagem simples, destaques, Radar e endereços antigos."""
 
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -89,6 +90,16 @@ class TestPaginas(unittest.TestCase):
         html = build.radar([item(f"i{n}", rel="baixa") for n in range(80)] + [item("antigo")])
         self.assertEqual(html.count('class="item"'), 81)
         self.assertIn("item/antigo.html", html)
+        self.assertIn('data-antigos=""', html)
+
+    def test_radar_deixa_os_antigos_em_arquivos(self):
+        itens = [item(f"i{n}", rel="baixa") for n in range(build.RADAR_NA_PAGINA + build.RADAR_POR_ARQUIVO + 5)]
+        html, arquivos = build.radar(itens), build.arquivos_radar(itens)
+        self.assertEqual(html.count('class="item"'), build.RADAR_NA_PAGINA)
+        self.assertEqual([len(json.loads(t)) for t in arquivos.values()], [build.RADAR_POR_ARQUIVO, 5])
+        self.assertTrue(all(f"dados/{nome}?v=" in html for nome in arquivos))
+        self.assertIn(f"<small>{len(itens)}</small>", html)  # a contagem é do total, não só do que está na página
+        self.assertEqual(json.loads(arquivos["radar-1.json"])[0][0], f"i{build.RADAR_NA_PAGINA}")
 
     def test_painel_de_orcamento(self):
         import orcamento
