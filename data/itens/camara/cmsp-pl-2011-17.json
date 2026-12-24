@@ -1,0 +1,39 @@
+{
+  "autores": [
+    "AURÉLIO NOMURA",
+    "CALVO",
+    "MARTA COSTA",
+    "MARA GABRILLI",
+    "FLORIANO PESARO",
+    "EDUARDO TUMA"
+  ],
+  "chave_splegis": "276315",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:54-03:00",
+  "data": "2011-01-11",
+  "desfecho": {
+    "data": "2025-01-13",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2011-17",
+  "orgao_autor": "Aurélio Nomura, Calvo, Marta Costa, Mara Gabrilli, Floriano Pesaro, Eduardo Tuma",
+  "referencia": "PL 17/2011",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "ESTABELECE A OBRIGATORIEDADE AOS SÍTIOS ELETRÔNICOS MANTIDOS PELO PODER EXECUTIVO MUNICIPAL OBSERVAREM CRITÉRIOS TÉCNICOS DE ACESSIBILIDADE DIGITAL, DA MANEIRA COMO ESPECIFICA, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "ESTABELECE A OBRIGATORIEDADE AOS SÍTIOS ELETRÔNICOS MANTIDOS PELO PODER EXECUTIVO MUNICIPAL OBSERVAREM CRITÉRIOS TÉCNICOS DE ACESSIBILIDADE DIGITAL, DA MANEIRA COMO ESPECIFICA, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0017-2011.pdf",
+  "valor": null
+}

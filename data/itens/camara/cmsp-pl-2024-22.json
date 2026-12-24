@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "EDIR SALES",
+    "WALDIR JÚNIOR"
+  ],
+  "chave_splegis": "465688",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:46-03:00",
+  "data": "2024-01-18",
+  "desfecho": {
+    "data": "2025-01-17",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "inovacao"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2024-22",
+  "orgao_autor": "Edir Sales, Waldir Júnior",
+  "referencia": "PL 22/2024",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui medidas de saúde e bem-estar, incentivo à participação dos pais, valorização da inclusão, auxílio alimentação e transporte, incentivo à inovação pedagógica, promoção da cultura e do esporte, e segurança nas escolas para os profissionais da educação infantil da rede municipal de ensino do Município de São Paulo.",
+  "tipo": "pl",
+  "titulo": "Institui medidas de saúde e bem-estar, incentivo à participação dos pais, valorização da inclusão, auxílio alimentação e transporte, incentivo à inovação pedagógica, promoção da cultura e do esporte, e segurança nas escolas para os profissionais da educação infantil da rede municipal de ensino do Município de São Paulo.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0022-2024.pdf",
+  "valor": null
+}

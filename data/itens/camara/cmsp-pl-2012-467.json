@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "CARLOS NEDER",
+    "JULIANA CARDOSO"
+  ],
+  "chave_splegis": "299169",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:44-03:00",
+  "data": "2012-11-07",
+  "desfecho": {
+    "data": "2025-01-13",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologic*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2012-467",
+  "orgao_autor": "Carlos Neder, Juliana Cardoso",
+  "referencia": "PL 467/2012",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A CONCESSÃO DE ISENÇÃO E REMISSÃO DO IMPOSTO PREDIAL E TERRITORIAL URBANO (IPTU) INCIDENTE SOBRE OS IMÓVEIS ONDE FUNCIONA O INSTITUTO DE PESQUISAS TECNOLÓGICAS - IPT, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A CONCESSÃO DE ISENÇÃO E REMISSÃO DO IMPOSTO PREDIAL E TERRITORIAL URBANO (IPTU) INCIDENTE SOBRE OS IMÓVEIS ONDE FUNCIONA O INSTITUTO DE PESQUISAS TECNOLÓGICAS - IPT, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0467-2012.pdf",
+  "valor": null
+}

@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "OTA"
+  ],
+  "chave_splegis": "304585",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:14-03:00",
+  "data": "2013-09-24",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "bilhete unico"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2013-677",
+  "orgao_autor": "Ota",
+  "referencia": "PL 677/2013",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A GRATUIDADE NA EXPEDIÇÃO DA SEGUNDA VIA DO BILHETE ÚNICO, QUANDO EMITIDO EM RAZÃO DE ROUBO, FURTO, PERDA OU EXTRAVIO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A GRATUIDADE NA EXPEDIÇÃO DA SEGUNDA VIA DO BILHETE ÚNICO, QUANDO EMITIDO EM RAZÃO DE ROUBO, FURTO, PERDA OU EXTRAVIO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0677-2013.pdf",
+  "valor": null
+}

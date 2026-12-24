@@ -1,0 +1,31 @@
+{
+  "autores": [
+    "AURÉLIO NOMURA",
+    "CLAUDIO FONSECA"
+  ],
+  "chave_splegis": "357222",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:03-03:00",
+  "data": "2020-05-08",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "computador*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2020-304",
+  "orgao_autor": "Aurélio Nomura, Claudio Fonseca",
+  "referencia": "PL 304/2020",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE O PROGRAMA COMPUTADOR PARA EDUCAÇÃO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE O PROGRAMA COMPUTADOR PARA EDUCAÇÃO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0304-2020.pdf",
+  "valor": null
+}

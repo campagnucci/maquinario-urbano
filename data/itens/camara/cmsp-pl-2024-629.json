@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "ARSELINO TATTO"
+  ],
+  "chave_splegis": "482442",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:46-03:00",
+  "data": "2024-08-29",
+  "desfecho": {
+    "data": "2025-01-22",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2024-629",
+  "orgao_autor": "Arselino Tatto",
+  "referencia": "PL 629/2024",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui o Programa de Atendimento aos trabalhadores de aplicativos de transporte individual de passageiros e de entrega no Município de São Paulo, e cria pontos de apoio para uso dos trabalhadores cadastrados em cada subprefeitura do Município de São Paulo.",
+  "tipo": "pl",
+  "titulo": "Institui o Programa de Atendimento aos trabalhadores de aplicativos de transporte individual de passageiros e de entrega no Município de São Paulo, e cria pontos de apoio para uso dos trabalhadores cadastrados em cada subprefeitura do Município de São Paulo.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0629-2024.pdf",
+  "valor": null
+}

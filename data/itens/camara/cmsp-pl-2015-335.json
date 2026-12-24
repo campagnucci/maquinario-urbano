@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "DALTON SILVANO"
+  ],
+  "chave_splegis": "312769",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:59-03:00",
+  "data": "2015-06-30",
+  "desfecho": {
+    "data": "2021-01-05",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "automatizad*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2015-335",
+  "orgao_autor": "Dalton Silvano",
+  "referencia": "PL 335/2015",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A ADOÇÃO DE SISTEMAS AUTOMATIZADOS DE INFORMAÇÃO DA LOTAÇÃO PELOS ESTABELECIMENTOS COMERCIAIS E DE SERVIÇOS PRIVADOS QUE ATENDAM À POPULAÇÃO NA CIDADE DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A ADOÇÃO DE SISTEMAS AUTOMATIZADOS DE INFORMAÇÃO DA LOTAÇÃO PELOS ESTABELECIMENTOS COMERCIAIS E DE SERVIÇOS PRIVADOS QUE ATENDAM À POPULAÇÃO NA CIDADE DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0335-2015.pdf",
+  "valor": null
+}

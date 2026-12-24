@@ -1,0 +1,39 @@
+{
+  "autores": [
+    "AURÉLIO NOMURA",
+    "CALVO",
+    "MARTA COSTA",
+    "MARA GABRILLI",
+    "FLORIANO PESARO"
+  ],
+  "chave_splegis": "269078",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:59-03:00",
+  "data": "2010-06-17",
+  "desfecho": {
+    "data": "2025-01-09",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "software*",
+      "computador*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2010-279",
+  "orgao_autor": "Aurélio Nomura, Calvo, Marta Costa, Mara Gabrilli, Floriano Pesaro",
+  "referencia": "PL 279/2010",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DETERMINA QUE AS LAN HOUSES, CYBER CAFÉS E TELECENTROS DISPONIBILIZEM PELO MENOS UM COMPUTADOR COM SOFTWARE LEITOR DE TELA E SOFTWARE AMPLIADOR DE TELA.",
+  "tipo": "pl",
+  "titulo": "DETERMINA QUE AS LAN HOUSES, CYBER CAFÉS E TELECENTROS DISPONIBILIZEM PELO MENOS UM COMPUTADOR COM SOFTWARE LEITOR DE TELA E SOFTWARE AMPLIADOR DE TELA.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0279-2010.pdf",
+  "valor": null
+}

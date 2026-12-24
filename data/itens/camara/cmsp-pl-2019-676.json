@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "JAIR TATTO"
+  ],
+  "chave_splegis": "354257",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:39-03:00",
+  "data": "2019-10-09",
+  "desfecho": {
+    "data": "2020-03-12",
+    "situacao": "encerrado",
+    "texto": "Passou a tramitar junto com outro projeto (apensado)"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2019-676",
+  "orgao_autor": "Jair Tatto",
+  "referencia": "PL 676/2019",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A INSTALAÇÃO DE SENSORES NOS SEMÁFOROS DO MUNICÍPIO DE SÃO PAULO PARA AUMENTAR O TEMPO DE TRAVESSIA DOS IDOSOS, PESSOAS COM DEFICIÊNCIA, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A INSTALAÇÃO DE SENSORES NOS SEMÁFOROS DO MUNICÍPIO DE SÃO PAULO PARA AUMENTAR O TEMPO DE TRAVESSIA DOS IDOSOS, PESSOAS COM DEFICIÊNCIA, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0676-2019.pdf",
+  "valor": null
+}

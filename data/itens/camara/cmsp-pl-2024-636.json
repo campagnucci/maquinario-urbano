@@ -1,0 +1,37 @@
+{
+  "autores": [
+    "MARLON LUZ"
+  ],
+  "chave_splegis": "482496",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:46-03:00",
+  "data": "2024-09-02",
+  "desfecho": {
+    "data": "2024-09-17",
+    "situacao": "encerrado",
+    "texto": "Retirado pelo autor"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "protecao de dados",
+      "LGPD",
+      "cidade inteligente",
+      "cidades inteligentes"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2024-636",
+  "orgao_autor": "Marlon Luz",
+  "referencia": "PL 636/2024",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui o Plano Municipal de Cidade Inteligente, Sustentável, Resiliente e Verde, de acordo com as determinações estabelecidas pela Lei Geral de Proteção de Dados (LGPD) e Carta Brasileira de Cidades Inteligentes também traz sua definição funcional e, dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Institui o Plano Municipal de Cidade Inteligente, Sustentável, Resiliente e Verde, de acordo com as determinações estabelecidas pela Lei Geral de Proteção de Dados (LGPD) e Carta Brasileira de Cidades Inteligentes também traz sua definição funcional e, dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0636-2024.pdf",
+  "valor": null
+}

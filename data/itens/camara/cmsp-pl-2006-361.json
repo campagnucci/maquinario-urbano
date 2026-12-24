@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "ADEMIR DA GUIA"
+  ],
+  "chave_splegis": "220348",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:32-03:00",
+  "data": "2006-06-01",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2006-361",
+  "orgao_autor": "Ademir Da Guia",
+  "referencia": "PL 361/2006",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DE INSTALAÇÃO DE CHAPA DE SO- LEIRA E CORTINA DE SENSOR NAS PORTAS DOS ELEVADORES DOS EDIFÍCIOS RESIDENCIAIS E COMERCIAIS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DE INSTALAÇÃO DE CHAPA DE SO- LEIRA E CORTINA DE SENSOR NAS PORTAS DOS ELEVADORES DOS EDIFÍCIOS RESIDENCIAIS E COMERCIAIS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0361-2006.pdf",
+  "valor": null
+}

@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "DALTON SILVANO"
+  ],
+  "chave_splegis": "289209",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:44-03:00",
+  "data": "2012-01-24",
+  "desfecho": {
+    "data": "2021-01-14",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "camera*",
+      "vigilancia"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2012-17",
+  "orgao_autor": "Dalton Silvano",
+  "referencia": "PL 17/2012",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A INSTALAÇÃO DE CÂMERAS DE VIGILÂNCIA EM ÔNIBUS PÚBLICOS NA CIDADE DE SÃO PAULO.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A INSTALAÇÃO DE CÂMERAS DE VIGILÂNCIA EM ÔNIBUS PÚBLICOS NA CIDADE DE SÃO PAULO.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0017-2012.pdf",
+  "valor": null
+}

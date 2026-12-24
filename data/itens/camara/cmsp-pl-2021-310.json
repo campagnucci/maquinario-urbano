@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "CAMILO CRISTÓFARO",
+    "DELEGADO PALUMBO"
+  ],
+  "chave_splegis": "394851",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:58-03:00",
+  "data": "2021-05-18",
+  "desfecho": {
+    "data": "2025-01-13",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "radar*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2021-310",
+  "orgao_autor": "Camilo Cristófaro, Delegado Palumbo",
+  "referencia": "PL 310/2021",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a fiscalização e requisitos técnicos mínimos dos medidores de velocidade desenvolvida pelos veículos automotores, elétricos, reboques e semirreboques nas vias terrestres abertas à circulação do Município de São Paulo, a divulgação no site institucional da Companhia de Engenharia de Tráfego – CET da localização de todos os radares e o limite de velocidade correspondente, bem como a sinalização da via monitorada mediante placas informativas.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a fiscalização e requisitos técnicos mínimos dos medidores de velocidade desenvolvida pelos veículos automotores, elétricos, reboques e semirreboques nas vias terrestres abertas à circulação do Município de São Paulo, a divulgação no site institucional da Companhia de Engenharia de Tráfego – CET da localização de todos os radares e o limite de velocidade correspondente, bem como a sinalização da via monitorada mediante placas informativas.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0310-2021.pdf",
+  "valor": null
+}

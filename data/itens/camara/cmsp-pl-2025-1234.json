@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "GABRIEL ABREU"
+  ],
+  "chave_splegis": "531105",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:35-03:00",
+  "data": "2025-10-13",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "vigilancia"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2025-1234",
+  "orgao_autor": "Gabriel Abreu",
+  "referencia": "PL 1234/2025",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui o Programa \"Vizinhança Amiga do Idoso\" destinado a criar uma rede de vigilância comunitária e apoio para identificar e auxiliar pessoas idosas em situação de vulnerabilidade, risco ou isolamento social.",
+  "tipo": "pl",
+  "titulo": "Institui o Programa \"Vizinhança Amiga do Idoso\" destinado a criar uma rede de vigilância comunitária e apoio para identificar e auxiliar pessoas idosas em situação de vulnerabilidade, risco ou isolamento social.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL1234-2025.pdf",
+  "valor": null
+}

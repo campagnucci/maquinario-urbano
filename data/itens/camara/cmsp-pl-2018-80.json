@@ -1,0 +1,36 @@
+{
+  "autores": [
+    "ADILSON AMADEU",
+    "RICARDO TEIXEIRA"
+  ],
+  "chave_splegis": "345917",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:44-03:00",
+  "data": "2018-03-02",
+  "desfecho": {
+    "data": "2019-05-30",
+    "situacao": "encerrado",
+    "texto": "Arquivado por ilegalidade"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "aplicativo*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2018-80",
+  "orgao_autor": "Adilson Amadeu, Ricardo Teixeira",
+  "referencia": "PL 80/2018",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DE OTTC EMPRESA DE TECNOLOGIA VIA APLICATIVO, PELO O USO DO SISTEMA VIÁRIO URBANO NO MUNICÍPIO DE SÃO PAULO PARA A PRESTAÇÃO DE SERVIÇOS DE \"TRANSPORTE INDIVIDUAL PÚBLICO PRIVADO \"REMUNERADO DE PASSAGEIROS\"\", PREVISTO NA LEI FEDERAL 12.587 DE 03 DE JANEIRO DE 2012, QUE INSTITUIU AS DIRETRIZES DA POLÍTICA NACIONAL DE MOBILIDADE URBANA, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DE OTTC EMPRESA DE TECNOLOGIA VIA APLICATIVO, PELO O USO DO SISTEMA VIÁRIO URBANO NO MUNICÍPIO DE SÃO PAULO PARA A PRESTAÇÃO DE SERVIÇOS DE \"TRANSPORTE INDIVIDUAL PÚBLICO PRIVADO \"REMUNERADO DE PASSAGEIROS\"\", PREVISTO NA LEI FEDERAL 12.587 DE 03 DE JANEIRO DE 2012, QUE INSTITUIU AS DIRETRIZES DA POLÍTICA NACIONAL DE MOBILIDADE URBANA, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0080-2018.pdf",
+  "valor": null
+}

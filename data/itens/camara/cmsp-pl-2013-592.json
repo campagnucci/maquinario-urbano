@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "LAÉRCIO BENKO"
+  ],
+  "chave_splegis": "303742",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:14-03:00",
+  "data": "2013-08-28",
+  "desfecho": {
+    "data": "2019-04-16",
+    "situacao": "encerrado",
+    "texto": "Vetado"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "computador*",
+      "notebook*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2013-592",
+  "orgao_autor": "Laércio Benko",
+  "referencia": "PL 592/2013",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A OPÇÃO DE TROCA POR COMPUTADOR PORTÁTIL (NOTEBOOK) A SER EXERCIDA PELAS CRIANÇAS BENEFICIADAS PELO \"PLANO DE SAÚDE PREVENTIVA DO ESCOLAR - PROGRAMA PRESENTE\", E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A OPÇÃO DE TROCA POR COMPUTADOR PORTÁTIL (NOTEBOOK) A SER EXERCIDA PELAS CRIANÇAS BENEFICIADAS PELO \"PLANO DE SAÚDE PREVENTIVA DO ESCOLAR - PROGRAMA PRESENTE\", E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0592-2013.pdf",
+  "valor": null
+}

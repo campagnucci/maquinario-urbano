@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "PROFESSOR TONINHO VESPOLI"
+  ],
+  "chave_splegis": "306078",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:14-03:00",
+  "data": "2013-11-28",
+  "desfecho": {
+    "data": "2025-01-13",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "bilhete unico"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2013-852",
+  "orgao_autor": "Professor Toninho Vespoli",
+  "referencia": "PL 852/2013",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "INSTITUI O BILHETE ÚNICO PARA CRIANÇAS E ADOLESCENTES NO MUNICÍPIO DE SÃO PAULO.",
+  "tipo": "pl",
+  "titulo": "INSTITUI O BILHETE ÚNICO PARA CRIANÇAS E ADOLESCENTES NO MUNICÍPIO DE SÃO PAULO.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0852-2013.pdf",
+  "valor": null
+}

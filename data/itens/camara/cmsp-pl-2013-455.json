@@ -1,0 +1,31 @@
+{
+  "autores": [
+    "MARQUITO"
+  ],
+  "chave_splegis": "302713",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:14-03:00",
+  "data": "2013-06-26",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "camera*",
+      "vigilancia"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2013-455",
+  "orgao_autor": "Marquito",
+  "referencia": "PL 455/2013",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A INSTALAÇÃO DE SISTEMA DE FILMAGEM CONSISTENTE NA GRAVAÇÃO DE IMAGENS POR CÂMERAS DE VIGILÂNCIA NOS POSTES DE ILUMINAÇÃO PÚBLICA, PELOS ESTABELECIMENTOS COMERCIAIS, NO ÂMBITO DA CIDADE DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A INSTALAÇÃO DE SISTEMA DE FILMAGEM CONSISTENTE NA GRAVAÇÃO DE IMAGENS POR CÂMERAS DE VIGILÂNCIA NOS POSTES DE ILUMINAÇÃO PÚBLICA, PELOS ESTABELECIMENTOS COMERCIAIS, NO ÂMBITO DA CIDADE DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0455-2013.pdf",
+  "valor": null
+}

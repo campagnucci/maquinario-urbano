@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "JAIR TATTO",
+    "DR. ADRIANO SANTOS"
+  ],
+  "chave_splegis": "476447",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:46-03:00",
+  "data": "2024-06-12",
+  "desfecho": {
+    "data": "2025-11-28",
+    "situacao": "encerrado",
+    "texto": "Arquivado por ilegalidade"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2024-413",
+  "orgao_autor": "Jair Tatto, Dr. Adriano Santos",
+  "referencia": "PL 413/2024",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Altera a Lei nº 17.502, de 03 de novembro de 2020 para criar os “ESPAÇOS SENSORIAIS” nas Unidades de Pronto Atendimento (UPAs), no Município de São Paulo.",
+  "tipo": "pl",
+  "titulo": "Altera a Lei nº 17.502, de 03 de novembro de 2020 para criar os “ESPAÇOS SENSORIAIS” nas Unidades de Pronto Atendimento (UPAs), no Município de São Paulo.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0413-2024.pdf",
+  "valor": null
+}

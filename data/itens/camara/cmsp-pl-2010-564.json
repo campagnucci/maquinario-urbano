@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "NOEMI NONATO"
+  ],
+  "chave_splegis": "272476",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:59-03:00",
+  "data": "2010-12-08",
+  "desfecho": {
+    "data": "2021-01-14",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2010-564",
+  "orgao_autor": "Noemi Nonato",
+  "referencia": "PL 564/2010",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A INSTALAÇÃO OBRIGATÓRIA NOS PORTÕES ELETRÔ- NICOS DE GARAGENS, DE EDIFÍCIOS DE QUALQUER NATUREZA, DE SENSORES QUE PARALISEM SUA ABERTURA OU FECHAMENTO QUANDO DA DETECÇÃO DE QUALQUER OBSTÁCULO NO SEU ENTORNO IMEDIATO.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A INSTALAÇÃO OBRIGATÓRIA NOS PORTÕES ELETRÔ- NICOS DE GARAGENS, DE EDIFÍCIOS DE QUALQUER NATUREZA, DE SENSORES QUE PARALISEM SUA ABERTURA OU FECHAMENTO QUANDO DA DETECÇÃO DE QUALQUER OBSTÁCULO NO SEU ENTORNO IMEDIATO.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0564-2010.pdf",
+  "valor": null
+}

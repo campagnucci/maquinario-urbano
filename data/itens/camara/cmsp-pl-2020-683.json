@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "ISAC FÉLIX"
+  ],
+  "chave_splegis": "369296",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:03-03:00",
+  "data": "2020-10-15",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "radar*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2020-683",
+  "orgao_autor": "Isac Félix",
+  "referencia": "PL 683/2020",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a divulgação, em seu site institucional, da localização de todos os radares de fiscalização pelo Poder Público Municipal, bem como dos respectivos limites de velocidade, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a divulgação, em seu site institucional, da localização de todos os radares de fiscalização pelo Poder Público Municipal, bem como dos respectivos limites de velocidade, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0683-2020.pdf",
+  "valor": null
+}

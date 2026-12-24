@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "QUITO FORMIGA"
+  ],
+  "chave_splegis": "354692",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:39-03:00",
+  "data": "2019-11-12",
+  "desfecho": {
+    "data": "2020-03-20",
+    "situacao": "encerrado",
+    "texto": "Arquivado por ilegalidade"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "bilhete unico"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2019-755",
+  "orgao_autor": "Quito Formiga",
+  "referencia": "PL 755/2019",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A INSTITUIÇÃO DO \"BILHETE ÚNICO DO ARTISTA\".",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A INSTITUIÇÃO DO \"BILHETE ÚNICO DO ARTISTA\".",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0755-2019.pdf",
+  "valor": null
+}

@@ -1,0 +1,36 @@
+{
+  "autores": [
+    "EDUARDO TUMA",
+    "RINALDI DIGILIO"
+  ],
+  "chave_splegis": "355277",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:39-03:00",
+  "data": "2019-12-20",
+  "desfecho": {
+    "data": "2025-01-13",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "plataforma digital",
+      "digital"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2019-864",
+  "orgao_autor": "Eduardo Tuma, Rinaldi Digilio",
+  "referencia": "PL 864/2019",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "AUTORIZA O PODER EXECUTIVO A INSTITUIR O REQUERIMENTO PARA A ISENÇÃO DE IPTU PARA AS IGREJAS OU TEMPLOS DE QUALQUER CULTO EM PLATAFORMA DIGITAL E DA OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "AUTORIZA O PODER EXECUTIVO A INSTITUIR O REQUERIMENTO PARA A ISENÇÃO DE IPTU PARA AS IGREJAS OU TEMPLOS DE QUALQUER CULTO EM PLATAFORMA DIGITAL E DA OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0864-2019.pdf",
+  "valor": null
+}

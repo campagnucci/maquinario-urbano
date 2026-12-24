@@ -1,0 +1,37 @@
+{
+  "autores": [
+    "PROFESSOR TONINHO VESPOLI"
+  ],
+  "chave_splegis": "356425",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:03-03:00",
+  "data": "2020-04-06",
+  "desfecho": {
+    "data": "2023-08-22",
+    "situacao": "encerrado",
+    "texto": "Retirado pelo autor"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "aplicativo*",
+      "plataformas digitais",
+      "digitais",
+      "entregador*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2020-218",
+  "orgao_autor": "Professor Toninho Vespoli",
+  "referencia": "PL 218/2020",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "TORNA OBRIGATÓRIO O FORNECIMENTO DE KITS DE HIGIENE AOS TAXISTAS, MOTORISTAS DE APLICATIVO E DO TRANSPORTE PÚBLICO E AOS ENTREGADORES VINCULADOS ÀS PLATAFORMAS DIGITAIS DE PRESTAÇÃO DE SERVIÇOS PARA PROTEÇÃO CONTRA O COVID-19, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "TORNA OBRIGATÓRIO O FORNECIMENTO DE KITS DE HIGIENE AOS TAXISTAS, MOTORISTAS DE APLICATIVO E DO TRANSPORTE PÚBLICO E AOS ENTREGADORES VINCULADOS ÀS PLATAFORMAS DIGITAIS DE PRESTAÇÃO DE SERVIÇOS PARA PROTEÇÃO CONTRA O COVID-19, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0218-2020.pdf",
+  "valor": null
+}

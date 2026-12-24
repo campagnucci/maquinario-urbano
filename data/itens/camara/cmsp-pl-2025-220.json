@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "SARGENTO NANTES"
+  ],
+  "chave_splegis": "501852",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:35-03:00",
+  "data": "2025-02-25",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "camera*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2025-220",
+  "orgao_autor": "Sargento Nantes",
+  "referencia": "PL 220/2025",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe, no município de São Paulo, sobre o Programa “Olho vivo - Instale sua Câmera” e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe, no município de São Paulo, sobre o Programa “Olho vivo - Instale sua Câmera” e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0220-2025.pdf",
+  "valor": null
+}

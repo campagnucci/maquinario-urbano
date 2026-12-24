@@ -1,0 +1,36 @@
+{
+  "autores": [
+    "GILBERTO NASCIMENTO",
+    "RUBINHO NUNES",
+    "MARLON LUZ",
+    "THAMMY MIRANDA",
+    "MARCELO MESSIAS",
+    "ELI CORRÊA",
+    "FELIPE BECARI"
+  ],
+  "chave_splegis": "391680",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:58-03:00",
+  "data": "2021-04-06",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "radar*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2021-197",
+  "orgao_autor": "Gilberto Nascimento, Rubinho Nunes, Marlon Luz, Thammy Miranda, Marcelo Messias, Eli Corrêa, Felipe Becari",
+  "referencia": "PL 197/2021",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a proibição de radares móveis ou fixos sem a função de lombada eletrônica no Município de São Paulo.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a proibição de radares móveis ou fixos sem a função de lombada eletrônica no Município de São Paulo.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0197-2021.pdf",
+  "valor": null
+}

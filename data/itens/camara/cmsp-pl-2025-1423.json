@@ -1,0 +1,32 @@
+{
+  "autores": [
+    "AMANDA VETTORAZZO"
+  ],
+  "chave_splegis": "535902",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:36-03:00",
+  "data": "2025-11-14",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digitais",
+      "inovacao"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2025-1423",
+  "orgao_autor": "Amanda Vettorazzo",
+  "referencia": "PL 1423/2025",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui Programa Municipal “Cripto Sampa”, destinado a promover a inovação econômica, a liberdade financeira e a integração de tecnologias baseadas em blockchain, criptomoedas e ativos digitais e autorizar seu uso nas atividades econômicas e administrativas do Município de São Paulo.",
+  "tipo": "pl",
+  "titulo": "Institui Programa Municipal “Cripto Sampa”, destinado a promover a inovação econômica, a liberdade financeira e a integração de tecnologias baseadas em blockchain, criptomoedas e ativos digitais e autorizar seu uso nas atividades econômicas e administrativas do Município de São Paulo.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL1423-2025.pdf",
+  "valor": null
+}

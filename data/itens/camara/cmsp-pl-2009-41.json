@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "AURÉLIO MIGUEL"
+  ],
+  "chave_splegis": "255882",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:05-03:00",
+  "data": "2009-02-05",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "biometri*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2009-41",
+  "orgao_autor": "Aurélio Miguel",
+  "referencia": "PL 41/2009",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A IMPLANTAÇÃO DE SISTEMA COM APARELHO \"GPS\" (BIOMETRIA AVANÇADA PARA RASTREAMENTO) PARA PESSOAS COM DEFICIÊNCIA VISUAL OU BAIXA VISÃO, ATRAVÉS DE TELEFONIA CELULAR.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A IMPLANTAÇÃO DE SISTEMA COM APARELHO \"GPS\" (BIOMETRIA AVANÇADA PARA RASTREAMENTO) PARA PESSOAS COM DEFICIÊNCIA VISUAL OU BAIXA VISÃO, ATRAVÉS DE TELEFONIA CELULAR.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0041-2009.pdf",
+  "valor": null
+}

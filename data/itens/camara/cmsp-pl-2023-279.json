@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "LUANA ALVES"
+  ],
+  "chave_splegis": "449092",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:51-03:00",
+  "data": "2023-05-23",
+  "desfecho": {
+    "data": "2023-08-15",
+    "situacao": "encerrado",
+    "texto": "Retirado pelo autor"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2023-279",
+  "orgao_autor": "Luana Alves",
+  "referencia": "PL 279/2023",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui o Marco pela Vida e Saúde dos Trabalhadores de Aplicativo no Município de São Paulo, e dá outras providências",
+  "tipo": "pl",
+  "titulo": "Institui o Marco pela Vida e Saúde dos Trabalhadores de Aplicativo no Município de São Paulo, e dá outras providências",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0279-2023.pdf",
+  "valor": null
+}

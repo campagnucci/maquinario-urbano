@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "AURÉLIO NOMURA"
+  ],
+  "chave_splegis": "354785",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:39-03:00",
+  "data": "2019-11-19",
+  "desfecho": {
+    "data": "2025-01-22",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2019-768",
+  "orgao_autor": "Aurélio Nomura",
+  "referencia": "PL 768/2019",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A INSTALAÇÃO DE SENSOR DE MONÓXIDO E DIÓXIDO DE CARBONO EM IMÓVEIS RESIDENCIAIS QUE DISPONHAM DE EQUIPAMENTO OU INSTALAÇÃO COM FUNCIONAMENTO A GÁS NO MUNICÍPIO DE SÃO PAULO.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A INSTALAÇÃO DE SENSOR DE MONÓXIDO E DIÓXIDO DE CARBONO EM IMÓVEIS RESIDENCIAIS QUE DISPONHAM DE EQUIPAMENTO OU INSTALAÇÃO COM FUNCIONAMENTO A GÁS NO MUNICÍPIO DE SÃO PAULO.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0768-2019.pdf",
+  "valor": null
+}

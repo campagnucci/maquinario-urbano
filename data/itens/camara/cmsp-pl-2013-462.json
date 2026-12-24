@@ -1,0 +1,31 @@
+{
+  "autores": [
+    "GEORGE HATO"
+  ],
+  "chave_splegis": "302894",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:14-03:00",
+  "data": "2013-06-27",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "camera*",
+      "vigilancia"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2013-462",
+  "orgao_autor": "George Hato",
+  "referencia": "PL 462/2013",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DO PODER PÚBLICO INSTALAR CÂMERAS DE MONITORAMENTO E VIGILÂNCIA EM ÁREAS DE ALTA INCIDÊNCIA DE OCORRÊNCIAS POLICIAIS NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DO PODER PÚBLICO INSTALAR CÂMERAS DE MONITORAMENTO E VIGILÂNCIA EM ÁREAS DE ALTA INCIDÊNCIA DE OCORRÊNCIAS POLICIAIS NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0462-2013.pdf",
+  "valor": null
+}

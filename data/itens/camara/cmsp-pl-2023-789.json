@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "JORGE WILSON FILHO"
+  ],
+  "chave_splegis": "465171",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:52-03:00",
+  "data": "2023-12-21",
+  "desfecho": {
+    "data": "2024-07-17",
+    "situacao": "encerrado",
+    "texto": "Arquivado por ilegalidade"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "software*",
+      "reconhecimento facial"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2023-789",
+  "orgao_autor": "Jorge Wilson Filho",
+  "referencia": "PL 789/2023",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a obrigatoriedade da instalação do software de reconhecimento facial com serviços de mensagens curtas (SMS) de notificação aos pais, sobre horário de entrada e saída de alunos nas escolas do Município de São Paulo, e dá outras providências",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a obrigatoriedade da instalação do software de reconhecimento facial com serviços de mensagens curtas (SMS) de notificação aos pais, sobre horário de entrada e saída de alunos nas escolas do Município de São Paulo, e dá outras providências",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0789-2023.pdf",
+  "valor": null
+}

@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "MARLON LUZ"
+  ],
+  "chave_splegis": "483472",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:46-03:00",
+  "data": "2024-09-18",
+  "desfecho": {
+    "data": "2025-01-23",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2024-697",
+  "orgao_autor": "Marlon Luz",
+  "referencia": "PL 697/2024",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Altera a Lei nº 14.485 de 19 de julho de 2007, para incluir no Calendário de Eventos da Cidade de São Paulo “a Semana de Prevenção aos Acidentes envolvendo motociclistas, motociclistas por aplicativos e motofretistas, a ser realizado anualmente na semana do dia 27 de julho\", e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Altera a Lei nº 14.485 de 19 de julho de 2007, para incluir no Calendário de Eventos da Cidade de São Paulo “a Semana de Prevenção aos Acidentes envolvendo motociclistas, motociclistas por aplicativos e motofretistas, a ser realizado anualmente na semana do dia 27 de julho\", e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0697-2024.pdf",
+  "valor": null
+}

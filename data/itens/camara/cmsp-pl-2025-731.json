@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "SARGENTO NANTES"
+  ],
+  "chave_splegis": "519109",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:35-03:00",
+  "data": "2025-06-23",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "drone*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2025-731",
+  "orgao_autor": "Sargento Nantes",
+  "referencia": "PL 731/2025",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a regulamentação do uso de Aeronaves Remotamente Pilotadas (drones) no Município de São Paulo e estabelece diretrizes para sua operação e fiscalização.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a regulamentação do uso de Aeronaves Remotamente Pilotadas (drones) no Município de São Paulo e estabelece diretrizes para sua operação e fiscalização.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0731-2025.pdf",
+  "valor": null
+}

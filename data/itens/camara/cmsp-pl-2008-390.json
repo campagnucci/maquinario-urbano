@@ -1,0 +1,41 @@
+{
+  "autores": [
+    "GILSON BARRETO",
+    "AURÉLIO NOMURA",
+    "CARLOS NEDER",
+    "CALVO",
+    "POLICE",
+    "FLORIANO PESARO",
+    "ANDREA MATARAZZO"
+  ],
+  "chave_splegis": "246511",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:21-03:00",
+  "data": "2008-06-10",
+  "desfecho": {
+    "data": "2025-01-09",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "sistema de informacao",
+      "vigilancia"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2008-390",
+  "orgao_autor": "Gilson Barreto, Aurélio Nomura, Carlos Neder, Calvo, Police, Floriano Pesaro, Andrea Matarazzo",
+  "referencia": "PL 390/2008",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISCIPLINA INFORMAÇÕES SOBRE ATOS DE VIOLÊNCIA E MAUS TRATOS COMETIDOS CONTRA IDOSOS, CRIANÇAS E ADOLESCENTES, MULHERES, NEGROS E POPULAÇÃO GLBTT NO SISTEMA DE INFORMAÇÃO PARA A VIGILÂNCIA DE VIOLÊNCIAS E ACIDENTES - SIVVA DO MUNICÍPIO DE PAULO, E DEMAIS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISCIPLINA INFORMAÇÕES SOBRE ATOS DE VIOLÊNCIA E MAUS TRATOS COMETIDOS CONTRA IDOSOS, CRIANÇAS E ADOLESCENTES, MULHERES, NEGROS E POPULAÇÃO GLBTT NO SISTEMA DE INFORMAÇÃO PARA A VIGILÂNCIA DE VIOLÊNCIAS E ACIDENTES - SIVVA DO MUNICÍPIO DE PAULO, E DEMAIS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0390-2008.pdf",
+  "valor": null
+}

@@ -15,7 +15,7 @@ import os
 import sys
 from datetime import date, timedelta
 
-from . import camara, classificar, doc, filtro, pncp
+from . import camara, classificar, doc, filtro, pncp, vereadores
 from .common import DADOS, ESTADO, ErroColeta, agora_sp, caminho_item, carregar_itens, gravar_json, hoje_sp, ler_json, log
 
 FONTES = {"camara": camara, "pncp": pncp, "doc": doc}
@@ -25,6 +25,7 @@ JANELA_INICIAL_FONTE = {
     "pncp": int(os.environ.get("JANELA_INICIAL_PNCP", "7")),
     "doc": int(os.environ.get("JANELA_INICIAL_DOC", "7")),
 }
+MAX_HISTORICO = int(os.environ.get("MAX_HISTORICO", "150"))  # itens do acervo por execução, para caber no tempo do Actions
 MAX_CLASSIFICAR = int(os.environ.get("MAX_CLASSIFICAR", "400"))
 
 
@@ -92,11 +93,15 @@ def repeneirar() -> int:
 
 def corrigir_caixa_alta() -> int:
     """Reescreve em caixa alta e baixa títulos e textos que vieram todos em maiúsculas (guarda o original)."""
-    n = 0
+    n = historicos = 0
     for it in carregar_itens():
         tit, txt = it.get("titulo") or "", it.get("texto") or ""
         if not (classificar.em_caixa_alta(tit) or classificar.em_caixa_alta(txt)):
             continue
+        if it.get("historico"):
+            historicos += 1
+            if historicos > MAX_HISTORICO:
+                continue
         novo_tit, novo_txt = classificar.corrigir_caixa(tit if classificar.em_caixa_alta(tit) else tit,
                                                         txt if classificar.em_caixa_alta(txt) else "")
         if not classificar.em_caixa_alta(tit):
@@ -118,7 +123,9 @@ def classificar_pendentes() -> list[str]:
         log.info("sem ANTHROPIC_API_KEY: classificação por IA pulada")
         return []
     pendentes = [it for it in carregar_itens() if not it.get("classificacao")]
-    pendentes.sort(key=lambda it: it.get("data") or "", reverse=True)
+    # O acervo histórico (maquinario/historico.py) espera: só ocupa a cota que sobrar dos itens da coleta diária.
+    pendentes.sort(key=lambda it: (not it.get("historico"), it.get("data") or ""), reverse=True)
+    pendentes = pendentes[:sum(not it.get("historico") for it in pendentes) + MAX_HISTORICO]
     altas = []
     feitos = 0
     for it in pendentes[:MAX_CLASSIFICAR]:
@@ -128,9 +135,10 @@ def classificar_pendentes() -> list[str]:
         feitos += 1
         it["classificacao"] = c
         gravar_json(caminho_item(it["id"], it["fonte"]), it)
-        if c["relevante"] and c["relevancia"] in ("alta", "média"):
+        if c["relevante"] and c["relevancia"] in ("alta", "média") and not it.get("historico"):
             altas.append(it["id"])
     log.info("classificados %d de %d pendentes", feitos, len(pendentes))
+    log.info("tokens nesta execução (com a correção de caixa): %(entrada)d de entrada, %(saida)d de saída, em %(chamadas)d chamadas", classificar.USO)
     if pendentes and not feitos:
         print("::error title=classificação::nenhum item classificado; veja os avisos da API acima")
     return altas
@@ -169,6 +177,10 @@ def main(argv: list[str] | None = None) -> int:
                 registro.update(status="erro", erro=str(e), ultima_coleta=(estado.get(nome) or {}).get("ultima_coleta"))
                 falhas.append(nome)
             estado[nome] = registro
+        try:
+            log.info("cadastro de vereadores: %d", vereadores.atualizar())
+        except (ErroColeta, KeyError, TypeError) as e:
+            log.warning("cadastro de vereadores não atualizado (fica o anterior): %s", e)
 
     repeneirar()
     corrigir_caixa_alta()

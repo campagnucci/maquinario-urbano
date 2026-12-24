@@ -1,0 +1,36 @@
+{
+  "autores": [
+    "RUTE COSTA",
+    "RUBINHO NUNES",
+    "MAJOR PALUMBO"
+  ],
+  "chave_splegis": "429532",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:55-03:00",
+  "data": "2022-08-05",
+  "desfecho": {
+    "data": "2025-01-22",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "internet"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2022-501",
+  "orgao_autor": "Rute Costa, Rubinho Nunes, Major Palumbo",
+  "referencia": "PL 501/2022",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui, no âmbito do Município de São Paulo, a campanha de orientação aos idosos contra fraudes e golpes no âmbito do comércio eletrônico e na internet, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Institui, no âmbito do Município de São Paulo, a campanha de orientação aos idosos contra fraudes e golpes no âmbito do comércio eletrônico e na internet, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0501-2022.pdf",
+  "valor": null
+}

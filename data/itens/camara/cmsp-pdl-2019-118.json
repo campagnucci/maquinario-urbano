@@ -1,0 +1,37 @@
+{
+  "autores": [
+    "JANAÍNA LIMA"
+  ],
+  "chave_splegis": "354551",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:39-03:00",
+  "data": "2019-10-31",
+  "desfecho": {
+    "data": "2021-01-29",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "plataformas digitais",
+      "digitais",
+      "patinete*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pdl-2019-118",
+  "orgao_autor": "Janaína Lima",
+  "referencia": "PDL 118/2019",
+  "status": "encerrado",
+  "subtipo": "Projeto de Decreto Legislativo",
+  "texto": "SUSTA OS EFEITOS DA RESOLUÇÃO N° 22, DE 29 DE OUTUBRO DE 2019(REGULAMENTA O CREDENCIAMENTO DAS OPERADORAS DE TECNOLOGIA DE MICROMOBILIDADE – OTM, PARA EXPLORAÇÃO DO SERVIÇO DE COMPARTILHAMENTO DE PATINETES ELÉTRICAS ACIONADAS POR MEIO DE PLATAFORMAS DIGITAIS)",
+  "tipo": "pl",
+  "titulo": "SUSTA OS EFEITOS DA RESOLUÇÃO N° 22, DE 29 DE OUTUBRO DE 2019(REGULAMENTA O CREDENCIAMENTO DAS OPERADORAS DE TECNOLOGIA DE MICROMOBILIDADE – OTM, PARA EXPLORAÇÃO DO SERVIÇO DE COMPARTILHAMENTO DE PATINETES ELÉTRICAS ACIONADAS POR MEIO DE PLATAFORMAS DIGITAIS)",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PDL0118-2019.pdf",
+  "valor": null
+}

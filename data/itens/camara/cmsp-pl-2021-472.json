@@ -1,0 +1,32 @@
+{
+  "autores": [
+    "SENIVAL MOURA",
+    "JANAÍNA LIMA",
+    "RUTE COSTA"
+  ],
+  "chave_splegis": "399845",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:58-03:00",
+  "data": "2021-07-26",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "banco de dados"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2021-472",
+  "orgao_autor": "Senival Moura, Janaína Lima, Rute Costa",
+  "referencia": "PL 472/2021",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Cria, em parceria com empresas privadas, uma plataforma de banco de dados para classificados de empregos no âmbito do Município de São Paulo.",
+  "tipo": "pl",
+  "titulo": "Cria, em parceria com empresas privadas, uma plataforma de banco de dados para classificados de empregos no âmbito do Município de São Paulo.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0472-2021.pdf",
+  "valor": null
+}

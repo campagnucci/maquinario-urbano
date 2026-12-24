@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "FABIO RIVA"
+  ],
+  "chave_splegis": "346771",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:45-03:00",
+  "data": "2018-04-25",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "radar*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2018-200",
+  "orgao_autor": "Fabio Riva",
+  "referencia": "PL 200/2018",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DE PUBLICIDADE SOBRE LOCALIZAÇÃO E AFERIÇÃO PARA VALIDAÇÃO DOS SISTEMAS DE MEDIÇÃO DE VELOCIDADE, RADARES, FIXOS, MÓVEIS, PORTÁTEIS, LOMBADAS ELETRÔNICAS, OU SIMILARES INSTALADOS COM OBJETIVO DE AFERIR VELOCIDADE EM VIAS PÚBLICAS, BEM COMO INSTITUI LIMITES DE TOLERÂNCIA DA VELOCIDADE AFERIDA POR ESTES EQUIPAMENTOS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DE PUBLICIDADE SOBRE LOCALIZAÇÃO E AFERIÇÃO PARA VALIDAÇÃO DOS SISTEMAS DE MEDIÇÃO DE VELOCIDADE, RADARES, FIXOS, MÓVEIS, PORTÁTEIS, LOMBADAS ELETRÔNICAS, OU SIMILARES INSTALADOS COM OBJETIVO DE AFERIR VELOCIDADE EM VIAS PÚBLICAS, BEM COMO INSTITUI LIMITES DE TOLERÂNCIA DA VELOCIDADE AFERIDA POR ESTES EQUIPAMENTOS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0200-2018.pdf",
+  "valor": null
+}

@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "RUTE COSTA"
+  ],
+  "chave_splegis": "488716",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:46-03:00",
+  "data": "2024-12-18",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2024-899",
+  "orgao_autor": "Rute Costa",
+  "referencia": "PL 899/2024",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe ao Poder Público, da possibilidade de fornecimento do sensor de glicose e aparelho medidor “FreeStyle Libre” para todas as crianças e adolescentes que possuem diabetes.",
+  "tipo": "pl",
+  "titulo": "Dispõe ao Poder Público, da possibilidade de fornecimento do sensor de glicose e aparelho medidor “FreeStyle Libre” para todas as crianças e adolescentes que possuem diabetes.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0899-2024.pdf",
+  "valor": null
+}

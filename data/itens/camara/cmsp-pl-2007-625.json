@@ -1,0 +1,31 @@
+{
+  "autores": [
+    "POLICE"
+  ],
+  "chave_splegis": "234024",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:27-03:00",
+  "data": "2007-09-17",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "sistema de informacao",
+      "vigilancia"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2007-625",
+  "orgao_autor": "Police",
+  "referencia": "PL 625/2007",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISCIPLINA INFORMAÇÕES SOBRE ACIDENTES DE CONSUMO NO SISTEMA DE INFORMAÇÃO PARA A VIGILÂNCIA DE VIOLÊNCIAS E ACIDENTES - SIVVA DO MUNICÍPIO DE SÃO PAULO.",
+  "tipo": "pl",
+  "titulo": "DISCIPLINA INFORMAÇÕES SOBRE ACIDENTES DE CONSUMO NO SISTEMA DE INFORMAÇÃO PARA A VIGILÂNCIA DE VIOLÊNCIAS E ACIDENTES - SIVVA DO MUNICÍPIO DE SÃO PAULO.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0625-2007.pdf",
+  "valor": null
+}

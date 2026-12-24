@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "RUTE COSTA"
+  ],
+  "chave_splegis": "349257",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:45-03:00",
+  "data": "2018-12-03",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "banco de dados"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2018-635",
+  "orgao_autor": "Rute Costa",
+  "referencia": "PL 635/2018",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "INSTITUI O REPASSE DAS INFORMAÇÕES DO BANCO DE DADOS MUNICIPAL PARA ARMAZENAMENTO DE \"REGISTROS DE VACINAÇÃO” NA CARTEIRINHA DO SUS, NO MUNICÍPIO DE SÃO PAULO.",
+  "tipo": "pl",
+  "titulo": "INSTITUI O REPASSE DAS INFORMAÇÕES DO BANCO DE DADOS MUNICIPAL PARA ARMAZENAMENTO DE \"REGISTROS DE VACINAÇÃO” NA CARTEIRINHA DO SUS, NO MUNICÍPIO DE SÃO PAULO.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0635-2018.pdf",
+  "valor": null
+}

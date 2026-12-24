@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "FARIA DE SÁ"
+  ],
+  "chave_splegis": "408437",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:58-03:00",
+  "data": "2021-11-08",
+  "desfecho": {
+    "data": "2022-05-17",
+    "situacao": "encerrado",
+    "texto": "Passou a tramitar junto com outro projeto (apensado)"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2021-744",
+  "orgao_autor": "Faria De Sá",
+  "referencia": "PL 744/2021",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Reconhece a visão monocular como deficiência visual no Município de São Paulo seguindo as diretrizes da Lei Federal 14.126 de 22 de março de 2021 que “classifica a visão monocular como deficiência sensorial do tipo visual”, e inclui a visão monocular como deficiência visual CID 10 - H 54.4 nos órgãos municipais, autarquias e fundações.",
+  "tipo": "pl",
+  "titulo": "Reconhece a visão monocular como deficiência visual no Município de São Paulo seguindo as diretrizes da Lei Federal 14.126 de 22 de março de 2021 que “classifica a visão monocular como deficiência sensorial do tipo visual”, e inclui a visão monocular como deficiência visual CID 10 - H 54.4 nos órgãos municipais, autarquias e fundações.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0744-2021.pdf",
+  "valor": null
+}

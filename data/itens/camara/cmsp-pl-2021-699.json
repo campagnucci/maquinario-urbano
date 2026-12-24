@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "ADILSON AMADEU",
+    "EDIR SALES",
+    "RODRIGO GOULART",
+    "FARIA DE SÁ",
+    "RUBINHO NUNES",
+    "CRIS MONTEIRO"
+  ],
+  "chave_splegis": "406554",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:58-03:00",
+  "data": "2021-10-14",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "camera*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2021-699",
+  "orgao_autor": "Adilson Amadeu, Edir Sales, Rodrigo Goulart, Faria De Sá, Rubinho Nunes, Cris Monteiro",
+  "referencia": "PL 699/2021",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui o programa de incentivo à adesão ao projeto City Câmeras, cria o selo “Empresa Amiga da Segurança” e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Institui o programa de incentivo à adesão ao projeto City Câmeras, cria o selo “Empresa Amiga da Segurança” e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0699-2021.pdf",
+  "valor": null
+}

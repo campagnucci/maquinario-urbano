@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "ANTONIO CARLOS RODRIGUES"
+  ],
+  "chave_splegis": "272419",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:59-03:00",
+  "data": "2010-11-23",
+  "desfecho": {
+    "data": "2021-01-14",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2010-534",
+  "orgao_autor": "Antonio Carlos Rodrigues",
+  "referencia": "PL 534/2010",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A INCLUSÃO DO TEMA \"NOÇÕES DE INFORMÁTICA E TECNOLOGIA\" NA DISCIPLINA DE CIÊNCIAS, NA GRADE CURRICULAR DA REDE PÚBLICA DE ENSINO DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A INCLUSÃO DO TEMA \"NOÇÕES DE INFORMÁTICA E TECNOLOGIA\" NA DISCIPLINA DE CIÊNCIAS, NA GRADE CURRICULAR DA REDE PÚBLICA DE ENSINO DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0534-2010.pdf",
+  "valor": null
+}

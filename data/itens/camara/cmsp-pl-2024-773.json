@@ -1,0 +1,31 @@
+{
+  "autores": [
+    "SANSÃO PEREIRA"
+  ],
+  "chave_splegis": "484706",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:46-03:00",
+  "data": "2024-10-22",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "cidade inteligente"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2024-773",
+  "orgao_autor": "Sansão Pereira",
+  "referencia": "PL 773/2024",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Autoriza o Poder Executivo a instituir a Agência São Paulo de Infraestrutura Tecnológica e Serviços para Cidade Inteligente - SP Inteligente.",
+  "tipo": "pl",
+  "titulo": "Autoriza o Poder Executivo a instituir a Agência São Paulo de Infraestrutura Tecnológica e Serviços para Cidade Inteligente - SP Inteligente.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0773-2024.pdf",
+  "valor": null
+}

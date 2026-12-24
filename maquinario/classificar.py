@@ -78,6 +78,14 @@ def disponivel() -> bool:
 
 
 _cliente = None
+USO = {"chamadas": 0, "entrada": 0, "saida": 0}  # tokens desta execução, para acompanhar o custo pelo log
+
+
+def _somar_uso(resp) -> None:
+    uso = getattr(resp, "usage", None)
+    USO["chamadas"] += 1
+    USO["entrada"] += getattr(uso, "input_tokens", 0) or 0
+    USO["saida"] += getattr(uso, "output_tokens", 0) or 0
 
 
 def _client():
@@ -111,6 +119,7 @@ def classificar(item: dict) -> dict | None:
         log.warning("sem conexão com a API em %s: %s", item["id"], e)
         return None
 
+    _somar_uso(resp)
     if resp.stop_reason == "refusal" or resp.parsed_output is None:
         log.warning("modelo não classificou %s (stop_reason=%s)", item["id"], resp.stop_reason)
         return None
@@ -187,6 +196,7 @@ def corrigir_caixa(titulo: str, texto: str = "") -> tuple[str, str]:
                 messages=[{"role": "user", "content": f"TÍTULO:\n{titulo}\n\nTEXTO:\n{texto}"}],
                 output_format=TextoCorrigido,
             )
+            _somar_uso(resp)
             out = resp.parsed_output
             # Aceita só se o modelo não mudou nada além da caixa.
             if resp.stop_reason != "refusal" and out and out.titulo.lower() == titulo.lower():

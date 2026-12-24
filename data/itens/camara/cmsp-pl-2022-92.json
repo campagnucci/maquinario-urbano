@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "CAMILO CRISTÓFARO"
+  ],
+  "chave_splegis": "415997",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:55-03:00",
+  "data": "2022-02-24",
+  "desfecho": {
+    "data": "2022-07-08",
+    "situacao": "encerrado",
+    "texto": "Passou a tramitar junto com outro projeto (apensado)"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "internet"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2022-92",
+  "orgao_autor": "Camilo Cristófaro",
+  "referencia": "PL 92/2022",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a publicação, na internet, da lista de espera dos pacientes que aguardam por consultas (discriminadas por especialidade), exames e intervenções cirúrgicas e outros procedimentos, e transparência nos estabelecimentos da rede pública de saúde do município, e das outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a publicação, na internet, da lista de espera dos pacientes que aguardam por consultas (discriminadas por especialidade), exames e intervenções cirúrgicas e outros procedimentos, e transparência nos estabelecimentos da rede pública de saúde do município, e das outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0092-2022.pdf",
+  "valor": null
+}

@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "RUBINHO NUNES"
+  ],
+  "chave_splegis": "423406",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:55-03:00",
+  "data": "2022-05-03",
+  "desfecho": {
+    "data": "2022-09-15",
+    "situacao": "encerrado",
+    "texto": "Retirado pelo autor"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "entregador*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2022-318",
+  "orgao_autor": "Rubinho Nunes",
+  "referencia": "PL 318/2022",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a obrigatoriedade de identificação de forma visível dos profissionais e entregadores de produtos e serviços que se utilizam de motocicleta ou motoneta e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a obrigatoriedade de identificação de forma visível dos profissionais e entregadores de produtos e serviços que se utilizam de motocicleta ou motoneta e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0318-2022.pdf",
+  "valor": null
+}

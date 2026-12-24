@@ -1,0 +1,42 @@
+{
+  "autores": [
+    "GILSON BARRETO",
+    "AURÉLIO NOMURA",
+    "CLAUDINHO DE SOUZA",
+    "ANDREA MATARAZZO",
+    "CORONEL TELHADA",
+    "EDUARDO TUMA",
+    "PATRÍCIA BEZERRA",
+    "FABIO RIVA"
+  ],
+  "chave_splegis": "303594",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:14-03:00",
+  "data": "2013-08-22",
+  "desfecho": {
+    "data": "2018-03-12",
+    "situacao": "encerrado",
+    "texto": "Retirado pelo autor"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "wi-fi",
+      "internet"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2013-573",
+  "orgao_autor": "Gilson Barreto, Aurélio Nomura, Claudinho De Souza, Andrea Matarazzo, Coronel Telhada, Eduardo Tuma, Patrícia Bezerra, Fabio Riva",
+  "referencia": "PL 573/2013",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A INTERNET MÓVEL \"WI-FI\" NAS BIBLIOTECAS PÚBLICAS, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A INTERNET MÓVEL \"WI-FI\" NAS BIBLIOTECAS PÚBLICAS, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0573-2013.pdf",
+  "valor": null
+}

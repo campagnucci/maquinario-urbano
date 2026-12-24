@@ -1,0 +1,40 @@
+{
+  "autores": [
+    "CALVO",
+    "GILBERTO NATALINI",
+    "POLICE",
+    "JULIANA CARDOSO",
+    "RICARDO YOUNG",
+    "MARIO COVAS NETO",
+    "LAÉRCIO BENKO"
+  ],
+  "chave_splegis": "302652",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:14-03:00",
+  "data": "2013-06-24",
+  "desfecho": {
+    "data": "2025-03-26",
+    "situacao": "encerrado",
+    "texto": "Vetado"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "banco de dados"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2013-448",
+  "orgao_autor": "Calvo, Gilberto Natalini, Police, Juliana Cardoso, Ricardo Young, Mario Covas Neto, Laércio Benko",
+  "referencia": "PL 448/2013",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A CRIAÇÃO DE BANCO DE DADOS DE ARMAZENAMENTO DE PERFIL GENÉTICO DE PESSOAS EM SITUAÇÃO DE RUA SEM DOCUMENTO DE IDENTIFICAÇÃO E FALECIDAS EM CONDIÇÃO DE INDIGENTE, NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A CRIAÇÃO DE BANCO DE DADOS DE ARMAZENAMENTO DE PERFIL GENÉTICO DE PESSOAS EM SITUAÇÃO DE RUA SEM DOCUMENTO DE IDENTIFICAÇÃO E FALECIDAS EM CONDIÇÃO DE INDIGENTE, NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0448-2013.pdf",
+  "valor": null
+}

@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "JULIANA CARDOSO",
+    "CELSO GIANNAZI"
+  ],
+  "chave_splegis": "356344",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:03-03:00",
+  "data": "2020-04-02",
+  "desfecho": {
+    "data": "2025-01-13",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "vigilancia"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2020-205",
+  "orgao_autor": "Juliana Cardoso, Celso Giannazi",
+  "referencia": "PL 205/2020",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "INSTITUI O PASSE LIVRE NO TRANSPORTE COLETIVO MUNICIPAL AOS AGENTES DE SEGURANÇA PENITENCIÁRIO, AGENTES DE ESCOLTA E VIGILÂNCIA PENITENCIÁRIA E AGENTES DA FUNDAÇÃO CASA EM FACE DE EXERCEREM ATIVIDADES VINCULADOS A SEGURANÇA PÚBLICA E DE CARÁTER INTERMITENTE E DÁ OUTRAS PROVIDÊNCIAS",
+  "tipo": "pl",
+  "titulo": "INSTITUI O PASSE LIVRE NO TRANSPORTE COLETIVO MUNICIPAL AOS AGENTES DE SEGURANÇA PENITENCIÁRIO, AGENTES DE ESCOLTA E VIGILÂNCIA PENITENCIÁRIA E AGENTES DA FUNDAÇÃO CASA EM FACE DE EXERCEREM ATIVIDADES VINCULADOS A SEGURANÇA PÚBLICA E DE CARÁTER INTERMITENTE E DÁ OUTRAS PROVIDÊNCIAS",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0205-2020.pdf",
+  "valor": null
+}

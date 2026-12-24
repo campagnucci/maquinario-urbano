@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "CELSO GIANNAZI"
+  ],
+  "chave_splegis": "529998",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:35-03:00",
+  "data": "2025-10-06",
+  "desfecho": {
+    "data": "2025-10-08",
+    "situacao": "encerrado",
+    "texto": "Retirado pelo autor"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "internet"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2025-1194",
+  "orgao_autor": "Celso Giannazi",
+  "referencia": "PL 1194/2025",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a obrigatoriedade do Poder Executivo disponibilizar, no projeto de lei com proposta de atualização da Planta Genérica de Valores – PGV, em sítio de internet, um simulador dos valores propostos para cada número de contribuinte",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a obrigatoriedade do Poder Executivo disponibilizar, no projeto de lei com proposta de atualização da Planta Genérica de Valores – PGV, em sítio de internet, um simulador dos valores propostos para cada número de contribuinte",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL1194-2025.pdf",
+  "valor": null
+}

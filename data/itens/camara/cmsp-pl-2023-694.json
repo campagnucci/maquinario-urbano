@@ -1,0 +1,31 @@
+{
+  "autores": [
+    "RICARDO TEIXEIRA"
+  ],
+  "chave_splegis": "463104",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:52-03:00",
+  "data": "2023-11-27",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "aplicativo*",
+      "sensor*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2023-694",
+  "orgao_autor": "Ricardo Teixeira",
+  "referencia": "PL 694/2023",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui aos veículos cadastrados para fins de transporte escolar de crianças no Município de São Paulo, independente da categoria do veículo, a necessidade de terem em seu interior, instalados sensores de presença e movimento de pessoas, com alerta de embarque e desembarque via aplicativo com compartilhamento de localização real via aps, na cidade de São Paulo, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Institui aos veículos cadastrados para fins de transporte escolar de crianças no Município de São Paulo, independente da categoria do veículo, a necessidade de terem em seu interior, instalados sensores de presença e movimento de pessoas, com alerta de embarque e desembarque via aplicativo com compartilhamento de localização real via aps, na cidade de São Paulo, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0694-2023.pdf",
+  "valor": null
+}

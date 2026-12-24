@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "RICARDO TEIXEIRA"
+  ],
+  "chave_splegis": "555138",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:23:51-03:00",
+  "data": "2026-06-10",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "entregador*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2026-468",
+  "orgao_autor": "Ricardo Teixeira",
+  "referencia": "PL 468/2026",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui o Programa Municipal de Respeito ao Entregador e o Selo “Estabelecimento Parceiro do Entregador”, no âmbito do Município de São Paulo, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Institui o Programa Municipal de Respeito ao Entregador e o Selo “Estabelecimento Parceiro do Entregador”, no âmbito do Município de São Paulo, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0468-2026.pdf",
+  "valor": null
+}

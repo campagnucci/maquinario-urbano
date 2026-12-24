@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "MARLON LUZ"
+  ],
+  "chave_splegis": "427445",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:55-03:00",
+  "data": "2022-06-21",
+  "desfecho": {
+    "data": "2022-12-30",
+    "situacao": "norma",
+    "texto": "Virou a Lei nº 17.879/2022"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "inovacao"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2022-413",
+  "orgao_autor": "Marlon Luz",
+  "referencia": "PL 413/2022",
+  "status": "aprovado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Regulamenta no âmbito do Município de São Paulo, a instituição de ambientes experimentais de inovação científica, tecnológica e empreendedora- \"Programa SAMPA SANDBOX\" - sob o formato de Bancos de Testes Regulatórios e Tecnológicos no modelo “Sandbox”, nos termos do artigo 11 da Lei Complementar Federal n.º 182 de 1º de junho de 2021.",
+  "tipo": "pl",
+  "titulo": "Regulamenta no âmbito do Município de São Paulo, a instituição de ambientes experimentais de inovação científica, tecnológica e empreendedora- \"Programa SAMPA SANDBOX\" - sob o formato de Bancos de Testes Regulatórios e Tecnológicos no modelo “Sandbox”, nos termos do artigo 11 da Lei Complementar Federal n.º 182 de 1º de junho de 2021.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0413-2022.pdf",
+  "valor": null
+}

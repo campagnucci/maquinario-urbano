@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "CLÁUDIO PRADO",
+    "POLICE"
+  ],
+  "chave_splegis": "281578",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:54-03:00",
+  "data": "2011-08-29",
+  "desfecho": {
+    "data": "2017-01-19",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2011-429",
+  "orgao_autor": "Cláudio Prado, Police",
+  "referencia": "PL 429/2011",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE O ENVIO DE INFORMAÇÕES DE VAGAS DE EMPREGO CADASTRADAS NO SISTEMA DE INFORMÁTICA E NOS CENTROS DE APOIO AO TRABALHO DA SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO E DO TRABALHO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE O ENVIO DE INFORMAÇÕES DE VAGAS DE EMPREGO CADASTRADAS NO SISTEMA DE INFORMÁTICA E NOS CENTROS DE APOIO AO TRABALHO DA SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO E DO TRABALHO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0429-2011.pdf",
+  "valor": null
+}

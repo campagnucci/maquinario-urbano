@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "AURÉLIO NOMURA",
+    "GILBERTO NATALINI"
+  ],
+  "chave_splegis": "354593",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:39-03:00",
+  "data": "2019-11-05",
+  "desfecho": {
+    "data": "2025-01-22",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "banco de dados"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2019-736",
+  "orgao_autor": "Aurélio Nomura, Gilberto Natalini",
+  "referencia": "PL 736/2019",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "ESTABELECE O REGISTRO DA INSTALAÇÃO DE GERADORES ELÉTRICOS EM BANCO DE DADOS PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS",
+  "tipo": "pl",
+  "titulo": "ESTABELECE O REGISTRO DA INSTALAÇÃO DE GERADORES ELÉTRICOS EM BANCO DE DADOS PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0736-2019.pdf",
+  "valor": null
+}
