@@ -8,7 +8,7 @@
   "data": "2021-06-23",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "tecnologic*"
@@ -19,12 +19,18 @@
   "id": "cmsp-pl-2021-411",
   "orgao_autor": "Marlon Luz",
   "referencia": "PL 411/2021",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Disciplina a atividade de intermediação de serviços de entrega de mercadorias e pequenas cargas por meio de Plataforma tecnológica e dispõe sobre as condições para o exercício da atividade.",
   "tipo": "pl",
   "titulo": "Disciplina a atividade de intermediação de serviços de entrega de mercadorias e pequenas cargas por meio de Plataforma tecnológica e dispõe sobre as condições para o exercício da atividade.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0411-2021.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2021-09-15",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

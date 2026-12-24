@@ -8,7 +8,7 @@
   "data": "2009-07-03",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "informatica",
@@ -24,12 +24,18 @@
     "titulo": "INSTITUI O PLANO DE GERENCIAMENTO DE DESTINAÇÃO AMBIENTALMENTE ADEQUADO DE EQUIPAMENTOS DE INFORMÁTICA E DE TELECOMUNICAÇÕES NO FINAL DA VIDA ÚTIL, E DÁ OUTRAS PROVIDÊNCIAS."
   },
   "referencia": "PL 464/2009",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Institui o Plano de Gerenciamento de Destinação Ambientalmente Adequado de equipamentos de informática e de telecomunicações no final da vida útil, e dá outras providências.",
   "tipo": "pl",
   "titulo": "Institui o Plano de Gerenciamento de Destinação Ambientalmente Adequado de equipamentos de informática e de telecomunicações no final da vida útil, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0464-2009.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2010-02-22",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

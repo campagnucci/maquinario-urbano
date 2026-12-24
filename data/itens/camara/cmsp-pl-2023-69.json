@@ -13,7 +13,7 @@
   "data": "2023-02-24",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "bilhete unico"
@@ -24,12 +24,18 @@
   "id": "cmsp-pl-2023-69",
   "orgao_autor": "Reis, Professor Toninho Vespoli, Marcelo Messias, Coronel Salles, João Ananias, Sargento Nantes",
   "referencia": "PL 69/2023",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Institui o Bilhete Único com Gratuidade aos Policiais Civis e Militares e aos integrantes da Guarda Civil Metropolitana no transporte coletivo municipal, e dá outras providências.",
   "tipo": "pl",
   "titulo": "Institui o Bilhete Único com Gratuidade aos Policiais Civis e Militares e aos integrantes da Guarda Civil Metropolitana no transporte coletivo municipal, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0069-2023.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2025-05-21",
+      "texto": "Aprovado com emendas em 1ª Discussão"
+    }
+  ]
 }

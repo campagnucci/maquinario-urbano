@@ -8,7 +8,7 @@
   "data": "2013-04-05",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "vigilancia"
@@ -19,12 +19,18 @@
   "id": "cmsp-pl-2013-198",
   "orgao_autor": "Conte Lopes",
   "referencia": "PL 198/2013",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "DISPÕE SOBRE A INSTITUIÇÃO DE POSTO DA GUARDA CIVIL MUNICIPAL PARA VIGILÂNCIA E PROTEÇÃO DOS \"CLUBES DA COMUNIDADE\".",
   "tipo": "pl",
   "titulo": "DISPÕE SOBRE A INSTITUIÇÃO DE POSTO DA GUARDA CIVIL MUNICIPAL PARA VIGILÂNCIA E PROTEÇÃO DOS \"CLUBES DA COMUNIDADE\".",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0198-2013.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2013-04-24",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

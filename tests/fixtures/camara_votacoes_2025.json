@@ -1,0 +1,126 @@
+{
+ "FasesDeDeliberacaoJSON": [
+  {
+   "chave": "498945",
+   "tipo": "PL",
+   "_tipo": 1,
+   "numero": 105,
+   "ano": 2025,
+   "leitura": "2025-04-02T00:00:00",
+   "deliberacoes": [
+    {
+     "resultado": "Aprovado em 1ª Discussão - Sessão Extraordinária 42, Legislatura 19 em 08/10/2025."
+    }
+   ]
+  },
+  {
+   "chave": "512753",
+   "tipo": "PL",
+   "_tipo": 1,
+   "numero": 513,
+   "ano": 2025,
+   "leitura": "2025-05-08T00:00:00",
+   "deliberacoes": [
+    {
+     "resultado": "Aprovado em 1ª Discussão - Sessão Extraordinária 100, Legislatura 19 em 08/12/2026."
+    }
+   ]
+  },
+  {
+   "chave": "518856",
+   "tipo": "PL",
+   "_tipo": 1,
+   "numero": 718,
+   "ano": 2025,
+   "leitura": "2025-06-24T00:00:00",
+   "deliberacoes": [
+    {
+     "resultado": "Aprovado em 1ª Discussão - Sessão Extraordinária 42, Legislatura 19 em 08/10/2025."
+    }
+   ]
+  },
+  {
+   "chave": "521602",
+   "tipo": "PL",
+   "_tipo": 1,
+   "numero": 865,
+   "ano": 2025,
+   "leitura": "2025-08-06T00:00:00",
+   "deliberacoes": [
+    {
+     "resultado": "Aprovado em 1ª Discussão - Sessão Extraordinária 53, Legislatura 19 em 12/11/2025."
+    }
+   ]
+  }
+ ],
+ "ProjetosEncerradosJSON": [
+  {
+   "chave": null,
+   "tipo": "PR",
+   "_tipo": 3,
+   "numero": 1,
+   "ano": 2025,
+   "leitura": "2025-01-07T00:00:00",
+   "encerramento": "2025-11-26T20:06:00",
+   "motivo": "Encerrado-PROMULGADO"
+  },
+  {
+   "chave": null,
+   "tipo": "PDL",
+   "_tipo": 2,
+   "numero": 1,
+   "ano": 2025,
+   "leitura": "2025-01-08T00:00:00",
+   "encerramento": "2026-12-16T16:30:57",
+   "motivo": "Encerrado-RETIRADO PELO AUTOR"
+  },
+  {
+   "chave": null,
+   "tipo": "RSC",
+   "_tipo": 37,
+   "numero": 1,
+   "ano": 2025,
+   "leitura": "2025-04-30T00:00:00",
+   "encerramento": "2025-12-09T12:21:00",
+   "motivo": "Encerrado-ARQUIVADO"
+  }
+ ],
+ "ProjetosPorAnoJSON": [
+  {
+   "chave": "498945",
+   "tipo": "PL",
+   "_tipo": 1,
+   "numero": 105,
+   "ano": 2025,
+   "data": "2025-02-06T00:00:00",
+   "ementa": " Institui o programa de “Monitoramento do Lixo da Cidade de São Paulo (Monitoramento dos Porcalhões da Cidade), com vigilância de pontos viciados de descarte irregular de resíduos no âmbito do Programa Smart Sampa e estabelece sanções administrativas para infratores."
+  },
+  {
+   "chave": "512753",
+   "tipo": "PL",
+   "_tipo": 1,
+   "numero": 513,
+   "ano": 2025,
+   "data": "2025-05-08T00:00:00",
+   "ementa": " Dispõe sobre a implantação de tecnologia de coleta biométrica em maternidades públicas do Município de São Paulo, com uso de sistema INFANT.ID, para vinculação da biometria dos recém-nascidos, às das mães, e dá outras providências."
+  },
+  {
+   "chave": "518856",
+   "tipo": "PL",
+   "_tipo": 1,
+   "numero": 718,
+   "ano": 2025,
+   "data": "2025-06-17T00:00:00",
+   "ementa": " Dispõe sobre a arrecadação e a aplicação de mecanismos para o aperfeiçoamento do programa Smart Sampa."
+  },
+  {
+   "chave": "521602",
+   "tipo": "PL",
+   "_tipo": 1,
+   "numero": 865,
+   "ano": 2025,
+   "data": "2025-08-05T00:00:00",
+   "ementa": " Dispõe sobre a obrigatoriedade de as empresas de transporte coletivo público e privado do Município de São Paulo de instalar, no interior dos seus ônibus, câmeras do sistema SmartSampa para prevenção de crimes bem como outras finalidades e dá outras providências."
+  }
+ ]
+}

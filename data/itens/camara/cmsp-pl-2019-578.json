@@ -8,7 +8,7 @@
   "data": "2019-09-11",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "aplicativo*"
@@ -19,12 +19,18 @@
   "id": "cmsp-pl-2019-578",
   "orgao_autor": "Comissão De Trânsito, Transporte, Mobilidade Urbana E Atividade Econômica",
   "referencia": "PL 578/2019",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "DISPÕE SOBRE A ATIVIDADE DE MOTOFRETE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, INCLUSIVE EM RELAÇÃO ÀS EMPRESAS E PESSOAS JURÍDICAS QUE SE UTILIZAM DE APLICATIVOS PARA ENTREGA DE MERCADORIAS, PRODUTOS, DOCUMENTOS, E-COMMERCES E ALIMENTOS, E DÁ OUTRAS PROVIDÊNCIAS.",
   "tipo": "pl",
   "titulo": "DISPÕE SOBRE A ATIVIDADE DE MOTOFRETE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, INCLUSIVE EM RELAÇÃO ÀS EMPRESAS E PESSOAS JURÍDICAS QUE SE UTILIZAM DE APLICATIVOS PARA ENTREGA DE MERCADORIAS, PRODUTOS, DOCUMENTOS, E-COMMERCES E ALIMENTOS, E DÁ OUTRAS PROVIDÊNCIAS.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0578-2019.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2020-09-09",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

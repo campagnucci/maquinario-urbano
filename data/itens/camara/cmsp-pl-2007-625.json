@@ -8,7 +8,7 @@
   "data": "2007-09-17",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "sistema de informacao",
@@ -24,12 +24,18 @@
     "titulo": "DISCIPLINA INFORMAÇÕES SOBRE ACIDENTES DE CONSUMO NO SISTEMA DE INFORMAÇÃO PARA A VIGILÂNCIA DE VIOLÊNCIAS E ACIDENTES - SIVVA DO MUNICÍPIO DE SÃO PAULO."
   },
   "referencia": "PL 625/2007",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Disciplina informações sobre acidentes de consumo no Sistema de Informação para a Vigilância de Violências e Acidentes - SIVVA do Município de São Paulo.",
   "tipo": "pl",
   "titulo": "Disciplina informações sobre acidentes de consumo no Sistema de Informação para a Vigilância de Violências e Acidentes - SIVVA do Município de São Paulo.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0625-2007.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2008-02-13",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

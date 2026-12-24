@@ -10,7 +10,7 @@
   "data": "2019-03-12",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "plataformas digitais",
@@ -22,12 +22,18 @@
   "id": "cmsp-pl-2019-130",
   "orgao_autor": "Ota, Zé Turin, Camilo Cristófaro",
   "referencia": "PL 130/2019",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "ALTERA A REDAÇÃO DOS ARTIGOS 2°, 3°, 6°, 8° E 13, DA LEI 14.491, DE 27 DE JULHO DE 2007, QUE REGULAMENTA A ATIVIDADE DE TRANSPORTE DE PEQUENAS CARGAS DENOMINADO MOTOFRETE. [INCLUI NA LEI O MICROEMPREENDEDOR INDIVIDUAL E AS PLATAFORMAS DIGITAIS DE AGENCIAMENTO E INTERMEDIAÇÃO DE FRETE, ALÉM DE EXIGIR A CONTRATAÇÃO EM CARTEIRA PARA A VALIDADE DA LICENÇA CONCEDIDA A MAIS DE UM CONDUTOR, PARA O MESMO VEÍCULO DA FROTA DA EMPRESA]",
   "tipo": "pl",
   "titulo": "ALTERA A REDAÇÃO DOS ARTIGOS 2°, 3°, 6°, 8° E 13, DA LEI 14.491, DE 27 DE JULHO DE 2007, QUE REGULAMENTA A ATIVIDADE DE TRANSPORTE DE PEQUENAS CARGAS DENOMINADO MOTOFRETE. [INCLUI NA LEI O MICROEMPREENDEDOR INDIVIDUAL E AS PLATAFORMAS DIGITAIS DE AGENCIAMENTO E INTERMEDIAÇÃO DE FRETE, ALÉM DE EXIGIR A CONTRATAÇÃO EM CARTEIRA PARA A VALIDADE DA LICENÇA CONCEDIDA A MAIS DE UM CONDUTOR, PARA O MESMO VEÍCULO DA FROTA DA EMPRESA]",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0130-2019.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2020-08-26",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

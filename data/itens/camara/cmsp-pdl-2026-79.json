@@ -19,6 +19,11 @@
   },
   "coletado_em": "2026-12-20T06:24:27-03:00",
   "data": "2026-06-16",
+  "desfecho": {
+    "data": "2026-12-16",
+    "situacao": "norma",
+    "texto": "Virou o Decreto Legislativo nº 120/2026"
+  },
   "eventos": [
     {
       "data": "2026-12-18T18:41:26",
@@ -33,7 +38,7 @@
       "descricao": "Matéria PDL 79/2026: tramitada da área SGP21 para a área SGP23.  Motivo: Projeto aprovado em Plenário - Discussão e Votação Únicas."
     }
   ],
-  "fase": 1,
+  "fase": 4,
   "filtro": {
     "termos": [
       "Smart Sampa"
@@ -43,12 +48,18 @@
   "id": "cmsp-pdl-2026-79",
   "orgao_autor": "Dra. Sandra Tadeu, Ely Teruel, Sandra Santana",
   "referencia": "PDL 79/2026",
-  "status": "protocolo",
+  "status": "aprovado",
   "subtipo": "Projeto de Decreto Legislativo",
   "texto": "Dispõe sobre a outorga da Salva de Prata à Secretaria Municipal de Segurança Urbana pelo Programa Smart Sampa e dá outras providências.",
   "tipo": "pl",
   "titulo": "Dispõe sobre a outorga da Salva de Prata à Secretaria Municipal de Segurança Urbana pelo Programa Smart Sampa e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PDL0079-2026.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2026-12-16",
+      "texto": "Aprovado em discussão única"
+    }
+  ]
 }

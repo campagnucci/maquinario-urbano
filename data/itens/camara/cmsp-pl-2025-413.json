@@ -18,7 +18,7 @@
   "data": "2025-04-09",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "sensor*"
@@ -29,12 +29,18 @@
   "id": "cmsp-pl-2025-413",
   "orgao_autor": "André Santos, Silvinho Leite",
   "referencia": "PL 413/2025",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Determina a disponibilização de abafadores de ruído para pacientes com hipersensibilidade sensorial internados em unidades de terapia intensiva (UTI) no Município de São Paulo.",
   "tipo": "pl",
   "titulo": "Determina a disponibilização de abafadores de ruído para pacientes com hipersensibilidade sensorial internados em unidades de terapia intensiva (UTI) no Município de São Paulo.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0413-2025.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2026-10-14",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

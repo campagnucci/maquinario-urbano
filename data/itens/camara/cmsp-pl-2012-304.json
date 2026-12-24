@@ -11,7 +11,7 @@
   "data": "2012-06-27",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "internet"
@@ -26,12 +26,18 @@
     "titulo": "DISPÕE SOBRE A REGULAMENTAÇÃO DA COBRANÇA DE TAXA DE CONVENIÊNCIA E CUSTO DE ENTREGA PELAS EMPRESAS PRESTADORAS DE SERVIÇO DE VENDA DE INGRESSOS PELA INTERNET OU TELEFONE NO MUNICÍPIO DE SÃO PAULO."
   },
   "referencia": "PL 304/2012",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe sobre a regulamentação da cobrança de taxa de conveniência e custo de entrega pelas empresas prestadoras de serviço de venda de ingressos pela internet ou telefone no Município de São Paulo.",
   "tipo": "pl",
   "titulo": "Dispõe sobre a regulamentação da cobrança de taxa de conveniência e custo de entrega pelas empresas prestadoras de serviço de venda de ingressos pela internet ou telefone no Município de São Paulo.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0304-2012.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2013-12-04",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

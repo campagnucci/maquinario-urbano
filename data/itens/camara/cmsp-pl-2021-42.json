@@ -9,7 +9,7 @@
   "data": "2021-01-27",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 4,
   "filtro": {
     "termos": [
       "aplicativo*"
@@ -20,12 +20,22 @@
   "id": "cmsp-pl-2021-42",
   "orgao_autor": "Professor Toninho Vespoli, Camilo Cristófaro",
   "referencia": "PL 42/2021",
-  "status": "sem desfecho registrado",
+  "status": "2ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe restritamente sobre a idade dos veículos utilizados no Transporte Escola, Taxi, veículos de aplicativo e moto frete, por conta do estado de calamidade pública, instituído por conta da pandemia de Covid-19.",
   "tipo": "pl",
   "titulo": "Dispõe restritamente sobre a idade dos veículos utilizados no Transporte Escola, Taxi, veículos de aplicativo e moto frete, por conta do estado de calamidade pública, instituído por conta da pandemia de Covid-19.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0042-2021.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2021-12-09",
+      "texto": "Aprovado em 1ª Discussão"
+    },
+    {
+      "data": "2022-04-05",
+      "texto": "Aprovado em 2ª Discussão"
+    }
+  ]
 }

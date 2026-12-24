@@ -16,6 +16,11 @@
   },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2026-08-11",
+  "desfecho": {
+    "data": "2026-11-24",
+    "situacao": "encerrado",
+    "texto": "Passou a tramitar junto com outro projeto (apensado)"
+  },
   "eventos": [
     {
       "data": "2026-11-24T15:36:15",
@@ -32,7 +37,7 @@
   "id": "cmsp-pl-2026-627",
   "orgao_autor": "Silvinho Leite",
   "referencia": "PL 627/2026",
-  "status": "comissões",
+  "status": "encerrado",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe sobre a instalação e o funcionamento de sistema de informação sonora nos veículos do Sistema de Transporte Coletivo Urbano de Passageiros do Município de São Paulo, com a finalidade de promover acessibilidade, segurança e autonomia aos usuários, especialmente às pessoas com deficiência visual, e dá outras providências.",
   "tipo": "pl",

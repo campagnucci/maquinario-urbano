@@ -8,7 +8,7 @@
   "data": "2015-09-30",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "wi-fi",
@@ -20,12 +20,18 @@
   "id": "cmsp-pl-2015-535",
   "orgao_autor": "Arselino Tatto",
   "referencia": "PL 535/2015",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "OBRIGA A DISPONIBILIZAÇÃO DE ACESSO GRATUITO INTERNET POR SISTEMA WI-FI NOS ÔNIBUS-BIBLIOTECA, INSTITUÍDOS PELA LEI Nº 11.080/1991.",
   "tipo": "pl",
   "titulo": "OBRIGA A DISPONIBILIZAÇÃO DE ACESSO GRATUITO INTERNET POR SISTEMA WI-FI NOS ÔNIBUS-BIBLIOTECA, INSTITUÍDOS PELA LEI Nº 11.080/1991.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0535-2015.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2015-12-21",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

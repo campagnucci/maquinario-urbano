@@ -8,7 +8,7 @@
   "data": "2012-12-03",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "inovacao"
@@ -23,12 +23,18 @@
     "titulo": "DISPÕE SOBRE A POLÍTICA MUNICIPAL DE INOVAÇÃO, E CRIAÇÃO DO FUNDO MUNICIPAL DE FOMENTO À CIÊNCIA, PESQUISA E INOVAÇÃO, E DÁ OUTRAS PROVIDÊNCIAS."
   },
   "referencia": "PL 498/2012",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe sobre a política municipal de inovação, e criação do Fundo Municipal de Fomento à Ciência, Pesquisa e Inovação, e dá outras providências.",
   "tipo": "pl",
   "titulo": "Dispõe sobre a política municipal de inovação, e criação do Fundo Municipal de Fomento à Ciência, Pesquisa e Inovação, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0498-2012.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2015-02-11",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

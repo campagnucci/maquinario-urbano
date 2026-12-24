@@ -20,7 +20,7 @@
   "data": "2024-06-04",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "digital"
@@ -31,12 +31,18 @@
   "id": "cmsp-pl-2024-384",
   "orgao_autor": "Celso Giannazi",
   "referencia": "PL 384/2024",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Autoriza o Poder Executivo a criar a carteira de identidade funcional digital (e-funcional) dos servidores públicos municipais e dá outras providências",
   "tipo": "pl",
   "titulo": "Autoriza o Poder Executivo a criar a carteira de identidade funcional digital (e-funcional) dos servidores públicos municipais e dá outras providências",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0384-2024.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2024-06-26",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

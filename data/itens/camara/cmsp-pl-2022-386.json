@@ -8,7 +8,7 @@
   "data": "2022-06-01",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "inteligencia artificial"
@@ -19,12 +19,18 @@
   "id": "cmsp-pl-2022-386",
   "orgao_autor": "Cris Monteiro",
   "referencia": "PL 386/2022",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Fixa diretrizes para utilização de sistemas de inteligência artificial pela Administração Pública, direta e indireta, do Município de São Paulo, estabelecendo medidas de governança, mitigação de riscos e diretrizes para contratações públicas, e dá outras providências.",
   "tipo": "pl",
   "titulo": "Fixa diretrizes para utilização de sistemas de inteligência artificial pela Administração Pública, direta e indireta, do Município de São Paulo, estabelecendo medidas de governança, mitigação de riscos e diretrizes para contratações públicas, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0386-2022.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2022-11-17",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

@@ -8,7 +8,7 @@
   "data": "2014-08-01",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "camera*",
@@ -20,12 +20,18 @@
   "id": "cmsp-pl-2014-360",
   "orgao_autor": "Dalton Silvano",
   "referencia": "PL 360/2014",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DOS PET SHOP E TODOS OS ESTABELECIMENTOS E LOCAIS SIMILARES QUE OFERECEM OS SERVIÇOS DE BANHO E TOSA PARA CÃES E GATOS INSTALADOS NA CIDADE DE SÃO PAULO, A INSTALAREM SISTEMAS DE GRAVAÇÃO POR CÂMERAS DE VÍDEO E DISPONIBILIZAR OS SERVIÇOS CONECTADAS A INTERNET ONLINE, E DÁ OUTRAS PROVIDÊNCIAS.",
   "tipo": "pl",
   "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DOS PET SHOP E TODOS OS ESTABELECIMENTOS E LOCAIS SIMILARES QUE OFERECEM OS SERVIÇOS DE BANHO E TOSA PARA CÃES E GATOS INSTALADOS NA CIDADE DE SÃO PAULO, A INSTALAREM SISTEMAS DE GRAVAÇÃO POR CÂMERAS DE VÍDEO E DISPONIBILIZAR OS SERVIÇOS CONECTADAS A INTERNET ONLINE, E DÁ OUTRAS PROVIDÊNCIAS.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0360-2014.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2015-05-12",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

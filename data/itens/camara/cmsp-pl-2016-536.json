@@ -8,7 +8,7 @@
   "data": "2016-11-09",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "bilhete unico"
@@ -19,12 +19,18 @@
   "id": "cmsp-pl-2016-536",
   "orgao_autor": "Ricardo Teixeira",
   "referencia": "PL 536/2016",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "DISPÕE SOBRE O CRÉDITO ADQUIRIDO NO BILHETE ÚNICO POR MEIO DE MATERIAL RECICLADO ENTREGUE PELO MUNÍCIPE E DÁ OUTRAS PROVIDÊNCIAS.",
   "tipo": "pl",
   "titulo": "DISPÕE SOBRE O CRÉDITO ADQUIRIDO NO BILHETE ÚNICO POR MEIO DE MATERIAL RECICLADO ENTREGUE PELO MUNÍCIPE E DÁ OUTRAS PROVIDÊNCIAS.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0536-2016.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2020-08-26",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

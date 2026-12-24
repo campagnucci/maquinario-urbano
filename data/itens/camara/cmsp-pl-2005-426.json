@@ -8,7 +8,7 @@
   "data": "2005-06-30",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "radar*"
@@ -23,12 +23,18 @@
     "titulo": "DISPÕE SOBRE A ISENÇÃO DE MULTAS DE RADAR ELETRÔNICO PARA AS AMBULÂNCIAS NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS"
   },
   "referencia": "PL 426/2005",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe sobre a isenção de multas de radar eletrônico para as ambulâncias no âmbito do Município de São Paulo, e dá outras providências",
   "tipo": "pl",
   "titulo": "Dispõe sobre a isenção de multas de radar eletrônico para as ambulâncias no âmbito do Município de São Paulo, e dá outras providências",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0426-2005.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2008-12-18",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

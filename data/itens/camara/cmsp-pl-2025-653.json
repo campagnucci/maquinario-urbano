@@ -17,7 +17,7 @@
   "data": "2025-06-05",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "vigilancia"
@@ -28,12 +28,18 @@
   "id": "cmsp-pl-2025-653",
   "orgao_autor": "Sargento Nantes",
   "referencia": "PL 653/2025",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Institui a instalação dos trabalhos da Fundação “Prof. Dr. Manoel Pedro Pimentel” – FUNAP no Município de São Paulo e regulamenta a inclusão de presos do regime semiaberto em programas de trabalho sob coordenação das Subprefeituras e vigilância da Guarda Civil Metropolitana.",
   "tipo": "pl",
   "titulo": "Institui a instalação dos trabalhos da Fundação “Prof. Dr. Manoel Pedro Pimentel” – FUNAP no Município de São Paulo e regulamenta a inclusão de presos do regime semiaberto em programas de trabalho sob coordenação das Subprefeituras e vigilância da Guarda Civil Metropolitana.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0653-2025.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2026-04-01",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

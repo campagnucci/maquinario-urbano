@@ -9,7 +9,7 @@
   "data": "2013-04-08",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "apps"
@@ -20,12 +20,18 @@
   "id": "cmsp-pl-2013-201",
   "orgao_autor": "Eduardo Tuma, Janaína Lima",
   "referencia": "PL 201/2013",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "DISPÕE SOBRE A CRIAÇÃO DO CONCURSO \"SP APPS\", E DÁ OUTRAS PROVIDÊNCIAS.",
   "tipo": "pl",
   "titulo": "DISPÕE SOBRE A CRIAÇÃO DO CONCURSO \"SP APPS\", E DÁ OUTRAS PROVIDÊNCIAS.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0201-2013.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2017-04-05",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

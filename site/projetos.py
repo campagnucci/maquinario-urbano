@@ -18,8 +18,9 @@ COMISSOES = {
     "SAUDE": "Saúde",
 }
 PROTOCOLO, APROVADO, ENCERRADO = "Aguardando comissões", "Aprovado em plenário", "Tramitação encerrada"
+PRIMEIRA, SEGUNDA, NORMA = "Aprovado em 1ª votação", "Aprovado em 2ª votação", "Virou norma"
 # Só no acervo histórico, que não traz a tramitação:
-NORMA, SEM_DESFECHO, SEM_MOVIMENTO = "Virou norma", "Sem desfecho registrado", "Sem movimento recente"
+SEM_DESFECHO, NAO_ACOMPANHADO = "Sem desfecho registrado", "Tramitação não acompanhada"
 
 # Trecho do evento -> frase para quem não conhece o rito da Câmara. Vale a primeira que casar.
 FRASES = [
@@ -70,14 +71,24 @@ def andamento(it: dict) -> dict:
     eventos = [(ev.get("data") or "", _texto(ev)) for ev in it.get("eventos") or []]
     eventos = [(d, t) for d, t in eventos if t]
     fase = it.get("fase") or 1
-    if not eventos and it.get("historico"):
-        fim = it.get("desfecho") or {}
-        local = {"norma": NORMA, "encerrado": ENCERRADO}.get(fim.get("situacao"), SEM_DESFECHO)
-        if not fim and desta_legislatura(it):
-            return {"fase": fase, "local": SEM_MOVIMENTO, "na_comissao": False, "data": it["data"][:10],
-                    "ultimo": "Em tramitação, sem movimento desde o início da coleta"}
+    if fim := it.get("desfecho"):
+        local = {"norma": NORMA, "encerrado": ENCERRADO}[fim["situacao"]]
         return {"fase": 5 if local == NORMA else fase, "local": local, "na_comissao": False,
-                "ultimo": fim.get("texto") or "Projeto apresentado", "data": (fim.get("data") or it.get("data") or "")[:10]}
+                "ultimo": fim["texto"], "data": (fim.get("data") or it.get("data") or "")[:10]}
+    votos = it.get("votacoes") or []
+    if votos and fase >= 3 and (desta_legislatura(it) or eventos):
+        voto = votos[-1]
+        dia = "/".join(reversed(voto["data"].split("-")))
+        unica = "única" in voto["texto"].lower()
+        local, falta = (APROVADO, "") if unica else (PRIMEIRA, "; falta a 2ª votação") if fase == 3 else (SEGUNDA, "; falta a decisão do prefeito" if it["referencia"].startswith("PL ") else "")
+        return {"fase": fase, "local": local, "na_comissao": False, "ultimo": f"Votado em plenário em {dia}{falta}",
+                "data": max([voto["data"], *(d[:10] for d, _ in eventos)])}
+    if not eventos and it.get("historico"):
+        if desta_legislatura(it):
+            return {"fase": fase, "local": NAO_ACOMPANHADO, "na_comissao": False, "data": it["data"][:10],
+                    "ultimo": "Em tramitação, sem votação em plenário registrada"}
+        return {"fase": fase, "local": SEM_DESFECHO, "na_comissao": False,
+                "ultimo": f"{votos[-1]['texto']}" if votos else "Projeto apresentado", "data": (votos[-1]["data"] if votos else it.get("data") or "")[:10]}
     if not eventos:
         return {"fase": fase, "local": PROTOCOLO, "na_comissao": False, "ultimo": "Projeto apresentado", "data": (it.get("data") or "")[:10]}
 
@@ -104,6 +115,6 @@ def situacao(a: dict) -> str:
 
 def rotulo_local(a: dict) -> str:
     """'Comissão de Saúde' se está nela; 'Última comissão: Saúde' se já saiu."""
-    if a["local"] in (PROTOCOLO, APROVADO, ENCERRADO, NORMA, SEM_DESFECHO, SEM_MOVIMENTO):
+    if a["local"] in (PROTOCOLO, APROVADO, ENCERRADO, NORMA, PRIMEIRA, SEGUNDA, SEM_DESFECHO, NAO_ACOMPANHADO):
         return a["local"]
     return f"Comissão de {a['local']}" if a["na_comissao"] else f"Última comissão: {a['local']}"

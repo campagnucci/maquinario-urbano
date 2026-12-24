@@ -10,7 +10,7 @@
   "data": "2020-09-22",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "fibra otica"
@@ -21,12 +21,18 @@
   "id": "cmsp-pl-2020-617",
   "orgao_autor": "Eduardo Tuma, Isac Félix, Rinaldi Digilio",
   "referencia": "PL 617/2020",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DE INSTALAÇÃO DE ESTRUTURAS PARA FIBRA ÓTICA NAS EDIFICAÇÕES E CONSTRUÇÕES DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
   "tipo": "pl",
   "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DE INSTALAÇÃO DE ESTRUTURAS PARA FIBRA ÓTICA NAS EDIFICAÇÕES E CONSTRUÇÕES DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0617-2020.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2020-12-01",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

@@ -111,7 +111,7 @@
       "descricao": "Matéria PL 826/2026: recebida na área SGP21 (enviada da área SAUDE)."
     }
   ],
-  "fase": 2,
+  "fase": 3,
   "filtro": {
     "termos": [
       "digitais",
@@ -122,12 +122,18 @@
   "id": "cmsp-pl-2026-826",
   "orgao_autor": "Silvão Leite",
   "referencia": "PL 826/2026",
-  "status": "comissões",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Estabelece diretrizes para a implantação de Unidades Digitais de Saúde na rede municipal de saúde, no âmbito da telemedicina disciplinada pela Lei nº 17.718, de 23 de novembro de 2021.",
   "tipo": "pl",
   "titulo": "Estabelece diretrizes para a implantação de Unidades Digitais de Saúde na rede municipal de saúde, no âmbito da telemedicina disciplinada pela Lei nº 17.718, de 23 de novembro de 2021.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0826-2026.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2026-12-16",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

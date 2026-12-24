@@ -14,6 +14,11 @@
   },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2026-08-11",
+  "desfecho": {
+    "data": "2026-11-24",
+    "situacao": "encerrado",
+    "texto": "Passou a tramitar junto com outro projeto (apensado)"
+  },
   "eventos": [
     {
       "data": "2026-11-24T15:39:57",
@@ -30,7 +35,7 @@
   "id": "cmsp-pl-2026-638",
   "orgao_autor": "Silvinho Leite",
   "referencia": "PL 638/2026",
-  "status": "comissões",
+  "status": "encerrado",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe sobre a implantação e a adequação progressiva de espaços de brincar inclusivos e sensoriais em parques, praças e demais áreas públicas municipais, com a finalidade de promover a acessibilidade, a inclusão, a convivência comunitária e o desenvolvimento integral de crianças com deficiência, Transtorno do Espectro Autista – TEA, transtornos do neurodesenvolvimento e outras condições que demandem recursos de acessibilidade, e dá outras providências.",
   "tipo": "pl",
