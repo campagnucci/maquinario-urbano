@@ -40,12 +40,29 @@ Não é relevante quando a palavra-chave aparece por acaso (ex.: "sistema viári
 sem componente de dados, homenagens, denominação de logradouros, compras de material comum sem componente tecnológico,
 e, no Diário Oficial, atos de rotina como diárias, afastamentos, doações de móveis a escolas, vigilância sanitária ou
 epidemiológica, vigilância patrimonial com vigilantes e despachos de processos individuais).
+Também não é relevante quando a tecnologia é só o cenário, e o poder público não a usa, compra nem regula: câmeras que uma
+lei exige de estabelecimentos privados, regras de condomínio para entregadores, pontos de embarque para carros de aplicativo,
+exigência de documentos de funcionários que apenas cita a LGPD.
 
-Relevância:
-- alta: muda regras, cria ou amplia vigilância ou tratamento de dados da população, contrato grande (acima de R$ 10 milhões)
-  ou com impacto direto em direitos;
-- média: política ou compra de tecnologia com efeito real mas limitado;
-- baixa: tangencial, renovação de rotina ou valor pequeno.
+Relevância: pergunte o quanto o item muda direitos, dados pessoais ou serviços de quem vive na cidade, ou o modo como a
+prefeitura decide, fiscaliza e gasta com tecnologia. O valor em dinheiro, sozinho, não define a relevância. Em compras,
+licenças e contratos, olhe o que a tecnologia faz, e não o tipo de ato nem se o uso é interno.
+- alta: muda regras sobre tecnologia; cria ou amplia vigilância da população, ou o tratamento e o compartilhamento de dados
+  pessoais dela em larga escala ou entre órgãos, mesmo com valor pequeno; usa inteligência artificial para vigiar, fiscalizar
+  ou decidir sobre pessoas; ou é contratação nova ou ampliação grande (acima de R$ 10 milhões) de sistemas, dados,
+  inteligência artificial ou conectividade;
+- média: efeito real, mas limitado. Ficam pelo menos em média, mesmo em renovação, manutenção ou pagamento: inteligência
+  artificial (inclusive poucas licenças de um assistente), câmeras e imagens da cidade, biometria e reconhecimento facial,
+  segurança digital, proteção de dados pessoais e sistemas que atendem o público ou organizam o acesso dele a um serviço.
+  Também são média: software que muda como um órgão planeja, fiscaliza ou presta contas (como o acompanhamento de obras);
+  decisões do Tribunal de Contas que suspendem, questionam ou encerram compras e projetos de tecnologia; e crédito no
+  orçamento que tira ou põe dinheiro numa política de tecnologia identificada, como o Wi-Fi Livre. Biometria em projeto
+  pequeno ou só de funcionários é média, não alta;
+- baixa: tecnologia comum de escritório e infraestrutura de rotina, sem nada do que está acima: aluguel ou compra de
+  computadores e celulares, impressão, telefonia, digitalização de papéis, redes, licenças de sistema operacional e de
+  programas de escritório, automação predial, sustentação genérica dos sistemas de um órgão. Vale também para renovação de
+  valor alto, ata de registro de preços, pagamento por serviço já prestado, rescisão sem detalhes e crédito no orçamento que
+  só cita "tecnologia da informação" entre outras despesas.
 
 Etiquetas permitidas (use só estas, exatamente como escritas): {", ".join(ETIQUETAS)}.
 Escreva o resumo para quem não é especialista, sem repetir o título, em no máximo duas frases curtas.
