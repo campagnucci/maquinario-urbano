@@ -102,8 +102,10 @@ def corrigir_caixa_alta() -> int:
             historicos += 1
             if historicos > MAX_HISTORICO:
                 continue
-        novo_tit, novo_txt = classificar.corrigir_caixa(tit if classificar.em_caixa_alta(tit) else tit,
-                                                        txt if classificar.em_caixa_alta(txt) else "")
+        novo = classificar.corrigir_caixa(tit, txt if classificar.em_caixa_alta(txt) else "")
+        if novo is None:
+            continue  # a API falhou: o item fica como veio e entra na próxima coleta
+        novo_tit, novo_txt = novo
         if not classificar.em_caixa_alta(tit):
             novo_tit = tit
         if not classificar.em_caixa_alta(txt):
