@@ -15,6 +15,7 @@ import sys
 from collections import Counter
 from datetime import date, datetime, timedelta
 from email.utils import format_datetime
+from functools import cache
 from html import escape
 from itertools import islice
 from pathlib import Path
@@ -22,6 +23,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 
 
+@cache
 def versao(nome: str) -> str:
     """Hash curto do arquivo estático, para o navegador não usar CSS/JS antigo do cache depois de uma publicação."""
     return hashlib.sha256((RAIZ / "site" / "static" / nome).read_bytes()).hexdigest()[:10]
@@ -58,7 +60,8 @@ LOGO = (
     '<g fill="none" stroke="#1a1919" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 36V14h24v22M24 14v15"/></g>'
     '<g fill="#e6002e"><circle cx="12" cy="36" r="3.4"/><circle cx="24" cy="29.5" r="3.4"/><circle cx="36" cy="36" r="3.4"/></g></svg>'
 )
-FAVICON = "data:image/svg+xml," + LOGO.format(t=48).replace('"', "'").replace("#", "%23").replace("<", "%3C").replace(">", "%3E")
+# Imagem mostrada quando a página é compartilhada (1200x630), por seção; as demais usam a do início.
+PREVIAS = {"radar": "radar", "projetos": "projetos", "orcamento": "orcamento", "analises": "analises"}
 
 
 # ---------- formatação ----------
@@ -183,7 +186,8 @@ def slug_tema(t: str) -> str:
 
 # ---------- moldura ----------
 
-def pagina(titulo: str, corpo: str, *, nivel: str = "", atual: str = "", descricao: str = "", extra_head: str = "") -> str:
+def pagina(titulo: str, corpo: str, *, nivel: str = "", atual: str = "", descricao: str = "", extra_head: str = "",
+           titulo_social: str = "") -> str:
     nome, tagline = SITE.get("nome", "maquinário urbano"), SITE.get("tagline", "")
     estado = ler_json(ESTADO, {}) or {}
     datas = [v.get("ultima_execucao") for v in estado.values() if isinstance(v, dict) and v.get("ultima_execucao")]
@@ -199,6 +203,7 @@ def pagina(titulo: str, corpo: str, *, nivel: str = "", atual: str = "", descric
     news = SITE.get("newsletter_url")
     link_news = f'<a href="{e(news)}">Newsletter</a>' if news else ""
     titulo_full = f"{titulo} · {nome}" if titulo != nome else f"{nome} · {tagline}"
+    previa = f"previa-{PREVIAS.get(atual, 'inicio')}.png"
     return f"""<!doctype html>
 <html lang="pt-BR">
 <head>
@@ -206,7 +211,19 @@ def pagina(titulo: str, corpo: str, *, nivel: str = "", atual: str = "", descric
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(titulo_full)}</title>
 <meta name="description" content="{e(descricao or tagline)}">
-<link rel="icon" href="{FAVICON}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{e(nome)}">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="{e(titulo_social or titulo_full)}">
+<meta property="og:description" content="{e(descricao or tagline)}">
+<meta property="og:image" content="{SITE.get('url', '')}/{previa}?v={versao(previa)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{e(nome)}, {e(tagline)}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{nivel}favicon.ico" sizes="32x32">
+<link rel="icon" href="{nivel}logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{nivel}apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&amp;display=swap" rel="stylesheet">
@@ -486,7 +503,7 @@ def home(itens: list[dict]) -> str:
 <p class="aviso">{AVISO_IA}</p></section>
 {bloco_pl}{bloco_orc}
 """
-    return pagina(SITE.get("nome", "maquinário urbano"), corpo, atual="inicio")
+    return pagina(SITE.get("nome", "maquinário urbano"), corpo, atual="inicio", descricao=PROPOSITO_TXT, titulo_social=f"{SITE.get('nome')}: {PROPOSITO_TIT}")
 
 
 RADAR_NA_PAGINA = 200  # itens que já vêm em radar.html; os mais antigos ficam em dados/radar-N.json
@@ -649,7 +666,8 @@ def ficha(it: dict, todos: list[dict]) -> str:
 <section class="bloco"><h2>Encontrou um erro?</h2><p>Resumos automáticos podem errar. Avise e corrigimos com registro público da correção.</p>{correcao}</section>
 </aside>
 </div>"""
-    return pagina(it.get("referencia", "ficha"), corpo, nivel=n, atual="radar", descricao=resumo(it)[:200])
+    # Ao compartilhar, o título é a frase em linguagem simples, e a descrição, o resto do resumo.
+    return pagina(it.get("referencia", "ficha"), corpo, nivel=n, atual="radar", descricao=(resto or resumo(it))[:200], titulo_social=chamada(it))
 
 
 # ---------- análises ----------
@@ -739,7 +757,7 @@ def pagina_analise(a, lista: list, por_id: dict) -> str:
 </div>
 {f'<section class="bloco" aria-labelledby="no-radar"><h2 id="no-radar">Itens do Radar nesta análise</h2><div class="lista">{itens}</div></section>' if itens else ''}
 {f'<section class="bloco" aria-labelledby="outras"><h2 id="outras">Outras análises</h2><div class="lista">{outras}</div></section>' if outras else ''}"""
-    return pagina(a.titulo, corpo, nivel=n, atual="analises", descricao=a.linha_fina[:200])
+    return pagina(a.titulo, corpo, nivel=n, atual="analises", descricao=a.linha_fina[:200], titulo_social=a.titulo)
 
 
 def analises_do_item(it_id: str) -> list:
@@ -846,9 +864,8 @@ def construir(saida: Path) -> int:
     # O gráfico por ano só entra quando todo o acervo estiver classificado; antes, os números seriam parciais.
     acervo_completo = all(it.get("classificacao") for it in todos if it.get("historico"))
 
-    shutil.copy(RAIZ / "site" / "static" / "estilo.css", saida / "estilo.css")
-    shutil.copy(RAIZ / "site" / "static" / "filtros.js", saida / "filtros.js")
-    shutil.copy(RAIZ / "site" / "static" / "logo.svg", saida / "logo.svg")
+    for arq in (RAIZ / "site" / "static").iterdir():
+        shutil.copy(arq, saida / arq.name)
     (saida / "index.html").write_text(home(itens), encoding="utf-8")
     (saida / "radar.html").write_text(radar(itens), encoding="utf-8")
     (saida / "projetos.html").write_text(projetos(itens, acervo_completo), encoding="utf-8")
