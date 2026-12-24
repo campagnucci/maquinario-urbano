@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "compras de ti"
+    ],
+    "justificativa": "É um centro de operações tecnológico de grande valor (acima de R$ 10 milhões) contratado pela prefeitura, com empresa de TI e telecomunicações, o que muda a forma como a cidade gerencia o transporte.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A prefeitura autorizou a reserva de R$ 72,6 milhões para o Centro de Operações que vai controlar o trânsito e o corredor de ônibus BRT Aricanduva. O contrato foi dado a um consórcio que inclui uma empresa de informática e telecomunicações.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:31-03:00",
+  "data": "2026-03-02",
+  "documento": "151815024",
+  "edicao": "Ano 71 / 52 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151815024",
+  "orgao_autor": "Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "referencia": "Despacho Autorizatório · doc. 151815024 · Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "INTERESSADO: Secretaria Municipal de Mobilidade Urbana e Transporte - SMT\nASSUNTO: Contrato n. 11/SMT.SETRAM/2024 - Projeto BRT Corredor Aricanduva - Contratação com base em Responsabilidade Única (Contratação Integrada) do Centro de Operações - COP, da São Paulo Transporte - SPTrans - Autorização para emissão de Nota de Empenho - Exercício Financeiro de 2026.\nDESPACHO\nI. À vista dos elementos constantes do presente, em especial a manifestação do Departamento de Administração e Finanças desta pasta (151811215), que acolho e adoto como razão de decidir, AUTORIZO, a emissão da respectiva Nota de Empenho, a favor do CONSÓRCIO X4-IVR, constituído pelas empresas MENDES HOLLER ENGENHARIA COMÉRCIO E CONSULTORIA LTDA (empresa líder), inscrita no CNPJ sob nº 96.163.670/0001-06; ALMEIDA FRANÇA ENGENHARIA LTDA. inscrita no CNPJ sob nº 24.784.167/0002-30; e SODALITA INFORMÁTICA E TELECOMUNICAÇÕES LTDA., inscrita no CNPJ sob n. 00.426.209/0001-11, detentor do Contrato n. 11/SMT.SETRAM/2024, cujo objeto é a contratação com base em Responsabilidade Única (Contratação Integrada) do Centro de Operações - COP, da São Paulo Transporte - SPTrans, para fazer frente às despesas decorrentes, onerando a dotação nº 22.10.26.453.4007.3.762.44905100.01.1.754.1376.0 do orçamento vigente, no valor de R$ 72.665.979,00 (setenta e dois milhões, seiscentos e sessenta e cinco mil novecentos e setenta e nove reais), conforme Nota de Reserva nº 21.764/26 (151918391).\nII. PUBLIQUE-SE. A seguir, à SMT-DAF/DF, para emissão da Nota de Empenho e demais providências cabíveis.\nCELSO JORGE CALDEIRA\nSecretário Municipal de Mobilidade Urbana e Transporte - SMT",
+  "tipo": "ato",
+  "titulo": "Contrato n. 11/SMT.SETRAM/2024 - Projeto BRT Corredor Aricanduva - Contratação com base em Responsabilidade Única (Contratação Integrada) do Centro de Operações - COP, da São Paulo Transporte - SPTrans - Autorização para emissão de Nota de Empenho - Exercício Financeiro de 2026.",
+  "unidade": "Divisão de Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Gm73g1-xO96tbjxSe5XXWQNv_cZNs59MCkM8-ZpRuoI0n2Hchs69cJLvltFUXv16e_Ee8PWvhvwaR55xOXqQM98Q63JBODccuW1_d9P1mKZPoEcM7qJ2BqE1v-9wy4ad",
+  "url_pdf": null,
+  "valor": null
+}

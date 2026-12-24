@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "transparência e dados abertos",
+      "educação"
+    ],
+    "justificativa": "Está no radar porque o poder público vai criar um painel de dados e automatizar processos de um sistema de gestão, mudando como a prefeitura acompanha e planeja suas formações, mas sem vigilância nem dados pessoais da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Escola de Administração Pública da prefeitura quer criar um painel digital com dados internos sobre os cursos e a participação dos servidores. Também prevê automatizar etapas do sistema de gestão escolar e publicar um manual simples para quem dá as formações.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:53-03:00",
+  "data": "2026-03-30",
+  "documento": "153481782",
+  "edicao": "Ano 71 / 76 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "automatizad*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153481782",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Programa de Metas · doc. 153481782 · Secretaria Municipal de Gestão",
+  "secao": "Servidores",
+  "status": "Publicado",
+  "subtipo": "Programa de Metas",
+  "texto": "Plano de Trabalho/ Metas:\n1) Nome e Estrutura Hierárquica (EH) da unidade de trabalho:\nEMASP - ESCOLA MUNICIPAL DE ADMINISTRAÇÃO PÚBLICA DE SÃO PAULO\" ÁLVARO LIBERATO ALONSO GUERRA\" - EH 133800000000000\n2) Nome e registro funcional do gestor da unidade de trabalho:\nBruno Martinelli - RF. 8390452\n3) Nome da ação:\nAÇÃO 1 - Implantação de Painel de Business Intelligence (BI) com dados institucionais da EMASP.\nAÇÃO 2- Ampliação da Automação de Processos no Sistema de Gestão Escolar da EMASP.\nAÇÃO 3 - Elaboração de Manual do Educador, em linguagem simples, para Ações Formativas da EMASP.\n4) Tipo da ação: classificada como projeto ou processo\n1) Projeto\n2) Projeto\n3) Projeto\n5) Objetivo a ser atingido:\n1) Implantar painel de Business Intelligence (BI) que consolide e sistematize dados institucionais da EMASP, possibilitando o acompanhamento de indicadores relacionados às ações formativas, participação de servidores e demais informações estratégicas para apoio à gestão.\n2) Ampliar o nível de automação dos fluxos operacionais do Sistema de Gestão Escolar da EMASP, por meio da implementação de novos processos automatizados ou semi-automatizados relacionados à gestão das ações formativas.\n3) Desenvolver material orientador destinado a educadores responsáveis por ações formativas da EMASP, com diretrizes pedagógicas e orientações práticas para planejamento e condução das atividades educacionais.\n6) Público alvo:\n1) Gestores, equipe técnica da EMASP e instâncias de gestão da Secretaria Municipal de Gestão.\n2) Equipe técnica da EMASP, servidores municipais participantes de ações formativas e residentes.\n3) Educadores, docentes, facilitadores e colaboradores responsáveis pela condução de ações formativas para servidores e residentes.\n7) Justificativa para o desenvolvimento da ação:\n1) A sistematização e visualização integrada de dados institucionais são fundamentais para apoiar a tomada de decisão baseada em evidências, aprimorar o monitoramento das ações formativas e fortalecer a transparência e a eficiência da gestão pública.\n2) A automação de processos administrativos contribui para maior eficiência operacional, redução de atividades manuais, padronização de procedimentos e melhoria da experiência dos usuários dosistema, fortalecendo a capacidade institucional da Escola.\n3) A disponibilização de orientações pedagógicas em linguagem clara e acessível contribui para a padronização e qualificação das ações formativas, favorecendo melhores práticas de ensino e aprimorando especialmente a qualidade das atividades na modalidade de Educação a Distância.\n8) Cronograma contendo as etapas e/ ou o período de execução das mesmas:\nDOC (153482111)\n9) Meta ou indicador a ser alcançado no final do ciclo da avaliação(Campo 7 do Instrumental - RT):\n1) 100%\n2) 100%\n3)100%",
+  "tipo": "ato",
+  "titulo": "Plano de Trabalho/ Metas:",
+  "unidade": "Divisão de Gestão de Pessoal",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?rXMpAxj2dq8GSVk_tcveuM_Yublj7ZO6eYPuCShKyK6bZ2F5OaH_gdyPcw4zBnvj2-Bxmek2F3bh-WgBbpL6FXNP57aXxOuwE7xK7OZFByviMPDEGHl_02rvqnW7Ysym",
+  "url_pdf": null,
+  "valor": null
+}

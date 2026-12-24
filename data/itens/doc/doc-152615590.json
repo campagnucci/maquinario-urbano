@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de serviço de TI pela prefeitura, mas com efeito limitado: impressão e locação de equipamentos sem uso de dados pessoais ou mudança de regra.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde autorizou pagamento de R$ 67,9 mil à empresa Sonda Procwork por serviço de impressoras e cópias usado em dezembro de 2024. O despacho também manda apurar quem gerou o pagamento sem empenho prévio.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:44-03:00",
+  "data": "2026-03-26",
+  "documento": "152615590",
+  "edicao": "Ano 71 / 74 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "informatica",
+      "digitalizacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152615590",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 152615590 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2026/0023687-4, em especial da manifestação da SMS/CTIC e da Assessoria Jurídica desta Pasta (SMS/AJ), com fundamento no Decreto nº 57.630/17 e Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, a título de despesa de exercício anterior, em favor da empresa SONDA PROCWORK INFORMÁTICA LTDA., inscrita no CNPJ nº 08.733.698/0001-66, do valor de R$ 67.888,37 (sessenta e sete mil e oitocentos e oitenta e oito reais e trinta e sete centavos), vinculado à Nota Fiscal nº 132.318 (doc. 151749020), referente à prestação de serviços de solução continuada de impressão, cópias e digitalização (outsourcing), com o fornecimento e instalação de equipamentos de impressoras e multifuncionais com tecnologia laser ou LED, monocromático (preto e branco), policromático (colorida), bem соmo solução de softwares de gerenciamento e contabilização (bilhetagem) de impressão, com provimento de todos os suprimentos originais, incluindo papel branco e tonner, técnicos em manutenção on-site, manutenção preventiva e corretiva dos equipamentos com substituição de peças, componentes e insumos originais, na modalidade de contratação de locação de equipamento mais página impressa, no âmbito do Termo de Contrato nº 100/2022/SMS-1/CONTRATOS (doc. 066450701), no mês de Dezembro/2024.\nII. Publique-se.\nIII. Previamente ao efetivo pagamento, as áreas técnicas deverão proceder à atualização e validação de toda a documentação jurídico-fiscal da empresa, caso necessário.\nIV. À CFO, para as providências de processamento da Indenização/DEA, observadas as determinações constantes deste despacho e os apontamentos da SMS/AJ.\nV. Após, à SMS/CTIC, para ciência da recomendação contida no Parecer 152615330; e, após, à chefia da Unidade Responsável para providenciar a autuação do Relatório de Ocorrência, nos termos do artigo 7º da Portaria 66/2023-SMS.G, para apuração de eventual responsabilidade funcional de quem deu causa ao pagamento de Indenização e à realização de despesa sem prévio empenho.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2026/0023687-4, em especial da manifestação da SMS/CTIC e da Assessoria Jurídica desta Pasta (SMS/AJ), com fundamento no Decreto nº 57.630/17 e Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, a título de despesa ",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5ExS6Q0_x1jRGplB2r8UJPmQtVoJ2ZjhHA1o-BKXDkdn-mJHCJZMXIWrYTyHcqhNKwd6m8__dPZ7GRjpTbSwsMe_4p9NX9HMEr-UbUcCnJD3uNcAzXq_REul81ZBAba0",
+  "url_pdf": null,
+  "valor": null
+}

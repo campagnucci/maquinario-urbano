@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de software pelo poder público, mas de uso interno e de pequeno valor, sem vigilância da população nem tratamento amplo de dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo renovou por 12 meses um programa de controle de ponto dos próprios funcionários, contratado da empresa TOTVS. O valor estimado é de cerca de R$ 16,7 mil, com reajuste de 5,41%.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:40-03:00",
+  "data": "2026-03-04",
+  "documento": "152035360",
+  "edicao": "Ano 71 / 54 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licenca de uso"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152035360",
+  "orgao_autor": "São Paulo Turismo",
+  "original": {
+    "texto": "EXTRATO DE ADITAMENTO\nProcesso de compras SEI7210.2022/0004481-8- Contrato GLC/CLC 015/23. Termo de Aditamento GLC/CLC 016/26. Contratante: São Paulo Turismo S/A. Contratada: TOTVS S.A. CNPJ: 53.113.791/0001-22. Objeto do Contrato: Prestação de serviços de ferramenta TOTVS - software para marcação de ponto \"CLOCK-IN BY CAROL\", com licença de uso software totvs saas e implantação padrão remota. Objeto do aditamento: Prorrogação do contrato por um período de 12 (doze) meses, contados a partir do dia 08/02/2026, para viger até 07/02/2027, com reajuste devido de 31/10/2025, para ser aplicado a partir de 08/02/2026 pelo índice IPC/FIPE de out/24 a set/25, apurado em 5,41%. Valor estimado do contrato: R$ 16.717,08. Data da assinatura: 06/02/2026.",
+    "titulo": "EXTRATO DE ADITAMENTO"
+  },
+  "referencia": "Extrato · doc. 152035360 · São Paulo Turismo",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "EXTRATO DE ADITAMENTO\nProcesso de compras SEI7210.2022/0004481-8- Contrato GLC/CLC 015/23. Termo de Aditamento GLC/CLC 016/26. Contratante: São Paulo Turismo S/A. Contratada: TOTVS S.A. CNPJ: 53.113.791/0001-22. Objeto do Contrato: Prestação de serviços de ferramenta TOTVS - software para marcação de ponto \"CLOCK-IN BY CAROL\", com licença de uso software totvs saas e implantação padrão remota. Objeto do aditamento: Prorrogação do contrato por um período de 12 (doze) meses, contados a partir do dia 08/02/2026, para viger até 07/02/2027, com reajuste devido de 31/10/2025, para ser aplicado a partir de 08/02/2026 pelo índice IPC/FIPE de out/24 a set/25, apurado em 5,41%. Valor estimado do contrato: R$ 16.717,08. Data da assinatura: 06/02/2026.",
+  "tipo": "ato",
+  "titulo": "Extrato de aditamento",
+  "unidade": "Coordenadoria de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?nMSPgaGJjKrXoa51j4zuklJ67p5FKBpO3fbEnUsW0ImuZVnM3krTTmNrI64khavih-cgoRkHdK7HKckwzhud1fBlObHFsY4BuFHucS8MXlMNfcwlrt6uQHQG0SFmPJit",
+  "url_pdf": null,
+  "valor": null
+}

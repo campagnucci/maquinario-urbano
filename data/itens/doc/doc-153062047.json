@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "O despacho só troca o fiscal, mas trata de um sistema contratado pela prefeitura para tratar a proteção de dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Gestão trocou o servidor responsável por acompanhar um contrato de software para ajudar a cumprir a LGPD, a lei de proteção de dados pessoais. O contrato é com a Prodesp e a plataforma é usada em modelo de assinatura online.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:23-03:00",
+  "data": "2026-03-19",
+  "documento": "153062047",
+  "edicao": "Ano 71 / 68 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "software*",
+      "licenca de uso",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153062047",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho · doc. 153062047 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "INTERESSADA: Secretaria Municipal de Gestão - SEGES / COMPANHIA DE PROCESSAMENTO DE DADOS DO ESTADO DE SÃO PAULO - PRODESP - CNPJ nº 62.577.929/0001-35.\nASSUNTO: Termo de Contrato nº 45/SEGES/2025 (SEI nº 146898947), que tem por objeto a aquisição de Solução Tecnológica Integrada de serviço de fornecimento de licença de uso de plataforma LGPD, abrangente, tecnologicamente avançada e integrada, na modalidade Software as a Service (SaaS), combinada com Serviços Profissionais Especializados e Operação Assistida Contínua. Substituição do fiscal técnico titular.\nd e s p a c h o\nI - À vista dos elementos contidos no presente, em especial a manifestação no e-mail acostado sob o SEI nº 153062530, e com fundamento na alínea \"d\", inciso II, artigo 3º, da Portaria SEGES nº 110/2024, no artigo 117 da Lei Federal nº 14.133/2021, e nos artigos 119 a 122 do Decreto Municipal nº 62.100/2022, DESIGNO o servidor FABIO BASSI ARCA, RF nº 9540563, como fiscal técnico titular da Secretaria Municipal de Segurança Urbana - SMSU, para realizar a fiscalização do Termo de Contrato nº 45/SEGES/2025, que tem por objeto a aquisição de Solução Tecnológica Integrada de serviço de fornecimento de licença de uso de plataforma LGPD, abrangente, tecnologicamente avançada e integrada, na modalidade Software as a Service (SaaS), combinada com Serviços Profissionais Especializados e Operação Assistida Contínua, em substituição ao servidor JÚLIO CESAR DE SOUZA, RF nº 9411666, de acordo com o elencado no documento SEI nº 148451298.\nII - Permanece inalterada a designação da fiscal técnica suplente da Secretaria Municipal de Segurança Urbana - SMSU, apontada no despacho em doc. SEI nº 148451298;\nIII - PUBLIQUE-SE.",
+  "tipo": "ato",
+  "titulo": "Termo de Contrato nº 45/SEGES/2025 (SEI nº 146898947), que tem por objeto a aquisição de Solução Tecnológica Integrada de serviço de fornecimento de licença de uso de plataforma LGPD, abrangente, tecnologicamente avançada e integrada, na modalidade Software as a Service (SaaS), combinada com Serviço",
+  "unidade": "Núcleo de Gestão de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?9w50Hfo0v64jynkhvbH-dKDRC3r5NNjtyMKXd6mdHY3bCTYFnzmL63RSZvZsPrWwvw_LqBDYpTwEZ9TCP69h9dlgKisd5zlnb9IZ8YfDQvIAWWy7N88O-GFw6z6yTY_U",
+  "url_pdf": null,
+  "valor": null
+}

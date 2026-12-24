@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Trata-se de compra de tecnologia pelo poder público com função de segurança digital e varredura de dispositivos conectados, mas em escala e valor limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou por R$ 7.291,05, por 12 meses, o acesso à Plataforma Shodan, uma ferramenta que varre a internet em todo o mundo para mapear equipamentos conectados. Na prática, é um serviço de segurança cibernética que coleta informações técnicas sobre dispositivos e sistemas online.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:53-03:00",
+  "data": "2026-03-30",
+  "documento": "153663088",
+  "edicao": "Ano 71 / 76 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "cibernetic*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153663088",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 153663088 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n122026\nContratado(a)\nJJX COMERCIO E SERVICOS LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n23.966.157/0001-71\nData da Assinatura\n27/03/2026\nPrazo do Contrato\n12\nTipo do Prazo\nDia\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO CONTRATO Nº 12/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: JJX COMERCIO E SERVICOS LTDA CNPJ: 23.966.157/0001-71 OBJETO DO CONTRATO: Assinatura (subscrição) para acesso à Plataforma Shodan, ferramenta de inteligência cibernética destinada à realização de varreduras contínuas em escala global, com a finalidade de coletar e indexar informações técnicas (banners, serviços, portas abertas, sistemas operacionais, certificados SSL, entre outros) de dispositivos conectados à internet conforme especificações constantes do Termo de Referência. VALOR CONTRATUAL: R$ 7.291,05 DOTAÇÃO: 10.10.01.126.4002.2818.3390.40 PROCESSO TC/014598/2025 PRAZO DE VIGÊNCIA: 12 (doze) meses DATA DA ASSINATURA: 27/03/2026\nData de Publicação\n30/03/2026\nÍntegra do Contrato (Número do Documento SEI)\n153662526",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO CONTRATO Nº 12/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: JJX COMERCIO E SERVICOS LTDA CNPJ: 23.966.157/0001-71 OBJETO DO CONTRATO: Assinatura (subscrição) para acesso à Plataforma Shodan, ferramenta de inteligência cibernética destinada à",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Q8fImBipb8uP6mwOoZEbeZnx0g9_mQi8LGYpeTbFncWNCEfqdhoX2HDt7fmUkgLeBzlPIsbNSmAwliXguP42kd0448gdlbpJb2zdujybL6KqcDkzrLsw3S9MBjDL2Wiy",
+  "url_pdf": null,
+  "valor": null
+}

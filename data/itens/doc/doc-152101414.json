@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Trata de governança de dados pessoais dentro de um órgão municipal, com efeito real mas limitado, e prevê publicação do monitoramento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município cria ações internas para cuidar melhor dos dados pessoais e seguir a lei de proteção de dados. O acompanhamento dessas ações e os manuais ficarão publicados no site do próprio tribunal.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:40-03:00",
+  "data": "2026-03-04",
+  "documento": "152101414",
+  "edicao": "Ano 71 / 54 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152101414",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "original": {
+    "texto": "PORTARIA DO PRESIDENTE - TCMSP\nPORTARIA SG/GAB Nº 03/2026\nInstitui ações coordenadas entre a Equipe de Proteção de Dados e o Núcleo de Governança e Gestão, visando o aprimoramento da governança de dados pessoais no Tribunal de Contas do Município de São Paulo.\nO PRESIDENTE DO TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO, Conselheiro Domingos Dissei, no uso de atribuições legais, e considerando o disposto na Lei nº 13.709/2018 (Lei Geral de Proteção de Dados - LGPD), na Resolução nº 10/2025 e na Ordem Interna SG/GAB Nº 16/2019,\nRESOLVE:\nArt. 1º A Equipe de Proteção de Dados promoverá iniciativas internas, coordenadas pelo Núcleo de Governança e Gestão, com o objetivo de fortalecer a governança de dados pessoais e promover a conformidade com a LGPD e as normas internas.\nArt. 2º O Encarregado de Dados designado deverá formalizar as ações por meio de expediente próprio, indicando responsáveis, prazo e metas para execução, que será submetido ao NGG para monitoramento.\nArt. 3º O NGG disponibilizará, em seu ambiente virtual institucional, o monitoramento das ações, prazos e etapas da execução.\nParágrafo único. Manuais, formulários e demais documentos instrucionais produzidos para essas iniciativas também serão hospedados no ambiente virtual do NGG, garantindo ampla consulta e transparência.\nArt. 4º Esta Portaria entra em vigor na data de sua publicação.\na) DOMINGOS DISSEI - Presidente",
+    "titulo": "PORTARIA DO PRESIDENTE - TCMSP"
+  },
+  "referencia": "[TCM] Portaria · doc. 152101414 · Tribunal de Contas do Município",
+  "secao": "Atos do TCM-SP",
+  "status": "Publicado",
+  "subtipo": "[TCM] Portaria",
+  "texto": "PORTARIA DO PRESIDENTE - TCMSP\nPORTARIA SG/GAB Nº 03/2026\nInstitui ações coordenadas entre a Equipe de Proteção de Dados e o Núcleo de Governança e Gestão, visando o aprimoramento da governança de dados pessoais no Tribunal de Contas do Município de São Paulo.\nO PRESIDENTE DO TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO, Conselheiro Domingos Dissei, no uso de atribuições legais, e considerando o disposto na Lei nº 13.709/2018 (Lei Geral de Proteção de Dados - LGPD), na Resolução nº 10/2025 e na Ordem Interna SG/GAB Nº 16/2019,\nRESOLVE:\nArt. 1º A Equipe de Proteção de Dados promoverá iniciativas internas, coordenadas pelo Núcleo de Governança e Gestão, com o objetivo de fortalecer a governança de dados pessoais e promover a conformidade com a LGPD e as normas internas.\nArt. 2º O Encarregado de Dados designado deverá formalizar as ações por meio de expediente próprio, indicando responsáveis, prazo e metas para execução, que será submetido ao NGG para monitoramento.\nArt. 3º O NGG disponibilizará, em seu ambiente virtual institucional, o monitoramento das ações, prazos e etapas da execução.\nParágrafo único. Manuais, formulários e demais documentos instrucionais produzidos para essas iniciativas também serão hospedados no ambiente virtual do NGG, garantindo ampla consulta e transparência.\nArt. 4º Esta Portaria entra em vigor na data de sua publicação.\na) DOMINGOS DISSEI - Presidente",
+  "tipo": "ato",
+  "titulo": "Portaria do presidente - TCMSP",
+  "unidade": "Coordenadoria de Recursos Humanos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?uHHvy-RzVKFURhRGsG5AD3L__rzifmKdBzBgywcP3L2Bu6sHi7ZVfeibLSIt0Q_4mj_oCQxCy_BdSbp6SSOWqmy4hn2OCWWYp1wf_-RcyAsH6uhfOU78rtjFcfAij0dm",
+  "url_pdf": null,
+  "valor": null
+}

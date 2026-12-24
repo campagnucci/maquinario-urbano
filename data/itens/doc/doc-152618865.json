@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É compra de tecnologia pelo poder público, mas de telefonia de escritório, com impacto baixo sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Procuradoria Geral do Município vai usar uma ata de preços já existente para contratar mais serviços de telefonia fixa e uma central de voz híbrida. Trata-se de infraestrutura de telefonia de rotina, sem coleta nova de dados dos cidadãos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:06-03:00",
+  "data": "2026-03-13",
+  "documento": "152618865",
+  "edicao": "Ano 71 / 64 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digitais",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152618865",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho Autorização · doc. 152618865 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "PROCESSO Nº: 6021.2025/0065772-6\nINTERESSADA: Procuradoria Geral do Município (PGM)\nAssunto: Contratação registrada e adicional da ARP 15/SEGES-COBES/2025 dos Serviços de Telefonia Fixa Comutada (STFC) e Locação de Central de Comunicação de Voz Híbrida\nDESPACHO:\nI - À vista dos elementos contidos no presente, especialmente a manifestação da Divisão de Gestão de Atas de Registro de Preços - DGARP em doc. SEI 152400161, com fundamento no parágrafo único do art. 110 e no §3º do art. 111, ambos do Decreto nº 62.100/2022 e no art. 4º, inciso III, da Portaria nº 110/SEGES/2024, AUTORIZO a utilização da Ata de Registro de Preços nº 015/SEGES-COBES/2025, que tem como detentora o CONSÓRCIO ALGAR TELECOM E MÉTODO 90005/2025, inscrita sob o CNPJ do consórcio nº 71.208.516/0001-74, integrado pelas empresas: Algar Telecom S.A., líder do consórcio, inscrita no CNPJ sob nº 71.208.516/0001-74 (matriz em Minas Gerais) e filial em Franca/SP cujo CNPJ é 71.208.516/0119-66 e Método Telecomunicações e Comércio Ltda, inscrita no CNPJ sob o nº 65.295.172/0001-85 (matriz em Minas Gerais) e filial em São Paulo/SP cujo CNPJ é 65.295.172/0006-90, pela Procuradoria Geral do Município (PGM) na condição de órgão participante da ata de registro de preço supracitada, para o acionamento dos demais itens já registrados e, também, para a contratação de adicional dos Serviços de Telefonia Fixa Comutada (STFC) e Locação de Central de Comunicação de Voz Híbrida, indicados pelos asteriscos (*) na coluna \"quantidade a contratar\":\nUNIDADE\n(Hospital, Coordenação etc.)\nENDEREÇO\n(rua, nº, bairro, cidade, estado, CEP)\nITENS\nQUANTIDADE A CONTRATAR\nPGM\nPGM/CGGM/PROCED\nRua Maria Paula, 270\nBela Vista\n1) Link SIP\n1\n2) Canais SIP\n90\n3) Ramais DDR\n125\n4) Ramais analógicos sem aparelho\n98\n5) Ramais digitais com aparelho\n27\n6) Ramais IP sem aparelho\n0\n7) Aparelhos telefônicos SIP Tipo 1\n0\n8) Aparelhos telefônicos SIP Tipo 2\n0\n9) Configuração do equipamento PABX\nConfiguração 3\n10) Minutos locais FIXO-FIXO (Mensal)\n35.717,4*\n11) Minutos locais FIXO-MÓVEL (Mensal)\n2.256,6*\n12) Minutos interestaduais FIXO-FIXO (Mensal)\n687,8*\n13) Minutos intraestaduais FIXO-FIXO (Mensal)\n1.207,8*\n14) Minutos interestaduais FIXO-MÓVEL (Mensal)\n380,2*\n15) Minutos intraestaduais FIXO-MÓVEL (Mensal)\n419,6*\n16) Minutos internacionais FIXO-FIXO (Mensal)\n72*\n17) Minutos internacionais FIXO-MÓVEL (Mensal)\n72*\nUNIDADE\n(Hospital, Coordenação etc.)\nENDEREÇO\n(rua, nº, bairro, cidade, estado, CEP)\nITENS\nQUANTIDADE A CONTRATAR\nPGM\nCejur\nPátio do Colégio, 05\nCentro\n1) Link SIP\n1\n2) Canais SIP\n10\n3) Ramais DDR\n29\n4) Ramais analógicos sem aparelho\n25\n5) Ramais digitais com aparelho\n4\n6) Ramais IP sem aparelho\n0\n7) Aparelhos telefônicos SIP Tipo 1\n0\n8) Aparelhos telefônicos SIP Tipo 2\n0\n9) Configuração do equipamento PABX\nConfiguração 1\n10) Minutos locais FIXO-FIXO (Mensal)\n35.717,4*\n11) Minutos locais FIXO-MÓVEL (Mensal)\n2.256,6*\n12) Minutos interestaduais FIXO-FIXO (Mensal)\n687,8*\n13) Minutos intraestaduais FIXO-FIXO (Mensal)\n1.207,8*\n14) Minutos interestaduais FIXO-MÓVEL (Mensal)\n380,2*\n15) Minutos intraestaduais FIXO-MÓVEL (Mensal)\n419,6*\n16) Minutos internacionais FIXO-FIXO (Mensal)\n72*\n17) Minutos internacionais FIXO-MÓVEL (Mensal)\n72*\nUNIDADE\n(Hospital, Coordenação etc.)\nENDEREÇO\n(rua, nº, bairro, cidade, estado, CEP)\nITENS\nQUANTIDADE A CONTRATAR\nPGM\nJUD/DEMAP\nAv Liberdade, 103\nLiberdade\n1) Link SIP\n1\n2) Canais SIP\n150*\n3) Ramais DDR\n162\n4) Ramais analógicos sem aparelho\n131\n5) Ramais digitais com aparelho\n31\n6) Ramais IP sem aparelho\n0\n7) Aparelhos telefônicos SIP Tipo 1\n0\n8) Aparelhos telefônicos SIP Tipo 2\n0\n9) Configuração do equipamento PABX\nConfiguração 3\n10) Minutos locais FIXO-FIXO (Mensal)\n35.717,4*\n11) Minutos locais FIXO-MÓVEL (Mensal)\n2.256,6*\n12) Minutos interestaduais FIXO-FIXO (Mensal)\n687,8*\n13) Minutos intraestaduais FIXO-FIXO (Mensal)\n1.207,8*\n14) Minutos interestaduais FIXO-MÓVEL (Mensal)\n380,2*\n15) Minutos intraestaduais FIXO-MÓVEL (Mensal)\n419,6*\n16) Minutos internacionais FIXO-FIXO (Mensal)\n72*\n17) Minutos internacionais FIXO-MÓVEL (Mensal)\n72*\nUNIDADE\n(Hospital, Coordenação etc.)\nENDEREÇO\n(rua, nº, bairro, cidade, estado, CEP)\nITENS\nQUANTIDADE A CONTRATAR\nPGM\nFISCAL\nRua Maria Paula, 136\nBela Vista\n1) Link SIP\n1\n2) Canais SIP\n60\n3) Ramais DDR\n85\n4) Ramais analógicos sem aparelho\n70\n5) Ramais digitais com aparelho\n15\n6) Ramais IP sem aparelho\n0\n7) Aparelhos telefônicos SIP Tipo 1\n0\n8) Aparelhos telefônicos SIP Tipo 2\n0\n9) Configuração do equipamento PABX\nConfiguração 3\n10) Minutos locais FIXO-FIXO (Mensal)\n35.717,4\n11) Minutos locais FIXO-MÓVEL (Mensal)\n2.256,6\n12) Minutos interestaduais FIXO-FIXO (Mensal)\n687,8\n13) Minutos intraestaduais FIXO-FIXO (Mensal)\n1.207,8\n14) Minutos interestaduais FIXO-MÓVEL (Mensal)\n380,2\n15) Minutos intraestaduais FIXO-MÓVEL (Mensal)\n419,6\n16) Minutos internacionais FIXO-FIXO (Mensal)\n72*\n17) Minutos internacionais FIXO-MÓVEL (Mensal)\n72*\nUNIDADE\n(Hospital, Coordenação etc.)\nENDEREÇO\n(rua, nº, bairro, cidade, estado, CEP)\nITENS\nQUANTIDADE A CONTRATAR\nPGM\nCEJUSC/PATRIARCA\nPraça do Patriarca nº 30\nCentro\n1) Link SIP\n1\n2) Canais SIP\n10\n3) Ramais DDR\n10\n4) Ramais analógicos sem aparelho\n0\n5) Ramais digitais com aparelho\n0\n6) Ramais IP sem aparelho\n0\n7) Aparelhos telefônicos SIP Tipo 1\n0\n8) Aparelhos telefônicos SIP Tipo 2\n0\n9) Configuração do equipamento PABX\n-\n10) Minutos locais FIXO-FIXO (Mensal)\n35.717,4*\n11) Minutos locais FIXO-MÓVEL (Mensal)\n2.256,6*\n12) Minutos interestaduais FIXO-FIXO (Mensal)\n687,8*\n13) Minutos intraestaduais FIXO-FIXO (Mensal)\n1.207,8*\n14) Minutos interestaduais FIXO-MÓVEL (Mensal)\n380,2*\n15) Minutos intraestaduais FIXO-MÓVEL (Mensal)\n419,6*\n16) Minutos internacionais FIXO-FIXO (Mensal)\n72*\n17) Minutos internacionais FIXO-MÓVEL (Mensal)\n72*\nII - Publique-se.\nIII - E, após, encaminhe-se à SEGES/COBES/DGASS/DGARP/Atas, ao prosseguimento.",
+  "tipo": "ato",
+  "titulo": "Contratação registrada e adicional da ARP 15/SEGES-COBES/2025 dos Serviços de Telefonia Fixa Comutada (STFC) e Locação de Central de Comunicação de Voz Híbrida",
+  "unidade": "Coordenadoria de Gestão de Bens e Serviços",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?M6T_iQ8DYgMyIuwp92vj93tmIjUfMaTFie5Lh6h-_norb_MAg4m8y5IqzcZHOqxDxHlLKBWMFVYU8xTatrnnp-uTr1hLb1xkXZZXjidJSAVKM2cGbYPPt6YXn4wTZEb8",
+  "url_pdf": null,
+  "valor": null
+}

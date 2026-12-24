@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de equipamentos de TI pelo poder público, mas de infraestrutura comum, sem uso de dados pessoais, vigilância ou IA, por isso relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Urbanismo fez uma licitação para comprar computadores de mesa e respondeu a uma empresa que queria oferecer processadores AMD. O órgão manteve a exigência de processadores Intel vPro, alegando padronização com as ferramentas de gestão remota que sua equipe de TI já usa.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:36-03:00",
+  "data": "2026-03-03",
+  "documento": "151969486",
+  "edicao": "Ano 71 / 53 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151969486",
+  "orgao_autor": "São Paulo Urbanismo",
+  "original": {
+    "texto": "PREGÃO ELETRÔNICO Nº 031/SP.URB/2025\nBOLETIM DE ESCLARECIMENTOS Nº 01 - RESPOSTAS AOS QUESTIONAMENTOS\nItem 02 - solicita:\n\"DESKTOP\nProcessador:IGUAL OU SUPERIOR ao Intel Core i5-14500T vPro;\"\nTendo em vista, que em licitações é vetado o direcionamento de marca e modelo sem que haja uma justificativa técnica, entendemos que serão aceitos processadores AMD desde que atendam as características apresentadas nas especificações do edital. Está correto o entendimento?\nRESPOSTA: em resposta ao questionamento, esclarecemos que, embora a regra geral de licitações preze pela ampla competitividade, a Lei nº 13.303/2016 (Lei das Estatais), que rege esta Empresa Pública, em seu Art. 47, inciso I, alínea \"a\", faculta a indicação de marca quando houver necessidade de padronização do objeto.\nA exigência da tecnologia Intel vPro e da arquitetura solicitada justifica-se pela necessidade de manter a padronização do parque tecnológico da São Paulo Urbanismo. A introdução de uma plataforma distinta (AMD) acarretaria incompatibilidade com as atuais ferramentas de gerenciamento remoto e inventário baseadas em vPro já utilizadas pela equipe de TI.\nDessa forma, o entendimento da licitante não está correto, mantendo-se inalteradas as exigências do Edital.",
+    "titulo": "PREGÃO ELETRÔNICO Nº 031/SP.URB/2025"
+  },
+  "referencia": "Comunicado · doc. 151969486 · São Paulo Urbanismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "PREGÃO ELETRÔNICO Nº 031/SP.URB/2025\nBOLETIM DE ESCLARECIMENTOS Nº 01 - RESPOSTAS AOS QUESTIONAMENTOS\nItem 02 - solicita:\n\"DESKTOP\nProcessador:IGUAL OU SUPERIOR ao Intel Core i5-14500T vPro;\"\nTendo em vista, que em licitações é vetado o direcionamento de marca e modelo sem que haja uma justificativa técnica, entendemos que serão aceitos processadores AMD desde que atendam as características apresentadas nas especificações do edital. Está correto o entendimento?\nRESPOSTA: em resposta ao questionamento, esclarecemos que, embora a regra geral de licitações preze pela ampla competitividade, a Lei nº 13.303/2016 (Lei das Estatais), que rege esta Empresa Pública, em seu Art. 47, inciso I, alínea \"a\", faculta a indicação de marca quando houver necessidade de padronização do objeto.\nA exigência da tecnologia Intel vPro e da arquitetura solicitada justifica-se pela necessidade de manter a padronização do parque tecnológico da São Paulo Urbanismo. A introdução de uma plataforma distinta (AMD) acarretaria incompatibilidade com as atuais ferramentas de gerenciamento remoto e inventário baseadas em vPro já utilizadas pela equipe de TI.\nDessa forma, o entendimento da licitante não está correto, mantendo-se inalteradas as exigências do Edital.",
+  "tipo": "ato",
+  "titulo": "Pregão eletrônico nº 031/SP.urb/2025",
+  "unidade": "Núcleo de Licitações e Compras",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?0fotjYinAVrr9rzvYBDnMhlSsJM7np5JBaNZqRa3Q6AnWL1yCeSHnmc3HPpJZUWVgrO3onNTz7ytc6nc9AbJNn6_wURC3a9P7zl0uJEqOLccJroZquaXLc9wnXzoee5i",
+  "url_pdf": null,
+  "valor": null
+}

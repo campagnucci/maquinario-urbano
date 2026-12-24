@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata do uso de inteligência artificial pela prefeitura em processos internos de gestão de pessoas, ainda em fase de estudo, com possível tratamento de dados de servidores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Gestão vai fazer um estudo para avaliar se vale usar agentes inteligentes, programas de IA, para ajudar no trabalho interno da Coordenadoria de Gestão de Pessoas. O estudo definirá escopo, tarefas prioritárias e requisitos técnicos, respeitando regras de proteção de dados.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:53-03:00",
+  "data": "2026-03-30",
+  "documento": "153534965",
+  "edicao": "Ano 71 / 76 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "protecao de dados"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153534965",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Programa de Metas · doc. 153534965 · Secretaria Municipal de Gestão",
+  "secao": "Servidores",
+  "status": "Publicado",
+  "subtipo": "Programa de Metas",
+  "texto": "Plano de Trabalho/ Metas:\n1) Nome e Estrutura Hierárquica (EH) da unidade de trabalho:\nCOORDENADORIA DE GESTÃO DE PESSOAS - COGEP - EH 132900000000000\n2) Nome e registro funcional do gestor da unidade de trabalho:\nNome: Eduardo Nunes Cardoso RF: 726.793-2/1 Cargo: Assessor IV\n3) Nome da ação:\nEstudo técnico para a implementação de agentes inteligentes na COGEP\n4) Tipo da ação: classificada como projeto ou processo\nProjeto\n5) Objetivo a ser atingido:\nElaborar estudo técnico para subsidiar a implementação de agentes inteligentes na Coordenadoria de Gestão de Pessoas - COGEP, com definição de escopo, atores, casos de uso prioritários e requisitos tecnológicos, observadas as diretrizes de governança e proteção de dados.\n6) Público alvo:\nPopulação alvo: Unidades e equipes da Coordenadoria de Gestão de Pessoas - COGEP\n7) Justificativa para o desenvolvimento da ação:\nDiante do crescimento das demandas e da complexidade dos processos da COGEP, torna‑se necessária a avaliação estruturada do uso de agentes inteligentes como apoio às atividades internas. O estudo técnico permitirá analisar viabilidade, casos de uso e requisitos tecnológicos, subsidiando decisões futuras da gestão.\n8) Cronograma contendo as etapas e/ ou o período de execução das mesmas:\nDOC (153536711)\n9) Meta ou indicador a ser alcançado no final do ciclo da avaliação(Campo 7 do Instrumental - RT):\n100%",
+  "tipo": "ato",
+  "titulo": "Plano de Trabalho/ Metas:",
+  "unidade": "Divisão de Gestão de Pessoal",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?72wXF-pUYgCQcRxrHieraZNK7KdoTCI63QZattk6hY-TUIo9bvSJfHhW-1uqJd6K9yGjBWuRWmAH3Vn027B01_W39QV_GZmIOHLNyaK09QZoTEJfwqrOUHzdH-Q-xMd6",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "O contrato envolve o cruzamento e o compartilhamento de dados pessoais entre órgãos públicos, o que afeta a privacidade de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O Instituto de Previdência Municipal contratou a Dataprev para cruzar dados do sistema de registro civil com os da previdência municipal. O aditivo inclui regras de segurança para esse compartilhamento de informações pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:59-03:00",
+  "data": "2026-03-31",
+  "documento": "153812768",
+  "edicao": "Ano 71 / 78 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153812768",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "referencia": "Outras (NP) · doc. 153812768 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nInclusão do Acordo de Níveis de Segurança, anexo ao Termo Aditivo\nSíntese (Texto do Despacho)\nProcesso SEI nº 6310.2024/0006886-0Termo de Contrato nº 035/2024.SContratante: Instituto de Previdência Municipal de São Paulo - IPREM-SPContratada: Empresa de Tecnologia e Informações da Previdência - DATAPREV S.A.CNPJ/MF nº 42.422.253/0001-01Objeto: Prestação de serviços estratégicos de solução de tecnologia da informação (TI) para fornecimento do serviço de Batimento de Dados do Sistema de Informações do Registro Civil - SIRC.Aditivo nº 02: Inclusão do Acordo de Níveis de Segurança, anexo ao Termo Aditivo Data da Assinatura: 30/03/2026Valor Anual do Contrato: R$ 783.000,00 (setecentos e oitenta e três mil reais)\nAnexo I (Número do Documento SEI)\n153808391\nData de Publicação\n31/03/2026",
+  "tipo": "ato",
+  "titulo": "Processo SEI nº 6310.2024/0006886-0Termo de Contrato nº 035/2024.SContratante: Instituto de Previdência Municipal de São Paulo - IPREM-SPContratada: Empresa de Tecnologia e Informações da Previdência - DATAPREV S.A.CNPJ/MF nº 42.422.253/0001-01Objeto: Prestação de serviços estratégicos de solução de",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?RBuEcjECyzMT6nMX5gm7WBEnrkcSWJf537YrdhPkOac892FDchkT0XbPhHc1uWl35KGn2IB5FvFbhWS7OgxvtOmr-4hW9pTYNq-KA21R4ma8H9vID2cnd-eWjDsRk-iT",
+  "url_pdf": null,
+  "valor": null
+}

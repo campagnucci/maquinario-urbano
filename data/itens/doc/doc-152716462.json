@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de conectividade e Wi-Fi, incluindo rede pública, mas o texto não informa valor nem mudança grande no uso de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Cultura renovou com a PRODAM o contrato que fornece acesso à rede interna da prefeitura, internet e Wi-Fi, incluindo uma rede Wi-Fi pública. O aditivo ajusta valores e serviços, sem prazo informado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:06-03:00",
+  "data": "2026-03-13",
+  "documento": "152716462",
+  "edicao": "Ano 71 / 64 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam",
+      "wi-fi",
+      "wifi",
+      "conectividade"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152716462",
+  "orgao_autor": "Secretaria Municipal de Cultura e Economia Criativa",
+  "referencia": "Extrato de Aditamento (NP) · doc. 152716462 · Secretaria Municipal de Cultura e Economia Criativa",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n030/SMC-G/2025\nContratado(a)\nEmpresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n43.076.702/0001-61\nData da Assinatura\n27/02/2026\nPrazo do Contrato\n0\nTipo do Prazo\nDia\nSíntese (Texto do Despacho)\n1º TERMO ADITIVO ao CONTRATO Nº 030/SMC-G/2025 - PROCESSO Nº: 6025.2025/0018239-8Partes: PMSP/SECRETARIA MUNICIPAL DE CULTURA E ECONOMIA CRIATIVA e Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM, inscrita no CNPJ sob nº 43.076.702/0001-61, aditam o Termo de Contrato em epígrafe, cujo objeto é a prestação de serviços especializados para acesso à Rede Corporativa PMSP, incluindo consultoria técnica em infraestrutura de redes, gerenciamento de rede sem fio (Wi-Fi corporativo e público), bem como serviços de conectividade à internet por meio da solução SD-WAN, visando atender as necessidades administrativas da Secretaria Municipal de Cultura e Economia Criativa, para fazer constar a alteração contratual para acréscimo e supressão ao Contrato, garantindo a prestação de serviços de acesso à Rede Corporativa da PMSP, Internet SD-WAN e WiFi para a Secretaria Municipal de Cultura e Economia Criativa (SMC), durante toda a sua vigência.Ficam ratificadas, em todos os seus termos, as demais cláusulas do Contrato, não conflitantes com o ora ajustado.Data da assinatura: 27 de fevereiro de 2026.\nData de Publicação\n13/03/2026\nÍntegra do Contrato (Número do Documento SEI)\n152540154",
+  "tipo": "ato",
+  "titulo": "1º TERMO ADITIVO ao CONTRATO Nº 030/SMC-G/2025 - PROCESSO Nº: 6025.2025/0018239-8Partes: PMSP/SECRETARIA MUNICIPAL DE CULTURA E ECONOMIA CRIATIVA e Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM, inscrita no CNPJ sob nº 43.076.702/0001-61, aditam o Termo de Cont",
+  "unidade": "Núcleo de Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?oBwJD4jVLVx47EQwy8dz9PsXJ9stQFpTioPJO2N1Yk9m6LHcI29ZifDbtWL_ehBWWsGc2HkXGtcR9GzClq8VfkYtW8Jr_WelgPyCEKjYIwopll7qVKdfRKSKGQ2FxMmL",
+  "url_pdf": null,
+  "valor": null
+}

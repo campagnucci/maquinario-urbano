@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de um contrato de reajuste com empresa de TI, mas o texto não informa o que a tecnologia faz, então o impacto para a população é pequeno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Turismo ajustou o preço de um contrato com a empresa MDA, de informática, por causa de reajuste. O documento não diz qual serviço de tecnologia é prestado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:18-03:00",
+  "data": "2026-03-18",
+  "documento": "152961930",
+  "edicao": "Ano 71 / 67 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152961930",
+  "orgao_autor": "Secretaria Municipal de Turismo",
+  "referencia": "Outras (NP) · doc. 152961930 · Secretaria Municipal de Turismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nExtrato de apostilamento\nSíntese (Texto do Despacho)\nEXTRATO DE APOSTILAMENTO Nº 01 AO CONTRATO N° 004/2025 - SMTUR CONTRATO: 004/2025 - SMTUR PROCESSO Nº: 6076.2024/0000638-3 CONTRATANTE: SECRETARIA MUNICIPAL DE TURISMO DE SÃO PAULO (SMTUR)CONTRATADA: MDA Comércio e Serviços de Informática Ltda OBJETO: Reajuste contratual SIGNATÁRIO:a) Erlon da Silva Lopes - Secretaria Municipal de Turismo (Chefe de Gabinete) DATA DA ASSINATURA: 16/03/2026.\nAnexo I (Número do Documento SEI)\n152960540\nData de Publicação\n18/03/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE APOSTILAMENTO Nº 01 AO CONTRATO N° 004/2025 - SMTUR CONTRATO: 004/2025 - SMTUR PROCESSO Nº: 6076.2024/0000638-3 CONTRATANTE: SECRETARIA MUNICIPAL DE TURISMO DE SÃO PAULO (SMTUR)CONTRATADA: MDA Comércio e Serviços de Informática Ltda OBJETO: Reajuste contratual SIGNATÁRIO:a) Erlon da Silva",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?vmYREZMXDSsU0O_--qtoOuoKb2wWJYKQKN5R3v-jocPPwdq_M60HvBWN8LzXtfJAsts-Sz8YMcVSQTdSkPLjjd_AB4oucbLuKl33NHfSZjVS3SUW-QWTgT_oWL8Di3Um",
+  "url_pdf": null,
+  "valor": null
+}

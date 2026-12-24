@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Envolve coleta de imagens aéreas e dados cadastrais de moradias de favelas e ocupações em larga escala pelo poder público, o que afeta privacidade e pode servir de base para decisões sobre essas pessoas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Prefeitura abriu uma licitação para contratar empresas que vão mapear favelas e ocupações irregulares com laser e drones, registrando os imóveis e avaliando as construções. Isso significa coletar dados detalhados sobre as casas de moradores desses territórios.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:34-03:00",
+  "data": "2026-03-24",
+  "documento": "153281483",
+  "edicao": "Ano 71 / 72 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "drone*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153281483",
+  "orgao_autor": "Secretaria Municipal de Habitação",
+  "original": {
+    "texto": "PROCESSO SEI N. 6014.2026/0000517-0\nOBJETO: CONTRATAÇÃO DE SERVIÇOS TÉCNICOS PROFISSIONAIS ESPECIALIZADOS PARA A EXECUÇÃO DE LEVANTAMENTOS CADASTRAIS, POR MEIO DE CAPTURA DA REALIDADE COM LASER SCANNER TERRESTRE (LIDAR/TLS/SLAM) E AEROFOTOGRAMETRIA POR AERONAVE REMOTAMENTE PILOTADA - RPA (DRONE), REGISTRO DE DADOS DOS IMÓVEIS E AVALIAÇÃO DE VALOR DAS BENFEITORIAS, DESTINADOS A APOIAR AS AÇÕES DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL EM ÁREAS DE FAVELAS E OCUPAÇÕES IRREGULARES.\nDespacho de Abertura de Licitação\nI - À vista dos elementos contidos nos autos, em especial o Parecer SEHAB/AJ n. 152273421 e a Nota Técnica n. 153209122, que ACOLHO e ADOTO como razão de decidir, e no uso das atribuições legais a mim conferidas na Lei Federal n. 14.133/2021, no Decreto n. 62.100/2022 e em demais normas aplicáveis à espécie:\na) APROVO, em observância ao art. 6º, inciso XXIII, I, da Lei Federal n. 14.133/2021, o Termo de Referência n. 153071142.\nb) APROVO o Edital acostado no doc. SEI n. 153281461, previamente analisado e aprovado pela Assessoria Jurídica da Pasta, nos termos do art. 53, §1°, da Lei Federal n. 14.133/2021;\nd) APROVO o Estudo Técnico Preliminar acostado no doc. SEI n. 150370080, em observância ao art. 4º da Instrução Normativa nº 1/SEGES/2023;\ne) AUTORIZO a abertura do procedimento licitatório na modalidade concorrência, doravante identificado pela designação alfanumérica 002/SEHAB/2026, que será julgado objetivamente pelo critério técnica e preço e visará à contratação de empresa para execução do objeto em epígrafe;\nf) DESIGNO, com fundamento no art. 6º, L, e art. 8º, §2°, ambos da Lei Federal n. 14.133/2021, a Comissão Permanente de Contratação - CPC, constituída pela Portaria n. 111/SEHAB.G/2025, para receber, examinar e julgar os documentos e procedimentos relativos às Propostas Comerciais e Habilitação da licitação em referência, naquilo que estiver dentre as suas atribuições específicas e a Banca Técnica Constituída pela Portaria n. 25/SEHAB.G/2026 para para receber, examinar e julgar os documentos e procedimentos relativos às Propostas Técnicas da licitação em referência, naquilo que estiver dentre as suas atribuições específicas.\ng) DESIGNO, o servidor Álvaro Mendes Martins, RF n. 727.344.4 para atuar como Presidente da Comissão Permanente de Contratação - CPC, constituída pela Portaria n. 111/SEHAB.G/2025.\nII - Publique-se.\nSão Paulo, na data da assinatura eletrônica.",
+    "titulo": "CONTRATAÇÃO DE SERVIÇOS TÉCNICOS PROFISSIONAIS ESPECIALIZADOS PARA A EXECUÇÃO DE LEVANTAMENTOS CADASTRAIS, POR MEIO DE CAPTURA DA REALIDADE COM LASER SCANNER TERRESTRE (LIDAR/TLS/SLAM) E AEROFOTOGRAMETRIA POR AERONAVE REMOTAMENTE PILOTADA - RPA (DRONE), REGISTRO DE DADOS DOS IMÓVEIS E AVALIAÇÃO DE V"
+  },
+  "referencia": "Despacho · doc. 153281483 · Secretaria Municipal de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "PROCESSO SEI N. 6014.2026/0000517-0\nOBJETO: CONTRATAÇÃO DE SERVIÇOS TÉCNICOS PROFISSIONAIS ESPECIALIZADOS PARA A EXECUÇÃO DE LEVANTAMENTOS CADASTRAIS, POR MEIO DE CAPTURA DA REALIDADE COM LASER SCANNER TERRESTRE (LIDAR/TLS/SLAM) E AEROFOTOGRAMETRIA POR AERONAVE REMOTAMENTE PILOTADA - RPA (DRONE), REGISTRO DE DADOS DOS IMÓVEIS E AVALIAÇÃO DE VALOR DAS BENFEITORIAS, DESTINADOS A APOIAR AS AÇÕES DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL EM ÁREAS DE FAVELAS E OCUPAÇÕES IRREGULARES.\nDespacho de Abertura de Licitação\nI - À vista dos elementos contidos nos autos, em especial o Parecer SEHAB/AJ n. 152273421 e a Nota Técnica n. 153209122, que ACOLHO e ADOTO como razão de decidir, e no uso das atribuições legais a mim conferidas na Lei Federal n. 14.133/2021, no Decreto n. 62.100/2022 e em demais normas aplicáveis à espécie:\na) APROVO, em observância ao art. 6º, inciso XXIII, I, da Lei Federal n. 14.133/2021, o Termo de Referência n. 153071142.\nb) APROVO o Edital acostado no doc. SEI n. 153281461, previamente analisado e aprovado pela Assessoria Jurídica da Pasta, nos termos do art. 53, §1°, da Lei Federal n. 14.133/2021;\nd) APROVO o Estudo Técnico Preliminar acostado no doc. SEI n. 150370080, em observância ao art. 4º da Instrução Normativa nº 1/SEGES/2023;\ne) AUTORIZO a abertura do procedimento licitatório na modalidade concorrência, doravante identificado pela designação alfanumérica 002/SEHAB/2026, que será julgado objetivamente pelo critério técnica e preço e visará à contratação de empresa para execução do objeto em epígrafe;\nf) DESIGNO, com fundamento no art. 6º, L, e art. 8º, §2°, ambos da Lei Federal n. 14.133/2021, a Comissão Permanente de Contratação - CPC, constituída pela Portaria n. 111/SEHAB.G/2025, para receber, examinar e julgar os documentos e procedimentos relativos às Propostas Comerciais e Habilitação da licitação em referência, naquilo que estiver dentre as suas atribuições específicas e a Banca Técnica Constituída pela Portaria n. 25/SEHAB.G/2026 para para receber, examinar e julgar os documentos e procedimentos relativos às Propostas Técnicas da licitação em referência, naquilo que estiver dentre as suas atribuições específicas.\ng) DESIGNO, o servidor Álvaro Mendes Martins, RF n. 727.344.4 para atuar como Presidente da Comissão Permanente de Contratação - CPC, constituída pela Portaria n. 111/SEHAB.G/2025.\nII - Publique-se.\nSão Paulo, na data da assinatura eletrônica.",
+  "tipo": "ato",
+  "titulo": "Contratação de serviços técnicos profissionais especializados para a execução de levantamentos cadastrais, por meio de captura da realidade com laser scanner terrestre (lidar/tls/slam) e aerofotogrametria por aeronave remotamente pilotada - rpa (drone), registro de dados dos imóveis e avaliação de V",
+  "unidade": "Divisão de Licitação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3nJmEEawOxWko-0T0dND8GxVWPtUt60LYSSgyzCfu7VIva4mRAT6ZvATH3YtffZ7VUbFQONaeCS5TPz8tZL-oOs-qjbJRDWsj71PGIbI-8y-WSka9nzrnqEvGFsfYE9r",
+  "url_pdf": null,
+  "valor": null
+}

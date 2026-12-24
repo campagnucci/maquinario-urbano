@@ -1,0 +1,50 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Define como a SEGES monitora o uso de redes e sistemas por servidores e trata a segurança digital e a proteção de dados pessoais, o que entra no radar em nível médio por ser um efeito real, porém restrito ao próprio órgão.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Gestão da Prefeitura criou regras internas para proteger informações e sistemas de computador. Ela também passa a poder monitorar o uso da rede por servidores, desde que respeite a LGPD e a privacidade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:51-03:00",
+  "data": "2026-03-09",
+  "documento": "152076083",
+  "edicao": "Ano 71 / 59 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "inovacao",
+      "TIC",
+      "tecnologia da informacao",
+      "seguranca da informacao",
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD",
+      "privacidade"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152076083",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Portaria · doc. 152076083 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria n. 019/SEGES/2026 - Implementa a Política de Segurança da Informação (PSI) na Secretaria Municipal de Gestão (SEGES) e dá outras providências.\nA Secretária Municipal de Gestão, no uso das suas atribuições legais, RESOLVE:\nCapítulo I - Dos Objetivos\nArt. 1º. Esta Portaria implementa Política de Segurança da Informação (PSI) na Secretaria Municipal de Gestão (SEGES), estabelecendo diretrizes para a proteção de dados e informações, cujos pilares são a integridade, confidencialidade e disponibilidade.\nParágrafo único. Para os fins desta Portaria, consideram-se:\nI - integridade: a certeza de que a informação não foi alterada, modificada ou corrompida;\nII - confidencialidade: a garantia de que a informação só será acessada por pessoas autorizadas;\nIII - disponibilidade: a garantia de que a informação estará acessível sempre que for necessário.\nArt. 2º. Esta PSI será complementada por manuais, que abordarão temas e procedimentos específicos dentro da área de Segurança da Informação, disponibilizados no Portal da Secretaria de Gestão: https://capital.sp.gov.br/web/gestao.\nCapítulo II - Das Responsabilidades\nArt. 3º. Todos os usuários da SEGES deverão seguir as diretrizes desta PSI, independentemente de seu nível hierárquico.\nArt. 4º. As boas práticas de segurança da informação devem ser seguidas por todos os usuários, sendo de responsabilidade da SEGES o esclarecimento e a efetiva comunicação dessas práticas aos usuários.\nArt. 5º. Todos os colaboradores, servidores e parceiros devem cumprir as diretrizes desta PSI, garantindo sigilo e confidencialidade nas informações tratadas.\nArt. 6º. A Coordenadoria de Tecnologia da Informação e Comunicação (COTIC) da SEGES é responsável pela configuração dos recursos de tecnologia da informação e comunicação (TIC), assegurando a aplicação das normas de segurança.\nCapítulo III - Da Segurança Operacional\nArt. 7º. A SEGES, através de sua COTIC, deverá garantir o backup e a proteção dos sistemas e dados pelo prazo legal, assegurando que sejam recuperáveis em caso de necessidade.\nArt. 8º. O descarte de recursos de TIC deverá seguir as normas vigentes e as orientações técnicas específicas, visando a proteção dos dados necessários.\nCapítulo IV - Do Monitoramento\nArt. 9º. A SEGES poderá monitorar o uso de suas redes e sistemas e comunicar os usuários sobre tal monitoramento, podendo incluir acessos, conteúdo trafegado, uso de ativos e armazenamento de informações, visando à segurança da informação.\n§1º. O monitoramento deverá respeitar integralmente as normas vigentes, especialmente a Lei Geral de Proteção de Dados (LGPD) e as normas emitidas pela Controladoria Geral do Município (CGM), e garantir a inviolabilidade de informações e dados pessoais sensíveis ou que envolvam aspectos de intimidade e privacidade de pessoas.\n§2º. Para fins de eventual fiscalização e controle do monitoramento pela CGM e pelo Ministério Público, a COTIC deverá manter registro integral das atividades de monitoramento.\nCapítulo V - Das Vedações\nArt. 10. São vedados aos usuários:\nI- Tentar violar ou alterar registros de atividades (logs);\nII- Utilizar identidades de outros usuários;\nIII- Transmitir, armazenar ou acessar conteúdo ilegal ou que viole as normas internas;\nIV- realizar atividades que comprometam a segurança ou a disponibilidade dos serviços.\nArt. 11. Infrações às normas desta PSI serão averiguadas pela COTIC e, se necessário, encaminhadas ao Gabinete para adoção das medidas cabíveis.\nCapítulo VI - Do Acesso à Rede Corporativa e Uso de Equipamentos de TIC\nArt. 12. O acesso à rede corporativa deve ser feito de forma controlada, com perfis individualizados e identificáveis para cada usuário, conforme os melhores padrões de controle de acesso.\nArt. 13. A utilização de redes sociais deverá ser aprovada pela área técnica e limitada a atividades profissionais.\nArt. 14. Os equipamentos de TIC são de propriedade da SEGES, e seu uso deverá obedecer às normas de segurança, sendo vedada a realização de manutenção ou alteração sem autorização da COTIC.\nCapítulo VII - Disposições Finais\nArt. 15. Esta PSI poderá ser revista e atualizada conforme necessário pela COTIC.\nArt. 16. A Secretaria Municipal de Inovação e Tecnologia (SMIT), na condição de órgão central de Tecnologia da Informação e Comunicação da Prefeitura do Município de São Paulo, poderá emitir normas, diretrizes ou orientações que impliquem revisão, atualização ou adequação desta Política de Segurança da Informação (PSI).\nParágrafo único. As eventuais alterações determinadas pelo Órgão Central serão incorporadas a esta PSI pela SEGES, observadas as competências legais de cada órgão.\nArt. 17. Esta Portaria entra em vigor na data da sua publicação.",
+  "tipo": "ato",
+  "titulo": "Portaria n. 019/SEGES/2026 - Implementa a Política de Segurança da Informação (PSI) na Secretaria Municipal de Gestão (SEGES) e dá outras providências.",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?DbLpyTirGc4zLorNSz7-1S8Ot6Eo4n3F8eWQXbzujQr9YNg7QYPVtpsO7jDWUXtibYArTPDhe7E-H-sZIvmjY0pHUH4tN0BgaTvVKP05FngWhBPGh-6J9YHL1utnixkT",
+  "url_pdf": null,
+  "valor": null
+}

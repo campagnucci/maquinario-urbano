@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata-se de reajuste de manutenção de sistemas internos de pessoal, com impacto pequeno, mas envolve dados de servidores e compra de TI pela prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Gestão aprovou um reajuste de 3,83% no contrato com a empresa DATAMACE, que presta serviços de migração e consulta de dados de sistemas de gestão de pessoal. O valor mensal sobe de R$ 12.418,03 para R$ 12.894,19, e a diferença de R$ 2.856,96 será paga do orçamento.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:15-03:00",
+  "data": "2026-03-17",
+  "documento": "152378031",
+  "edicao": "Ano 71 / 66 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152378031",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho Autorizatório · doc. 152378031 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "INTERESSADO: Secretaria Municipal de Gestão - SEGES / DATAMACE INFORMATICA LTDA, CNPJ nº 57.195.497/0001-68.\nASSUNTO: Contrato nº 05/SFMSP/2023 (SEI nº 080632316), cujo objeto é a prestação de serviços de migração de dados entre sistemas de gestão de pessoal, com a realização das atividades de exportação, construção de mecanismos de exportação, tratamento e extração de dados do sistema DATAMACE mediante layouts entregues pela contratante, bem como a disponibilização de acesso a funcionalidade de consulta, relatórios e atualização dos sistemas DATAMACE. PROCESSO DE APOSTILAMENTO.\nD E S P A C H O A U T O R I Z A T Ó R I O\nI - À vista do exposto no Processo nº 6410.2022/0002837-0, em especial as manifestações da Divisão de Gestão Orçamentária e Financeira (SEI nº 152275396) e da Divisão de Gestão de Contratos (SEI nº 152329281), que acolho, em conformidade ao artigo 136 da Lei Federal nº 14.133/2021 e do artigo 128 do Decreto Municipal nº 62.100/2022, combinadas com os itens 5.2 e 5.3, da Clausula Quinta - Dos Preços, do Contrato nº 05/SFMSP/2023 (SEI nº 080632316), AUTORIZO a formalização do Termo de Apostilamento nº 03 ao Contrato firmado com a empresa DATAMACE INFORMATICA LTDA, CNPJ nº 57.195.497/0001-68, com a finalidade de REAJUSTAR o valor mensal dos serviços de disponibilização de acesso às funcionalidades de consulta, relatórios e atualização dos sistemas DATAMACE, em 3,8344% (três inteiros e oito mil e trezentos e quarenta e quatro décimos de milésimos por cento), a contar do dia 23/03/2026, passando o valor mensal de R$ 12.418,03 (doze mil quatrocentos e dezoito reais e três centavos) para R$ 12.894,19 (doze mil oitocentos e noventa e quatro reais e dezenove centavos), conforme Planilha Cálculo de Reajuste Definitivo 2025/2026 (SEI nº 152275380).\nII - Em decorrência do exposto no item I, AUTORIZO a emissão da Nota de Empenho, em favor da empresa supracitada, no valor total de R$ 2.856,96 (dois mil oitocentos e cinquenta e seis reais e noventa e seis centavos), onerando a dotação nº 13.10.04.126.4002.2.818.3.3.90.40.00.00.1.500.9001.0 do orçamento vigente, devendo o valor remanescente onerar recursos do orçamento subsequente.\nIII - Ficam mantidas as designações fiscais proferidas no Despacho nº 129235943, datado de 17/07/2025.\nIV - Publique-se. Após, encaminhe-se à SEGES/CAF/DOF para prosseguimento.",
+  "tipo": "ato",
+  "titulo": "Contrato nº 05/SFMSP/2023 (SEI nº 080632316), cujo objeto é a prestação de serviços de migração de dados entre sistemas de gestão de pessoal, com a realização das atividades de exportação, construção de mecanismos de exportação, tratamento e extração de dados do sistema DATAMACE mediante layouts ent",
+  "unidade": "Núcleo de Gestão de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ax2s7AlMDqOW3VOCLFGW9WN7qFyavywiSTD2aaVGQkfyEQUzbjNS8mpfgiaHlo5vHMo0XNCHNQZ4FPWFfnFwW1mFdPiYT-tNhDM1dW3Unpk-3CJfOI63rZR7GsGJzyrJ",
+  "url_pdf": null,
+  "valor": null
+}

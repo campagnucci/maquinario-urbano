@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "dados e privacidade"
+    ],
+    "justificativa": "Propõe informatizar dados funcionais de servidores e criar um sistema para o estágio probatório, o que mexe com dados pessoais e com a forma como a prefeitura gerencia pessoal, embora o alcance seja interno e limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Gestão planeja um novo decreto para as regras do estágio probatório dos servidores municipais. O plano também prevê um modelo para informatizar o processo e os registros desses servidores.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:53-03:00",
+  "data": "2026-03-30",
+  "documento": "153537584",
+  "edicao": "Ano 71 / 76 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatizacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153537584",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Plano de Trabalho · doc. 153537584 · Secretaria Municipal de Gestão",
+  "secao": "Servidores",
+  "status": "Publicado",
+  "subtipo": "Plano de Trabalho",
+  "texto": "Plano de Trabalho/ Metas:\n1) Nome e Estrutura Hierárquica (EH) da unidade de trabalho:\nDIVISÃO DE GESTÃO DE CARREIRAS - DGC 132902000000000\n2) Nome e registro funcional do gestor da unidade de trabalho:\nNome: Sérgio Donizetti Pilotto RF: 782.027-5/1 Cargo: Diretor de Divisão Técnica\n3) Nome da ação:\nProposta de reformulação dos regramentos vigentes do estágio probatório\n4) Tipo da ação: classificada como projeto ou processo\nProjeto\n5) Objetivo a ser atingido:\nElaborar minuta de decreto para atualização do regramento vigente e modelo de informatização do processo de estágio probatório.\n6) Público alvo:\nUnidades de Recursos Humanos (descentralizadas) e Servidores da PMSP.\n7) Justificativa para o desenvolvimento da ação:\nNecessidade de revisitar e atualizar os regramentos do estágio probatório, rever fluxos de operacionalização e informatizar os dados referentes aos eventos funcionais dos servidores em estágio probatório.\n8) Cronograma contendo as etapas e/ ou o período de execução das mesmas:\nDOC (153537758)\n9) Meta ou indicador a ser alcançado no final do ciclo da avaliação(Campo 7 do Instrumental - RT):\nRealizar 80% da ação proposta.",
+  "tipo": "ato",
+  "titulo": "Plano de Trabalho/ Metas:",
+  "unidade": "Divisão de Gestão de Pessoal",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?m7SGFDhvEqxlURka1In3HPEmuqffo3XvqK0auKo7e-qVjAeFtza0v75orQxGMA56E0abwUF8lIOM-ZWdDXjo1jznL3Lbe02k7BDKHYH7H-5BXv_Zz0dgrlVJUwUswwoE",
+  "url_pdf": null,
+  "valor": null
+}

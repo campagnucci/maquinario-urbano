@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de serviços de TI pelo poder público, mas de suporte de rotina, sem componente de vigilância, dados pessoais ou IA.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Cultura abriu uma licitação para contratar uma empresa que vai cuidar do suporte técnico de computadores e sistemas do órgão, com atendimento presencial e remoto. Trata-se de serviço de rotina de informática, sem uso de dados pessoais ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:59-03:00",
+  "data": "2026-03-31",
+  "documento": "153594787",
+  "edicao": "Ano 71 / 78 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153594787",
+  "orgao_autor": "Secretaria Municipal de Cultura e Economia Criativa",
+  "referencia": "Despacho Autorizatório · doc. 153594787 · Secretaria Municipal de Cultura e Economia Criativa",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I - Em vista dos elementos contidos no presente, nos termos da competência que me foi delegada pela Portaria nº 4/SMC-G/2026, AUTORIZO a abertura de procedimento licitatório na modalidade PREGÃO ELETRÔNICO, com critério de julgamento de MENOR PREÇO, com fundamento na Lei Federal nº 14.133/2021 e no Decreto Municipal nº 62.100/2022 e Portaria nº 12/PGM-G/2023, para a contratação de empresa especializada para prestação de serviços continuados de suporte técnico em Tecnologia da Informação (TI), contemplando atendimento presencial e remoto, registro, triagem, diagnóstico, solução e encerramento de incidentes e requisições, bem como apoio técnico-operacional ao ambiente de TI da Secretaria Municipal de Cultura e Economia Criativa, conforme as especificações constantes no Termo de Referência, que integra o Edital de Licitação como Anexo II (153319083); e APROVO a minuta do Edital de Pregão Eletrônico nº 90003/2026/SMC-G (153319083), e designo os seguintes servidores como pregoeiro e equipe de apoio:\nMarcelle Guimarães - RF: 896.145.0 - Presidente/Pregoeira\nLaércio Venâncio da Silva - RF: 795.130.2 - Membro\nClaudio Roberto da Silva - RF: 826.379.5 - Membro\nAntenor Carolino de Oliveira - RF: 691.158.7 - Membro\nII - Considero justificadas a necessidade da contratação e a manutenção do escopo e dos valores do contrato, frente o disposto no art. 4º, do Decreto Municipal nº 60.041/2020;\nIII - Encaminhe-se à SMC/CAF/SLC/PUBLICAÇÃO para providências de publicação no Painel de Negócios, na íntegra, e de seu extrato no Jornal de Grande Circulação e Diário Oficial do Município de São Paulo, e à SMC/CAF/SLA para publicação do edital na íntegra no Portal Nacional de Contratações Públicas, nos termos do art. 54, da Lei Federal nº 14.133/2021.",
+  "tipo": "ato",
+  "titulo": "I - Em vista dos elementos contidos no presente, nos termos da competência que me foi delegada pela Portaria nº 4/SMC-G/2026, AUTORIZO a abertura de procedimento licitatório na modalidade PREGÃO ELETRÔNICO, com critério de julgamento de MENOR PREÇO, com fundamento na Lei Federal nº 14.133/2021 e no ",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?L6VJk6kQI8101-Ce96AmptRqFysbvBqdcwDv5qoGLA0e2NlPPnnc0PWPpLe0-8iGxRq4vDB8powqMWPXtQRpBeZ7jSXlNOemFnarB6grYm6mdNAECu-Ri4wno29bW8LE",
+  "url_pdf": null,
+  "valor": null
+}

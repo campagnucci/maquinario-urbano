@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de infraestrutura de telefonia e rede do poder público, mas é serviço de rotina, de baixo valor e sem efeito direto sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo contratou uma empresa por cerca de R$ 32 mil para instalar pontos de telefone, rede de computadores e energia na sede, por 12 meses. É uma obra de infraestrutura de rotina, sem uso de dados pessoais ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:57-03:00",
+  "data": "2026-03-11",
+  "documento": "152508810",
+  "edicao": "Ano 71 / 62 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152508810",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 152508810 · São Paulo Turismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n048\nContratado(a)\nCity Connect Soluções em Tecnologia Ltda\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n11.452.317/0001-85\nData da Assinatura\n24/07/2025\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE CONTRATOProcesso de compras SEI 7210.2025/0000781-0 - Contrato GLC/CLC 048/25. Contratante: São Paulo Turismo S.A. Contratada: City Connect Soluções em Tecnologia Ltda. CNPJ: 11.452.317/0001-85. Objeto do Contrato: Prestação de serviços de instalações de pontos de telefonia, lógica e elétrica, com fornecimento de mão de obra e materiais, serviços serão executados de acordo com a demanda na sede administrativa da São Paulo Turismo, para viger por 12 (doze) meses, contados a partir da data de assinatura. Valor estimado do contrato: R$ 32.249,96. Data da assinatura: 24/07/2025.\nData de Publicação\n28/07/2025\nÍntegra do Contrato (Número do Documento SEI)\n129787171",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE CONTRATOProcesso de compras SEI 7210.2025/0000781-0 - Contrato GLC/CLC 048/25. Contratante: São Paulo Turismo S.A. Contratada: City Connect Soluções em Tecnologia Ltda. CNPJ: 11.452.317/0001-85. Objeto do Contrato: Prestação de serviços de instalações de pontos de telefonia, lógica e elét",
+  "unidade": "Coordenadoria de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?CF7zVc-I_BK5ZjGv_pnzYEceSO0sEhKOnASZ9hs7UVQrI6Wvc1YBiMc9C68F4-s_YAgfxamY-N87rOvP6pp1VAoXo-qiWQyLpy6q0WQ5H9lX9oXFXTzeR1TeRACEbiSx",
+  "url_pdf": null,
+  "valor": null
+}

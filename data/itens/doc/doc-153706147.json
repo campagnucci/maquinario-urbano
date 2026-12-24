@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de serviços de software do poder público, mas se trata de prorrogação de sustentação genérica, sem valor informado e sem mudança clara de regra ou de dados dos cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município prorrogou por 12 meses, de abril de 2026 a abril de 2027, um contrato com a empresa Memora Processos Inovadores para desenvolver e manter softwares. O texto só muda o prazo e não informa valor novo nem detalha quais sistemas serão atendidos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:53-03:00",
+  "data": "2026-03-30",
+  "documento": "153706147",
+  "edicao": "Ano 71 / 76 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153706147",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Aditamento (NP) · doc. 153706147 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n052025\nContratado(a)\nMEMORA PROCESSOS INOVADORES S.A.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n36.765.378/0001-23\nData da Assinatura\n27/03/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE ADITAMENTO 1º TERMO DE ADITAMENTO AO CONTRATO Nº 05/2025 OBJETO DO ADITAMENTO: Prorrogação do prazo contratual CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: MEMORA PROCESSOS INOVADORES S.A. CNPJ: 36.765.378/0001-23 OBJETO DO CONTRATO: Contratação de empresa especializada em desenvolvimento, manutenção, sustentação, testes e controle de qualidade de software, por alocação de perfil profissional de TI vinculado ao alcance de resultados, sem dedicação exclusiva de mão de obra, sob demanda, conforme modalidade prevista na Portaria SGD/MGI 750, de 2023, com vistas a executar atividades de projeto, construção, testes, implantação, evolução, sustentação e garantia de qualidade relacionadas ao ciclo de vida de software, adotando-se práticas ágeis aderentes ao processo de software, nas condições estabelecidas no Termo de Referência. PERÍODO: 14/04/2026 a 13/04/2027 (12 meses) PROCESSO TC/000883/2025 DATA DA ASSINATURA: 27/03/2026\nData de Publicação\n30/03/2026\nÍntegra do Contrato (Número do Documento SEI)\n153704946",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE ADITAMENTO 1º TERMO DE ADITAMENTO AO CONTRATO Nº 05/2025 OBJETO DO ADITAMENTO: Prorrogação do prazo contratual CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: MEMORA PROCESSOS INOVADORES S.A. CNPJ: 36.765.378/0001-23 OBJETO DO CONTRATO: Contratação de empres",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?R2Ipte3yZxC6XgxOU9ALnaTKBvkqllTRqfSgrmcWbuOIdEUT1c-kvp4IokwarrA6PRGXtBleruTEuOHRW1IQi2zLFWNio2k7vaXa-shjIsXuclzs0JcqGmj_M-RlKYul",
+  "url_pdf": null,
+  "valor": null
+}

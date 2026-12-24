@@ -1,0 +1,49 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "A compra inclui biometria e software de gestão de equipamentos do poder público, o que é um efeito real mas limitado, pois atinge sobretudo servidores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prodam comprou relógios de ponto com leitor de biometria e cartão, além de software para gerenciar esses equipamentos, por cerca de R$ 53 mil. Trata-se de controle de ponto de funcionários, e não de atendimento ao público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:43-03:00",
+  "data": "2026-03-05",
+  "documento": "152051909",
+  "edicao": "Ano 71 / 56 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "Prodam",
+      "biometri*",
+      "cidades inteligentes"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152051909",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "original": {
+    "texto": "São Paulo, 03 de março de 2026.\nPRODAM-SP torna públicos os PedidoS de Compras FIRMADOS EM FEVEREIRO/26\nDT Emissao Num.PC Razao Social Desc. Compl. Quantidade UM Prc Unitario Vlr.Total\n06/02/2026 022830 BILACORP VIAGENS E TURISMO LTDA PASSAGEM AÉREA 1,00000000 PS 4.591,1100 4.591,11\n11/02/2026 022893 KCG PARTS LTDA ENVELOPE PLASTICO DE 4 FUROS 10.000,00000000 PC 0,2700 2.700,00\n11/02/2026 022895 ANCITI AFILIAÇÃO ANCIT - ASSOCIAÇÃO NACIONAL DAS CIDADES INTELIGENTES 1,00000000 PS 21.600,0000 21.600,00\n12/02/2026 022904 BILACORP VIAGENS E TURISMO LTDA PASSAGEM AÉREA 1,00000000 PS 3.876,1100 3.876,11\n13/02/2026 022912 THIAGO BARBOSA DA ROCHA MOTTA CADERNO UNIVERSITÁRIO CAPA DURA MANAGER - 120 FOLHAS - FOLHAS PAUTADAS - ESPAÇO PARA DATA - MICRO SERRILHAS E INDICADORES - MARCADORES ADESIVOS - MARCA DE REFERÊNCIA: TILIBRA 4,00000000 PC 25,8000 103,20\n13/02/2026 022912 THIAGO BARBOSA DA ROCHA MOTTA TESOURA 21 CM 4,00000000 PC 7,9000 31,60\n13/02/2026 022912 THIAGO BARBOSA DA ROCHA MOTTA EXTRATOR DE GRAMPO - TIPO ESPÁTULA 4,00000000 PC 3,0000 12,00\n13/02/2026 022913 MAK COMERCIO E DISTRIBUIDORA LTDA PASTA PLÁSTICA EM L TRANSPARENTE 4,00000000 PC 9,0700 36,28\n13/02/2026 022913 MAK COMERCIO E DISTRIBUIDORA LTDA PASTA PLÁSTICA EM L - COR AZUL 4,00000000 PC 9,0700 36,28\n13/02/2026 022925 TELEMATICA SISTEMAS INTELIGENTES LTDA CODINCEP 4000 LCD EQUIPADO COM LEITOR DE CARTÕES SMART CARD E BIOMETRIA PARA ATÉ 9000 TEMPLATES 4,00000000 PC 5.359,1300 21.436,52\n13/02/2026 022925 TELEMATICA SISTEMAS INTELIGENTES LTDA SOFTWARE DE GESTÃO DE EQUIPAMENTOS SURICATO PARA ATÉ 10 EQUIPAMENTOS - LICENÇA PERPÉTUA 1,00000000 LC 9.742,3800 9.742,38\n13/02/2026 022925 TELEMATICA SISTEMAS INTELIGENTES LTDA SERVIÇO DE INSTALAÇÃO E ATIVAÇÃO DE EQUIPAMENTOS DE RELÓGIO DE PONTO 4,00000000 PS 608,0900 2.432,36\n13/02/2026 022925 TELEMATICA SISTEMAS INTELIGENTES LTDA SERVIÇO DE ATIVAÇÃO DE SOFTWARE SURICATO E TREINAMENTO 1,00000000 PS 19.871,9800 19.871,98\n20/02/2026 022942 SPRING SERVICOS LTDA HIGIENIZAÇÃO E MANUTENÇÃO DE PURIFICADORES DE ÁGUA IBBL FR 600 8,00000000 PS 300,0000 2.400,00\n20/02/2026 022946 PONTO CHAVE MOLAS LTDA MANUTENÇÃO DE PORTA DE VIDRO 1,00000000 PS 1.285,0000 1.285,00\n20/02/2026 022952 FERNANDA RAMOS DE ALMEIDA FITA DUPLA FACE FIXA FORTE 10,00000000 RL 29,8000 298,00\n23/02/2026 022957 VM COMERCIO E IMPORTACAO LTDA CABO FLEXIVEL BRANCO DE 2,5 MM2 200,00000000 MT 1,6500 330,00\n23/02/2026 022958 CVR CENTRAL ENGENHARIA LTDA CABO FLEXIVEL DE 2,5 MM2 AZUL 100,00000000 MT 2,0300 203,00\n23/02/2026 022964 WESLEY PEREIRA LIMA DISPLAY EM ACRÍLICO 15,00000000 PC 11,5000 172,50\n24/02/2026 022976 VITA ATHOS COMERCIO E SERVICOS LTDA CAIXA DE PAPELAO PARA ARMAZENAMENTO DE MULTAS E IPTU 400,00000000 PC 8,9000 3.560,00\n24/02/2026 022977 STYL LINE COMUNICACAO LTDA FORNECIMENTO DE COFFEE BREAK PARA EVENTOS 1,00000000 PS 1.818,4000 1.818,40\n25/02/2026 022982 SOCIEDADE BRAS.DE PROG. NEUROLINGUISTICA MASTER PRACTITIONER EM PROGR NEUROLINGUISTICA -PNL 2,00000000 PS 6.007,0000 12.014,00\n25/02/2026 022983 VENDRAME CONSULTORES ASSOCIADOS LTDA PERICIA MEDICA 1,00000000 PS 4.500,0000 4.500,00",
+    "titulo": "São Paulo, 03 de março de 2026."
+  },
+  "referencia": "Demonstrativo de Compras · doc. 152051909 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Demonstrativo de Compras",
+  "texto": "São paulo, 03 de março de 2026.\nProdam-sp torna públicos os pedidos de compras firmados em fevereiro/26\ndt emissao num.pc razao social desc. Compl. Quantidade um prc unitario vlr.total\n06/02/2026 022830 bilacorp viagens e turismo ltda passagem aérea 1,00000000 ps 4.591,1100 4.591,11\n11/02/2026 022893 kcg parts ltda envelope plastico de 4 furos 10.000,00000000 pc 0,2700 2.700,00\n11/02/2026 022895 anciti afiliação ancit - associação nacional das cidades inteligentes 1,00000000 ps 21.600,0000 21.600,00\n12/02/2026 022904 bilacorp viagens e turismo ltda passagem aérea 1,00000000 ps 3.876,1100 3.876,11\n13/02/2026 022912 thiago barbosa da rocha motta caderno universitário capa dura manager - 120 folhas - folhas pautadas - espaço para data - micro serrilhas e indicadores - marcadores adesivos - marca de referência: tilibra 4,00000000 pc 25,8000 103,20\n13/02/2026 022912 thiago barbosa da rocha motta tesoura 21 cm 4,00000000 pc 7,9000 31,60\n13/02/2026 022912 thiago barbosa da rocha motta extrator de grampo - tipo espátula 4,00000000 pc 3,0000 12,00\n13/02/2026 022913 mak comercio e distribuidora ltda pasta plástica em l transparente 4,00000000 pc 9,0700 36,28\n13/02/2026 022913 mak comercio e distribuidora ltda pasta plástica em l - cor azul 4,00000000 pc 9,0700 36,28\n13/02/2026 022925 telematica sistemas inteligentes ltda codincep 4000 lcd equipado com leitor de cartões smart card e biometria para até 9000 templates 4,00000000 pc 5.359,1300 21.436,52\n13/02/2026 022925 telematica sistemas inteligentes ltda software de gestão de equipamentos suricato para até 10 equipamentos - licença perpétua 1,00000000 LC 9.742,3800 9.742,38\n13/02/2026 022925 telematica sistemas inteligentes ltda serviço de instalação e ativação de equipamentos de relógio de ponto 4,00000000 ps 608,0900 2.432,36\n13/02/2026 022925 telematica sistemas inteligentes ltda serviço de ativação de software suricato e treinamento 1,00000000 ps 19.871,9800 19.871,98\n20/02/2026 022942 spring servicos ltda higienização e manutenção de purificadores de água ibbl fr 600 8,00000000 ps 300,0000 2.400,00\n20/02/2026 022946 ponto chave molas ltda manutenção de porta de vidro 1,00000000 ps 1.285,0000 1.285,00\n20/02/2026 022952 fernanda ramos de almeida fita dupla face fixa forte 10,00000000 rl 29,8000 298,00\n23/02/2026 022957 vm comercio e importacao ltda cabo flexivel branco de 2,5 mm2 200,00000000 mt 1,6500 330,00\n23/02/2026 022958 cvr central engenharia ltda cabo flexivel de 2,5 mm2 azul 100,00000000 mt 2,0300 203,00\n23/02/2026 022964 wesley pereira lima display em acrílico 15,00000000 pc 11,5000 172,50\n24/02/2026 022976 vita athos comercio e servicos ltda caixa de papelao para armazenamento de multas e IPTU 400,00000000 pc 8,9000 3.560,00\n24/02/2026 022977 styl line comunicacao ltda fornecimento de coffee break para eventos 1,00000000 ps 1.818,4000 1.818,40\n25/02/2026 022982 sociedade bras.de prog. Neurolinguistica master practitioner em progr neurolinguistica -pnl 2,00000000 ps 6.007,0000 12.014,00\n25/02/2026 022983 vendrame consultores associados ltda pericia medica 1,00000000 ps 4.500,0000 4.500,00",
+  "tipo": "ato",
+  "titulo": "São Paulo, 03 de março de 2026.",
+  "unidade": "Núcleo de Compra Direta",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-lMKyb0NGBvrC8wKl5KP3623kczvkZsh0NB77n2AM7K9IWLkzuH6Jz0ZB39PSgPnLR5TYCxFT3V7k5yWtTgNP_TgF5KmpjhnF7VHpshr9MlEL6WN4k9V8ROmCgVOh6Ob",
+  "url_pdf": null,
+  "valor": null
+}

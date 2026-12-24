@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "O item contrata capacitação para um software que armazena dados pessoais de famílias em programas habitacionais, o que o torna relevante, mas com efeito limitado, pois se trata de treinamento e não de nova vigilância ou mudança de regra.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Cohab-SP autorizou um gasto de cerca de R$ 822 mil com uma empresa para treinar sua equipe em um software que registra o cadastro social das famílias moradoras de imóveis em regularização. O sistema guarda dados pessoais dessas famílias e os documentos técnicos da regularização fundiária.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:43-03:00",
+  "data": "2026-03-05",
+  "documento": "151830642",
+  "edicao": "Ano 71 / 56 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151830642",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorizatório · doc. 151830642 · Companhia Metropolitana de Habitação",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "DESPACHO AUTORIZATÓRIO\nI. À vista das informações constantes no Processo SEI 7610.2023/0003596-3, e em especial as manifestações de fls. nº (150399633), que acolho, AUTORIZO, o empenho a favor de INSTITUTO FUCAPE DE TECNOLOGIAS SOCIAIS, CNPJ nº 20.317.623/0001-08, para execução de serviços educacionais para a realização de Capacitação Teórica e Prática da equipe técnica da Companhia Metropolitana de Habitação de São Paulo - COHAB-SP, suportada por ferramenta de software para controle e registro de todas as fases do processo de regularização fundiária e cadastro social (selagem) das famílias moradoras nos imóveis em regularização e repositório dos elementos técnicos exigidos pela Lei Federal nº 13.465/2017, Decreto Federal nº 9.310/2018 e demais legislações correlatas, e em conformidade com o Programa de Regularização do Município de São Paulo, com fundamentação legal na Portaria nº 002/25-COHAB-SP, de 09 de Janeiro de 2025 (117529216), no Decreto Municipal nº 64.904, de 15 de janeiro de 2026, nas Leis Federais 13.303/16, 4.320/64 e suas alterações e na Legislação Municipal vigente.\nII. Em decorrência, emita-se nota de empenho no valor de R$ 822.786,89 (oitocentos e vinte e dois mil setecentos e oitenta e seis reais e oitenta e nove centavos), e demais empenhamentos e/ou cancelamentos e suplementações necessários durante o exercício de 2026, que deverá onerar a dotação 14.10.16.482.4006.3.356.44903900.00.1.500.9001.0, através da Nota de Reserva com Transferência nº 20.709/26 (151808133) - processo SEI (7610.2026/0000450-8).\nIII. PUBLIQUE-SE.\nIV. Após, à Gerência de Planejamento e Controle Financeiro para emissão da respectiva Nota de Empenho e prosseguimento.",
+  "tipo": "ato",
+  "titulo": "I. À vista das informações constantes no Processo SEI 7610.2023/0003596-3, e em especial as manifestações de fls. nº (150399633), que acolho, AUTORIZO, o empenho a favor de INSTITUTO FUCAPE DE TECNOLOGIAS SOCIAIS, CNPJ nº 20.317.623/0001-08, para execução de serviços educacionais para a realização d",
+  "unidade": "DIFIN/Gerência de Planejamento e Controle Financeiro",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kMiunXmVsytil1WzSTSGhmCKUfJCVDssIJsSqJxHRVeUlm8LjARohO0F_PGUGYkR4ICc73eNjUzMQ30Oo0LM7lVKS4q9_Aj8OBqTIC2-1b43Sl3q0Hym4kPCCknDzdMY",
+  "url_pdf": null,
+  "valor": null
+}

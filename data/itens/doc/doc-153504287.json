@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "saúde digital"
+    ],
+    "justificativa": "Trata de contrato de TI de sistemas de saúde, mas é um ato de designação de fiscais de sustentação genérica, sem efeito direto sobre dados ou serviços.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Saúde designou servidores para fiscalizar um contrato de serviços de tecnologia com a empresa Liberty, que cuida de sistemas de informação da pasta. A portaria só troca os responsáveis pela fiscalização e não traz valor nem mudança nas regras.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:59-03:00",
+  "data": "2026-03-31",
+  "documento": "153504287",
+  "edicao": "Ano 71 / 78 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "TIC",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153504287",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Portaria · doc. 153504287 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria de Fiscalização nº 189/2026/SMS.G\nO Secretário Municipal da Saúde, no uso de suas atribuições legais e,\nCONSIDERANDO o Termo de Contrato nº 088/2024/SMS-1/CONTRATOS, firmado com a empresa LIBERTY COMÉRCIO E SERVIÇOS LTDA., cujo objeto é a contratação de empresa especializada para prestação de serviços de Tecnologia da Informação e Comunicação (TIC), para o atendimento das necessidades da Secretaria Municipal de Saúde de São Paulo, para implantação, sustentação, gestão de sistemas da informação, incluindo atividades de planejamento, criação de painéis de indicadores, documentação, configuração, treinamento, garantia, segurança e gestão dos sistemas de informação, conforme condições, quantidades e exigências estabelecidas no termo de referência.\nConsiderando a necessidade de disciplinar a gestão e fiscalização dos contratos administrativos, nos termos do que dispõe o Decreto Municipal nº 62.100/2022;\nRESOLVE:\nI - Designar a SMS/CAS/Divisão de Contratos Administrativos para a gestão administrativa do contrato supra referido;\nII - Designar a SMS/CTIC para a gestão técnica dos serviços contratados;\nIII - Excluir os servidores listados abaixo, do rol de responsáveis pela verificação da conformidade dos serviços com o objeto ajustado, de forma a assegurar o seu exato cumprimento:\nSr. Leandro de Souza Zan - RF: 878.105.2 (SMS/CTIC)\nIV - Designar os servidores abaixo listados, os quais serão responsáveis pela verificação da conformidade dos serviços com o objeto contratado, de forma a assegurar o seu exato cumprimento:\nSra. Suzana Carvalho do Nascimento - R.F.: 878.310-1 (SMS/CTIC)\nSr. Felipe Soares Neves - R.F.: 878.105-2 (SMS/CTIC)\nVI - Esta Portaria entrará em vigor na data de sua publicação, revogadas as disposições em contrário, em especial a Portaria de Fiscalização nº 350/2024/SMS.G, publicada em D.O.C. de 07 de junho de 2024, página 39.\nPUBLIQUE-SE",
+  "tipo": "ato",
+  "titulo": "Portaria de Fiscalização nº 189/2026/SMS.G",
+  "unidade": "Setor de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?CijZyuWplrDy5spj3AusZPnV3sr7oBneBgAyb5RD0T0dRs41gB5hHYo4P4V4xoSDCM5ojICxyN-ZAiQuxAnG1---AEqv4h75ZOzxg9ctCvUxYih68GKJpfm93bYV8hoh",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de conectividade pelo poder público, mas se trata de renovação de infraestrutura de rotina, de valor baixo e sem efeito direto sobre os cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo renovou por 24 meses, até dezembro de 2027, o contrato de um link de internet de 400 mbps usado como conexão secundária para as tarefas administrativas da empresa. O valor estimado é de R$ 108 mil, e o serviço não atende diretamente o público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:59-03:00",
+  "data": "2026-03-31",
+  "documento": "153816464",
+  "edicao": "Ano 71 / 78 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "banda larga"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153816464",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Extrato de Aditamento (NP) · doc. 153816464 · São Paulo Turismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n163\nContratado(a)\nIwserver Internet Banda Larga Ltda\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n06.212.876/0001-88\nData da Assinatura\n25/11/2025\nPrazo do Contrato\n24\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE ADITAMENTOProcesso de compras SEI 7210.2023/0004342-2- Contrato GLC/CLC 163/23. Termo de Aditamento GLC/CLC 230/25. Contratante: São Paulo Turismo S/A. Contratada: Iwserver Internet Banda Larga Ltda. CNPJ: 06.212.876/0001-88. Objeto do Contrato: Prestação de serviços de sistema de acesso dedicado à internet com velocidade de conexão e banda nominal simétrica disponível de 400 mbps, como link secundário para o atendimento das demandas administrativas da São Paulo turismo S/A. Objeto do aditamento: Prorrogação do contrato por um período de 24 (vinte e quatro) meses, contados a partir do dia 04/12/2025, para viger até 03/12/2027, com renúncia ao reajuste devido de 07/11/25, pelo índicie IPC/FIPE de nov/24 a out/25 apurado em 4,86%, em atendimento ao ATO DPR 022/25. Valor estimado do contrato: R$ 108.000,00. Data da assinatura: 25/11/2025.\nData de Publicação\n15/12/2025\nÍntegra do Contrato (Número do Documento SEI)\n147851159",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE ADITAMENTOProcesso de compras SEI 7210.2023/0004342-2- Contrato GLC/CLC 163/23. Termo de Aditamento GLC/CLC 230/25. Contratante: São Paulo Turismo S/A. Contratada: Iwserver Internet Banda Larga Ltda. CNPJ: 06.212.876/0001-88. Objeto do Contrato: Prestação de serviços de sistema de acesso ",
+  "unidade": "Coordenadoria de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Le2vPv0cw61OM_6T84gFVcSqjmg3StfRiyD8GyDFIyZF5FRUbqmG14UoCTuJfM1IG7jyazmCdKW-BebXNFUTVEFq-Tdme7Jbx1A77u3vrWqtlXsF51DYSDnGyB1OuJ3g",
+  "url_pdf": null,
+  "valor": null
+}

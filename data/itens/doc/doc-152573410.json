@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de compra e encerramento de serviço de telefonia pela área de tecnologia da prefeitura, mas é infraestrutura comum sem efeito sobre dados ou direitos da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Inovação e Tecnologia encerrou de forma amigável um contrato de telefonia fixa firmado com a Telefônica em 2020. O documento é um ato administrativo de rotina, sem detalhes sobre mudanças nos serviços.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:02-03:00",
+  "data": "2026-03-12",
+  "documento": "152573410",
+  "edicao": "Ano 71 / 63 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digitais",
+      "inovacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152573410",
+  "orgao_autor": "Secretaria Municipal de Inovação e Tecnologia",
+  "referencia": "Outras (NP) · doc. 152573410 · Secretaria Municipal de Inovação e Tecnologia",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nTermo de rescisão Amigável\nSíntese (Texto do Despacho)\nINTERESSADO: Supervisão de Gestão de ContratosASSUNTO: Extinção Consensual do Contrato n.º 66/SMIT/2020. I - DESPACHO1. Em face dos elementos que instruem o presente, notadamente a manifestações da contratada e de SMIT/CGTIC/SSO, SMIT/CAF/SGC, SMIT/CAF/SEOF e SMIT/AJ, que adoto como razão de decidir, no exercício das competências a mim atribuídas pela Portaria SMIT nº 67 de 28 de agosto de 2018, com fundamento no Art. 79, inciso II, da Lei Federal nº 8.666/93, AUTORIZO a rescisão amigável do Contrato n.º 66/SMIT/2020, firmado com a Empresa TELEFÔNICA BRASIL S.A, inscrita no CNPJ/MF sob o n.º 02.558.157/0001-62, cujo objeto é a Contratação de Prestação de Serviço Telefônico Fixo Comutado (STFC) por meio de entroncamentos digitais e serviços de discagem direta a ramal (DDR) - ITEM I através da adesão a Ata de Registro de Preços 008/SG-COBES/2019 para atendimento às necessidades da Secretaria Municipal de Inovação e Tecnologia. 2. APROVO a minuta de apostilamento sob doc. 151950952. II. PROVIDÊNCIAS POSTERIORES1. Publique-se.2. Após, encaminhe-se o presente à SMIT/CAF/SGC, em prosseguimento.\nAnexo I (Número do Documento SEI)\n152414166\nData de Publicação\n12/03/2026",
+  "tipo": "ato",
+  "titulo": "INTERESSADO: Supervisão de Gestão de ContratosASSUNTO: Extinção Consensual do Contrato n.º 66/SMIT/2020. I - DESPACHO1. Em face dos elementos que instruem o presente, notadamente a manifestações da contratada e de SMIT/CGTIC/SSO, SMIT/CAF/SGC, SMIT/CAF/SEOF e SMIT/AJ, que adoto como razão de decidir",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?W3UgFksRLdm1rYjBNSFZC8JQjJ9AM8mXEmIdjaRNVIz5m7F5N79lJh1L7MF1c0upfWbeWSnYM_GnILqPCeNWQaBMnUxMJGSzX7fGXoP6boyoSqQLJUYrNLtWoZcfiaOK",
+  "url_pdf": null,
+  "valor": null
+}

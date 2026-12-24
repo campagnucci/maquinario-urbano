@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata-se de compra de tecnologia pelo poder público para se comunicar com cidadãos por meio de plataforma digital, o que envolve dados pessoais, mas o alcance e o valor são limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo prorrogou por seis meses um contrato de R$ 897 mil com a empresa Speedzapbr para enviar mensagens pelo WhatsApp a usuários de celular. O serviço inclui plataforma, aplicativos e suporte técnico, e envolve o uso de números de telefone de pessoas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:06-03:00",
+  "data": "2026-03-13",
+  "documento": "152602270",
+  "edicao": "Ano 71 / 64 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152602270",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Extrato de Aditamento (NP) · doc. 152602270 · São Paulo Turismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n006\nContratado(a)\nSpeedzapbr Consultoria em Informação ltda\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n30.547.516/0001-11\nData da Assinatura\n21/01/2025\nPrazo do Contrato\n06\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE ADITAMENTOProcesso de compras SEI 7210.2024/0000332-5 - Contrato GLC/CLC 006/24. Termo de Aditamento GLC/CLC 006/25. Contratante: São Paulo Turismo S/A. Contratada: Speedzapbr Consultoria em Informação ltda. CNPJ: 30.547.516/0001-11. Objeto do Contrato: Prestação de serviços de envio de mensagens via whatsapp, para usuários de telefonia móvel, com o gerenciamento e licenciamento e uso de plataforma, aplicativos, infraestrutura, suporte técnico necessários. Objeto do aditamento: Prorrogação do contrato por mais 06 (seis) meses, contados a partir de 24/01/2025, com reajuste apurado em 4,73%. Valor estimado do contrato: R$ 897.000,00. Data da assinatura: 21/01/2025.\nData de Publicação\n04/02/2025\nÍntegra do Contrato (Número do Documento SEI)\n118881883",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE ADITAMENTOProcesso de compras SEI 7210.2024/0000332-5 - Contrato GLC/CLC 006/24. Termo de Aditamento GLC/CLC 006/25. Contratante: São Paulo Turismo S/A. Contratada: Speedzapbr Consultoria em Informação ltda. CNPJ: 30.547.516/0001-11. Objeto do Contrato: Prestação de serviços de envio de m",
+  "unidade": "Coordenadoria de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?F4IUL9eEAZ_PFiqtwTzLiTcUbMwTWKmtZMdL9sVRghh0nxt0PfkFgBiWY1kL2JJi3RaNkWIew9_MIhNwePV9deZwwSF31y7mSlR7_9vA4Yz7VTpCZ3OYO1GAQl-i9qlu",
+  "url_pdf": null,
+  "valor": null
+}

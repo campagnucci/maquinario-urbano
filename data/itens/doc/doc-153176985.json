@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Envolve dados pessoais de servidores e a manutenção de sistemas de gestão de pessoal da prefeitura, com efeito real mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura renovou o reajuste de um contrato com a empresa Datamace, que migra dados de sistemas de gestão de pessoal dos servidores. O valor mensal passa a ser de R$ 12.894,19 a partir de 23/03/2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:26-03:00",
+  "data": "2026-03-20",
+  "documento": "153176985",
+  "edicao": "Ano 71 / 69 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153176985",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Outras (NP) · doc. 153176985 · Secretaria Municipal de Gestão",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO DO TERMO DE APOSTILAMENTO\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE APOSTILAMENTO Nº 03 AO CONTRATO Nº 05/SFMSP/2023. Processo SEI nº 6410.2022/0002837-00. CONTRATANTE: Prefeitura do Município de São Paulo através da SECRETARIA MUNICIPAL DE GESTÃO - SEGES, inscrita no CNPJ sob nº 49.269.251/0001-65. CONTRATADA: DATAMACE INFORMÁTICA LTDA, CNPJ nº 57.195.497/0001-68. OBJETO DO CONTRATO: Prestação de serviços de migração de dados entre sistemas de gestão de pessoal, com a realização das atividades de exportação, construção de mecanismos de exportação, tratamento e extração de dados do sistema DATAMACE mediante layouts entregues pela Contratante, bem como a disponibilização de acesso a funcionalidade de consulta, relatórios e atualização dos sistemas DATAMACE. Objeto do Apostilamento: Aplicação de reajuste a partir de 23/03/2026. VALOR MENSAL ATUALIZADO: R$ 12.894,19 (doze mil oitocentos e noventa e quatro reais e dezenove centavos). DOTAÇÃO ORÇAMENTÁRIA: 13.10.04.126.4002.2818.3.3.90.40.00.00.1.500.9001-0. DATA DA ASSINATURA: 19/03/2026.\nAnexo I (Número do Documento SEI)\n152871666\nData de Publicação\n20/03/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE APOSTILAMENTO Nº 03 AO CONTRATO Nº 05/SFMSP/2023. Processo SEI nº 6410.2022/0002837-00. CONTRATANTE: Prefeitura do Município de São Paulo através da SECRETARIA MUNICIPAL DE GESTÃO - SEGES, inscrita no CNPJ sob nº 49.269.251/0001-65. CONTRATADA: DATAMACE INFORMÁTICA LTDA, CNPJ nº ",
+  "unidade": "Núcleo de Gestão de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Hci74obZbXZoG7T9xZlbvTN2NeRZhe4E0WAfRyWpgHxIpm1U7yknctLPAlwdJo907LJ0VEEAmixG1PpHXl0V5MKWzurYd4PAhZ8p6BD7dS-Aj-qXCh55rR41zkIIZfG4",
+  "url_pdf": null,
+  "valor": null
+}

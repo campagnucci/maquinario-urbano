@@ -1,0 +1,53 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata da contratação de armazenamento em nuvem e proteção de dados sensíveis das secretarias municipais, o que é relevante mesmo sem valor divulgado e sem mudança de regra.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prodam quer contratar, por 36 meses, um sistema de cópias de segurança dos dados da prefeitura, com equipamentos locais e armazenamento em nuvem. O edital está em consulta pública até 9 de abril de 2026 e o valor é mantido em sigilo.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:47-03:00",
+  "data": "2026-03-27",
+  "documento": "153617954",
+  "edicao": "Ano 71 / 75 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "software*",
+      "tecnologia da informacao",
+      "suporte tecnico",
+      "nuvem",
+      "Prodam",
+      "protecao de dados"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153617954",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "original": {
+    "texto": "Dados da Licitação\nNúmero\n002/2026\nTipo\nMenor preço\nNatureza\nServiços comuns\nDescrição da natureza\nSOLUÇÃO INTEGRADA DE PROTEÇÃO DE DADOS\nObjeto da licitação\nCONTRATAÇÃO DE SOLUÇÃO INTEGRADA DE PROTEÇÃO DE DADOS, COMPOSTA POR APPLIANCE DE BACKUP LOCAL E SERVIÇOS DE CONTINGÊNCIA EM NUVEM, INCLUINDO FORNECIMENTO DE EQUIPAMENTOS, SOFTWARES, ATUALIZAÇÕES, SUPORTE TÉCNICO E GARANTIA TOTAL, PELO PERÍODO DE 36 (TRINTA E SEIS) MESES.\nProcesso\n002/2026\nLocal de execução\nSão Paulo - SP\nData de início\n27/03/2026\nHora de início\n08:00\nData de término\n09/04/2026\nHora de término\n17:00\nData da Publicação\n27/03/2026\nTexto do despacho\nAVISO CONSULTA PÚBLICA Nº 002/2026Processo SEI n° 7010.2026/0001397-1 EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A., nos termos do Decreto Municipal n° 62.100 de 27/12/2022, em cumprimento ao Devido Processo Legal e Princípios da Publicidade e Legalidade que norteiam a presente contratação, visando a CONTRATAÇÃO DE SOLUÇÃO INTEGRADA DE PROTEÇÃO DE DADOS, COMPOSTA POR APPLIANCE DE BACKUP LOCAL E SERVIÇOS DE CONTINGÊNCIA EM NUVEM, INCLUINDO FORNECIMENTO DE EQUIPAMENTOS, SOFTWARES, ATUALIZAÇÕES, SUPORTE TÉCNICO E GARANTIA TOTAL, PELO PERÍODO DE 36 (TRINTA E SEIS) MESES. JUSTIFICATIVA: A Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP torna pública a realização de Consulta Pública visando subsidiar futura contratação de serviços de backup local com contingência em nuvem, pelo período de 36 (trinta e seis) meses. A pretendida contratação tem como objetivo a continuidade dos serviços de \"backup as a service\" (backup como serviço), com vistas a suportar a capacidade do ambiente atual de proteção de dados, e atendendo as demandas de armazenamento e recuperação de dados e informações sensíveis da PRODAM-SP, especialmente aquelas decorrentes dos sistemas e bases de dados das secretarias municipais. A solução destina-se a ambiente tecnológico complexo e de grande volumetria, contemplando múltiplas plataformas, com armazenamento local e replicação em nuvem, garantindo a proteção, disponibilidade e recuperação de dados institucionais. A futura contratação deverá contemplar infraestrutura, softwares, suporte técnico, atualizações, bem como serviços necessários à adequada transição entre soluções, assegurando a continuidade operacional. A iniciativa está alinhada às normas internas da PRODAM-SP e à legislação vigente, e tem por objetivo coletar contribuições do mercado para o aprimoramento dos documentos técnicos que subsidiarão o processo licitatório. Valor Total Estimado: Em cumprimento ao disposto no artigo 34 da Lei Federal nº 13.303/2016 esclarece que o valor estimado será mantido em sigilo, constando de processo em apartado, na forma da lei. Vigência de Contratação: 36 (trinta e seis) meses. A Minuta do Edital encontra-se disponível no Portal da PRODAM-SP: https://portal.prodam.sp.gov.br/web/guest/consulta-publica Os interessados em participar poderão solicitar esclarecimentos e apresentar sugestões ou opiniões, devidamente identificados, através do e-mail suportebackup@prodam.sp.gov.br até o próximo dia 09/04/2026.\nArquivo (Número do documento SEI)\n153564854",
+    "titulo": "CONTRATAÇÃO DE SOLUÇÃO INTEGRADA DE PROTEÇÃO DE DADOS, COMPOSTA POR APPLIANCE DE BACKUP LOCAL E SERVIÇOS DE CONTINGÊNCIA EM NUVEM, INCLUINDO FORNECIMENTO DE EQUIPAMENTOS, SOFTWARES, ATUALIZAÇÕES, SUPORTE TÉCNICO E GARANTIA TOTAL, PELO PERÍODO DE 36 (TRINTA E SEIS) MESES."
+  },
+  "referencia": "Abertura (NP) · doc. 153617954 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Abertura (NP)",
+  "texto": "Dados da Licitação\nNúmero\n002/2026\nTipo\nMenor preço\nNatureza\nServiços comuns\nDescrição da natureza\nSOLUÇÃO INTEGRADA DE PROTEÇÃO DE DADOS\nObjeto da licitação\nCONTRATAÇÃO DE SOLUÇÃO INTEGRADA DE PROTEÇÃO DE DADOS, COMPOSTA POR APPLIANCE DE BACKUP LOCAL E SERVIÇOS DE CONTINGÊNCIA EM NUVEM, INCLUINDO FORNECIMENTO DE EQUIPAMENTOS, SOFTWARES, ATUALIZAÇÕES, SUPORTE TÉCNICO E GARANTIA TOTAL, PELO PERÍODO DE 36 (TRINTA E SEIS) MESES.\nProcesso\n002/2026\nLocal de execução\nSão Paulo - SP\nData de início\n27/03/2026\nHora de início\n08:00\nData de término\n09/04/2026\nHora de término\n17:00\nData da Publicação\n27/03/2026\nTexto do despacho\nAVISO CONSULTA PÚBLICA Nº 002/2026Processo SEI n° 7010.2026/0001397-1 EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A., nos termos do Decreto Municipal n° 62.100 de 27/12/2022, em cumprimento ao Devido Processo Legal e Princípios da Publicidade e Legalidade que norteiam a presente contratação, visando a CONTRATAÇÃO DE SOLUÇÃO INTEGRADA DE PROTEÇÃO DE DADOS, COMPOSTA POR APPLIANCE DE BACKUP LOCAL E SERVIÇOS DE CONTINGÊNCIA EM NUVEM, INCLUINDO FORNECIMENTO DE EQUIPAMENTOS, SOFTWARES, ATUALIZAÇÕES, SUPORTE TÉCNICO E GARANTIA TOTAL, PELO PERÍODO DE 36 (TRINTA E SEIS) MESES. JUSTIFICATIVA: A Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP torna pública a realização de Consulta Pública visando subsidiar futura contratação de serviços de backup local com contingência em nuvem, pelo período de 36 (trinta e seis) meses. A pretendida contratação tem como objetivo a continuidade dos serviços de \"backup as a service\" (backup como serviço), com vistas a suportar a capacidade do ambiente atual de proteção de dados, e atendendo as demandas de armazenamento e recuperação de dados e informações sensíveis da PRODAM-SP, especialmente aquelas decorrentes dos sistemas e bases de dados das secretarias municipais. A solução destina-se a ambiente tecnológico complexo e de grande volumetria, contemplando múltiplas plataformas, com armazenamento local e replicação em nuvem, garantindo a proteção, disponibilidade e recuperação de dados institucionais. A futura contratação deverá contemplar infraestrutura, softwares, suporte técnico, atualizações, bem como serviços necessários à adequada transição entre soluções, assegurando a continuidade operacional. A iniciativa está alinhada às normas internas da PRODAM-SP e à legislação vigente, e tem por objetivo coletar contribuições do mercado para o aprimoramento dos documentos técnicos que subsidiarão o processo licitatório. Valor Total Estimado: Em cumprimento ao disposto no artigo 34 da Lei Federal nº 13.303/2016 esclarece que o valor estimado será mantido em sigilo, constando de processo em apartado, na forma da lei. Vigência de Contratação: 36 (trinta e seis) meses. A Minuta do Edital encontra-se disponível no Portal da PRODAM-SP: https://portal.prodam.sp.gov.br/web/guest/consulta-publica Os interessados em participar poderão solicitar esclarecimentos e apresentar sugestões ou opiniões, devidamente identificados, através do e-mail suportebackup@prodam.sp.gov.br até o próximo dia 09/04/2026.\nArquivo (Número do documento SEI)\n153564854",
+  "tipo": "ato",
+  "titulo": "Contratação de solução integrada de proteção de dados, composta por appliance de backup local e serviços de contingência em nuvem, incluindo fornecimento de equipamentos, softwares, atualizações, suporte técnico e garantia total, pelo período de 36 (trinta e seis) meses.",
+  "unidade": "Núcleo de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?bbn3Byn3iwjsHsNSZ3fIDo8XRZJR1RN00KtIBoorhPOCwy163nXiUcFrT8NkytS8RaE0TC_Mwuop-BhzMEPMhdvgceyUpLbahf3afCMs1Kuz18KC6wdHQyjuHDoIR-1F",
+  "url_pdf": null,
+  "valor": null
+}

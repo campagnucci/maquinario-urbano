@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Rescisão de contrato de tecnologia da informação sem detalhes, então tem baixa relevância, mas segue no radar como registro de compras de TI da prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura de São Miguel Paulista autorizou o fim de um contrato com a empresa R.S.A Comércio e Serviços em Solução Digital, a partir de 30/11/2025. O despacho não informa o motivo nem o que o contrato fornecia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:47-03:00",
+  "data": "2026-03-27",
+  "documento": "153321004",
+  "edicao": "Ano 71 / 75 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153321004",
+  "orgao_autor": "Subprefeitura de São Miguel Paulista",
+  "referencia": "Despacho Autorizatório · doc. 153321004 · Subprefeitura de São Miguel Paulista",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "PROCESSO Nº 6055.2020/0001302-7\nDESPACHO:\nI. À vista dos elementos trazidos pela Assessoria de gestão e Tecnologia de Informação - documento SEI nº 153205508 e da empresa 153204664, e nos termos da competência delegada pela Lei Municipal nº 13.399/02, AUTORIZO, com fundamento nos art. 78, inciso I e art. 79, inciso II, todos da Lei 8666/83, a RESCISÃO DO CONTRATO com a empresa R.S.A COMÉRCIO E SERVIÇOS EM SOLUÇÃO DIGITAL EIRELLI - ME, inscrita no CNPJ sob n° 09.610.911/0001-05, à partir de 30/11/2025.\nII. Publique-se.\nIII - Encaminhe-se à Coordenadoria de Administração e Finanças para o que couber.\nSão Paulo, 23 de março de 2026.",
+  "tipo": "ato",
+  "titulo": "I. À vista dos elementos trazidos pela Assessoria de gestão e Tecnologia de Informação - documento SEI nº 153205508 e da empresa 153204664, e nos termos da competência delegada pela Lei Municipal nº 13.399/02, AUTORIZO, com fundamento nos art. 78, inciso I e art. 79, inciso II, todos da Lei 8666/83,",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2BS9ZU1pIlFUBed4oFRKOqjOZxI4LvGpNWBYLGJiIGuhVw6rN65ipG3ZToqPxY8IG90pvj4K5CGL1aGW32fTRywr88ky1FxUOrZLvZEp8qz1SWazFRIN_pSWl2BAkyxu",
+  "url_pdf": null,
+  "valor": null
+}

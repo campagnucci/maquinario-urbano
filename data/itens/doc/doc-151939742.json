@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Contém locação de computadores e impressoras e serviços de telefonia da prefeitura, que são compras de tecnologia, mas de baixo impacto sobre direitos e dados dos moradores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura do Campo Limpo informou os gastos de fevereiro de 2026 com aluguel de computadores, impressoras, telefonia e outros serviços. Os valores de tecnologia são de infraestrutura de rotina de escritório.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:36-03:00",
+  "data": "2026-03-03",
+  "documento": "151939742",
+  "edicao": "Ano 71 / 53 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "computador*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151939742",
+  "orgao_autor": "Subprefeitura do Campo Limpo",
+  "referencia": "Demonstrativo de Compras · doc. 151939742 · Subprefeitura do Campo Limpo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Demonstrativo de Compras",
+  "texto": "São Paulo, 02 de março de 2026.\nSUPERVISÃO DE FINANÇAS\nDEMONSTRATIVO DE COMPRAS EFETUADAS E DOS SERVIÇOS CONTRATADOS PELA SP-CL - U.O. 57.10, RELATIVO AO MÊS DE FEVEREIRO/2026, DE ACORDO COM O ARTIGO 91 DA LEI FEDERAL Nº 14.133/2021 E ARTIGO 116 - LOMSP.\nCOMPRAS\n18068 LACRECORP BRASIL COMERCIO E REPRESENTACOES SOCIEDADE UNIPESSOAL LIMITADA\nPara aquisição de 2.000 (duas mil) unidades de lacre tipo protocolo 1.460,00\n21337 ALLIMAC COMERCIO DE MATERIAIS EM GERAL LTDA\nLaje de concreto armado para boca de lobo 53.024,00\n22086 LIGA INDÚSTRIA COMÉRCIO DE MATERIAL PARA CONSTRUÇÃO LTDA\nAquisição de cimento portland composto 164.400,00\n26930 COMERCIAL KHALILI LTDA\nFornecimento de resmas de papel sulfite A3 654,00\n27778 MEGAFER COMERCIO DE FERRO E ACO LTDA\nAquisição de arame recozido 2.200,00\n27803 TAURUS SERVICOS E COMERCIO EM GERAL LTDA\nAquisição de 50Kg de Prego galvanizado 632,50\nTOTAL DE COMPRAS 222.370,50\nSERVIÇOS\n14903 ELETROPAULO METROPOLITANA ELETRICIDADE DE SAO PAULO SA\nDespesas com consumo de energia elétrica das Unidades Externas da Sub Campo Limpo 34.000,00\n15151 SUPERDATTA TECNOLOGIA LTDA\nLocação de computadores 35.255,00\n15161 SUPERDATTA TECNOLOGIA LTDA\nLocação de computadores 56.210,00\n15169 SUPERDATTA TECNOLOGIA LTDA\nLocação de computadores 192.000,00\n15376 CLARO SA\nServiços de telefonia móvel 32.032,92\n15447 SUPERDATTA TECNOLOGIA LTDA\nReajuste serviços de impressão 1.533,00\n15485 SUPERDATTA TECNOLOGIA LTDA\nReajuste serviços de impressão 581,00\n15505 SEG LIFE GESTAO EM SEGURANCA PRIVADA LTDA\nServiços de vigilância e segurança patrimonial desarmada 601.301,28\n15519 SEG LIFE GESTAO EM SEGURANCA PRIVADA LTDA\nReajuste serviços de vigilância e segurança patrimonial desarmada 31.804,67\n15620 SUPERDATTA TECNOLOGIA LTDA\nLocação de impressoras multifuncional 35.255,00\n15631 P B LOCACAO LTDA\nServiços de transporte através de veículos com condutor e combustível 206.248,17\n15641 SUPERDATTA TECNOLOGIA LTDA\nLocação de impressoras multifuncional 581,00\n15652 SUPERDATTA TECNOLOGIA LTDA\nServiço de impressão 56.210,00\n15654 P B LOCACAO LTDA\nReajuste serviços de transporte através de veículos com condutor e combustível 55.478,76\n15671 SUPERDATTA TECNOLOGIA LTDA\nReajuste serviço de impressão 1.533,00\n16433 BRAZON MAXFILTER INDUSTRIA E LOCACAO DE PURIFICADORES DE AGUA LTDA\nLocação de purificadores de água 1.029,08\n16454 BRAZON MAXFILTER INDUSTRIA E LOCACAO DE PURIFICADORES DE AGUA LTDA\nReajuste locação de purificadores de água 19,52\n16670 TELEFONICA BRASIL SA\nServiços de telefônia Fixa Comutada 1.200,00\n16804 PIERCOFFEE BR SERVICES FACILITIES LTDA\nLocação de máquinas de café expresso 15.574,76\n16814 PIERCOFFEE BR SERVICES FACILITIES LTDA\nLocação de máquinas de café expresso 258,10\n20014 AMBP PROMOCOES E EVENTOS EMPRESARIAIS LTDA\nServiços de Coffee Break 7.004,80\n203463 AMBP PROMOCOES E EVENTOS EMPRESARIAIS LTDA\nServiços de Coffee Break 105,07\n22310 ALGAR TELECOM SA\nServiços de telefônia Fixa Comutada 9.915,78\nTOTAL DE SERVIÇOS 1.375.130,91\nCANCELAMENTOS\n15151 SUPERDATTA TECNOLOGIA LTDA\nLocação de computadores 35.255,00\n15161 SUPERDATTA TECNOLOGIA LTDA\nLocação de computadores 56.210,00\n15447 SUPERDATTA TECNOLOGIA LTDA\nReajuste serviços de impressão 1.533,00\n15485 SUPERDATTA TECNOLOGIA LTDA\nReajuste serviços de impressão 581,00\nTOTAL DAS COMPRAS E SERVIÇOS CONTRATADOS 1.597.501,41",
+  "tipo": "ato",
+  "titulo": "São Paulo, 02 de março de 2026.",
+  "unidade": "Supervisão de Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?oYElSGIENKkZ7aVpZy7FlvqynZw87QiR_wMUZhtFgDcjU-M1fAqvMcWP55QUwz6SUcl2qTyAMSk4H8GsrdmM7VOffGevohXQQ0HD_R2DBbehYiaFz_ozuXLG-jAV-4_u",
+  "url_pdf": null,
+  "valor": null
+}

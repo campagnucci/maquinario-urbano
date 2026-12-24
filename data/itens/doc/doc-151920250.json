@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "educação",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de internet e Wi-Fi nas escolas da rede municipal, com mudança na dotação orçamentária de uma política de tecnologia identificada, o que a torna de relevância média.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura ajustou a conta de onde sai o dinheiro do contrato de Wi-Fi gerenciado para as 1.204 unidades educacionais municipais, que é operado pela PRODAM. Não há mudança no serviço em si, só na classificação orçamentária.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:31-03:00",
+  "data": "2026-03-02",
+  "documento": "151920250",
+  "edicao": "Ano 71 / 52 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam",
+      "wi-fi",
+      "wifi"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151920250",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Outras (NP) · doc. 151920250 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAPOSTILAMENTO DO TERMO DE CONTRATO Nº 505/SME/2023\nSíntese (Texto do Despacho)\nSão Paulo, 27 de fevereiro de 2026.TERMO DE CONTRATO Nº 505/SME/2023.PROCESSO ELETRÔNICO Nº 6016.2023/0134972-2.PROCESSO PRODAM 7010.2023/0004106-6.CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO, através da Secretaria Municipal de Educação.CONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICIPIO DE SÃO PAULO - PRODAM-SP S/A - CNPJ Nº 43.076.702/0001-61OBJETO: Contratação por dispensa de licitação, com fulcro no artigo 75, inciso IX, da Lei Federal nº 14.133/2021, da EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICIPIO DE SÃO PAULO - PRODAM-SP S/A - CNPJ Nº 43.076.702/0001-61, de serviços e soluções de empresa especializada no fornecimento de serviços de WI-FI Gerenciado e o Gerenciamento das Instalações de Infraestrutura de WIFI para as 1204 (mil duzentas e quatro) Unidades Educacionais da Secretaria Municipal de São Paulo.APOSTILAMENTO. I- Considerando o Termo de Contrato Nº 505/SME/2023, constante em documento SEI 095280545, com extrato em SEI 095342548, publicado em DOC de 18/12/2023, e o Termo de Aditamento nº 212/SME/2024, constante em documento SEI 116079629, com extrato em SEI 116146099, publicado em DOC de 13/12/2024 faz necessário seu apostilamento para fazer constar a atualização da dotação orçamentária, de acordo com o solicitado por SME/CONT/DICONT/NUREM em SEI 150299396, e em encaminhamento da SME/COTIC em SEI 151893148. - Para que onde se lê: DOTAÇÃO ORÇAMENTÁRIA: 16.10.12.126.3011.2818.3.3.90.40.00.00.1.500.9001.1. - Leia-se: DOTAÇÃO ORÇAMENTÁRIA: 16.10.12.126.4001.2818.3.3.90.40.00.00.1.500.9001.0.II- Os demais itens deste termo permanecem inalterados.\nAnexo I (Número do Documento SEI)\n151920111\nData de Publicação\n02/03/2026",
+  "tipo": "ato",
+  "titulo": "São Paulo, 27 de fevereiro de 2026.TERMO DE CONTRATO Nº 505/SME/2023.PROCESSO ELETRÔNICO Nº 6016.2023/0134972-2.PROCESSO PRODAM 7010.2023/0004106-6.CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO, através da Secretaria Municipal de Educação.CONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNIC",
+  "unidade": "Núcleo de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?GjysJ7_nPGDU0KlzO4vKewGuu6jsrj5aTOvdXumBnicBAsC0ACbm_K81Rfe3P9tjJZsRdDgkIrCZs1SRBX3XyeUYIKT-i1Pvcs5tPrmo-PA9uk0eL0EewHuy7SOrCPLI",
+  "url_pdf": null,
+  "valor": null
+}

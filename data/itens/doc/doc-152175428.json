@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "transparência e dados abertos",
+      "governo digital e serviços"
+    ],
+    "justificativa": "A portaria muda como a prefeitura organiza e publica dados de seus imóveis em um sistema digital de mapas, o que afeta transparência e consulta pública, embora o efeito sobre a população seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A prefeitura cria um novo cadastro digital dos imóveis públicos municipais, com mapas no sistema geográfico da cidade. As informações deverão ficar disponíveis para consulta no Mapa Digital da Cidade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:51-03:00",
+  "data": "2026-03-09",
+  "documento": "152175428",
+  "edicao": "Ano 71 / 59 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistema de informacao",
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152175428",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Portaria · doc. 152175428 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria nº 021/SEGES/2026 - Institui o novo procedimento para o cadastro do patrimônio imobiliário da administração direta municipal.\nO Secretário Municipal de Gestão, no uso de suas atribuições legais,\nCONSIDERANDO o Decreto nº 62.208 de 28 de fevereiro de 2023, que dispõe sobre a reorganização da Secretaria Municipal de Gestão (SEGES), Subseção VI, da Coordenadoria de Gestão do Patrimônio Imobiliário (CGPATRI);\nCONSIDERANDO a necessidade de modernizar os procedimentos de trabalho, fomentar a transparência e facilitar a consulta às informações relativas ao patrimônio imobiliário municipal;\nCONSIDERANDO a necessidade de estruturação dos dados sobre as áreas municipais dentro de um Sistema de Informação Geográfica (SIG) integrado aos dados disponibilizados pelos outros Departamentos desta Prefeitura, com ênfase na gestão das áreas municipais;\nCONSIDERANDO os conceitos de: Vetorização como o processo de desenho digital que produz feições (pontos, linhas e polígonos) definidas pelas coordenadas de vértices em um sistema de projeção cartográfica; o Município de São Paulo adota o sistema de coordenadas na projeção UTM referenciado ao elipsoide SIRGAS2000; e o Georreferenciamento como o posicionamento da feição no espaço com a devida referência cartográfica, visando compatibilizar seu conteúdo e seu contexto ao mapa base, ou seja, adequar os dados provenientes de referências locais (plantas, levantamentos topográficos, imagens, etc.) a uma única referência global, qual seja o Mapa Digital da Cidade (MDC) disponível on-line e atualizado no SIG-SP, conforme Decreto n. 57.770/2017.\nRESOLVE:\nArt. 1º Institui o novo procedimento para o cadastro do patrimônio imobiliário da administração direta municipal como Cadastro de Área Pública (CAP), de acordo com o Sistema de Informações Geográficas de CGPATRI (GeoPatri), vinculado ao Sistema de Informações Geográficas do Município de São Paulo (SIG-SP), modelado em planos de informação estruturados sobre o Mapa Digital da Cidade (MDC).\n§ 1º O Cadastro de Área Pública (CAP) compreende: I - a vetorização e o georreferenciamento do perímetro do imóvel, por meio de um sistema de informações geográficas; II - a inserção de um conjunto de informações sobre a titularidade, a origem e as características da área, na forma de atributos de banco de dados;\n§ 2º Cada imóvel municipal será representado individualmente e receberá um número único de Cadastro de Área Pública;\n§ 3º A vetorização e o georreferenciamento dos perímetros das áreas públicas têm a finalidade apenas de cadastro indicativo de localização, não dispensando a consulta da documentação oficial pertinente (plantas, matrículas, entre outros), tampouco substitui a realização do devido estudo técnico em casos de questionamento sobre os limites das áreas de titularidade do município.\nArt. 2º As informações georreferenciadas com as áreas públicas cadastradas deve ser disponibilizada por meio do Mapa Digital da Cidade (MDC).\nArt. 3º As áreas públicas municipais presentes nos atuais acervos da Coordenadoria devem ser gradualmente migradas para o novo formato.\n§ 1º O Cadastro de Área Pública substituirá o cadastro realizado por meio dos Croquis Patrimoniais de Uso Comum (100), Uso Dominial (D e 200) e Uso Especial (300);\n§ 2º Não serão criados novos Croquis Patrimoniais para representação das áreas públicas municipais. Durante o período de transição, continuam sendo fontes de pesquisa sobre o patrimônio imobiliário municipal. A Camada de Croqui Patrimonial disponível no SIG-SP foi descontinuada em 2017.\nArt. 4º A Faixa Não Edificável (servidão “non aedificandi”) antigo Croqui Patrimonial (400), passou a ser cadastrada pela Secretaria Municipal de Infraestrutura Urbana e Obras (SIURB), conforme - artigo 12 do Decreto nº 62.009, de 25 de Novembro de 2022.\nArt. 5º Os Croquis Patrimoniais (500) que representavam as áreas de terceiros utilizadas pela Prefeitura, passam a ser cadastradas como Cessão de Terceiros (CT).\nArt. 6º Esta Portaria entrará em vigor na data de sua publicação, revogando a Portaria nº 097/SMG/2017.",
+  "tipo": "ato",
+  "titulo": "Portaria nº 021/SEGES/2026 - Institui o novo procedimento para o cadastro do patrimônio imobiliário da administração direta municipal.",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wjpKI1FsUa-0vx06qKT2r-BS48KPSwHB8sCqU-9HKBkd2IBQcrFHuTyM8JEA6ou447mGVzvJzFlOGtxTSwo4XHDqQ9Vn9X7UUf59TarVzAZ1IjIg2V8yYoUmx4UIlQbB",
+  "url_pdf": null,
+  "valor": null
+}

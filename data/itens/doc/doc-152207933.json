@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra pública de equipamento de TI para infraestrutura de rede de rotina, sem uso de dados pessoais nem efeito direto sobre os cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Companhia Metropolitana de Habitação autorizou a compra de um aparelho de R$ 15 mil para testar cabos e redes de computador. Ele vai ajudar a equipe de informática a achar a causa de falhas na rede interna.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:57-03:00",
+  "data": "2026-03-11",
+  "documento": "152207933",
+  "edicao": "Ano 71 / 62 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152207933",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorização · doc. 152207933 · Companhia Metropolitana de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "DESPACHO\nÀ vista do constante no Processo SEI nº 7610.2026/0000480-0, AUTORIZO, a aquisição de 01 (um) Testador de Cabo e Rede, conforme quadro demonstrativo e proposta (151737534),que será utilizado pelos funcionários da GINFO na identificação com precisão as causas de instabilidades e indisponibilidades em cabos e redes de informática, nos termos do inciso II, artigo 29 da Lei nº 13.303/2016. Em decorrência, emita-se a Nota de Empenho no valor de R$ 2.400,00 (dois mil e quatrocentos reais) em favor da empresa 46.040.640 ARIANE NASCIMENTO CARVALHO, inscrita no CNPJ 46.040.640/0001-26, onerando a dotação orçamentária nº 83.10.16.122.4001.2.100.3.3.90.30.00.09.1.501.9001.0.\nQuantidade\nDescrição\nValor Unitário\n01 unidade\nTestador de cabo e rede LIQ-100 FLUKE\nR$ 15.000,00",
+  "tipo": "ato",
+  "titulo": "À vista do constante no Processo SEI nº 7610.2026/0000480-0, AUTORIZO, a aquisição de 01 (um) Testador de Cabo e Rede, conforme quadro demonstrativo e proposta (151737534),que será utilizado pelos funcionários da GINFO na identificação com precisão as causas de instabilidades e indisponibilidades em",
+  "unidade": "Gerência de Serviço Administrativo",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?gE9RAvLWsfjAU07poEUXe-97Pj-sQRlSYS-y79R8r-nNjqoF676xq-deLCWDLkXjESJJ_Q8pVuxmUFHBsAvDDYd06_3KYNOFbGSTem4EZhm1NkARNP0bw_vgfui_WasY",
+  "url_pdf": null,
+  "valor": null
+}

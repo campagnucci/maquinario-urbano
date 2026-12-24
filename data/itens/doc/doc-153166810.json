@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Há um componente tecnológico real, com monitoramento remoto e software de fiscalização usados pelo próprio órgão, embora a maior parte do contrato seja vigilância patrimonial comum.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Infraestrutura Urbana vai contratar empresa para vigilância de seus prédios e monitoramento eletrônico remoto, com software e equipamentos para gerar dados e fiscalizar o serviço. A sessão de disputa está marcada para 13/04/2026, às 11h, no site compras.gov.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:26-03:00",
+  "data": "2026-03-20",
+  "documento": "153166810",
+  "edicao": "Ano 71 / 69 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "software*",
+      "hardware"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153166810",
+  "orgao_autor": "Secretaria Municipal de Infraestrutura Urbana",
+  "referencia": "Aviso de Licitação · doc. 153166810 · Secretaria Municipal de Infraestrutura Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Aviso de Licitação",
+  "texto": "PROCESSO SEI Nº 6022.2026/0000485-1\nPREGÃO ELETRÔNICO Nº 90002/SIURB/2026\nOBJETO: Registro de Preço para a contratação de empresa para prestação de serviços de vigilância e segurança patrimonial desarmada e/ou motorizada e, vigilância eletrônica através do monitoramento remoto, com apoio administrativo e suporte tecnológico (software e Hardware) para geração de dados, fiscalização e controle de qualidade dos serviços conforme demanda a serem prestados por razões de interesse público, sob a responsabilidade da Secretaria Municipal de Infraestrutura Urbana e Obras - SIURB.\nAVISO DE LICITAÇÃO\nA PREFEITURA DO MUNICÍPIO DE SÃO PAULO por meio da SECRETARIA MUNICIPAL DE INFRAESTRUTURA URBANA E OBRAS - SIURB, torna público que realizará a ABERTURA do PREGÃO Nº 90002/SIURB/2026, na forma ELETRÔNICO, do tipo MENOR PREÇO.\nO procedimento licitatório e os atos dele decorrentes observarão as disposições a serem processadas e julgadas em conformidade com a Lei Federal nº 14.133/2021, Decreto Municipal nº 62.100/2022, Decreto Municipal nº 56.475/2015 e das demais normas complementares aplicáveis e disposições do Edital.\nDATA DA ABERTURA DA SESSÃO: 13/04/2026, ou no primeiro dia útil subsequente, na hipótese de não haver expediente nesta data.\nHORÁRIO DA SESSÃO PÚBLICA: 11h (onze horas) - horário de Brasília-DF\nLOCAL DA SESSÃO PÚBLICA: www.compras.gov.\nEDITAL E ANEXOS SEI: 153008458.\nO Edital e os anexos poderão ser visualizados através dos sites do Diário Oficial da Cidade de São Paulo, no Portal Nacional de Contratações Pública - PNCP, a partir de 20/03/2026 e no site www.compras.gov.",
+  "tipo": "ato",
+  "titulo": "Registro de Preço para a contratação de empresa para prestação de serviços de vigilância e segurança patrimonial desarmada e/ou motorizada e, vigilância eletrônica através do monitoramento remoto, com apoio administrativo e suporte tecnológico (software e Hardware) para geração de dados, fiscalizaçã",
+  "unidade": "Divisão de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?1KRz9xbIJ4tLTq8GAz2QENUdwuMx3CR3TUt8Ix0nlaZ_crUSNJtA_IbBRVbe7Sx_iQqmPQ8WGGdVby9qWdoFwfAfZe8kAXJJ7lR9EBAxQBcJDHlw1CCOAknZvJ9lSAw6",
+  "url_pdf": null,
+  "valor": null
+}

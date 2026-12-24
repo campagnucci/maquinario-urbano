@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de tecnologia pelo poder público, mas se trata de licença de programa comum de escritório, com impacto baixo para quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A companhia pública SPDA contratou direto a empresa Mapdata por R$ 8.550 para usar o programa Adobe Acrobat Pro por 12 meses. É uma compra de software de escritório, sem uso de dados pessoais nem de vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:40-03:00",
+  "data": "2026-03-04",
+  "documento": "152099559",
+  "edicao": "Ano 71 / 54 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152099559",
+  "orgao_autor": "Companhia São Paulo de Desenvolvimento e Mobilização de Ativos",
+  "referencia": "Comunicado (NP) · doc. 152099559 · Companhia São Paulo de Desenvolvimento e Mobilização de Ativos",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Comunicado (NP)",
+  "texto": "Dados da Licitação\nNúmero\nDispensa nº 02/2026\nCotação Eletrônica\nNão\nNatureza\nServiços comuns\nDescrição da natureza\nContratação de empresa especializada no fornecimento de licenças do software “Adobe Acrobat Pro DC\", pelo período de 12 (doze) meses.\nProcesso\n7110.2026/0000023-7\nLocal de execução\nSão Paulo - SP\nData da Publicação\n04/03/2026\nTexto do despacho\nI - À vista dos elementos constantes nos autos do Processo Administrativo SEI nº 7110.2026/0000023-7, APROVO a Dispensa SPDA nº 02/2026, com base no artigo 29, inciso II, da Lei 13.303, de 2016, e, conforme artigo 16, Parágrafo 2º, VIII, do Estatuto Social da SPDA AUTORIZO a contratação direta da MAPDATA-TECNOLOGIA,INFORMATICA E COMERCIO LTDA, inscrita no CNPJ sob o nº 66.582.784/0001-11, para prestação de serviços de fornecimento de licenças do software “Adobe Acrobat Pro DC\", pelo período de 12 (doze) meses, para a Companhia São Paulo de Desenvolvimento e Mobilização de Ativos, no valor total de R$ 8.550,00 (oito mil quinhentos e cinquenta reais); e II - Em seguida, encaminhe-se ao agente de contratação para os trâmites necessários, com posteriores publicações e revisão do processo nos termos da Política de Divulgação de Informações, tornando-se público o documento que não tenha restrição de acesso.\nArquivo (Número do documento SEI)\n152097386",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada no fornecimento de licenças do software “Adobe Acrobat Pro DC\", pelo período de 12 (doze) meses.",
+  "unidade": "Contratos e Governança",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?mXxGL6dVNOEVjGHfke54mgss3z1exGMHVw6GoRfz0m7jgs7_WfNPpmSTfkNAxOwlou79Nha8etvD3My3lqjhL0xLhTMdgHBvPLHK0YZPkcClzNNKEFJLzukeYA9d8X7G",
+  "url_pdf": null,
+  "valor": null
+}

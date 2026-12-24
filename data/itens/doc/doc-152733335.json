@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Contrato de grande valor que usa tecnologia para fiscalizar serviços públicos, mas o texto não deixa claro se há software, dados ou IA envolvidos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura contratou, por R$ 20 milhões em 12 meses, uma empresa para apoiar a fiscalização da manutenção das ruas e avenidas usando controle tecnológico. O contrato decide como a cidade acompanha obras de conservação viária, mas o texto não detalha quais sistemas ou dados serão usados.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:11-03:00",
+  "data": "2026-03-16",
+  "documento": "152733335",
+  "edicao": "Ano 71 / 65 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152733335",
+  "orgao_autor": "Secretaria Municipal das Subprefeituras",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 152733335 · Secretaria Municipal das Subprefeituras",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n034/SMSUB/COGEL/2026\nContratado(a)\nCONSÓRCIO SAMPATEC\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n65.495.242/0001-49\nData da Assinatura\n12/03/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nContratação de empresa para prestação de serviços técnicos especializados para apoioa supervisão, fiscalização e controle tecnológico dos serviços de conservação e manutenção da malha viária, sob a responsabilidade da Secretaria Municipal das Subprefeituras - SMSUB, decorrente da CONCORRÊNCIA ELETRÔNICA Nº 027/SMSUB/COGEL/2025, pelo período de 12 (doze) meses, contados da Ordem de Início, pelo valor de R$ 20.158.433,29 (VINTE MILHÕES, CENTO E CINQUENTA E OITO MIL, QUATROCENTOSE TRINTA E TRÊS REAIS E VINTE E NOVE CENTAVOS), onerando a dotação orçamentária nº 12.10.15.452.4020.1137.4.4.90.39.00.00.1.500.0003.0, nota de empenho nº 31.291/2026, 31.292/2026 e 32.293/2026.\nData de Publicação\n16/03/2026\nÍntegra do Contrato (Número do Documento SEI)\n152730441",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa para prestação de serviços técnicos especializados para apoioa supervisão, fiscalização e controle tecnológico dos serviços de conservação e manutenção da malha viária, sob a responsabilidade da Secretaria Municipal das Subprefeituras - SMSUB, decorrente da CONCORRÊNCIA ELETRÔ",
+  "unidade": "Coordenadoria Geral de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?nkj1qSwGglTiFgKn_9KQCbKFxm0p8jGVq3mrswpeYLPWg3xswOzbvr2bGOV10n9Xw0IvqNf6uk5E6Puhalf-joS1UBbiCIgDSeeGuErF2ktrYwob0bAnSt9FVirHft5c",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "Trata da compra de câmeras com inteligência artificial para vigiar a população, o que cria ou amplia vigilância pública e usa IA para decidir sobre pessoas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Subprefeitura da Vila Prudente vai comprar 30 câmeras de vigilância com inteligência artificial para analisar imagens, como detectar pessoas, veículos e comportamentos fora do padrão. O esclarecimento confirma que cada câmera terá todos os quatro recursos de IA.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:34-03:00",
+  "data": "2026-03-24",
+  "documento": "153361040",
+  "edicao": "Ano 71 / 72 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "inteligencia artificial",
+      "camera*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153361040",
+  "orgao_autor": "Subprefeitura da Vila Prudente",
+  "referencia": "Outras (NP) · doc. 153361040 · Subprefeitura da Vila Prudente",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nPregão Eletrônico nº 03/SUB-VP/2026\nSíntese (Texto do Despacho)\nProcesso: 6060,2026.0000318-6 - Pregão Eletrônico nº 03/SUB-VP/2026 - .Questionamento - Caique Ramis - Com relação ao item 3 - Descrição da Solução, em especial ao subitem 3.2, que trata dos analíticos de vídeo baseados em inteligência artificial, solicitamos o seguinte esclarecimento: Considerando que o objeto prevê o fornecimento de 30 (trinta) câmeras, questiona-se: Qual é a quantidade mínima de analíticos que deverá ser considerada para cada funcionalidade abaixo? a) Detecção de presença (pessoas e veículos); b) Detecção de ausência (em áreas que requerem presença constante); c) Identificação de veículos suspeitos (circulação repetida); d) Reconhecimento de anomalias por comportamento fora do padrão (Anomaly/IA). Entendemos que os analíticos podem estar embarcados em software e/ou câmeras, porém não está claro se: Cada câmera deverá possuir todos os analíticos simultaneamente, ou Se haverá uma quantidade mínima por tipo de analítico a ser distribuída entre as câmeras. Dessa forma, solicitamos a definição da quantidade mínima exigida por analítico (itens A, B, C e D) para correto dimensionamento da solução.Esclarecimento do setor solicitante: Conforme questionamento acima citado, informamos que: Cada câmera terá que conter todos os analíticos, sendo: Detecção de presença; Detecção de ausência; Identificação de veículos suspeitos Reconhecimento de anomalias por comportamento fora do padrão Serão 30 câmeras sendo que cada uma terá todos os analíticos de vídeo baseados em inteligência artificial. Todas as câmeras conter os 4 analíticos necessários embargados do software.\nAnexo I (Número do Documento SEI)\n153358544\nData de Publicação\n24/03/2026",
+  "tipo": "ato",
+  "titulo": "Processo: 6060,2026.0000318-6 - Pregão Eletrônico nº 03/SUB-VP/2026 - .Questionamento - Caique Ramis - Com relação ao item 3 - Descrição da Solução, em especial ao subitem 3.2, que trata dos analíticos de vídeo baseados em inteligência artificial, solicitamos o seguinte esclarecimento: Considerando ",
+  "unidade": "Unidade de Compras",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?mL0Pj9q5pQI4zxUpMWP49JNugTXI8j_lDcQ-kssE3qnQjO40x9bfYsh9E93-nQjJvE9kkutln-wKw_UZPEkOzhtG5jwAuxLbc50F8ngaB9yrJhlK0AV4gZMdymAOA8MF",
+  "url_pdf": null,
+  "valor": null
+}

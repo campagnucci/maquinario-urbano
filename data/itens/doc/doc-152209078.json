@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É um software de gestão pública contratado em TI, mas o aditamento apenas corrige a titularidade da empresa, sem alterar o uso da tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura mantém um sistema digital, usado por contrato, para organizar o cuidado com as árvores da cidade. Este aditamento só troca o CNPJ da empresa responsável pelo serviço, sem mudar o que o sistema faz.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:47-03:00",
+  "data": "2026-03-06",
+  "documento": "152209078",
+  "edicao": "Ano 71 / 57 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "software*",
+      "digital",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152209078",
+  "orgao_autor": "Secretaria Municipal do Verde e do Meio Ambiente",
+  "referencia": "Extrato de Aditamento (NP) · doc. 152209078 · Secretaria Municipal do Verde e do Meio Ambiente",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n067/SVMA/2025\nContratado(a)\nPROPARK PAISAGISMO E AMBIENTE LTDA.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n44.802.825/0002-86\nData da Assinatura\n04/03/2026\nPrazo do Contrato\n36\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE ADITAMENTO DE CONTRATO Nº 033/SVMA/2026TERMO DE CONTRATO Nº 067/SVMA/2025MODALIDADE DE LICITAÇÃO: PREGÃO ELETRÔNICO Nº 024/SVMA/2025 - COMPRASGOV Nº 90024/2025.PROCESSO ADMINISTRATIVO SEI Nº 6027.2025/0009347-7OBJETO: Prestação de serviço de tecnologia da informação, compreendendo a disponibilização de solução tecnológica já desenvolvida e operacional (software como serviço - SaaS), voltada à gestão digital da arborização urbana do Município de São Paulo, conforme condições e exigências estabelecidas no Termo de Referência, Anexo II deste Edital.CONTRATANTE: PREFEITURA DO MUNICÍPÍO DE SÃO PAULO - SECRETARIA MUNICIPAL DO VERDE E DO MEIO AMBIENTE - CNPJ Nº 74.118.514/0001-82.CONTRATADA: PROPARK PAISAGISMO E AMBIENTE LTDA. CNPJ 44.802.825/0002-86.OBJETO DO ADITAMENTO: Alteração da titularidade da contratada de PROPARK PAISAGISMO E AMBIENTE LTDA., inscrita no CNPJ nº 44.802.825/0001-03, para PROPARK PAISAGISMO E AMBIENTE LTDA. - CNPJ 44.802.825/0002-86, com endereço na Alameda Campinas, 601, Apt 13 box 10, Jardim Paulista, CEP: 01.404-100, São Paulo - SP.DATA DA ASSINATURA: 04/03/2026\nData de Publicação\n06/03/2026\nÍntegra do Contrato (Número do Documento SEI)\n152161045",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE ADITAMENTO DE CONTRATO Nº 033/SVMA/2026TERMO DE CONTRATO Nº 067/SVMA/2025MODALIDADE DE LICITAÇÃO: PREGÃO ELETRÔNICO Nº 024/SVMA/2025 - COMPRASGOV Nº 90024/2025.PROCESSO ADMINISTRATIVO SEI Nº 6027.2025/0009347-7OBJETO: Prestação de serviço de tecnologia da informação, compreendend",
+  "unidade": "Unidade de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?QKTwoKVRRkMQgz-FyLY3ywapY-OTUDmFnYNB-N4orb6as1XBqY8oI8Rw1c_xz9aXY34viqDNCTLB4pRWLo341l5vm3rwUcN8zs-SZxzs1XxdUIygMyUbbKtBH4s1A6lQ",
+  "url_pdf": null,
+  "valor": null
+}

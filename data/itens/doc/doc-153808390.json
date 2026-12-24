@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI pelo poder público, mas de infraestrutura comum de rede, sem efeito direto sobre dados ou serviços de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo contratou a empresa COMPWIRE para comprar switches e módulos de conexão de rede, por 24 meses e cerca de R$ 152 mil. É equipamento de infraestrutura de rotina, que faz a rede interna do órgão funcionar.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:59-03:00",
+  "data": "2026-03-31",
+  "documento": "153808390",
+  "edicao": "Ano 71 / 78 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153808390",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Extrato de Compras (NP) · doc. 153808390 · São Paulo Turismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Compras (NP)",
+  "texto": "Principal\nNúmero do Contrato\n153\nContratado(a)\nCOMPWIRE INFORMATICA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n01.181.242/0004-34\nData da Assinatura\n01/11/2023\nPrazo do Contrato\n24\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE CONTRATOProcesso de compras SEI 7210.2023/0004130-6. - Contrato GLC/CLC 153/23. Contratante: São Paulo Turismo S.A. Contratada: COMPWIRE INFORMATICA LTDA. CNPJ: 01.181.242/0004-34. Objeto do Contrato: Contratação de empresa para aquisição de equipamentos do tipo switches e módulos transceivers (SFP e SFP+). Vigência: 24 (vinte e quatro) meses, contados a partir do dia 01/11/2023. Valor estimado do contrato: R$ 151.934,04. Data da assinatura: 01/11/2023.\nData de Publicação\n13/11/2023\nÍntegra do Contrato (Número do Documento SEI)\n093128610",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE CONTRATOProcesso de compras SEI 7210.2023/0004130-6. - Contrato GLC/CLC 153/23. Contratante: São Paulo Turismo S.A. Contratada: COMPWIRE INFORMATICA LTDA. CNPJ: 01.181.242/0004-34. Objeto do Contrato: Contratação de empresa para aquisição de equipamentos do tipo switches e módulos transce",
+  "unidade": "Coordenadoria de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6SglAFZ8PMN74BnkfEpFLsCoFNVDGZ39w7xpnM5ryeq9D0nfTSYdoAXvOb8t5-Jp9x0ZIYruqXRQA2w3b-MuRh1qCY8gu_9O4II290c5OUUxAqHRhGM2Q1WLtGLVB2y2",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de um grupo que diagnostica a proteção de dados pessoais na prefeitura, mas o ato apenas troca nomes de representantes, então o efeito é limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Direitos Humanos trocou duas pessoas que representam o Departamento de Parcerias em um grupo de trabalho. O grupo analisa como a prefeitura protege os dados pessoais das pessoas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:06-03:00",
+  "data": "2026-03-13",
+  "documento": "152489554",
+  "edicao": "Ano 71 / 64 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152489554",
+  "orgao_autor": "Secretaria Municipal de Direitos Humanos e Cidadania",
+  "referencia": "Portaria · doc. 152489554 · Secretaria Municipal de Direitos Humanos e Cidadania",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "nº 019/SMDHC/2026\nAltera a Portaria 012/SMDHC/2026, que instituiu o Grupo de Trabalho para o Diagnóstico de Maturidade em Proteção de Dados Pessoais - GT-LGPD, no âmbito da Secretaria Municipal de Direitos Humanos e Cidadania (SMDHC), para alterar representantes pelo Departamento de Parcerias - DP.\nREGINA CÉLIA DA SILVEIRA SANTANA, Secretária Municipal de Direitos Humanos e Cidadania (SMDHC), no uso das atribuições que lhe são conferidas por lei,\nRESOLVE:\nArt. 1º O inciso II do art. 2º da Portaria nº 012/SMDHC/2026 passa a vigorar com a seguinte redação:\nII - Departamento de Parcerias - DP:\nDanielle Cristine Ligabo Marton - RF 949.782-0\nLetícia Lourenço Macedo - RF 883.300-1\nArt. 2º Esta Portaria entra em vigor na data de sua publicação, mantidas as demais disposições da Portaria nº 012/SMDHC/2026.\n(assinatura eletrônica)\nREGINA CÉLIA DA SILVEIRA SANTANA\nSecretária Municipal de Direitos Humanos e Cidadania",
+  "tipo": "ato",
+  "titulo": "Altera a Portaria 012/SMDHC/2026, que instituiu o Grupo de Trabalho para o Diagnóstico de Maturidade em Proteção de Dados Pessoais - GT-LGPD, no âmbito da Secretaria Municipal de Direitos Humanos e Cidadania (SMDHC), para alterar representantes pelo Departamento de Parcerias - DP.",
+  "unidade": "Assessoria Técnica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?zQV2Jb9ghWCFPJE16hfw61n97jP622jDYn3-EZ6BrRneEvDWCdvhsKpM2l1cxG6ozYu9siHVsna-RBkhWFDchaMXEKHi-xolEsjQy8SxUp9OOI94K-GdxaPUUmpCOgG5",
+  "url_pdf": null,
+  "valor": null
+}

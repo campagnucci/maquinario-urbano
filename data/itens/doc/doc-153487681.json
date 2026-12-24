@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "ia e algoritmos",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Abre uma contratação de software, dados e inteligência artificial para a prefeitura, o que muda como o poder público constrói e opera seus sistemas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda vai contratar, por pregão eletrônico, empresas para desenvolver e manter sistemas de informação, com trabalhos de ciência de dados e inteligência artificial. O valor do contrato não aparece no despacho.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:44-03:00",
+  "data": "2026-03-26",
+  "documento": "153487681",
+  "edicao": "Ano 71 / 74 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistemas de informacao",
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153487681",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 153487681 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatório de Abertura de Licitação\nSíntese (Texto do Despacho)\nSECRETARIA MUNICIPAL DA FAZENDA - ATOS E DESPACHOS DO CHEFE DE GABINETE - PROCESSO: 6017.2026/0011460-9 - OBJETO: Contratação de serviços técnicos de apoio a projetos, desenvolvimento, sustentação e manutenção de soluções de sistemas de informação, abrangendo, ainda, atividades de ciência e engenharia de dados e inteligência artificial, projetos de arquitetura de aplicações e design de interfaces e experiência do usuário (UX/UI), a serem executados de forma presencial ou remota, conforme demanda, na modalidade híbrida de remuneração, por postos de trabalho ajustada por resultados, mediante o cumprimento de níveis mínimos de serviço, em regime de empreitada por preço global, observadas as condições, especificações, quantitativos (sem garantia de quantitativo mínimo), perfis profissionais e exigências estabelecidas no Termo de Referência.DESPACHO: I - AUTORIZO, obedecidas as formalidades legais, na modalidade PREGÃO ELETRÔNICO.\nAnexo I (Número do Documento SEI)\n153484477\nData de Publicação\n26/03/2026",
+  "tipo": "ato",
+  "titulo": "SECRETARIA MUNICIPAL DA FAZENDA - ATOS E DESPACHOS DO CHEFE DE GABINETE - PROCESSO: 6017.2026/0011460-9 - OBJETO: Contratação de serviços técnicos de apoio a projetos, desenvolvimento, sustentação e manutenção de soluções de sistemas de informação, abrangendo, ainda, atividades de ciência e engenhar",
+  "unidade": "Divisão de Compras e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?TrRG5wBdpb0aTb2kfJChRA491o4bBtsUZz3F-RBxE-6r93_GsQ4IK--W8RXgoXH4X13bnh4VuhdDvVpBMR1YZjxCos6SOJNqNZbeKcgDzqNT5nQTqQoDZJ5YqpuC_O5I",
+  "url_pdf": null,
+  "valor": null
+}

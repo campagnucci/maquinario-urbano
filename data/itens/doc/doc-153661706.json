@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software e equipamentos de TI que muda como um órgão controla o seu patrimônio, mas não envolve dados pessoais nem vigilância da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Governo Municipal vai contratar uma empresa para fornecer leitores portáteis com etiquetas RFID e um programa para controlar e localizar os bens da prefeitura. O contrato inclui licença, atualização e suporte técnico.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:53-03:00",
+  "data": "2026-03-30",
+  "documento": "153661706",
+  "edicao": "Ano 71 / 76 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "app",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153661706",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Abertura (NP) · doc. 153661706 · Secretaria de Governo Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Abertura (NP)",
+  "texto": "Dados da Licitação\nNúmero\n154/2026\nCotação Eletrônica\nNão\nNatureza\nMateriais e equipamentos\nDescrição da natureza\nEquipamentos\nObjeto da licitação\nContratação de empresa especializada no fornecimento de Coletor de dados com tecnologia RFID Patrimonial, Software (App Android e Web), serviço de atualização e suporte técnico.\nProcesso\n6011.2026/0000550-5\nLocal de execução\nSão Paulo - SP\nData da Publicação\n30/03/2026\nTexto do despacho\nPROCESSO: 6011.2026/0000550-5INTERESSADO: SGM/CAF/DAP/DGSAASSUNTO: Contratação de empresa especializada no fornecimento de Coletor de dados com tecnologia RFID Patrimonial, Software (App Android e Web), serviço de atualização e suporte técnico. I - À vista dos elementos contidos no presente, observados as formalidades legais e cautelas de estilo, com fundamento na Lei Federal nº 14.133/21 regulamentada pelo Decreto nº 62.100/22, AUTORIZO, com base na designação promovida pela Portaria n.º 219/2018-SGM a contratação direta, por dispensa eletrônica de licitação com disputa, nos termos do art. 75, inciso II, da Lei nº 14.133/2021, visando a aquisição de Software Web/mobile para gestão de inventário e localização patrimonial, com suporte técnico, manutenção continuada e licenciamento perpétuo permanente e serviços de atualização dos softwares e de suporte técnico por telefone, e-mail e/ou internet, conforme termo de referência (151461529), através da dispensa eletrônica nº 154/2026.II - DESIGNO a servidora Beatriz Silva Brasil, RF 951.518-6 e demais membros da equipe de apoio, Portaria 01/2026-SGM/CHG.\nArquivo (Número do documento SEI)\n153568783",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada no fornecimento de Coletor de dados com tecnologia RFID Patrimonial, Software (App Android e Web), serviço de atualização e suporte técnico.",
+  "unidade": "Departamento de Compras, Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wph7lIldCghhHDAQnTo86XwMYMvAc-DIjo6rDNmxEfoEe-Iv5dMZi2sgo6xGdRK92kWGvyrAnarl7anNIGxrEg0zhls_GpH7gAlv5mN1Y1gVLiLhH86QAMPNzD20Z_w6",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de uma compra pública que inclui um sistema informatizado, mas é uma ata de registro de preços de material administrativo, sem detalhes sobre o sistema, dados ou valor.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Agência São Paulo de Desenvolvimento declarou fracassada uma licitação para comprar insumos de escritório que incluem acesso a um sistema informatizado. Ela autorizou um novo edital para a mesma compra.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:06-03:00",
+  "data": "2026-03-13",
+  "documento": "152710248",
+  "edicao": "Ano 71 / 64 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistema informatizado"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152710248",
+  "orgao_autor": "Agência São Paulo de Desenvolvimento",
+  "referencia": "Despacho Autorização · doc. 152710248 · Agência São Paulo de Desenvolvimento",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "São Paulo, 12 de março de 2026.\nPROCESSO Nº: 8710.2026/0000188-2\nASSUNTO: Ata de Registro de Preços visando o fornecimento de insumos com disponibilização de sistema informatizado, destinados para atender as necessidades administrativas da ADE SAMPA.\nA Diretoria Executiva da Agência São Paulo de Desenvolvimento - ADE SAMPA, no uso de suas atribuições, acolhe a manifestação da Comissão de Licitação constante no doc. SEI nº 152688160, que concluiu pelo fracasso do certame referente ao Pregão Eletrônico nº 002/2026, razão pela qual DECLARA FRACASSADO o referido procedimento licitatório.\nNa sequência, considerando a necessidade de atendimento das demandas administrativas desta Agência, AUTORIZA a adoção das providências necessárias para nova publicação do edital, visando à formalização de Ata de Registro de Preços para o fornecimento de insumos com disponibilização de sistema informatizado, conforme especificações constantes no Termo de Referência anexo ao edital acostado no doc. SEI nº152687990 que ora aprovamos.\nA autorização fundamenta-se no parecer jurídico constante no doc. SEI nº 151773485 e 152707176 nas competências previstas no artigo 26, inciso VII, do Estatuto da Agência, ratificado pelo Decreto Municipal nº 54.661 de 5 de dezembro de 2013, observando-se o disposto no Regulamento Interno de Compras, Contratações, Alienações e Parcerias - RICCAP, bem como na legislação municipal e federal aplicável.\nFicam os funcionários abaixo indicados para compor a Comissão de Seleção para o presente certame::\nPresidência do certame\nTitular: Marcus Vinicius Braga Teixeira da Silva - Agente de Contratação\nSuplente: Mariana Beatriz Silveira de Oliveira - Agente de Contratação\nEquipe de Apoio\nTitular: Erika Ribeiro de Paula - Assessora\nSuplente: Gabriel Lima Santos - Assistente\nSuplente: Flavia Pereira de Siqueira Marques - Assistente\nAo setor competente para prosseguimento das providências necessárias.\nPublique-se.",
+  "tipo": "ato",
+  "titulo": "Ata de Registro de Preços visando o fornecimento de insumos com disponibilização de sistema informatizado, destinados para atender as necessidades administrativas da ADE SAMPA.",
+  "unidade": "Gabinete",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?N_Tr6UkndiKm_jiyvk-f_ihm7sNf9o4DKCOWELIaN6DiqEEQ2PENcZp7N5z266BYHcveHDJ4ER4lEsXWX4LD5y3jLyGS3xat1PcWRxvQoQHyHzeIgDF2pFgkiykwI2zf",
+  "url_pdf": null,
+  "valor": null
+}

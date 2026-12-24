@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Empresa de gestão de dados contratada por um órgão de segurança sugere tratamento de dados da cidade, mas o extrato não traz o objeto, então o alcance real só pode ser confirmado no processo SEI 6029.2024/0001611-0.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana aditou por mais 12 meses o contrato 009/2024 com a empresa NP Tecnologia e Gestão de Dados. O texto não descreve o serviço, o valor nem o que a empresa faz para a secretaria.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:02-03:00",
+  "data": "2026-03-12",
+  "documento": "152622129",
+  "edicao": "Ano 71 / 63 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152622129",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Extrato de Aditamento (NP) · doc. 152622129 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n009\nContratado(a)\nNP TECNOLOGIA E GESTÃO DE DADOS LTDA\nTipo de Pessoa\nFísica\nCPF /CNPJ/ RNE\n07.797.967/0001-95\nData da Assinatura\n11/03/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nPROCESSO SEI N. 6029.2024/0001611-0CONTRATADA: NP TECNOLOGIA E GESTÃO DE DADOS LTDA. Pelo presente, de um lado, o MUNICÍPIO DE SÃO PAULO, por intermédio da SECRETARIA MUNICIPAL DE SEGURANÇA URBANA, inscrita no CNPJ sob o n. 05.245.375/00001-35, com sede na Rua da Consolação, 1379, 12º andar, Consolação, São Paulo/SP, CEP 01301-100, neste ato representada pelo senhor Chefe de Gabinete, senhor Admir Donizeti Ferro e a empresa a empresa NP TECNOLOGIA E GESTAO DE DADOS LTDA, inscrita no CNPJ sob o n. 07.797.967/0001-95, estabelecida na Rua lzabel a Redentora, 2356 - Edif, Loewen, Sala 117, Bairro Centro, São José dos Pinhais/PR - CEP: 83005-010, neste ato representada pelo sócio administrador senhor Rudimar Barbosa dos Reis, portador da Cédula de Identidade n.º 4.xxx.xxx-5, inscrito no CPF sob o n.º 574.xxx.xxx-68, doravante denominada CONTRATADA, conforme atos constitutivos da empresa, procuração apresentada nos autos, em observância às disposições da Lei nº 14.133, de 1º de abril de 2021, e demais legislação aplicável, resolvem celebrar o presente 2º TERMO ADITIVO AO CONTRATO N. 009/SMSU/2024, mediante as cláusulas e condições a seguir enunciadas.\nData de Publicação\n12/03/2026\nÍntegra do Contrato (Número do Documento SEI)\n152621636",
+  "tipo": "ato",
+  "titulo": "PROCESSO SEI N. 6029.2024/0001611-0CONTRATADA: NP TECNOLOGIA E GESTÃO DE DADOS LTDA. Pelo presente, de um lado, o MUNICÍPIO DE SÃO PAULO, por intermédio da SECRETARIA MUNICIPAL DE SEGURANÇA URBANA, inscrita no CNPJ sob o n. 05.245.375/00001-35, com sede na Rua da Consolação, 1379, 12º andar, Consola",
+  "unidade": "DCC - Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?fQwgz8XYsjWLYx-mVUaE8eNrIvGGD6uHvcBZrvJjBl9RA4McPxT3cgkBUSGBQhLnna2uyKyVrJrujb1fzuHfdlDX0GoxB0wDk7cDaRQjxbArgsxCoAFOBXIZVbVsKoUk",
+  "url_pdf": null,
+  "valor": null
+}

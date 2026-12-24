@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI da prefeitura, mas se trata de infraestrutura de rotina, sem vigilância, dados pessoais em larga escala nem inteligência artificial.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Turismo renovou por 12 meses, a partir de março de 2026, um contrato de R$ 532 mil com a empresa MDA para aluguel de computadores, notebooks, copiadoras e backup em nuvem. É uma compra de infraestrutura de escritório de rotina.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:31-03:00",
+  "data": "2026-03-02",
+  "documento": "151880262",
+  "edicao": "Ano 71 / 52 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "informatica",
+      "tecnologia da informacao",
+      "hardware",
+      "notebook*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151880262",
+  "orgao_autor": "Secretaria Municipal de Turismo",
+  "referencia": "Outras (NP) · doc. 151880262 · Secretaria Municipal de Turismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatório\nSíntese (Texto do Despacho)\nProcesso: 6076.2024/0000638-3Interessado: Secretaria Municipal de Turismo - SMTURASSUNTO: Aditamento do Termo de Contrato 004/2025-SMTUR DESPACHO AUTORIZATÓRIO I. À vista dos elementos contidos no processo SEI nº 6076.2024/0000638-3, em especial a manifestação constante em documento SEI nº 151844171 e manifestação da Assessoria Jurídica desta Pasta, documento SEI nº 151797757, observadas as formalidades legais e cautelas de estilo, com a delegação de competência a mim atribuída pela Portaria de nº 041/2024-SMTUR, artigo 107, e 75, II da Lei Federal nº 14.133/21 e Lei Municipal n° 13.278/02, AUTORIZO a formalização do Termo de Aditamento 002, no valor de R$532.884,00 (quinhentos e trinta e dois mil oitocentos e oitenta e quatro reais), ao Termo de contrato nº 004/2025-SMTUR, firmado com a empresa MDA COMÉRCIO E SERVIÇOS DE INFORMÁTICA LTDA, inscrita no CNPJ sob nº 44.080.975/0001-42, cujo objeto é a contratação de empresa para prestação de serviços técnico operacional especializado em tecnologia da informação, através da disponibilização durante a vigência do contrato de estações de trabalho do tipo I, tipo II, Notebooks e Copiadoras, backup Cloud onde os parâmetros mínimos exigidos de hardware e software se encontram discriminados nesse Termo de Referência, pelo período de 12 meses a partir de 01/03/2026 á 28/02/2027. II. AUTORIZO, consequentemente, a emissão da Nota de Empenho em favor da empresa MDA COMÉRCIO E SERVIÇOS DE INFORMÁTICA LTDA, inscrita no CNPJ sob nº 44.080.975/0001-42 no valor de R$ 444.070,00 (quatrocentos e quarenta e quatro mil setenta reais), onerando a dotação orçamentária n° 25.10.13.392.4032.9.116.33903900.00.1.500.7061.1. Para cobertura das despesas do presente exercicio de 2026, devendo o restante ser onerado no exercicio subsequente. III. PUBLIQUE-SE, encaminhando-se, a seguir, à SMTUR/CAF/DOF para adoção das providências subsequentes, e após, à SMTUR/CAF. ERLON DA SILVA LOPESCHEFE DE GABINETESMTUR\nAnexo I (Número do Documento SEI)\n151844253\nData de Publicação\n02/03/2026",
+  "tipo": "ato",
+  "titulo": "Processo: 6076.2024/0000638-3Interessado: Secretaria Municipal de Turismo - SMTURASSUNTO: Aditamento do Termo de Contrato 004/2025-SMTUR DESPACHO AUTORIZATÓRIO I. À vista dos elementos contidos no processo SEI nº 6076.2024/0000638-3, em especial a manifestação constante em documento SEI nº 151844171",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZTYVDGgDNLvHQ0fgm1bnB_-iA3e2oBhzLpo9asCuoLyXR_YcTkzxXT5DB6kknHgyZf540q4MxXzotfLZh8gVz3VazFSyIgNlz6vY_XAUgGMDWaCEbGkJbK5GOb5zsk-a",
+  "url_pdf": null,
+  "valor": null
+}

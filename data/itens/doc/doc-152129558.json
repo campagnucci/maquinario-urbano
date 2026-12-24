@@ -1,0 +1,51 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Mesmo sendo um demonstrativo de pagamentos de rotina, ele mostra quanto a prefeitura gasta com serviços e sistemas de TI, mas são pagamentos por serviços já prestados, com pouca mudança nas regras.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "Lista mensal de pagamentos da Secretaria da Fazenda em fevereiro de 2026, com muitas despesas de rotina. Entre elas há gastos de tecnologia, como suporte de servidores, softwares, nuvem da Amazon (AWS) e serviços da Prodam.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:43-03:00",
+  "data": "2026-03-05",
+  "documento": "152129558",
+  "edicao": "Ano 71 / 56 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "informatica",
+      "digitais",
+      "TIC",
+      "tecnologia da informacao",
+      "hardware",
+      "datacenter",
+      "nuvem",
+      "seguranca da informacao",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152129558",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Relatório · doc. 152129558 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Relatório",
+  "texto": "DEMONSTRATIVO DE EMPENHAMENTOS PROCESSADOS PELA ADMINISTRAÇÃO DO GABINETE DA SECRETARIA MUNICIPAL DA FAZENDA EM FEVEREIRO DE 2026, DE ACORDO COM O ARTIGO 116 DA LEI ORGÂNICA DO MUNICÍPIO DE SÃO PAULO\nRelação de notas de empenhos emitidas\nNOTA DE EMPENHO\nCREDOR\nOBJETO\nVALOR\n14703\nDPS GONCALVES INDUSTRIA E COMERCIO DE ALIMENTOS LTDA\nAquisição de café torrado e moído\n46.586,25\n15298\nPROERT ENGENHARIA E SERVICOS EIRELI\nManutenção predial preventiva e corretiva (materiais)\n196.000,00\n28650\nDNA COMERCIO E REPRESENTACOES LTDA\nAquisição de açúcar refinado amorfo/microcristalino\n7.154,60\n14589\nCOMPWIRE INFORMATICA LTDA\nServiços de suporte de Hardware e Software para Storage do Datacenter da SF\n811.200,00\n14653\nGARTNER DO BRASIL SERVICOS DE PESQUISAS LTDA\nPesquisa e aconselhamento imparcial em TI\n907.558,78\n14696\nONE ELEVADORES SP LTDA\nManutenção preventiva e corretiva dos elevadores\n99.220,58\n14735\nAMBP PROMOCOES E EVENTOS EMPRESARIAIS LTDA\nCoffee Break\n1.200,00\n14783\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP SA\nSustentação de infraestrutura de TIC\n30.186.666,67\n15018\nKATEL COMÉRCIO E ASSESSORIA EM TELEFONIA LTDA\nManutenção de equipamentos e instalações anti-incêndio\n84.051,72\n15154\nFIBRION INTERNET LTDA\nSolução de link de telecomunicação\n103.581,77\n15296\nPROERT ENGENHARIA E SERVICOS EIRELI\nManutenção predial preventiva e corretiva (mão-de-obra)\n1.055.741,28\n15556\nXDIGITAL BRASIL SEGURANCA DA INFORMACAO LTDA\nCertificados Digitais SSL e INFOCONV\n7.511,64\n15647\nMIHL MANUTENCAO DE ELEVADORES LTDA\nManutenção de plataforma elevatória de acessibilidade\n3.222,30\n15888\nIMAGEM GEOSISTEMAS E COMERCIO LTDA\nContratação de Soluções de Softwares ArcGIS\n58.955,86\n16452\nCM COMANDOS LINEARES LTDA\nManutenção de Nobreak\n97.235,28\n16621\nTRANSQUERQUI LTDA\nLocação de veículo de representação com motorista\n40.131,00\n16629\nTRANSQUERQUI LTDA\nPedágios/estacionamentos - Locação de veículo com motorista\n233,33\n16715\nBASIS TECNOLOGIA DA INFORMACAO SA\nProjeto e manutenção de softwares\n1.628.192,82\n16727\nBASIS TECNOLOGIA DA INFORMACAO SA\nProjeto e manutenção de softwares\n1.491.990,04\n16768\nELETROPAULO METROPOLITANA ELETRICIDADE DE SAO PAULO SA\nContrato CUSD - Energia elétrica\n2.355.000,00\n16781\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP SA\nServiços de desenvolvimento de software\n570.643,16\n16795\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP SA\nServiços de informação para desenv., manutenção e sustentação de sistemas\n10.820.033,33\n16806\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP SA\nServiços de informação para desenv., manutenção e sustentação de sistemas\n8.243.958,85\n16887\nEGW FACILITIES LTDA\nServiços recepção Ed. Othon\n410.467,80\n16998\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP SA\nSistema de Benefícios Financeiros e Creditícios\n264.609,34\n18112\nJONATHAN BARROS VITA\nJetons de conselheiros do CMT - Turma 2024-2026\n990,60\n18753\nSEMIRAMIS DE OLIVEIRA DURO\nJetons de conselheiros do CMT - Turma 2024-2026\n990,60\n18767\nMARINA VIEIRA DE FIGUEIREDO\nJetons de conselheiros do CMT - Turma 2024-2026\n990,60\n18776\nFABIO LEMOS CURY\nJetons de conselheiros do CMT - Turma 2024-2026\n2.971,80\n18783\nSARINA SASAKI MANATA\nJetons de conselheiros do CMT - Turma 2024-2026\n2.971,80\n18850\nMARCIO CESAR COSTA\nJetons de conselheiros do CMT - Turma 2024-2026\n1.981,20\n18863\nFATIMA PACHECO HAIDAR\nJetons de conselheiros do CMT - Turma 2024-2026\n1.981,20\n18878\nMICHELL PRZEPIORKA VIEIRA\nJetons de conselheiros do CMT - Turma 2024-2026\n1.981,20\n18890\nSILVIO LUIS DE CAMARGO SAIKI\nJetons de conselheiros do CMT - Turma 2024-2026\n2.971,80\n18898\nRAQUEL HARUMI IWASE\nJetons de conselheiros do CMT - Turma 2024-2026\n2.971,80\n18907\nEDUARDO DE PAIVA GOMES\nJetons de conselheiros do CMT - Turma 2024-2026\n990,60\n18913\nRUTI KAZUMI NAKAGAKI\nJetons de conselheiros do CMT - Turma 2024-2026\n2.971,80\n24049\nEGW FACILITIES LTDA\nServiços recepção Ed. Othon\n38.480,63\n24091\nFABIANA SILVA ZAVATTO\nAdiantamento inscrição no Pregoeiros Summit 2026 de 24 a 27/02/2026 em Florianópolis/SC\"\n4.797,00\n24203\nPLM AUDITORIA SS\nServiços de auditoria \"Programa Nota do Milhão\"\"\n15.072,00\n25166\nPA ARQUIVOS LTDA.\nGestão de documentos\n918.000,00\n25463\nTIAGO VINICIUS FERNANDES DE SOUZA\nAdiantamento inscrição de 5 (cinco) servidores curso Reforma Tributária\" de 04/03/2026 a 29/04/2026 on-line\n8.102,10\n25511\nISAAC LIBARDI GODOY\nAdiantamento inscrição no eventoLegalweek 2026\"de 09 a 12/03/2026 em Nova Iorque/ EUA\n16.000,00\n25678\nCIA DE SANEAMENTO BASICO DO ESTADO DE SAO PAULO SABESP\nServiço de esgoto e consumo de água\n271.031,84\n25829\nLOC WORKMATES SERVICOS LTDA\nServiços de copeiragem ( + repactuação)\n189.794,32\n26252\nSERVICO FEDERAL DE PROCESSAMENTO DE DADOS SERPRO\nSolução PCAD\n138.256,76\n26263\nRAFAEL MALOWSKI BELDA\nAdiantamento inscrição de 2 (dois) servidores no evento internacional FABCON 2026, de 16 a 20/03/2026 em Atlanta/EUA\n42.000,00\n26475\nFABRICIO BUSTO DE FAZIO\nAdiantamento inscrição 20° MBA Auditoria Interna, no período de 22/04/2026 a 30/04/2026 em Coimbra/Portugal\n6.100,00\n26687\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP SA\nAquisição de Créditos para Utilização em Nuvem Pública Amazon Web Services (AWS)\n1.935.570,00\n28667\nROSE CUSTODIO NOGUEIRA TULLY\nAdiantamento - CCD Pequeno Vulto - Março 2026\n2.000,00\nValor total das notas de empenho emitidas em fevereiro de 2026\n63.101.116,05\nRelação de notas de empenho anuladas\nNOTA DE EMPENHO\nCREDOR\nOBJETO\nVALOR\n11105\nFIBRION INTERNET LTDA\nSolução de link de telecomunicação\n101.850,47\n1669\nCM COMANDOS LINEARES LTDA\nManutenção Nobreak\n92.728,80\n797\nLOC WORKMATES SERVICOS LTDA\nServiços de copeiragem\n174.372,88\n9655\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP SA\nServiços de fornecimento de infraestrutura e armazenamento\n535.570,00\n7123\nINDUSTRIA GRAFICA BRASILEIRA LTDA\nImpressão de documentos eletrônicos\n970.657,94\n10767\nEMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS\nPacote de serviços dos Correios\n7.279.220,11\nValor total das notas de empenho anuladas em fevereiro de 2026\n9.154.400,20",
+  "tipo": "ato",
+  "titulo": "VALOR",
+  "unidade": "Divisão de Execução Orçamentária e Financeira",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?k5pNwFTtHxpsDnnM3XrMl5R1OBj-Vza-Ly8KWTFmvgT-Bh5Psu6cJWTSClQrkxSb-eeqZr2YSOdQRr7AneCNKbdQdN71oaRVey3Tu9RBhcAy-CvSaTcD3mm6-KYkzErt",
+  "url_pdf": null,
+  "valor": null
+}

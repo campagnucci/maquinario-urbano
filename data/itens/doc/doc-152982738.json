@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de compra de TI e de uma troca na infraestrutura de rede do poder público municipal, mas é uma renovação de rotina de valor alto sem mudança de regras ou uso de dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Mobilidade renovou por mais 2 meses, por cerca de R$ 5,7 milhões, um contrato com a Prodam para manter os sistemas de tecnologia do órgão. O acordo também troca a tecnologia dos links de internet da secretaria por outra mais moderna (SD-WAN).",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:18-03:00",
+  "data": "2026-03-18",
+  "documento": "152982738",
+  "edicao": "Ano 71 / 67 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "informatica",
+      "TIC",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152982738",
+  "orgao_autor": "Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "referencia": "Outras (NP) · doc. 152982738 · Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho\nSíntese (Texto do Despacho)\nPROCESSO SEI Nº 6020.2021/0032285-3, INTERESSADO: Empresa de Tecnologia daInformação e Comunicação do Município de São Paulo - PRODAM-SP S/A ASSUNTO: 7ºTermo de Aditamento - Prorrogação Contratual, atualização tecnológica dos links,com a substituição da atual tecnologia MPLS por SD-WAN, e readequaçãoquantitativa - Contrato nº 017/2021-SMT - Prestação de Serviços TécnicosEspecializados de Tecnologia da Informação para a \"SUSTENTAÇÃO E MELHORIAS DETIC\".DESPACHO I. À vista dos elementos de convicção que instruem o presente,notadamente as manifestações do Departamento de Administração e Finanças, doSetor de Informática e da Assessoria Jurídica deste Gabinete, as quais acolho e adotocomo razão de decidir, AUTORIZO, com fundamento no art. 57, II, e do art. 65, incisoI, alíneas \"a\" e \"b\" e §1º da Lei Federal nº 8.666/93, a celebração do 6º Termo deAditamento ao Contrato nº 017/2021-SMT, firmado com a EMPRESA DE TECNOLOGIADA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A,inscrita no CNPJ/MF sob nº 43.076.702/0001-61, cujo objeto é a prestação de serviçostécnicos especializados de Tecnologia da Informação para a \"SUSTENTAÇÃO EMELHORIAS DE TIC\", com a prorrogação do ajuste, por mais 2 (dois) meses ereadequação quantitativa, no valor de R$ 5.671.636,42 (cinco milhões, seiscentos esetenta e um mil, seiscentos e trinta e seis reais e quarenta e dois centavos). II.AUTORIZO, outrossim, a emissão da Nota de Empenho em nome da empresamencionada no item anterior, para arcar com as despesas da prorrogação para opresente exercício, onerando a dotação nº87.10.26.126.4001.2.171.33904000.08.1.752.0626.0 do orçamento vigente,conforme Nota de Reserva nº 23.690/2026 (152605781). III. APROVO a minuta do 7ºTermo de Aditamento ao Contrato encartada ao doc. 152703564.\nAnexo I (Número do Documento SEI)\n152785048\nData de Publicação\n18/03/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO SEI Nº 6020.2021/0032285-3, INTERESSADO: Empresa de Tecnologia daInformação e Comunicação do Município de São Paulo - PRODAM-SP S/A ASSUNTO: 7ºTermo de Aditamento - Prorrogação Contratual, atualização tecnológica dos links,com a substituição da atual tecnologia MPLS por SD-WAN, e readequaçã",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?cvCndi5dSrY8_xHAfZhudG7DYl2mjr7YS13Yk7NL6CsMsnRGiSfivBNRBgh5IHiL1VAKGi9aPKS-zpjBSw5tPMG-YwqSFaydpFXpoQMR4g21AeFGqAQ_blhwlODVqkxH",
+  "url_pdf": null,
+  "valor": null
+}

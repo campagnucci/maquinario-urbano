@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI pelo poder público municipal, mas o valor é abaixo de R$ 10 milhões e o despacho não descreve o que a tecnologia faz, então o impacto parece limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo autorizou a contratação da empresa LanLink por R$ 3,58 milhões para 36 meses, com licenças e certificados de informática. O texto não detalha qual sistema ou serviço de tecnologia será usado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:31-03:00",
+  "data": "2026-03-02",
+  "documento": "151906672",
+  "edicao": "Ano 71 / 52 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151906672",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Despacho Autorizatório · doc. 151906672 · São Paulo Turismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I - À vista dos elementos contidos no Processo SEI n° 7210.2025/0007212-4, nos termos das Leis federais nº 13.303/16, com base na delegação de competência promovida pelo Ato DPR 010/2022, AUTORIZO, e amparado no artigo 29, inciso III da Lei Federal 13.303/16 e artigo 178, inciso III do Regulamento de Licitações e Contratos da São Paulo Turismo S.A., a contratação da empresa participante da pesquisa de mercado que teve a proposta comercial, habilitação técnica e Licenças e certificados analisados e aprovados pela Área Requisitante, estando conforme com a SC/S 12399/25 (doc. 144307154), e a assinatura do contrato, conforme segue:\nLANLINK SOLUÇÕES E COMERCIALIZAÇÃO EM INFORMÁTICA S/A (CNPJ 19.877.285/0002-52):\nValor Total da Contratação para 36 (trinta e seis) Meses: R$ 3.587.785,20 (três milhões, quinhentos e oitenta e sete mil setecentos e oitenta e cinco reais e vinte centavos).\nII - DESIGNO, em cumprimento ao art. 40, inciso VII, da Lei Federal nº 13.303/2016, combinado com o Regulamento de Licitações e Contratos da SPTuris, que o controle de execução do contrato será exercido por Cezar dos Santos - RF 8754, na qualidade de fiscal e Rodrigo Alves Barbosa - RF 7191, como suplente.\nIII - PUBLIQUE-SE\n(assinado eletronicamente)\nRODRIGO KLUSKA\nDiretor de Gestão e de Relação com Investidores\nSP-TURIS/DGE",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos contidos no Processo SEI n° 7210.2025/0007212-4, nos termos das Leis federais nº 13.303/16, com base na delegação de competência promovida pelo Ato DPR 010/2022, AUTORIZO, e amparado no artigo 29, inciso III da Lei Federal 13.303/16 e artigo 178, inciso III do Regulamento d",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Va-MeKIYbX-gf0yqlHsAVaPCcB_OLtGk4z1N-nTfINhNu3QDNc5r1HFdNRztWS3I3-9Jhj1rkPS4kIMCXtRU1n6leWCV0ERwJEpZtfxhZO_Dwn-gWHrukAcchVIIKbJG",
+  "url_pdf": null,
+  "valor": null
+}

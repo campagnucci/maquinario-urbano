@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Trata de trabalho por aplicativo, mas o poder público apenas cede um espaço físico, sem usar, comprar ou regular tecnologia, então o vínculo com o tema é fraco.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura da Lapa autorizou, em caráter precário, que uma associação de motoristas e entregadores de aplicativo use uma área sob o Viaduto Pompeia como ponto de apoio. O ato trata de uso de imóvel público e não de tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:26-03:00",
+  "data": "2026-03-20",
+  "documento": "153149521",
+  "edicao": "Ano 71 / 69 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153149521",
+  "orgao_autor": "Subprefeitura da Lapa",
+  "referencia": "Despacho · doc. 153149521 · Subprefeitura da Lapa",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Interessado: Associação de Motoristas e Motociclistas de Aplicativos de Transporte e Entrega - AMMATE\nAssunto: Requerimento para implantação de ponto de apoio sob o Viaduto Pompéia\nLocal: Baixos do Viaduto Missionário Manoel de Mello (Viaduto Pompeia) - adjacente à Avenida Nicolas Boer, nº 254\nDESPACHO DO SUBPREFEITO\nI - A vista dos elementos que instruem o processo e no uso das atribuições que a Lei Municipal nº 13.399/02, concede ao subprefeito;\nII - Considerando o Parecer 153142580 da Assessoria Jurídica (SUB-LA/AJ), que adoto com razão de decidir, bem como a atuação eficiente na preservação do patrimônio imobiliário municipal, e nas disposições do Decreto Municipal nº 58.727/2019, DEFIRO a cessão de uso em caráter precário da área situada nos baixos do Viaduto Missionário Manoel de Mello (Viaduto Pompéia) compreendida na área adjacente à Avenida Nicolas Boer, nº 254, fica neste ato autorizada a permanência imediata da requerente na área, evitando descontinuidade de gestão do imobiliário municipal.\nIII - Determino a formalização por termo administrativo próprio e comunicações a Secretaria Municipal de Gestão.\nIV - Publique-se",
+  "tipo": "ato",
+  "titulo": "Requerimento para implantação de ponto de apoio sob o Viaduto Pompéia",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xlREGRU83Bg1nx-c5u5tEBzBU0mWTnCptCxIzUEMLRHitMQqASh1YGJR3lb6Ulfg84OlihPB2N4-302ufVKD7IedNM5xCAA2wiNw33dV8pa1bWog8ziVy5WsXPfdcSpC",
+  "url_pdf": null,
+  "valor": null
+}

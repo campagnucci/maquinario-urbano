@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de software de TI pelo poder público, mas é uma licença de ferramenta de escritório e um ato administrativo comum, sem impacto direto sobre dados ou serviços da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana designou servidores para fiscalizar um contrato com a PRODAM para licenças do Power BI, ferramenta de análise de dados e relatórios. É um ato de rotina, sem mudança de regra nem vigilância da população descrita no texto.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:11-03:00",
+  "data": "2026-03-16",
+  "documento": "152803673",
+  "edicao": "Ano 71 / 65 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152803673",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Outras (NP) · doc. 152803673 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDesignação Gestor/Fiscal.\nSíntese (Texto do Despacho)\nInteressado: Secretaria Municipal de Segurança Urbana. - Assunto: Designação Gestor/Fiscal. - DESPACHO. - De acordo com as atribuições legais a mim conferidas, nos termos do artigo 121 do Decreto Municipal 62.100/22, DESIGNO os servidores abaixo descritos, para atuarem na fiscalização e acompanhamento do Termo de Contrato n° 010/SMSU/2026, firmado com a Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM/SP S.A., inscrita no CNPJ sob o nº 43.076.702/0001-6, cujo objeto é o fornecimento de licença de Power Bi Pro para a Secretaria de Segurança Urbana - SMSU. Gestor do Contrato: Espedito Marques de Souza, RF 625.084.0Fiscal Titular: Vlademir Paulino da Silva, RF 733.687.01° Fiscal Suplente: Itamar Wallace Tertuliano, RF 856.060.92° Fiscal Suplente: Alex Amorim Pena, RF 788.583.1.\nAnexo I (Número do Documento SEI)\n152795302\nData de Publicação\n16/03/2026",
+  "tipo": "ato",
+  "titulo": "Interessado: Secretaria Municipal de Segurança Urbana. - Assunto: Designação Gestor/Fiscal. - DESPACHO. - De acordo com as atribuições legais a mim conferidas, nos termos do artigo 121 do Decreto Municipal 62.100/22, DESIGNO os servidores abaixo descritos, para atuarem na fiscalização e acompanhamen",
+  "unidade": "Setor de Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?4b0OenySGJEqenhCZIdVkoPyEr2OqTMg9NkqCBp7z4-2qqJKzvBKulxvVa_s1LqbWkv9lYtk87Jl3jpPeFZ3c9fBkxNEtL0Nd1U_L35NDTPM5ZOPSUr2MqfD3mYmcGF_",
+  "url_pdf": null,
+  "valor": null
+}

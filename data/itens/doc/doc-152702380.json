@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI da prefeitura, mas o reajuste de preço é ato de rotina e o despacho não detalha nenhum uso de dados, vigilância ou IA.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Turismo aprovou um reajuste de preço em um contrato com uma empresa de informática, que sobe o valor de R$ 532 mil para cerca de R$ 553 mil. O ato é de rotina e não descreve qual tecnologia é fornecida.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:06-03:00",
+  "data": "2026-03-13",
+  "documento": "152702380",
+  "edicao": "Ano 71 / 64 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152702380",
+  "orgao_autor": "Secretaria Municipal de Turismo",
+  "referencia": "Outras (NP) · doc. 152702380 · Secretaria Municipal de Turismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatório\nSíntese (Texto do Despacho)\nPROCESSO: 6076.2024/0000638-3INTERESSADO: Secretaria Municipal de Turismo - SMTUR / MDA Comércio e Serviços de Informática LtdaASSUNTO: Reajuste Contratual ao Contrato nº 004/2025-SMTUR DESPACHO AUTORIZATÓRIO I. À vista dos elementos contidos no Processo SEI 6076.2024/0000638-3, em especial ao Encaminhamento sob documento SEI nº 152428479, AUTORIZO, observadas as formalidades legais e cautelas de estilo, nos termos da Portaria de Delegação de competência nº 041/2024-SMTUR, a aplicação de reajuste previsto na cláusula 5.5.7 do Termo de Contrato nº 004/2025-SMTUR, firmado com a empresa MDA COMÉRCIO E SERVIÇOS DE INFORMÁTICA LTDA, inscrita no CNPJ nº 44.080.975/0001-42, passando o valor do Termo de Aditamento nº 02 ao Contrato nº 004/2025-SMTUR de R$ 532.884,00 (quinhentos e trinta e dois mil oitocentos e oitenta e quatro reais), calculado sob o índice de reajuste de 3,8017%, perfazendo o valor total de R$553.142,65 (quinhentos e cinquenta e três mil cento e quarenta e dois reais e sessenta e cinco centavos) o qual será formalizado através de Termo de Apostilamento. II. AUTORIZO a emissão da Nota de Empenho no valor de R$ 16.882,21 (dezesseis mil oitocentos e oitenta e dois reais e vinte e um centavos), para fazer frente as despesas para este exercício, sendo que o restante onerará dotação própria do exercício subsequente, observando o princípio da anualidade orçamentária. III. PUBLIQUE-SE, encaminhando-se, a seguir, à SMTUR/CAF, para adoção das providências subsequentes cabíveis.\nAnexo I (Número do Documento SEI)\n152561749\nData de Publicação\n13/03/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO: 6076.2024/0000638-3INTERESSADO: Secretaria Municipal de Turismo - SMTUR / MDA Comércio e Serviços de Informática LtdaASSUNTO: Reajuste Contratual ao Contrato nº 004/2025-SMTUR DESPACHO AUTORIZATÓRIO I. À vista dos elementos contidos no Processo SEI 6076.2024/0000638-3, em especial ao Encam",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?XNG-xv8vdzYly_zb6aKMKIlSeXJzVEfgqxMIclFM3hTlNd8Gyif2CTLyzGSoxPCIxT3f3az42wI5h7OngXbUrerPOOK9QafgVPU3WzohI9SR7QAgqShvP-JJqfoNq_80",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "O contrato envolve o cruzamento de dados pessoais de cidadãos entre órgãos públicos, o que muda como esses dados são tratados e compartilhados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O Instituto de Previdência Municipal contrata a Dataprev para cruzar dados do sistema de registro civil, como nascimentos e óbitos, com outros bancos. O aditivo inclui regras de segurança para esse compartilhamento de informações pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:59-03:00",
+  "data": "2026-03-31",
+  "documento": "153808391",
+  "edicao": "Ano 71 / 78 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153808391",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "referencia": "Extrato do Termo Aditivo · doc. 153808391 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato do Termo Aditivo",
+  "texto": "Processo SEI nº 6310.2024/0006886-0\nTermo de Contrato nº 035/2024.S\nContratante: Instituto de Previdência Municipal de São Paulo - IPREM-SP\nContratada: Empresa de Tecnologia e Informações da Previdência - DATAPREV S.A.\nCNPJ/MF nº 42.422.253/0001-01\nObjeto: Prestação de serviços estratégicos de solução de tecnologia da informação (TI) para fornecimento do serviço de Batimento de Dados do Sistema de Informações do Registro Civil - SIRC.\nAditivo nº 02: Inclusão do Acordo de Níveis de Segurança, anexo ao Termo Aditivo\nData da Assinatura: 30/03/2026\nValor Anual do Contrato: R$ 783.000,00 (setecentos e oitenta e três mil reais)",
+  "tipo": "ato",
+  "titulo": "Prestação de serviços estratégicos de solução de tecnologia da informação (TI) para fornecimento do serviço de Batimento de Dados do Sistema de Informações do Registro Civil - SIRC.",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?oxZeqleBE7gxUyzG97xtObb60bku0d9jkPf0RHpWu1woQq5B6IvGC6Kwbwf5e3vdx46zBlFBaxukEcaUXEdRI6cb7qU6HwrFbIF3eiqqt7VlNI8apczI_PAphVJ5b9_R",
+  "url_pdf": null,
+  "valor": null
+}

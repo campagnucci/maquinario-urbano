@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata da compra de tecnologia de captura de imagens e dados de imóveis em favelas pelo poder público, o que afeta a privacidade de moradores, mas a portaria apenas institui a banca do certame, sem detalhar o alcance do uso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A prefeitura criou uma comissão para escolher a empresa que fará o mapeamento de favelas e ocupações com laser e drones, registrando os imóveis e o valor das construções. O levantamento envolve imagens aéreas e dados de moradias, por isso o tema merece acompanhamento.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:34-03:00",
+  "data": "2026-03-24",
+  "documento": "153281851",
+  "edicao": "Ano 71 / 72 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "drone*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153281851",
+  "orgao_autor": "Secretaria Municipal de Habitação",
+  "referencia": "Portaria · doc. 153281851 · Secretaria Municipal de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria n. 25/SEHAB.G/2026\nInstitui Banca Técnica, em caráter especial, para processar e julgar procedimentos relativos à Concorrência Pública n. 002/SEHAB/2026, tratada no Processo SEI n. 6014.2026/0000517-0, cujo objeto é a contratação empresa especializada na prestação de serviços técnicos profissionais especializados para a execução de levantamentos cadastrais, por meio de captura da realidade com Laser Scanner Terrestre (LiDAR/TLS/SLAM) e aerofotogrametria por aeronave remotamente pilotada - RPA (drone), registro de dados dos imóveis e avaliação de valor das benfeitorias, destinados a apoiar as ações da administração pública municipal em áreas de favelas e ocupações irregulares, no regime jurídico da Lei Federal n. 14.133/2021, do Decreto n. 62.100/2022 e demais normas aplicáveis à espécie.\nSidney Luiz da Cruz, SECRETÁRIO MUNICIPAL DE HABITAÇÃO, no uso das atribuições que lhe são conferidas por lei, com fundamento no art. 7º da Lei Federal n. 14.133/2021 c/c o § 2º do art. 2º do Decreto n. 62.100/2022,\nRESOLVE:\nArt. 1º Instituir Banca Técnica para receber, processar e julgar as propostas técnicas relativas à Concorrência Pública n. 004/SEHAB/2026, tratada no Processo SEI n. 6014.2026/0000517-0 , cujo objeto é a contratação empresa especializada na prestação de serviços técnicos profissionais especializados para a execução de levantamentos cadastrais, por meio de captura da realidade com Laser Scanner Terrestre (LiDAR/TLS/SLAM) e aerofotogrametria por aeronave remotamente pilotada - RPA (drone), registro de dados dos imóveis e avaliação de valor das benfeitorias, destinados a apoiar as ações da administração pública municipal em áreas de favelas e ocupações irregulares, conforme a seguinte composição:\nI - Presidente:\na) Fuad Farah Haddad Silva, RF n. 887.840-4\nII - Membros:\na) Nathan Moreira Viana da Costa, RF n. 883.346.0.\nb) Guilherme Barbosa Loiola, RF n. 950.919.1.\nc) Gentil Balzan - RF n. 581.820.6.2\n§1º O Presidente da Comissão será substituído em sua ausência por qualquer outro integrante da Comissão ou por outro servidor designado em portaria.\nArt. 2º O Presidente fica autorizado a convocar, a depender da especificação técnica ou da documentação recepcionada, outros servidores da pasta para auxílio na análise de propostas e demais documentos.\nArt. 3º A designação dos integrantes da Comissão não prejudicará as atribuições destes nas unidades em que estiverem lotados.\nArt. 4º A Banca Técnica poderá solicitar apoio técnico específico dos órgãos de assessoramento jurídico, de controle interno e das áreas técnicas da pasta, a qualquer momento.\nArt. 5º Os membros da Comissão responderão solidariamente por todos os atos praticados, ressalvado o membro que expressar posição individual divergente, fundamentada e registrada em ata lavrada na reunião em que tiver sido tomada a decisão.\nArt. 6º A homologação do certame conduz à dissolução imediata da Banca Técnica que trata esta Portaria.\nArt. 8º Esta portaria entra em vigor na data de sua publicação.",
+  "tipo": "ato",
+  "titulo": "Portaria n. 25/SEHAB.G/2026",
+  "unidade": "Divisão de Licitação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Sd41UhkR3-oFVMMV4dhCwNwEB51b_MXj6y6i3WNWZqgoeWmzy-IQf-P9tsUm-kq1cuKpx5ci6xIVVqXMyMss118HxN2L6YSDrnAbtWXOiOdRZ5IMZ4cLduZB9oaJHbMT",
+  "url_pdf": null,
+  "valor": null
+}

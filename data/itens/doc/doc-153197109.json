@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de um contrato de software em nuvem (SaaS) para gerir dados pessoais, mas o ato em si é apenas a designação de um fiscal, por isso a relevância é média.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Gestão trocou a servidora responsável por fiscalizar um contrato de compra de uma plataforma online para cuidar da proteção de dados pessoais, conforme a LGPD. O texto só muda quem fiscaliza, não traz valores nem detalhes técnicos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:31-03:00",
+  "data": "2026-03-23",
+  "documento": "153197109",
+  "edicao": "Ano 71 / 71 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "software*",
+      "licenca de uso",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153197109",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho · doc. 153197109 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "INTERESSADA: Secretaria Municipal de Gestão - SEGES / COMPANHIA DE PROCESSAMENTO DE DADOS DO ESTADO DE SÃO PAULO - PRODESP - CNPJ nº 62.577.929/0001-35.\nASSUNTO: Termo de Contrato nº 45/SEGES/2025 (SEI nº 146898947), que tem por objeto a aquisição de Solução Tecnológica Integrada de serviço de fornecimento de licença de uso de plataforma LGPD, abrangente, tecnologicamente avançada e integrada, na modalidade Software as a Service (SaaS), combinada com Serviços Profissionais Especializados e Operação Assistida Contínua. Substituição fiscal administrativo titular.\nd e s p a c h o\nI - À vista dos elementos contidos no presente, em especial a manifestação no e-mail acostado sob o SEI nº 153197096, e com fundamento na alínea \"d\", inciso II, artigo 3º, da Portaria SEGES nº 110/2024, no artigo 117 da Lei Federal nº 14.133/2021, e nos artigos 119 a 122 do Decreto Municipal nº 62.100/2022, DESIGNO a servidora RAQUEL RODRIGUES DE MELO, RF nº 9533729, como fiscal administrativa titular da Secretaria Municipal de Gestão - SEGES, para realizar a fiscalização do Termo de Contrato nº 45/SEGES/2025, que tem por objeto a aquisição de Solução Tecnológica Integrada de serviço de fornecimento de licença de uso de plataforma LGPD, abrangente, tecnologicamente avançada e integrada, na modalidade Software as a Service (SaaS), combinada com Serviços Profissionais Especializados e Operação Assistida Contínua, em substituição a servidora SOFIA TEIXEIRA SODRÉ DE CARVALHO, RF nº 9123229, de acordo com o elencado no documento SEI nº 148451298.\nII - Permanece inalterada a designação do fiscal administrativo suplente da Secretaria Municipal de Gestão - SEGES, apontada no despacho em doc. SEI nº 148451298;\nIII - PUBLIQUE-SE.",
+  "tipo": "ato",
+  "titulo": "Termo de Contrato nº 45/SEGES/2025 (SEI nº 146898947), que tem por objeto a aquisição de Solução Tecnológica Integrada de serviço de fornecimento de licença de uso de plataforma LGPD, abrangente, tecnologicamente avançada e integrada, na modalidade Software as a Service (SaaS), combinada com Serviço",
+  "unidade": "Núcleo de Gestão de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?B_BVfzETpgzci4w5SvI2hibDfZ691ec5--cGbOCWqif7w7WQDLHv5zsCksd9wOHS3z5FkAkD63UcHrjAaT7TmlimqSk85Lgxc5TEgSoVT5TkhNzhd8b8ZQdX-FhLfLZ3",
+  "url_pdf": null,
+  "valor": null
+}

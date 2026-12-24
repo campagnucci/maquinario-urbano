@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI de infraestrutura de rotina (virtualização, servidores e armazenamento), sem componente de vigilância ou de dados pessoais, por isso relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas de São Paulo prorrogou por 12 meses um contrato de infraestrutura de informática, com softwares e equipamentos que rodam sistemas internos. Trata-se de manutenção de rotina, sem mudança direta nos serviços ao cidadão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:26-03:00",
+  "data": "2026-03-20",
+  "documento": "153120733",
+  "edicao": "Ano 71 / 69 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao",
+      "licencas de uso"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153120733",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "original": {
+    "texto": "Principal\nEspecificação de Outras\nExtrato de Aditamento\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE ADITAMENTO 1º ADITAMENTO AO TERMO DE CONTRATO Nº 37/2024 OBJETO DO ADITAMENTO: Prorrogação do prazo contratual (Banco de Horas). CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: EM2 IT SOLUTIONS SERVIÇOS EM TECNOLOGIA DA INFORMAÇÃO LTDA CNPJ: 05.699.150/0001-59 OBJETO DO CONTRATO: Fornecimento de Licenças de Uso de Software de Virtualização na modalidade subscrição, infraestrutura de 03 (três) Servidores e 01 (um) Storage unificado, pelo período de 36 (trinta e seis) meses, com serviços de instalação, implementação e migração, e Banco de Horas pelo período de 12 (doze) meses. PERÍODO: 11/04/2026 a 10/04/2027 (12 meses) PROCESSO TC/016869/2024 DATA DA ASSINATURA: 18/03/2026\nData de Publicação\n20/03/2026",
+    "titulo": "EXTRATO DE TERMO DE ADITAMENTO 1º ADITAMENTO AO TERMO DE CONTRATO Nº 37/2024 OBJETO DO ADITAMENTO: Prorrogação do prazo contratual (Banco de Horas). CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: EM2 IT SOLUTIONS SERVIÇOS EM TECNOLOGIA DA INFORMAÇÃO LTDA CNPJ: 05.699.150/0001-"
+  },
+  "referencia": "Outras (NP) · doc. 153120733 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nExtrato de Aditamento\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE ADITAMENTO 1º ADITAMENTO AO TERMO DE CONTRATO Nº 37/2024 OBJETO DO ADITAMENTO: Prorrogação do prazo contratual (Banco de Horas). CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: EM2 IT SOLUTIONS SERVIÇOS EM TECNOLOGIA DA INFORMAÇÃO LTDA CNPJ: 05.699.150/0001-59 OBJETO DO CONTRATO: Fornecimento de Licenças de Uso de Software de Virtualização na modalidade subscrição, infraestrutura de 03 (três) Servidores e 01 (um) Storage unificado, pelo período de 36 (trinta e seis) meses, com serviços de instalação, implementação e migração, e Banco de Horas pelo período de 12 (doze) meses. PERÍODO: 11/04/2026 a 10/04/2027 (12 meses) PROCESSO TC/016869/2024 DATA DA ASSINATURA: 18/03/2026\nData de Publicação\n20/03/2026",
+  "tipo": "ato",
+  "titulo": "Extrato de termo de aditamento 1º aditamento ao termo de contrato nº 37/2024 objeto do aditamento: prorrogação do prazo contratual (banco de horas). Contratante: tribunal de contas do município de são paulo contratada: em2 it solutions serviços em tecnologia da informação ltda CNPJ: 05.699.150/0001-",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?8nAWU9yDdSOuUOSatG0E0VtWS1WKAR7cdeNZQLZdLeIZDSUxlrqQ3RrLWEH6XyhMCozUxrjGE2X-ZwEuYY3eogEEDNDpsfejwIw-fS0uH_klEDBYyAFMo9G9q5f-wGbg",
+  "url_pdf": null,
+  "valor": null
+}

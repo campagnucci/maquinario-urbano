@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de telefonia e central de comunicação pela prefeitura, mas é infraestrutura de rotina sem componente de vigilância, dados pessoais ou IA, por isso entra com relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Esportes e Lazer contratou, por meio de uma ata de preços já existente, serviços de telefonia fixa e uma central telefônica para a sede em Moema. É um reforço de telefonia comum de escritório, sem vigilância ou uso de dados pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:06-03:00",
+  "data": "2026-03-13",
+  "documento": "152525538",
+  "edicao": "Ano 71 / 64 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152525538",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho Autorizatório · doc. 152525538 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Processo: 6019.2026/0000287-9\nInteressada: Secretaria de Esportes e Lazer (SEME)\nAssunto: Contratação registrada e adicional da ARP 15/SEGES-COBES/2025 dos Serviços de Telefonia Fixa Comutada (STFC) e Locação de Central de Comunicação de Voz Híbrida\nDESPACHO:\nI - À vista dos elementos contidos no presente, especialmente a manifestação da Divisão de Gestão de Atas de Registro de Preços - DGARP em doc. SEI 152396440, com fundamento no parágrafo único do art. 110 e no §3º do art. 111, ambos do Decreto nº 62.100/2022 e no art. 4º, inciso III, da Portaria nº 110/SEGES/2024, AUTORIZO a utilização da Ata de Registro de Preços nº 015/SEGES-COBES/2025, que tem como detentora o CONSÓRCIO ALGAR TELECOM E MÉTODO 90005/2025, inscrita sob o CNPJ do consórcio nº 71.208.516/0001-74, integrado pelas empresas: Algar Telecom S.A., líder do consórcio, inscrita no CNPJ sob nº 71.208.516/0001-74 (matriz em Minas Gerais) e filial em Franca/SP cujo CNPJ é 71.208.516/0119-66 e Método Telecomunicações e Comércio Ltda, inscrita no CNPJ sob o nº 65.295.172/0001-85 (matriz em Minas Gerais) e filial em São Paulo/SP cujo CNPJ é 65.295.172/0006-90, pela Secretaria de Esportes e Lazer (SEME), na condição de órgão participante da ata de registro de preço supracitada, para a contratação de adicional de Serviço Telefônico Fixa Comutado (STFC) e Locação de Central de Comunicação de Voz Híbrida para o endereço: Alameda Iraé, n.º 35 Moema, na seguinte quantidade: Link SIP - 1 (um); Canais SIP - 500 (quinhentos); Ramais DDR - 2.050 (dois mil e cinquenta); Ramais analógicos sem aparelho - 180 (cento e oitenta); Ramais IP sem aparelho - 880 (oitocentos e oitenta); Aparelhos telefônicos SIP Tipo 1 - 260 (duzentos e sessenta); Configuração do equipamento PABX - Configuração 5 (cinco); Minutos locais FIXO-FIXO (Mensal) - 8.550 (oito mil quinhentos e cinquenta); Minutos locais FIXO-MÓVEL (Mensal) - 5.050 (cinco mil e cinquenta); Minutos interestaduais FIXO-FIXO (Mensal) - 2.050 (dois mil e cinquenta); Minutos intraestaduais FIXO-FIXO (Mensal) - 2.200 (dois mil e duzentos); Minutos interestaduais FIXO-MÓVEL (Mensal) - 2.030 (dois mil e trinta); Minutos intraestaduais FIXO-MÓVEL (Mensal) - 2.050 (dois mil e cinquenta); Minutos internacionais FIXO-FIXO (Mensal) - 15 (quinze); Minutos internacionais FIXO-MÓVEL (Mensal) - 15 (quinze);\nII - Publique-se.\nIII - E, após, encaminhe-se à SEGES/COBES/DGASS/DGARP/Atas, ao prosseguimento.",
+  "tipo": "ato",
+  "titulo": "Contratação registrada e adicional da ARP 15/SEGES-COBES/2025 dos Serviços de Telefonia Fixa Comutada (STFC) e Locação de Central de Comunicação de Voz Híbrida",
+  "unidade": "Coordenadoria de Gestão de Bens e Serviços",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?C8-ChMwM7UszF7qkV-BhQJnlSWqkhdVBvptXDh1I2RFYjPH2f6D01S-jAcGi0JGaIE0luUS5lE0hB2Oe8E4pQ-Hv2jl0e8jC1v6HBIDscdperwTAAhxSC3ZoPn0g87_z",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar como compra de TI de um órgão de segurança, mas é uma licença de software de análise de baixo valor e sem componente de vigilância descrito.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana contratou a PRODAM por R$ 23.490 para usar, por 12 meses, licenças do Power BI, programa de painéis e relatórios. É uma compra comum de software, sem uso declarado de câmeras, IA ou dados pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:53-03:00",
+  "data": "2026-03-10",
+  "documento": "152447308",
+  "edicao": "Ano 71 / 60 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152447308",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 152447308 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n0102026\nContratado(a)\nEmpresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP - S/A.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n43.076.702/0001-61\nData da Assinatura\n09/03/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nPROCESSO SEI: 6029.2026/0004174-7CONTRATANTE: Secretaria Municipal de Segurança Urbana - SMSUCONTRATADA: Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP - S/A.OBJETO DO CONTRATO: Prestação de Serviços de fornecimento de licença de Power Bi Pro para a Secretaria de Segurança Urbana - SMSU. A vigência inicial do presente instrumento é de 12 (doze) meses, contados a partir de 13.03.2026 (inclusive), podendo ser prorrogado por mútuo acordo entre as partes, até o limite de 10 (dez) anos, nos termos do artigo 107 da Lei Federal nº 14.133/2021. O valor total estimado do presente contrato é de R$ 23.490,00 (vinte e três mil quatrocentos e noventa reais), sendo que neste exercício o valor de R$ 18.792,00 (dezoito mil setecentos e noventa e dois reais) onerará a dotação orçamentária n. 38.10.06.126.3011.2.818.3.3.90.40.00.00.1.500.9001.0, conforme Nota de Empenho n. 30.068/2026\nData de Publicação\n10/03/2026\nÍntegra do Contrato (Número do Documento SEI)\n152301291",
+  "tipo": "ato",
+  "titulo": "PROCESSO SEI: 6029.2026/0004174-7CONTRATANTE: Secretaria Municipal de Segurança Urbana - SMSUCONTRATADA: Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP - S/A.OBJETO DO CONTRATO: Prestação de Serviços de fornecimento de licença de Power Bi Pro para a Secretari",
+  "unidade": "DCC - Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?cyqLT8qfQKyS3UXL8CAhkb2Wy4gRsxtoW6r8vZ_r7npTqiH0-Fv5UAWARqtoWwz7pIcYztoOA8hChoAA0Ll907Th3gScwzxqstXvtgKglhqhP0PZFTaXly2M2Jyjf6_K",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "A licitação contrata monitoramento eletrônico e softwares para gerar dados de fiscalização, mas a errata só altera uma data, então o efeito é limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura, pela Siurb, corrigiu a data de envio de propostas para uma licitação de vigilância patrimonial que inclui monitoramento eletrônico remoto e softwares e equipamentos para gerar dados e fiscalizar os serviços. A data de início passou de 18/04/2026 para 20/03/2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:31-03:00",
+  "data": "2026-03-23",
+  "documento": "153214880",
+  "edicao": "Ano 71 / 71 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "software*",
+      "hardware"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153214880",
+  "orgao_autor": "Secretaria Municipal de Infraestrutura Urbana",
+  "original": {
+    "texto": "PROCESSO SEI Nº 6022.2026/0000485-1\nPREGÃO ELETRÔNICO Nº 90002/SIURB/2026\nOBJETO: REGISTRO DE PREÇO PARA A CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE VIGILÂNCIA E SEGURANÇA PATRIMONIAL DESARMADA E/OU MOTORIZADA E, VIGILÂNCIA ELETRÔNICA ATRAVÉS DO MONITORAMENTO REMOTO, COM APOIO ADMINISTRATIVO E SUPORTE TECNOLÓGICO (SOFTWARE E HARDWARE) PARA GERAÇÃO DE DADOS, FISCALIZAÇÃO E CONTROLE DE QUALIDADE DOS SERVIÇOS CONFORME DEMANDA A SEREM PRESTADOS POR RAZÕES DE INTERESSE PÚBLICO, SOB A RESPONSABILIDADE DA SECRETARIA MUNICIPAL DE INFRAESTRUTURA URBANA E OBRAS - SIURB.\nERRATA DO EDITAL\nA Secretaria Municipal de Infraestrutura Urbana e Obras - SIURB, por meio da Comissão de Contratação instituída pela Portaria nº 043/SIURB-G/2025 faz saber a quem possa interessar que no Edital do PREGÃO ELETRÔNICO 90002/26/SIURB, que objetiva o REGISTRO DE PREÇO PARA A CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE VIGILÂNCIA E SEGURANÇA PATRIMONIAL DESARMADA E/OU MOTORIZADA E, VIGILÂNCIA ELETRÔNICA ATRAVÉS DO MONITORAMENTO REMOTO, COM APOIO ADMINISTRATIVO E SUPORTE TECNOLÓGICO (SOFTWARE E HARDWARE) PARA GERAÇÃO DE DADOS, FISCALIZAÇÃO E CONTROLE DE QUALIDADE DOS SERVIÇOS CONFORME DEMANDA A SEREM PRESTADOS POR RAZÕES DE INTERESSE PÚBLICO, SOB A RESPONSABILIDADE DA SECRETARIA MUNICIPAL DE INFRAESTRUTURA URBANA E OBRAS - SIURB, é feita a seguinte retificação:\nONDE SE LÊ:\nDATA DO INÍCIO PARA ENVIO DA PROPOSTA ELETRÔNICA: 18/04/2026\nLEIA-SE:\nDATA DO INÍCIO PARA ENVIO DA PROPOSTA ELETRÔNICA: 20/03/2026\nFicam mantidas as demais disposições do Edital do PREGÃO ELETRÔNICO 90002/26/SIURB.",
+    "titulo": "REGISTRO DE PREÇO PARA A CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE VIGILÂNCIA E SEGURANÇA PATRIMONIAL DESARMADA E/OU MOTORIZADA E, VIGILÂNCIA ELETRÔNICA ATRAVÉS DO MONITORAMENTO REMOTO, COM APOIO ADMINISTRATIVO E SUPORTE TECNOLÓGICO (SOFTWARE E HARDWARE) PARA GERAÇÃO DE DADOS, FISCALIZAÇÃ"
+  },
+  "referencia": "Errata · doc. 153214880 · Secretaria Municipal de Infraestrutura Urbana",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Errata",
+  "texto": "Processo sei nº 6022.2026/0000485-1\npregão eletrônico nº 90002/siurb/2026\nobjeto: registro de preço para a contratação de empresa para prestação de serviços de vigilância e segurança patrimonial desarmada e/ou motorizada e, vigilância eletrônica através do monitoramento remoto, com apoio administrativo e suporte tecnológico (software e hardware) para geração de dados, fiscalização e controle de qualidade dos serviços conforme demanda a serem prestados por razões de interesse público, sob a responsabilidade da secretaria municipal de infraestrutura urbana e obras - siurb.\nErrata do edital\na secretaria municipal de infraestrutura urbana e obras - siurb, por meio da comissão de contratação instituída pela portaria nº 043/siurb-g/2025 faz saber a quem possa interessar que no edital do pregão eletrônico 90002/26/siurb, que objetiva o registro de preço para a contratação de empresa para prestação de serviços de vigilância e segurança patrimonial desarmada e/ou motorizada e, vigilância eletrônica através do monitoramento remoto, com apoio administrativo e suporte tecnológico (software e hardware) para geração de dados, fiscalização e controle de qualidade dos serviços conforme demanda a serem prestados por razões de interesse público, sob a responsabilidade da secretaria municipal de infraestrutura urbana e obras - siurb, é feita a seguinte retificação:\nonde se lê:\ndata do início para envio da proposta eletrônica: 18/04/2026\nleia-se:\ndata do início para envio da proposta eletrônica: 20/03/2026\nficam mantidas as demais disposições do edital do pregão eletrônico 90002/26/siurb.",
+  "tipo": "ato",
+  "titulo": "Registro de preço para a contratação de empresa para prestação de serviços de vigilância e segurança patrimonial desarmada e/ou motorizada e, vigilância eletrônica através do monitoramento remoto, com apoio administrativo e suporte tecnológico (software e hardware) para geração de dados, fiscalizaçã",
+  "unidade": "Divisão de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?V1jE69dnxMnrH3YxOwVjVC_Eoa7IeuyEnNDC8Y9zOyM2zsqAipvcorkLon374uJIN7pyPpRqkDguHZITp-K0cqdD6hepvKHBJJ96pHM8JdirOeokq1w8EF_NHmgxw7Sk",
+  "url_pdf": null,
+  "valor": null
+}

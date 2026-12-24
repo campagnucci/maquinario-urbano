@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata da contratação de um novo sistema de software em modelo SaaS pela prefeitura, que muda como a Saúde gerencia e presta contas de recursos, embora a portaria em si apenas designe fiscais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Saúde designou servidores para acompanhar um contrato com a empresa Softplan. O contrato é de um sistema online, em modelo de assinatura, para controlar financiamentos internacionais da saúde.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:36-03:00",
+  "data": "2026-03-03",
+  "documento": "151762434",
+  "edicao": "Ano 71 / 53 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151762434",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Portaria · doc. 151762434 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria de Fiscalização nº 129/2026/SMS.G\nO Secretário Municipal da Saúde, no uso de suas atribuições legais e,\nConsiderando o Termo de Contrato nº 034/2026/SMS-1/CONTRATOS, firmado entre a Secretaria Municipal da Saúde e a empresa SOFTPLAN PLANEJAMENTO E SISTEMAS S/A, CNPJ nº 82.845.322/0001-04, cujo objeto é a contratação de empresa para disponibilização de sistema para gestão de financiamentos internacionais no modelo de software como serviço - SAAS.\nConsiderando a necessidade de disciplinar a gestão e fiscalização dos contratos administrativos, nos termos do que dispõe o Decreto Municipal nº 62.100/2022;\nRESOLVE:\nI - Designar a SMS/CAS/Divisão de Contratos Administrativos para a gestão administrativa do contrato supra referido;\nII - Designar a SMS/UCP para a gestão técnica dos serviços contratados;\nIII - Designar os servidores abaixo listados, os quais serão responsáveis pela verificação da conformidade dos serviços com o objeto contratado, de forma a assegurar o seu exato cumprimento:\nSMS/UCP\nFiscal: Marcelo Itiro Takano - RF: 739948-1 - Setor Núcleo Unidade de Coordenação do Projeto\nSuplente: Laís Borba Casella - RF: 609728-6 - Setor Núcleo Unidade de Coordenação do Projeto\nIV - Esta Portaria entrará em vigor na data de sua publicação.\nPUBLIQUE-SE",
+  "tipo": "ato",
+  "titulo": "Portaria de Fiscalização nº 129/2026/SMS.G",
+  "unidade": "Setor de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Q4SpdUL9PUwGuFKZc_lP8EIlVuq4OFni7vzqLpilXIMgNZvIuWw1lN_5Lx4QvN9QQWs5wC6MqLMPOovo49YXEO4kgvQOPOEXhz1gA0Ai8Qc49FeTd0DF1TQI4RKKtUDk",
+  "url_pdf": null,
+  "valor": null
+}

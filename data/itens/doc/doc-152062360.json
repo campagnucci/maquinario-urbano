@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de software de análise de dados contratado por um órgão de segurança, o que pode influenciar como a pasta planeja e presta contas, embora o efeito seja limitado e o valor pequeno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana autorizou a compra de 30 licenças de um programa de análise de dados (Power BI) pela PRODAM, por R$ 18.792 por 12 meses. Ele serve para montar painéis e relatórios com informações do próprio órgão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:40-03:00",
+  "data": "2026-03-04",
+  "documento": "152062360",
+  "edicao": "Ano 71 / 54 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao",
+      "licencas de uso",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152062360",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Despacho autorizatório (NP) · doc. 152062360 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Despacho autorizatório (NP)",
+  "texto": "Dados da Licitação\nNúmero\n6029.2026/0004174-7\nCotação Eletrônica\nSim\nNatureza\nMateriais e equipamentos\nDescrição da natureza\nSoftware Power BI PRO\nObjeto da licitação\nFornecimento de 30 (trinta) licenças de uso do software Power BI PRO, pelo prazo de 12 (doze) meses.\nProcesso\n6029.2026/0004174-7\nLocal de execução\nSão Paulo - SP\nData da Publicação\n04/03/2026\nTexto do despacho\nDespacho - Interessado: Secretaria Municipal de Segurança Urbana - SMSU - Assunto: Contratação direta da PRODAM/SP S.A. para fornecimento de licenças de uso do software Power BI PRO. - I - À vista dos elementos que instruem o processo, em especial o Estudo Técnico Preliminar (SEI 151672635), o Termo de Referência (SEI 151673065), a Proposta Comercial da PRODAM/SP S.A. (SEI 151683319), a pesquisa de preços (SEI 151682645) e o parecer da Assessoria Jurídica desta Pasta, com fundamento no disposto no art. 75, inciso IX, da Lei Federal nº 14.133/2021, no Decreto Municipal nº 62.100/2022 e na competência que me foi delegada por meio da Portaria nº 80/SMSU/2025, AUTORIZO, observadas as formalidades legais e cautelas de estilo, a contratação direta da EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM/SP S.A., inscrita no CNPJ sob o nº 43.076.702/0001-61, para o fornecimento de 30 (trinta) licenças de uso do software Power BI PRO, pelo prazo de 12 (doze) meses. - II - A fiscalização do contrato será exercida pelo servidor Vlademir Paulino da Silva, RF 733.687.0, como titular, e pelo servidor Itamar Wallace Tertuliano, RF 856.060.9, como primeiro suplente, e Alex Amorim Pena, RF 788.583.1, como segundo suplente, conforme indicação na Requisição de Serviços (SEI 151672462). - III- AUTORIZO, em consequência, a emissão da correspondente Nota de Empenho para cobrir as despesas do presente exercício, no valor de R$ 18.792,00 (dezoito mil, setecentos e noventa e dois reais), onerando a dotação orçamentária nº 38.10.06.126.3011.2.818.3.3.90.40.00.00.1.500.9001.0, conforme Nota de Reserva nº 20.662/2026 (SEI 151793061).\nArquivo (Número do documento SEI)\n151956809",
+  "tipo": "ato",
+  "titulo": "Fornecimento de 30 (trinta) licenças de uso do software Power BI PRO, pelo prazo de 12 (doze) meses.",
+  "unidade": "Setor de Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?oZnhP99xzn9gUcGAiZ3bLptT6kM6jYyOqHsDmSn2Ugp4Jn60wM-OBzwmYMXbGYvWZWQqUR4exrT3go3jheEOPrpjuIo2MYHE8Eg-xnbU7ortL5MXs75i7MdoAUpNAXee",
+  "url_pdf": null,
+  "valor": null
+}

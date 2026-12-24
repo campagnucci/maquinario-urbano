@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de serviço de TI da prefeitura, mas se trata de sustentação de rotina e de uma redução de valor, sem mudança nas regras de tecnologia nem nos dados das pessoas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Governo Municipal ajustou para baixo um contrato com a Prodam para manter sistemas internos, redes e o datacenter do órgão. O corte é de cerca de R$ 166 mil, e o valor mensal passa de R$ 25,76 milhões para R$ 25,59 milhões.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:36-03:00",
+  "data": "2026-03-03",
+  "documento": "151997138",
+  "edicao": "Ano 71 / 53 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao",
+      "datacenter",
+      "Prodam",
+      "conectividade",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151997138",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Outras (NP) · doc. 151997138 · Secretaria de Governo Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatorio\nSíntese (Texto do Despacho)\nPROCESSO: 6011.2025/0001368-9INTERESSADO: SGM/Coordenadoria de Administração e FinançasASSUNTO: Contrato Nº 17/2025-SGM. Contratação de empresa para prestação de serviço técnico especializado de Tecnologia da Informação e Comunicação e de consultoria, abrangendo manutenção, sustentação e desenvolvimento dos sistemas de informação corporativos, redes e conectividade, telecomunicações, gerenciamento de contratações de terceiros e datacenter para a Secretaria de Governo Municipal. 1. À vista dos elementos contidos no processo, os documentos sob números: 147788167, 150175482 e em especial a manifestação da Assessoria Jurídica através do parecer sob doc.: 151481390, AUTORIZO, com base na delegação de competência promovida pela Portaria 219/2018-SGM, observadas as formalidades legais e cautelas de estilo, com fundamento no artigo 124, II da Lei Federal nº: 14.133/2021, o aditamento do Contrato n.º 17/2025-SGM, celebrado com a EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A., inscrita no CNPJ sob n.º 43.076.702/0001-61, que tem por objeto a contratação de empresa para prestação de serviço técnico especializado de Tecnologia da Informação e Comunicação e de consultoria, abrangendo manutenção, sustentação e desenvolvimento dos sistemas de informação corporativos, redes e conectividade, telecomunicações, gerenciamento de contratações de terceiros e datacenter para a Secretaria de Governo Municipal, para fazer constar o que segue:I - Redução do valor contratual na ordem de 0,65% equivalente ao total de R$ 166.300,00 (cento e sessenta e seis mil e trezentos reais), referente a supressão parcial dos serviços, conforme documento doc.: 150511748;II - Alteração do P0 mensal, que passa de R$ 25.757.866,28 (vinte e cinco milhões, setecentos e cinquenta e sete mil oitocentos e sessenta e seis reais e vinte e oito centavos), para R$ 25.591.566,28 (vinte e cinco milhões, quinhentos e noventa e um mil quinhentos e sessenta e seis reais e vinte e oito centavos).III - Alteração da Cláusula Oitava - subcláusula 8.1, para constar o novo valor contratual.\nAnexo I (Número do Documento SEI)\n151918872\nData de Publicação\n03/03/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO: 6011.2025/0001368-9INTERESSADO: SGM/Coordenadoria de Administração e FinançasASSUNTO: Contrato Nº 17/2025-SGM. Contratação de empresa para prestação de serviço técnico especializado de Tecnologia da Informação e Comunicação e de consultoria, abrangendo manutenção, sustentação e desenvolvim",
+  "unidade": "Departamento de Compras, Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?NW7GkwMiaolhT7ga0dtwPW2ObZ3ZgRIB6JxPqvTA_yUtT-moYgVIEoIUKqc-rUZ41c-eBA0bAdbRflBZ73qMAV3boo_Meyf4sHgEfDDW5DEBPZX3Satr8prJ1cvUsr-D",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Contratação de locação de equipamentos de informática pela prefeitura, uma compra de TI de rotina sem uso de dados pessoais, vigilância ou inteligência artificial.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura da Vila Prudente contratou a empresa SuperDatta Tecnologia por R$ 474,5 mil para locar e instalar equipamentos de informática em fevereiro de 2026. O restante do demonstrativo trata de obras, limpeza de galerias e materiais de construção.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:36-03:00",
+  "data": "2026-03-03",
+  "documento": "152000066",
+  "edicao": "Ano 71 / 53 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152000066",
+  "orgao_autor": "Subprefeitura da Vila Prudente",
+  "original": {
+    "texto": "DEMONSTRATIVO DE COMPRAS E DOS SERVIÇOS CONTRATADOS POR SUB/VP - U.O. 69.10, RELATIVO AO MÊS DE fevereiro/26 DE ACORDO COM O ARTIGO 16 DA LEI FEDERAL 8.666/93 E ARTIGO 116- L.O.M.S.P.\nCompras Contratadas\nData Empenho CNPJ/CPF Fornecedor Valor da NE Descrição Quantidade Preço Unit. Total\n02/02/2026 14919 34.295.874/0001-35 XROQUE LEO MEZZINA MATERIAIS DE CONSTRUÇÕES LTDA 117.081,60 pedra britada 600 133,26 79.956,00\nBrita corrida 240 154,69 37.125,60\n11/02/2026 21217 51.345.506/0001-73 LINO BATISTA LTDA 18.642,00 tubo concreto simples 600mmx1500mm 40 246,19 9.847,60\ntubo concreto simples 50mmx1500mm 40 219,86 8.794,40\n11/02/2026 21242 09.538.374/0001-30 ML RODRIGUES COMERCIAL LTDA 11.040,00 tubo de concreto 800mmx1500mm 20 552,00 11.040,00\n19/02/2026 25294 59.808.351/0001-76 BMJ SUPRIMENTOS GERAIS LTDA 6,360,00 bloco concreto estrutural 4,5MPA 14x19x39cm 1.000 3,96 3.960,00\nbloco concreto estrutural 4,5MPA 19x19x39cm 500 4,80 2.400,00\n23/02/2026 26081 53.082.312/0001-58 BAGEL SOLUÇOES LTDA 14.400,00 mesa redonda concreto armado 20 720,00 14.400,00\nTOTAL DAS COMPRAS 167.523,60\nCancelamentos no PeríodoData Empenho CNPJ/CPF Fornecedor Valor do Cancelamento\nTOTAL DAS COMPRAS CANCELADAS 0,00\nServiços Contratados\n02/02/2026 14889 10.525.127/0001-88 JULEAN DECORAÇÕES LTDA 4.732,00 cortina Oxford 2,00x 1,19m 1 608,00 608,00\ncortina Oxford 2,48x 1,50m 1 656,00 656,00\ncortina Oxford 1,50x1,40m 1 440,00 440,00\ncortina Oxford 2,00x1,20m 2 618,00 1.236,00\ncortina Oxford 1,45x15m 3 408,00 1.224,00\ncortina Oxford 2,22x0,99m 1 568,00 568,00\n03/02/2026 15317 07.341.955/0001-51 NORBRASIL SANEAMENTO LTDA 4.066.329,60 manutenção sistema de drenagem em galerias 1 4.066.329,60 4.066.329,60\n03/02/2026 15406 14.457.456/0001-90 SUPERDATTA TECNOLOGIA LTDA 474.500,00 locaçao instalaçao equipamentos informatica 1 474.500,00 474.500,00\n23/02/2026 25907 05.991.791/0001-82 MESQUITA SERVIÇOS E TRANSPORTES LTDA 76.127,99 locação maquina pesada c/ operador 1 76.127,99 76.127,99\n23/02/2026 25947 50.583.954/0001-42 ATONANNI CONSTRUÇÕES E SERVIÇOS LTDA 1.144.566,65 limpeza manual de galerias 1 1.144.566,65 1.144.566,65\n26/02/2026 27559 09.114.027/0001-80 BRAZON MAXFILTER INDUSTRIA E LOCAÇÃO DE PURIFICADORES DE AGUA LTDA 8.024,89 locação de purificadores/agua 1 8.024,89 8.024,89\nData Empenho CNPJ/CPF Fornecedor Valor da NE Descrição Quantidade Preço Unit. Total\n27/02/2026 27948 00.000.000/9999-62 FOLHA DE PAGAMEMTO_EXECUTIVO 36.631,49 Anexo da Nota de Empenho - Folha de Pagamento 1 36.631,49 36.631,49\n27/02/2026 27992 00.000.000/9999-62 FOLHA DE PAGAMENTO_EXECUTIVO 2.997,15 Anexo da Nota de Empenho - Folha de Pagamento 1 2.997,15 2.997,15\n27/02/2026 28137 00.000.000/9999-62 FOLHA DE PAGAMENTO_EXECUTIVO 14.386,58 Anexo da Nota de Empenho - Folha de Pagamento 1 14.386,58 14.386,58\n27/02/2026 28277 00.000.000/9999-62 FOLHA DE PAGAMENTO_EXECUTIVO 13.801,06 Anexo da Nota de Empenho - Folha de Pagamento 1 13.801,06 13.801,06\n27/02/2026 28431 00.000.000/9999-62 FOLHA DE PAGAMENTO_EXECUTIVO 34.028,27 Anexo da Nota de Empenho - Folha de Pagamento 1 34.028,27 34.028,27\nTOTAL DOS SERVIÇOS 5.876.125,68\nCancelamentos no Período\nData Empenho CNPJ/CPF Fornecedor Valor do Cancelamento\n23/02/2026 3089 05.991.791/0001-82 MESQUITA SERVIÇOS E TRANSPORTES LTDA 68.726,00\nTOTAL DOS SERVIÇOS CANCELADOS 68.726,00\nTotal das Compras e Serviços contratados 6.043.649,28\nTOTAL DE CANCELAMENTOS 68.726,00",
+    "titulo": "DEMONSTRATIVO DE COMPRAS E DOS SERVIÇOS CONTRATADOS POR SUB/VP - U.O. 69.10, RELATIVO AO MÊS DE fevereiro/26 DE ACORDO COM O ARTIGO 16 DA LEI FEDERAL 8.666/93 E ARTIGO 116- L.O.M.S.P."
+  },
+  "referencia": "Demonstrativo de Compras · doc. 152000066 · Subprefeitura da Vila Prudente",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Demonstrativo de Compras",
+  "texto": "DEMONSTRATIVO DE COMPRAS E DOS SERVIÇOS CONTRATADOS POR SUB/VP - U.O. 69.10, RELATIVO AO MÊS DE fevereiro/26 DE ACORDO COM O ARTIGO 16 DA LEI FEDERAL 8.666/93 E ARTIGO 116- L.O.M.S.P.\nCompras Contratadas\nData Empenho CNPJ/CPF Fornecedor Valor da NE Descrição Quantidade Preço Unit. Total\n02/02/2026 14919 34.295.874/0001-35 XROQUE LEO MEZZINA MATERIAIS DE CONSTRUÇÕES LTDA 117.081,60 pedra britada 600 133,26 79.956,00\nBrita corrida 240 154,69 37.125,60\n11/02/2026 21217 51.345.506/0001-73 LINO BATISTA LTDA 18.642,00 tubo concreto simples 600mmx1500mm 40 246,19 9.847,60\ntubo concreto simples 50mmx1500mm 40 219,86 8.794,40\n11/02/2026 21242 09.538.374/0001-30 ML RODRIGUES COMERCIAL LTDA 11.040,00 tubo de concreto 800mmx1500mm 20 552,00 11.040,00\n19/02/2026 25294 59.808.351/0001-76 BMJ SUPRIMENTOS GERAIS LTDA 6,360,00 bloco concreto estrutural 4,5MPA 14x19x39cm 1.000 3,96 3.960,00\nbloco concreto estrutural 4,5MPA 19x19x39cm 500 4,80 2.400,00\n23/02/2026 26081 53.082.312/0001-58 BAGEL SOLUÇOES LTDA 14.400,00 mesa redonda concreto armado 20 720,00 14.400,00\nTOTAL DAS COMPRAS 167.523,60\nCancelamentos no PeríodoData Empenho CNPJ/CPF Fornecedor Valor do Cancelamento\nTOTAL DAS COMPRAS CANCELADAS 0,00\nServiços Contratados\n02/02/2026 14889 10.525.127/0001-88 JULEAN DECORAÇÕES LTDA 4.732,00 cortina Oxford 2,00x 1,19m 1 608,00 608,00\ncortina Oxford 2,48x 1,50m 1 656,00 656,00\ncortina Oxford 1,50x1,40m 1 440,00 440,00\ncortina Oxford 2,00x1,20m 2 618,00 1.236,00\ncortina Oxford 1,45x15m 3 408,00 1.224,00\ncortina Oxford 2,22x0,99m 1 568,00 568,00\n03/02/2026 15317 07.341.955/0001-51 NORBRASIL SANEAMENTO LTDA 4.066.329,60 manutenção sistema de drenagem em galerias 1 4.066.329,60 4.066.329,60\n03/02/2026 15406 14.457.456/0001-90 SUPERDATTA TECNOLOGIA LTDA 474.500,00 locaçao instalaçao equipamentos informatica 1 474.500,00 474.500,00\n23/02/2026 25907 05.991.791/0001-82 MESQUITA SERVIÇOS E TRANSPORTES LTDA 76.127,99 locação maquina pesada c/ operador 1 76.127,99 76.127,99\n23/02/2026 25947 50.583.954/0001-42 ATONANNI CONSTRUÇÕES E SERVIÇOS LTDA 1.144.566,65 limpeza manual de galerias 1 1.144.566,65 1.144.566,65\n26/02/2026 27559 09.114.027/0001-80 BRAZON MAXFILTER INDUSTRIA E LOCAÇÃO DE PURIFICADORES DE AGUA LTDA 8.024,89 locação de purificadores/agua 1 8.024,89 8.024,89\nData Empenho CNPJ/CPF Fornecedor Valor da NE Descrição Quantidade Preço Unit. Total\n27/02/2026 27948 00.000.000/9999-62 FOLHA DE PAGAMEMTO_EXECUTIVO 36.631,49 Anexo da Nota de Empenho - Folha de Pagamento 1 36.631,49 36.631,49\n27/02/2026 27992 00.000.000/9999-62 FOLHA DE PAGAMENTO_EXECUTIVO 2.997,15 Anexo da Nota de Empenho - Folha de Pagamento 1 2.997,15 2.997,15\n27/02/2026 28137 00.000.000/9999-62 FOLHA DE PAGAMENTO_EXECUTIVO 14.386,58 Anexo da Nota de Empenho - Folha de Pagamento 1 14.386,58 14.386,58\n27/02/2026 28277 00.000.000/9999-62 FOLHA DE PAGAMENTO_EXECUTIVO 13.801,06 Anexo da Nota de Empenho - Folha de Pagamento 1 13.801,06 13.801,06\n27/02/2026 28431 00.000.000/9999-62 FOLHA DE PAGAMENTO_EXECUTIVO 34.028,27 Anexo da Nota de Empenho - Folha de Pagamento 1 34.028,27 34.028,27\nTOTAL DOS SERVIÇOS 5.876.125,68\nCancelamentos no Período\nData Empenho CNPJ/CPF Fornecedor Valor do Cancelamento\n23/02/2026 3089 05.991.791/0001-82 MESQUITA SERVIÇOS E TRANSPORTES LTDA 68.726,00\nTOTAL DOS SERVIÇOS CANCELADOS 68.726,00\nTotal das Compras e Serviços contratados 6.043.649,28\nTOTAL DE CANCELAMENTOS 68.726,00",
+  "tipo": "ato",
+  "titulo": "Demonstrativo de compras e dos serviços contratados por sub/vp - u.o. 69.10, relativo ao mês de fevereiro/26 de acordo com o artigo 16 da lei federal 8.666/93 e artigo 116- l.o.m.s.p.",
+  "unidade": "Supervisão de Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?hnjlAb37UxkvuEQd5nXRCaBB7OZWV9_LhviUJ809SG-42UYMlR-FdfCh65OeuFuA_64SAmtlMYwm-uOm0_1g_tF-4Ov0tTfsnNVmjb458zzrQT2aFV5sqX2l7K50em6R",
+  "url_pdf": null,
+  "valor": null
+}

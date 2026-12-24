@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de câmeras de vigilância mantidas pelo poder público e de um aditivo de compra de tecnologia, mas com alcance pequeno e restrito ao próprio prédio.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo ampliou o contrato de câmeras de monitoramento (CFTV) com a empresa Maxitech, e o valor mensal subiu de R$ 3.703,38 para R$ 4.269,80. Foram incluídas quatro câmeras no 16º andar do prédio do órgão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:53-03:00",
+  "data": "2026-03-30",
+  "documento": "153252687",
+  "edicao": "Ano 71 / 76 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "sistema informatizado",
+      "camera*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153252687",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Despacho Autorizatório · doc. 153252687 · São Paulo Turismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I - À vista dos elementos contidos no Processo SEI n° 7210.2021/0004804-8 , considerando o parecer jurídico (doc. SEI 152692031), as justificativas da área técnica (doc. SEI 144925184 e 153110915) e o que demais consta dos autos, com base na delegação de competência promovida pelo Ato DPR 010/2022, AUTORIZO com fundamento no art. 81, parágrafo sétimo, da Lei Federal nº 13.303/16, art. 176, parágrafo sétimo, do RLC/18, o aditamento ao contrato GLC/CLC nº 019/22, cujo objeto é Prestação de serviços de instalação, configuração, manutenção preventiva e corretiva com a locação e a instalação de equipamentos e software (sistema informatizado) necessários e suficientes para o funcionamento de um circuito fechado de televisão (cftv) ip full hd para monitoramento, firmado com a empresa MAXITECH SISTEMAS E TECNOLOGIAS LTDA, para retificar o valor total estimado do contrato que constou no termo aditivo GLC/CLC 215/25, para R$ 88.881,12 (oitenta e oito mil oitocentos e oitenta e um reais e doze centavos) e acrescer 04 (quatro) câmeras no sistema do circuito fechado de televisão (CFTV), que serão instaladas no 16º andar. Diante do acréscimo de R$ 1.078,03 (mil e setenta e oito reais e três centavos), referente aos meses de março, abril e maio, o valor mensal passa de R$ 3.703,38 (três mil, setecentos e três reais e trinta e oito centavos) para R$ 4.269,80 (quatro mil, duzentos e sessenta e nove reais e oitenta centavos).\nII - PUBLIQUE-SE, encaminhando para as providências subsequentes necessárias, adotando-se as formalidades legais, com as cautelas de estilo.\n(assinado eletronicamente)\nRODRIGO KLUSKA\nDiretor de Gestão e de Relação com Investidores\nSP-TURIS/DGE",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos contidos no Processo SEI n° 7210.2021/0004804-8 , considerando o parecer jurídico (doc. SEI 152692031), as justificativas da área técnica (doc. SEI 144925184 e 153110915) e o que demais consta dos autos, com base na delegação de competência promovida pelo Ato DPR 010/2022, ",
+  "unidade": "Coordenadoria de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?bKQeDpVelwIBpYiLsIXreEohYrue_1sPU2cmBZZGJtNwFWAQdzVATLcUbDb-dHFHyWfHwjX3gLPRIr55MBVxGqdEx6CUtMnabIXDdZem3KDEe54l4dzhNO3oFYlZJMly",
+  "url_pdf": null,
+  "valor": null
+}

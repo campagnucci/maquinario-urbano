@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI pelo poder público, mas trata de infraestrutura de escritório de rotina, sem vigilância, dados pessoais em larga escala ou IA.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Turismo aditou por 12 meses um contrato de serviços de TI com a empresa MDA, por R$ 532 mil. Ele cobre aluguel de computadores, notebooks, copiadoras e cópias de segurança.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:40-03:00",
+  "data": "2026-03-04",
+  "documento": "152069449",
+  "edicao": "Ano 71 / 54 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "informatica",
+      "tecnologia da informacao",
+      "hardware",
+      "notebook*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152069449",
+  "orgao_autor": "Secretaria Municipal de Turismo",
+  "referencia": "Extrato de Aditamento (NP) · doc. 152069449 · Secretaria Municipal de Turismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n002\nContratado(a)\nMDA Comércio e Serviços de Informática Ltda\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n44080975000142\nData da Assinatura\n27/02/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO ADITIVO Nº 002 Ao Contrato 004/2025 - SMTUR PROCESSO Nº: 6076.2024/0000638-3 CONTRATANTE: Secretaria Municipal de Turismo - SMTURCONTRATADA: MDA Comércio e Serviços de Informática Ltda OBJETO: Contratação de empresa para prestação de serviços técnico operacional especializado em tecnologia da informação, através da disponibilização durante a vigência do contrato de estações de trabalho do tipo I, tipo II, Notebooks e Copiadoras, backup de hardware e software se encontram discriminados nesse Termo de Referência, pelo período de 12 meses. VALOR DO ADITAMENTO: R$ 532.884,00 (quinhentos e trinta e dois mil oitocentos e oitenta e quatro reais). SIGNATÁRIOS:a) Erlon da Silva Lopes - Secretaria Municipal de Turismo (Chefe de Gabinete)b) Marcelo França Pereira - Representante Legal - MDA Comércio e Serviços de Informática Ltda VIGÊNCIA: 01/03/2026 até 28/02/2027 DATA DA ASSINATURA: 27/02/2026.\nData de Publicação\n04/03/2026\nÍntegra do Contrato (Número do Documento SEI)\n152067782",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO ADITIVO Nº 002 Ao Contrato 004/2025 - SMTUR PROCESSO Nº: 6076.2024/0000638-3 CONTRATANTE: Secretaria Municipal de Turismo - SMTURCONTRATADA: MDA Comércio e Serviços de Informática Ltda OBJETO: Contratação de empresa para prestação de serviços técnico operacional especializado em tec",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?iXw5ipbe3o5Ny_HFIB9DnmVzKSgNlx8Rh4qWd9fnMS2T2cxT3NW-20oxcVJ9DD-jq89kXX0xfLd-4KxXdg-et7zSm6KbraTqaf8NAVXW86FvWM7nHq7N1NbY2Xtd4936",
+  "url_pdf": null,
+  "valor": null
+}

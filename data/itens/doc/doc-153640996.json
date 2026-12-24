@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É uma compra nova de software desenvolvido sob encomenda para o poder público, que muda como um órgão municipal controla e registra animais, mas o alcance é limitado e não envolve dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria do Verde contratou a empresa JOIN Tecnologia por R$ 820 mil para criar um sistema que controla a fauna silvestre no CEMACAS, incluindo licenças, testes, treinamento e suporte. Quatro concorrentes entraram com intenção de recurso, então a contratação ainda pode ser disputada.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:53-03:00",
+  "data": "2026-03-30",
+  "documento": "153640996",
+  "edicao": "Ano 71 / 76 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "informatica",
+      "digitais",
+      "tecnologia da informacao",
+      "desenvolvimento de sistema*",
+      "fabrica de software"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153640996",
+  "orgao_autor": "Secretaria Municipal do Verde e do Meio Ambiente",
+  "referencia": "Ata da Licitação (NP) · doc. 153640996 · Secretaria Municipal do Verde e do Meio Ambiente",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Ata da Licitação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nPROCESSO 6027.2024/0028226-0 Ata SVMA/CPL Nº 153594947 ATA DA SESSÃO PÚBLICA PREGÃO ELETRÔNICO N º 034/SVMA/2025PROCESSO ADMINISTRATIVO Nº 6027.2024/0028226-0 TIPO DE JULGAMENTO: MENOR PREÇO TOTAL GLOBALOBJETO: Contratação de fábrica de software para desenvolvimento de um sistema para controle de Fauna Silvestre do Centro de Manejo e Conservação de Animais Silvestres (CEMACAS), pertencente à Divisão de Fauna Silvestre (DFS) da Secretaria Municipal do Verde e do Meio Ambiente (SVMA). Além do desenvolvimento de sistema, consta no escopo da contratação: levantamento de requisitos, aquisição de licenças de software necessárias para a correta execução do sistema, testes e validações do sistema; implantação e treinamento; manutenção e suporte (com fornecimento de material, mão de obra e equipamentos), bem como a disponibilidade do código fonte de aplicação, em conformidade com os padrões técnicos estabelecidos neste projeto, nos termos, condições e exigências estabelecidas no Termo de Referência, ANEXO II deste Edital. Ao nono dia do mês de Janeiro de 2026, reuniram-se o Pregoeiro Fábio Ferreira Menezes e respectivo(s) membro(s) da equipe de apoio: Ana Carolina Garcia Barros e Silvana Rejane Leite, para realizar os procedimentos do Pregão Eletrônico nº 034/SVMA/2025, conforme o relatório sob SEI 151513359. Registre-se que, participaram 19 (dezenove) empresas do ramo da sessão pública, conforme consta do Relatório de Julgamento da Sessão Pública, SEI 151513359. Nos termos do subitem 13.14 \"e\" do edital de licitação, habilitamos e declaramos vencedora do certame a empresa JOIN Tecnologia da Informática Ltda. - CNPJ: 11.914.229/0001-58, pelo valor global total equalizado de R$ 820.000,00 (oitocentos e vinte mil reais), conforme documentos aferidos pela equipe da área técnica, em apoio a esta CPL. Após o encerramento da etapa de Habilitação, às 10:01:05 do dia 23/02/2026 foi iniciado o prazo de 10 (dez) minutos para manifestação quanto a intenção de eventuais interposições de recursos, sendo que ao final, às 10:11:47 as empresas MODELAR TECNOLOGIA DA INFORMACAO LTDA, CNPJ 19.193.149/0001-62, JSOFT LTDA, CNPJ 28.945.266/0001-26, GOHEALTH PRODUTOS DIGITAIS LTDA, CNPJ 23.209.298/0001-40, e IUNEX SOLUCOES LTDA, CNPJ 14.476.967/0001-59, registram a intenção de recurso aberta até 26/02/2026. Nada mais havendo, eu Fábio Ferreira Menezes, Pregoeiro, lavrei a presente Ata, que lida e achada conforme, segue assinada por mim e pelos membros presentes da Comissão, instituída pela Portaria nº 045/SVMA.G/2023.\nAnexo I (Número do Documento SEI)\n153594947\nData de Publicação\n30/03/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO 6027.2024/0028226-0 Ata SVMA/CPL Nº 153594947 ATA DA SESSÃO PÚBLICA PREGÃO ELETRÔNICO N º 034/SVMA/2025PROCESSO ADMINISTRATIVO Nº 6027.2024/0028226-0 TIPO DE JULGAMENTO: MENOR PREÇO TOTAL GLOBALOBJETO: Contratação de fábrica de software para desenvolvimento de um sistema para controle de Fa",
+  "unidade": "Comissão Permanente de Licitação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ES9_GBOK6IUEaCd1qlLiaO_SOHYXZCQDPl0aM37resvGLAxWUiDsGyfqTVEHfAGInUP-w4P8_XhVhdLwfj13XZFh6n7ZvN4Wj8rOfAGRLvI-oKEVQ-FAAycGIsGGxjSw",
+  "url_pdf": null,
+  "valor": null
+}

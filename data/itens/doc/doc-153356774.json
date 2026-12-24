@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra de TI da prefeitura, mas se trata de manutenção de infraestrutura de rotina, sem nova vigilância, uso de dados pessoais ou IA.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda vai contratar a manutenção de um datacenter, um centro que guarda equipamentos e dados de computador, por 36 meses. Trata-se de manutenção de infraestrutura de rotina, sem mudança direta nos serviços ao público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:34-03:00",
+  "data": "2026-03-24",
+  "documento": "153356774",
+  "edicao": "Ano 71 / 72 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "datacenter"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153356774",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Abertura (NP) · doc. 153356774 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Abertura (NP)",
+  "texto": "Dados da Licitação\nNúmero\n90005/2026\nRegistro de preço\nNão\nTipo\nMenor preço\nNatureza\nServiços comuns\nDescrição da natureza\nInformática\nObjeto da licitação\nContratação de serviço de manutenção preventiva e corretiva de um datacenter do tipo Sala Cofre certificado por Organismo Certificador Independente acreditado pelo INMETRO conforme norma ABNT NBR 15.247 e NBR 60.529, incluindo toda a infraestrutura auxiliar necessária para sua operação segura e contínua pelo período de 36 meses, conforme especificações do Termo de Referência.\nProcesso\n6017.2026/0004787-1\nLocal de execução\nSão Paulo - SP\nData da sessão\n09/04/2026\nHora do sessão\n10:00\nData da Publicação\n24/03/2026\nTexto do despacho\nSECRETARIA MUNICIPAL DA FAZENDA - COMISSÃO PERMANENTE DE CONTRATAÇÃO - COMUNICADO DE ABERTURA DE LICITAÇÃO Nº 05/2026 - PREGÃO ELETRÔNICO nº 90005/2026 - PROCESSO: 6017.2026/0004787-1 - OBJETO: Contratação compreende o serviço de manutenção preventiva e corretiva de um datacenter do tipo Sala Cofre certificado por Organismo Certificador Independente acreditado pelo INMETRO conforme norma ABNT NBR 15.247 e NBR 60.529, incluindo toda a infraestrutura auxiliar necessária para sua operação segura e contínua pelo período de 36 meses, conforme especificações do Termo de Referência.ENDEREÇO ELETRÔNICO: https://www.gov.br/compras/pt-br/UASG: 925011DATA E HORA DA ABERTURA DA SESSÃO PÚBLICA: 09/04/2026 às 10h00MODO DE DISPUTA: Aberto e FechadoCRITÉRIO DE JULGAMENTO: Menor Preço GLOBALEDITAL: O Edital consta no documento SEI 153259988, e poderá ser consultado também gratuitamente no site: https://www.gov.br/compras/pt-br/.\nArquivo (Número do documento SEI)\n153267341",
+  "tipo": "ato",
+  "titulo": "Contratação de serviço de manutenção preventiva e corretiva de um datacenter do tipo Sala Cofre certificado por Organismo Certificador Independente acreditado pelo INMETRO conforme norma ABNT NBR 15.247 e NBR 60.529, incluindo toda a infraestrutura auxiliar necessária para sua operação segura e cont",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xHLzN416yCN9crbLnNyb4yRwYonspdmMDJAEzi61ZLcjqVun5-rHVftcV1OVjOE0Y1tGHZbzUlw2p8njgGA9Hh2DVOflzSDgj0l67qrzydMcaM7Jh8EWS2a-2dCH2rMh",
+  "url_pdf": null,
+  "valor": null
+}

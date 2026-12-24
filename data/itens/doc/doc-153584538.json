@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "mobilidade e apps"
+    ],
+    "justificativa": "É uma contratação de plataforma de aplicativo pelo poder público, mas com alcance restrito aos funcionários e sem uso de dados pessoais da população ou de IA.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo contratou por R$ 360 mil uma cooperativa para intermediar corridas de táxi por aplicativo para funcionários da empresa. O contrato dura 12 meses e foi assinado em setembro de 2023.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:47-03:00",
+  "data": "2026-03-27",
+  "documento": "153584538",
+  "edicao": "Ano 71 / 75 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153584538",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 153584538 · São Paulo Turismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n126\nContratado(a)\nCOOPERATIVA DE TRANSPORTE DOS CONDUTORES AUTONOMOS DE VEICULOS RODOVIARIOS DE SAO PAULO - COOPERTAX\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n48.549.331/0001-01\nData da Assinatura\n11/09/2023\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nProcesso de compras SEI 7210.2022/0004125-8. - Contrato GLC/CLC 126/23. Contratante: São Paulo Turismo S.A. Contratada: COOPERATIVA DE TRANSPORTE DOS CONDUTORES AUTONOMOS DE VEICULOS RODOVIARIOS DE SAO PAULO - COOPERTAX. CNPJ: 48.549.331/0001-01. Objeto do Contrato: Contrato de intermediação e agenciamento de serviços de transporte individual remunerado de passageiros via aplicativo customizável web e mobile com apoio operacional, provedores de serviços de aplicação e serviços de hospedagem da internet, provedores de conteúdo e outros serviços de informação na internet, sob o regime de empreitada por preço unitário, para atendimento a funcionários nas necessidades das diversas áreas da São Paulo Turismo S/A. Vigência: 12 (doze) meses, contados a partir do dia 11/09/2023 . Valor estimado do contrato: R$ 360.000,00. Data da assinatura: 11/09/2023.\nData de Publicação\n03/10/2023\nÍntegra do Contrato (Número do Documento SEI)\n090650966",
+  "tipo": "ato",
+  "titulo": "Processo de compras SEI 7210.2022/0004125-8. - Contrato GLC/CLC 126/23. Contratante: São Paulo Turismo S.A. Contratada: COOPERATIVA DE TRANSPORTE DOS CONDUTORES AUTONOMOS DE VEICULOS RODOVIARIOS DE SAO PAULO - COOPERTAX. CNPJ: 48.549.331/0001-01. Objeto do Contrato: Contrato de intermediação e agenc",
+  "unidade": "Coordenadoria de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?E6cCiRcwjokVB6owhfIF6c_gd1f7DdIWqjsWDv2vE65JiQYxLsEChFYlISaKtEVUBnhXS5L5ob8qpQrG6fxg0z_cxev5aSJXfqOi0pI0uqjGysHnPc1srvIkhVoM9T0j",
+  "url_pdf": null,
+  "valor": null
+}

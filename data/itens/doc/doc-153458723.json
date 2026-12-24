@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma renovação de contrato de TI de valor alto, mas sem detalhes sobre o uso dos sistemas, por isso entra no radar apenas como acompanhamento de compras de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município autorizou prorrogar por mais 12 meses, até abril de 2027, um contrato de R$ 5,6 milhões com a empresa Memora para desenvolver e manter software. O documento não diz quais sistemas são atendidos nem como eles afetam os moradores.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:40-03:00",
+  "data": "2026-03-25",
+  "documento": "153458723",
+  "edicao": "Ano 71 / 73 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153458723",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Outras (NP) · doc. 153458723 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDESPACHO DO PRESIDENTE\nSíntese (Texto do Despacho)\nDESPACHO DO PRESIDENTE Processo TC/000883/2025 Interessados: TCMSP / MEMORA PROCESSOS INOVADORES S.A. Objeto: Autorização DESPACHO: À vista das informações constantes do presente, nos termos das manifestações da Assessoria Jurídica, da Secretaria Administrativa e da Secretaria Geral, que adoto como razões de decidir, AUTORIZO, com fundamento no art. 107 da Lei Federal nº 14.133/2021, no art. 116 do Decreto Municipal nº 62.100/2022, e na subcláusula 2.1 do Termo de Contrato nº 05/2025, referente à contratação de empresa especializada em desenvolvimento, manutenção, sustentação, testes e controle de qualidade de software, por alocação de perfil profissional de TI vinculado ao alcance de resultados, sem dedicação exclusiva de mão de obra, sob demanda, conforme modalidade prevista na Portaria SGD/MGI 750, de 2023, pactuada inicialmente por 12 meses e com vigência atual programada até 13/04/2026, a adoção das seguintes medidas: I - Prorrogação do prazo de vigência do Termo de Contrato nº 05/2025, lavrado com a empresa MEMORA PROCESSOS INOVADORES S.A., no valor total estimado de R$ 5.605.633,92, por mais um período de 12 (doze) meses, compreendidos entre 14/04/2026 e 13/04/2027; II - Emissão de Notas de Empenho, Pagamentos e Cancelamentos do saldo, se houver, em nome da referida empresa, inscrita no CNPJ sob nº 36.765.378/0001-23, no valor total estimado de R$ 5.605.633,92 (cinco milhões, seiscentos e cinco mil, seiscentos e trinta e três reais e noventa e dois centavos), para atender as despesas com esta prorrogação, onerando-se a dotação orçamentária 10.10.01.126.4002.1220.4490.40 - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica, e a dotação subscrita para atender a despesa de mesma natureza no exercício de 2027, sem prejuízo da realização de ajustes para adequação do saldo empenhado no decorrer destes exercícios, se necessário; III - Lavratura do Termo de Aditamento, conforme minuta de peça 333.\nAnexo I (Número do Documento SEI)\n153458584\nData de Publicação\n25/03/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO DO PRESIDENTE Processo TC/000883/2025 Interessados: TCMSP / MEMORA PROCESSOS INOVADORES S.A. Objeto: Autorização DESPACHO: À vista das informações constantes do presente, nos termos das manifestações da Assessoria Jurídica, da Secretaria Administrativa e da Secretaria Geral, que adoto como ",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?juAGQ_e1Xb-0nd-Brtc-UBCLaOeETXk3GwGIunpKMb-Ray0diZDjRFDAgVTw0WywPBuQBuzHGcZqi9BNBdOYZ2E-1MvaMeoFRgP9ML8K7DwJjyS2C4R2m6PItrf2qRqO",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI da prefeitura, mas se limita à manutenção de telefonia interna, sem efeito direto sobre os direitos ou serviços de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Urbanismo autorizou a contratação da empresa Netware por R$ 88,8 mil, em 24 meses, para manter o sistema de telefonia corporativa do órgão. Trata-se de manutenção de infraestrutura de rotina, sem uso de dados pessoais dos cidadãos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:26-03:00",
+  "data": "2026-03-20",
+  "documento": "152934071",
+  "edicao": "Ano 71 / 69 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "informatica",
+      "suporte tecnico",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152934071",
+  "orgao_autor": "São Paulo Urbanismo",
+  "referencia": "Despacho Autorizatório · doc. 152934071 · São Paulo Urbanismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I - À vista dos elementos contidos no processo SEI n.º 7810.2025/0001503-3, em especial as manifestações técnicas (docs. SEI n.º 146370110, 146370344, 146373248, 146373328, 146398466, 151526235 e 152869724 ) e jurídica (doc. SEI 148848103) e em observância ao quanto deliberado pela Diretoria Executuva por intermédio da RD n.º DGC 01/2026 (doc. SEI 149505208), que utilizo como razão de decidir, em conformidade com os artigos 32, IV, e Art. 54, I, da Lei Federal n.º 13.303/16 e, ainda, o Regulamento de Licitações e Contratos da São Paulo Urbanismo, HOMOLOGO o resultado Pregão Eletrônico Nº 036/SP-URB/2025, razão pela qual AUTORIZO a contratação da empresa NETWARE TELECOMUNICAÇÕES E INFORMÁTICA LTDA - ME, inscrita no CNPJ/MF sob o n° 19.452.240/0001-55, para prestação de serviços de manutenção preventiva, corretiva e evolutiva do sistema de telefonia corporativa PABX AlcatelLucent OMNIPCX Enterprise e seus acessórios e componentes associados, incluindo suporte técnico remoto e presencial, atualizações de software da central e sistemas de bilhetagem, monitoramento do desempenho e assistência técnica integral, conforme Terno de Referência 146373248, pelo valor total estimado de R$ 88.800,00 (oitenta e oito mil e oitocentos reais), para o período de 24 (vinte e quatro) meses, conforme Proposta Comercial (doc. SEI 151518707);\nII - Em consequência AUTORIZO a emissão de nota de empenho em favor da NETWARE TELECOMUNICAÇÕES E INFORMÁTICA LTDA - ME, inscrita no CNPJ/MF sob o n° 19.452.240/0001-55, no valor de R$ 33.300,00 (trinta e três mil e trezentos reais), conforme Cronograma de Desembolso (doc. SEI 152888925), onerando a dotação orçamentária nº 05.10.15.122.4001.2.100.3.3.90.39.00.09.1.501.9001, consoante Nota de Reserva nº 19/2026 (doc. SEI 149665034), podendo seu saldo prescindível ser cancelado, e devendo nos próximos exercícios serem oneradas dotações próprias consignadas, em observância ao princípio da anualidade orçamentária;\nIII - Aprovo a Minuta de Contrato (doc. SEI 149900571);\nIV - A fiscalização do contrato será exercida pela Sr. Ricardo Keiity Takahashi, RF nº 0059382, que atuará na qualidade de Fiscal Titular e pelo Sr. Adriano Miranda de Souza, RF 0060879, que atuará na qualidade de Fiscal Suplente;\nV - PUBLIQUE-SE;\nVI - Oportunamente, encaminhe-se o processo à DGC/GFI, para providências quanto à emissão da nota de empenho e, em seguida, à DGC/GCL para demais medidas em prosseguimento.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos contidos no processo SEI n.º 7810.2025/0001503-3, em especial as manifestações técnicas (docs. SEI n.º 146370110, 146370344, 146373248, 146373328, 146398466, 151526235 e 152869724 ) e jurídica (doc. SEI 148848103) e em observância ao quanto deliberado pela Diretoria Executu",
+  "unidade": "Presidência",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?TB8wMtAVI9EnCkWIlnZJbfG6QA0_iksl7PB-TrrQ-75y9fDKS99ik3tynne-P2dKq2yjhI-LIsuIDjMq2526QaM7YifhS-bAtEXSw0_jALvZxR0UUmXTig_6-cfhS5CQ",
+  "url_pdf": null,
+  "valor": null
+}

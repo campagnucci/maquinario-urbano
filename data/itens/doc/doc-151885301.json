@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de contrato de tecnologia do poder público, com expansão de uma rede de telemonitoramento, mas com efeito limitado e sem coleta de dados pessoais ou vigilância da população declarada no texto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura prorrogou por 12 meses, até março de 2027, um contrato de R$ 6,59 milhões com a empresa Tomus para serviços de engenharia que modernizam e ampliam a rede de monitoramento remoto de pôlderes, piscinões e túneis. O sistema é usado pelo centro de controle operacional para acompanhar e acionar essas estruturas contra alagamentos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:31-03:00",
+  "data": "2026-03-02",
+  "documento": "151885301",
+  "edicao": "Ano 71 / 52 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151885301",
+  "orgao_autor": "Secretaria Municipal das Subprefeituras",
+  "referencia": "Extrato de Aditamento (NP) · doc. 151885301 · Secretaria Municipal das Subprefeituras",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n077/SMSUB/COGEL/2023\nContratado(a)\nTOMUS SOLUÇÕES EM ELETRÔNICA E TELECOMUNICAÇÕES LTDA.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n12.251.180/0001-63\nData da Assinatura\n26/02/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\n4° Termo de Aditamento para contratação de empresa para a prestação de serviços comuns de engenharia para subsidiar a modernização e expansão da rede de telemonitoramento e telecomando do centro de controle operacional (CCO) a ser aplicada em pôlderes, reservatórios de armazenamento (\"piscinões\") e túneis, localizados no território da cidade de São Paulo. Prorrogado o Termo de Contrato em 12 (doze) meses, contados a partir de 02/03/2026, com previsão de encerramento em 01/03/2027. O valor do contrato passa a ser R$ 6.589.071,85.\nData de Publicação\n02/03/2026\nÍntegra do Contrato (Número do Documento SEI)\n151877365",
+  "tipo": "ato",
+  "titulo": "4° Termo de Aditamento para contratação de empresa para a prestação de serviços comuns de engenharia para subsidiar a modernização e expansão da rede de telemonitoramento e telecomando do centro de controle operacional (CCO) a ser aplicada em pôlderes, reservatórios de armazenamento (\"piscinões\") e ",
+  "unidade": "Coordenadoria Geral de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?oo13vVVtv828PER9T1MeqX-10vKDXL3ZmSJH3i6figTvx8pV0jJs5MZ5nTbMFhkUPllJCwjwSDxmU5hYizzuTYY_evyx0VlnA3Je023DLpOUV__sJ-KLCL4BBiJKtoU7",
+  "url_pdf": null,
+  "valor": null
+}

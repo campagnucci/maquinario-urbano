@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Equipamento médico digital comprado e mantido pela prefeitura, mas sem sistema, dados pessoais ou vigilância envolvidos, e o valor alto não muda a classificação.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde contratou a manutenção e a calibração de aparelhos de raio-X digital, usados em cirurgias, para três hospitais municipais. O contrato custa cerca de R$ 693 mil por mês, por 24 meses.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:57-03:00",
+  "data": "2026-03-11",
+  "documento": "152370172",
+  "edicao": "Ano 71 / 62 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152370172",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho Autorizatório · doc. 152370172 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "DESPACHO AUTORIZATÓRIO\nI - À vista dos elementos constantes no presente processo e nos termos da competência delegada pela Portaria nº 890/13-SMS.G, com fundamento no art. 40 da Lei nº 14.133/2021 e no art. 89 do Decreto Municipal nº 62.100/2022, AUTORIZO a contratação, por meio do acionamento da Ata de Registro de Preços nº 128/2026 (SEI nº 151212357), cujo objeto é a Contratação de empresa para Arco Cirúrgico Detector Digital, incluindo manutenção preventiva e corretiva com fornecimento de peças e acessórios, calibração e testes de segurança elétrica com emissão de certificados para os Hospitais Municipais vinculados a Secretaria Municipal de Saúde de São Paulo, tendo como detentora a empresa SEEMED REPRESENTAÇÕES LTDA, inscrita no CNPJ nº 07.271.413/0003-11, conforme os quantitativos a seguir especificados:\n• HMCC - Hospital Municipal Dr. Carmino Caricchio - 2 UNIDADES\n• HMARS - Hospital Municipal Dr. Arthur Ribeiro Saboya - 2 UNIDADES\n• HMFMPR - Hospital Municipal Fernando Mauro Pires da Rocha - 3 UNIDADES\nA contratação perfaz o valor mensal de R$ 693.000,00 (seiscentos e noventa e três mil reais). O prazo de vigência da contratação é de 24 (vinte e quatro) meses, contados a partir da data de sua assinatura.\nA despesa onerará a dotação orçamentária nº 84.10.10.302.4016.2.507.33903900.00.1.500.9001.0, destinada à cobertura do exercício de 2026.\nII - PUBLIQUE-SE.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos constantes no presente processo e nos termos da competência delegada pela Portaria nº 890/13-SMS.G, com fundamento no art. 40 da Lei nº 14.133/2021 e no art. 89 do Decreto Municipal nº 62.100/2022, AUTORIZO a contratação, por meio do acionamento da Ata de Registro de Preços",
+  "unidade": "Núcleo de Engenharia Clínica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?GHzD60dy_RzZRgB06LdNvAkp6Zbf9d4WlbsohuaQVaQv6cIgse04MnzjMCMYsC6jA20xZC1Io_e1s6COGSUQcJSEtE3pw9SVrKuw-ZTSnSufKdH1TiQx_bG8ruSH1WlV",
+  "url_pdf": null,
+  "valor": null
+}

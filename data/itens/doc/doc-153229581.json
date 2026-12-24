@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata da cessão de um sistema de software entre órgãos públicos, o que muda como a controladoria municipal organiza seu trabalho, mas sem valor, dados pessoais ou alcance amplo para a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Controladoria do Município de São Paulo vai receber de graça o código-fonte do sistema SAEWEB, desenvolvido pela Controladoria do Distrito Federal. Assim, a prefeitura passa a poder usar e adaptar um software de controle interno de outro governo, sem pagar pelo programa.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:31-03:00",
+  "data": "2026-03-23",
+  "documento": "153229581",
+  "edicao": "Ano 71 / 71 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistema informatizado"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153229581",
+  "orgao_autor": "Controladoria Geral do Município",
+  "referencia": "Extrato de Acordo de Cooperação Técnica · doc. 153229581 · Controladoria Geral do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato de Acordo de Cooperação Técnica",
+  "texto": "Extrato de Acordo de Cooperação Técnica\nProcesso nº 6067.2026/0000915-8- Acordo de Cooperação Técnica nº 01/2026/CGDF/CGM-SP\nPARTÍCIPES: Controladoria Geral do Distrito Federal (CGDF) e a Controladoria Geral do Município de São Paulo (CGMSP)\nOBJETO:O objeto do presente termo de Cooperação Técnica consiste na cessão do código-fonte do sistema informatizado denomidado SAEWEB, de autoria da Controladoria-Geral do Distrito Federal (CGDF) para a Controladoria Geral do Municipio de São Paulo (CGM-SP).\nFUNDAMENTO LEGAL: Lei n. 14.133/2021, de 1° de Abril de 2021( em especial o artigo 184), do Decreto n° 44.330, de 16 de Março de 2023, e, subsidiariamente, pelo Decreto Federal n° 11.531 de 16 de Maio de 2023, e da Lei n°13.709/2018.\nNATUREZA: Gratuita - O presente Termo de Cooperação Técnica não envolve transferência de recursos financeiros entre os partícipes, visto que as despesas, caso existentes, correrão por conta das dotações orçamentárias próprias, nada podendo ser exigido um do outro, em conformidade com as responsabilidades assumidas neste instrumento e em eventuais termos aditivos.\nVIGÊNCIA: O presente Termo de Cooperação Técnica não possui natureza continuada e se aperfeiçoará com o repasse do código-fonte do sitema SAEWEB. Este termo vigorará até a efetiva cessão do sistema, observado o termo de vigência e os compromissos dos participes e disponibilidade da Controladoria-Geral do Distrito Federal (CGDF)",
+  "tipo": "ato",
+  "titulo": "O objeto do presente termo de Cooperação Técnica consiste na cessão do código-fonte do sistema informatizado denomidado SAEWEB, de autoria da Controladoria-Geral do Distrito Federal (CGDF) para a Controladoria Geral do Municipio de São Paulo (CGM-SP).",
+  "unidade": "Divisão de Administração",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?K7zcvbx98ggSKS1DTRNvY2OKk6zpVTiZmwRaxlvAJayfuG4ZmxbCoiOcv6RX9PKfLcR4MhBEN5EsBWgUW3kRg8qEM1YMA1VWm2u9PjaMdzFvxxsVYmCeZptcQlbqJxm6",
+  "url_pdf": null,
+  "valor": null
+}

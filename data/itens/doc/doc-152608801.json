@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de tecnologia pelo poder público, mas o uso é de espetáculo e não envolve vigilância, dados pessoais nem decisões sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo contratou a empresa TP Produções para fazer apresentações de drones em diversos eventos da cidade, por seis meses. O contrato foi estimado em cerca de R$ 2,9 milhões.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:06-03:00",
+  "data": "2026-03-13",
+  "documento": "152608801",
+  "edicao": "Ano 71 / 64 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "drone*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152608801",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 152608801 · São Paulo Turismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n014\nContratado(a)\nTP PRODUÇÕES, IMPORTAÇÃO E EXPORTAÇÃO LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n14.061.845/0001-00\nData da Assinatura\n06/02/2024\nPrazo do Contrato\n06\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE CONTRATOProcesso de compras SEI 7210.2024/0000498-4. - Contrato GLC/CLC 014/24. Contratante: São Paulo Turismo S.A. Contratada: TP PRODUÇÕES, IMPORTAÇÃO E EXPORTAÇÃO LTDA. CNPJ: 14.061.845/0001-00. Objeto do Contrato: Prestação de serviços de desenvolvimento e execução de apresentação de drones com material próprio, programação e operação para atendimento parcelado a diversos eventos. Vigência: 06 meses, tendo seu inicio no dia 06/02/2024 e termino no dia 05/08/2024. Valor estimado do contrato: R$ 2.940.000,00. Data da assinatura: 06/02/2024\nData de Publicação\n06/03/2024\nÍntegra do Contrato (Número do Documento SEI)\n099252888",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE CONTRATOProcesso de compras SEI 7210.2024/0000498-4. - Contrato GLC/CLC 014/24. Contratante: São Paulo Turismo S.A. Contratada: TP PRODUÇÕES, IMPORTAÇÃO E EXPORTAÇÃO LTDA. CNPJ: 14.061.845/0001-00. Objeto do Contrato: Prestação de serviços de desenvolvimento e execução de apresentação de ",
+  "unidade": "Coordenadoria de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JXFA1w_BWQOBplojOToJVZZyRngZ8q6h0HQVrKHD0LUp7xwX-K1T5kMNfOUXaf3z3biY_OHLG00RROtvHwxz90p3sWZ51oDxz5-ftgGvkcoDHW09kDCbRzX6H8pRaRn2",
+  "url_pdf": null,
+  "valor": null
+}

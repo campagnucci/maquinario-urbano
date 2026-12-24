@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de tecnologia pelo poder público municipal, mas se trata de manutenção de infraestrutura de rotina e de valor baixo para o tamanho da cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município autorizou prorrogar por mais 12 meses um banco de horas de suporte técnico para a infraestrutura de servidores da empresa Clear Tecnologia. O valor estimado é de R$ 61.150,00 e o período vai de maio de 2026 a maio de 2027.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:53-03:00",
+  "data": "2026-03-30",
+  "documento": "153702060",
+  "edicao": "Ano 71 / 76 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao",
+      "hardware"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153702060",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Outras (NP) · doc. 153702060 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDESPACHO DO PRESIDENTE\nSíntese (Texto do Despacho)\nDESPACHO DO PRESIDENTE Processo TC/019451/2024 Interessados: TCMSP / CLEAR TECNOLOGIA DA INFORMAÇÃO S.A. Objeto: Autorização DESPACHO: À vista das informações constantes do presente, nos termos das manifestações da Assessoria Jurídica, da Secretaria Administrativa e da Secretaria Geral, que adoto como razões de decidir, AUTORIZO, com fundamento no art. 107 da Lei Federal nº 14.133/2021, no art. 116 do Decreto Municipal nº 62.100/2022, e na subcláusula 4.9 do Termo de Contrato nº 40/2024, referente ao fornecimento de Solução Hiperconvergente Nutanix, incluindo Hardware e Software, com Serviço de Suporte, Assistência Técnica e Garantia, pelo período de 60 (sessenta) meses, e Banco de Horas pelo período de 12 (doze) meses, conforme especificações descritas no Termo de Referência, e com vigência atual do banco de horas programada até 06/05/2026, a adoção das seguintes medidas: I - Prorrogação do prazo de vigência do banco de horas (itens 03 e 04 da subcláusula 2.1.2) do Termo de Contrato nº 40/2024, lavrado com a empresa CLEAR TECNOLOGIA DA INFORMAÇÃO S.A., no valor total estimado de R$ 61.150,00 (sessenta e um mil, cento e cinquenta reais), por mais um período de 12 (doze) meses, compreendidos entre 07/05/2026 e 06/05/2027; II - Emissão de Notas de Empenho, Pagamentos e Cancelamentos do saldo, se houver, em nome da referida empresa, inscrita no CNPJ sob nº 30.088.923/0002-99, no valor total estimado de R$ 61.150,00, para atender as despesas com esta prorrogação, onerando-se a dotação orçamentária 10.10.01.126.4001.2171.3390.40 - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica, e a dotação subscrita para atender a despesa de mesma natureza no exercício de 2027, sem prejuízo da realização de ajustes para adequação do saldo empenhado no decorrer destes exercícios, se necessário; III - Lavratura do Termo de Aditamento, conforme minuta de peça 168.\nAnexo I (Número do Documento SEI)\n153701465\nData de Publicação\n30/03/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO DO PRESIDENTE Processo TC/019451/2024 Interessados: TCMSP / CLEAR TECNOLOGIA DA INFORMAÇÃO S.A. Objeto: Autorização DESPACHO: À vista das informações constantes do presente, nos termos das manifestações da Assessoria Jurídica, da Secretaria Administrativa e da Secretaria Geral, que adoto co",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?WDhZ214-BRh0XJd5XEoHAOnSVg96dJROq9bP_C8w2Qy2_rYcgFPEpL_ziQKk7bMNKye8_jI_-xJVP_v5boG2eC7oW4JtbCnXz9mhySjxXhD4XbsvDMsElh5QG_G9hsas",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar como compra de TI pelo poder público, mas tem efeito limitado, pois é só treinamento em software de escritório.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo contratou a empresa Teikens por R$ 79.900 para um curso de Excel do Microsoft 365 para equipe, com duração de três meses (novembro de 2024 a janeiro de 2025). É uma compra de capacitação em software de escritório, sem mudança em sistemas ou dados dos cidadãos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:18-03:00",
+  "data": "2026-03-18",
+  "documento": "152940962",
+  "edicao": "Ano 71 / 67 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152940962",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 152940962 · São Paulo Turismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n108\nContratado(a)\nTeikens Cursos de Tecnologia e Informática Ltda\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n14.314.159/0001-95\nData da Assinatura\n01/11/2024\nPrazo do Contrato\n03\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE CONTRATOProcesso de compras SEI 7210.2024/0005913-4. - Contrato GLC/CLC 108/24. Contratante: São Paulo Turismo S.A. Contratada: Teikens Cursos de Tecnologia e Informática Ltda. CNPJ: 14.314.159/0001-95. Objeto do Contrato: Curso de capacitação em editor de planilhas microsoft excel - microsoft 365, conforme condições, quantidades e exigências estabelecidas neste instrumento e seus anexos, para viger por 03 (três) meses, a partir de 01/11/24 até 31/01/25. Valor do contrato: R$ 79.900,00. Data da assinatura: 01/11/2024.\nData de Publicação\n29/11/2024\nÍntegra do Contrato (Número do Documento SEI)\n114354800",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE CONTRATOProcesso de compras SEI 7210.2024/0005913-4. - Contrato GLC/CLC 108/24. Contratante: São Paulo Turismo S.A. Contratada: Teikens Cursos de Tecnologia e Informática Ltda. CNPJ: 14.314.159/0001-95. Objeto do Contrato: Curso de capacitação em editor de planilhas microsoft excel - micr",
+  "unidade": "Coordenadoria de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?eRIrDrfPJ4bnZ6bX0dOj6QMBkOAQSztGaeaCUi3mhiukwMSLkXqCd4c5Yj2PxJpzBfspS8KVbd2UcRLoK_uN-au0zxPAuAPsuEPT0Xf1yg9cN8YPXKVgeyj5yZxc4y3F",
+  "url_pdf": null,
+  "valor": null
+}

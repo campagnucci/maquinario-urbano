@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de tecnologia pelo poder público, mas se limita a aluguel de tablets e conectividade para uso interno, com baixo valor e sem efeito direto sobre dados ou serviços ao cidadão.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Cultura contratou a Claro por R$ 34 mil, por 24 meses, para alugar tablets com chip e internet móvel, com suporte e gerenciamento dos aparelhos. É uma compra de equipamento e conexão de rotina, sem mudança direta nos serviços oferecidos à população.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:36-03:00",
+  "data": "2026-03-03",
+  "documento": "152014538",
+  "edicao": "Ano 71 / 53 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "suporte tecnico",
+      "banda larga",
+      "tablet*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152014538",
+  "orgao_autor": "Secretaria Municipal de Cultura e Economia Criativa",
+  "referencia": "Extrato de Compras (NP) · doc. 152014538 · Secretaria Municipal de Cultura e Economia Criativa",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Compras (NP)",
+  "texto": "Principal\nNúmero do Contrato\n004/SMC-G/2026\nContratado(a)\nCLARO S/A.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n40.432.544/0001-47\nData da Assinatura\n26/02/2026\nPrazo do Contrato\n24\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nTERMO DE CONTRATO Nº 004/SMC-G/2026 PROCESSO: 6025.2025/0027195-1 OBJETO: C Contratação de solução de tecnologia da informação e comunicação para prestação de serviço de fornecimento de dispositivos móveis portáteis, tipo tablet, na modalidade pcaas (PC as a SERVICE), incluindo o fornecimento de sim card, assinatura mensal de banda larga com acesso à internet móvel, com franquia mínima de 20 gb de tráfego de dados, garantia contra danos, roubos e furtos, sistema de gerenciamento de dispositivos e a prestação dos serviços continuados de manutenção e suporte técnico, conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos. CONTRATANTE: Prefeitura do Município de São Paulo - Secretaria Municipal de Cultura e Economia Criativa CONTRATADA: CLARO S/A., CNPJ sob nº 40.432.544/0001-47 VALOR DO CONTRATO: R$ 34.224,00 (trinta e quatro mil, e duzentos e vinte e quatro reais) O prazo de vigência da contratação é de 24 (vinte e quatro) mese Assinatura: 26/02/2026\nData de Publicação\n03/03/2026\nÍntegra do Contrato (Número do Documento SEI)\n151878671",
+  "tipo": "ato",
+  "titulo": "TERMO DE CONTRATO Nº 004/SMC-G/2026 PROCESSO: 6025.2025/0027195-1 OBJETO: C Contratação de solução de tecnologia da informação e comunicação para prestação de serviço de fornecimento de dispositivos móveis portáteis, tipo tablet, na modalidade pcaas (PC as a SERVICE), incluindo o fornecimento de sim",
+  "unidade": "Núcleo de Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?GPjt1GQ3Ka0eYHSxczT90MlbCXtgtJl-zZP715khBqWhmnoxwGy6t9kKFgqSBTz3m2D2g7JAesv2BUGFYV2rloSU8ryKLV5pemi5w8sReJv7ia-SsMYF-r7CVMKx5Bc8",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Há um componente de sistema informatizado numa compra pública, mas o uso parece interno e o texto não mostra impacto sobre dados ou serviços da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A ADE SAMPA abriu um pregão para registrar preços de insumos com fornecimento de um sistema informatizado para uso interno do próprio órgão. O texto não detalha que função o sistema terá nem quanto ele custa.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:36:43-03:00",
+  "data": "2026-03-05",
+  "documento": "152193005",
+  "edicao": "Ano 71 / 56 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistema informatizado"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152193005",
+  "orgao_autor": "Agência São Paulo de Desenvolvimento",
+  "original": {
+    "texto": "AGÊNCIA SÃO PAULO DE DESENVOLVIMENTO - ADE SAMPA\nEXTRATO DO EDITAL DE PREGÃO ELETRÔNICO PARA REGISTRO DE PREÇOS Nº 002/2026\nPROCESSO SEI Nº 8710.2026/0000188-2\nA Agência São Paulo de Desenvolvimento - ADE SAMPA, Serviço Social Autônomo, pessoa jurídica de direito privado de fins não econômicos, de interesse coletivo e de utilidade pública, vinculada, por cooperação, à Secretaria Municipal de Desenvolvimento Econômico e Trabalho da Prefeitura de São Paulo, torna público, para conhecimento dos interessados, o Edital de Pregão Eletrônico para Registro de Preços nº 002/2026, do tipo menor preço global. O objeto do certame consiste no registro de preços para futura e eventual contratação de fornecimento de insumos com disponibilização de sistema informatizado, destinado ao atendimento das necessidades administrativas da ADE SAMPA, conforme condições, quantidades e especificações constantes no edital e em seus anexos.\nO início para cadastramento das propostas ocorrerá em 05 de março de 2026, e a abertura da sessão pública está designada para o dia 12 de março de 2026, às 14h, observado o horário de Brasília. O edital e seus anexos estão disponíveis para consulta e download no Portal de Compras Eletrônicas da ADE SAMPA.",
+    "titulo": "AGÊNCIA SÃO PAULO DE DESENVOLVIMENTO - ADE SAMPA"
+  },
+  "referencia": "Extrato · doc. 152193005 · Agência São Paulo de Desenvolvimento",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "AGÊNCIA SÃO PAULO DE DESENVOLVIMENTO - ADE SAMPA\nEXTRATO DO EDITAL DE PREGÃO ELETRÔNICO PARA REGISTRO DE PREÇOS Nº 002/2026\nPROCESSO SEI Nº 8710.2026/0000188-2\nA Agência São Paulo de Desenvolvimento - ADE SAMPA, Serviço Social Autônomo, pessoa jurídica de direito privado de fins não econômicos, de interesse coletivo e de utilidade pública, vinculada, por cooperação, à Secretaria Municipal de Desenvolvimento Econômico e Trabalho da Prefeitura de São Paulo, torna público, para conhecimento dos interessados, o Edital de Pregão Eletrônico para Registro de Preços nº 002/2026, do tipo menor preço global. O objeto do certame consiste no registro de preços para futura e eventual contratação de fornecimento de insumos com disponibilização de sistema informatizado, destinado ao atendimento das necessidades administrativas da ADE SAMPA, conforme condições, quantidades e especificações constantes no edital e em seus anexos.\nO início para cadastramento das propostas ocorrerá em 05 de março de 2026, e a abertura da sessão pública está designada para o dia 12 de março de 2026, às 14h, observado o horário de Brasília. O edital e seus anexos estão disponíveis para consulta e download no Portal de Compras Eletrônicas da ADE SAMPA.",
+  "tipo": "ato",
+  "titulo": "Agência são paulo de desenvolvimento - ade sampa",
+  "unidade": "Gerência Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?72pPBvwL6-hvt2NIGei8KtkxvvEGTO3V58iBaoSqgHc2gbU4FzbvR1xMsI5YOi4F4ibfbuj4T2lfrvSaxHEqwp9iq_AzsEDzZQcbrAbdqjUaK1zyt2wNyvphYVHZ3Hy1",
+  "url_pdf": null,
+  "valor": null
+}

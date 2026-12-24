@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "dados e privacidade"
+    ],
+    "justificativa": "Define regras internas de segurança digital da prefeitura e pode indicar como a COTIC vai tratar dados e sistemas, mas o efeito direto fica limitado aos servidores da SEGES.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Gestão planeja publicar uma regra interna sobre segurança da informação, criar uma página com manuais e enviar dicas periódicas aos seus servidores. O alcance é restrito aos funcionários da própria secretaria, não aos cidadãos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:53-03:00",
+  "data": "2026-03-30",
+  "documento": "153480476",
+  "edicao": "Ano 71 / 76 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "digital",
+      "inovacao",
+      "tecnologia da informacao",
+      "seguranca da informacao",
+      "transparencia ativa"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153480476",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Programa de Metas · doc. 153480476 · Secretaria Municipal de Gestão",
+  "secao": "Servidores",
+  "status": "Publicado",
+  "subtipo": "Programa de Metas",
+  "texto": "Plano de Trabalho/ Metas:\n1) Nome e Estrutura Hierárquica (EH) da unidade de trabalho:\nCOORDENADORIA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO-COTIC - EH 133700000000000\n2) Nome e registro funcional do gestor da unidade de trabalho:\nWAGNER SANTANA SILVEIRA - R.F. 841183-2\nIdentificação do responsável pelo acompanhamento da Ação:\n1) Rafael da Matta - 8121087/3\n2) Rafael da Matta - 8121087/3\n3) Wagner Santana Silveira - 8411832/1\n3) Nome da ação:\n1- Publicar portaria de Política de Segurança da Informação;\n2- Criar página oficial com manuais de orientações para o público de SEGES;\n3- Criar comunicações periódicas sobre o tema tecnologia para SEGES;\n4) Tipo da ação: classificada como projeto ou processo\n(X) Projeto ( ) Processo\n(X) Projeto ( ) Processo\n( ) Projeto (X ) Processo\n5) Objetivo a ser atingido:\n1- Realizar Publicação da Portaria de Tecnologia da Informação;\n2 -Implementar página institucional de tecnologia e publicar manuais orientativos aos Servidores de SEGES;\n3- Realizar comunicações periódicas com orientações e dicas para o aculturamento sobre segurança da informação na organização;\n6) Público alvo:\n1- Servidores da Secretaria Municipal de Gestão;\n2- Servidores da Secretaria Municipal de Gestão;\n3- Servidores da Secretaria Municipal de Gestão;\n7) Justificativa para o desenvolvimento da ação:\n1- Evidenciar a importância da tecnologia e da segurança da informação no âmbito da Secretaria de Gestão, diante da crescente inovação tecnológica e dos fatores ambientais que cercam e influenciam diretamente o ecossistema de tecnologia.\n2- Publicizar as atividades voltadas para a segurança da informação e tecnologia que estão sendo realizadas e criar meio de transparência ativa dos normativos criados por COTIC para orientar sobre o tema ao público da Secretaria de Gestão.\n3- Realizar 12 comunicações por ano (1 por mês) fornecendo informações, orientações e dicas sobre segurança da informação e tecnologia ao público-alvo, promovendo a cultura e transformação digital na Secretaria.\n8) Cronograma contendo as etapas e/ ou o período de execução das mesmas:\nDOC (153481238)\n9) Meta ou indicador a ser alcançado no final do ciclo da avaliação(Campo 7 do Instrumental - RT):\n1- 100%\n2- 100%\n3- 100%.",
+  "tipo": "ato",
+  "titulo": "Plano de Trabalho/ Metas:",
+  "unidade": "Divisão de Gestão de Pessoal",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?HY-a3mxSLTKydN1TYSokMCFbEV2mvxqnSuKo6mtxb9g7wbv-fJndYTocn8wy4CdIVBtMXmqcH2fwQLUzgNO8QfFpdu1T-shDla5NprmyOcuc6u8z9iQS1Hua1VICb4RG",
+  "url_pdf": null,
+  "valor": null
+}

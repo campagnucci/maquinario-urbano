@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar por ser compra de equipamentos de informatização para o atendimento ao público, mas o uso é pontual, de evento já encerrado, e sem dados pessoais em larga escala.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo contratou a empresa Fair Solutions System por R$ 131,2 mil para operar equipamentos de credenciamento e atendimento no VI Congresso Municipal de Educação. Trata-se de aluguel de equipamentos de automação para um evento, com efeito limitado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:47-03:00",
+  "data": "2026-03-27",
+  "documento": "153614328",
+  "edicao": "Ano 71 / 75 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatizacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153614328",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 153614328 · São Paulo Turismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n139\nContratado(a)\nFAIR SOLUTIONS SYSTEM LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n24.326.112/0001-03\nData da Assinatura\n02/10/2023\nPrazo do Contrato\n33\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nProcesso de compras SEI 7210.2023/0003920-4. - Contrato GLC/CLC 139/23. Contratante: São Paulo Turismo S.A. Contratada: FAIR SOLUTIONS SYSTEM LTDA. CNPJ: 24.326.112/0001-03. Objeto do Contrato: Prestação de serviços de credenciamento, manuseio e atendimento mediante de equipamentos de automação/informatização, incluindo transporte, mão de obra, materiais e acessórios para seu funcionamento para atendimento ao evento \"VI Congresso Municipal de Educação\". Vigência: até o dia 06/11/2023 . Valor estimado do contrato: R$ 131.200,00. Data da assinatura: 02/10/2023.\nData de Publicação\n19/10/2023\nÍntegra do Contrato (Número do Documento SEI)\n091839904",
+  "tipo": "ato",
+  "titulo": "Processo de compras SEI 7210.2023/0003920-4. - Contrato GLC/CLC 139/23. Contratante: São Paulo Turismo S.A. Contratada: FAIR SOLUTIONS SYSTEM LTDA. CNPJ: 24.326.112/0001-03. Objeto do Contrato: Prestação de serviços de credenciamento, manuseio e atendimento mediante de equipamentos de automação/info",
+  "unidade": "Coordenadoria de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?dNcJB_XwZvwcP9sRQPWMBMx6adpwmkZjHoz2LSgK8g_SdM1yjhiHHHyO1muFRvD5XqgFao-uzQ5enAgSOboSQ1lGFTnSLO0qgrw2K20pNqQM4JgDjHZPSZ4VUlpH1C3G",
+  "url_pdf": null,
+  "valor": null
+}

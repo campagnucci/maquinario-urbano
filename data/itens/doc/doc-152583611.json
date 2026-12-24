@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de software de dados contratado pelo poder público, mas é uma rescisão sem detalhes e sem efeito direto sobre os moradores, por isso a relevância é baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Urbanismo autorizou o fim combinado de um contrato com a Prodam para um sistema de inteligência de negócios (painéis de dados) usado internamente pela própria secretaria. O despacho não informa motivos nem valores, apenas a data de início da rescisão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:15-03:00",
+  "data": "2026-03-17",
+  "documento": "152583611",
+  "edicao": "Ano 71 / 66 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152583611",
+  "orgao_autor": "Secretaria Municipal de Urbanismo e Licenciamento",
+  "referencia": "Despacho Autorizatório · doc. 152583611 · Secretaria Municipal de Urbanismo e Licenciamento",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Processo: 6068.2024/0006641-2\nAssunto: Rescisão amigável do Contrato nº 14/2024/SMUL\nI - À vista dos elementos contidos no presente, em especial a manifestações de CAF/DLC (150969476, 151057434 e 152269246) e SMUL/ATAJ (151566500), que adoto como razão de decidir, de acordo com a competencia delegada pelo art. 4º, inciso X da Portaria 64/2024/SMUL e alterações, com fundamento no artigo 138, inciso II, da Lei Federal nº 14.133/2021, bem como na Cláusula 10.1 do instrumento contratual, AUTORIZO a rescisão amigável e consensual, a partir de 21 de janeiro de 2026, do Contrato nº 14/2024/SMUL, que teve por objeto a prestação de serviços para o PROJETO BI SMUL com o objetivo de criar uma solução capaz de responder às questões do negócio da Secretaria Municipal de Urbanismo e Licenciamento (SMUL), celebrado com a empresa EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A., CNPJ 43.076.702/0001-61.\nII - APROVO a Minuta do Termo de Rescisão Amigável e Consensual em doc. 151057390.\nIII - Publique-se.\nIV - Após, à SMUL/CAF/DLC para prosseguimento.",
+  "tipo": "ato",
+  "titulo": "Rescisão amigável do Contrato nº 14/2024/SMUL",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?QzHfjb3IjkHeyk-5wxIMNBehvGFtG7v-BkhzapfqOe9C7Np-mQp6nPW3SZWU2_pkloIQ_4z5HJ2ghvcX5yRg80YFUcobIBDdKrZOadLbVRjW6GxlOPrJgbwxBPLslX6x",
+  "url_pdf": null,
+  "valor": null
+}

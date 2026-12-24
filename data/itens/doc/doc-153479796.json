@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:41:11-03:00",
+    "etiquetas": [
+      "transparência e dados abertos",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Cria um painel de dados abertos e um sistema digital piloto que mudam como a prefeitura acompanha parcerias e recebe propostas, com efeito real mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Gestão planeja um painel público com dados das parcerias com entidades do terceiro setor, para que qualquer pessoa possa acompanhar essas parcerias. Também prevê uma ferramenta digital piloto para que essas entidades enviem propostas em chamamentos públicos, pelo Portal de Processos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:37:53-03:00",
+  "data": "2026-03-30",
+  "documento": "153479796",
+  "edicao": "Ano 71 / 76 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital",
+      "dados abertos"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153479796",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Programa de Metas · doc. 153479796 · Secretaria Municipal de Gestão",
+  "secao": "Servidores",
+  "status": "Publicado",
+  "subtipo": "Programa de Metas",
+  "texto": "Plano de Trabalho/ Metas:\n1) Nome e Estrutura Hierárquica (EH) da unidade de trabalho:\nCOORDENADORIA DE PARCERIAS COM O TERCEIRO SETOR - COPATS - EH 133400000000000\n2) Nome e registro funcional do gestor da unidade de trabalho:\nNome: Larissa Diana Michelam RF: 835.915-6 Cargo: Coordenadora II (APPGG)\n3) Nome da ação:\nMETA A: Desenvolvimento de Painel de Parcerias do Terceiro Setor na cidade de São Paulo\nMETA B: Aprimoramento dos modelos de documento padrão para parcerias com entidades do Terceiro Setor\nMETA C: Projeto Piloto para estruturação de uma Ferramenta Digital para Editais\n4) Tipo da ação: classificada como projeto ou processo\nProjeto\n5) Objetivo a ser atingido:\nMETA A: Desenvolver e estruturar um painel de dados das parcerias com o Terceiro Setor, a fim de garantir transparência das informações por meio da disponibilização de indicadores, contribuindo para a organização, sistematização e aperfeiçoamento da tomada de decisão.\nMETA B: Aprimorar um grupo de 10 documentos/minutas padrão para as etapas de chamamento, celebração, execução e monitoramento e avaliação das parcerias firmadas no âmbito da Lei Federal nº 13.019/2014 (MROSC), entre a Administração Pública Municipal de São Paulo e entidades do terceiro setor.\nMETA C: Desenvolver e implementar uma ferramenta para abertura e coleta de propostas em Editais de Chamamento Público, em carácter piloto, a partir da ferramenta de requerimento digital do Portal de Processos da Prefeitura de São Paulo.\n6) Público alvo:\nMETA A:\n• Servidores da PMSP que atuam com parcerias entre a Administração Pública e Entidades do Terceiro Setor;\n• Secretaria de Gestão, para fins de acompanhamento, monitoramento e transparência das parcerias com as Organizações da Sociedade Civil;\n• Entidades do Terceiro Setor que tenham interesse em visualizar os dados provenientes das parcerias estabelecidas com a Prefeitura de São Paulo;\n• Órgãos de Controle e Sociedade Civil de forma a estimular a transparência e a cultura de dados abertos, facilitando a obtenção de informações públicas a pesquisadores, jornalistas, conselhos de políticas públicas e demais atores interessados.\nMETA B:\n• Servidores da PMSP que atuam com parcerias entre a Administração Pública e entidades do terceiro setor;\n• Entidades do terceiro setor que mantém ou tenham interesse em participar de chamamentos públicos e celebrar parcerias com a PMSP, incluindo suas equipes e profissionais.\n• Indiretamente: beneficiários das políticas públicas e projetos oriundos destas parcerias.\nMETA C:\n• Unidades da Administração Direta e Indireta que necessitam realizar chamamentos públicos para celebração de parcerias, a partir da publicação de editais.\n• Organizações da sociedade civil que participam de editais de chamamento público e precisam enviar suas propostas e documentos para a secretaria ou órgão responsável pelo edital.\n• Indiretamente: beneficiários das políticas públicas e projetos oriundos destas parcerias\n7. Justificativa (análise diagnóstica / que motivos levaram a proposição dessa ação):\nMETA A:\nO Decreto nº 62.208/2023 atribui à Coordenadoria de Parcerias com o Terceiro Setor (COPATS) a competência de analisar, divulgar e monitorar dados e informações sobre as parcerias entre a Administração Pública Municipal e entidades do Terceiro Setor, fomentando a transparência pública, conforme previsto em seu art. 68, inciso VI.Nesse contexto, identifica-se a necessidade de desenvolver ferramentas que permitam a consolidação e a visualização estruturada das informações referentes às parcerias. A organização desses dados em visualizações e indicadores consolidados possibilita ampliar o acesso às informações e apoiar atividades de acompanhamento e análise para gestão e controle institucionais. A iniciativa justifica-se ainda pela importância de promover maior transparência, sistematização dos dados públicos, agilidade operacional na consulta e acompanhamento das informações. O painel, portanto, ampliará a disponibilidade de dados estruturados para análise e acompanhamento das parcerias no âmbito da Administração Pública.\nMETA B:\nAtualmente, estima-se que a PMSP mantenha mais de 5.600 parcerias celebradas com entidades da sociedade civil no âmbito da Lei Federal nº 13.019/2014 (MROSC). Todas as ações e etapas referentes a estas parcerias, desde seu planejamento, chamamento, celebração, execução e monitoramento e avaliação exigem procedimentos técnicos, documentos obrigatórios e rigor na instrução processual. Nesse contexto, o aprimoramento de um conjunto padronizado de documentos se justifica como medida estratégica para fortalecer a governança, promover maior eficiência administrativa, garantir conformidade normativa e conferir maior clareza e celeridade para as parcerias entre a Administração Pública Municipal e as entidades da sociedade civil.\nMETA C:\nO Decreto nº 62.208/2023 atribui à Coordenadoria de Parcerias com o Terceiro Setor (COPATS) a competência de estabelecer parâmetros e instrumentos voltados à formalização, execução, monitoramento e prestação de contas das parcerias com o terceiro setor, conforme previsto em seu art. 68, inciso II. Nesse contexto, identifica-se a necessidade de desenvolver instrumentos inovadores que apoiem as unidades da Administração Pública na condução dos procedimentos de chamamento público. Atualmente, a fase de entrega de propostas pelas organizações da sociedade civil é realizada por diferentes meios, frequentemente sem padronização de procedimentos ou integração direta com os sistemas administrativos utilizados pela Prefeitura (SEI). Diante desse cenário, propõe-se o desenvolvimento de uma ferramenta digital para coleta de propostas em editais de chamamento público, utilizando a funcionalidade de requerimento disponível no Portal de Processos da Prefeitura de São Paulo. A iniciativa busca promover maior segurança jurídica, transparência procedimental e agilidade operacional, além de contribuir para a padronização das rotinas administrativas.\n8) Cronograma contendo as etapas e/ ou o período de execução das mesmas:\nDOC (153479993)\n9) Meta ou indicador a ser alcançado no final do ciclo da avaliação(Campo 7 do Instrumental - RT):\nMETA A:\n85% das atividades concluídas até Dezembro/2026.\nMETA B:\n85% do total de 10 documentos disponibilizados para uso de Servidores da PMSP e entidades do terceiro setor até 31/10/2026.\nMETA C:\n85% das atividades concluídas até Dezembro/2026.",
+  "tipo": "ato",
+  "titulo": "Plano de Trabalho/ Metas:",
+  "unidade": "Divisão de Gestão de Pessoal",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?1Hn8GoLfwwyrfoF2k_RLCHo9NBXJD_wz2G0KGx7XQWfLWzAiAPJjN83rWYAYHXDIwbVI_egO-TjFYBDzECcYTBwtd1tUmEzAUkeVfFQEWgUrv2jUIkz-OcJpyMnVyZvQ",
+  "url_pdf": null,
+  "valor": null
+}
