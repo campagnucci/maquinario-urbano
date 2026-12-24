@@ -52,11 +52,11 @@ Em 24 de novembro, a Comissão Extraordinária de Segurança Pública da Câmara
 
 Três semanas depois, a Prefeitura [trocou seus representantes nesse conselho](https://maquinariourbano.tec.br/item/doc-170886847.html). Os dois nomes que entraram pela Secretaria de Segurança Urbana estão entre os que o requerimento queria ouvir: o indicado para coordenar o Smart Sampa e o diretor de projetos. Não estou apontando irregularidade: é esperado que a secretaria tenha assento ali, e o requerimento os convida a prestar esclarecimentos, não os acusa. Mas fica mais difícil esperar que a cobrança venha dali.
 
-Já o plenário aprovou, em 18 de dezembro, uma Salva de Prata para a secretaria, pelo Smart Sampa.
+Já o plenário aprovou, em 16 de dezembro, uma Salva de Prata para a secretaria, pelo Smart Sampa.
 
 [[cmsp-pdl-2026-79]]
 
-O [projeto que restringe o reconhecimento facial](https://maquinariourbano.tec.br/item/cmsp-pl-2022-419.html) pelo poder público, apresentado em 2022, ainda não tem votação em plenário registrada no Radar.
+O [projeto que restringe o reconhecimento facial](https://maquinariourbano.tec.br/item/cmsp-pl-2022-419.html) pelo poder público, apresentado em 2022, nem chegou ao plenário. Em novembro, a Comissão de Constituição e Justiça [o considerou ilegal](https://www.saopaulo.sp.leg.br/iah/fulltext/parecer/JUST1610-2026.pdf), por entender que o tema é de competência nacional, e em dezembro ele [foi arquivado](https://splegisconsulta.saopaulo.sp.leg.br/Home/TransmitirDocumento?pId=786110&digital=1).
 
 ## O que eu gostaria de ler no Diário Oficial
 
