@@ -22,16 +22,18 @@ RAIZ = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(RAIZ), str(RAIZ / "site")]
 
 import build  # noqa: E402  (site/build.py)
-from maquinario.common import RAIZ as _RAIZ, caminho_item, carregar_itens, gravar_json, ler_json  # noqa: E402
+from maquinario.common import RAIZ as _RAIZ, caminho_item, carregar_itens, gravar_json, ler_json, processo_sei  # noqa: E402
 
 SITE = "https://maquinariourbano.tec.br"
 REPO = "https://github.com/campagnucci/maquinario-urbano"
 LIMITE = 60_000  # o GitHub aceita até 65.536 caracteres por issue
 NIVEIS = {"fora": 0, "baixa": 1, "média": 2, "alta": 3}
 
-# Cada caixinha leva um comentário invisível com o id do item e o destino. "revisao" registra que o item foi mostrado.
-MARCA = re.compile(r"^\s*- \[([ xX])\].*<!-- ([\w-]+) > (fora|baixa|média) -->\s*$", re.M)
-MOSTRADO = re.compile(r"^<!-- revisao ([\w-]+) -->\s*$", re.M)
+# Cada caixinha leva um comentário invisível com os ids das publicações do mesmo processo e o destino.
+# "revisao" registra os itens de relevância alta que ficam confirmados se nada for marcado.
+_IDS = r"([\w-]+(?: [\w-]+)*)"
+MARCA = re.compile(rf"^\s*- \[([ xX])\].*<!-- {_IDS} > (fora|baixa|média) -->\s*$", re.M)
+MOSTRADO = re.compile(rf"^<!-- revisao {_IDS} -->\s*$", re.M)
 
 
 def _fonte(item_id: str) -> str:
@@ -43,29 +45,76 @@ def _links(it: dict) -> str:
     return f"[ficha]({SITE}/item/{it['id']}.html) · [fonte]({it['url_fonte']}) · [editar]({editar})"
 
 
-def _alta(it: dict) -> str:
+def _nivel(it: dict) -> str:
+    return it["classificacao"]["relevancia"]
+
+
+class Grupo:
+    """Publicações do mesmo processo: as novas, que pedem revisão, e as que já estavam no site."""
+
+    def __init__(self, novas: list[dict], antigas: list[dict]):
+        self.novas = sorted(novas, key=lambda it: (NIVEIS[_nivel(it)], it.get("data") or ""), reverse=True)
+        self.principal = self.novas[0]
+        self.outras = sorted(self.novas[1:] + antigas, key=lambda it: it.get("data") or "", reverse=True)
+        self.nivel = _nivel(self.principal)
+        self.ids = " ".join(it["id"] for it in [self.principal, *self.outras])
+
+    def repetidas(self) -> str:
+        if not self.outras:
+            return ""
+        def uma(it):
+            d = it.get("data") or ""
+            return f"[{d[8:10]}/{d[5:7]}, {it.get('subtipo') or 'publicação'}]({SITE}/item/{it['id']}.html) ({_nivel(it)})"
+        rotulo = "mais 1 publicação" if len(self.outras) == 1 else f"mais {len(self.outras)} publicações"
+        return f"{rotulo} do mesmo processo: " + " · ".join(map(uma, self.outras))
+
+
+def agrupar(itens: list[dict], todos: list[dict]) -> list[Grupo]:
+    """Junta os itens novos do mesmo processo e acrescenta o que já está no site sobre ele."""
+    novos_ids = {it["id"] for it in itens}
+    por_processo: dict[str, list[dict]] = {}
+    for it in itens:
+        por_processo.setdefault(processo_sei(it) or it["id"], []).append(it)
+    antigas: dict[str, list[dict]] = {}
+    for it in todos:
+        if it["id"] not in novos_ids and not it.get("historico") and (it.get("classificacao") or {}).get("relevante"):
+            chave = processo_sei(it)
+            if chave in por_processo:
+                antigas.setdefault(chave, []).append(it)
+    return [Grupo(novas, antigas.get(chave, [])) for chave, novas in por_processo.items()]
+
+
+def _alta(g: Grupo) -> str:
+    it = g.principal
     resto = build.frases(it)[1]
     origem = " · ".join(x for x in (build.orgao(it), it.get("subtipo")) if x)
-    linhas = [f"<!-- revisao {it['id']} -->", f"#### {build.chamada(it)}"]
+    confirmar = " ".join(n["id"] for n in g.novas if _nivel(n) == "alta")
+    linhas = [f"<!-- revisao {confirmar} -->", f"#### {build.chamada(it)}"]
     if resto:
         linhas.append(resto)
-    linhas += [f"<sub>{origem} · {_links(it)}</sub>", ""]
-    linhas += [f"- [ ] {rotulo} <!-- {it['id']} > {destino} -->"
+    linhas.append(f"<sub>{origem} · {_links(it)}</sub>")
+    if g.outras:
+        linhas += ["", f"<sub>{g.repetidas()}</sub>"]
+    linhas.append("")
+    linhas += [f"- [ ] {rotulo} <!-- {g.ids} > {destino} -->"
                for rotulo, destino in (("baixar para média", "média"), ("baixar para baixa", "baixa"), ("tirar do ar", "fora"))]
     return "\n".join(linhas)
 
 
-def _media(it: dict) -> str:
-    return f"- [ ] {build.chamada(it)} <sub>{_links(it)}</sub> <!-- {it['id']} > baixa -->"
+def _media(g: Grupo) -> str:
+    repetidas = f"<br><sub>{g.repetidas()}</sub>" if g.outras else ""
+    return f"- [ ] {build.chamada(g.principal)} <sub>{_links(g.principal)}</sub>{repetidas} <!-- {g.ids} > baixa -->"
 
 
-def montar(itens: list[dict]) -> list[tuple[str, str]]:
+def montar(grupos: list[Grupo]) -> list[tuple[str, str]]:
     """Título e corpo da issue (mais de uma, se o texto passar do limite do GitHub)."""
-    altas = [it for it in itens if it["classificacao"]["relevancia"] == "alta"]
-    medias = [it for it in itens if it["classificacao"]["relevancia"] == "média"]
+    altas = [g for g in grupos if g.nivel == "alta"]
+    medias = [g for g in grupos if g.nivel == "média"]
     if not altas and not medias:
         return []
     partes = ["**Marque só o que está errado e feche a issue.** As mudanças entram no site em alguns minutos."]
+    if any(g.outras for g in altas + medias):
+        partes.append("Publicações do mesmo processo aparecem juntas, e a marca vale para todas elas.")
     if altas:
         partes += [f"## Relevância alta ({len(altas)})", "O que ficar sem marca aparece no site como revisado.", *map(_alta, altas)]
     if medias:
@@ -73,7 +122,7 @@ def montar(itens: list[dict]) -> list[tuple[str, str]]:
                    "\n".join(map(_media, medias))]
     partes.append("<sub>Para mudar resumo ou etiquetas, use o link *editar*. Para fechar sem gravar nada, escolha *Close as not planned*.</sub>")
     corpo = "\n\n".join(partes)
-    if len(corpo) > LIMITE and len(itens) > 1:
+    if len(corpo) > LIMITE and len(altas + medias) > 1:
         ordem = altas + medias
         meio = len(ordem) // 2
         return montar(ordem[:meio]) + montar(ordem[meio:])
@@ -92,13 +141,14 @@ def novos(itens: list[dict], desde: str) -> list[dict]:
 
 
 def interpretar(corpo: str) -> tuple[dict[str, str], set[str]]:
-    """Lê as caixinhas: {id: destino} e os itens de alta mostrados. Com duas marcas no mesmo item, vale a mais baixa."""
+    """Lê as caixinhas: {id: destino} e os itens de alta a confirmar. Com duas marcas no mesmo item, vale a mais baixa."""
     corpo = corpo.replace("\r\n", "\n")
     marcados: dict[str, str] = {}
-    for x, item_id, destino in MARCA.findall(corpo):
-        if x != " " and NIVEIS[destino] < NIVEIS.get(marcados.get(item_id, "alta"), 3):
-            marcados[item_id] = destino
-    return marcados, set(MOSTRADO.findall(corpo))
+    for x, ids, destino in MARCA.findall(corpo):
+        for item_id in ids.split() if x != " " else []:
+            if NIVEIS[destino] < NIVEIS[marcados.get(item_id, "alta")]:
+                marcados[item_id] = destino
+    return marcados, {item_id for ids in MOSTRADO.findall(corpo) for item_id in ids.split()}
 
 
 def aplicar(corpo: str) -> str:
@@ -113,6 +163,10 @@ def aplicar(corpo: str) -> str:
         c = it["classificacao"]
         antes = dict(c)
         destino = marcados.get(item_id)
+        if not c.get("relevante"):
+            continue  # já saiu do ar
+        if destino and destino != "fora" and NIVEIS[destino] >= NIVEIS[c["relevancia"]]:
+            destino = None  # a marca só baixa: uma publicação do grupo que já está nesse nível, ou abaixo, fica como está
         if destino == "fora":
             c["relevante"] = False
         elif destino:
@@ -126,7 +180,7 @@ def aplicar(corpo: str) -> str:
             rotulo = "tirado do ar" if destino == "fora" else f"agora é relevância {destino}"
             mudancas.append(f"- [{build.chamada(it)}]({SITE}/item/{item_id}.html): {rotulo}")
         else:
-            confirmados += 1
+            confirmados += c["relevancia"] == "alta"
     linhas = []
     if mudancas:
         linhas += [f"**Corrigidos: {len(mudancas)}**", *mudancas, ""]
@@ -151,12 +205,13 @@ def main(argv: list[str] | None = None) -> int:
     if args.aplicar:
         print(aplicar(args.aplicar.read_text(encoding="utf-8")))
         return 0
+    todos = carregar_itens()
     if args.ids:
         itens = [ler_json(caminho_item(i, _fonte(i))) for i in args.ids]
         itens = [it for it in itens if it and (it.get("classificacao") or {}).get("relevante")]
     else:
-        itens = novos(carregar_itens(), _ultima_issue())
-    for titulo, corpo in montar(itens):
+        itens = novos(todos, _ultima_issue())
+    for titulo, corpo in montar(agrupar(itens, todos)):
         if args.previa:
             print(f"# {titulo}\n\n{corpo}\n")
             continue

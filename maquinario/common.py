@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 import time
 import unicodedata
 import urllib.error
@@ -129,6 +130,18 @@ def data_iso(valor: str | None) -> str | None:
 def caminho_item(item_id: str, fonte: str) -> Path:
     seguro = "".join(c if c.isalnum() or c in "-_" else "-" for c in item_id)
     return ITENS / fonte / f"{seguro}.json"
+
+
+# Número de processo da Prefeitura no SEI, como em 6018.2023/0057084-1 (às vezes publicado com espaços no meio).
+_PROCESSO = re.compile(r"\b(\d{4})\s*\.\s*(\d{4})\s*/\s*(\d{7})\s*-\s*(\d)\b")
+
+
+def processo_sei(it: dict) -> str | None:
+    """Processo do item, só com os dígitos, para juntar as publicações do mesmo contrato. None se não houver ou for incerto."""
+    achados = list(dict.fromkeys("".join(m) for m in _PROCESSO.findall(
+        "\n".join(str(it.get(k) or "") for k in ("processo", "titulo", "texto")))))
+    # Atas e listas citam vários processos: não dá para saber de qual a publicação trata.
+    return achados[0] if 1 <= len(achados) <= 2 else None
 
 
 def carregar_itens() -> list[dict]:

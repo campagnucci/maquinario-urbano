@@ -40,7 +40,7 @@ GitHub Actions (todo dia, 7h)
 
 ## Tarefas editoriais
 
-- **Revisar os itens novos:** na issue `revisar`, marque só o que está errado e feche a issue. O `revisao.yml` grava as mudanças em `data/`, publica o site e comenta o que mudou. Os itens de relevância alta sem marca ficam como revisados. *Close as not planned* fecha sem gravar nada.
+- **Revisar os itens novos:** na issue `revisar`, marque só o que está errado e feche a issue. O `revisao.yml` grava as mudanças em `data/`, publica o site e comenta o que mudou. Os itens de relevância alta sem marca ficam como revisados. Publicações do mesmo processo SEI aparecem juntas, e a marca vale para todas. *Close as not planned* fecha sem gravar nada.
 - **Corrigir a classificação à mão:** edite `relevancia`, `etiquetas` ou `resumo` dentro de `classificacao`. Para tirar um item do ar, use `"relevante": false`.
 - **Publicar uma análise:** copie `analises/_modelo.md` para `analises/AAAA-MM-DD-nome-curto.md`, escreva em Markdown e troque `rascunho: sim` por `rascunho: não`. Cite itens do Radar com `[[id-do-item]]`: dentro da frase vira link, sozinho no parágrafo vira o cartão da ficha, e a ficha ganha o bloco "Nossa leitura" com o link para a análise. Saem em `/analises/`, com RSS próprio em `/analises/feed.xml` (texto completo, pronto para um serviço de newsletter que lê RSS, como o Buttondown).
 - **Escrever "nossa leitura" curta numa ficha:** acrescente ao item `"comentario": {"texto": "...", "autoria": "...", "data": "2026-12-10", "link": "https://..."}`.
