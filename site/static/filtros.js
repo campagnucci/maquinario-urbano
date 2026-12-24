@@ -1,4 +1,4 @@
-// Radar e projetos de lei: busca, relevância e os seletores data-filtro (fonte, tema, local), que comparam com o data-* do item.
+// Radar e projetos de lei: busca, relevância e os seletores data-filtro (fonte, tema, local, situacao), que comparam com o data-* do item.
 // Os filtros ficam no endereço (?fonte=, ?tema=, ?local=, ?rel=, ?q=), para dar para compartilhar.
 (function () {
   var lista = document.querySelector('[data-lista]');
@@ -23,15 +23,17 @@
   var rels = rel === null ? padrao.slice() : rel.split(',').filter(function (k) { return k && k !== 'todos'; });
   var limite = POR_VEZ;
   seletores.forEach(function (sel) {
-    sel.value = params.get(sel.dataset.filtro) || '';
-    if (sel.selectedIndex < 0) sel.value = ''; // valor desconhecido no endereço
+    // data-inicial: seletor que já abre filtrado; no endereço, "todas" tira esse filtro.
+    var v = params.get(sel.dataset.filtro), ini = sel.dataset.inicial || '';
+    sel.value = v === null ? ini : v === 'todas' ? '' : v;
+    if (sel.selectedIndex < 0) sel.value = ini; // valor desconhecido no endereço
   });
   busca.value = params.get('q') || '';
 
   function gravar() {
     var u = new URL(location.href);
     function por(k, v) { if (v) u.searchParams.set(k, v); else u.searchParams.delete(k); }
-    seletores.forEach(function (sel) { por(sel.dataset.filtro, sel.value); });
+    seletores.forEach(function (sel) { por(sel.dataset.filtro, sel.value === (sel.dataset.inicial || '') ? '' : sel.value || 'todas'); });
     por('q', busca.value.trim());
     var igual = rels.length === padrao.length && rels.every(function (k) { return padrao.indexOf(k) >= 0; });
     por('rel', igual ? '' : (rels.join(',') || 'todos'));

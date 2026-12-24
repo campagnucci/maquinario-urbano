@@ -148,6 +148,16 @@ main > .faixa-cor:last-child { margin-bottom: calc(clamp(64px, 8vw, 112px) * -1)
 
 /* filtros do Radar e dos projetos */
 .filtros { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); gap: 16px 20px; }
+.filtros-4 { grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr)); }
+.por-ano { display: flex; align-items: flex-end; gap: clamp(2px, .7vw, 10px); margin: 32px 0 0; padding: 0; list-style: none; }
+.por-ano li { flex: 1; min-width: 0; text-align: center; font-size: clamp(11px, 1.2vw, 15px); line-height: 1.6; }
+.por-ano b { font-weight: 600; }
+.por-ano span { display: flex; align-items: flex-end; background: #c9c5bf; }
+.por-ano i { width: 100%; background: var(--sec); }
+.por-ano small { display: block; font-size: inherit; color: var(--tinta-2); }
+.legenda-ano span + span { margin-left: 20px; }
+.legenda-ano span::before { content: ""; display: inline-block; width: 12px; height: 12px; margin-right: 7px; background: #c9c5bf; }
+.legenda-ano span + span::before { background: var(--sec); }
 .campo { display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600; }
 .campo input, .campo select { width: 100%; height: 48px; padding: 0 14px; border: 2px solid var(--tinta); border-radius: 0; background: #fff; font-size: 17px; font-weight: 400; }
 .niveis { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 20px 0 14px; font-size: 16px; }
@@ -289,7 +299,7 @@ main > .faixa-cor:last-child { margin-bottom: calc(clamp(64px, 8vw, 112px) * -1)
   body { font-size: 17px; }
   .topo .wrap { padding-block: 16px 10px; }
   .nav { gap: 0 20px; font-size: 16px; }
-  .filtros { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .filtros, .filtros-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .campo-busca { grid-column: 1 / -1; }
   .topo-cor, .topo-cor.com-indice, .item-pl { grid-template-columns: minmax(0, 1fr); }
   .topo-cor .ic { width: 112px; order: -1; margin-left: -20px; }

@@ -68,6 +68,16 @@ class TestHistorico(unittest.TestCase):
         self.assertEqual((a["local"], a["ultimo"], a["fase"]), ("Virou norma", "Virou a Lei nº 17.323/2020", 5))
         self.assertEqual(projetos.andamento(g["cmsp-pl-2019-64"])["local"], "Sem desfecho registrado")
 
+    def test_pagina_separa_o_acervo_do_que_tramita(self):
+        _, g = self.rodar("--gravar")
+        html = build.projetos(list(g.values()))
+        self.assertIn('data-situacao="aprovado"', html)
+        self.assertIn('data-situacao="sem-desfecho"', html)
+        self.assertIn("Projetos sobre tecnologia por ano", html)
+        self.assertEqual(html.count("data-padrao="), 1)  # filtros.js lê a relevância inicial do único elemento com esse atributo
+        self.assertNotIn("Projetos sobre tecnologia por ano", build.projetos(list(g.values()), acervo_completo=False))
+        self.assertIn("Como terminou", build.ficha(g["cmsp-pl-2019-103"], []))
+
     def test_so_vai_ao_ar_depois_de_classificado(self):
         velho = {"id": "a", "historico": True, "classificacao": None, "data": "2019-01-01"}
         self.assertEqual(build.visiveis([velho]), [])
@@ -85,7 +95,13 @@ class TestHistorico(unittest.TestCase):
         with mock.patch.object(pipeline, "carregar_itens", return_value=itens), mock.patch.object(classificar, "disponivel", return_value=True), \
                 mock.patch.object(classificar, "classificar", falso), mock.patch.object(pipeline, "gravar_json"):
             self.assertEqual(pipeline.classificar_pendentes(), ["novo"])
-        self.assertEqual(ordem, ["novo", "velho"])
+            self.assertEqual(ordem, ["novo", "velho"])
+            for it in itens:
+                it["classificacao"] = None
+            ordem.clear()
+            with mock.patch.object(pipeline, "MAX_HISTORICO", 0):
+                pipeline.classificar_pendentes()
+        self.assertEqual(ordem, ["novo"])
 
 
 if __name__ == "__main__":

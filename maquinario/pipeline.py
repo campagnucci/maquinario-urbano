@@ -25,6 +25,7 @@ JANELA_INICIAL_FONTE = {
     "pncp": int(os.environ.get("JANELA_INICIAL_PNCP", "7")),
     "doc": int(os.environ.get("JANELA_INICIAL_DOC", "7")),
 }
+MAX_HISTORICO = int(os.environ.get("MAX_HISTORICO", "150"))  # itens do acervo por execução, para caber no tempo do Actions
 MAX_CLASSIFICAR = int(os.environ.get("MAX_CLASSIFICAR", "400"))
 
 
@@ -92,11 +93,15 @@ def repeneirar() -> int:
 
 def corrigir_caixa_alta() -> int:
     """Reescreve em caixa alta e baixa títulos e textos que vieram todos em maiúsculas (guarda o original)."""
-    n = 0
+    n = historicos = 0
     for it in carregar_itens():
         tit, txt = it.get("titulo") or "", it.get("texto") or ""
         if not (classificar.em_caixa_alta(tit) or classificar.em_caixa_alta(txt)):
             continue
+        if it.get("historico"):
+            historicos += 1
+            if historicos > MAX_HISTORICO:
+                continue
         novo_tit, novo_txt = classificar.corrigir_caixa(tit if classificar.em_caixa_alta(tit) else tit,
                                                         txt if classificar.em_caixa_alta(txt) else "")
         if not classificar.em_caixa_alta(tit):
@@ -120,6 +125,7 @@ def classificar_pendentes() -> list[str]:
     pendentes = [it for it in carregar_itens() if not it.get("classificacao")]
     # O acervo histórico (maquinario/historico.py) espera: só ocupa a cota que sobrar dos itens da coleta diária.
     pendentes.sort(key=lambda it: (not it.get("historico"), it.get("data") or ""), reverse=True)
+    pendentes = pendentes[:sum(not it.get("historico") for it in pendentes) + MAX_HISTORICO]
     altas = []
     feitos = 0
     for it in pendentes[:MAX_CLASSIFICAR]:

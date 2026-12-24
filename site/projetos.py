@@ -85,6 +85,11 @@ def andamento(it: dict) -> dict:
     return {"fase": fase, "local": local, "na_comissao": na_comissao, "ultimo": _frase(ultimo), "data": data[:10]}
 
 
+def situacao(a: dict) -> str:
+    """Grupo do projeto na página de acompanhamento."""
+    return {NORMA: "aprovado", APROVADO: "aprovado", ENCERRADO: "encerrado", SEM_DESFECHO: "sem-desfecho"}.get(a["local"], "tramitando")
+
+
 def rotulo_local(a: dict) -> str:
     """'Comissão de Saúde' se está nela; 'Última comissão: Saúde' se já saiu."""
     if a["local"] in (PROTOCOLO, APROVADO, ENCERRADO, NORMA, SEM_DESFECHO):

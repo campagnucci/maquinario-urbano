@@ -33,7 +33,7 @@ from maquinario.common import CONFIG, ESTADO, FUSO_SP, carregar_itens, hoje_sp, 
 
 sys.path.insert(0, str(RAIZ / "site"))
 import analises as A  # noqa: E402  (site/analises.py)
-from projetos import andamento, rotulo_local  # noqa: E402  (site/projetos.py)
+from projetos import andamento, rotulo_local, situacao  # noqa: E402  (site/projetos.py)
 
 SITE = ler_json(CONFIG / "site.json", {})
 DESTAQUE = ler_json(CONFIG / "destaque.json", {})
@@ -364,27 +364,50 @@ def linha_pl(it: dict) -> str:
     """Projeto na página de acompanhamento: do que trata, à esquerda; onde está e o último movimento, à direita."""
     a = andamento(it)
     busca = " ".join([it.get("titulo", ""), resumo(it), it.get("orgao_autor") or "", it.get("referencia", "")]).lower()
-    return f"""<a class="item item-pl" href="{url_item(it)}" data-rel="{e(nivel_rel(it))}" data-local="{slug_tema(a['local'])}" data-tema="{e('|'.join(slug_tema(t) for t in etiquetas(it)))}" data-busca="{e(busca)}">
+    return f"""<a class="item item-pl" href="{url_item(it)}" data-rel="{e(nivel_rel(it))}" data-local="{slug_tema(a['local'])}" data-situacao="{situacao(a)}" data-tema="{e('|'.join(slug_tema(t) for t in etiquetas(it)))}" data-busca="{e(busca)}">
 <span class="pl-que"><span class="pl-num">{e(it.get('referencia'))}</span><span class="item-titulo">{e(chamada(it))}</span>
 <span class="meta">{marca_rel(it)}<span>{e(it.get('orgao_autor') or 'autoria não informada')}</span></span></span>
 <span class="pl-onde"><b>{e(rotulo_local(a))}</b><span>{e(a['ultimo'])}</span><span class="pl-data">Último movimento: {dmy(a['data'])}</span></span></a>"""
 
 
-def projetos(itens: list[dict]) -> str:
+SITUACOES = {"tramitando": "em tramitação", "aprovado": "aprovados", "encerrado": "encerrados", "sem-desfecho": "sem desfecho registrado"}
+
+
+def projetos_por_ano(pls: list[dict]) -> str:
+    """Quantos projetos sobre tecnologia foram apresentados por ano e quantos foram aprovados. Só com o acervo histórico."""
+    velhos = [it for it in pls if it.get("historico")]
+    if not velhos:
+        return ""
+    def ano(it): return int(it["referencia"].rsplit("/", 1)[1])
+    ini, fim = min(map(ano, velhos)), max(map(ano, velhos))
+    tot = Counter(map(ano, pls))
+    apr = Counter(ano(it) for it in pls if situacao(andamento(it)) == "aprovado")
+    maior = max(tot[a] for a in range(ini, fim + 1))
+    colunas = "".join(f'<li><b>{tot[a]}</b><span style="height:{170 * tot[a] / maior:.0f}px"><i style="height:{100 * apr[a] / (tot[a] or 1):.0f}%"></i></span>'
+                      f'<small aria-label="{a}, {apr[a]} aprovados">{a % 100:02d}</small></li>' for a in range(ini, fim + 1))
+    return f"""<section aria-labelledby="por-ano"><h2 id="por-ano">Projetos sobre tecnologia por ano</h2>
+<p class="lead">De {ini} a {fim}, foram apresentados {sum(tot[a] for a in range(ini, fim + 1))} projetos sobre tecnologia na Câmara. {sum(apr[a] for a in range(ini, fim + 1))} foram aprovados.</p>
+<ol class="por-ano">{colunas}</ol><p class="aviso legenda-ano"><span>apresentados</span><span>aprovados</span></p></section>"""
+
+
+def projetos(itens: list[dict], acervo_completo: bool = True) -> str:
     """Acompanhamento dos projetos de lei: quantos há em cada comissão e, em cada um, o último movimento."""
     pls = sorted((it for it in itens if it["fonte"] == "camara"), key=lambda it: (andamento(it)["data"], it["id"]), reverse=True)
-    locais = Counter(andamento(it)["local"] for it in pls).most_common()
+    grupos = Counter(situacao(andamento(it)) for it in pls)
+    locais = Counter(a["local"] for a in map(andamento, pls) if situacao(a) == "tramitando").most_common()
+    op_sit = "".join(f'<option value="{k}"{" selected" if k == "tramitando" else ""}>{r} ({grupos[k]})</option>' for k, r in SITUACOES.items() if grupos[k])
     indice = "".join(f'<a href="projetos.html?local={slug_tema(n)}#lista"><span>{e(n)}</span><b>{q}</b></a>' for n, q in locais)
     op_local = "".join(f'<option value="{slug_tema(n)}">{e(n)}</option>' for n, _ in locais)
     usados = {t for it in pls for t in etiquetas(it)}
     op_tema = "".join(f'<option value="{slug_tema(t)}">{e(t)}</option>' for t in ETIQUETAS if t in usados)
     corpo = f"""
 <section class="topo-cor com-indice"><div><h1>Projetos de lei</h1>
-<p>Os projetos sobre tecnologia que tramitam na Câmara Municipal: do que tratam, em que comissão estão e quando andaram pela última vez.</p></div>
+<p>Os projetos sobre tecnologia na Câmara Municipal: do que tratam, em que comissão estão e, nos mais antigos, como terminaram.</p></div>
 <nav class="indice" aria-label="Projetos por comissão">{indice}</nav></section>
 <section id="lista" aria-label="Projetos de lei">
-<div class="filtros" role="group" aria-label="Filtrar">
+<div class="filtros filtros-4" role="group" aria-label="Filtrar">
 <label class="campo campo-busca"><span>Buscar</span><input type="search" placeholder="palavra, autoria ou número" data-filtro-busca></label>
+<label class="campo"><span>Situação</span><select data-filtro="situacao" data-inicial="tramitando">{op_sit}<option value="">todas</option></select></label>
 <label class="campo"><span>Onde está</span><select data-filtro="local"><option value="">em qualquer lugar</option>{op_local}</select></label>
 <label class="campo"><span>Tema</span><select data-filtro="tema"><option value="">todos</option>{op_tema}</select></label>
 </div>
@@ -394,6 +417,7 @@ def projetos(itens: list[dict]) -> str:
 <p class="vazio" data-vazio hidden>Nenhum projeto com esses filtros.</p>
 <button type="button" class="btn" data-mais hidden>Mostrar mais</button>
 </section>
+{projetos_por_ano(pls) if acervo_completo else ""}
 """
     return pagina("projetos de lei", corpo, atual="projetos", descricao="Acompanhamento dos projetos de lei sobre tecnologia na Câmara Municipal de São Paulo.")
 
@@ -403,7 +427,7 @@ def home(itens: list[dict]) -> str:
     dest = destaques(itens)
     lista = f'<div class="ultimas">{"".join(map(linha_destaque, dest))}</div>' if dest else '<p class="vazio">Nenhum destaque por enquanto.</p>'
 
-    pls = [it for it in itens if it["fonte"] == "camara" and nivel_rel(it) == "alta"][:3]
+    pls = [it for it in itens if it["fonte"] == "camara" and nivel_rel(it) == "alta" and situacao(andamento(it)) == "tramitando"][:3]
     cartoes_pl = "".join(cartao_pl(it) for it in pls)
     bloco_pl = f"""<section class="faixa-cor sec-projetos" aria-labelledby="pls"><div class="titulo-secao"><h2 id="pls">Projetos de lei em tramitação</h2><a href="projetos.html">Acompanhar todos</a></div>
 <div class="pls">{cartoes_pl}</div></section>""" if pls else ""
@@ -493,6 +517,11 @@ def ficha(it: dict, todos: list[dict]) -> str:
 <div class="fases" aria-label="fase estimada: {e(FASES[f - 1])}">{fases}</div>
 <ol class="eventos">{evs_html}</ol>
 <p class="aviso">A fase é estimada a partir do texto dos eventos e pode ter atraso em relação à Câmara.</p></section>"""
+        if it.get("historico") and not it.get("eventos"):
+            quando = f' em {dmy(a["data"])}' if it.get("desfecho") else ""
+            fim = f"{a['ultimo']}{quando}" if it.get("desfecho") else rotulo_local(a)
+            tram = f"""<section class="bloco" aria-labelledby="tramit"><h2 id="tramit">Como terminou</h2><p><b>{e(fim)}.</b></p>
+<p class="aviso">Projeto do acervo, anterior à coleta diária. A Câmara informa só o desfecho, sem os passos da tramitação.</p></section>"""
     elif it.get("texto") and it["fonte"] == "doc":
         tram = f'<section class="bloco" aria-labelledby="obj"><h2 id="obj">Texto da publicação</h2><p class="texto-integral">{e(it["texto"])}</p></section>'
     elif it.get("texto"):
@@ -755,13 +784,15 @@ def construir(saida: Path) -> int:
     (saida / "item").mkdir(parents=True)
     todos = carregar_itens()
     itens = visiveis(todos)
+    # O gráfico por ano só entra quando todo o acervo estiver classificado; antes, os números seriam parciais.
+    acervo_completo = all(it.get("classificacao") for it in todos if it.get("historico"))
 
     shutil.copy(RAIZ / "site" / "static" / "estilo.css", saida / "estilo.css")
     shutil.copy(RAIZ / "site" / "static" / "filtros.js", saida / "filtros.js")
     shutil.copy(RAIZ / "site" / "static" / "logo.svg", saida / "logo.svg")
     (saida / "index.html").write_text(home(itens), encoding="utf-8")
     (saida / "radar.html").write_text(radar(itens), encoding="utf-8")
-    (saida / "projetos.html").write_text(projetos(itens), encoding="utf-8")
+    (saida / "projetos.html").write_text(projetos(itens, acervo_completo), encoding="utf-8")
     (saida / "arquivo.html").write_text(redireciona("radar.html"), encoding="utf-8")
     (saida / "temas.html").write_text(redireciona("radar.html"), encoding="utf-8")
     (saida / "sobre.html").write_text(sobre(), encoding="utf-8")
