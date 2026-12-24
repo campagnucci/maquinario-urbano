@@ -21,7 +21,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ["site/**", "config/**", "data/**", "analises/**", ".github/workflows/coleta.yml"]
+    paths: ["site/**", "config/**", "data/**", "analises/**", ".github/workflows/coleta.yml", ".github/workflows/publicar.yml"]
 
 permissions:
   contents: write
@@ -104,11 +104,16 @@ jobs:
             [ "$ok" = 1 ] || { echo "::error title=salvar dados::não consegui enviar a coleta para a main"; exit 1; }
           fi
 
-      - name: Abrir fila de revisão (relevância alta e média)
-        if: always()
+      # Às segundas e quintas, com tudo o que chegou desde a última issue. Ao fechá-la, revisao.yml grava as marcações.
+      - name: Abrir issue de revisão (relevância alta e média)
+        if: always() && github.event.inputs.so_classificar != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python scripts/fila_revisao.py
+        run: |
+          case "$(TZ=America/Sao_Paulo date +%u)" in
+            1|4) python scripts/fila_revisao.py ;;
+            *) echo "a issue de revisão sai às segundas e quintas" ;;
+          esac
 
   # Orçamento de tecnologia (API-SOF da Fazenda, ou base CSV da SEPLAN). Roda depois da coleta para os commits
   # não disputarem o mesmo push, e nunca impede a publicação. Leva cerca de 20 minutos; às segundas, quando atualiza as fichas dos 30 maiores credores, cerca de 40.
@@ -150,24 +155,4 @@ jobs:
   publicar:
     needs: [verificar, coleta, orcamento]
     if: always() && needs.verificar.outputs.ja_rodou != 'true' && (needs.coleta.result == 'success' || needs.coleta.result == 'skipped' || needs.coleta.result == 'failure')
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          ref: main
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.12"
-          cache: pip
-      - run: pip install -r requirements.txt
-      - name: Gerar site
-        run: python site/build.py --saida _site
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-      - id: deploy
-        uses: actions/deploy-pages@v4
+    uses: ./.github/workflows/publicar.yml

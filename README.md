@@ -15,7 +15,7 @@ GitHub Actions (todo dia, 7h)
        ├─ filtro.py   config/palavras-chave.txt
        └─ classificar.py   Claude (saída estruturada: relevante, etiquetas, relevância, resumo, justificativa)
   └─ grava data/itens/<fonte>/<id>.json e faz commit
-  └─ abre uma issue "revisar" com os itens de relevância alta e média
+  └─ às segundas e quintas, abre uma issue "revisar" com os itens novos de relevância alta e média
   └─ site/build.py gera _site/ e publica no GitHub Pages
 ```
 
@@ -33,15 +33,15 @@ GitHub Actions (todo dia, 7h)
 | `config/destaque.json` | `analise`: slug da análise que aparece primeiro na página inicial |
 | `analises/` | análises em Markdown (modelo em `analises/_modelo.md`) |
 | `data/itens/` | um JSON por item coletado (histórico auditável no Git) |
-| `scripts/fila_revisao.py` | monta a issue diária de revisão |
+| `scripts/fila_revisao.py` | monta a issue de revisão e grava o que foi marcado nela |
 | `data/estado.json` | última coleta de cada fonte e status |
 | `site/` | gerador do site estático, CSS e JS |
 | `tests/` | testes com respostas reais das APIs gravadas em `tests/fixtures/` |
 
 ## Tarefas editoriais
 
-- **Confirmar um item de relevância alta:** no arquivo `data/itens/.../<id>.json`, troque `"revisado": false` por `true`.
-- **Corrigir a classificação:** edite `relevancia`, `etiquetas` ou `resumo` dentro de `classificacao`. Para tirar um item do ar, use `"relevante": false`.
+- **Revisar os itens novos:** na issue `revisar`, marque só o que está errado e feche a issue. O `revisao.yml` grava as mudanças em `data/`, publica o site e comenta o que mudou. Os itens de relevância alta sem marca ficam como revisados. *Close as not planned* fecha sem gravar nada.
+- **Corrigir a classificação à mão:** edite `relevancia`, `etiquetas` ou `resumo` dentro de `classificacao`. Para tirar um item do ar, use `"relevante": false`.
 - **Publicar uma análise:** copie `analises/_modelo.md` para `analises/AAAA-MM-DD-nome-curto.md`, escreva em Markdown e troque `rascunho: sim` por `rascunho: não`. Cite itens do Radar com `[[id-do-item]]`: dentro da frase vira link, sozinho no parágrafo vira o cartão da ficha, e a ficha ganha o bloco "Nossa leitura" com o link para a análise. Saem em `/analises/`, com RSS próprio em `/analises/feed.xml` (texto completo, pronto para um serviço de newsletter que lê RSS, como o Buttondown).
 - **Escrever "nossa leitura" curta numa ficha:** acrescente ao item `"comentario": {"texto": "...", "autoria": "...", "data": "2026-12-10", "link": "https://..."}`.
 - Toda edição feita pelo GitHub dispara a publicação do site em cerca de 1 minuto.
