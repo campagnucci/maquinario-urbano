@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Ao ligar câmeras privadas ao sistema municipal de monitoramento, o ato amplia a vigilância sobre a população e o compartilhamento de imagens entre entes privados e o poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana aprovou sete empresas privadas de alarme e vigilância para participar do Programa SMART SAMPA. Elas vão integrar imagens de câmeras ao sistema da prefeitura.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:01:33-03:00",
+  "data": "2026-08-03",
+  "documento": "158905448",
+  "edicao": "Ano 71 / 191 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "Smart Sampa"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158905448",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Despacho · doc. 158905448 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Interessado: Secretaria Municipal de Segurança Urbana (SMSU)\nAssunto: Processamento das Propostas - Cadastramento no Programa SMART SAMPA\nI- À vista de todos os elementos de instrução constantes do presente processo administrativo, em especial a aprofundada análise, a fundamentação técnica e o parecer conclusivo exarado pela Assessoria Jurídica desta Pasta, e atuando no exercício regular da competência que me foi delegada nos termos da portaria nº 80/SMSU/2025, DEFIRO, com fundamento expresso no item 6.1, alínea \"d\", do Edital de Chamamento Público nº 01/SMSU-GAB/2024, o pedido de cadastramento das seguintes empresas e entidades para participação ativa e gratuita no Programa SMART SAMPA:\na) INTELISERVICE COMERCIO E SERVICOS LTDA (CNPJ: 10.330.648/0001-80);\nb) ALLARMI COMERCIO E SERVICOS DE ALARME LTDA (CNPJ: 08.142.876/0001-84);\nc) ACAZ SEGURANCA E VIGILANCIA LTDA (CNPJ: 30.660.189/0001-00);\nd) EMIVE - PATRULHA 24 HORAS LTDA (CNPJ: 02.059.753/0001-06);\ne) SOBERANO COMERCIO E SERVICOS LTDA (CNPJ: 31.275.568/0001-49);\nf) DEFENDER ISRAEL VIGILANCIA ELETRONICA E FACILITIES LTDA (CNPJ: 04.623.602/0001-56);\ng) SM AUTOMACAO E SEGURANCA LTDA (CNPJ: 55.980.124/0001-72).\nII- PUBLIQUE-SE;\nIII- Encaminhamento dos autos, logo após a publicação referida no item anterior, à Coordenadoria de Tecnologia, Integração e Segurança (CTIS) para a adoção das providências operacionais subsequentes, notadamente a efetiva inserção dos dados das entidades ora homologadas e habilitadas no site oficial e nos sistemas do Programa SMART SAMPA, bem como para a realização das demais comunicações pertinentes e necessárias à plena consecução da integração das imagens.",
+  "tipo": "ato",
+  "titulo": "Processamento das Propostas - Cadastramento no Programa SMART SAMPA",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?1EfJldOXzbc39y6AyzkIOc7QmHCrSgNV92z2_h9e50MjTvkUbB7j72hUmdpRUV6K8YkT-gSu_wDGg6S5MZ-1QcTzJczmKFWTCHs1uT7C8OlOGKqDg6xlac9smG79n0Rz",
+  "url_pdf": null,
+  "valor": null
+}

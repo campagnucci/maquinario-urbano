@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma rescisão de contrato de TI da prefeitura, mas o extrato não detalha qual tecnologia era fornecida, então o impacto para a cidade é pequeno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prodam, empresa de tecnologia da prefeitura, encerrou por descumprimento um contrato de tecnologia com a empresa Hafen Tecnologia. A rescisão vale a partir de 1º de junho de 2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:24-03:00",
+  "data": "2026-08-14",
+  "documento": "163012764",
+  "edicao": "Ano 71 / 203 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163012764",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "original": {
+    "texto": "RESCISÃO UNILATERAL DO CONTRATO Nº CO-08.07/2024\nPROCESSO SEI Nº 7010.2023/0012243-0\nCONTRATADA: HAFEN TECNOLOGIA LTDA.\nÀ vista dos elementos constantes dos autos do Processo Administrativo nº 7010.2023/0012243-0 e considerando o trânsito em julgado da penalidade aplicada no âmbito do Processo nº 7010.2024/0008709-2, a EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S.A. TORNA PÚBLICA A DECISÃO DE RESCISÃO UNILATERAL DO CONTRATO Nº CO-08.07/2024, POR DESCUMPRIMENTO CONTRATUAL, com efeitos a partir de 1º de junho de 2026.\nVinícius Lobato Couto\nGerente Jurídico/Contencioso",
+    "titulo": "RESCISÃO UNILATERAL DO CONTRATO Nº CO-08.07/2024"
+  },
+  "referencia": "Extrato · doc. 163012764 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "RESCISÃO UNILATERAL DO CONTRATO Nº CO-08.07/2024\nPROCESSO SEI Nº 7010.2023/0012243-0\nCONTRATADA: HAFEN TECNOLOGIA LTDA.\nÀ vista dos elementos constantes dos autos do Processo Administrativo nº 7010.2023/0012243-0 e considerando o trânsito em julgado da penalidade aplicada no âmbito do Processo nº 7010.2024/0008709-2, a EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S.A. TORNA PÚBLICA A DECISÃO DE RESCISÃO UNILATERAL DO CONTRATO Nº CO-08.07/2024, POR DESCUMPRIMENTO CONTRATUAL, com efeitos a partir de 1º de junho de 2026.\nVinícius Lobato Couto\nGerente Jurídico/Contencioso",
+  "tipo": "ato",
+  "titulo": "Rescisão unilateral do contrato nº co-08.07/2024",
+  "unidade": "Gerência Jurídico-Consultiva e Governança Corporativa",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?UiERRBkXbV0Fy0HGMffifog8nmfrGGerup-KQul_e60kzIHdi5I12ZNw9jksypyqtivJ3WzAfouQtAYvN_IpyKDkPtn-e1iEyKhmxrOpIdTQ8HOCE-4qjF_aYBIYZz7u",
+  "url_pdf": null,
+  "valor": null
+}

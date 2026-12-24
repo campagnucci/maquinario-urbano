@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti",
+      "educação"
+    ],
+    "justificativa": "Trata de uma compra de conectividade para escolas e órgãos da prefeitura, com valor não informado no texto, e por isso fica no radar como média.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Educação está contratando uma empresa para fornecer internet por fibra óptica a escolas e unidades administrativas. O aviso trata de contestações feitas por operadoras ao processo de licitação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:01:33-03:00",
+  "data": "2026-08-03",
+  "documento": "162199912",
+  "edicao": "Ano 71 / 191 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "suporte tecnico",
+      "conectividade"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162199912",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Comunicado (NP) · doc. 162199912 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Comunicado (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nPREGÃO ELETRÔNICO N.º: 938/2026 EDITAL N° 90008/SME/2026 - PROCESSO ELETRÔNICO nº 6016.2025/0127355-0OBJETO: Contratação de empresa especializada para a prestação de serviços de conectividade à Internet, por meio do fornecimento, implantação, operação e suporte de enlaces de acesso à Internet com tecnologia IP Dedicado, utilizando infraestrutura de fibra óptica, destinados ao atendimento das Unidades Administrativas e Unidades Educacionais da Secretaria Municipal de Educação do Município de São Paulo, contemplando a garantia de banda, disponibilidade, níveis mínimos de serviço (SLA), monitoramento, suporte técnico e demais recursos necessários à continuidade e ao adequado funcionamento dos serviços institucionais. COMUNICADO - IMPUGNAÇÕES - Em análise às impugnações tempestivas apresentadas pelas empresas HOSTFIBER COMUNICAÇÃO MULTIMÍDIA LTDA, CLARO S.A e ALGAR TELECOM S.A., o núcleo técnico, a saber, SME/COTIC, se manifesta conforme a íntegra no documento SEI nº 162160505.\nAnexo I (Número do Documento SEI)\n162160505\nData de Publicação\n03/08/2026",
+  "tipo": "ato",
+  "titulo": "PREGÃO ELETRÔNICO N.º: 938/2026 EDITAL N° 90008/SME/2026 - PROCESSO ELETRÔNICO nº 6016.2025/0127355-0OBJETO: Contratação de empresa especializada para a prestação de serviços de conectividade à Internet, por meio do fornecimento, implantação, operação e suporte de enlaces de acesso à Internet com te",
+  "unidade": "Núcleo de Licitação e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?nd35V2Y64BIlUGs1UOiVw2DOqCpCPgjZ7i7GT_rN2qoVINn1DnGDvsRWPVNGh7cRKfW_d9JvWn7MQxPoRdknQRGp_8fMGjvgCJdKGKnxZF7cyBwaYLkQlcVi7MPzcRpi",
+  "url_pdf": null,
+  "valor": null
+}

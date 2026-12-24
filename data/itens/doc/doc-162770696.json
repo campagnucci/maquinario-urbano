@@ -1,0 +1,51 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata da governança de segurança digital e de proteção de dados pessoais de servidores e segurados do IPREM, o que é uma política de tecnologia do poder público, embora com efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Instituto de Previdência Municipal cria um comitê interno para cuidar da segurança das informações e dos dados do instituto. Ele dará orientações à direção e apoiará o cumprimento da lei de proteção de dados.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:13-03:00",
+  "data": "2026-08-12",
+  "documento": "162770696",
+  "edicao": "Ano 71 / 201 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "seguranca da informacao",
+      "protecao de dados",
+      "LGPD",
+      "privacidade"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162770696",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "original": {
+    "texto": "PORTARIA Nº 55/IPREM/2026.\nCria o Comitê de Segurança da Informação do Instituto de Previdência Municipal de São Paulo - IPREM, designa seus membros e dá outras providências.\nO SUPERINTENDENTE DO INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE SÃO PAULO - IPREM, no uso das atribuições que lhe são conferidas, em especial pelo inciso IV do art. 48 do Decreto nº 62.556 de 12 de julho de 2023, e\nConsiderando a necessidade de fortalecer a governança de Segurança da Informação em conformidade com a Política de Segurança da Informação do IPREM, observando as boas práticas aplicáveis ao Regime Próprio de Previdência Social;\nConsiderando o disposto no item 3.1.5 do Manual do Pró-Gestão RPPS, versão 4.1, aprovado pela Portaria SRPC/MPS nº 637, de 13 de abril de 2026, especialmente quanto à manutenção de Comitê de Segurança da Informação destinado a definir e apoiar estratégias necessárias à implantação, manutenção e aprimoramento da Política de Segurança da Informação;\nConsiderando a necessidade de revisar e atualizar, sempre que necessário ou, no mínimo, a cada quatro anos, a Política de Segurança da Informação instituída pela Portaria IPREM nº 09, de 15 de fevereiro de 2021;\nRESOLVE:\nArt. 1º Instituir o Comitê de Segurança da Informação do Instituto de Previdência Municipal de São Paulo, com caráter consultivo e de assessoramento à Superintendência, destinado a acompanhar assuntos relacionados à Segurança da Informação no âmbito do Instituto.\nArt. 2º São competências do Comitê de Segurança da Informação do Instituto de Previdência Municipal de São Paulo - IPREM:\nI - assessorar a Superintendência em assuntos relacionados à Segurança da Informação;\nII - propor e/ou analisar propostas de atualização da Política de Segurança da Informação e de seus normativos complementares;\nIII - acompanhar a implementação da Política de Segurança da Informação;\nIV - manifestar-se sobre matérias relacionadas à Segurança da Informação quando solicitado pela Superintendência;\nV - apoiar as ações de privacidade e proteção de dados (LGPD).\nArt. 3º Ficam designados para compor o Comitê de Segurança da Informação do Instituto de Previdência Municipal de São Paulo - IPREM, cuja Política foi estabelecida por meio da Portaria IPREM nº 09, de 15 de fevereiro de 2021, os seguintes servidores:\nI - da Coordenadoria de Administração e Finanças - CAF:\na) do Departamento de Tecnologia da Informação - DTI:\n1. Kleber de Souza Yamakado - RF 949.006-0;\n2. Gustavo Nunes Soares - RF 921.841-6.\nb) da Divisão de Gestão de Base Cadastral, do Departamento de Tecnologia da Informação - DTI:\n1. Lucas Alves Gouveia - RF 922.249-9.\nc) da Divisão de Gestão Administrativa - DGA:\n1. Carolina Oliveira Caetano - RF 895.417-8.\nII - da Assessoria Técnica Previdenciária, do Gabinete da Superintendência:\n1. Fabio Guazzelli - RF 918.379-5.\nIII - da Divisão de Gestão de Risco e Controle Interno, desta Autarquia:\n1. Consuelo Pereira dos Santos - RF 916.431-6.\nArt. 4º A participação no Comitê de Segurança da Informação constitui atividade de relevante interesse institucional e será exercida sem prejuízo das atribuições inerentes aos respectivos cargos e funções.\nArt. 5º O Comitê reunir-se-á, ordinariamente, uma vez por ano e, extraordinariamente, sempre que convocado pela Superintendência ou por seu Coordenador.\nArt. 6º O Comitê será coordenado pelo Diretor do Departamento de Tecnologia da Informação, da Coordenadoria de Administração e Finanças, deste Instituto.\nArt. 7º Esta Portaria entra em vigor na data de sua publicação.",
+    "titulo": "PORTARIA Nº 55/IPREM/2026."
+  },
+  "referencia": "Portaria · doc. 162770696 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA Nº 55/IPREM/2026.\nCria o Comitê de Segurança da Informação do Instituto de Previdência Municipal de São Paulo - IPREM, designa seus membros e dá outras providências.\nO SUPERINTENDENTE DO INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE SÃO PAULO - IPREM, no uso das atribuições que lhe são conferidas, em especial pelo inciso IV do art. 48 do Decreto nº 62.556 de 12 de julho de 2023, e\nConsiderando a necessidade de fortalecer a governança de Segurança da Informação em conformidade com a Política de Segurança da Informação do IPREM, observando as boas práticas aplicáveis ao Regime Próprio de Previdência Social;\nConsiderando o disposto no item 3.1.5 do Manual do Pró-Gestão RPPS, versão 4.1, aprovado pela Portaria SRPC/MPS nº 637, de 13 de abril de 2026, especialmente quanto à manutenção de Comitê de Segurança da Informação destinado a definir e apoiar estratégias necessárias à implantação, manutenção e aprimoramento da Política de Segurança da Informação;\nConsiderando a necessidade de revisar e atualizar, sempre que necessário ou, no mínimo, a cada quatro anos, a Política de Segurança da Informação instituída pela Portaria IPREM nº 09, de 15 de fevereiro de 2021;\nRESOLVE:\nArt. 1º Instituir o Comitê de Segurança da Informação do Instituto de Previdência Municipal de São Paulo, com caráter consultivo e de assessoramento à Superintendência, destinado a acompanhar assuntos relacionados à Segurança da Informação no âmbito do Instituto.\nArt. 2º São competências do Comitê de Segurança da Informação do Instituto de Previdência Municipal de São Paulo - IPREM:\nI - assessorar a Superintendência em assuntos relacionados à Segurança da Informação;\nII - propor e/ou analisar propostas de atualização da Política de Segurança da Informação e de seus normativos complementares;\nIII - acompanhar a implementação da Política de Segurança da Informação;\nIV - manifestar-se sobre matérias relacionadas à Segurança da Informação quando solicitado pela Superintendência;\nV - apoiar as ações de privacidade e proteção de dados (LGPD).\nArt. 3º Ficam designados para compor o Comitê de Segurança da Informação do Instituto de Previdência Municipal de São Paulo - IPREM, cuja Política foi estabelecida por meio da Portaria IPREM nº 09, de 15 de fevereiro de 2021, os seguintes servidores:\nI - da Coordenadoria de Administração e Finanças - CAF:\na) do Departamento de Tecnologia da Informação - DTI:\n1. Kleber de Souza Yamakado - RF 949.006-0;\n2. Gustavo Nunes Soares - RF 921.841-6.\nb) da Divisão de Gestão de Base Cadastral, do Departamento de Tecnologia da Informação - DTI:\n1. Lucas Alves Gouveia - RF 922.249-9.\nc) da Divisão de Gestão Administrativa - DGA:\n1. Carolina Oliveira Caetano - RF 895.417-8.\nII - da Assessoria Técnica Previdenciária, do Gabinete da Superintendência:\n1. Fabio Guazzelli - RF 918.379-5.\nIII - da Divisão de Gestão de Risco e Controle Interno, desta Autarquia:\n1. Consuelo Pereira dos Santos - RF 916.431-6.\nArt. 4º A participação no Comitê de Segurança da Informação constitui atividade de relevante interesse institucional e será exercida sem prejuízo das atribuições inerentes aos respectivos cargos e funções.\nArt. 5º O Comitê reunir-se-á, ordinariamente, uma vez por ano e, extraordinariamente, sempre que convocado pela Superintendência ou por seu Coordenador.\nArt. 6º O Comitê será coordenado pelo Diretor do Departamento de Tecnologia da Informação, da Coordenadoria de Administração e Finanças, deste Instituto.\nArt. 7º Esta Portaria entra em vigor na data de sua publicação.",
+  "tipo": "ato",
+  "titulo": "Portaria nº 55/iprem/2026.",
+  "unidade": "Superintendência",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?sbOWa4vGYO1UarGLOn7RviN2x6BfL1qPHC3gSQ2vnp5CQdc4bOHq3UqXbJqcDMJtCdSvzQ8cQph6lnzIVLxRrXa_Gv7x99Gl1lH-3xxzHFcmU1IqKkBbUqfm3sSbPz44",
+  "url_pdf": null,
+  "valor": null
+}

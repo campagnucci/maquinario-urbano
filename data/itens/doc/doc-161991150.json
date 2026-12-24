@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Define quem responde pela proteção de dados pessoais tratados pela saúde municipal, o que tem efeito real, mas limitado, sobre a privacidade de quem usa os serviços.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Saúde nomeou uma servidora para cuidar do uso de dados pessoais do órgão, com uma substituta para os casos de ausência. Os contatos dessas pessoas devem ficar publicados no site da secretaria.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:01:38-03:00",
+  "data": "2026-08-04",
+  "documento": "161991150",
+  "edicao": "Ano 71 / 192 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161991150",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Portaria · doc. 161991150 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA SMS nº 474/2026\nDesigna o Encarregado pelo Tratamento de Dados Pessoais no âmbito da Secretaria Municipal da Saúde.\nLUIZ CARLOS ZAMARCO, Secretário Municipal da Saúde no uso de suas atribuições legais e regulamentares,\nCONSIDERANDO o disposto nos Arts. 23, III, e 41 da Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD) e nos Arts. 5º e 10, I, do Decreto Municipal nº 59.767/2020, que estabelecem a obrigatoriedade de indicação de Encarregado pelo Tratamento de Dados Pessoais pelos órgãos e entidades da Administração Pública Municipal,\nRESOLVE:\nArt. 1º Designar Silvia de Fatima Souto Rocha Pereira RF: 754.756.1 como Encarregado pelo Tratamento de Dados Pessoais no âmbito desta Secretaria Municipal da Saúde.\nParágrafo único. Nas ausências, impedimentos, vacâncias e demais afastamentos legais do Encarregado, a função será exercida por Elaine Aparecida dos Santos Rocha, RF: 807.042.3 como substituta.\nArt. 2º Cabe ao encarregado as competências previstas no art. 6º do Decreto nº 59.767, de 2020.\nArt. 3º A identidade e as informações de contato do Encarregado e de seu substituto deverão ser divulgadas publicamente no sítio eletrônico da Secretaria Municipal da Saúde.\nArt. 4° Esta Portaria entrará em vigor na data de sua publicação.",
+  "tipo": "ato",
+  "titulo": "Designa o Encarregado pelo Tratamento de Dados Pessoais no âmbito da Secretaria Municipal da Saúde.",
+  "unidade": "Ação Judicial",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?IMoL76kjdG6HY6Z5VQC3rMyQ15JZrADUVmC8OnbjDPGF7MVJcZNfH1BdSwW46tvvhI4iNh0JsTD2_l50Elv6Uf1dTVuaPLP1z8BaQHcMZKGnyZTygjBXwybNcZl4G4CZ",
+  "url_pdf": null,
+  "valor": null
+}

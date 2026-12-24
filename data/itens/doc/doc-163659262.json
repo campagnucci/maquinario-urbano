@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "O ato é um remanejamento de orçamento focado em obras e limpeza urbana, e a parte de tecnologia é uma linha de manutenção de sistemas de rotina, sem mudança nas regras de dados ou de serviços.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria das Subprefeituras abriu R$ 66,7 milhões em crédito extra, tirados de outras verbas, sobretudo para tapa-buracos, drenagem e resíduos. Dentro dele, cerca de R$ 9 milhões vão para serviços de tecnologia e manutenção de sistemas de informação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:03:07-03:00",
+  "data": "2026-08-25",
+  "documento": "163659262",
+  "edicao": "Ano 71 / 214 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao",
+      "manutencao de sistema*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163659262",
+  "orgao_autor": "Secretaria Municipal das Subprefeituras",
+  "original": {
+    "texto": "PORTARIA SECRETARIA MUNICIPAL DAS SUBPREFEITURAS Nº 084/SMSUB/2026 DE 24 DE AGOSTO DE 2026.\nProcesso SEI nº 6012.2026/0015867-6 - PMO nº 3.702 (SEI 163658196)\nAbre Crédito Adicional de R$ 66.671.268,27 (Sessenta e Seis Milhões e Seiscentos e Setenta e Um Mil e Duzentos e Sessenta e Oito Reais e Vinte e Sete Centavos) de acordo com a Lei nº 18.377/2025.\nCINTIA GRECOV PERES, Chefe de Gabinete da Secretária Municipal das Subprefeituras, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64904, de 15 de janeiro de 2026, também pelas Portarias de Delegação de Competência nº 014/SMSUB/2019 e nº 047/SMSUB/2023, e visando possibilitar despesas inerentes às atividades da Secretaria Municipal das Subprefeituras,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 66.671.268,27(Sessenta e Seis Milhões e Seiscentos e Setenta e Um Mil e Duzentos e Sessenta e Oito Reais e Vinte e Sete Centavos), às seguintes dotações do orçamento vigente:\nCÓDIGO NOME VALOR\n12.10.15.122.4001.2100 Administração da Unidade\n33903500.00.1.500.9001.1 Serviços de Consultoria R$ 1.323.143,29\n12.10.15.126.4001.2171 Manutenção e Operação de Sistemas de Informação e Comunicação\n33904000.00.1.500.9001.1 Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica R$ 9.059.600,20\n12.10.15.452.4013.6009 Coleta, Transporte, Tratamento e Dest. Final Resíduos Sólidos Inertes\n33903900.00.1.500.9001.1 Outros Serviços de Terceiros - Pessoa Jurídica R$ 7.856.396,23\n12.10.15.452.4021.2340 Operação Tapa Buraco\n33903900.00.1.500.9001.1 Outros Serviços de Terceiros - Pessoa Jurídica R$ 36.689.601,21\n12.10.15.452.4021.2367 Manutenção de Sistemas de Drenagem\n33903900.00.1.500.9001.1 Outros Serviços de Terceiros - Pessoa Jurídica R$ 11.742.527,34\nTotal R$ 66.671.268,27\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, das seguintes dotações:\nCÓDIGO NOME VALOR\n12.10.15.122.4001.2100 Administração da Unidade\n33903900.00.1.500.9001.0 Outros Serviços de Terceiros - Pessoa Jurídica R$ 2.816,80\n33903900.00.1.500.9001.1 Outros Serviços de Terceiros - Pessoa Jurídica R$ 6.695.788,04\n33903300.00.1.500.9001.0 Passagens e Despesas com Locomoção R$ 1.092.224,64\n12.10.15.452.4021.2339 Manutenção e Operação no Serviço de Guias e Sarjetas (Vias e Logradouros)\n33903900.00.1.500.9001.0 Outros Serviços de Terceiros - Pessoa Jurídica R$ 12.045.983,44\n33903900.00.1.500.9001.1 Outros Serviços de Terceiros - Pessoa Jurídica R$ 715.805,21\n12.10.15.452.4021.2340 Operação Tapa Buraco\n33903000.00.1.500.9001.0 Material de Consumo R$ 26.579.595,10\n33903500.00.1.500.9001.0 Serviços de Consultoria R$ 2.576.239,00\n12.10.15.452.4021.2341 Manutenção de Vias e Áreas Públicas\n33903900.00.1.500.9001.0 Outros Serviços de Terceiros - Pessoa Jurídica R$ 1.409.514,98\n33903900.00.1.500.9001.1 Outros Serviços de Terceiros - Pessoa Jurídica R$ 1.601.381,62\n12.10.15.452.4021.2386 Manutenção e Operação de Praças, Canteiros Centrais e Remanescentes\n33903000.00.1.500.9001.1 Material de Consumo R$ 11.165.098,42\n33903900.00.1.500.9001.0 Outros Serviços de Terceiros - Pessoa Jurídica R$ 2.786.821,02\nTotal R$ 66.671.268,27\nArtigo 3º Este(a) portaria entrará em vigor na data de sua publicação.\nCINTIA GRECOV PERES,\nChefe de Gabinete da Secretaria Municipal das Subprefeituras.",
+    "titulo": "PORTARIA SECRETARIA MUNICIPAL DAS SUBPREFEITURAS Nº 084/SMSUB/2026 DE 24 DE AGOSTO DE 2026."
+  },
+  "referencia": "Portaria · doc. 163659262 · Secretaria Municipal das Subprefeituras",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA SECRETARIA MUNICIPAL DAS SUBPREFEITURAS Nº 084/SMSUB/2026 DE 24 DE AGOSTO DE 2026.\nProcesso SEI nº 6012.2026/0015867-6 - PMO nº 3.702 (SEI 163658196)\nAbre Crédito Adicional de R$ 66.671.268,27 (Sessenta e Seis Milhões e Seiscentos e Setenta e Um Mil e Duzentos e Sessenta e Oito Reais e Vinte e Sete Centavos) de acordo com a Lei nº 18.377/2025.\nCINTIA GRECOV PERES, Chefe de Gabinete da Secretária Municipal das Subprefeituras, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64904, de 15 de janeiro de 2026, também pelas Portarias de Delegação de Competência nº 014/SMSUB/2019 e nº 047/SMSUB/2023, e visando possibilitar despesas inerentes às atividades da Secretaria Municipal das Subprefeituras,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 66.671.268,27(Sessenta e Seis Milhões e Seiscentos e Setenta e Um Mil e Duzentos e Sessenta e Oito Reais e Vinte e Sete Centavos), às seguintes dotações do orçamento vigente:\nCÓDIGO NOME VALOR\n12.10.15.122.4001.2100 Administração da Unidade\n33903500.00.1.500.9001.1 Serviços de Consultoria R$ 1.323.143,29\n12.10.15.126.4001.2171 Manutenção e Operação de Sistemas de Informação e Comunicação\n33904000.00.1.500.9001.1 Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica R$ 9.059.600,20\n12.10.15.452.4013.6009 Coleta, Transporte, Tratamento e Dest. Final Resíduos Sólidos Inertes\n33903900.00.1.500.9001.1 Outros Serviços de Terceiros - Pessoa Jurídica R$ 7.856.396,23\n12.10.15.452.4021.2340 Operação Tapa Buraco\n33903900.00.1.500.9001.1 Outros Serviços de Terceiros - Pessoa Jurídica R$ 36.689.601,21\n12.10.15.452.4021.2367 Manutenção de Sistemas de Drenagem\n33903900.00.1.500.9001.1 Outros Serviços de Terceiros - Pessoa Jurídica R$ 11.742.527,34\nTotal R$ 66.671.268,27\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, das seguintes dotações:\nCÓDIGO NOME VALOR\n12.10.15.122.4001.2100 Administração da Unidade\n33903900.00.1.500.9001.0 Outros Serviços de Terceiros - Pessoa Jurídica R$ 2.816,80\n33903900.00.1.500.9001.1 Outros Serviços de Terceiros - Pessoa Jurídica R$ 6.695.788,04\n33903300.00.1.500.9001.0 Passagens e Despesas com Locomoção R$ 1.092.224,64\n12.10.15.452.4021.2339 Manutenção e Operação no Serviço de Guias e Sarjetas (Vias e Logradouros)\n33903900.00.1.500.9001.0 Outros Serviços de Terceiros - Pessoa Jurídica R$ 12.045.983,44\n33903900.00.1.500.9001.1 Outros Serviços de Terceiros - Pessoa Jurídica R$ 715.805,21\n12.10.15.452.4021.2340 Operação Tapa Buraco\n33903000.00.1.500.9001.0 Material de Consumo R$ 26.579.595,10\n33903500.00.1.500.9001.0 Serviços de Consultoria R$ 2.576.239,00\n12.10.15.452.4021.2341 Manutenção de Vias e Áreas Públicas\n33903900.00.1.500.9001.0 Outros Serviços de Terceiros - Pessoa Jurídica R$ 1.409.514,98\n33903900.00.1.500.9001.1 Outros Serviços de Terceiros - Pessoa Jurídica R$ 1.601.381,62\n12.10.15.452.4021.2386 Manutenção e Operação de Praças, Canteiros Centrais e Remanescentes\n33903000.00.1.500.9001.1 Material de Consumo R$ 11.165.098,42\n33903900.00.1.500.9001.0 Outros Serviços de Terceiros - Pessoa Jurídica R$ 2.786.821,02\nTotal R$ 66.671.268,27\nArtigo 3º Este(a) portaria entrará em vigor na data de sua publicação.\nCINTIA GRECOV PERES,\nChefe de Gabinete da Secretaria Municipal das Subprefeituras.",
+  "tipo": "ato",
+  "titulo": "Portaria secretaria municipal das subprefeituras nº 084/smsub/2026 de 24 de agosto de 2026.",
+  "unidade": "Divisão de Orçamento",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZMxJeVFafH_2szr60AkGPqN6dtTEhfWLYof6ZzxdDFbCVLyG5gr9fOQ5HmHapJ1PvWYJTNLTt8h2M8TGh6xX__ejuFzOABiSH3gGqU3zkvkXcYnz0iuSqArloX0vRAJt",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É compra de telefonia e internet móvel para uma unidade de saúde, infraestrutura de rotina sem uso de dados pessoais em larga escala nem vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Coordenadoria Regional de Saúde Leste contratou a TIM por 12 meses para fornecer chips, internet móvel 5G e aparelhos celulares em comodato. O valor é de R$ 34 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:42-03:00",
+  "data": "2026-08-19",
+  "documento": "163333637",
+  "edicao": "Ano 71 / 207 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "banda larga",
+      "5G"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163333637",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 163333637 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n062026\nContratado(a)\nTIM/SA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n02.421.421/0001-11\nData da Assinatura\n01/09/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nTERMO DE CONTRATO 06/2026-CRS.LESTEPROCESSO: 6018.2026/0031537-5OBJETO: Prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda larga móvel sem fio e encaminhamento de ligações de longa distância (STFC-LD), de acordo com as normas e regulamentos expedidos pela ANATEL, com a disponibilização de MICRO SIM CARDS ou NANO SIM CARDS GSM, com serviço móvel de tecnologia 5G ou superior e de terminais móveis em regime de comodato, com serviço móvel de tecnologia 5G ou superior, conforme condições e exigências estabelecidas no Anexo I - Termo de Referência.CONTRATANTE: COORDENADORIA REGIONAL DE SAÚDE LESTECONTRATADA: TIM S/AVALOR DO CONTRATO: R$ 34.093,92 (trinta e quatro mil, noventa e três reais e noventa e dois centavos)DOTAÇÃO A SER ONERADA: 84.26.10.301.3003.2.520.3.3.90.39.00.00NOTA DE EMPENHO: 84.074/2026\nData de Publicação\n19/08/2026\nÍntegra do Contrato (Número do Documento SEI)\n163333256",
+  "tipo": "ato",
+  "titulo": "TERMO DE CONTRATO 06/2026-CRS.LESTEPROCESSO: 6018.2026/0031537-5OBJETO: Prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda larga móvel sem fio e encaminhamento de ligações de longa distância (STFC-LD), de acordo com as normas e regulamentos expedidos pela ANATEL",
+  "unidade": "Assistência Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?sg8W8qq2e5Aa22tbUVGLbVhFwjS9tugr4T728HmyF3RLRjghahIS62kYtSvzb8pHpuxA5x89Jl0rLaAaRT3wQ79WOXpakX1fBJOuBQoTSfd2saOhzKZcZSdy2mHr3AYR",
+  "url_pdf": null,
+  "valor": null
+}

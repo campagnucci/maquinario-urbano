@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de câmeras de vigilância usadas pelo poder público e de uma compra de sistema de videomonitoramento, o que tem efeito real, ainda que limitado a um único prédio.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Inovação e Tecnologia vai contratar uma empresa para manter o sistema de câmeras de segurança do Centro Tecnológico e Logístico, que grava imagens sem parar. A ata esclarece que a empresa não precisa vigiar as imagens ao vivo, só mantê-las gravadas e entregá-las quando solicitado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:36-03:00",
+  "data": "2026-08-18",
+  "documento": "163230978",
+  "edicao": "Ano 71 / 206 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "inovacao",
+      "videomonitoramento",
+      "sensor*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163230978",
+  "orgao_autor": "Secretaria Municipal de Inovação e Tecnologia",
+  "referencia": "Outras (NP) · doc. 163230978 · Secretaria Municipal de Inovação e Tecnologia",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nATA DE ESCLARECIMENTO E DELIBERAÇÃO\nSíntese (Texto do Despacho)\nReferente: Pedido de Esclarecimento do Pregão Eletrônico nº 926345-3/2026 - Objeto: Contratação de empresa especializada na prestação de serviços de videomonitoramento eletrônico, com manutenção preventiva e corretiva, incluindo o fornecimento de peças originais do Sistema de Vigilância Eletrônica, para atendimento das necessidades de segurança do Centro Tecnológico e Logística - CTL da Secretaria Municipal de Inovação e Tecnologia - SMIT. - Interessado: Commando Segurança Eletrônica. - ATA DE ESCLARECIMENTO e DELIBERAÇÃO - Aos 17 (dezessete) dias do mês de agosto de 2026, na Cidade de São Paulo, a Pregoeira, com o apoio dos membros integrantes da Equipe de Apoio abaixo identificados, reuniu-se para apreciar o pedido de esclarecimento formulado por Commando Segurança Eletrônica, referente ao Edital do Pregão Eletrônico nº 926345-3/2026. Os pedidos de esclarecimentos apresentados são tempestivos e, após análise pela Pregoeira, com o apoio dos membros da Equipe de Apoio, e considerando a análise e manifestação da Unidade Técnica Requisitante, seguem abaixo os respectivos questionamentos e respostas: QUESTIONAMENTO Nº 1: O sistema de CFTV deverá possuir internet para acesso remoto. Entendemos que o link de internet será fornecido pelo contratante, está correto o nosso entendimento? RESPOSTA DA ÁREA TÉCNICA: Sim, o sistema deverá possuir internet para acesso remoto, porém o link de internet será fornecido pela própria contratada de acordo com item 11.1 do termo de referência. \" 11.1. A Contratada, além da disponibilização de mão de obra, dos equipamentos e materiais necessários à perfeita execução dos serviços de vigilância eletrônica, incluindo a substituição de qualquer peça necessária, bem como das obrigações constantes neste termo de referencia, obriga-se ainda: \" QUESTIONAMENTO Nº 2:Considerando que o monitoramento de sistema de CFTV pressupõe a necessidade de um funcionário/colaborador exclusivo para ficar visualizando/verificando as imagens 24 horas por dia, de maneira ininterrupta, sendo que o presente Edital não contempla tais custos. Entendemos portanto que o sistema de CFTV, será visualizado em modo local pela contratante. Está correto nosso entendimento? RESPOSTA DA ÁREA TÉCNICA:Não será exigido da contratada o monitoramento contínuo e em tempo real das imagens durante 24 (vinte e quatro) horas por dia, especialmente no período diurno. Durante o período noturno, a detecção de eventuais invasões ou ocorrências será realizada por meio dos sistemas de alarme e sensores instalados no local. Uma vez identificada e confirmada a ocorrência, caberá à contratada adotar as providências cabíveis, incluindo o acionamento dos órgãos de segurança pública ou demais autoridades competentes, quando necessário. A contratada deverá garantir o funcionamento ininterrupto do sistema de videomonitoramento, promovendo a gravação das imagens 24 (vinte e quatro) horas por dia e seu armazenamento pelo prazo estabelecido no Termo de Referência. Dessa forma, não será exigida a disponibilização de profissional dedicado ao acompanhamento permanente das imagens, permanecendo como obrigação da contratada a manutenção da operação, gravação, armazenamento e recuperação das imagens registradas, sempre que solicitado pela Contratante. QUESTIONAMENTO Nº 3: Em relação ao edital SP-PNCP-SP_Sao_Paulo-SECRETARIA_MUNICIPAL_DE_INOVACAO_E_TECNOLOGIA-PE-3_2026, verificamos que está sendo solicitado o fornecimento de 02 (dois) HDs de 96 TB cada. Gostaríamos de solicitar esclarecimento, pois não identificamos HD convencional com capacidade individual de 96 TB, o que pode gerar dúvida quanto à correta interpretação da especificação.Dessa forma, solicitamos que o órgão esclareça qual capacidade de armazenamento efetivamente pretende contratar, informando se a exigência de 96 TB se refere à capacidade total do conjunto de HDs, a um sistema de armazenamento composto por múltiplos discos, ou a outra configuração específica. O esclarecimento é necessário para que os licitantes possam formular suas propostas de forma correta e em condições de igualdade. RESPOSTA DA ÁREA TÉCNICA: A Secretaria Municipal de Inovação e Tecnologia não solicitou o equipamento citado, seja no Edital, seja no Termo de Referência. Trata-se, possivelmente, de um equívoco de interpretação do item 5 do Termo de Referência, o qual apenas lista os equipamentos já adquiridos pela Administração Pública, conforme transcrito abaixo: 5. Das especificações dos equipamentos e quantitativos5.1. Os equipamentos atualmente instalados no sistema de vigilância eletrônica do Centro Tecnológico e Logístico (CTL) são os seguintes: EQUIPAMENTOS INSTALADOS DESCRIÇÃOQTDEDVR 16 canais vídeo bnc e 1 canal de áudio bi-direcional BNC, 1080p-2mp, 2SATA 96tb cada), 1920x1080P: 12fps/c, 380mm1Ucase, suporta CVBS, 2 canaisIP 108p, 128 conexões remotas, interface de rede 10/100/1000Mbps, 1 UBS 2.0 e UBS 3.0, Encoder H264/H264+com 01HD de 1 tera. 1 Deste modo, permanecem inalterados os termos do Edital do Pregão Eletrônico nº 926345-3/2026. Nada mais havendo a tratar, lavrou-se a presente Ata, que vai assinada pela Pregoeira e pelos demais membros. Eu, JESSICA DE SOUZA BISPO LIMA, o digitei, lavrei e o conferi.\nAnexo I (Número do Documento SEI)\n163180780\nData de Publicação\n18/08/2026",
+  "tipo": "ato",
+  "titulo": "Referente: Pedido de Esclarecimento do Pregão Eletrônico nº 926345-3/2026 - Objeto: Contratação de empresa especializada na prestação de serviços de videomonitoramento eletrônico, com manutenção preventiva e corretiva, incluindo o fornecimento de peças originais do Sistema de Vigilância Eletrônica, ",
+  "unidade": "Comissão Permanente de Licitação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?9tMrhFMcYRTvExDZ2KiKdHd-A2YNVwsTwlZqdN3mcog8dySNU9sDW4Vbn_ESZa54u_pxScwPQ2TMjhmbqBoiH3E1I5i833RqWyGlML0kK1UuL7uWl5rKi9tSuk-fX4jW",
+  "url_pdf": null,
+  "valor": null
+}

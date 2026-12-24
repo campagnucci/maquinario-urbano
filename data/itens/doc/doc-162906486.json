@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra de hardware de informática pelo poder público, mas de baixo impacto para a população e sem componente de vigilância ou dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura do Butantã autorizou a compra direta de 18 unidades de SSD, um tipo de memória de armazenamento para computadores, por cerca de R$ 6,3 mil. É uma compra simples de equipamento de informática, sem sistemas de vigilância ou uso de dados pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:19-03:00",
+  "data": "2026-08-13",
+  "documento": "162906486",
+  "edicao": "Ano 71 / 202 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "notebook*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162906486",
+  "orgao_autor": "Subprefeitura do Butantã",
+  "referencia": "Outras (NP) · doc. 162906486 · Subprefeitura do Butantã",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAquisição de SSD\nSíntese (Texto do Despacho)\nProcesso: 6031.2026/0002514-9Objeto: Aquisição de SSD (Unidade de Estado Sólido) Despacho:I- À vista dos elementos contidos no presente, sobretudo a manifestação do Setor de Compras e no uso das atribuições que me foram conferidas pela Lei Municipal nº 13.399/02, com fulcro no artigo 75, II da Lei Federal 14.133/2021, regulamentada pelo Decreto Municipal nº 62.100/2022, HOMOLOGO a Dispensa Eletrônica nº 925066-14/2026 e AUTORIZO a contratação, por Dispensa de Licitação da empresa TWM SOLUÇÕES EM SUPRIMENTOS LTDA, CNPJ n° 62.925.921/0001-12, objetivando a aquisição de Item 01) 18(dezoito) unidades de SSD SATА Especificações Mínimas: Tipo: SSD (Unidade de Estado Sólido); Interface: SATA III (6 Gb/s); Capacidade mínima: 480 GB; Tipo de memória: NAND Flash; Fator de forma: 2.5\" (compatível com baias padrão para notebooks e desktops); Velocidade de leitura sequencial mínima: 450 MB/s; Velocidade de gravação sequencial mínima: 450 MB/s; Vida útil mínima: 100 TBW (terabytes gravados) - Marca Ceamere 480GB cujo valor unitário é de R$ 348,53(trezentos e quarenta e oito reais e cinquenta e tres centavos), perfazendo um total de R$ 6.273,54(seis mil, duzentos e setenta e três reais e cinquenta e quatro centavos).II - Em sequência AUTORIZO a emissão de Nota de Empenho no valor correspondente onerando a Dotação Orçamentária 50.10.04.126.4002.2.818.3.3.90.40.00.00.1.500.9001.0 do orçamento vigente.III- INDICO como fiscal do respectivo contrato o servidor Victor Davi Fernandes Martins Costa- RF 950.007.IV- PUBLIQUE-SE;V- À CAF /Supervisão de Finanças para publicação e demais providências\nAnexo I (Número do Documento SEI)\n162638556\nData de Publicação\n13/08/2026",
+  "tipo": "ato",
+  "titulo": "Processo: 6031.2026/0002514-9Objeto: Aquisição de SSD (Unidade de Estado Sólido) Despacho:I- À vista dos elementos contidos no presente, sobretudo a manifestação do Setor de Compras e no uso das atribuições que me foram conferidas pela Lei Municipal nº 13.399/02, com fulcro no artigo 75, II da Lei F",
+  "unidade": "Supervisão de Finanças",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Yirxb05y46Lu3L8JLWv0P9DDRf9239i5u8GiCLOvTbm-WCcxzfMvHjP4cWtRl6CGzO43x728hPKiVJ43doq7FEfjfXRrZxx1_q7n33aX-m7XJVYz_o-zVaa1x5m2GKkt",
+  "url_pdf": null,
+  "valor": null
+}

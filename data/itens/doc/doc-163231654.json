@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de câmeras de vigilância e armazenamento de imagens contratados pelo poder público, mas com alcance limitado a um único prédio da prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Inovação e Tecnologia esclareceu regras de uma licitação para contratar empresa que mantém câmeras de segurança no Centro Tecnológico e Logística. As imagens serão gravadas sem parar e guardadas por 30 dias em servidor remoto.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:36-03:00",
+  "data": "2026-08-18",
+  "documento": "163231654",
+  "edicao": "Ano 71 / 206 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "inovacao",
+      "camera*",
+      "videomonitoramento",
+      "sensor*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163231654",
+  "orgao_autor": "Secretaria Municipal de Inovação e Tecnologia",
+  "referencia": "Outras (NP) · doc. 163231654 · Secretaria Municipal de Inovação e Tecnologia",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nATA DE ESCLARECIMENTO E DELIBERAÇÃO\nSíntese (Texto do Despacho)\nReferente: Pedido de Esclarecimento do Pregão Eletrônico nº 926345-3/2026 - Objeto: Contratação de empresa especializada na prestação de serviços de videomonitoramento eletrônico, com manutenção preventiva e corretiva, incluindo o fornecimento de peças originais do Sistema de Vigilância Eletrônica, para atendimento das necessidades de segurança do Centro Tecnológico e Logística - CTL da Secretaria Municipal de Inovação e Tecnologia - SMIT. Interessado: Foccare Tecnologia em Segurança. - ATA DE ESCLARECIMENTO e DELIBERAÇÃO - Aos 17 (dezessete) dias do mês de agosto de 2026, na Cidade de São Paulo, a Pregoeira, com o apoio dos membros integrantes da Equipe de Apoio abaixo identificados, reuniu-se para apreciar o pedido de esclarecimento formulado por Foccare Tecnologia em Segurança, referente ao Edital do Pregão Eletrônico nº 926345-3/2026. Os pedidos de esclarecimentos apresentados são tempestivos e, após análise pela Pregoeira, com o apoio dos membros da Equipe de Apoio, e considerando a análise e manifestação da Unidade Técnica Requisitante, seguem abaixo os respectivos questionamentos e respostas: QUESTIONAMENTO Nº 1: Sobre o monitoramento de CFTV e Alarme: Consta no Termo de referência monitoramento 24 horas. Nesse caso, vocês precisam de um funcionário Exclusivo na central da Contratada visualizando as imagens do local a ser monitorado? Ou poderia ser uma ronda de todas as câmeras de períodos em períodos, como 01 em 01 hora por exemplo. RESPOSTA DA ÁREA TÉCNICA: Não será exigido da contratada o monitoramento contínuo e em tempo real das imagens durante 24 (vinte e quatro) horas por dia, especialmente no período diurno. Durante o período noturno, a detecção de eventuais invasões ou ocorrências será realizada por meio dos sistemas de alarme e sensores instalados no local. Uma vez identificada e confirmada a ocorrência, caberá à contratada adotar as providências cabíveis, incluindo o acionamento dos órgãos de segurança pública ou demais autoridades competentes, quando necessário. A contratada deverá garantir o funcionamento ininterrupto do sistema de videomonitoramento, promovendo a gravação das imagens 24 (vinte e quatro) horas por dia e seu armazenamento pelo prazo estabelecido no Termo de Referência. Dessa forma, não será exigida a disponibilização de profissional dedicado ao acompanhamento permanente das imagens, permanecendo como obrigação da contratada a manutenção da operação, gravação, armazenamento e recuperação das imagens registradas, sempre que solicitado pela Contratante. QUESTIONAMENTO Nº 2: Consta armazenamento das imagens por um período de 30dias. Vocês precisam da gravação de forma ininterrupta ou só por movimentação? Pergunto isso para definir o modelo do HD. RESPOSTA DA ÁREA TÉCNICA: A gravação deverá ser feita de forma ininterrupta e armazenada pelo prazo previsto no Termo de referência no item 6.12.\" 6.12. Armazenamento remoto de imagem. Gravação das imagens em um servidor seguro, com opção de armazenamento por 30 (trinta) dias, possibilitando sua recuperação a qualquer momento, por meio de solução que permita busca de imagem de segundos, minutos, horas e até dias anteriores.\" QUESTIONAMENTO Nº 3: Vocês possuem os modelos dos equipamentos instalados como DVR, Câmeras e Sensores? Ou só conseguiremos ter essa informação se for realizada a visita no local. RESPOSTA DA ÁREA TÉCNICA: Vide termo de referência em sei item 5. \"5. DAS ESPECIFICAÇÕES DOS EQUIPAMENTOS E QUANTITATIVOS\" Deste modo, permanecem inalterados os termos do Edital do Pregão Eletrônico nº 926345-3/2026. Nada mais havendo a tratar, lavrou-se a presente Ata, que vai assinada pela Pregoeira e pelos demais membros. Eu, JESSICA DE SOUZA BISPO LIMA, o digitei, lavrei e o conferi.\nAnexo I (Número do Documento SEI)\n163182780\nData de Publicação\n18/08/2026",
+  "tipo": "ato",
+  "titulo": "Referente: Pedido de Esclarecimento do Pregão Eletrônico nº 926345-3/2026 - Objeto: Contratação de empresa especializada na prestação de serviços de videomonitoramento eletrônico, com manutenção preventiva e corretiva, incluindo o fornecimento de peças originais do Sistema de Vigilância Eletrônica, ",
+  "unidade": "Comissão Permanente de Licitação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6LtbKmU0GsBl62hIEAHMZs0J6kO-Gbz5CIyhHKytKiMmlfgmjVNZEuk37iR-Q_ljS7fLiaeAa90VG9fJhhKfrZHh8vOZWYRvgm7-w_RRq0jMa2bm19UG-hKMwEYxdX6X",
+  "url_pdf": null,
+  "valor": null
+}

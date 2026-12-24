@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Está no radar porque muda quem administra a tecnologia e a base de dados pessoais de segurados e beneficiários, embora não crie nova coleta nem compartilhamento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O IPREM, instituto de previdência dos servidores municipais, reorganizou o setor de tecnologia e a divisão que cuida do cadastro de segurados e beneficiários. A nova estrutura passa a cuidar da segurança e da integridade desses dados pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:03:01-03:00",
+  "data": "2026-08-24",
+  "documento": "163536977",
+  "edicao": "Ano 71 / 212 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "aplicativo*",
+      "tecnologia da informacao",
+      "manutencao de sistema*",
+      "base de dados"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163536977",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "referencia": "Portaria · doc. 163536977 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA IPREM Nº 59, de 21 de agosto de 2026.\nDispõe sobre a reorganização administrativa do Departamento de Tecnologia da Informação e da Divisão de Gestão da Base Cadastral, e dá outras providências.\nO SUPERINTENDENTE DO INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE SÃO PAULO - IPREM, no uso das atribuições que lhe são conferidas por lei,\nCONSIDERANDO a necessidade de alinhar atribuições e processos de trabalho, com vistas a otimização da execução das atividades das áreas do Instituto;\nCONSIDERANDO a necessidade de implementar soluções objetivando a integridade e confiabilidade da base cadastral previdenciária, com a finalidade de subsidiar de forma mais qualificada a análise para fins atuariais, a elaboração de impactos financeiros e orçamentários e realização de projeções e outros estudos;\nCONSIDERANDO a importância da atualização da base de dados cadastrais como ferramenta de controle da massa de segurados e beneficiários, assegurando a qualificação dos estudos atuariais, bem como a necessidade preservar a integridade, qualidade e o lastro legal dos dados inseridos no cadastro dos segurados e beneficiários do RPPS do município de São Paulo;\nCONSIDERANDO que o Instituto deve observar as exigências estabelecidas para a manutenção da certificação do Pró-Gestão - Nível III, cujo manual prevê a relevância dos controles internos como o conjunto de políticas e procedimentos voltados a viabilização do alcance dos objetivos estratégicos e, dentre elas a gestão e controle dos dados cadastrais de segurados e beneficiários; e\nCONSIDERANDO, por fim, a necessidade de promover ajustes no fluxo do trabalho enquanto se promove estudos visando a revisão da estrutura organizacional do Instituto;\nRESOLVE:\nArt. 1º O Departamento de Tecnologia da Informação passa a integrar a estrutura da Coordenadoria de Administração e Finanças, mantidas as suas atuais atribuições legais.\n§ 1º Fica sob a atribuição do Departamento de Tecnologia da Informação promover ações destinadas à observância da política de tecnologia da informação, bem como assegurar a integridade e a segurança tecnológica da base de dados previdenciários do Regime Próprio de Previdência Social (RPPS) do Município de São Paulo.\n§ 2º O acervo, o pessoal e os recursos orçamentários e financeiros destinados à execução das atividades do Departamento de Tecnologia da Informação permanecem sob sua responsabilidade e a ele vinculados.\nArt. 2º A Divisão de Gestão da Base Cadastral passa a ser subordinada ao Departamento de Tecnologia da Informação, da Coordenadoria de Administração e Finanças.\n§ 1º A Divisão de Gestão da Base Cadastral tem as seguintes atribuições:\nI - desenvolver, organizar e aperfeiçoar instrumentos, rotinas e produtos institucionais voltados ao tratamento, à qualificação e à consolidação das bases de dados previdenciárias do IPREM, assegurando a consistência, a confiabilidade e a utilização adequada das informações para fins atuariais, administrativos, de controle e de tomada de decisão;\nII - realizar análises técnicas institucionais a partir das informações cadastrais, visando a subsidiar as áreas do Instituto na elaboração de estudos, relatórios e outros instrumentos, bem como identificar riscos, inconsistências e oportunidades de melhoria nos processos relacionados à base previdenciária;\nIII - estruturar e acompanhar a integração, a organização e a utilização das bases de dados previdenciárias, internas e externas, garantindo a observância das normas legais, a padronização das informações, a rastreabilidade dos dados e o suporte às demandas institucionais, aos órgãos de controle e às instâncias de governança do IPREM;\nIV - prestar suporte às áreas do Instituto quanto ao uso da base cadastral e no desenvolvimento, implantação e manutenção de sistemas, aplicativos ou outras soluções tecnológicas.\n§ 2º O acervo, o pessoal e os recursos orçamentários e financeiros necessários à execução das atividades da Divisão de Gestão da Base Cadastral permanecem sob sua responsabilidade e a ela vinculados.\n§ 3º Ficam preservadas as atribuições da Coordenadoria de Gestão de Benefícios previstas nos incisos II, III e IV do artigo 18 do Decreto nº 62.556, de 12 de julho de 2023.\nArt. 3º Ficam revogadas:\nI - Portaria IPREM nº 16, de 19 de março de 2024; e\nII - Portaria IPREM nº 61, de 15 de agosto de 2025.\nArt. 4º Esta Portaria entra em vigor na data de sua publicação.",
+  "tipo": "ato",
+  "titulo": "PORTARIA IPREM Nº 59, de 21 de agosto de 2026.",
+  "unidade": "Superintendência",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?tpGMzuasBxdhK5YirIa4Yc-MzloU1-W3lhp41G5eeQm_OeZgd3yrx05Gp-ziQ5M1B6dKyVIDhX-vvb9o8DK2bbhV9t8kD3vwYy8JkFrcbPlnQ2o1iRhf_6lYhJjEAEFp",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata-se de uma correção administrativa de datas em contrato de telefonia e conectividade, sem valor informado nem mudança no tipo de serviço, por isso a relevância é baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Fundação Paulistana de Educação e Tecnologia corrigiu as datas de um contrato com a operadora de telefonia TIM S/A. A vigência passa a ir de 7 de julho de 2026 a 6 de julho de 2027.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:42-03:00",
+  "data": "2026-08-19",
+  "documento": "163270207",
+  "edicao": "Ano 71 / 207 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163270207",
+  "orgao_autor": "Fundação Paulistana de Educação e Tecnologia",
+  "referencia": "Extrato · doc. 163270207 · Fundação Paulistana de Educação e Tecnologia",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo nº 8110.2026/0000214-3 - Contrato nº 03/FPTEC/2026.\nContratante: Fundação Paulistana de Educação e Tecnologia.\nContratada: TiM S/A, inscrita no CNPJ/MF sob nº 02.421.421/0001-11.\nOnde se lê: “Vigência: 01/07/2026 a 30/06/2027”, leia-se: “Vigência: 07/07/2026 a 06/07/2027”.",
+  "tipo": "ato",
+  "titulo": "Contratante: Fundação Paulistana de Educação e Tecnologia.",
+  "unidade": "Núcleo Administrativo",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?622s4TeuiCuTdhZYBMvrAYzMnjFO37HGE05xz41S4MUNi5lZabjKXYT_1vLSD-PykVr_6nVf0GDX1K1hakag-PwOunZtQgE20W_eECvALJlrSWrnZtUgzMZ-5RajhRT2",
+  "url_pdf": null,
+  "valor": null
+}

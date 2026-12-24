@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de telefonia e infraestrutura de rotina por meio de ata de registro de preços, sem vigilância, dados pessoais ou IA, por isso relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Cultura foi autorizada a contratar, por adesão a uma ata de preços já existente, serviços de telefonia fixa e ramais para a Biblioteca Mário de Andrade. Trata-se de telefonia de escritório, com quantidades adicionais de linhas, ramais e minutos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:53-03:00",
+  "data": "2026-08-21",
+  "documento": "163388897",
+  "edicao": "Ano 71 / 210 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digitais",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163388897",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho Autorização · doc. 163388897 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "PROCESSO: 6025.2026/0011022-4\nINTERESSADA: Secretaria Municipal de Cultura (SMC)\nASSUNTO: Autorização para acionamento adicional de Ata de Registro de Preços por órgão participante\nOBJETO: Prestação de Serviço Telefônico Fixo Comutado (STFC), por meio de entroncamentos SIP e serviços de discagem direta a ramal (DDR), serviços estes destinados ao tráfego de chamadas locais, de longa distância nacional e de longa distância internacional, entre as unidades da Prefeitura do Município de São Paulo (PMSP) e a rede pública de telefonia, com fornecimento de Central de Comunicação de Voz Híbrida, com DDR, em regime de locação, com serviço de instalação, gerenciamento e manutenção, visando atender às unidades da PMSP, em concordância com os normativos publicados pela ANATEL/UIT-T.\nDESPACHO\nI - À vista dos elementos contidos no presente processo, especialmente as manifestações da Divisão de Gestão de Atas de Registro de Preços (DGARP) apresentadas no documento SEI nº 163130749, e nos termos dos artigos 110 e 111 do Decreto Municipal nº 62.100/2022, no exercício da competência estabelecida pelo artigo 4º, inciso III, da Portaria nº 110/SEGES/2024, AUTORIZO o acionamento adicional da Ata de Registro de Preços nº 015/SEGES-COBES/2025, na condição de órgão participante. A referida Ata tem como detentor o Consórcio Algar Telecom e Método 9005/2025, inscrito no CNPJ nº 71.208.516/0001-74, integrado pelas empresas Algar Telecom S.A., líder do consórcio, inscrita no CNPJ nº 71.208.516/0001-74 com matriz em Minas Gerais e filial em Franca/SP sob o CNPJ nº 71.208.516/0119-66, e Método Telecomunicações e Comércio Ltda, inscrita no CNPJ nº 65.295.172/0001-85 com matriz em Minas Gerais e filial em São Paulo/SP sob o CNPJ nº 65.295.172/0006-90. A autorização é concedida à Secretaria Municipal de Cultura (SMC) para contratar conforme tabela abaixo informada pela área técnica no referido documento SEI:\nUNIDADE\n(Hospital, Coordenação etc.)\nENDEREÇO\n(rua, nº, bairro, cidade, estado, CEP)\nITENS\nQUANTIDADE A CONTRATAR\nSMC\nSMC/BIBLIOTECA MARIO DE ANDRADE\nRua da Consolação, 94\n1) Link SIP\n1*\n2) Canais SIP\n180*\n3) Ramais DDR\n783*\n4) Ramais analógicos sem aparelho\n0\n5) Ramais digitais com aparelho\n0\n6) Ramais IP sem aparelho\n614*\n7) Aparelhos telefônicos SIP Tipo 1\n174*\n8) Aparelhos telefônicos SIP Tipo 2\n0\n9) Configuração do equipamento PABX\nConfiguração 5*\n10) Minutos locais FIXO-FIXO (Mensal)\n59.750*\n11) Minutos locais FIXO-MÓVEL (Mensal)\n2.480*\n12) Minutos interestaduais FIXO-FIXO (Mensal)\n1.220*\n13) Minutos intraestaduais FIXO-FIXO (Mensal)\n1.190*\n14) Minutos interestaduais FIXO-MÓVEL (Mensal)\n1.050*\n15) Minutos intraestaduais FIXO-MÓVEL (Mensal)\n1.170*\n16) Minutos internacionais FIXO-FIXO (Mensal)\n0\n17) Minutos internacionais FIXO-MÓVEL (Mensal)\n0\n(*) Quantitativos adicionais\nII - Publique-se.\nIII - Após, encaminhe-se à SEGES/COBES/DGAS/DGARP/Atas para prosseguimento.",
+  "tipo": "ato",
+  "titulo": "Prestação de Serviço Telefônico Fixo Comutado (STFC), por meio de entroncamentos SIP e serviços de discagem direta a ramal (DDR), serviços estes destinados ao tráfego de chamadas locais, de longa distância nacional e de longa distância internacional, entre as unidades da Prefeitura do Município de S",
+  "unidade": "Coordenadoria de Gestão de Bens e Serviços",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?uKHXyaWu-buBrTzfOd4-YgAC08z0lzN7ZBzM4rf2C2SoCCyZceMROUS23zKGnCZtOy-qCcb7vrVOEl2fsATmtHUaP5TwT3NpFDp8jgKsUcS0Z7o6XGJdIz06CbEKb1FN",
+  "url_pdf": null,
+  "valor": null
+}

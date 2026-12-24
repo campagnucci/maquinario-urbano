@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Entra no radar só porque menciona cadastro de animais em sistema de informação, um componente tecnológico secundário em uma prorrogação de serviço veterinário.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde prorrogou por 12 meses um contrato com uma clínica veterinária para esterilizar cães e gatos de graça. O texto cita que os animais devem ser cadastrados no sistema de identificação SICAD, mas a compra em si não é de tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:24-03:00",
+  "data": "2026-08-14",
+  "documento": "162784171",
+  "edicao": "Ano 71 / 203 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistema de informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162784171",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 162784171 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2024/0091486-0, em especial da manifestação do Setor de Contratos e da Assessoria Jurídica desta pasta, fundamentado pelo artigo 107 da Lei Federal nº 14.133/21, AUTORIZO o Aditamento nº 02/2026 ao Termo de Contrato Nº 118/2024/SMS-1/CONTRATOS (112134264), firmado entre a entidade CENTRO MEDICO VETERINARIO PETS HEALTH LTDA, inscrita no CNPJ sob o n°. 17.894.881/0001-34, credenciada no EDITAL DE CREDENCIAMENTO Nº 02/2024/COSAP/SMS, Processo SEI n° 6018.2024/0054881-3, cujo objeto é promover gratuitamente à população de todas as regiões do Município de São Paulo, de acordo com as diretrizes, locais e calendário definidos pela Coordenadoria de Saúde e Proteção ao Animal Doméstico (COSAP) e Coordenadoria de Vigilância em Saúde (COVISA), ações de esterilização cirúrgica de cães e gatos, com realização de inscrição prévia dos interessados, emissão do Registro Geral do Animal (RGA), identificação por microchip com o devido cadastro no Sistema de Identificação e Controle de Animais Domésticos (SICAD), ou sistema de informação similar que venha a ser implantado pela prefeitura, em todos os animais atendidos, excetuando os já identificados, e orientação quanto à guarda responsável e zoonoses de relevância em saúde pública por meio de mutirões, sem caráter de exclusividade, para fins de prorrogar o ajuste, por mais 12 (doze) meses, a partir de 09/10/2026, com valor mensal estimado de R$ 20.172,36 (vinte mil cento e setenta e dois reais e trinta e seis centavos), perfazendo o valor total global da pretendida prorrogação de R$ 242.068,32 (duzentos e quarenta e dois mil sessenta e oito reais e trinta e dois centavos).\nII. As despesas onerarão a Dotação Orçamentária n° 84.22.10.304.4015.2.522.3.3.90.39.00.00.1.500.9001, tendo sido emitida a Nota de Reserva nº 55.039/2026 (161902436).\nIII. Publique-se.\nIV. No ato da formalização do aditivo, deverá ser exigida da contratada, caso necessário, a apresentação atualizada dos documentos elencados no artigo 68 da Lei Federal nº 14.133/2021.\nV. Após, à SMS/CFO.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2024/0091486-0, em especial da manifestação do Setor de Contratos e da Assessoria Jurídica desta pasta, fundamentado pelo artigo 107 da Lei Federal nº 14.133/21, AUTORIZO o Aditamento nº 02/2026 ao Termo de Contrato Nº 118/2024/SMS-1/CONTRATOS (1121342",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?WASFpiqGF1FbTmOuRDQSug9nhQrpyoho7MgLaVsPkL26XcvI0QWJhVyVpkB71BBhdbsbI5CLyGCYd9_L52AIp5oOTlZjewwNUysOtTW4WV_fBehdRnIrP-ZM7Z-tN3Qe",
+  "url_pdf": null,
+  "valor": null
+}

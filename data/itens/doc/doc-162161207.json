@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra comum de equipamentos de escritório, com impacto pequeno para a população, mas entra no radar por ser uma contratação de TI da prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura esclareceu um edital de computadores e monitores e manteve a exigência de uma saída de áudio no monitor. A empresa questionou essa exigência, mas o órgão respondeu que ela é necessária para ligar fones ao equipamento.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:01:33-03:00",
+  "data": "2026-08-03",
+  "documento": "162161207",
+  "edicao": "Ano 71 / 191 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "digital",
+      "computador*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162161207",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Comunicado (NP) · doc. 162161207 · Secretaria de Governo Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Comunicado (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nPEDIDO DE ESCLARECIMENTO 2 A Torino Informática Ltda, interessada em participar do edital em epígrafe, vem através deste solicitar esclarecimento quanto ao entendimento do edital.QUESTIONAMENTOS:Questionamento 01 - Item 01Ao analisar as especificações técnicas do item referente ao monitor, verificamos a exigência de saída de áudio integrada ao equipamento.Contudo, observamos que o Termo de Referência/Edital não estabelece requisitos normalmente associados à utilização de recursos multimídia do monitor, tais como alto-falantes (speakers) integrados, webcam incorporada, microfone ou demais funcionalidades de comunicação audiovisual.As demais características especificadas indicam tratar-se de um monitor corporativo para exibição de imagens.Nesse contexto, entendemos que a exigência de saída de áudio pode não guardar relação direta com a finalidade do equipamento descrito, uma vez que a mera disponibilização de uma saída de áudio no monitor não agrega funcionalidade prática quando não há previsão de recursos multimídia associados.Dessa forma, visando assegurar o correto entendimento das especificações e a ampla competitividade do certame, entendemos que será aceito monitor sem a saída de áudio atendendo os demais requisitos pois a exigência de saída de áudio decorreu de equívoco material na elaboração das especificações, podendo ser desconsiderada para fins de atendimento do item. Está correto nosso entendimento? RESPOSTA:Em resposta ao Questionamento 01 - Item 01, referente à exigência de saída de áudio (3.5mm) no monitor, informamos que não assiste razão ao entendimento apresentado, mantendo-se a exigência pelas razões a seguir.A exigência não decorre de equívoco material na elaboração das especificações, mas de necessidade técnica deliberada e contextualizada. O Termo de Referência prevê dois tipos de estação de trabalho. No Item 2 (computador tipo torre), o monitor é posicionado ao lado do gabinete, com pleno acesso às suas interfaces, razão pela qual a saída de áudio não foi exigida naquele item. Já o Item 1 prevê a fixação do gabinete ao monitor em padrão VESA (item 3.1.14.18), o que dificulta o acesso direto às portas do microcomputador. Nesse cenário, a saída de áudio integrada ao monitor constitui o meio prático de conexão de fones e dispositivos de áudio, atendendo, inclusive, à base de usuários que utiliza fones com conector P2 (3.5mm).Registre-se que as interfaces HDMI e DisplayPort exigidas (itens 3.1.14.10 e 3.1.14.11) transportam áudio digital embarcado no sinal de vídeo, sendo a saída de áudio do monitor o meio de reprodução desse sinal em dispositivos externos, não pressupondo, portanto, alto-falantes integrados ao monitor.A distinção de tratamento entre os dois itens do Termo de Referência evidencia a intencionalidade e o critério técnico da exigência, afastando a alegação de equívoco material. Trata-se, ademais, de característica amplamente disponível no mercado, ofertada por diversos fabricantes, não configurando restrição indevida à competitividade.Diante do exposto, mantém-se a exigência da saída de áudio (3.5mm) para o item 1, nos termos originais do Termo de Referência.\nAnexo I (Número do Documento SEI)\n162158619\nData de Publicação\n03/08/2026",
+  "tipo": "ato",
+  "titulo": "PEDIDO DE ESCLARECIMENTO 2 A Torino Informática Ltda, interessada em participar do edital em epígrafe, vem através deste solicitar esclarecimento quanto ao entendimento do edital.QUESTIONAMENTOS:Questionamento 01 - Item 01Ao analisar as especificações técnicas do item referente ao monitor, verificam",
+  "unidade": "Departamento de Compras, Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?eax85UhxuieCREt3-AWfsuPcCqznT_P8z2y0X1nJnjU4GUxPKCCGKIUXJd0l_wCGOvghCdkY3whNjMqKT5NyujlpBsjEGqO-jpFJXUjwdKux6igD0Npis_f1YWXGzaba",
+  "url_pdf": null,
+  "valor": null
+}

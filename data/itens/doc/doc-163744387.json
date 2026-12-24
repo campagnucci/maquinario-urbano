@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "A decisão do TCM suspende uma compra de tecnologia de grande valor pela prefeitura, e a denúncia questiona a publicidade do processo e as regras que podem favorecer um único fornecedor.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município suspendeu uma licitação da ADE Sampa de cerca de R$ 24,5 milhões para contratar serviços de nuvem da Amazon (AWS). A decisão atende a denúncias de falta de transparência, restrição à concorrência e exigências consideradas excessivas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:03:13-03:00",
+  "data": "2026-08-26",
+  "documento": "163744387",
+  "edicao": "Ano 71 / 215 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163744387",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "[TCM] Despacho de Conselheiro · doc. 163744387 · Tribunal de Contas do Município",
+  "secao": "Atos do TCM-SP",
+  "status": "Publicado",
+  "subtipo": "[TCM] Despacho de Conselheiro",
+  "texto": "DESPACHO DO CONSELHEIRO RELATOR ROBERTO BRAGUIM\ne-TCM 011586/2026\nInteressado(s): Agência São Paulo de Desenvolvimento - Ade Sampa.\nReferência: s/n\nAssunto: Denúncia anônima com pedido de medida cautelar de suspensão do certame da Agência São Paulo de Desenvolvimento - ADE SAMPA - Processo SEI nº: 8710.2026/0000576-4. (Demanda 20260249).\nNotificado(s): Diretor-Presidente da Agência São Paulo de Desenvolvimento - Ade Sampa - Renan Marino Vieira e o Presidente da Comissão de Seleção - Marcus Vinicius Braga Teixeira da Silva.\nAdvogado(s): s/n\nObservações: Pede-se o uso das referências relevantes acima.\nTrata-se de Denúncia, com pedido de medida cautelar de suspensão do Certame, formulada perante este Tribunal, em face da Concorrência Presencial nº 010/2026, promovida pela Agência São Paulo de Desenvolvimento - ADESAMPA, cujo objeto consiste na contratação de serviços em nuvem AWS, com valor teto informado de R$ 24.567.997,33.\nAlega o Denunciante, em síntese, que: (a) o acesso ao processo SEI estaria impedido, em violação ao princípio da publicidade, impedindo o controle social dos atos preparatórios e das pesquisas de preço; (b) irregular uso do formato presencial para o Certame, que cria barreira geográfica artificial para afastar concorrentes e limitar a disputa; (c) houve escolha exclusiva de provedor sem justificativa, direcionando o objeto exclusivamente para o ambiente Amazon Web Services (AWS); (d) há desproporcionalidade quantitativa do banco de horas, volume este que não apresenta nexo operacional com as atividades-fim da agência; (e) há suspeita de desvio de finalidade por meio de triangulação orçamentária (\"ata de aluguel\") para custear, de forma oculta e sem licitação própria, demandas tecnológicas de outros órgãos municipais; (f) o Edital exigiu Patrimônio Líquido (PL) mínimo de R$ 2.456.799,73, representando o teto máximo de 10% do valor estimado, inabilitando concorrentes aptos tecnicamente, mas com outras estruturas societárias; (g) a exigência de comprovação de 10 oportunidades registradas na AWS Partner Central no status Launched, que é métrica comercial interna de pipeline de vendas de uma corporação privada (Amazon), viola a isonomia e a impessoalidade, medindo faturamento privado e não aptidão técnica de engenharia; (h) agrupamento de 30 perfis distintos (de arquitetos seniores a suporte básico) em um lote único viola o princípio da competitividade e abre margem para \"jogo de planilhas\" na execução.\nAo final, requer a suspensão do Certame e a intimação da ADESAMPA para justificativas.\nPreliminarmente, insta consignar que, apesar do anonimato expressamente requerido, o Denunciante trouxe em suas alegações elementos mínimos de verossimilhança, bem como dados descritivos do fato narrado, possibilitando a realização de diligências preliminares por este Tribunal. Assim, em homenagem ao direito de petição, consagrado pelo artigo 5º, inciso XXXIV, alínea “a”[1] , da Constituição Federal, aliado à função constitucional deste Órgão de Controle, conheço a Denúncia ora em exame.\nEm juízo de cognição sumária, entendo presente a plausibilidade dos apontamentos trazidos na inicial que demandam análise da área técnica deste Tribunal, bem como justificativas da entidade responsável, especialmente quanto à motivação para a adoção da forma presencial, à publicidade dos documentos essenciais da contratação, à escolha ou eventual restrição a determinado provedor de nuvem, à necessidade e proporcionalidade do quantitativo de horas técnicas previsto, à adequação das exigências econômico-financeiras e técnicas e à pertinência do agrupamento do objeto em lote único.\nAssim, diante do exposto, considerando a relevância dos questionamentos formulados e a necessidade de resguardar a competitividade, a isonomia entre os licitantes, a publicidade do procedimento e o interesse público, vislumbro, nesse momento, a presença do fumus boni iuris e do periculum in mora, motivo pelo qual vejo-me compelido a DETERMINAR a Suspensão “Ad Cautelam” da Concorrência Presencial nº 010/2026 da Agência São Paulo de Desenvolvimento - Ade Sampa, notadamente para obstar a assinatura de contratos decorrentes da Ata Registro de Preços nº 09/2026, ou na fase em que se encontrar, com fundamento no artigo 196 do Regimento Interno deste Tribunal, até nova análise deste Tribunal, de modo a evitar riscos e prejuízos ao Erário e a eventuais interessados.\nCom cópia deste Despacho, encaminhe-se Ofício à Agência São Paulo de Desenvolvimento - Ade Sampa, na pessoa de seu Diretor-Presidente, bem como à Comissão de Licitação responsável, para ciência, adoção das medidas imediatas de suspensão e apresentação dos esclarecimentos cabíveis no prazo de até 05 (cinco) dias.\nPublique-se.\n[1] [1] XXXIV - são a todos assegurados, independentemente do pagamento de taxas:\na) o direito de petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder;",
+  "tipo": "ato",
+  "titulo": "Denúncia anônima com pedido de medida cautelar de suspensão do certame da Agência São Paulo de Desenvolvimento - ADE SAMPA - Processo SEI nº: 8710.2026/0000576-4. (Demanda 20260249).",
+  "unidade": "Unidade Técnica de Ofícios",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?AnmSbevz-xdlTGxLL8eWuMQKK3I2xOzUpucDgw7NnZy8QX4Oq1UZdllmbYFh1KFJXjJ6sayHlxuHj37UjSDFFwEj0n-4DcUciPGjbNGz38VkarC2o5lp6vbE0ynLH42c",
+  "url_pdf": null,
+  "valor": null
+}

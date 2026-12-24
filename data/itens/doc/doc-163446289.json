@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra de serviços de TI pelo poder público, mas de rotina, de valor baixo e sem mudança de regras, dados ou serviços para a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Cohab-SP autorizou o pagamento de R$ 67,9 mil em reajustes atrasados de um contrato de suporte de TI, que mantém sistemas, redes e um data center onde ficam guardados documentos do órgão. Trata-se de pagamento por serviço já prestado entre 2023 e 2025.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:03:07-03:00",
+  "data": "2026-08-25",
+  "documento": "163446289",
+  "edicao": "Ano 71 / 214 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "informatica",
+      "TIC",
+      "tecnologia da informacao",
+      "data center"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163446289",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorizatório · doc. 163446289 · Companhia Metropolitana de Habitação",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "DESPACHO AUTORIZATÓRIO\n1. À vista do constante no Processo SEI nº [7610.2026/0003394-0], em especial as manifestações da Gerência de Informática, notadamente o(s) documento(s) SEI [163337325] e [163269888], e o parecer jurídico referencial [163365263] que acolho, RATIFICO as despesas no valor de R$ 67.942,68 (sessenta e sete mil novecentos e quarenta e dois reais e sessenta e oito centavos), em favor de EMPRESA DE TECNOLOGIA DA INFORMACAO E COMUNICACAO DO MUNICIPIO DE SAO PAULO PRODAMSP SA, inscrita no CNPJ sob nº 43.076.702/0001-61, referente ao pagamento dos reajustes não aplicados à época devida, relacionados ao Contrato Nº 086/2021 e seus aditamentos, cujo objeto é a prestação de serviços técnicos especializados Sustentação de Tecnologia da Informação e Comunicação (Sustentação de TIC), para serviços de sistemas de Informação, Redes e Conectividades, Serviços de Comunicação e Data Center, que permitem o armazenamento e disponibilização de documentos geridos pela COHAB-SP, visando atender as necessidades Companhia, das competências 2023 a 2025, e RECONHEÇO ditas despesas como efetivamente ocorridas, para os fins do disposto nos artigos 2º e 3º do Decreto nº 57.630/2017.\n2. À Gerência de Planejamento e Controle Financeiro para publicação deste despacho e adoção das providências subsequentes, ficando, desde já, ATESTADA, a regularidade do procedimento para a solicitação de abertura de crédito adicional suplementar no elemento de “Despesas de Exercícios Anteriores”, na Dotação Orçamentária nº 83.10.16.126.4001.2171.33909200.09.1.501.9001.1.\n3. Após ultimadas as providências atinentes ao procedimento de abertura de crédito adicional suplementar tratado no item 2 supra, AUTORIZO a emissão das competentes notas de empenho em favor das empresas identificadas no item 1 acima, onerando a mesma dotação orçamentária informada no item 2 supra, procedendo-se aos pagamentos das quantias mencionadas no item 1 acima, nos termos já autorizados, ratificados e reconhecidos, adotando-se as cautelas de praxe.\"",
+  "tipo": "ato",
+  "titulo": "1. À vista do constante no Processo SEI nº [7610.2026/0003394-0], em especial as manifestações da Gerência de Informática, notadamente o(s) documento(s) SEI [163337325] e [163269888], e o parecer jurídico referencial [163365263] que acolho, RATIFICO as despesas no valor de R$ 67.942,68 (sessenta e s",
+  "unidade": "DIFIN/Gerência de Planejamento e Controle Financeiro",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?UnEEHPTCHbiS6zY19lXyblwGdWfkQGgebAB1wnRsskHvJ1wNBzeR48ibnFHR11bO07AgGJzfaTNyjqtfnmNMkjtsu2ux1Z9MVGkmOsFbqwq6sesPqj0sD_ctzy68vaSa",
+  "url_pdf": null,
+  "valor": null
+}

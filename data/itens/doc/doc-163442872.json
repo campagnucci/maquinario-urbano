@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de tecnologia da informação da prefeitura, mas a revogação não muda serviços nem dados de quem vive na cidade e não traz detalhes sobre o motivo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura cancelou uma licitação para contratar uma solução de computador para organizar papéis antigos, transformá-los em arquivos digitais e localizar informações. O ato não dá detalhes do motivo além de \"conveniência administrativa\".",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:53-03:00",
+  "data": "2026-08-21",
+  "documento": "163442872",
+  "edicao": "Ano 71 / 210 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digitais",
+      "inovacao",
+      "TIC",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163442872",
+  "orgao_autor": "Secretaria Municipal de Inovação e Tecnologia",
+  "referencia": "Revogação (NP) · doc. 163442872 · Secretaria Municipal de Inovação e Tecnologia",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Revogação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nPROCESSO ADMINISTRATIVO ELETRÔNICO: 6023.2025/0000482-0EDITAL DE PREGÃO ELETRÔNICO n° 90006/2025, republicado posteriormente como Pregão Eletrônico nº 90001/SMIT/2026.CRITÉRIO DE JULGAMENTO: MENOR PREÇO GLOBAL DESPACHO 1. À vista dos elementos constantes no presente processo administrativo, cujo objeto é Registro de Preços para futura e eventual contratação de solução integrada para processamento e otimização de dados não estruturados, transformação de registros analógicos em bases digitais, preservação de ativos informacionais, migração assistida de suportes físicos para ambientes estruturados e recuperação inteligente de informações, para a Prefeitura Municipal de São Paulo - Secretaria Municipal de Inovação e Tecnologia - SMIT, processado pela Subcomissão Especial de Contratações em Tecnologia da Informação e Comunicação - SCEC-1/TIC, estabelecida pela Comissão Permanente de Contratação - CPC, instituída pela Portaria n. 022/SMIT/2025, da qual atuou como Pregoeiro, para condução da disputa e dos demais atos em meio eletrônico, o servidor Maikon Alves Lopes dos Santos, RF n. 928.869, DECLARO REVOGADO o Pregão Eletrônico nº 90006/2025, republicado posteriormente como Pregão Eletrônico nº 90001/SMIT/2026, seu Edital e anexos, com fundamento no art. 71, Inc. II, da Lei nº 14.133/21, por motivos de conveniência administrativa. 2. PUBLIQUE-S.\nAnexo I (Número do Documento SEI)\n163313199\nData de Publicação\n21/08/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO ADMINISTRATIVO ELETRÔNICO: 6023.2025/0000482-0EDITAL DE PREGÃO ELETRÔNICO n° 90006/2025, republicado posteriormente como Pregão Eletrônico nº 90001/SMIT/2026.CRITÉRIO DE JULGAMENTO: MENOR PREÇO GLOBAL DESPACHO 1. À vista dos elementos constantes no presente processo administrativo, cujo obj",
+  "unidade": "Supervisão de Licitações e Compras",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?mZP5cxHf3ZZzKONsJgL0NTzYM_0rZCpD1r7gUxfb8OxrVLs0vZ523mEQr0XwQDbRs4iQmoXdaCf1MBS5Y-nIwZvESTEhpNXZ2jIj3Z_kln_dm1e5N3PU1F-Mo_IJ5CDV",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI do poder público, mas se limita a licenças comuns de sistema operacional e de programas de escritório, sem mudar dados, vigilância ou serviços ao público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Hospital do Servidor aditou um contrato com a Prodam para trocar servidores Windows e incluir 10 licenças do Office 365, ao custo de R$ 18.464,64. O valor total do contrato passa a R$ 4,7 milhões.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:48-03:00",
+  "data": "2026-08-20",
+  "documento": "163327220",
+  "edicao": "Ano 71 / 209 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163327220",
+  "orgao_autor": "Hospital do Servidor Público Municipal",
+  "referencia": "Extrato de Aditamento (NP) · doc. 163327220 · Hospital do Servidor Público Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\nnº 094/2023\nContratado(a)\nEMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n43.076.702/0001-61\nData da Assinatura\n0\nPrazo do Contrato\n0\nTipo do Prazo\nDia\nSíntese (Texto do Despacho)\nPROCESSO SEI Nº 6210.2023/0002223-6 I - À vista dos elementos constantes no procedimento administrativo em tela, no uso das atribuições conferidas no artigo 4º, da Lei Municipal 13.766/2004, considerando a manifestação da Assessoria Jurídica desta Autarquia, que acolho pelos próprios fundamentos, e, com fulcro no artigo 124, inciso I, alínea \"a\" e artigo 125 da Lei Federal nº 14.133/21, AUTORIZO a formalização de Aditivo Contratual para acréscimo e supressão de quantitativos ao Termo de Contrato nº 094/2023, firmado com a empresa EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A., CNPJ 43.076.702/0001-61, correspondendo a supressão do Servidor Windows Tipo C não gerenciado, com a alteração qualitativa pelo Servidor Windows C gerenciado e o acréscimo quantitativo de 10 licenças Office 365 Executive E1 sendo o valor do aditamento de R$ 18.464,64, passando o valor mensal para R$ 395.128,03 e o valor total do contrato para R$ 4.741.536,36 (quatro milhões, setecentos e quarenta e um mil quinhentos e trinta e seis reais e trinta e seis centavos), conforme informação da Divisão de Tecnologia da Informação e manifestação favorável da Sra. Diretora do Departamento de Gestão Administrativa, onerando-se a dotação 02.10.126.4001.2.171.3.3.90.40.00, pela Nota de Reserva nº 3359/2026, efetuada de forma proporcional ao exercício financeiro.II - Publique-se.III - Após, encaminhar a Seção de Controle de Notas de Empenho para as providências pertinentes.IV - Após, à Divisão de Administração de Contratos para providências quanto a lavratura do Termo Aditivo, conforme minuta.\nData de Publicação\n19/08/2026\nÍntegra do Contrato (Número do Documento SEI)\n163265470",
+  "tipo": "ato",
+  "titulo": "PROCESSO SEI Nº 6210.2023/0002223-6 I - À vista dos elementos constantes no procedimento administrativo em tela, no uso das atribuições conferidas no artigo 4º, da Lei Municipal 13.766/2004, considerando a manifestação da Assessoria Jurídica desta Autarquia, que acolho pelos próprios fundamentos, e,",
+  "unidade": "Superintendência",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BZVJgbFKlpV_fyASfATs4rg5RWQh5FREUcpl_DZJCDjNnS3A5taHscbezKxvWWJtwN_Pj--3u05-TkDcoiaG6oYTFju6z7hvHzRUhph2XNNgzO1OGTztur3BT0CfABpQ",
+  "url_pdf": null,
+  "valor": null
+}

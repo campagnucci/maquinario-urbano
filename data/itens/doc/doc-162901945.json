@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de penalidade aplicada pela prefeitura a um contrato de plataforma digital e aplicativo de serviço público, com indicadores de qualidade (SLA) não atingidos, o que mostra como a fiscalização de tecnologia é feita, embora o valor da multa seja pequeno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda multou em R$ 77,58 a empresa Ribeiro Tecnologia por falhas no aplicativo e na plataforma de solicitação de veículos. Em 78% das viagens houve algum problema, e a qualidade do serviço ficou muito abaixo do mínimo contratual.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:19-03:00",
+  "data": "2026-08-13",
+  "documento": "162901945",
+  "edicao": "Ano 71 / 202 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "aplicativo*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162901945",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "original": {
+    "texto": "Principal\nEspecificação de Outras\nATOS E DESPACHOS DA DIRETORA DA DIVISÃO DE COMPRAS E CONTRATOS\nSíntese (Texto do Despacho)\nATOS E DESPACHOS DA DIRETORA DA DIVISÃO DE COMPRAS E CONTRATOS APENAÇÃO Nº AP.17.010.0048/2026 PROCESSO DE CONTRATAÇÃO SEI 6017.2025/0043550-0 PROCESSO DE PENALIDADE SEI 6017.2026/0045373-0 CONTRATANTE: SECRETARIA MUNICIPAL DA FAZENDA - CNPJ: 46.392.130/0001-18 CONTRATADA: RIBEIRO TECNOLOGIA LTDA - CNPJ: 48.779.248/0001-29 CONTRATO SF Nº 19/2025 ASSUNTO: Aplicação de penalidade referente à NOTIFICAÇÃO DE PENALIDADE n° 41/2026 - DICOM DESPACHO: I - À vista dos elementos constantes nestes autos de processo, e pela competência delegada no artigo 5º da Portaria SF nº 78 de 27 de março de 2019, APLICO à RIBEIRO TECNOLOGIA LTDA - CNPJ: 48.779.248/0001-29, as seguintes penalidades: PENALIDADE: multa de R$ 77,58 (setenta e sete reais e cinquenta e oito centavos). DESCRIÇÃO DO FATO: I) indisponibilidade do sistema (plataforma web e aplicativo) para solicitação de veículos, em 1 (uma) ocasião, impossibilitando o usuário de requisitar o serviço e obrigando-o a utilizar meios próprios para dar continuidade à diligência; II) indisponibilidade de veículos para atendimento, em 24 (vinte e quatro) ocasiões. Total de irregularidades correspondeu a 25 (vinte e cinco) ocorrências em 32 (trinta e duas) viagens, ou seja, 78,13% das viagens apresentaram algum tipo de inconformidade. Assim, o indicador de qualidade (SLA) atingiu apenas 21,88%, percentual extremamente inferior ao mínimo contratualmente exigido. ITEM CONTRATUAL VIOLADO: Descumprimento do item 5.1.4 do Termo de Referência que trata do nível de qualidade do serviço - SLA quando for igual ou inferior a 75% (setenta e cinco por cento); PREVISÃO CONTRATUAL DA PENALIDADE: [Termo de Contrato] Cláusula Décima - item 10.6, alínea \"h\"- multa de 7% (sete por cento), sobre o valor mensal do ajuste, por descumprimento do item 5.1.4 do Termo de Referência que trata do nível de qualidade do serviço - SLA quando for igual ou inferior a 75% (setenta e cinco por cento). As penalidades são independentes e a aplicação de uma não exclui a de outras. II - Dessa forma, fica intimada a Empresa, em sendo de seu interesse, receber vistas do processo administrativo e apresentar recurso, no prazo de 15 dias úteis, a contar da publicação deste, após o qual, sem interposição de recurso ou denegado seu provimento, o presente procedimento seguirá para a execução da penalidade aplicada, nos termos do art. 153, § 1º, incisos II e III, do Decreto Municipal nº 62.100/2022. Ressaltamos que o recurso administrativo deverá ser encaminhado em vias originais e recepcionado até o prazo limite estabelecido mediante apresentação no setor de Protocolo no horário de atendimento das 9h às 17h, situado na Praça do Patriarca, 59 - Centro - São Paulo - SP ou recepcionado, tempestivamente, nesta Divisão, através do e-mail: dicomequipe@sf.prefeitura.sp.gov.br .Caso seja ratificada a penalidade de multa, o respectivo valor será cobrado, conforme ordem preferencial: por dedução de eventuais pagamentos contratuais pendentes, por execução da garantia prestada e/ou por meio de documento de arrecadação (DAMSP) que será disponibilizado ao pagamento mediante solicitação por e-mail: dicomequipe@sf.prefeitura.sp.gov.br.\nAnexo I (Número do Documento SEI)\n162809145\nData de Publicação\n13/08/2026",
+    "titulo": "ATOS E DESPACHOS DA DIRETORA DA DIVISÃO DE COMPRAS E CONTRATOS APENAÇÃO Nº AP.17.010.0048/2026 PROCESSO DE CONTRATAÇÃO SEI 6017.2025/0043550-0 PROCESSO DE PENALIDADE SEI 6017.2026/0045373-0 CONTRATANTE: SECRETARIA MUNICIPAL DA FAZENDA - CNPJ: 46.392.130/0001-18 CONTRATADA: RIBEIRO TECNOLOGIA LTDA - "
+  },
+  "referencia": "Outras (NP) · doc. 162901945 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nATOS E DESPACHOS DA DIRETORA DA DIVISÃO DE COMPRAS E CONTRATOS\nSíntese (Texto do Despacho)\nATOS E DESPACHOS DA DIRETORA DA DIVISÃO DE COMPRAS E CONTRATOS APENAÇÃO Nº AP.17.010.0048/2026 PROCESSO DE CONTRATAÇÃO SEI 6017.2025/0043550-0 PROCESSO DE PENALIDADE SEI 6017.2026/0045373-0 CONTRATANTE: SECRETARIA MUNICIPAL DA FAZENDA - CNPJ: 46.392.130/0001-18 CONTRATADA: RIBEIRO TECNOLOGIA LTDA - CNPJ: 48.779.248/0001-29 CONTRATO SF Nº 19/2025 ASSUNTO: Aplicação de penalidade referente à NOTIFICAÇÃO DE PENALIDADE n° 41/2026 - DICOM DESPACHO: I - À vista dos elementos constantes nestes autos de processo, e pela competência delegada no artigo 5º da Portaria SF nº 78 de 27 de março de 2019, APLICO à RIBEIRO TECNOLOGIA LTDA - CNPJ: 48.779.248/0001-29, as seguintes penalidades: PENALIDADE: multa de R$ 77,58 (setenta e sete reais e cinquenta e oito centavos). DESCRIÇÃO DO FATO: I) indisponibilidade do sistema (plataforma web e aplicativo) para solicitação de veículos, em 1 (uma) ocasião, impossibilitando o usuário de requisitar o serviço e obrigando-o a utilizar meios próprios para dar continuidade à diligência; II) indisponibilidade de veículos para atendimento, em 24 (vinte e quatro) ocasiões. Total de irregularidades correspondeu a 25 (vinte e cinco) ocorrências em 32 (trinta e duas) viagens, ou seja, 78,13% das viagens apresentaram algum tipo de inconformidade. Assim, o indicador de qualidade (SLA) atingiu apenas 21,88%, percentual extremamente inferior ao mínimo contratualmente exigido. ITEM CONTRATUAL VIOLADO: Descumprimento do item 5.1.4 do Termo de Referência que trata do nível de qualidade do serviço - SLA quando for igual ou inferior a 75% (setenta e cinco por cento); PREVISÃO CONTRATUAL DA PENALIDADE: [Termo de Contrato] Cláusula Décima - item 10.6, alínea \"h\"- multa de 7% (sete por cento), sobre o valor mensal do ajuste, por descumprimento do item 5.1.4 do Termo de Referência que trata do nível de qualidade do serviço - SLA quando for igual ou inferior a 75% (setenta e cinco por cento). As penalidades são independentes e a aplicação de uma não exclui a de outras. II - Dessa forma, fica intimada a Empresa, em sendo de seu interesse, receber vistas do processo administrativo e apresentar recurso, no prazo de 15 dias úteis, a contar da publicação deste, após o qual, sem interposição de recurso ou denegado seu provimento, o presente procedimento seguirá para a execução da penalidade aplicada, nos termos do art. 153, § 1º, incisos II e III, do Decreto Municipal nº 62.100/2022. Ressaltamos que o recurso administrativo deverá ser encaminhado em vias originais e recepcionado até o prazo limite estabelecido mediante apresentação no setor de Protocolo no horário de atendimento das 9h às 17h, situado na Praça do Patriarca, 59 - Centro - São Paulo - SP ou recepcionado, tempestivamente, nesta Divisão, através do e-mail: dicomequipe@sf.prefeitura.sp.gov.br .Caso seja ratificada a penalidade de multa, o respectivo valor será cobrado, conforme ordem preferencial: por dedução de eventuais pagamentos contratuais pendentes, por execução da garantia prestada e/ou por meio de documento de arrecadação (DAMSP) que será disponibilizado ao pagamento mediante solicitação por e-mail: dicomequipe@sf.prefeitura.sp.gov.br.\nAnexo I (Número do Documento SEI)\n162809145\nData de Publicação\n13/08/2026",
+  "tipo": "ato",
+  "titulo": "Atos e despachos da diretora da divisão de compras e contratos apenação nº ap.17.010.0048/2026 processo de contratação sei 6017.2025/0043550-0 processo de penalidade sei 6017.2026/0045373-0 contratante: secretaria municipal da fazenda - CNPJ: 46.392.130/0001-18 contratada: ribeiro tecnologia ltda - ",
+  "unidade": "Equipe",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?pLmOwUtz9xFSrHn3Br0zcoitZfHJtAZI3qKv2679x6V-kQl901MZJIjOh4QPs55oumn1NYQc5qNCJ7KYp64ot1rEHRilnL-5lJxQRv0Z6MsG4v6tjCtFSu9qEGZwB6SO",
+  "url_pdf": null,
+  "valor": null
+}

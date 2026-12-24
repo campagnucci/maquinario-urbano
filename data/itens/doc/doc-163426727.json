@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma contratação nova de infraestrutura de dados e segurança digital do poder público, que vai mexer com onde e como as informações do órgão ficam guardadas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas da Cidade de São Paulo contratou a empresa JGL Tecnologia por R$ 2,4 milhões para montar e cuidar de um novo centro de dados por 36 meses. O serviço inclui migração de dados e mudanças na segurança e na rede.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:48-03:00",
+  "data": "2026-08-20",
+  "documento": "163426727",
+  "edicao": "Ano 71 / 209 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "hardware",
+      "data center"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163426727",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 163426727 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n32/2026\nContratado(a)\nJGL TECNOLOGIA LTDA.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n46.039.003/0001-30\nData da Assinatura\n19/08/2026\nPrazo do Contrato\n36\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO CONTRATO Nº 32/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: JGL TECNOLOGIA LTDA. CNPJ: 46.039.003/0001-30 OBJETO DO CONTRATO: Fornecimento de solução Integrada de Data Center, com serviço de instalação, configuração, suporte, monitoramento, assistência técnica de hardware existente, migração de dados, readequação de infraestrutura de rede e de segurança, treinamento e garantia pelo período de 36 (trinta e seis) meses e serviço de banco de horas pelo período de 36 (trinta e seis) meses. VALOR CONTRATUAL: R$ 2.431.129,23 DOTAÇÕES: 10.10.01.126.4001.2171.3390.40 / 77.10.01.126.4002.2.818.3390.40 PROCESSO TC/004836/2026 PRAZO DE VIGÊNCIA: 36 (trinta e seis) meses DATA DA ASSINATURA: 19/08/2026\nData de Publicação\n20/08/2026\nÍntegra do Contrato (Número do Documento SEI)\n163426189",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO CONTRATO Nº 32/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: JGL TECNOLOGIA LTDA. CNPJ: 46.039.003/0001-30 OBJETO DO CONTRATO: Fornecimento de solução Integrada de Data Center, com serviço de instalação, configuração, suporte, monitoramento, ",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?QsHl7NK0zBAiKmvr3hXkYC1XztIiqMeTZmDm1nMnBcGnviPYY2Rt2_N8Tw4EfXevnwR9rwYItqHwWxZ75PJvTUfPNYSI2nTdmrKvZunkcRjlJVMiH2SUqXmHSsvKtB1x",
+  "url_pdf": null,
+  "valor": null
+}

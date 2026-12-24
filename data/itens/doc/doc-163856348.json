@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata da governança da proteção de dados pessoais por um órgão de segurança, o que interessa ao observatório, mas é um ato administrativo de designação sem efeito direto sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana escolheu um servidor para cuidar do uso de dados pessoais no órgão, com um substituto para os períodos de ausência. Os contatos dele devem ficar públicos no site da secretaria.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:03:27-03:00",
+  "data": "2026-08-28",
+  "documento": "163856348",
+  "edicao": "Ano 71 / 217 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163856348",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Portaria · doc. 163856348 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria Secretaria Municipal de Segurança Urbana nº 105 de 26 de agosto de 2026\nDesigna o Encarregado pelo Tratamento de Dados Pessoais no âmbito da Secretaria Municipal de Segurança Urbana\nJuliana Lopes Bussacos, Secretária Municipal de Segurança Urbana, no uso de suas atribuições legais e regulamentares,\nCONSIDERANDO o disposto nos Arts. 23, III, e 41 da Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD) e nos Arts. 5º e 10, I, do Decreto Municipal nº 59.767/2020, que estabelecem a obrigatoriedade de indicação de Encarregado pelo Tratamento de Dados Pessoais pelos órgãos e entidades da Administração Pública Municipal,\nRESOLVE:\nArt. 1º Designar Geovane Matias de Lima Junior - RF: 886.017.3, como Encarregado pelo Tratamento de Dados Pessoais no âmbito desta Secretaria Municipal de Segurança Urbana.\nParágrafo único. Nas ausências, impedimentos, vacâncias e demais afastamentos legais do Encarregado, a função será exercida por Alessandro Lopes Soares - RF 856.643.7, como substituto.\nArt. 2º Cabe ao encarregado as competências previstas no art. 6º do Decreto nº 59.767, de 2020.\nArt. 3º A identidade e as informações de contato do Encarregado e de seu substituto deverão ser divulgadas publicamente no sítio eletrônico da Secretaria Municipal de Segurança Urbana.\nArt. 4º Fica revogada a Portaria 80 SMSU-GAB/2026 (159965695)\nArt. 5° Esta Portaria entrará em vigor na data de sua publicação.",
+  "tipo": "ato",
+  "titulo": "Portaria Secretaria Municipal de Segurança Urbana nº 105 de 26 de agosto de 2026",
+  "unidade": "Gabinete do Secretário",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?uREA6rTzLDOXcnDFTPo5h5k8ztttmrB6DLxJpXzZOyqrgDh04Y6OByk5zqU54oQrujFmedj5d5bT3tx6YEyGBpkpXEq9yRUTXmSOjB3lGsULm_ZAs-3sFiCaSnYle0Sd",
+  "url_pdf": null,
+  "valor": null
+}

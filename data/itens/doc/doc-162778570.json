@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de equipamentos de TI pelo poder público, mas trata-se de aluguel de computadores comuns e reajuste de valor, sem componente de dados, vigilância ou IA.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Instituto de Previdência Municipal reajustou em R$ 28,3 mil o aluguel de notebooks e monitores da empresa EMC Tecnologia, que passa a custar R$ 54 mil por mês. É um ajuste de preço de equipamento de escritório, sem mudança nos serviços ao cidadão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:09-03:00",
+  "data": "2026-08-11",
+  "documento": "162778570",
+  "edicao": "Ano 71 / 200 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica",
+      "notebook*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162778570",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "referencia": "Extrato · doc. 162778570 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo SEI nº 6310.2023/0002544-1\nTermo de Contrato nº 23/IPREM/2023\nCNPJ da Contratante nº 47.109.087/0001-01\nContratante: Instituto de Previdência Municipal de São Paulo - IPREM-SP\nContratada: EMC Tecnologia Ltda\nCNPJ da Contratada nº 22.261.093/0001-40\nObjeto do Contrato: Prestação de serviços de locação de equipamentos de informática (Notebook e Monitor), de acordo com as especificações e condições constantes do Anexo II do Edital.\nObjeto do Apostilamento: Reajuste definitivo do Termo de Contrato nº 23/IPREM/2023 (doc. SEI nº 092451692), conforme demonstrativo de cálculo de reajuste (doc. SEI nº 162070174), sendo: 5,414288% do período de 01/01/2026 a 06/12/2026 (última data de aniversário do contrato), passando o valor mensal do contrato para R$ 54.024,82 (cinquenta e quatro mil vinte e quatro reais e oitenta e dois centavos).\nValor do Apostilamento: O valor total do reajuste necessário é de R$ 28.318,35 (vinte e oito mil trezentos e dezoito reais e trinta e cinco centavos) referente ao período de 01/01/2026 a 06/12/2026 (última data de aniversário do contrato), passando o valor mensal do contrato para R$ 54.024,82 (cinquenta e quatro mil vinte e quatro reais e oitenta e dois centavos), conforme demonstrativo (doc. SEI nº 162070174) e Informação do Setor de Custos e Empenhos (doc. SEI nº 162077022).\nDotação Orçamentária: 03.10.09.126.4001.2171.3.3.90.40.00.00.1.500.9001",
+  "tipo": "ato",
+  "titulo": "Prestação de serviços de locação de equipamentos de informática (Notebook e Monitor), de acordo com as especificações e condições constantes do Anexo II do Edital.",
+  "unidade": "Divisão de Gestão Administrativa",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?S11H6wVK-M-jngFr-D8_9XDls3qU79xw2pkQ5VIQPqhYRsWwnVRyvFsJJOUhXAz3Lzk5EZ-MDFReTu71Bt7DOt69Gh6E5aX5TIKRXtWcc8I6aVsMNOmgbRlIalq9N60v",
+  "url_pdf": null,
+  "valor": null
+}

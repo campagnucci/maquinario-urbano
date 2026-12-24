@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de câmeras e armazenamento de imagens ligados à plataforma municipal Smart Sampa, o que tem efeito real, mas limitado, sobre vigilância e dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Inovação e Tecnologia esclareceu dúvidas de uma licitação para contratar monitoramento remoto de 13 câmeras de segurança de um de seus centros, com imagens guardadas por 30 dias em servidor remoto. O esclarecimento também mantém a conexão dessas câmeras à plataforma Smart Sampa.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:36-03:00",
+  "data": "2026-08-18",
+  "documento": "163232264",
+  "edicao": "Ano 71 / 206 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "inovacao",
+      "nuvem",
+      "camera*",
+      "videomonitoramento",
+      "Smart Sampa"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163232264",
+  "orgao_autor": "Secretaria Municipal de Inovação e Tecnologia",
+  "referencia": "Outras (NP) · doc. 163232264 · Secretaria Municipal de Inovação e Tecnologia",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nATA DE ESCLARECIMENTO E DELIBERAÇÃO\nSíntese (Texto do Despacho)\nReferente: Pedido de Esclarecimento do Pregão Eletrônico nº 926345-3/2026 - Objeto: Contratação de empresa especializada na prestação de serviços de videomonitoramento eletrônico, com manutenção preventiva e corretiva, incluindo o fornecimento de peças originais do Sistema de Vigilância Eletrônica, para atendimento das necessidades de segurança do Centro Tecnológico e Logística - CTL da Secretaria Municipal de Inovação e Tecnologia - SMIT. Interessado: Thiago de Sousa. - ATA DE ESCLARECIMENTO e DELIBERAÇÃO - Aos 17 (dezessete) dias do mês de agosto de 2026, na Cidade de São Paulo, a Pregoeira, com o apoio dos membros integrantes da Equipe de Apoio abaixo identificados, reuniu-se para apreciar o pedido de esclarecimento formulado por Thiago de Sousa, referente ao Edital do Pregão Eletrônico nº 926345-3/2026. Os pedidos de esclarecimentos apresentados são tempestivos e, após análise pela Pregoeira, com o apoio dos membros da Equipe de Apoio, e considerando a análise e manifestação da Unidade Técnica Requisitante, seguem abaixo os respectivos questionamentos e respostas: QUESTIONAMENTO Nº 1: O \"Monitoramento remoto das câmeras - 24 horas\" será contínuo 24h/dia, 365 dias/ano ou apenas quando houver disparo do alarme? RESPOSTA DA ÁREA TÉCNICA: O serviço de monitoramento deverá ser prestado de forma contínua (24 horas por dia, 365 dias por ano ? ou 366 dias em anos bissextos), observando a divisão operacional descrita nos itens 6.9 e 6.10 do Termo de Referência: \"Item 6.9: Monitoramento por imagem durante 12 (doze) horas noturnas. Havendo detecção de situação de risco, a CONTRATADA deverá acionar imediatamente a CONTRATANTE e/ou a Polícia Militar, adotando as providências cabíveis.\" \"Item 6.10: Monitoramento por alarme durante 24 (vinte e quatro) horas. Havendo acionamento ou situação de risco, deverão ser seguidos os mesmos protocolos de comunicação e atendimento imediato. QUESTIONAMENTO Nº 2: O \"Armazenamento remoto de imagem\" por 30 dias deverá ser realizado em plataforma na \"nuvem\"? RESPOSTA DA ÁREA TÉCNICA: O armazenamento das imagens deverá ser realizado de forma remota, em servidor seguro, garantindo a retenção e a recuperação integral dos dados gravados pelo período mínimo de 30 (trinta) dias, nos termos do item 6.12 do Termo de Referência: \"6.12. Armazenamento remoto de imagem. Gravação das imagens em um servidor seguro, com opção de armazenamento por 30 (trinta) dias, possibilitando sua recuperação a qualquer momento, por meio de solução que permita busca de imagem de segundos, minutos, horas e até dias anteriores.\" QUESTIONAMENTO Nº 3:Todas as 13 câmeras deverão estar conectadas à plataforma \"Smart Sampa\"? Caso não, especifique quantas. RESPOSTA DA ÁREA TÉCNICA: Todas as unidades/equipamentos/câmeras abrangidos pela contratação deverão atender integralmente às especificações técnicas descritas no Edital e em seus Anexos. QUESTIONAMENTO Nº 4: Por conta da conexão ao Smart Sampa e para atender o item 6.11 do Termo de Referência, a empresa habilitada deverá comprovar que é homologada pela Prefeitura de São Paulo? RESPOSTA DA ÁREA TÉCNICA: As condições de participação observam estritamente as regras estabelecidas no Edital e no Termo de Referência. Não poderão participar do certame as empresas que incorram nas vedações legais ou que estejam sob sanção de impedimento de licitar e contratar ou declaração de inidoneidade, nos termos previstos na Lei Federal nº 14.133/2021 (Art. 14 e Art. 156, III e IV) e nas normas municipais correlatas. Deste modo, permanecem inalterados os termos do Edital do Pregão Eletrônico nº 926345-3/2026. Nada mais havendo a tratar, lavrou-se a presente Ata, que vai assinada pela Pregoeira e pelos demais membros. Eu, JESSICA DE SOUZA BISPO LIMA, o digitei, lavrei e o conferi.\nAnexo I (Número do Documento SEI)\n163183067\nData de Publicação\n18/08/2026",
+  "tipo": "ato",
+  "titulo": "Referente: Pedido de Esclarecimento do Pregão Eletrônico nº 926345-3/2026 - Objeto: Contratação de empresa especializada na prestação de serviços de videomonitoramento eletrônico, com manutenção preventiva e corretiva, incluindo o fornecimento de peças originais do Sistema de Vigilância Eletrônica, ",
+  "unidade": "Comissão Permanente de Licitação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?EPehz3Q-PapLF_4so-2EPjP_aRqS7xugoUwr5J-rbChutAMTnG6gL7qRCFRdCcmWpQ95oahjfjUHnrLkmwMAUeQIFJKKGsLY4fnPpWDaU-TXY6nJWqsbUjTsVWqqSr35",
+  "url_pdf": null,
+  "valor": null
+}

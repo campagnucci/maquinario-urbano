@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "educação"
+    ],
+    "justificativa": "Trata de contratação de conectividade para a rede municipal de educação, com efeito real nas escolas, mas sem mudança de regra nem coleta ampla de dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Educação está contratando internet de fibra óptica dedicada para escolas e unidades administrativas da rede. Um comunicado também responde a um questionamento de uma empresa sobre a licitação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:01:45-03:00",
+  "data": "2026-08-05",
+  "documento": "162379052",
+  "edicao": "Ano 71 / 193 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "suporte tecnico",
+      "conectividade"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162379052",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Comunicado (NP) · doc. 162379052 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Comunicado (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nCOMUNICADO LICITAÇÃOA Secretaria Municipal de Educação de São Paulo, através de sua Coordenadoria de Compras - Núcleo de Licitação e Contratos, comunica o que segue: EDITAL Nº 90009/SME/2026 - PREGÃO ELETRÔNICO N.º: 302/2026 - PROCESSO ELETRÔNICO nº 6016.2026/0041315-5 - Contratação de empresa especializada para a prestação de serviços de conectividade à Internet, por meio do fornecimento, implantação, operação e suporte de enlaces de acesso à Internet com tecnologia IP Dedicado, utilizando infraestrutura de fibra óptica, destinados ao atendimento das Unidades Administrativas e Unidades Educacionais da Secretaria Municipal de Educação do Município de São Paulo, contemplando a garantia de banda, disponibilidade, níveis mínimos de serviço (SLA), monitoramento, suporte técnico e demais recursos necessários à continuidade e ao adequado funcionamento dos serviços institucionais. COMUNICADO II Em análise ao questionamento II tempestivo apresentada pela empresa FAZ EDUCAÇÃO E TECNOLOGIA LTDA, o Núcleo Técnico, SME/COPED/DIEFEM, se manifesta conforme integra do documento SEI nº 162378424.\nAnexo I (Número do Documento SEI)\n162378424\nData de Publicação\n05/08/2026",
+  "tipo": "ato",
+  "titulo": "COMUNICADO LICITAÇÃOA Secretaria Municipal de Educação de São Paulo, através de sua Coordenadoria de Compras - Núcleo de Licitação e Contratos, comunica o que segue: EDITAL Nº 90009/SME/2026 - PREGÃO ELETRÔNICO N.º: 302/2026 - PROCESSO ELETRÔNICO nº 6016.2026/0041315-5 - Contratação de empresa espec",
+  "unidade": "Núcleo de Licitação e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?PJkM6MuucUMnOpuQs0aC3jf3eHHe7yYY8J5dNwiQQ0hyoyq45wyuVBJti8JPrwrm2ckVlwrgHpXFiOfHxG6hCw65aw_f9VC_GHLFhDmm4KZYRBOllSSLUclwu4Im_erV",
+  "url_pdf": null,
+  "valor": null
+}

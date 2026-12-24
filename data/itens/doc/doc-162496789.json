@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata da contratação de um sistema de software que organiza como a prefeitura planeja e acompanha obras, o que tem efeito real, mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura renovou por 12 meses o contrato de manutenção do sistema GEOINFRA, usado pelas subprefeituras para gerenciar informações de obras e infraestrutura da cidade. O valor é de R$ 6,4 milhões, e o trabalho de melhorias do sistema foi encerrado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:01:50-03:00",
+  "data": "2026-08-06",
+  "documento": "162496789",
+  "edicao": "Ano 71 / 195 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162496789",
+  "orgao_autor": "Secretaria Municipal das Subprefeituras",
+  "referencia": "Extrato de Aditamento (NP) · doc. 162496789 · Secretaria Municipal das Subprefeituras",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n115/SMSUB/COGEL/2024\nContratado(a)\nINTELICITY INFORMÁTICA RASTREAMENTO E TELEMETRIA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n46.124.583/0001-63\nData da Assinatura\n05/08/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nFica prorrogado o Termo de Contrato Nº 115/SMSUB/COGEL/2024 em 12 (doze) meses, contados a partir de 06/08/2026 , com previsão de encerramento em 05/08/2027 .A presente prorrogação restringe-se aos serviços tecnológicos de Manutenção e Sustentação do Sistema GEOINFRA (Grupo A) , restando encerradas, em caráter definitivo, as atividades relativas ao Grupo B - Evolução do Sistema , em razão da conclusão da etapa de desenvolvimento e implementação de melhorias sistêmicas.O valor total do contrato será de R$ 6.417.624,96 (seis milhões, quatrocentos e dezessete mil, seiscentos e vinte e quatro reais e noventa e seis centavos), onerando adotação orçamentária nº 12.00.12.10.15.126.4001.2.1713.3.90.40.0000.1.500.9001.0,por meio da Nota de Empenho nº 82.698/2026\nData de Publicação\n06/08/2026\nÍntegra do Contrato (Número do Documento SEI)\n162496736",
+  "tipo": "ato",
+  "titulo": "Fica prorrogado o Termo de Contrato Nº 115/SMSUB/COGEL/2024 em 12 (doze) meses, contados a partir de 06/08/2026 , com previsão de encerramento em 05/08/2027 .A presente prorrogação restringe-se aos serviços tecnológicos de Manutenção e Sustentação do Sistema GEOINFRA (Grupo A) , restando encerradas,",
+  "unidade": "Divisão de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LTSVe05WoBlDrEE6Mnv0lf-4LBL3M2zudKxaSKP-LSUEjZ3J8puVT4q-YHisy7U9l9Gc-99XZFM_JkaQ4JStHmBgQjfRlLEpy2g2VhxgE_1L_ExllOVNydk_uuHg-Tq9",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de uma compra pública de equipamento tecnológico (drones), que pode gerar imagens da cidade, mas o despacho não detalha o uso nem o valor, então o efeito é limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Cultura rejeitou um recurso e manteve a vitória da empresa Drone Air no Lote 1 do Edital 90008/2026. O texto não informa para que os drones serão usados nem o valor do contrato.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:42-03:00",
+  "data": "2026-08-19",
+  "documento": "163305270",
+  "edicao": "Ano 71 / 207 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "drone*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163305270",
+  "orgao_autor": "Secretaria Municipal de Cultura e Economia Criativa",
+  "referencia": "Recurso (NP) · doc. 163305270 · Secretaria Municipal de Cultura e Economia Criativa",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Recurso (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nI - Tendo em vista o noticiado nos autos do processo administrativo n. 6025.2026/0007462-7 e o disposto no art. 145 e seguintes do Decreto Municipal nº 62.100/22 e Lei Federal 14.133/21, com base nas Informações (161214196, 162126229 e 162255080), no Parecer Jurídico (162286673), conforme delegação de competência pela Portaria nº 04/SMC-G/2026 , Rejeito o Recurso interposto sob SEI n. 160941740 e MANTENHO à decisão do Termo de julgamento (160894724) que declarou vencedora do Lote 1 a empresa DRONE AIR COMÉRCIO E SERVIÇOS TECNOLÓGICOS LTDA, inscrita no CNPJ nº 39.935.802/0001-29, do Edital nº 90008/2026 (157285536).\nArquivo (Número do documento SEI):\n162289055\nData de Publicação\n19/08/2026",
+  "tipo": "ato",
+  "titulo": "I - Tendo em vista o noticiado nos autos do processo administrativo n. 6025.2026/0007462-7 e o disposto no art. 145 e seguintes do Decreto Municipal nº 62.100/22 e Lei Federal 14.133/21, com base nas Informações (161214196, 162126229 e 162255080), no Parecer Jurídico (162286673), conforme delegação ",
+  "unidade": "Núcleo de Publicação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?0oKTfLHbvje8HS96LuMh_O8nl2wG8C1jxU2efLxh8jjq7yABKJ8y2GFET6vsbOvlrE97CANxpFbEl24hWeBF6vdnxo21hXxf0MbPAa-Jw6gjy9UuCtc2gWIgpoOHuHyj",
+  "url_pdf": null,
+  "valor": null
+}

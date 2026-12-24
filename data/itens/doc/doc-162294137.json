@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de compra de serviços de nuvem e sistemas de TI do poder público com componentes de segurança e integração, mas sem valor informado e sem indicação de dados pessoais ou vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Agência São Paulo de Desenvolvimento autorizou a abertura de uma concorrência para contratar empresas que cuidem de servidores e sistemas na nuvem da Amazon (AWS). Os serviços incluem montagem, automação, segurança e manutenção de ambientes digitais usados pela agência.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:01:38-03:00",
+  "data": "2026-08-04",
+  "documento": "162294137",
+  "edicao": "Ano 71 / 192 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "nuvem",
+      "computacao em nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162294137",
+  "orgao_autor": "Agência São Paulo de Desenvolvimento",
+  "referencia": "Despacho Autorização · doc. 162294137 · Agência São Paulo de Desenvolvimento",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "São Paulo, 03 de agosto de 2026.\nPROCESSO Nº 8710.2026/0000576-4\nASSUNTO: Edital de Concorrência Presencial nº 010/2026 - SISTEMA DE REGISTRO DE PREÇOS - Registro de Preços para a eventual e futura contratação de empresa especializada para prestação de serviços técnicos profissionais em computação em nuvem pública, com foco em ambiente Amazon Web Services - AWS, contemplando arquitetura de soluções, implantação e configuração de ambientes, automação de infraestrutura, desenvolvimento de integrações, sustentação técnica, observabilidade, segurança, governança, otimização de custos, documentação e transferência de conhecimento.\n1. Trata o presente de proposta de Edital de Concorrência com vistas à contratação de empresa especializada para prestação de serviços técnicos profissionais em computação em nuvem pública, com foco em ambiente Amazon Web Services - AWS, contemplando arquitetura de soluções, implantação e configuração de ambientes, automação de infraestrutura, desenvolvimento de integrações, sustentação técnica, observabilidade, segurança, governança, otimização de custos, documentação e transferência de conhecimento, conforme especificações e quantidades constantes no Termo de Referência e Edital em doc. 162288796 e doc. 162270997, que ora aprovamos.\n2. Diante do exposto nos autos, em especial o parecer jurídico (doc. SEI! nº 162286928), esta Diretoria Executiva, com fulcro no artigo 26, inciso VII, do Estatuto da Agência São Paulo de Desenvolvimento - ADE SAMPA (ratificado pelo Decreto Municipal nº 54.661, de 5 de dezembro de 2013), AUTORIZA os trâmites necessários à publicação do edital nos termos do Regulamento Interno de Compras, Contratações, Alienações e Parcerias - RICCAP e das legislações municipais e federais aplicáveis.\n3. Ficam os funcionários abaixo indicados para compor a Comissão de Seleção para o presente certame:\nPresidência do certame\nTitular: Marcus Vinicius Braga Teixeira da Silva - Agente de contratação\nSuplente: Mariana Beatriz Silveira de Oliveira - Agente de contratação\nEquipe de Apoio\nTitular: Erika Ribeiro de Paula - Agente de contratação\nSuplente: Flavia Pereira de Siqueira Marques - Agente de contratação\nEquipe Técnica:\nTitular: Everton Prates - Gerente\nTitular: Brunno Cesar Molinaro - Coordenador\nAtenciosamente,",
+  "tipo": "ato",
+  "titulo": "Edital de Concorrência Presencial nº 010/2026 - SISTEMA DE REGISTRO DE PREÇOS - Registro de Preços para a eventual e futura contratação de empresa especializada para prestação de serviços técnicos profissionais em computação em nuvem pública, com foco em ambiente Amazon Web Services - AWS, contempla",
+  "unidade": "Gabinete",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?KpMVZu3gOHlWJUIfPrWTZP3cQCShbRpVepFNGjGc41Tt9q48_j7H7gCbmN8QtrJpYwBku7tj0WtMsgfM-JDswRl6Z6qgp6gcyMPh4A6ZBeEF5xZqb6RLvfI_tuizxt9B",
+  "url_pdf": null,
+  "valor": null
+}

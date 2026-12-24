@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de contratação de serviço de apoio a um sistema digital do poder público, mas é um valor pequeno e de rotina, sem efeito direto sobre os direitos ou dados dos moradores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Spcine autorizou um gasto de R$ 46,8 mil com uma pessoa física para apoiar o uso do sistema eletrônico de processos (SEI) pelos setores de tecnologia, difusão e games, ao longo de nove meses. É um serviço de apoio operacional, sem mudança de regras ou novos dados coletados da população.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:13-03:00",
+  "data": "2026-08-12",
+  "documento": "162824361",
+  "edicao": "Ano 71 / 201 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162824361",
+  "orgao_autor": "Empresa de Cinema e Audiovisual de São Paulo",
+  "referencia": "Despacho Autorizatório · doc. 162824361 · Empresa de Cinema e Audiovisual de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "INTERESSADO: EMPRESA DE CINEMA E AUDIOVISUAL DE SÃO PAULO S.A. - SPCINE\nASSUNTO: Emissão Nota de Empenho - Contratação 63.178.459 ALEXANDRE DE BRITO NASCIMENTO\nD E S P A C H O\nI - À vista dos elementos contidos no presente processo, em especial as informações em docs 162139924, 162145479 e 162148631, que adoto como razão de decidir observadas as formalidades legais e cautelas de estilo com fundamento na Lei Federal nº Lei Federal nº 4.320/64 e Decreto n.º 64.904/2026, com fundamento no artigo 2º, I e II, da Lei Municipal nº 15.929/2013 em especial, a manifestação da Assessoria Jurídica desta Pasta, 162803232, para cobertura das despesas AUTORIZO a emissão de Nota de Empenho Global no valor total de R$ 46.800,00 (quarenta e seis mil e oitocentos reais), em favor de 63.178.459 ALEXANDRE DE BRITO NASCIMENTO, inscrita no CNPJ sob nº 63.178.459/0001-08, para o período de 09 (nove) meses, cujo objeto é a prestação de serviços de suporte técnico-administrativo e operacional especializado para acompanhamento e operacionalização de processos no Sistema Eletrônico de Informações (SEI), com foco nas demandas dos setores de Tecnologia, Difusão e Games da Spcine, conforme proposta 162155764 e cronograma físico-financeiro 162148404 sendo que para o presente exercício, no valor de R$ 20.800,00 (vinte mil e oitocentos reais), onerando a dotação orçamentária 13.392.4032.6.702.3.3.90.39.00.05.2.702.8019. 1 e demais empenhamentos e cancelamentos que vierem a ocorrer, o restante onerando a dotação do exercício subsequente, respeitado o princípio da anualidade.\nII. O controle da execução será pelos servidores Leandro Finotti Pardi - RF 439913, como gestor, Lívia Fusco Rodrigues - RF 348797, como fiscal titular e Guilherme Antonio Merisio Sebastião - RF 493854 - como suplente.\nIII - PUBLIQUE-SE; encaminhando-se, a seguir, à SPCINE/DINC, para adoção das providências subsequentes cabíveis e após à SPCINE/CONT.\nEmiliano Zapata / Luan Felipe da Silva\nDiretor Executivo / Diretor Executivo",
+  "tipo": "ato",
+  "titulo": "Emissão Nota de Empenho - Contratação 63.178.459 ALEXANDRE DE BRITO NASCIMENTO",
+  "unidade": "Diretoria de Inovação e Negócios Criativos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?S2rtBP-s4jfjL3kH8izPQWDs1DMAN8P36v-T1nmF-d8Y6gFuO1fAiLYfygExneluJgwOnKHZ-lHwL0kRaH2Gg6BB_cvk2YHiQ7kwzlNWT9wDWB2U63qWf5IyV8ez9FSv",
+  "url_pdf": null,
+  "valor": null
+}

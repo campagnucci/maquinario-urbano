@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata-se do desenvolvimento de um sistema de software da previdência municipal, que muda a forma como o órgão gerencia um processo, embora o aditivo não altere valores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Instituto de Previdência Municipal (IPREM) contratou a PRODAM para criar um novo sistema de compensação previdenciária, usado para cuidar de pedidos de compensação entre regimes de previdência. Este aditivo apenas remaneja horas de trabalho entre etapas do projeto, sem mudar o valor nem o total de horas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:01:33-03:00",
+  "data": "2026-08-03",
+  "documento": "162194593",
+  "edicao": "Ano 71 / 191 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162194593",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "referencia": "Outras (NP) · doc. 162194593 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nReadequar/redistribuir as quantidades de horas previstas na proposta\nSíntese (Texto do Despacho)\nProcesso SEI nº 6310.2023/0002601-4Termo de Contrato nº 19/IPREM/2023Contratante: Instituto de Previdência Municipal de São Paulo - IPREM Contratada: Empresa de Tecnologia da Informação e Comunicação do Municipio de São Paulo - PRODAM-SP S/ACNPJ/MF nº 43.076.702/0001-61Objeto: Prestação de Serviços Técnicos Especializados de Tecnologia da Informação, para construir um Novo Sistema com Tecnologia Moderna e o Gerenciamento do Processo de Compensação Previdenciária - COMPREV, conforme detalhado nos documentos Visão de Negócio - Fase I - versão 1.2.5 e Fase II - versão 1.1Aditivo nº 02: Readequar/redistribuir as quantidades de horas previstas na proposta PC-IPREM-230126-9 v1.2, de acordo com a necessidade de atendimento ao escopo dos pacotes envolvidos, sem alteração da quantidade total de horas contratadas pelo contrato nº 019/IPREM/2023 e, até o seu vencimento em 17/12/2026Valor do Aditivo: Sem alteração dos valores contratadosData da Assinatura: 31/07/2026\nAnexo I (Número do Documento SEI)\n161889863\nData de Publicação\n03/08/2026",
+  "tipo": "ato",
+  "titulo": "Processo SEI nº 6310.2023/0002601-4Termo de Contrato nº 19/IPREM/2023Contratante: Instituto de Previdência Municipal de São Paulo - IPREM Contratada: Empresa de Tecnologia da Informação e Comunicação do Municipio de São Paulo - PRODAM-SP S/ACNPJ/MF nº 43.076.702/0001-61Objeto: Prestação de Serviços ",
+  "unidade": "Divisão de Gestão Administrativa",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?qgS47qtSEszDZ9AT53oQFmlH25tlmEhlhoGFNhVFctCcWdLm3vuwJLcpjj7dN-Mp0vFkBfuG5FP9cLY1f45Y522PPUfypEhwcQ4B26UyPA9pe2HciE_dzQ-dF_krJG4m",
+  "url_pdf": null,
+  "valor": null
+}

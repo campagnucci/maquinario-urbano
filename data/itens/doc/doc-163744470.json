@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra de equipamentos automatizados para saúde pública, mas o termo não traz componente de dados, IA ou sistemas, e o valor não foi informado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde homologou um pregão para fornecer reagentes de laboratório para testes de sangue. Os equipamentos automatizados são cedidos em comodato, sem detalhes de dados ou inteligência artificial.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:03:13-03:00",
+  "data": "2026-08-26",
+  "documento": "163744470",
+  "edicao": "Ano 71 / 215 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "automatizad*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163744470",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "São Paulo, 25 de agosto de 2026.\nTERMO DE JULGAMENTO\nPROCESSO Nº 6018.2026/0057703-5\nPREGÃO ELETRÔNICO: 90258/2024-SMS.G\nOBJETO: REGISTRO DE PREÇOS PARA O FORNECIMENTO DE MATERIAL DE LABORATÓRIO - TESTES IMUNOHEMATOLÓGICOS COM CESSÃO DE EQUIPAMENTOS TOTALMENTE AUTOMATIZADOS, EM COMODATO\nInformamos que a TERMO DE JULGAMENTO da sessão do pregão eletrônico referido, se encontra juntado em seu processo sob SEI nº 163743431.\nTERMO DE HOMOLOGAÇÃO\nPROCESSO Nº 6018.2026/0057703-5\nPREGÃO ELETRÔNICO: 90258/2024-SMS.G\nOBJETO: REGISTRO DE PREÇOS PARA O FORNECIMENTO DE MATERIAL DE LABORATÓRIO - TESTES IMUNOHEMATOLÓGICOS COM CESSÃO DE EQUIPAMENTOS TOTALMENTE AUTOMATIZADOS, EM COMODATO\nInformamos que o TERMO DE HOMOLOGAÇÃO do procedimento licitatório do Pregão Eletrônico referido, se encontra juntado em seu processo sob SEI nº 163743449.",
+    "titulo": "REGISTRO DE PREÇOS PARA O FORNECIMENTO DE MATERIAL DE LABORATÓRIO - TESTES IMUNOHEMATOLÓGICOS COM CESSÃO DE EQUIPAMENTOS TOTALMENTE AUTOMATIZADOS, EM COMODATO"
+  },
+  "referencia": "Termo · doc. 163744470 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Termo",
+  "texto": "São Paulo, 25 de agosto de 2026.\nTERMO DE JULGAMENTO\nPROCESSO Nº 6018.2026/0057703-5\nPREGÃO ELETRÔNICO: 90258/2024-SMS.G\nOBJETO: REGISTRO DE PREÇOS PARA O FORNECIMENTO DE MATERIAL DE LABORATÓRIO - TESTES IMUNOHEMATOLÓGICOS COM CESSÃO DE EQUIPAMENTOS TOTALMENTE AUTOMATIZADOS, EM COMODATO\nInformamos que a TERMO DE JULGAMENTO da sessão do pregão eletrônico referido, se encontra juntado em seu processo sob SEI nº 163743431.\nTERMO DE HOMOLOGAÇÃO\nPROCESSO Nº 6018.2026/0057703-5\nPREGÃO ELETRÔNICO: 90258/2024-SMS.G\nOBJETO: REGISTRO DE PREÇOS PARA O FORNECIMENTO DE MATERIAL DE LABORATÓRIO - TESTES IMUNOHEMATOLÓGICOS COM CESSÃO DE EQUIPAMENTOS TOTALMENTE AUTOMATIZADOS, EM COMODATO\nInformamos que o TERMO DE HOMOLOGAÇÃO do procedimento licitatório do Pregão Eletrônico referido, se encontra juntado em seu processo sob SEI nº 163743449.",
+  "tipo": "ato",
+  "titulo": "Registro de preços para o fornecimento de material de laboratório - testes imunohematológicos com cessão de equipamentos totalmente automatizados, em comodato",
+  "unidade": "Comissão Permanente de Licitação-17",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?p1ExU7qpQvhZP3Z_cyuawIejxaxyC7V5b1Y2ZTOjIlsCba_F9wDQ_UKgT21iMkPSjEsJ7segTHuF9m59iKVitIEHraCrVszjUt_gNdAosZGuyyfdXeAJlJ_nk9shwiOm",
+  "url_pdf": null,
+  "valor": null
+}

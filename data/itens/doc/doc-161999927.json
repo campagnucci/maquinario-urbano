@@ -1,0 +1,51 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de segurança digital e de proteção de dados pessoais em um órgão público municipal, com poderes para isolar sistemas e preservar evidências, mas sem vigilância em larga escala nem contratação relevante.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A SPTuris, empresa de turismo da Prefeitura, criou uma equipe para responder a ataques e vazamentos em seus sistemas de computador. Ela também cuida de avisar a ANPD e as pessoas quando houver incidentes envolvendo dados pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:01:38-03:00",
+  "data": "2026-08-04",
+  "documento": "161999927",
+  "edicao": "Ano 71 / 192 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digitais",
+      "tecnologia da informacao",
+      "desenvolvimento de sistema*",
+      "cibernetic*",
+      "seguranca da informacao",
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD",
+      "tablet*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-161999927",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Atos Normativos e Despachos · doc. 161999927 · São Paulo Turismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Atos Normativos e Despachos",
+  "texto": "ATO DPR Nº 14/2026\nInstitui a Equipe de Resposta a Incidentes de Segurança da Informação no âmbito da SÃO PAULO TURISMO S.A. - SPTuris (CSIRT-SPTuris — Computer Security Incident Response Team), dispõe sobre sua composição, competências, funcionamento e dá outras providências.\nO DIRETOR-PRESIDENTE DA SÃO PAULO TURISMO S.A. — SPTuris, no uso das atribuições que lhe são conferidas pelo Estatuto Social e pelas demais normas internas da Companhia, e CONSIDERANDO:\nI - a necessidade de assegurar a confidencialidade, integridade e disponibilidade das informações e dos ativos de tecnologia da informação da organização;\nII - o crescente cenário de ameaças cibernéticas e a exigência de capacidade institucional para prevenir, detectar, responder e recuperar-se de incidentes de segurança da informação de forma tempestiva e eficaz;\nIII - o disposto na Lei nº 13.709, de 14 de agosto de 2018 — Lei Geral de Proteção de Dados Pessoais (LGPD), especialmente quanto ao dever de comunicação de incidentes de segurança envolvendo dados pessoais à Autoridade Nacional de Proteção de Dados (ANPD) e aos titulares;\nIV - o disposto na Lei nº 12.965, de 23 de abril de 2014 — Marco Civil da Internet, na Lei nº 13.303, de 30 de junho de 2016 — Lei das Estatais, na Lei nº 12.846, de 1º de agosto de 2013 — Lei Anticorrupção, e na Lei nº 12.527, de 18 de novembro de 2011 — Lei de Acesso à Informação;\nV - as deliberações e normativos da Controladoria Geral do Município de São Paulo (CGM), do Tribunal de Contas do Município de São Paulo (TCM/SP) e demais órgãos de controle aplicáveis às empresas estatais municipais;\nVI - as diretrizes das normas ABNT NBR ISO/IEC 27001, ABNT NBR ISO/IEC 27002 e, em especial, ABNT NBR ISO/IEC 27035, que trata da gestão de incidentes de segurança da informação;\nRESOLVE:\nCAPÍTULO I\nDAS DISPOSIÇÕES PRELIMINARES\nArt. 1º Fica instituída, no âmbito da São Paulo Turismo S.A. — SPTuris, a Equipe de Resposta a Incidentes de Segurança da Informação da SPTuris, doravante denominada CSIRT-SPTuris (Computer Security Incident Response Team), com a finalidade de coordenar a prevenção, detecção, análise, resposta, recuperação e aprendizado em relação a eventos e incidentes de segurança da informação.\nParágrafo único. O CSIRT-SPTuris é vinculado administrativamente à Diretoria-Presidência e tecnicamente ao Comitê de Proteção de Dados e Segurança da Informação, com autonomia operacional para a tomada de decisões técnicas durante a resposta a incidentes.\nArt. 2º Para os efeitos deste ATO DPR, considera-se:\nI - Evento de segurança da informação: ocorrência identificada em sistemas, serviços ou redes que indique possível falha de controle, violação de política ou situação relevante para a segurança da informação;\nII - Incidente de segurança da informação: evento ou conjunto de eventos indesejados ou inesperados, com probabilidade significativa de comprometer as operações do negócio e ameaçar a segurança da informação;\nIII - Resposta a incidente: conjunto coordenado de ações destinadas à contenção, erradicação, recuperação e aprendizado pós-incidente;\nIV - Cadeia de custódia: registro cronológico e ininterrupto da posse, transferência e manipulação de evidências digitais ou físicas relacionadas a um incidente;\nV - Plano de resposta: documento que descreve papéis, procedimentos e ações a serem executadas diante de tipos específicos de incidentes (playbooks).\nCAPÍTULO II\nDAS COMPETÊNCIAS DO CSIRT\nArt. 3º Compete ao CSIRT-SPTuris:\nI - receber, registrar e triar denúncias, notificações e alertas de eventos e incidentes de segurança da informação encaminhados pelos canais oficiais;\nII - classificar os incidentes quanto à categoria, severidade e prioridade, conforme matriz estabelecida na Política de Gestão de Incidentes;\nIII - conduzir e coordenar tecnicamente a resposta a incidentes, em todas as suas fases: preparação, identificação, contenção, erradicação, recuperação, comunicação e lições aprendidas;\nIV - preservar evidências digitais e físicas, mantendo a integridade da cadeia de custódia para fins de investigação interna, auditoria, instrução de processos administrativos e, quando cabível, ações judiciais;\nV - acionar e coordenar equipes técnicas internas e fornecedores externos especializados durante a resposta a incidentes;\nVI - elaborar e manter atualizados os planos de resposta (playbooks) para os principais cenários de ameaça;\nVII - produzir relatórios técnicos de incidentes (Root Cause Analysis — RCA), com cronologia, causa raiz, ações executadas e recomendações de melhoria;\nVIII - comunicar à Diretoria-Presidência, ao Comitê de Proteção de Dados e Segurança da Informação, ao Encarregado de Dados (DPO) e ao Jurídico os incidentes classificados como críticos ou que envolvam dados pessoais, observados os prazos da Política de Gestão de Incidentes;\nIX - subsidiar o Encarregado de Dados (DPO) na avaliação e na comunicação de incidentes à ANPD e aos titulares de dados pessoais, nos termos do art. 48 da LGPD;\nX - propor melhorias em políticas, normas, procedimentos e controles técnicos com base nas lições aprendidas;\nXI - executar outras atividades correlatas designadas pela Diretoria-Presidência ou pelo Comitê de Proteção de Dados e Segurança da Informação.\nCAPÍTULO III\nDA COMPOSIÇÃO E ESTRUTURA\nArt. 4º O CSIRT-SPTuris será composto por membros permanentes e membros eventuais, designados por ato da Diretoria-Presidência mediante indicação das respectivas áreas, com a seguinte estrutura mínima:\nI - Coordenador do CSIRT-SPTuris: profissional responsável pela liderança técnica e operacional da equipe;\nII - Coordenador-substituto: profissional que assumirá a coordenação nos impedimentos e ausências do titular;\nIII - Analistas de Resposta a Incidentes: profissionais com conhecimento técnico em segurança da informação, redes, sistemas operacionais, análise de logs e forense computacional;\nIV - Representante de Infraestrutura de TI: responsável pela articulação com as equipes operacionais de redes, servidores e estações de trabalho;\nV - Representante de Desenvolvimento de Sistemas: responsável por incidentes que envolvam aplicações e código-fonte;\nVI - Representantes eventuais: convocados conforme a natureza do incidente, podendo incluir membros das demais áreas da empresa e fornecedores externos.\nParágrafo único. Os membros permanentes do CSIRT-SPTuris exercerão suas atribuições sem prejuízo das funções ordinárias que desempenham na Companhia, não fazendo jus a qualquer remuneração adicional por sua participação.\nArt. 5º A designação dos membros do CSIRT-SPTuris dar-se-á por prazo indeterminado, podendo os membros ser substituídos ou destituídos a qualquer tempo, por ato da Diretoria-Presidência.\nCAPÍTULO IV\nDO FUNCIONAMENTO\nArt. 6º O CSIRT-SPTuris realizará, no mínimo:\nI - reuniões ordinárias trimestrais para acompanhamento de indicadores e ações em curso;\nII - reuniões extraordinárias sempre que houver incidente crítico em andamento ou demanda específica do Comitê de Proteção de Dados e Segurança da Informação;\nIII - exercícios de simulação (tabletop) semestrais, com cenários variados;\nIV - revisão anual dos playbooks e planos de resposta.\nArt. 7º Durante o tratamento de um incidente, o Coordenador do CSIRT-SPTuris atuará como Líder do Incidente (Incident Commander), possuindo autoridade para:\nI - determinar a contenção imediata, incluindo isolamento de redes, segregação de sistemas, bloqueio de contas e revogação de acessos;\nII - convocar membros eventuais e fornecedores externos;\nIII - solicitar a interrupção temporária de serviços não essenciais, mediante comunicação à Diretoria-Presidência;\nIV - definir a linha de comunicação interna sobre o incidente em curso, observando o princípio do need-to-know.\nParágrafo único. As decisões de contenção que impliquem indisponibilidade de serviços essenciais ao negócio deverão ser comunicadas previamente à Diretoria-Presidência, salvo em casos de risco iminente que exijam ação imediata, hipótese em que a comunicação ocorrerá no menor pr",
+  "tipo": "ato",
+  "titulo": "Institui a Equipe de Resposta a Incidentes de Segurança da Informação no âmbito da SÃO PAULO TURISMO S.A. - SPTuris (CSIRT-SPTuris — Computer Security Incident Response Team), dispõe sobre sua composição, competências, funcionamento e dá outras providências.",
+  "unidade": "Presidência",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?DvguCPlXrCYGGkmtB6Xv3siUziMCyF8AotgxOvOZfboOi0eApKgm5N2cGlFRlI5njcrVaAu2X0Wi9a4tx_udLfk1sGYM2aS1uShrBGmtmPjhLCiqOVbYi2xlFfwF-q9f",
+  "url_pdf": null,
+  "valor": null
+}

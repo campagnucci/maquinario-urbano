@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de tecnologia de infraestrutura nova para um órgão público, com efeito real mas limitado, e não envolve vigilância, dados pessoais em larga escala nem IA.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município abriu uma licitação para contratar uma nova central de dados (data center) com software, licenças e serviços especializados, aproveitando os equipamentos que já existem. A empresa vencedora ofereceu cerca de R$ 2,4 milhões, e uma concorrente já manifestou intenção de recorrer.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:01:33-03:00",
+  "data": "2026-08-03",
+  "documento": "162162780",
+  "edicao": "Ano 71 / 191 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "software*",
+      "tecnologia da informacao",
+      "hardware",
+      "data center"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162162780",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Ata da Licitação (NP) · doc. 162162780 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Ata da Licitação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nATA DE REUNIÃO Nº 072/2026 - ABERTURA E JULGAMENTO DA SESSÃO - PREGÃO ELETRÔNICO Nº 90.013/2026 - CONTRATAÇÃO: 925462-363/2026 - Contratação de solução tecnológica de Data Center baseada em arquitetura hiperconvergente, composta por software, licenciamento e serviços especializados, com reaproveitamento integral do hardware existente. No trigésimo primeiro dia do mês de julho de dois mil e vinte e seis, às nove horas, reuniu-se o Pregoeiro, Senhor CLAUDIO VICENTE PALADINO BARONE - CPF nº 273.***.***-*5, com a sua Equipe de Apoio, composta por ALINE DE CAMARGO PADINHA - CPF: 354.***.***-2, GABRIEL MARQUES MARTINS DE CASTRO, CPF nº 071.***.***-*2 e MAYCON CLEMENTE SILVA - CPF nº 062.***.***-*1, para registro dos atos praticados na Sessão Pública do Pregão em epígrafe, nos moldes preconizados pela Portaria nº 042/SG/2020, de 30/07/2020, expedida pela Secretaria Municipal de Gestão.Conforme autorização do Exmo. Senhor Presidente do Tribunal de Contas do Município de São Paulo, publicada no DOC do dia 08 de julho de 2026, página 579, fundamentada no artigo 2º do Decreto Municipal nº 62.100/2022, respeitadas as disposições da Lei Federal nº 14.133/2021, do Decreto Municipal nº 56.475/2015 e da Instrução Normativa nº 2, de 27 de janeiro de 2023, a sessão foi aberta, no ambiente Compras.gov.br (https://www.gov.br/compras/pt-br/), em 31.07.2026 às 9h00, após regular publicação do aviso e observância dos prazos legais, adotando como critério de julgamento o \"menor preço\". Ao final da etapa de lances foram identificadas as empresas participantes: CLOUD MAIS SERVIÇOS EM TECNOLOGIA DA INFORMAÇÃO LTDA., CNPJ nº 15.640.657/0001-90, com endereço na Alameda dos Maracantins, 992, Bloco A, Conj. 72, Indianópolis, São Paulo/SP, que possui como sócios: Vlamir Mattiolli Junior, CPF nº 34*.***.***-*5 e Tania Regina Gialuisi Mattiolli, CPF nº 01*.***.***-*3, e apresentou proposta inicial no valor de R$ 10.000.000,00;EM2 IT SOLUTIONS SERVICOS EM TECNOLOGIA DA INFORMACAO LTDA., CNPJ nº 05.699.150/0001-59, com endereço na Alameda dos Maracantins, 992, conj. 71 A, Indianópolis, São Paulo/SP, que possui como sócios: Vlamir Mattiolli, CPF nº 99*.***.***-*7 e Evandro Carlos Bagini de Souza, CPF nº 28*.***.***-*1, e apresentou proposta inicial no valor de R$ 4.654.000,00;JGL TECNOLOGIA LTDA., CNPJ nº 46.039.003/0001-30, com endereço na Rua Joana Avancini Prado, 149, Jardim Lallo, São Paulo/SP, que possui como sócia: Aline de Almeida Oliveira, CPF nº 35*.***.***-*0, e apresentou proposta inicial no valor de R$ 7.530.000,00;MGDATA TECNOLOGIA LTDA., CNPJ nº 23.936.997/0001-91, com endereço na Rua Caetes, 13, Piedade, Itauna/MG, que possui como sócio: Thiago dos Santos Nunes, CPF nº 06*.***.***-*9, e apresentou proposta inicial no valor de R$ 8.000.000,00;SEG NORTE DISTRIBUIDORA E SERVIÇOS LTDA., CNPJ nº 08.788.055/0001-10, com endereço na Av. dos Ipes, 823, Cidade Jardim, Parauapebas/PA, que possui como sócio: Hugo Rogerio Barbosa Vieira, CPF nº 93*.***.***-*4, e apresentou proposta inicial no valor de R$ 5.490.000,00;THS TECNOLOGIA INFORMAÇÃO E COMUNICAÇÃO LTDA., CNPJ nº 10.757.593/0001-99, com endereço na TR SIA Trecho 17, via IA-4, 525, Zona Industrial (Guara), Brasília/DF, que possui como sócio: Guilherme Nunes Ferreira, CPF nº 06*.***.***-*8, e apresentou proposta inicial no valor de R$ 50.000.000,00;Após a etapa de lances e fase de negociação foram obtidos os seguintes resultados (valores totais): 01. JGL TECNOLOGIA LTDA. - R$ 2.431.129,23;02. EM2 IT SOLUTIONS - R$ 3.620.000,00;03. CLOUD MAIS SERVIÇOS - R$ 5.200.000,00;04. SEG NORTE DISTRIBUIDORA - R$ 5.490.000,00;05. MGDATA TECNOLOGIA LTDA. - R$ 7.800.000,00;06. THS TECNOLOGIA INFORMAÇÃO - R$ 50.000.000,00. O sistema Compras.gov.br procedeu à classificação automática das propostas apresentadas, tendo sido a empresa JGL TECNOLOGIA LTDA. indicada com a proposta de menor valor. O Pregoeiro promoveu negociação junto ao licitante classificado em primeiro lugar, ocasião em que foi mantido o valor ofertado de R$ 2.431.129,23 (dois milhões quatrocentos e trinta e um mil cento e vinte e nove reais e vinte e três centavos). Na sequência, foi concedido prazo para envio da proposta e dos demais documentos exigidos nos subitens 7.1.1 e 7.1.3 do Edital. A empresa foi convocada pelo sistema para envio de anexos, com prazo final até 11h30 do dia 31/07/2026. O envio foi concluído às 10h10, com a apresentação de 1 anexo, conforme registrado no Compras.gov.br.Após o recebimento da documentação, foi procedida a análise da proposta apresentada pela licitante classificada em primeiro lugar, verificando-se o atendimento às exigências previstas para a presente fase do certame, razão pela qual sua proposta foi declarada classificada.Registrou-se, ainda, que a assinatura do contrato ficará condicionada ao atendimento integral das exigências previstas no Edital, especialmente quanto à apresentação e comprovação dos documentos exigidos como condição para a formalização da contratação.Em seguida, passou-se à verificação das condições de participação da licitante, mediante consultas aos cadastros e sistemas previstos no Edital. Não constatada qualquer irregularidade, foi realizada a análise dos documentos de habilitação apresentados pela licitante, em conjunto com as informações constantes do SICAF e demais consultas efetuadas, verificando-se o atendimento às exigências habilitatórias estabelecidas no Edital.Diante do exposto, a licitante JGL TECNOLOGIA LTDA. foi declarada habilitada.O prazo para manifestação de intenção de recurso foi aberto, tendo a empresa THS TECNOLOGIA INFORMAÇÃO E COMUNICAÇÃO LTDA. manifestado intenção de recorrer. Nessas condições, nos termos da legislação aplicável, será assegurado o prazo para apresentação das razões recursais, com término em 05 de agosto de 2026, bem como o prazo para apresentação de contrarrazões, com encerramento em 10 de agosto de 2026, prosseguindo-se com o regular processamento da fase recursal.Nada mais havendo a tratar, foi encerrada a sessão, lavrando-se a presente ata, que segue assinada pelo Pregoeiro e pelos membros da Equipe de Apoio.\nData de Publicação\n03/08/2026",
+  "tipo": "ato",
+  "titulo": "ATA DE REUNIÃO Nº 072/2026 - ABERTURA E JULGAMENTO DA SESSÃO - PREGÃO ELETRÔNICO Nº 90.013/2026 - CONTRATAÇÃO: 925462-363/2026 - Contratação de solução tecnológica de Data Center baseada em arquitetura hiperconvergente, composta por software, licenciamento e serviços especializados, com reaproveitam",
+  "unidade": "Comissão de Licitação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?hDmWtD-VeYbbxDsNcrvwXgoUPl3pSWJBq9ApShS0_Eet3r7_k7mjaZsE32uv710DSHAWHrIZoFrOikULhDIASeTYzyRN41kww0x1kZzNGdzTTKaOfsb8oB7BgSPORyev",
+  "url_pdf": null,
+  "valor": null
+}

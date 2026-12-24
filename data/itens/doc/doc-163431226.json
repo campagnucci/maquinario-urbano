@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Não é um ato de tecnologia em si, mas o sorteio usa um sistema digital da prefeitura para decidir quem recebe as permissões, e por isso entra no radar como baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A prefeitura divulgou a lista de inscritos no sorteio de 68 alvarás de táxi, que será feito em 31 de agosto. O sorteio usa o software de bilhetes da nota fiscal paulistana para escolher os vencedores.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:48-03:00",
+  "data": "2026-08-20",
+  "documento": "163431226",
+  "edicao": "Ano 71 / 209 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163431226",
+  "orgao_autor": "Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "referencia": "Edital · doc. 163431226 · Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Edital",
+  "texto": "EDITAL INFORMATIVO SMT/DTP nº 05 de 19 de agosto de 2026.\nProcesso Administrativo SEI nº 6020.2026/0046745-1\nRelação de inscritos no sorteio de 68 alvarás de estacionamento da modalidade táxi da categoria comum sem restrições quanto à qualificação do motorista do veículo.\nTendo em vista que no dia 18 de agosto de 2026 encerrou-se o prazo para inscrição dos editais de sorteio de alvará de estacionamento de táxi, a comissão criada pela Portaria SMT.DTP n.º 188 de 03 de agosto de 2026 para realizar o processo seletivo, organizar e coordenar todos os procedimentos necessários à realização do sorteio, informa que foram contabilizadas 16.882 inscrições, conforme relação de inscritos disponível por meio do link 163434529.\nA distribuição da inscrição por categoria é a seguinte:\n- Edital 1 (125 vagas PCD): 287 inscritos;\n- Edital 2 (387 vagas tempo exercício): 3.175 inscritos;\n- Edital 3 (319 vagas gênero feminino): 2.720 inscritos;\n- Edital 4 (906 vagas híbrido/elétrico): 6.811 inscritos;\n- Edital 5 (68 vagas sem restrições): 3.480 inscritos;\n- Edital 6 (Acessível - 40 vagas PCD): 11 inscritos;\n- Edital 7 (Acessível - 40 vagas tempo exercício): 16 inscritos;\n- Edital 8 (Acessível - 310 vagas sem restrições): 382 inscritos.\nOs sorteios serão realizados no dia 31 de agosto de 2026, por meio do software de escolha dos bilhetes premiados na nota fiscal paulistana, conforme estipulado no edital.\nOs interessados inabilitados decorrem do fato do CONDUTAX apresentado não se encontrar em conformidade com o critério cronológico de validade estipulado no Edital.\nLUCIANO JOSÉ DA SILVA\nPresidente da Comissão instituída pela Portaria SMT.DTP nº 188/2026.",
+  "tipo": "ato",
+  "titulo": "EDITAL INFORMATIVO SMT/DTP nº 05 de 19 de agosto de 2026.",
+  "unidade": "Setor de Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?lRGGOft1hvX_ogHTGh7hXToZOJhhlTYJkYtdrm9VbNPBSrZs7Z7Os9qLwn_5xZBtBRqFW3qmNrJ5A3PMEh8Z9igctjhXSzX_emHnVeWkTl63tDGMr9b6Hp5vQg4FO96v",
+  "url_pdf": null,
+  "valor": null
+}

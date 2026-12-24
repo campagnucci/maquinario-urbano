@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Trata de compra pública de equipamentos médicos de tecnologia para um hospital municipal, mas o texto não detalha o que os equipamentos fazem, então o efeito sobre o atendimento é limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Hospital do Servidor Municipal está em disputa de uma licitação eletrônica de equipamentos médicos, com recursos de várias empresas fabricantes. A decisão final dos recursos foi publicada no Diário Oficial em 26/08/2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:03:19-03:00",
+  "data": "2026-08-27",
+  "documento": "163849889",
+  "edicao": "Ano 71 / 216 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163849889",
+  "orgao_autor": "Hospital do Servidor Público Municipal",
+  "referencia": "Ata da Licitação (NP) · doc. 163849889 · Hospital do Servidor Público Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Ata da Licitação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nO Termo de Julgamento emitido pelo sistema compras.gov.br referente ao Pregão Eletrônico nº 90128/2026 - Processo Eletrônico nº 6210.2026/0001378-0, encontra-se na íntegra disponível através do documento SEI nº 163377786. A empresa VMI TECNOLOGIAS LTDA (CNPJ: 02.659.246/0001-03) apresentou as razões do recurso, conforme documento SEI nº 163377924. A empresa GE HEALTHCARE DO BRASIL COMÉRCIO E SERVIÇOS PARA EQUIPAMENTOS MÉDICO-HOSPITALARES LTDA (CNPJ: 00.029.372/0002-21) apresentou as razões do recurso, conforme documento SEI nº 163378174. A empresa SIEMENS HEALTHCARE DIAGNÓSTICOS LTDA (CNPJ: 01.449.930/0006-02) apresentou as contrarrazões aos recursos, conforme documento SEI nº 163378174. A Divisão de Engenharia Clínica manifestou-se acerca dos recursos, conforme documento SEI nº 163411452. O Parecer emitido pela Assessoria Jurídica encontra-se em documento SEI nº 163780359. A decisão dos recursos interpostos encontra-se disponível no Despacho emitido pela Superintendência, conforme documento SEI nº 163785149, onde o mesmo foi publicado no Diário Oficial Cidade de São Paulo nº 215, do dia 26/08/2026, na página 231 (Atos do Executivo).\nAnexo I (Número do Documento SEI)\n163377786\nData de Publicação\n27/08/2026",
+  "tipo": "ato",
+  "titulo": "O Termo de Julgamento emitido pelo sistema compras.gov.br referente ao Pregão Eletrônico nº 90128/2026 - Processo Eletrônico nº 6210.2026/0001378-0, encontra-se na íntegra disponível através do documento SEI nº 163377786. A empresa VMI TECNOLOGIAS LTDA (CNPJ: 02.659.246/0001-03) apresentou as razões",
+  "unidade": "DIVISÃO DE ADMINISTRAÇÃO DE CONTRATOS / EQUIPE DE APOIO",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?lKQ7GJ9IWUo-3dihatjPtLO23SFhY11yJDSIoCsCxZv-TT0RBR0fMmx898D3p9XUkkX9567ThSzORMRMazvIvGPac2Dh1EaU-3ASJxNo-EMAE9b_iQQJMp-LHq3OQOxE",
+  "url_pdf": null,
+  "valor": null
+}

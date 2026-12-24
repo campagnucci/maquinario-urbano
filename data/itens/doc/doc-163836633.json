@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI pequena, de capacitação em automação de processos, sem vigilância, dados pessoais ou IA envolvidos, por isso entra no radar só como baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda contratou três vagas em um curso sobre Power Automate, ferramenta para automatizar tarefas repetitivas de trabalho em computador. O valor é de R$ 3.897 e o contrato vai até agosto de 2028.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:03:19-03:00",
+  "data": "2026-08-27",
+  "documento": "163836633",
+  "edicao": "Ano 71 / 216 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163836633",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 163836633 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n871552026\nContratado(a)\nSUCESSO TECNOLOGIA E INFORMACAO LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n13.183.890/0001-66\nData da Assinatura\n25/08/2026\nPrazo do Contrato\n24\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DA NOTA DE EMPENHO n° 87.155/2026 PROCESSO: 6017.2026/0045472-8 OBJETO: Contratação de 03 (três) vagas para o curso Automação de Workflows com Microsoft Power Automate, conforme condições estabelecidas no Termo de Referência nº 23/2026. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: SUCESSO TECNOLOGIA E INFORMACAO LTDA - CNPJ: 13.183.890/0001-66 NOTA DE EMPENHO: 87.155/2026 DOTAÇÃO A SER ONERADA: 17.20.04.128.4002.2.180.3.3.90.39.00.08.1.759.1383. VALOR DA CONTRATAÇÃO: R$ 3.897,00 (três mil oitocentos e noventa e sete reais). DATA DA ASSINATURA: 18/08/2026 PERIODO VIGÊNCIA CONTRATUAL: 24 (vinte e quatro) meses INÍCIO VIGÊNCIA CONTRATUAL: 18/08/2026. TÉRMINO VIGÊNCIA CONTRATUAL: 18/08/2028 Termo de Recebimento assinado (163588276).\nData de Publicação\n27/08/2026\nÍntegra do Contrato (Número do Documento SEI)\n163592980",
+  "tipo": "ato",
+  "titulo": "EXTRATO DA NOTA DE EMPENHO n° 87.155/2026 PROCESSO: 6017.2026/0045472-8 OBJETO: Contratação de 03 (três) vagas para o curso Automação de Workflows com Microsoft Power Automate, conforme condições estabelecidas no Termo de Referência nº 23/2026. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Sec",
+  "unidade": "Equipe",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?CSFp4iK1Iw8Le2NTH6BN77dOZqVh4ONCI0B6s1p06f1Gxxodut8s29hMWu4ll5jhswRB00pr8S4XjJoq6YKvIsGcmqpvQhD7iMtrcAVq7a0KyozhLfVV12jxjAzUp0GI",
+  "url_pdf": null,
+  "valor": null
+}

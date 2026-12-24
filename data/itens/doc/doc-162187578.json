@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti",
+      "educação"
+    ],
+    "justificativa": "É uma compra de conectividade de TI para escolas e unidades da prefeitura, mas o valor não aparece no aviso, então não dá para classificar como de alto impacto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Educação abriu uma licitação para contratar internet por fibra óptica para suas escolas e unidades administrativas. O aviso não informa o valor, e o comunicado só traz uma resposta a um questionamento de um cidadão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:01:33-03:00",
+  "data": "2026-08-03",
+  "documento": "162187578",
+  "edicao": "Ano 71 / 191 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "suporte tecnico",
+      "conectividade"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162187578",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Comunicado (NP) · doc. 162187578 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Comunicado (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nCOMUNICADO LICITAÇÃO - A Secretaria Municipal de Educação de São Paulo, através de sua Coordenadoria de Compras - Núcleo de Licitação e Contratos, comunica o que segue: EDITAL Nº 90008/SME/2026 - PREGÃO ELETRÔNICO N.º: 938/2026 - PROCESSO ELETRÔNICO nº 6016.2025/0127355-0 - Contratação de empresa especializada para a prestação de serviços de conectividade à Internet, por meio do fornecimento, implantação, operação e suporte de enlaces de acesso à Internet com tecnologia IP Dedicado, utilizando infraestrutura de fibra óptica, destinados ao atendimento das Unidades Administrativas e Unidades Educacionais da Secretaria Municipal de Educação do Município de São Paulo, contemplando a garantia de banda, disponibilidade, níveis mínimos de serviço (SLA), monitoramento, suporte técnico e demais recursos necessários à continuidade e ao adequado funcionamento dos serviços institucionais. COMUNICADO Em análise ao questionamento II tempestivo apresentado pelo Munícipe ERALDO APARECIDO DE SOUSA, o Núcleo Técnico, SME/COTIC, se manifesta conforme integra do documento SEI nº 162160162.\nAnexo I (Número do Documento SEI)\n162160162\nData de Publicação\n03/08/2026",
+  "tipo": "ato",
+  "titulo": "COMUNICADO LICITAÇÃO - A Secretaria Municipal de Educação de São Paulo, através de sua Coordenadoria de Compras - Núcleo de Licitação e Contratos, comunica o que segue: EDITAL Nº 90008/SME/2026 - PREGÃO ELETRÔNICO N.º: 938/2026 - PROCESSO ELETRÔNICO nº 6016.2025/0127355-0 - Contratação de empresa es",
+  "unidade": "Núcleo de Licitação e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?S4SGNDG4C3w1S3SMmLcqtYkVoWw5fCfgvbTUzZY-d52uiVNCynY2EBzc6nvQmpUSs0_-szDBwPNUqOnND1XoILMBo4zZxcuUc1opdLzr3QM1WjwiiupAeMdLShOFPBzP",
+  "url_pdf": null,
+  "valor": null
+}

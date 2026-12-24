@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "compras de ti"
+    ],
+    "justificativa": "Trata da compra de um sistema digital de monitoramento usado na gestão de leitos e escalas de um hospital municipal, o que é tecnologia na saúde, embora o valor e o alcance não estejam no texto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura adiou a licitação de uma empresa para prestar serviços hospitalares, incluindo um software online para acompanhar leitos de terapia intensiva, indicadores de qualidade e escalas médicas. A abertura foi suspensa sem data marcada.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:19-03:00",
+  "data": "2026-08-13",
+  "documento": "162956792",
+  "edicao": "Ano 71 / 202 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162956792",
+  "orgao_autor": "Hospital do Servidor Público Municipal",
+  "original": {
+    "texto": "COMUNICADO DE ADIAMENTO DE ABERTURA\nPregão Eletrônico nº. 90387/2025 do Processo Eletrônico nº. 6210.2025/0009425-7\nI - Fica adiado “SINE DIE” a abertura do Pregão Eletrônico nº. 90387/2025, cujo objeto é Contratação de empresa(s) especializada(s) para prestação de serviços hospitalares destinados a atender a demanda de pacientes na área de urgência e emergência clínica, cirúrgica, psiquiátrica, ortopédica de adultos, urgência e emergência ginecológica e pediátrica, terapia intensiva adulto, pediátrica e atendimento neurocirúrgico, com fornecimento de serviço de monitorização em tempo real de leitos de terapia intensiva incluindo utilização de licença de software para subsidiar o planejamento, a gestão da sua utilização e permitir o acompanhamento do desempenho e da qualidade assistencial, através de um sistema de monitoramento de indicadores de qualidade e desempenho hospitalar e fornecimento de serviço para controle de escalas médicas e da saúde, com utilização de ferramenta online para atender às necessidades do Servidor Público Municipal da Cidade de São Paulo (HSPM), que estava designado para as 09hs00 (nove horas) do dia 13 (treze) de agosto de 2026, tendo em vista esclarecimentos apresentados e ainda não respondidos.",
+    "titulo": "COMUNICADO DE ADIAMENTO DE ABERTURA"
+  },
+  "referencia": "Comunicado · doc. 162956792 · Hospital do Servidor Público Municipal",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "COMUNICADO DE ADIAMENTO DE ABERTURA\nPregão Eletrônico nº. 90387/2025 do Processo Eletrônico nº. 6210.2025/0009425-7\nI - Fica adiado “SINE DIE” a abertura do Pregão Eletrônico nº. 90387/2025, cujo objeto é Contratação de empresa(s) especializada(s) para prestação de serviços hospitalares destinados a atender a demanda de pacientes na área de urgência e emergência clínica, cirúrgica, psiquiátrica, ortopédica de adultos, urgência e emergência ginecológica e pediátrica, terapia intensiva adulto, pediátrica e atendimento neurocirúrgico, com fornecimento de serviço de monitorização em tempo real de leitos de terapia intensiva incluindo utilização de licença de software para subsidiar o planejamento, a gestão da sua utilização e permitir o acompanhamento do desempenho e da qualidade assistencial, através de um sistema de monitoramento de indicadores de qualidade e desempenho hospitalar e fornecimento de serviço para controle de escalas médicas e da saúde, com utilização de ferramenta online para atender às necessidades do Servidor Público Municipal da Cidade de São Paulo (HSPM), que estava designado para as 09hs00 (nove horas) do dia 13 (treze) de agosto de 2026, tendo em vista esclarecimentos apresentados e ainda não respondidos.",
+  "tipo": "ato",
+  "titulo": "Comunicado de adiamento de abertura",
+  "unidade": "DIVISÃO DE ADMINISTRAÇÃO DE CONTRATOS / EQUIPE DE APOIO",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?i9Ix5c3wXjCR3TTE6CGTcrb-MOk479D_oNI-GTZSQHo7HxP3ZjAJwmuHOKjcH9kCCc-8ccCmBK3qORXRTVwgpq8R1E3zPxYsMJ1_HLQOl6EQ__foc7BMQedYX_znNtde",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,49 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de uso de tecnologia e integração de sistemas pelo poder público, mas com escopo restrito às contas da própria empresa e sem efeito direto sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prodam, empresa de tecnologia da Prefeitura, aderiu a uma interface do Banco do Brasil que permite consultar saldos e extratos das contas que a própria empresa mantém no banco. O termo vale por doze meses e não envolve dados de moradores da cidade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:13-03:00",
+  "data": "2026-08-12",
+  "documento": "162845217",
+  "edicao": "Ano 71 / 201 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "aplicativo*",
+      "digital",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162845217",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "original": {
+    "texto": "Principal\nEspecificação de Outras\nExtrato de Termo de Adesão\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE ADESÃO. TERMO DE ADESÃO Nº CO/ADES-16.07/2026 À UTILIZAÇÃO DE INTERFACE DE PROGRAMAÇÃO DE APLICATIVOS (API) PARA FORNECIMENTO DE SALDO E EXTRATO BANCÁRIO. PROCESSO SEI Nº 7010.2026/0008340-6. DISPENSA DE LICITAÇÃO Nº 07.028/2026. ADERENTE: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A. BANCO: BANCO DO BRASIL S.A. (CNPJ: 00.000.000/0001-91). OBJETO DO TERMO: DISCIPLINAR AS CONDIÇÕES PARA A UTILIZAÇÃO, PELO ADERENTE, DE API IDENTIFICADA COMO API BB DE EXTRATO BANCÁRIO, PARA FORNECIMENTO DE SALDOS E EXTRATOS DE CONTAS DE TITULARIDADE DO ADERENTE, MANTIDAS NO BANCO, BEM COMO ESTABELECER AS DISPOSIÇÕES PARA O PROCESSO DE INTEGRAÇÃO DIGITAL, QUE GARANTIRÁ A CONEXÃO DO ADERENTE AOS SISTEMAS DO BANCO, REALIZADO CONFORME INSTRUÇÕES CONTIDAS NO PORTAL DO DESENVOLVEDOR E ADIANTE ESTABELECIDAS NESTE TERMO. VIGÊNCIA DO TERMO: DOZE MESES A CONTAR DA DATA DE SUA ASSINATURA. DATA DE ASSINATURA DO TERMO: 10/08/2026.\nAnexo I (Número do Documento SEI)\n162840824\nData de Publicação\n12/08/2026",
+    "titulo": "EXTRATO DE TERMO DE ADESÃO. TERMO DE ADESÃO Nº CO/ADES-16.07/2026 À UTILIZAÇÃO DE INTERFACE DE PROGRAMAÇÃO DE APLICATIVOS (API) PARA FORNECIMENTO DE SALDO E EXTRATO BANCÁRIO. PROCESSO SEI Nº 7010.2026/0008340-6. DISPENSA DE LICITAÇÃO Nº 07.028/2026. ADERENTE: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E CO"
+  },
+  "referencia": "Outras (NP) · doc. 162845217 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nespecificação de outras\nextrato de termo de adesão\nsíntese (texto do despacho)\nextrato de termo de adesão. Termo de adesão nº co/ades-16.07/2026 à utilização de interface de programação de aplicativos (api) para fornecimento de saldo e extrato bancário. Processo sei nº 7010.2026/0008340-6. Dispensa de licitação nº 07.028/2026. Aderente: empresa de tecnologia da informação e comunicação do município de são paulo - prodam-sp s/a. Banco: banco do brasil s.a. (CNPJ: 00.000.000/0001-91). Objeto do termo: disciplinar as condições para a utilização, pelo aderente, de api identificada como api bb de extrato bancário, para fornecimento de saldos e extratos de contas de titularidade do aderente, mantidas no banco, bem como estabelecer as disposições para o processo de integração digital, que garantirá a conexão do aderente aos sistemas do banco, realizado conforme instruções contidas no portal do desenvolvedor e adiante estabelecidas neste termo. Vigência do termo: doze meses a contar da data de sua assinatura. Data de assinatura do termo: 10/08/2026.\nAnexo i (número do documento sei)\n162840824\ndata de publicação\n12/08/2026",
+  "tipo": "ato",
+  "titulo": "Extrato de termo de adesão. Termo de adesão nº co/ades-16.07/2026 à utilização de interface de programação de aplicativos (api) para fornecimento de saldo e extrato bancário. Processo sei nº 7010.2026/0008340-6. Dispensa de licitação nº 07.028/2026. Aderente: empresa de tecnologia da informação e co",
+  "unidade": "Gerência Jurídico-Consultiva e Governança Corporativa",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?bbGsJq8xTky9azCXAhfWjzmvk3rPUnnD5-oRb9DsuzG5eABJQs9HH_hbuSOs77UnG9BpNvzSSUBFIAsQsI1lyCOFKKBWVQFCgzxwJJI63w3KUOmpeUaLZrmDZKLuoh0O",
+  "url_pdf": null,
+  "valor": null
+}

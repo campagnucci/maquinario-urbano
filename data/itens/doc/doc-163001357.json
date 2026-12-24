@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de tecnologia pelo poder público municipal, mas de infraestrutura interna, abaixo de R$ 10 milhões e sem efeito direto sobre dados ou serviços dos cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município escolheu a empresa JGL Tecnologia para fornecer a infraestrutura de seu centro de dados, por R$ 2,4 milhões. A solução reaproveita os equipamentos já existentes e serve ao funcionamento interno do próprio tribunal.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:24-03:00",
+  "data": "2026-08-14",
+  "documento": "163001357",
+  "edicao": "Ano 71 / 203 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "software*",
+      "tecnologia da informacao",
+      "hardware",
+      "data center",
+      "seguranca da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163001357",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Outras (NP) · doc. 163001357 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAdjudicação e Homologação\nSíntese (Texto do Despacho)\nDESPACHO DO PRESIDENTE TC/004836/2026 Interessados: TCMSP / JGL TECNOLOGIA LTDA. Objeto: Adjudicação e Homologação DESPACHO: Tendo em vista os elementos constantes dos autos, notadamente as manifestações da Secretaria Administrativa e da Secretaria Geral, que acolho como razões de decidir, AUTORIZO, com fundamento no art. 2º, §2º, inciso I, do Decreto Municipal nº 62.100/20221; no art. 71, inciso IV, da Lei Federal nº 14.133/2021 e no subitem 11.1 do Edital do Pregão Eletrônico nº 90.013/2026, a adoção das seguintes medidas administrativas: I - ADJUDICAÇÃO DO OBJETO à empresa JGL TECNOLOGIA LTDA., CNPJ nº 46.039.003/0001-30, pelo valor de R$ 2.431.129,23 (dois milhões, quatrocentos e trinta e um mil, cento e vinte e nove reais e vinte e três centavos). II - HOMOLOGAÇÃO do Pregão Eletrônico nº 90.013/2026 - Ampla Concorrência (menor preço global), destinado à contratação de solução tecnológica de Data Center baseada em arquitetura hiperconvergente, composta por software, licenciamento e serviços especializados, destinada a assegurar a continuidade operacional, a segurança da informação, a escalabilidade e a evolução tecnológica do ambiente computacional do Tribunal de Contas do Município de São Paulo - TCMSP, com reaproveitamento integral do hardware existente, conforme especificações e quantidades constantes neste edital e seus anexos. IV - EMISSÃO DAS NOTAS DE EMPENHO, PAGAMENTOS E CANCELAMENTOS do saldo, se houver, em nome da referida empresa, onerando-se as dotações orçamentárias 10.10.01.126.4001.2171.3390.40 - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica e 77.10.01.126.4002.2.818.3390.40 - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica do Fundo Especial de Despesas do TCMSP, sem prejuízo da realização de ajustes para adequação do saldo empenhado no decorrer dos exercícios, se necessário. V - LAVRATURA DO TERMO DE CONTRATO, conforme minuta juntada a partir da página 55 da peça 73.\nAnexo I (Número do Documento SEI)\n163000243\nData de Publicação\n14/08/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO DO PRESIDENTE TC/004836/2026 Interessados: TCMSP / JGL TECNOLOGIA LTDA. Objeto: Adjudicação e Homologação DESPACHO: Tendo em vista os elementos constantes dos autos, notadamente as manifestações da Secretaria Administrativa e da Secretaria Geral, que acolho como razões de decidir, AUTORIZO,",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?c00zpDkNXpKapjixxBYcfXhM8ZhG48F23xgXZNOfJyQrF4Y4nS_rwpocKNSJrE84ZQHrZ93GcQXDS0vIt5mjndsSEbFlCRvInSvVc4V90TZVsxeJ8Kcz_yTzFeHdvCEk",
+  "url_pdf": null,
+  "valor": null
+}

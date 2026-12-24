@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de tecnologia pelo poder público, mas é licença de programa de escritório e pagamento por serviço já prestado, sem efeito sobre dados ou serviços da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Companhia Metropolitana de Habitação aprovou o pagamento de R$ 37,9 mil à Prodam pelo uso do pacote Microsoft Office 365 entre 2023 e 2025. Trata-se de reajustes atrasados de um contrato de software de escritório.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:03:07-03:00",
+  "data": "2026-08-25",
+  "documento": "163325589",
+  "edicao": "Ano 71 / 214 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica",
+      "TIC",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163325589",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorizatório · doc. 163325589 · Companhia Metropolitana de Habitação",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "DESPACHO AUTORIZATÓRIO\n1. À vista do constante no Processo SEI nº [7610.2026/0003389-3], em especial as manifestações da Gerência de Informática, notadamente o(s) documento(s) SEI [163287589] e [163224148], e o parecer jurídico referencial [163325306] que acolho, RATIFICO as despesas no valor de R$ 37.904,71 (trinta e sete mil novecentos e quatro reais e setenta e um centavos), em favor de EMPRESA DE TECNOLOGIA DA INFORMACAO E COMUNICACAO DO MUNICIPIO DE SAO PAULO PRODAMSP SA, inscrita no CNPJ sob nº 43.076.702/0001-61, referente ao pagamento dos reajustes não aplicados à época devida, relacionados ao Contrato Nº 088/2021 e seus aditamentos, cujo objeto é a prestação de serviços técnicos especializados de Microsoft Office 365, visando atender as necessidades de TIC - Tecnologia da Informação e Comunicação da COHAB-SP, das competências 2023 a 2025, e RECONHEÇO ditas despesas como efetivamente ocorridas, para os fins do disposto nos artigos 2º e 3º do Decreto nº 57.630/2017.\n2. À Gerência de Planejamento e Controle Financeiro para publicação deste despacho e adoção das providências subsequentes, ficando, desde já, ATESTADA, a regularidade do procedimento para a solicitação de abertura de crédito adicional suplementar no elemento de “Despesas de Exercícios Anteriores”, na Dotação Orçamentária nº 83.10.16.126.4001.2171.33909200.09.1.501.9001.1.\n3. Após ultimadas as providências atinentes ao procedimento de abertura de crédito adicional suplementar tratado no item 2 supra, AUTORIZO a emissão das competentes notas de empenho em favor das empresas identificadas no item 1 acima, onerando a mesma dotação orçamentária informada no item 2 supra, procedendo-se aos pagamentos das quantias mencionadas no item 1 acima, nos termos já autorizados, ratificados e reconhecidos, adotando-se as cautelas de praxe.\"",
+  "tipo": "ato",
+  "titulo": "1. À vista do constante no Processo SEI nº [7610.2026/0003389-3], em especial as manifestações da Gerência de Informática, notadamente o(s) documento(s) SEI [163287589] e [163224148], e o parecer jurídico referencial [163325306] que acolho, RATIFICO as despesas no valor de R$ 37.904,71 (trinta e set",
+  "unidade": "DIFIN/Gerência de Planejamento e Controle Financeiro",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JVOdtdTJtLJReJr6WlQ8G7MPaLLEYHbonXUymeOkSjHMDogYEqeQFDCe4I3AA9l4buvf4IH_HMHcMSyDCm00lqbEnG1paC8LNwLvcHB-kqVJJh6MSiNTz4DCCIFbCiOn",
+  "url_pdf": null,
+  "valor": null
+}

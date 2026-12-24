@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "saúde digital"
+    ],
+    "justificativa": "Trata de software de gestão do poder público na saúde, mas é apenas o pagamento de um serviço já prestado, sem mudança de regra, dados pessoais ou vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde autorizou o pagamento de cerca de R$ 314 mil à empresa EKAN por uma plataforma de controle de compras e estoque de unidades de saúde, usada em junho de 2026. O pagamento é de serviço já prestado, e o despacho também manda apurar quem deu causa à indenização.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:31-03:00",
+  "data": "2026-08-17",
+  "documento": "162912666",
+  "edicao": "Ano 71 / 204 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "automatizad*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162912666",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 162912666 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2026/0086949-4, em especial da manifestação do Setor de Contratos/Instrução de Pagamentos e Penalidades (SMS/SMS-1/CONTRATOS/IPP), com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em favor da empresa EKAN SOLUÇÕES E SISTEMAS INTEGRADOS LTDA, inscrita no CNPJ nº 23.993.897/0001-05, nos valores de R$ 297.946,04 (duzentos e noventa e sete mil novecentos e quarenta e seis reais e quatro centavos) e R$ 16.658,37 (dezesseis mil seiscentos e cinquenta e oito reais e trinta e sete centavos), referentes à Nota Fiscal nº 508 (doc. 161189373) e à Nota de Débito nº 56/2026 (doc. 161189602), decorrente do Termo de Contrato nº 012/2022/SMS-1/CONTRATOS (doc. 058447732) no que tange à prestação de serviços de plataforma de planejamento de compras/contratos para a administração centralizada de suprimentos, incluídos a instalação de painéis sistémicos e automatizados para gestão e controle da reposição/abastecimento de produtos nas unidades, integrados aos diversos sistemas utilizados pela Secretaria Municipal de Saúde de São Paulo - SMS, âmbito do Projeto Avança Saúde - BID, no período de 1º a 30 de junho 2026.\nII. A presente despesa será suportada pela Dotação Orçamentária nº 84.10.10.126.4001.2.171.33904000.00.1.500.9001.0 - Nota de Reserva nº 57.705/2026.\nIII. Publique-se.\nIV. Condiciona-se o pagamento à atualização e validade de toda a documentação jurídico-fiscal da empresa, caso necessário.\nV. À CFO para as providências de processamento da Indenização, atendendo-se aos apontamentos da COJUR/SMS.\nVI. Após, à SMS-1 - Contratos, para ciência das recomendações contidas no Parecer 162835916; e, após, à chefia da Unidade Responsável para providenciar a autuação do Relatório de Ocorrência, nos termos do artigo 7º da Portaria 66/2023-SMS.G, para apuração de eventual responsabilidade funcional de quem deu causa ao pagamento de Indenização.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2026/0086949-4, em especial da manifestação do Setor de Contratos/Instrução de Pagamentos e Penalidades (SMS/SMS-1/CONTRATOS/IPP), com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em favor da emp",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?T432QriratgtPkKGcvLXsUK7QBZ3WZje_TJ-KmtHlVj5ydBw0PAthOCm4ZLGZ8l7Y2g550fEQtyJDfdXOnffaijuHnwevGBPPIvNbocJ-blChU20rzYJHgM8oniH9hoK",
+  "url_pdf": null,
+  "valor": null
+}

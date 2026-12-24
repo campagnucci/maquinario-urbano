@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de TI do poder público, mas o ato apenas reajusta preços de sustentação de infraestrutura já existente, sem criar vigilância nem mudar regras de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura aumentou os preços de um contrato da Prodam que mantém os sistemas, a internet e os servidores da Secretaria Municipal de Educação. O reajuste segue a inflação e leva o valor mensal estimado a cerca de R$ 1,7 milhão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:24-03:00",
+  "data": "2026-08-14",
+  "documento": "163011074",
+  "edicao": "Ano 71 / 203 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digital",
+      "TIC",
+      "tecnologia da informacao",
+      "data center",
+      "Prodam",
+      "conectividade"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163011074",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Outras (NP) · doc. 163011074 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAPOSTILAMENTO DO TERMO DE CONTRATO 213/SME/2021\nSíntese (Texto do Despacho)\nSão Paulo, 13 de agosto de 2026.TERMO DE CONTRATO N° 213/SME/2021. PROCESSO ELETRÔNICO Nº 6016.2021/0048525-4. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO, através da Secretaria Municipal de Educação. CONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICIPIO DE SÃO PAULO - PRODAM-SP S/A. CNPJ: 43.076.702/0001-61.OBJETO: Contratação por Dispensa de Licitação, com fundamento no artigo 24, inciso XVI, da Lei Federal nº 8.666/93, e artigos 2.º do Decreto Municipal n.º 55.005/2014 e 20 do Decreto Municipal n.º 54.785/2014, Lei Municipal n.º. 13.278/02 e Decreto Municipal n.º 44.279/03, da EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICIPIO DE SÃO PAULO - PRODAM-SP S/A para a prestação de serviços técnicos especializados em Tecnologia da Informação (Sitemas de Informação, Redes e Conectividade, Comunicação e Data Center), fornecendo à Secretaria Municipal de Educação - SME os recursos de Tecnologia da Informação e Comunicação - TIC detalhados no Termo de Referência, ANEXO I deste ajuste, pelo prazo de 12 (doze) meses. APOSTILAMENTO. I- Considerando o Termo de Contrato Nº 213/SME/2021, constante em documento SEI 050668709, com extrato em SEI 050668940, publicado em DOC de 24/08/2021, e seus demais Termos de Aditamentos, faz necessário seu apostilamento para fazer constar o REAJUSTE DOS PREÇOS, de acordo com o solicitado em documento SEI 162727537 por SME/COTIC. a) Conforme planilha acostada em SEI 162368897, os novos valores unitários passarão a ser como consta a seguir: PRORROGAÇÃO 2024/2025 COM NOVOS VALORES CONF. PROPOSTA SEI 107356169 DATA DE 22/07/2024 5.1 - SISTEMAS DE INFORMAÇÃOPRINCIPAL DESCRIÇÃOUNIDADEPREÇO UNIT.QTDE.PERÍODO (MÊS)TOTAL Especialista/analista de sistema de informaçãoH/H228,7465334020.00064.574.930,67 TOTAL (A)4.574.930,67 5.2 - REDES DE CONECTIVIDADES DESCRIÇÃOUNIDADEPREÇO UNIT.QTDE.PERÍODO (MÊS)TOTAL Consultoria técnica - Infraestrutura de redeH/Homem158,504430701562.377,56 Disponibilização certificado digital - Servidor SSLVálido 12 meses1.012,08520182515.060,42 TOTAL (B)7.437,98 5.3 - SERVIÇOS DE COMUNICAÇÃO DESCRIÇÃOUNIDADEPREÇO UNIT.QTDE.PERÍODO (MÊS)TOTAL Conexão internet c/50% banda garantida p/download e upload c/redundância de operadorasMbps /Mês 1.036,88506311.064,81 1ºTA acréscimo de 23 p/50 (1,7794%) TOTAL (C)311.064,81 5.4 - DATA CENTER DESCRIÇÃOUNIDADEPREÇO UNIT.QTDE.PERÍODO (MÊS)TOTAL Hospedagem de aplicação-Tipo B - Gerenciada WindowsServidor / Mês3.288,706878381619.732,24 Hospedagem de aplicação-Tipo C - Gerenciada WindowsServidor / Mês4.895,64864866116323.112,81 Plataforma de banco de dados-SQL server-perfil G-base dados acima 3.000GB até 6.000GBPlataforma / Mês397.894,87548580162.387.369,25 Plataforma de banco de dados-Oracle/unix Oracle-perfil D-base dados acima 200GB até 500GBPlataforma / Mês239.326,24444960161.435.957,47 Perfil de correio - Standart P1Licença ativa/mês17,85210658500653.556,32 Armazenamento dados - Baixa plataforma - NASGB / Mês7,85955016600628.294,38 Armazenamento dados - Baixa plataforma - SANGB / Mês7,85955016570,00626.879,66 Monitoramento de sistemaSistema/mês1.490,28839344168.941,73 Central serviços (Lote 100 chamados) Atendimento 16x5Lote chamado/Mês12.876,464942881677.258,79 Acesso a rede prodam p/usuários da PMSPUsuário / Mês14,489732188.6006747.670,18 TID Corporativo até 4000Documento / Mês0,441311644.000610.591,48 TID Corporativo de 4001 até 10.000Documento / Mês0,199640986.00067.187,08 TID Corporativo acima 10.000Documento / Mês0,0735519430.000613.239,35 TOTAL (D)5.139.790,74 TOTAL 06 MESES (A+B+C+D)10.033.224,20 MENSAL ESTIMADO1.672.204,03 REAJUSTE IPC-FIPE DEFINITIVO I=Julho/25I=Julho/26Percentual 723,2402749,28893,6016% REAJUSTE IPC-FIPE TOTAL REAJUSTADOPREÇO UNIT.TOTAL PREÇO UNIT.TOTAL 8,23853515 164.770,70 236,98506855 4.739.701,37 164.770,70 4.739.701,37 PREÇO UNIT.TOTAL PREÇO UNIT.TOTAL 5,70869558 85,63 164,21312628 2.463,19 36,45126063 182,26 1.048,53646245 5.242,68 267,89 7.705,87 PREÇO UNIT.TOTAL PREÇO UNIT.TOTAL 37,34436779 11.203,31 1.074,22708081 322.268,12 11.203,31 322.268,12 PREÇO UNIT.TOTAL PREÇO UNIT.TOTAL 118,44606693 710,68 3.407,15294531 20.442,92 176,32168173 11.637,23 5.071,97033039 334.750,04 14.330,58183550 85.983,49 412.225,45732130 2.473.352,74 8.619,57402010 51.717,44 247.945,81846970 1.487.674,91 0,64296147 1.928,88 18,49506805 55.485,20 0,28306956 1.019,05 8,14261972 29.313,43 0,28306956 968,10 8,14261972 27.847,76 53,67422678 322,05 1.543,96262022 9.263,78 463,75876138 2.782,55 13.340,22370426 80.041,34 0,52186219 26.928,09 15,01159437 774.598,27 0,01589428 381,46 0,45720592 10.972,94 0,00719027 258,85 0,20683125 7.445,92 0,00264905 476,83 0,07620099 13.716,18 185.114,70 5.324.905,44 361.356,60 10.394.580,83 60.226,10 1.732.430,14 II- Os demais termos permanecem inalterados.\nAnexo I (Número do Documento SEI)\n163009962\nData de Publicação\n14/08/2026",
+  "tipo": "ato",
+  "titulo": "São Paulo, 13 de agosto de 2026.TERMO DE CONTRATO N° 213/SME/2021. PROCESSO ELETRÔNICO Nº 6016.2021/0048525-4. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO, através da Secretaria Municipal de Educação. CONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICIPIO DE SÃO PAULO - PRO",
+  "unidade": "Núcleo de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?aUpCspof5DO3Qj1uSMisk-m4rDz2u5bXsZ2MGYZCYFpGXbhVjLIVbIeKHWxpB1E8-b_zq45pFtIppOkhq4BSgeO2j5Dsxwm0VYAFIFfGEm5vQuUjadAIpwJTGOzUdxni",
+  "url_pdf": null,
+  "valor": null
+}

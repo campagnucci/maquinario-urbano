@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de compra de serviço com plataforma tecnológica da administração, mas o esclarecimento é um ajuste aritmético de edital, sem mudança relevante para a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A prefeitura respondeu a uma dúvida de empresas sobre o pregão 175/2026, que contrata um almoxarifado virtual operado por plataforma tecnológica para entrega de materiais. A resposta confirma que a diferença de valores vem de arredondamentos e mantém as regras da disputa.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:42-03:00",
+  "data": "2026-08-19",
+  "documento": "163351632",
+  "edicao": "Ano 71 / 207 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163351632",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Outras (NP) · doc. 163351632 · Secretaria Municipal de Gestão",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nRESPOSTA AO PEDIDO DE ESCLARECIMENTO 04\nSíntese (Texto do Despacho)\nRESPOSTA AO PEDIDO DE ESCLARECIMENTO 04 - PE 175/2026 Trata-se de quarto pedido de esclarecimento realizado por licitante interessada, encaminhado por e-mail, a respeito do Edital do pregão eletrônico n.º 175/2026, que objetiva Registro de Preços para contratação de serviços continuados de outsourcing para operação de almoxarifado virtual visando ao fornecimento de materiais de consumo para uso imediato, por intermédio de plataforma tecnológica disponibilizada pela CONTRATADA, sob demanda, e com entrega porta a porta nos endereços dos órgão/unidades usuários dos serviços, localizadas no Município de São Paulo. Dessa forma, em atenção ao pedido de esclarecimento apresentado e após manifestação da área técnica competente, seguem, abaixo, as respostas aos questionamentos formulados. Questionamento 01Verificamos divergência matemática entre os valores estimados c Anexo I/K: a) O valor de taxa zero é R$ 410,00 e a quantidade estimada de pedidos é 53.217 21.818.970,00. Contudo, o valor financeiro consumido estimado indicado no Anex ? divergência de R$ 608,83. b) Aplicando a Taxa de Ajuste máxima (55,50%) sobre R$ 21.818.361,17, obtém-s não R$ 33.928.498,35 (valor global estimado) ? divergência de R$ 946,93. c) O valor global de R$ 33.928.498,35 só é obtido pela multiplicação 53.217 ? R$ R$ 410,00 ? 1,555), o que indica que a estimativa global foi calculada sobre a tax somatório do Anexo I/A. Solicitamos esclarecimento sobre qual valor serve de base para a verificação de c proposta e qual é o valor estimado oficial do edital, dada a inconsistência apontada. Considerando que os esclarecimentos se fazem necessários para a participação da empresa, contamos com a vossa colaboração e aguardamos retorno. Resposta da Administração: A área técnica se manifestou acerca do pedido de esclarecimento, conforme doc. SEI 163350497:Em atenção ao questionamento apresentado, esclarecemos que as diferenças identificadas decorrem do arredondamento adotado na consolidação da estimativa do número de pedidos, não caracterizando inconsistência capaz de afetar a formulação ou o julgamento das propostas.A memória de cálculo utilizada pela Administração apurou, inicialmente, para cada unidade administrativa, uma estimativa de número de pedidos obtida a partir da relação entre o respectivo valor financeiro de consumo estimado e o valor mínimo de R$ 410,00 por pedido. Como resultado desse cálculo, foram obtidos quantitativos fracionários de pedidos. Para fins da consolidação do Anexo I/B, considerando que os pedidos constituem unidades indivisíveis, os quantitativos estimados de cada unidade administrativa foram individualmente arredondados para números inteiros, com a soma desses quantitativos resultando em 53.217 pedidos estimados.O valor de R$ 21.818.361,17, por sua vez, corresponde ao valor financeiro consumido estimado antes da aplicação desses arredondamentos individualizados. Por esse motivo, a divisão pelo valor de R$ 410,00 resulta em aproximadamente 53.215,515 pedidos, enquanto o somatório dos quantitativos individualmente arredondados resulta em 53.217 pedidos.A diferença de R$ 608,83 indicada no questionamento decorre, portanto, exclusivamente do efeito acumulado desses arredondamentos. Da mesma forma, a diferença verificada após a aplicação da Taxa de Ajuste máxima possui a mesma origem, não constituindo divergência autônoma.Esclarece-se, ainda, que o valor financeiro global estimado oficial do certame permanece em R$ 33.928.498,35, obtido pela multiplicação dos 53.217 pedidos estimados pelo valor unitário referencial de R$ 637,55, conforme expressamente estabelecido no Termo de Referência.Portanto, para fins de participação e disputa no certame, permanecem inalterados os parâmetros definidos no instrumento convocatório:quantidade estimada: 53.217 pedidos;valor de taxa zero: R$ 410,00;Taxa de Ajuste máxima admitida: 55,50%;valor unitário referencial para apresentação dos lances: R$ 637,55;valor financeiro global estimado: R$ 33.928.498,35.A compatibilidade da proposta será aferida de acordo com as regras de julgamento estabelecidas no Edital, observando-se, para apresentação dos lances no sistema Compras.gov.br, o valor unitário máximo de R$ 637,55 e a correspondente Taxa de Ajuste resultante do lance ofertado, sem prejuízo da análise da composição de custos e dos demais parâmetros de aceitabilidade previstos no instrumento convocatório. Dessa forma, embora seja procedente a constatação da diferença aritmética dos valores, esta decorre do arredondamento das estimativas individualizadas de pedidos e não implica alteração das condições da disputa, do limite máximo admitido, da sistemática de apresentação dos lances ou do critério de julgamento, não havendo impacto na formulação das propostas ou no regular prosseguimento do certame. Desta forma, ficam prestados os devidos esclarecimentos aos questionamentos apresentados.\nAnexo I (Número do Documento SEI)\n163350589\nData de Publicação\n19/08/2026",
+  "tipo": "ato",
+  "titulo": "RESPOSTA AO PEDIDO DE ESCLARECIMENTO 04 - PE 175/2026 Trata-se de quarto pedido de esclarecimento realizado por licitante interessada, encaminhado por e-mail, a respeito do Edital do pregão eletrônico n.º 175/2026, que objetiva Registro de Preços para contratação de serviços continuados de outsourci",
+  "unidade": "Comissão Permanente de Licitação 2",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?nwng7GcsdNVsMImFphQXMzq66zcFvB5hsSWe5MsfsOhsW8oqsiFUxkhUVkSbBo729s76_QwpLRrpqcitI4J7Cm4KA4Y9-iR6RMKeDJ6EUhtElVHsteJzACSVqNuqqN1j",
+  "url_pdf": null,
+  "valor": null
+}

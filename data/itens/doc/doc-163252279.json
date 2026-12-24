@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma contratação nova acima de R$ 10 milhões para sistemas e infraestrutura de nuvem do poder público, com integrações, segurança e governança de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Agência São Paulo de Desenvolvimento escolheu uma empresa para prestar serviços de computação em nuvem (AWS), que guardam e organizam sistemas digitais da prefeitura. O contrato pode chegar a R$ 16,5 milhões.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:02:42-03:00",
+  "data": "2026-08-19",
+  "documento": "163252279",
+  "edicao": "Ano 71 / 207 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "nuvem",
+      "computacao em nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163252279",
+  "orgao_autor": "Agência São Paulo de Desenvolvimento",
+  "referencia": "Homologação · doc. 163252279 · Agência São Paulo de Desenvolvimento",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Homologação",
+  "texto": "Concorrência Presencial Nº 010/2026 - SISTEMA DE REGISTRO DE PREÇOS\nProcesso SEI! Nº8710.2026/0000576-4\nObjeto: Registro de Preços para a eventual e futura contratação de empresa especializada para prestação de serviços técnicos profissionais em computação em nuvem pública, com foco em ambiente Amazon Web Services - AWS, contemplando arquitetura de soluções, implantação e configuração de ambientes, automação de infraestrutura, desenvolvimento de integrações, sustentação técnica, observabilidade, segurança, governança, otimização de custos, documentação e transferência de conhecimento.\nDESPACHO DE HOMOLOGAÇÃO E ADJUDICAÇÃO\n1. Em conformidade com o Regulamento Interno de Compras, Contratações, Alienações e Parcerias -RICCAP desta Agência, especialmente fundamentado no inciso VIII e IX do artigo 5º, HOMOLOGO e ADJUDICO a licitação na modalidade Concorrência Presencial nº 010/2026, conforme ata de procedimento e julgamento do certame juntada em SEI! nº163239882 onde sagrou-se vencedora pelo critério menor preço global, a empresa lndigo Hive Consultoria em Tecnologia da lnformação S.A, inscrita no CNPJ/MF sob o nº 38.217.648/0001-97, no valor de R$ 16.585.000,00 (dezesseis milhões, quinhentos e oitenta e cinco mil reais).\n2. Ademais, AUTORIZO a realização da contratação da referida empresa, nos termos do edital que antecedeu a Sessão Pública anexada nos autos do processo.\n3. A seguir remeta-se à Gerência Jurídica para formalização do contrato.\nCordialmente,",
+  "tipo": "ato",
+  "titulo": "Registro de Preços para a eventual e futura contratação de empresa especializada para prestação de serviços técnicos profissionais em computação em nuvem pública, com foco em ambiente Amazon Web Services - AWS, contemplando arquitetura de soluções, implantação e configuração de ambientes, automação ",
+  "unidade": "Gabinete",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?AAMJFD7jG6XnD5ZxwOBePHbY22dKc7gTfcnjABuH5654FbGy0Q92Da1Wr4CI5ajY1N2K9mrt2HjsB0gz5N_FZWEMMDbXAD5GeB3Dz_yEO9fJLE7dS0Xv00n7VNwwFL2U",
+  "url_pdf": null,
+  "valor": null
+}

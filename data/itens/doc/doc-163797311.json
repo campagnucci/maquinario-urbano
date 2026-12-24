@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Biometria em um projeto pequeno da prefeitura é um efeito real, mas limitado, por isso fica no radar com relevância média.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Subprefeitura de Pinheiros vai comprar 10 fechaduras eletrônicas que abrem por impressão digital, senha ou chave de emergência. O sistema coleta dados biométricos de quem usar as portas, o que exige cuidado com a privacidade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:03:19-03:00",
+  "data": "2026-08-27",
+  "documento": "163797311",
+  "edicao": "Ano 71 / 216 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital",
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163797311",
+  "orgao_autor": "Subprefeitura de Pinheiros",
+  "referencia": "Despacho Autorizatório · doc. 163797311 · Subprefeitura de Pinheiros",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "SEI: 6050.2026/0015525-9\nÀ vista dos elementos contidos no presente, e no uso das atribuições que me foram conferidas pela Lei Municipal nº 13.399/02, com fulcro na Lei Federal nº 14.133/21 e Decreto Municipal nº 62.100/22, da Lei Complementar nº 123/2006, alterada pela Lei Complementar nº 147/2014, AUTORIZO A ABERTURA DE DISPENSA ELETRÔNICA, com critério de julgamento por menor preço total global, para contratação de: AQUISIÇÃO DE 10 FECHADURAS ELETRÔNICAS COM SISTEMA DE ABERTURA POR BIOMETRIA DIGITAL, SENHA E CHAVE DE EMERGÊNCIA, de acordo com as Especificações Técnicas constantes no Termo de Referência e demais documentos, a fim de atender às demandas da municipalidade, conforme requisição de materiais em SEI nº 163331617 e a descrição no Termo de Referência em SEI nº 163333173 devidamente especificados nos autos do processo epigrafado, que resta aprovada.\nI. DESIGNO, como Pregoeiro / Agente de Contratação, de acordo com a Portaria nº 04/SUB-PI/GAB/2026, o servidor Robinson Alexandre Ferreira - RF: 793.506-4, para atendimento ao tipificado no §1º do artigo 2º do Decreto Municipal nº 61.377/22.\nII. Publique-se.\nIII. Em seguida, encaminhe-se à SUB-PI/CAF/SAS/COMPRA para as demais providências.",
+  "tipo": "ato",
+  "titulo": "À vista dos elementos contidos no presente, e no uso das atribuições que me foram conferidas pela Lei Municipal nº 13.399/02, com fulcro na Lei Federal nº 14.133/21 e Decreto Municipal nº 62.100/22, da Lei Complementar nº 123/2006, alterada pela Lei Complementar nº 147/2014, AUTORIZO A ABERTURA DE D",
+  "unidade": "Gabinete do Subprefeito",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?P6zMAUd55YE3nr4oxV2amYuN2N-xHpcdOBx8k4aGF7WzIUg56QV7LWvuB88D3efBdsHuyuwng5P10Pdvin1R6AToC07LBjlcw-XZuvhI2m3PPSjQ9KIAqxBSSsbpet-x",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:07:49-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar por ser compra de software que muda a forma como um órgão municipal planeja e documenta projetos, embora o efeito seja pequeno e restrito a funcionários.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Parcerias contratou, sem licitação, uma empresa para ensinar 18 funcionários a usar o software de projeto de arquitetura Archicad e a adotar a metodologia BIM. O valor é de R$ 32.300,00.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:03:01-03:00",
+  "data": "2026-08-24",
+  "documento": "163608719",
+  "edicao": "Ano 71 / 212 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163608719",
+  "orgao_autor": "São Paulo Parcerias S/A",
+  "referencia": "Despacho autorizatório (NP) · doc. 163608719 · São Paulo Parcerias S/A",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Despacho autorizatório (NP)",
+  "texto": "Dados da Licitação\nNúmero\nS/N\nNatureza\nServiços comuns\nDescrição da natureza\nCurso de aperfeiçoamento profissional\nObjeto da licitação\nServiço técnico especializado de implementação da metodologia BIM (Building Information Modeling) por meio do software Archicad, compreendendo o diagnóstico dos processos de projeto e documentação, a elaboração de Plano de Implementação BIM, o desenvolvimento de template personalizado, o treinamento da equipe técnica e o acompanhamento técnico.\nProcesso\n7310.2026/0000180-0\nLocal de execução\nSão Paulo - SP\nData da Publicação\n24/08/2026\nTexto do despacho\nDELIBERAÇÃO DA DIRETORIA: À vista dos elementos que instruem o presente Processo Administrativo, a Diretoria, diante dos poderes e das atribuições que lhe são conferidos pelo Estatuto Social, obedecidas as formalidades legais e normativas, APROVA A INEXIGIBILIDADE DE LICITAÇÃO e AUTORIZA, com fulcro no art. 30, caput, e inciso II, alínea \"f\", da Lei Federal nº 13.303/2016, a contratação da empresa EIXO XYZ ESCOLA ONLINE LTDA., inscrita no CNPJ sob o nº 35.014.061/0001-92, para a prestação de serviço técnico especializado de implementação da metodologia BIM (Building Information Modeling) por meio do software Archicad, compreendendo o diagnóstico dos processos de projeto e documentação, a elaboração de Plano de Implementação BIM, o desenvolvimento de template personalizado, o treinamento da equipe técnica e o acompanhamento técnico. O valor total da contratação é de R$ 32.300,00 (trinta e dois mil e trezentos reais) estimado para 18 colaboradores da São Paulo Parcerias S.A.\nArquivo (Número do documento SEI)\n163555257",
+  "tipo": "ato",
+  "titulo": "Serviço técnico especializado de implementação da metodologia BIM (Building Information Modeling) por meio do software Archicad, compreendendo o diagnóstico dos processos de projeto e documentação, a elaboração de Plano de Implementação BIM, o desenvolvimento de template personalizado, o treinamento",
+  "unidade": "Núcleo de Aquisições de Bens e Serviços",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?_Pu3NMsDfm0je2CwGePB2ZRlU5nPQ5ifDEoy1U81nB19I23sbUGvI6AWa-eq3-5MJfe9G8KgsLxuaqyBKzb-HSawzgOOMFZLlfdvZhkYSqHazpLQTRBHw7hLC82CgNK_",
+  "url_pdf": null,
+  "valor": null
+}
