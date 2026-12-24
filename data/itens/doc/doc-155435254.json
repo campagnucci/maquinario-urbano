@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra de serviços de TI da prefeitura, mas se trata de sustentação genérica de sistemas internos, com valor baixo e sem uso de dados pessoais ou de tecnologias de vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Relações Internacionais contrata, sem licitação, a empresa municipal PRODAM para cuidar dos sistemas internos, da rede e do datacenter por 12 meses, por cerca de R$ 190 mil. É manutenção rotineira de infraestrutura, sem impacto direto sobre o público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:31:31-03:00",
+  "data": "2026-04-30",
+  "documento": "155435254",
+  "edicao": "Ano 71 / 107 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao",
+      "datacenter",
+      "Prodam",
+      "conectividade",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155435254",
+  "orgao_autor": "Secretaria Municipal de Relações Internacionais",
+  "referencia": "Despacho autorizatório (NP) · doc. 155435254 · Secretaria Municipal de Relações Internacionais",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Despacho autorizatório (NP)",
+  "texto": "Dados da Licitação\nNúmero\n004\nCotação Eletrônica\nNão\nNatureza\nServiços comuns\nDescrição da natureza\nServiço técnico de tecnologia da informação\nObjeto da licitação\nContratação de prestação de serviço técnico especializado de Tecnologia da Informação e Comunicação e de consultoria, abrangendo manutenção, sustentação e desenvolvimento dos sistemas de informação corporativos, redes e conectividade, telecomunicações, gerenciamento de contratações de terceiros e datacenter para a Secretaria Municipal de Relações Internacionais.\nProcesso\n6073.2026/0000123-0\nLocal de execução\nSão Paulo - SP\nData da Publicação\n29/04/2026\nTexto do despacho\nDESPACHO AUTORIZATÓRIO I. À vista das informações constantes do presente processo 6073.2026/0000123-0, em especial a manifestação da Assessoria Jurídica em doc. 155349521, com fundamento no artigo 75, inciso IX da Lei Federal nº 14.133/2021, regulamentada pelo Decreto Municipal nº 62.100/2022, com fulcro na Portaria nº 11/2022/SMRI e suas alterações, AUTORIZO a contratação direta da Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP - S/A, inscrita no CNPJ sob nº 43.076.702/0001-61, para prestar serviços de sustentação e melhorias de tecnologia da informação e comunicação para suporte e operação dos negócios para a Secretaria Municipal de Relações Internacionais - SMRI no valor total estimado de R$ 190.842,00 (cento e noventa mil oitocentos e quarenta e dois reais), pelo período de 12 (doze) meses a partir do dia 6 de maio de 2026. II. DESIGNO os servidores Pedro Henrique Rocha - RF. 838.016-3 como fiscal, e Felipe Dalberto Dutra da Silva - RF 888.222-3 como suplente, nos termos do Decreto Municipal nº 62.100/2022. III. AUTORIZO, outrossim, a emissão da respectiva Nota de Empenho, em nome da empresa supramencionada e no valor de R$ 124.577,41 (cento e vinte e quatro mil quinhentos e setenta e sete reais e quarenta e um centavos) para o presente exercício, onerando a dotação 73.10.04.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0. , o restante onerará o exercício subsequente, sendo autorizado o cancelamento dos saldos remanescentes das Notas de Reserva e de Empenho. IV. Encaminhem-se os autos à SMRI/CPAF/DOF para emissão da Nota de Empenho e demais providências cabíveis, após à SMRI/CPAF. V. Publique-se. Fernando Ferreira dos SantosChefe de GabineteSMRI\nArquivo (Número do documento SEI)\n153845524",
+  "tipo": "ato",
+  "titulo": "Contratação de prestação de serviço técnico especializado de Tecnologia da Informação e Comunicação e de consultoria, abrangendo manutenção, sustentação e desenvolvimento dos sistemas de informação corporativos, redes e conectividade, telecomunicações, gerenciamento de contratações de terceiros e da",
+  "unidade": "Coordenadoria de Planejamento, Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-bqjATrlN09fDDu5eELX4NZCxuCBf1stB-PM0xRcdW3bZeRwvbwISXp_Va9AUOaEWDLW2wgpU1f3dMB0dEaKvYr-Arsk7WVNBl-zW4AtrFveztqgIRdQNdwVfif2w28x",
+  "url_pdf": null,
+  "valor": null
+}

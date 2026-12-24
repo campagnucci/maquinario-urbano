@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "ia e algoritmos"
+    ],
+    "justificativa": "Envolve inteligência artificial usada pelo poder público, o que entra no radar mesmo sendo uma contratação de treinamento de valor baixo para um único servidor.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda contratou um curso de R$ 1.129 sobre previsão de séries temporais com inteligência artificial para um servidor. É um gasto pequeno, mas mostra o órgão preparando pessoal para usar IA em suas análises financeiras.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:31:31-03:00",
+  "data": "2026-04-30",
+  "documento": "155463148",
+  "edicao": "Ano 71 / 107 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155463148",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 155463148 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n44934\nContratado(a)\nSUCESSO TECNOLOGIA E INFORMAÇÃO LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n13.183.890/0001-66\nData da Assinatura\n24/04/2026\nPrazo do Contrato\n24\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DA NOTA DE EMPENHO N.º 44.934/2026. PROCESSO: 6017.2026/0019931-0. OBJETO: Curso \"Análise e Previsão de Séries Temporais com Inteligência Artificial\", para 01 servidor da Secretaria Municipal da Fazenda de São Paulo. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18. CONTRATADA: SUCESSO TECNOLOGIA E INFORMAÇÃO LTDA - CNPJ: 13.183.890/0001-66. NOTA DE EMPENHO: 44.934/2026. DOTAÇÃO A SER ONERADA: 17.20.04.128.4002.2.180.3.3.90.39.00.08.1.759.1383.0. VALOR DA CONTRATAÇÃO: R$ 1.129,00 (um mil cento e vinte e nove reais). DATA DA ASSINATURA: 24/04/2026. PERIODO VIGÊNCIA CONTRATUAL: 24 (vinte e quatro) meses. INÍCIO VIGÊNCIA CONTRATUAL: 24/04/2026. TÉRMINO VIGÊNCIA CONTRATUAL: 24/04/2028. Termo de Recebimento assinado (155273679).\nData de Publicação\n30/04/2026\nÍntegra do Contrato (Número do Documento SEI)\n155273679",
+  "tipo": "ato",
+  "titulo": "EXTRATO DA NOTA DE EMPENHO N.º 44.934/2026. PROCESSO: 6017.2026/0019931-0. OBJETO: Curso \"Análise e Previsão de Séries Temporais com Inteligência Artificial\", para 01 servidor da Secretaria Municipal da Fazenda de São Paulo. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Oy7l2JSf7Rv5hmC11bb1w47TTQEldmBu7-JUem5QKWWzEUc4ycIl7ttx1Abo9F1hA5_h3ym4oJo9fH1AJBup-QoFEB-okxD1Z9JysLmVlFE3LH-mc-p4Xy1ywK7k9cbB",
+  "url_pdf": null,
+  "valor": null
+}

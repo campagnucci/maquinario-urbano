@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de tecnologia pelo poder público, mas é a renovação de uma infraestrutura de rotina, com valor abaixo de R$ 10 milhões e sem novo uso de dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda prorrogou por mais um ano o contrato com a Prodam para comprar créditos de uso da nuvem Amazon (AWS), com valor de R$ 6,9 milhões. É uma renovação de infraestrutura de TI, sem mudança nas regras de uso de dados.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:54-03:00",
+  "data": "2026-04-10",
+  "documento": "154346846",
+  "edicao": "Ano 71 / 91 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "nuvem",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154346846",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Extrato de Aditamento (NP) · doc. 154346846 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n13\nContratado(a)\nEmpresa de Tecnologia da Informação e Comunicação do Município de São Paulo - Prodam-SP S/A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n57.142.978/0001-05\nData da Assinatura\n19/03/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO ADITIVO Nº 2 AO CONTRATO SF Nº 13/2024 PROCESSO: 6017.2023/0054955-3 OBJETO: \"1.1 Constitui objeto do presente contrato, o fornecimento de créditos para utilização em nuvem pública Amazon Web Services (AWS), cujas características e detalhamento técnico encontram-se na Proposta Técnica Comercial - PC-SF-230830-115 versão 1.2, no documento SEI nº 094294046, que fica fazendo parte integrante deste instrumento.\" CONTRATANTE: Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - Prodam-SP S/A - CNPJ 43.076.702/0001-61 OBJETO DO ADITAMENTO: Prorrogação Contratual NOTA DE EMPENHO: 34.924/2026 DOTAÇÃO ORÇAMENTÁRIA: 17.20.04.126.4002.2818.3.3.90.40.00.08.1.759.1383 VALOR DO ADITAMENTO: R$ 6.927.214,31 (Seis Milhões e Novecentos e Vinte e Sete Mil e Duzentos e Quatorze Reais e Trinta e um Centavos) DATA DA ASSINATURA: 19/03/2026 INÍCIO DA VIGÊNCIA: 20/03/2026 TÉRMINO DA VIGÊNCIA: 19/03/2027\nData de Publicação\n10/04/2026\nÍntegra do Contrato (Número do Documento SEI)\n153291631",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO ADITIVO Nº 2 AO CONTRATO SF Nº 13/2024 PROCESSO: 6017.2023/0054955-3 OBJETO: \"1.1 Constitui objeto do presente contrato, o fornecimento de créditos para utilização em nuvem pública Amazon Web Services (AWS), cujas características e detalhamento técnico encontram-se na Proposta Técni",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?FBdJ6rXR34TE1gUuiTe3zL5GSj7nKrAImLE9k7krLgURbKTLtxlq0j8F4wFvPAFylDkTGt-fSS6SuSFWMNM-0g0jLuipLFjOAOkqo2yGMypVccsAIdnMbS9sTJP-yJNs",
+  "url_pdf": null,
+  "valor": null
+}

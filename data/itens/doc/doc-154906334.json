@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Mesmo com valor pequeno, o contrato trata do compartilhamento de dados pessoais de cidadãos entre órgãos públicos, o que pede atenção à privacidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou a Dataprev para dar acesso, por meio de tecnologia blockchain, a dados cadastrais de CPF e CNPJ da Receita Federal por cinco anos. O contrato custa R$ 168 mil e cria um canal de compartilhamento de dados pessoais entre órgãos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:48-03:00",
+  "data": "2026-04-23",
+  "documento": "154906334",
+  "edicao": "Ano 71 / 100 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154906334",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 154906334 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n152026\nContratado(a)\nEMPRESA DE TECNOLOGIA E INFORMAÇÕES DA PREVIDÊNCIA SOCIAL - DATAPREV\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n42.422.253/0001-01\nData da Assinatura\n16/04/2026\nPrazo do Contrato\n5\nTipo do Prazo\nAno\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO CONTRATO Nº 15/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: EMPRESA DE TECNOLOGIA E INFORMAÇÕES DA PREVIDÊNCIA SOCIAL - DATAPREV CNPJ: 42.422.253/0001-01 OBJETO DO CONTRATO: Prestação de serviço de disponibilização, por meio de tecnologia blockchain, de dados cadastrais de pessoas físicas (CPF) e pessoas jurídicas (CNPJ), no âmbito do acordo de cooperação técnica celebrado entre o TCM-SP e a Receita Federal, pelo período de 05 (cinco) anos. VALOR CONTRATUAL: R$ 168.172,80 DOTAÇÃO: 10.10.01.122.4001.2100.3390.39 PROCESSO TC/0018372026 PRAZO DE VIGÊNCIA: 5 anos DATA DA ASSINATURA: 16/04/2026\nData de Publicação\n23/04/2026\nÍntegra do Contrato (Número do Documento SEI)\n154905483",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO CONTRATO Nº 15/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: EMPRESA DE TECNOLOGIA E INFORMAÇÕES DA PREVIDÊNCIA SOCIAL - DATAPREV CNPJ: 42.422.253/0001-01 OBJETO DO CONTRATO: Prestação de serviço de disponibilização, por meio de tecnologia bl",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?XMCW39KrP4xyx4tnTmGD6AbuxQNqWH3SaQJOHYprAosV4ph0DxPsVp_xapqUtQNZ3_Gm0vry3MyiKRvzKv0uOXdTH0xj4w6OvLnv83GBldeA8ogAeNEajdRAmutQUSER",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,50 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "ia e algoritmos",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É uma contratação de grande porte (acima de R$ 10 milhões) de sistemas, dados e inteligência artificial usados pela Fazenda municipal.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda vai contratar uma empresa para desenvolver, manter e cuidar dos sistemas de informação da prefeitura, incluindo trabalhos com dados e inteligência artificial. O valor estimado é de cerca de R$ 59 milhões, e o contrato substitui o atual, que usa cerca de 30 profissionais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:48-03:00",
+  "data": "2026-04-09",
+  "documento": "154342867",
+  "edicao": "Ano 71 / 88 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "software*",
+      "sistemas de informacao",
+      "digital",
+      "digitais",
+      "tecnologia da informacao",
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154342867",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 154342867 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nPedido de Esclarecimento\nSíntese (Texto do Despacho)\nSECRETARIA MUNICIPAL DA FAZENDA - COMISSÃO PERMANENTE DE CONTRATAÇÃO - PREGÃO ELETRÔNICO nº 90006/2026 - PROCESSO: 6017.2026/0011460-9 - OBJETO: Contratação de serviços técnicos de apoio a projetos, desenvolvimento, sustentação e manutenção de soluções de sistemas de informação, abrangendo, ainda, atividades de ciência e engenharia de dados e inteligência artificial, projetos de arquitetura de aplicações e design de interfaces e experiência do usuário (UX/UI), a serem executados de forma presencial ou remota, conforme demanda, na modalidade híbrida de remuneração, por postos de trabalho ajustada por resultados, mediante o cumprimento de níveis mínimos de serviço, em regime de empreitada por preço global, observadas as condições, especificações, quantitativos (sem garantia de quantitativo mínimo), perfis profissionais e exigências estabelecidas no Termo de Referência. PEDIDO DE ESCLARECIMENTO - Em atenção ao pedido de esclarecimento da empresa G&P PROJETOS E SISTEMAS S.A. (SEI 154296632), enviado por email de acordo com o edital, a Pregoeira com o auxílio da Unidade Requisitante respondeu que:PERGUNTA 1 - Qual o atual fornecedor e respectivo número do contrato dos serviços descritos no objeto do edital?RESPOSTA: BASIS TECNOLOGIA DA INFORMAÇÃO S.A., Contrato SF nº 15/2021. Convém destacar que o contrato vigente é similar, mas não igual ao do presente certame.PERGUNTA 2 - No contrato atual, quantos profissionais estão alocados na execução dos serviços?RESPOSTA: Cerca de 30 profissionais, conforme item 1 do ETP.PERGUNTA 3 - No item \"1.1.7\", página 29 do documento PDF, são listados os salários mínimos aceitáveis para cada perfil profissional. Entendemos que as LICITANTES que utilizarem valores abaixo dos salários mínimos aceitáveis na composição das propostas serão automaticamente desclassificadas por inexequibilidade. Está correto o entendimento?RESPOSTA: Sim, está correto.PERGUNTA 4 - Entendemos que o modelo de contratação a ser adotado pelas LICITANTES deverá seguir as regras da CLT juntamente com os benefícios da Convenção Coletiva ou Acordo Coletivo da Categoria, não sendo aceitas propostas em modelos como CLT Flex, CLT Cotas ou contrato de prestação de serviços PJ/Autônomo. Está correto o entendimento?RESPOSTA: A proposta deverá observar integralmente as disposições do edital, do Termo de Referência e da legislação vigente aplicável, especialmente no que se refere às normas trabalhistas e coletivas pertinentes à execução do objeto.Caberá à licitante adotar o regime de contratação que assegure o fiel cumprimento de todas as obrigações legais, contratuais e convencionais, sendo vedadas práticas que contrariem a legislação trabalhista vigente. PERGUNTA 5 - Não está claro qual a diferenciação entre os níveis dos perfis de ?1 a 8? para Analistas Programadores e Designers de Interfaces e níveis ?1 a 3? para os Arquitetos. Poderiam detalhar melhor quais as qualificações técnicas e tempos de experiência necessários para cada um dos níveis apresentados?RESPOSTA: As exigências de qualificação estão descritas nas subseções 1.1.12 do termo de referência, as atividades e fases de projeto que serão desempenhadas estão descritas no item 3.4 e as tecnologias utilizadas hoje no ambiente da contratante estão dispostas no ANEXO I.PERGUNTA 6 - Entendemos que as LICITANTES deverão provisionar em suas propostas, os custos relativos aos equipamentos e ferramentas de software necessários para a execução da operação, independentemente do local de prestação dos serviços, seja remoto ou presencial. Está correto o entendimento?RESPOSTA: Consideradas as previsões editalícias, especialmente os itens 5.2.2 e 1.9 do ANEXO I do Termo de Referência, em regra, não será responsabilidade da CONTRATANTE o fornecimento do custo de infraestrutura física necessária para a prestação dos serviços. Não obstante, a CONTRATANTE fornecerá as licenças necessárias para a prestação dos serviços, tais como VPN, ou, dentre as alternativas técnicas a serem avaliadas durante a prestação dos serviços, disponibilizar licenças de estações virtuais de trabalho (VDI).PERGUNTA 7 - Entendemos que no caso de atuação remota, a CONTRATANTE fornecerá os devidos meios de acesso ao seu ambiente tecnológico através de VPN (Virtual Private Network) ou VDI (Virtual Desktop Infraestructure). Está correto o entendimento?RESPOSTA: Vide item anterior.PERGUNTA 8 - Entendemos que não será necessário disponibilizar certificados digitais para acesso dos profissionais da CONTRATADA ao ambiente tecnológico da CONTRATANTE. Está correto o entendimento?RESPOSTA: O acesso dos profissionais da CONTRATADA ao ambiente tecnológico da CONTRATANTE e a execução das atividades previstas no edital, como regra geral, não demandam a emissão de certificados digitais individuais para os postos de trabalho. Eventuais exigências específicas nesse sentido poderão ocorrer, sendo que o custo de emissão do certificado digital, nesta hipótese, seria imputável à CONTRATADA.PERGUNTA 9 - Entendemos que o Preposto não precisará estar dedicado à operação, podendo ser compartilhado com outras operações da CONTRATADA. Está correto o entendimento?RESPOSTA: Está correto, sem prejuízo das obrigações editalícias imputadas à CONTRATADA.PERGUNTA 10 - Entendemos que o valor correto estimado para a contratação é de R$59.384.687,52, conforme consta no Portal de Compras e não o valor de R$48.353.713,20 contido no item \"6 - Estimativa do Valor da Contratação\", página 75 do documento PDF. Está correto o entendimento?RESPOSTA: Sim, está correto.\nAnexo I (Número do Documento SEI)\n154296749\nData de Publicação\n09/04/2026",
+  "tipo": "ato",
+  "titulo": "SECRETARIA MUNICIPAL DA FAZENDA - COMISSÃO PERMANENTE DE CONTRATAÇÃO - PREGÃO ELETRÔNICO nº 90006/2026 - PROCESSO: 6017.2026/0011460-9 - OBJETO: Contratação de serviços técnicos de apoio a projetos, desenvolvimento, sustentação e manutenção de soluções de sistemas de informação, abrangendo, ainda, a",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Yr1knUTG_GBEzJr2VHdseugeyH0QKDrAahyTvIoLM7x36AEEqKTlLBEXT9CA3e3G6YalF8m43TJYHwnvSnTCYv_6w-PIr9Euj741KQnPSK6D4o0PNT_ARvgXqcU2RYt5",
+  "url_pdf": null,
+  "valor": null
+}

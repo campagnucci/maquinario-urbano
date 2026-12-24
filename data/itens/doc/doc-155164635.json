@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de software do poder público, mas é uma cooperação técnica sem gasto, dados pessoais ou mudança de regra, por isso o efeito sobre a cidade é pequeno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município autorizou um acordo de cooperação com a Advocacia-Geral da União para trocar conhecimento técnico e melhorar o código de um sistema eletrônico desenvolvido pela AGU. O acordo vale por 60 meses e não envolve compra nem uso de dados pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:54-03:00",
+  "data": "2026-04-24",
+  "documento": "155164635",
+  "edicao": "Ano 71 / 101 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155164635",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Outras (NP) · doc. 155164635 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDESPACHO DO PRESIDENTE\nSíntese (Texto do Despacho)\nDESPACHO DO PRESIDENTE Processo ETCM 16653/2025 Interessados: TCMSP / Advocacia Geral da União (AGU) Objeto: Despacho de Autorização DESPACHO: À vista das informações constantes dos autos e nos termos das manifestações da Assessoria Jurídica e da Secretaria Geral, que adoto como razões de decidir, AUTORIZO, nos termos do artigo 184 da Lei Federal nº 14.133/2021, a lavratura do Acordo de Cooperação Técnica, conforme minuta juntada à peça 02, a ser firmado entre este Tribunal de Contas do Município de São Paulo (TCMSP) e a Advocacia Geral da União (AGU), com a finalidade de compartilhamento de conhecimento técnico para aprimoramento do código-fonte do Sistema Eletrônico GER@GU, software governamental desenvolvido pela AGU, pelo prazo de 60 (sessenta) meses.\nAnexo I (Número do Documento SEI)\n155164169\nData de Publicação\n24/04/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO DO PRESIDENTE Processo ETCM 16653/2025 Interessados: TCMSP / Advocacia Geral da União (AGU) Objeto: Despacho de Autorização DESPACHO: À vista das informações constantes dos autos e nos termos das manifestações da Assessoria Jurídica e da Secretaria Geral, que adoto como razões de decidir, A",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?g2kIHV08PHKWC6eKoY2Qd7WT9pipEilIxBGJQeuI72VH6KdNwA-i40Ia4oVTrW7zLZGHaap4lkDWhnLjZDgWKooSQjDf-fLwJCESiNi5F4HG7OGXBwu0AkLJWe2p8jK9",
+  "url_pdf": null,
+  "valor": null
+}

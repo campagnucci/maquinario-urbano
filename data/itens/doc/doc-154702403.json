@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "ia e algoritmos"
+    ],
+    "justificativa": "Trata de contratação de TI da prefeitura que inclui inteligência artificial e dados, e a suspensão afeta o andamento de uma compra de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura suspendeu uma licitação para contratar empresas que vão criar, manter e cuidar de sistemas de informação, incluindo trabalhos com dados e inteligência artificial. A nova data da sessão ainda será divulgada.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:19-03:00",
+  "data": "2026-04-15",
+  "documento": "154702403",
+  "edicao": "Ano 71 / 95 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistemas de informacao",
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154702403",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Comunicado (NP) · doc. 154702403 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Comunicado (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nSECRETARIA MUNICIPAL DA FAZENDA - COMISSÃO PERMANENTE DE CONTRATAÇÃO - COMUNICADO DE SUSPENSÃO DE LICITAÇÃO Nº 08/2026 - PREGÃO ELETRÔNICO nº 90006/2026 - PROCESSO: 6017.2026/0011460-9 - OBJETO: Contratação de serviços técnicos de apoio a projetos, desenvolvimento, sustentação e manutenção de soluções de sistemas de informação, abrangendo, ainda, atividades de ciência e engenharia de dados e inteligência artificial, projetos de arquitetura de aplicações e design de interfaces e experiência do usuário (UX/UI), a serem executados de forma presencial ou remota, conforme demanda, na modalidade híbrida de remuneração, por postos de trabalho ajustada por resultados, mediante o cumprimento de níveis mínimos de serviço, em regime de empreitada por preço global, observadas as condições, especificações, quantitativos (sem garantia de quantitativo mínimo), perfis profissionais e exigências estabelecidas no Termo de Referência.COMUNICAMOS que, em razão da pendência de respostas aos pedidos de esclarecimentos apresentados, a sessão pública agendada para o dia 14/04/2026 foi suspensa.Informa-se que a nova data para realização da sessão será oportunamente divulgada por meio do sistema COMPRAS.GOV e publicação no Diário Oficial.\nAnexo I (Número do Documento SEI)\n154701306\nData de Publicação\n15/04/2026",
+  "tipo": "ato",
+  "titulo": "SECRETARIA MUNICIPAL DA FAZENDA - COMISSÃO PERMANENTE DE CONTRATAÇÃO - COMUNICADO DE SUSPENSÃO DE LICITAÇÃO Nº 08/2026 - PREGÃO ELETRÔNICO nº 90006/2026 - PROCESSO: 6017.2026/0011460-9 - OBJETO: Contratação de serviços técnicos de apoio a projetos, desenvolvimento, sustentação e manutenção de soluçõ",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?x-YZEtNBPolgSz_tZcN9RbXdvEwQbj7wMFy5FVmSDjRERy34E3JAsAvg3UFXpbCKu-qJBg-I86YIfBSz92jitqXJP42oaneDA3rWlDAWw5hLv_T3o_VMV27arVV3xUAV",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI com sistemas que tratam dados pessoais de servidores, mas se limita à manutenção rotineira de software interno, sem efeito direto sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Cohab-SP vai pagar R$ 202 mil em 60 meses para a empresa Datamace manter e dar consultoria em sistemas internos de gestão de pessoal, como controle de ponto e portal do colaborador. Trata-se de manutenção de rotina de softwares que lidam com dados de funcionários.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:54-03:00",
+  "data": "2026-04-24",
+  "documento": "155072924",
+  "edicao": "Ano 71 / 101 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155072924",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorização · doc. 155072924 · Companhia Metropolitana de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "DESPACHO\n1. À vista das informações constantes do SEI nº 7610.2026/0001224-1, e considerando as justificativas apresentadas pela Diretoria Administrativa, bem como o parecer jurídico que acolho, AUTORIZO, com fundamento no artigo 30, inciso I, da Lei Federal nº 13.303/16 c.c. o artigo 108, inciso I, do Regulamento Interno de Licitações e Contratos da COHAB-SP, a contratação da empresa DATAMACE INFORMATICA LTDA, inscrita no CNPJ sob o nº 57.195.497/0001-68, para a prestação de serviços de manutenção e consultoria mensal dos softwares de gestão de pessoal, compreendendo os sistemas: GRH-CF (Controle de Frequência), GIP (Gestão Integrada de Pessoal), GRH-NET (Portal do Colaborador) e GRH-GER (Recursos Humanos Gerencial), pelo prazo de 60 (sessenta) meses contados da data de emissão da Ordem de Início dos Serviços, sob o custo mensal de R$ 3.370,00 (três mil, trezentos e setenta reais), perfazendo o valor global de R$ 202.200,00 (duzentos e dois mil e duzentos reais). Em decorrência, emita-se Nota de Empenho onerando a dotação orçamentária nº 83.10.16.126.4001.2.171.3.3.90.40.00.09.1.501.9001.0, observando o princípio da anualidade.\n2. À GJADM para promover a publicação do presente despacho;\n3. À GPCFI para emissão da competente Nota de Empenho, e posterior encaminhamento à GJADM para formalização do Instrumento Contratual e demais procedimentos.",
+  "tipo": "ato",
+  "titulo": "1. À vista das informações constantes do SEI nº 7610.2026/0001224-1, e considerando as justificativas apresentadas pela Diretoria Administrativa, bem como o parecer jurídico que acolho, AUTORIZO, com fundamento no artigo 30, inciso I, da Lei Federal nº 13.303/16 c.c. o artigo 108, inciso I, do Regul",
+  "unidade": "SUJUR/Gerência Jurídica Administrativa/PROCURADOR B",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5qo9zXka1TIQRuE1fb2oYWVmpIJzLwuxFWKZSov0Ta6DhKiElRjSVo4qW2DzzaHxkKem-7Xk_y5PYJF7rJ201msOMSKPteknKxg4L0P3cpQusNKcpeFAduoVO1EQ0a4E",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Há compartilhamento de dados pessoais de munícipes entre órgãos públicos (TJSP e Prefeitura), o que justifica acompanhar, mesmo se tratando de uma prorrogação.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Procuradoria do Município renovou por 12 meses o contrato de um software que controla pagamentos de precatórios, com custo estimado de R$ 270 mil. O sistema recebe mensalmente dados de credores, herdeiros e cessionários vindos do Tribunal de Justiça.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:31:03-03:00",
+  "data": "2026-04-27",
+  "documento": "155288632",
+  "edicao": "Ano 71 / 103 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "informatica",
+      "tecnologia da informacao",
+      "Prodam",
+      "base de dados"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155288632",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "referencia": "Extrato de Aditamento (NP) · doc. 155288632 · Procuradoria Geral do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n003\nContratado(a)\nMILLENNIUM SOLUÇÕES EM INFORMÁTICA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n02779178000108\nData da Assinatura\n17/04/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nSEI N° 6021.2025/0018147-0 FUNDAMENTAÇÃO LEGAL: Artigo 74, \"caput\" da Lei Federal nº 14.133/2021, regulamentada, no âmbito do Município de São Paulo, pelo Decreto 62.100/2022. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO PROCURADORIA GERAL DO MUNICÍPIO. CONTRATADA: MILLENNIUM SOLUÇÕES EM INFORMATICA LTDA. CNPJ nº 02.779.178/0001-08 INTERVENIENTE: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO S/A - PRODAM-SP .OBJETO: Contrato 003/PGM/2025. Prestação de serviços de manutenção e exportação de dados através do software SCP de Controle de Pagamentos de Precatórios para a Prefeitura Municipal de São Paulo contemplando a transferência de dados do TJSP, do interessado e de sua memória de cálculo na conta de liquidação de precatórios com a extração anual do Mapa Orçamentário de Credores (MOC), a transferência mensal de dados de depósitos, planilhas, herdeiros e cessionários, onde o Munícipe conste como credor, na base de dados em uso na Diretoria de Execução de Pagamentos de Precatórios - DEPRE, do E. Tribunal de Justiça do Estado de São Paulo, o desenvolvimento da Reformulação do Ambiente de Exportação PGM, além de 200 (duzentas) horas adicionais de desenvolvimento para o atendimento de novas necessidades, sob demanda. OBJETO DESTE ADITAMENTO:Prorrogação do prazo de vigência, por mais 12 (doze) meses, a partir de 22.04.2026, inclusive.VALOR ESTIMADO DO CONTRATO NO PERÍODO DA PRORROGAÇÃO: Importa emR$ 270.782,64 (duzentos e setenta mil, setecentos e oitenta e dois reais e sessenta e quatro centavos), composto pelo valor principal de R$ 262.421,22 (duzentos e sessenta e dois mil, quatrocentos e vinte e um reais e vinte e dois centavos) e pelo reajuste provisório de R$ 8.361,42 (oito mil, trezentos e sessenta e um reais e quarenta e dois centavos), calculado mediante a aplicação do IPC/FIPE oficial do mês de fevereiro de 2026, de 3,1864% (três inteiros e mil e oitocentos e sessenta e quatro décimos de milésimo por cento); reajuste provisoriamente considerado mais vantajoso, até que venha a ser divulgado o índice de março do corrente exercício para verificação da vantajosidade do índice a ser aplicado, promovendo novos cálculos dos preços definitivos e consequente apostilamento, se o caso, considerados os preços contratuais apontados na manifestação da Divisão de Contabilidade no doc. 151303846DOTAÇÃO A SER ONERADA:21.10.03.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0.07.01, NOTAS DE EMPENHO: Nº 44.976/2026 (Principal) e Nº 44.980/2026(Reajuste)\nData de Publicação\n27/04/2026\nÍntegra do Contrato (Número do Documento SEI)\n155284411",
+  "tipo": "ato",
+  "titulo": "SEI N° 6021.2025/0018147-0 FUNDAMENTAÇÃO LEGAL: Artigo 74, \"caput\" da Lei Federal nº 14.133/2021, regulamentada, no âmbito do Município de São Paulo, pelo Decreto 62.100/2022. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO PROCURADORIA GERAL DO MUNICÍPIO. CONTRATADA: MILLENNIUM SOLUÇÕES EM INFORM",
+  "unidade": "PGM/CGGM/SAF/Divisão de Compras e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?IvOIIft_YKx7hfbt4RBxlMS6WuhovE3yvFruT8c7kqpmoM1VpdhS1HzFSQ9oyuEtdMgI-Z8Gsj5cuqK1B6mik6bOBbN4yVBU5NoW3s8J0k49NTOC-6r_CS0XgLBr-5mp",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "dados e privacidade"
+    ],
+    "justificativa": "Um sistema de software da prefeitura e dados pessoais de servidores passam a ser compartilhados com outro município, o que tem efeito real, mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo autorizou a Controladoria a ceder, sem custo, o sistema SISPATRI, que guarda os bens declarados por servidores, à prefeitura de Redenção (PA). Assim, dados patrimoniais de agentes públicos passam a ser usados por outra cidade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:31:21-03:00",
+  "data": "2026-04-29",
+  "documento": "155367122",
+  "edicao": "Ano 71 / 105 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155367122",
+  "orgao_autor": "Controladoria Geral do Município",
+  "referencia": "Despacho Autorização · doc. 155367122 · Controladoria Geral do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "I. No exercício das atribuições a mim conferidas de acordo com a Lei nº 15.764/2013 e à vista dos elementos contidos no processo administrativo nº 6067.2026/0007324-7, em especial a instrução realizada pela CGM/APRI e as manifestações e pedido do Município de Redenção/PA (153212846 e 154969740), e a manifestação da Assessoria Jurídica (155366043), com fundamento no art. 184 da Lei Federal nº 14.133/2021, AUTORIZO a celebração do Termo de Cooperação Técnica entre o Município de São Paulo por meio da Controladoria Geral do Município - CGM-SP e o Município de Redenção/PA, visando à mútua cooperação entre os partícipes para o compartilhamento e intercâmbio de informações e conhecimentos técnicos, com a finalidade específica de viabilizar a utilização, pelo MUNICÍPIO DE REDENÇÃO/PA, do Sistema de Controle de Bens Patrimoniais dos Agentes Públicos do Município de São Paulo - SISPATRI, de autoria da PRODAM - Empresa de Tecnologia da Informação e Comunicação de São Paulo, sem ônus financeiro para os partícipes, pelo período inicial de 60 (sessenta) meses a partir da assinatura.\nII. Publique-se.\nIII. Após, à CGM/APRI para formalização do instrumento em consonância com a minuta acostada nos autos (153215331).",
+  "tipo": "ato",
+  "titulo": "I. No exercício das atribuições a mim conferidas de acordo com a Lei nº 15.764/2013 e à vista dos elementos contidos no processo administrativo nº 6067.2026/0007324-7, em especial a instrução realizada pela CGM/APRI e as manifestações e pedido do Município de Redenção/PA (153212846 e 154969740), e a",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?OvFvSEfDaJOzmor_U4PWVUroOoPFbBgcSBGjQUlsJUho3O2qec29UkD9n2V0w9W46_WCzWokkOHlKkj0PPFlwO1WH6nLtAvXDQuqhComo0SHS82Eod0aYlMduZN5RzFH",
+  "url_pdf": null,
+  "valor": null
+}

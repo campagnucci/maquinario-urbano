@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Envolve biometria e rastreio de medicamentos ligados a pacientes em um serviço de saúde, com dados sensíveis, mas o contrato é de valor e alcance limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde contratou sem licitação, por R$ 1,14 milhão e por seis meses, uma empresa para instalar dispensários eletrônicos que liberam remédios de prevenção ao HIV (PrEP e PEP). Os equipamentos usam leitor biométrico e QR code, ligados ao sistema de prescrição, e registram cada remédio entregue ao paciente.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:26-03:00",
+  "data": "2026-04-06",
+  "documento": "153997682",
+  "edicao": "Ano 71 / 85 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "computador*",
+      "automatizad*",
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153997682",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 153997682 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I - À vista dos elementos contidos no Processo Administrativo SEI nº 6018.2026/0019991-0, em especial das manifestações de SMS/CG/DST-AIDS, da Gestão de Contratos (SMS/SMS-3/DIRETORIA), e da Assessoria Jurídica desta Pasta, no uso das atribuições legais, com fundamento no caput do artigo 153 do Decreto Municipal nº 62.100/2022 e no inciso VIII do artigo 75 da Lei Federal nº 14.133/2021, AUTORIZO a contratação direta, via Dispensa de Licitação nº 14/2026, em caráter emergencial, da pessoa jurídica de direito privado HOSPLOG Logística Ltda., inscrita no CNPJ sob nº 32.240.883/0001-01, cujo objeto é a locação sob demanda de 05 dispensários eletrônicos com nichos personalizados para armazenamento e dispensação controlada de medicamentos, computador embarcado com monitor touch, leitor biométrico e leitor de qrcode, acionamento por prescrição via qrcode e biometria, integração nativa e simultânea com os sistemas de gestão de estoque e prescrição da contratante, controle automatizado de níveis mínimos de estoque, rastreabilidade completa dos itens vinculada à prescrição e ao paciente, geração automática de relatórios detalhados e requisições, operação remota, sistema de backup e recuperação de desastres, além de certificações para distribuição automatizada de medicamentos prep e pep prescritos eletronicamente pela COORDENADORIA DE IST/AIDS NO MUNICÍPIO DE SÃO PAULO, pelo período de 6 (seis) meses, a contar a partir da assinatura, com a inclusão de cláusula resolutiva, com valor total de R$ 1.138.377,24 (um milhão, cento e trinta e oito mil, trezentos e setenta e sete reais, e vinte e quatro centavos).\nII - As despesas irão onerar a dotação orçamentária nº 84.10.10.304.4015.2.523.3.3.90.39.00.00.1.500.9001.0, em conformidade com a Nota de Reserva Nº 23.274/2026 (SEI 152406174).\nIII - No ato da formalização do aditivo deverá ser exigida da contratada, caso necessário, a apresentação atualizada dos documentos elencados no artigo 37 do Decreto Municipal 44.279/03;\nIV - Publique-se.\nV - Após, à SMS/CG/DST-AIDS e SMS/SMS-3/DIRETORIA para providências cabíveis e para conhecimento e observância das recomendações [1] constante do Parecer de SMS/AJ nº 152302523.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos contidos no Processo Administrativo SEI nº 6018.2026/0019991-0, em especial das manifestações de SMS/CG/DST-AIDS, da Gestão de Contratos (SMS/SMS-3/DIRETORIA), e da Assessoria Jurídica desta Pasta, no uso das atribuições legais, com fundamento no caput do artigo 153 do Decr",
+  "unidade": "Ação Judicial",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?s0hreT1vs_u5NGxmhkwAYoejq0DJ_POORR9ytwzG3Jr3aDUC7zp5NZmVB2aEaNkLs3tkiEwKpEYbUaqXiTjuDs6JgcBxgUPgwfsCg3KoPmxYPW9pEFJimwPzZQxqs3WG",
+  "url_pdf": null,
+  "valor": null
+}

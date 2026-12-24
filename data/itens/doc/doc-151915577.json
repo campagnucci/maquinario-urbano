@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de tecnologia pelo poder público, mas se trata da renovação de uma infraestrutura de rotina, de valor alto e sem mudança de regras ou de uso de dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura, pela Secretaria de Infraestrutura Urbana, decidiu renovar por 12 meses o contrato de hospedagem de sistemas na nuvem da Amazon, operado pela Prodam. O custo estimado é de cerca de R$ 900 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:40-03:00",
+  "data": "2026-04-08",
+  "documento": "151915577",
+  "edicao": "Ano 71 / 87 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "nuvem",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151915577",
+  "orgao_autor": "Secretaria Municipal de Infraestrutura Urbana",
+  "referencia": "Despacho Autorizatório · doc. 151915577 · Secretaria Municipal de Infraestrutura Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "SEI 6022.2025/0002454-0\nInt.: Secretaria Municipal de Infraestrutura Urbana e Obras - SIURB\nAss.: Prorrogação de prazo do Contrato nº 024/SIURB/2025 - Prestação de serviços de Infraestrutura em Nuvem (Infrastructure as a Service - IaaS) e de Gerenciamento de Consumo de Nuvem (GCN), para suporte aos negócios da Secretaria Municipal de Infraestrutura Urbana e Obras - SIURB, na plataforma Amazon Web Services (AWS).\nD E S P A C H O\nI - No uso das atribuições a mim conferidas por lei, e à vista dos elementos constantes dos autos, em especial as manifestações de SIURB/DAF/DTI (SEI nº 151294983) e SIURB/ATAJ (SEI nº 151915532), que adoto como razão de decidir, com fundamento no artigo 107 da Lei Federal nº 14.133/2021 e no Decreto Municipal nº 62.100/2022, AUTORIZO a prorrogação do prazo de execução do Contrato nº 024/SIURB/2025, por mais 12 (doze) meses, a partir de 16/05/2026.\nO ajuste foi celebrado com a EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A, inscrita no CNPJ/MF sob o nº 43.076.702/0001-61, e tem por objeto a prestação de serviços de Infraestrutura em Nuvem (Infrastructure as a Service - IaaS) e de Gerenciamento do Consumo de Nuvem (GCN), para suporte às atividades da Secretaria Municipal de Infraestrutura Urbana e Obras - SIURB, na plataforma Amazon Web Services (AWS).\nO valor total estimado da prorrogação é de R$ 899.929,56 (oitocentos e noventa e nove mil, novecentos e vinte e nove reais e cinquenta e seis centavos), valor este, referente ao P0 + o reajuste estimado, conforme documentos SEI nº 150969719 e 152998811.\nII - Nos termos da informação de SIURB/DAF/DF (SEI nº 151835151), há disponibilidade orçamentária suficiente para a cobertura da despesa no exercício vigente, onerando a dotação nº 22.10.15.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0.\nIII - Publique-se.\nIV - Remeta-se o processo à SIURB/DAF/DF para as providências contábeis cabíveis e, na sequência, à SIURB/DAF/DL/NCON para lavratura do termo de aditamento.",
+  "tipo": "ato",
+  "titulo": "Int.: Secretaria Municipal de Infraestrutura Urbana e Obras - SIURB",
+  "unidade": "Assessoria Técnica e Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?U6Xxt7ZVuw10UmPH53-gHjh2lZRt7g-TcUUW_fkK6LyNoTubvUIjVc0l3skpgQ323tg2CYxsMmVxrLXqu4oR6kcKwDTvU05MFJT64Oh_MJn8sKWN-EfvhU08YdK6FvRU",
+  "url_pdf": null,
+  "valor": null
+}

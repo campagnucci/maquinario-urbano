@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata da compra de desenvolvimento e manutenção de um sistema digital que atende o público e organiza o serviço de zeladoria, sem valor informado no despacho.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo abriu licitação para contratar uma empresa que vai desenvolver, manter e analisar dados do sistema que organiza os serviços de zeladoria da cidade, como reparos de ruas e limpeza. O edital também inclui a renovação anual de uma conta de desenvolvedor da Apple.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:54-03:00",
+  "data": "2026-04-24",
+  "documento": "155102562",
+  "edicao": "Ano 71 / 101 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155102562",
+  "orgao_autor": "Secretaria Municipal das Subprefeituras",
+  "referencia": "Despacho Autorizatório de Abertura de Licitação · doc. 155102562 · Secretaria Municipal das Subprefeituras",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório de Abertura de Licitação",
+  "texto": "PROCESSO Nº 6012.2025/0019720-3\nINTERESSADO: Secretaria Municipal de Subprefeituras - SMSUB\nASSUNTO: Contratação de empresa especializada em tecnologia da informação para a prestação de serviços de desenvolvimento, manutenção evolutiva e adaptativa, ciência de dados e fornecimento da licença anual da conta Apple Developer Program para o Sistema de Gerenciamento de Zeladoria (SGZ).\nDESPACHO AUTORIZATÓRIO DE ABERTURA DE LICITAÇÃO\nI. Com base nos elementos constantes do processo, em especial à manifestação da Coordenadoria Geral das Licitações (155099546) e do Parecer do Núcleo de Parecer de Licitações (153950326), e em face da competência que me foi delegada pela Portaria nº 14/SMSUB/2019, observadas as formalidades legais e cautelas de estilo, com fundamento na Lei Federal nº 14.133/21, Decreto Municipal nº 62.100/2022 e demais normas regulamentadoras aplicáveis, AUTORIZO a abertura de licitação na modalidade PREGÃO ELETRÔNICO, por MENOR PREÇO GLOBAL, do tipo menor preço, objetivando a contratação de empresa especializada em tecnologia da informação para a prestação de serviços de desenvolvimento, manutenção evolutiva e adaptativa, ciência de dados e fornecimento da licença anual da conta Apple Developer Program para o Sistema de Gerenciamento de Zeladoria (SGZ), conforme especificações do Termo de Referência. (154708632).\nII. RATIFICO a manifestação em doc. SEI (153371819), a qual veda a participação de empresas constituídas em forma de consórcio.\nIII. Outrossim, APROVO o Estudo Técnico Preliminar e suas complementações, bem como a Minuta do Edital (155102266) encartada aos autos.\nIV. DESIGNO como Pregoeiro o Servidor Fernando Sales Ribeiro - RF: 922.012-7 - Portaria nº 61/SMSUB/2025.\nV. PUBLIQUE-SE e, a seguir, encaminhem-se os autos à COGEL, para prosseguimento.\nCintia Grecov Peres\nChefe de Gabinete\nSecretaria Municipal das Subprefeituras",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada em tecnologia da informação para a prestação de serviços de desenvolvimento, manutenção evolutiva e adaptativa, ciência de dados e fornecimento da licença anual da conta Apple Developer Program para o Sistema de Gerenciamento de Zeladoria (SGZ).",
+  "unidade": "Coordenadoria Geral de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?8AD4513smDjLygQM8CKwjuavtCnOOW_ZECrD-fIy4pmVtzekVW13ur55H6mHwUTvm_kbcn8rcS8CxhqR1TlJL-Qze5hTbi7dd313sfj8bzQ_AAR9NMKoNUz9pMblgE7i",
+  "url_pdf": null,
+  "valor": null
+}

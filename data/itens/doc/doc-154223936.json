@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI do poder público com valor alto, mas se trata de aluguel de equipamentos e licenças de rotina, sem componente de vigilância ou dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde aumentou em 4,86% o aluguel mensal de computadores e do Windows 11 usados pela pasta, chegando a R$ 2,5 milhões por mês. É um reajuste de contrato de tecnologia de escritório, sem mudança no uso dos dados dos moradores.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:40-03:00",
+  "data": "2026-04-08",
+  "documento": "154223936",
+  "edicao": "Ano 71 / 87 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "hardware"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154223936",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato · doc. 154223936 · Secretaria Municipal de Saúde",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo nº 6018.2023/0057084-1- Extrato do Termo de Apostilamento nº 03/2025 ao Termo de Contrato nº 167/2023/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 07/04/2026. Contratada: SIMPRESS COMÉRCIO, LOCAÇÃO E SERVIÇOS LTDA, inscrita no CNPJ sob o nº 07.432.517/0001-07. Objeto do contrato: contratação de empresa especializada para fornecimento de serviços de locação de microcomputadores provida pela locação de hardware e sistemas operacionais ms-windows 11 profissional 64bits ou superior, demais periféricos e cabos que possibilitem o uso dos equipamentos, assistência técnica no hardware e componentes periféricos. Objeto do Apostilamento: I .Informa-se o percentual de 4,86% (IPC-FIPE), para fins de cálculo de Reajuste Definitivo ao termo de contrato nº 167/2023/SMS-1/Contratos, aplicado a partir de 20/10/2025, conforme memória de cálculo constante em documento SEI nº 146714777 do processo eletrônico nº 6018.2023/0057084-1, perfazendo o valor mensal reajustado de R$ 2.545.180,00 (dois milhões, quinhentos e quarenta e cinco mil cento e oitenta reais). 1.2 Informa-se a emissão da Nota de Empenho nº 171.079/2025 no valor de R$ 157.266,66 (cento e cinquenta e sete mil duzentos e sessenta e seis reais e sessenta e seis centavos), as quais onerarão a dotação orçamentária nº 84.10.10.126.3024.2.171.3.3.90.40.00.00.1.500.9001.1",
+  "tipo": "ato",
+  "titulo": "Processo nº 6018.2023/0057084-1- Extrato do Termo de Apostilamento nº 03/2025 ao Termo de Contrato nº 167/2023/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 07/04/2026. Contratada: SIMPRESS COMÉRCIO, LOCAÇÃO E SERVIÇOS LTDA, inscrita no CNP",
+  "unidade": "Setor de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kkSIqA5lvaPZx0FGCJL58VUQzvaHs0D3SPr6RFjzGgc8BNODUnRUu9H-hPz6y3dQDzTI_-SLGZeJyJrXXpsyUupJyiLxAuwZXNC4bBKKo9I7qTxcHfjfGoUVJhlWEkaV",
+  "url_pdf": null,
+  "valor": null
+}

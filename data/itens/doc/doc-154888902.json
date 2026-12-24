@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "transparência e dados abertos",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de um painel de dados que muda como o IPREM organiza, acompanha e divulga suas informações, o que caracteriza software de gestão com efeito real, embora limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Instituto de Previdência Municipal (IPREM) planeja criar um painel digital que reúne os indicadores de uma de suas coordenadorias, para que a gestão acompanhe os dados em um só lugar. A meta é concluir o projeto até o fim de 2026, com treinamento das equipes e divulgação mensal ou trimestral.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:42-03:00",
+  "data": "2026-04-22",
+  "documento": "154888902",
+  "edicao": "Ano 71 / 99 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "base de dados"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154888902",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "original": {
+    "texto": "INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE SÃO PAULO - IPREM\nAVALIAÇÃO DE DESEMPENHO - PLANO DE METAS - EXERCÍCIO 2026 - RT\n1. NOME DA AÇÃO:\nCriar o Painel Integrado para Centralização de Indicadores do IPREM - Exercício 2026 - Indicadores da CGB\n2. TIPO:\nProjeto\n3. RESPONSÁVEL PELO ACOMPANHAMENTO DA AÇÃO:\nAna Paula Rezzutti Rossi Figueiredo, RF: 859.943.2, Chefe de Gabinete\n4. OBJETIVO A SER ATINGIDO:\nEstruturar a governança dos dados iniciando pela Coordenadoria de Gestão de Benefícios - CGB, por meio de uma base de dados, para um fluxo padronizado, com regras e prazos estabelecidos para a manutenção e divulgação de informações.\n5. POPULAÇÃO ALVO:\nAlta liderança do IPREM e demais áreas do Instituto.\n6. JUSTIFICATIVA:\nO painel visa mitigar a sobrecarga de processamento e análise de dados nas unidades operacionais, redirecionando essa competência para a área do IPREM que provê suporte estratégico à gestão, sendo responsável pelo planejamento, processos e consolidação de indicadores, possibilitando, desta forma, que as demais áreas mantenham o foco em suas atividades essenciais.\n7. CRONOGRAMA DE ATIVIDADES/REQUISITOS A SEREM DESENVOLVIDOS:\nATIVIDADES/ETAPAS\nMETA E PRAZO\n1. Diagnóstico e mapeamento:\nRealizar entrevistas de levantamento de dados; identificar indicadores existentes e lacunas de informação; e avaliar maturidade dos dados.\nCriar o Painel de Indicadores da CGB até 31/12/2026\n2. Padronização e Modelagem:\nDefinir métrica, polaridade e fórmulas de cálculo; criar dicionário de indicadores; e desenvolver leiaute do painel.\n3. Difusão e formalização:\nTreinar áreas sobre novo fluxo; entregar manuais e cronogramas a serem observados; e definir pontos focais em cada área.\n4. Operação “Piloto”:\nRealizar primeiro ciclo de coleta, solicitação e análise de notas explicativas; e proceder ajustes necessários.\n5. Homologação e divulgação:\nLançar oficialmente o Painel Unificado; e iniciar a divulgação mensal/trimestral.\n8. META PREVISTA:\nExecutar as atividades de 1 a 5 descritas no item 7 até 31/12/2026, o que corresponde a 100% (cem por cento) da meta estabelecida para o ciclo.\nOBS.: Esta nota se aplica a todos os servidores do IPREM.",
+    "titulo": "INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE SÃO PAULO - IPREM"
+  },
+  "referencia": "Relatório · doc. 154888902 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Servidores",
+  "status": "Publicado",
+  "subtipo": "Relatório",
+  "texto": "INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE SÃO PAULO - IPREM\nAVALIAÇÃO DE DESEMPENHO - PLANO DE METAS - EXERCÍCIO 2026 - RT\n1. NOME DA AÇÃO:\nCriar o Painel Integrado para Centralização de Indicadores do IPREM - Exercício 2026 - Indicadores da CGB\n2. TIPO:\nProjeto\n3. RESPONSÁVEL PELO ACOMPANHAMENTO DA AÇÃO:\nAna Paula Rezzutti Rossi Figueiredo, RF: 859.943.2, Chefe de Gabinete\n4. OBJETIVO A SER ATINGIDO:\nEstruturar a governança dos dados iniciando pela Coordenadoria de Gestão de Benefícios - CGB, por meio de uma base de dados, para um fluxo padronizado, com regras e prazos estabelecidos para a manutenção e divulgação de informações.\n5. POPULAÇÃO ALVO:\nAlta liderança do IPREM e demais áreas do Instituto.\n6. JUSTIFICATIVA:\nO painel visa mitigar a sobrecarga de processamento e análise de dados nas unidades operacionais, redirecionando essa competência para a área do IPREM que provê suporte estratégico à gestão, sendo responsável pelo planejamento, processos e consolidação de indicadores, possibilitando, desta forma, que as demais áreas mantenham o foco em suas atividades essenciais.\n7. CRONOGRAMA DE ATIVIDADES/REQUISITOS A SEREM DESENVOLVIDOS:\nATIVIDADES/ETAPAS\nMETA E PRAZO\n1. Diagnóstico e mapeamento:\nRealizar entrevistas de levantamento de dados; identificar indicadores existentes e lacunas de informação; e avaliar maturidade dos dados.\nCriar o Painel de Indicadores da CGB até 31/12/2026\n2. Padronização e Modelagem:\nDefinir métrica, polaridade e fórmulas de cálculo; criar dicionário de indicadores; e desenvolver leiaute do painel.\n3. Difusão e formalização:\nTreinar áreas sobre novo fluxo; entregar manuais e cronogramas a serem observados; e definir pontos focais em cada área.\n4. Operação “Piloto”:\nRealizar primeiro ciclo de coleta, solicitação e análise de notas explicativas; e proceder ajustes necessários.\n5. Homologação e divulgação:\nLançar oficialmente o Painel Unificado; e iniciar a divulgação mensal/trimestral.\n8. META PREVISTA:\nExecutar as atividades de 1 a 5 descritas no item 7 até 31/12/2026, o que corresponde a 100% (cem por cento) da meta estabelecida para o ciclo.\nOBS.: Esta nota se aplica a todos os servidores do IPREM.",
+  "tipo": "ato",
+  "titulo": "Instituto de previdência municipal de são paulo - iprem",
+  "unidade": "Chefia de Gabinete",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3PzcaR1w8OOG9FtxRyeURIFbkCrmVAO72EFf4y2SelW_DlEC-BpLU6DhW11fdI51aeAigm1wo3KTHRP0V9qtPB-w88f6a7CETG0Fv6egpbgCA0epLckLEy28Sf1kFGHa",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "educação",
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É compra de TI para a plataforma de ensino a distância do próprio órgão, com sistema que atende servidores e organiza o acesso deles a cursos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O TCM de São Paulo respondeu perguntas de empresas sobre uma licitação para hospedar e manter a plataforma Moodle, usada em cursos online dos servidores. A contratação dura 36 meses e prevê migração dos cursos, suporte técnico e disponibilidade mínima de 99,5%.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:48-03:00",
+  "data": "2026-04-23",
+  "documento": "155024435",
+  "edicao": "Ano 71 / 100 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "suporte tecnico",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155024435",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Comunicado (NP) · doc. 155024435 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Comunicado (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nRESPOSTAS AO PEDIDO DE ESCLARECIMENTOS - Processo: TC/0120213/2025 - Pregão Eletrônico nº 90.004/2026 - Objeto: Contratação de serviço especializado em hospedagem gerenciada para a plataforma Moodle, incluindo migração, implantação e customização, além de serviços contínuos de manutenção e suporte técnico pelo período de 36 (trinta e seis) meses. Respostas aos questionamentos formulados pela empresa ASD INTELIGÊNCIA E TREINAMENTO LTDA, inscrita no CNPJ sob o nº 10.619.017/0001-85, em face do Edital de Pregão Eletrônico nº 90.004/2026: Pergunta 01: Qual a estimativa da quantidade máxima de usuários ativos mensalmente? Resposta: A solução deverá ser dimensionada para suportar até 25.000 usuários, com picos de até 300 acessos simultâneos. Pergunta 02: Será feita migração de dados para a plataforma LMS? Resposta: Sim. O escopo da contratação inclui a migração completa de cursos, dados e arquivos do ambiente atual para a nova instância do Moodle, sem perda de informações. Pergunta 03: Qual plataforma LMS é utilizada atualmente? Resposta: A plataforma LMS atualmente utilizada é o Moodle, hospedado em infraestrutura própria do TCMSP. Pergunta 04: Qual a versão da plataforma LMS utilizada atualmente? Resposta: Versão 4.4.3. Pergunta 05: Como serão disponibilizados os backups para a migração? Resposta: Serão disponibilizados via FTP ou serviço de nuvem. Pergunta 06: Se a plataforma LMS atual for Moodle, qual o tamanho atual da pasta \"Moodledata\"? Resposta: Tamanho aproximado de 9 Gb. Pergunta 07: Qual o tamanho atual da pasta da aplicação? Resposta: 384 Mb. Pergunta 08: Qual o tamanho atual do banco de dados? Resposta: Aproximadamente 3.5 Gb. Pergunta 09: Qual a engine atual do banco de dados? (Ex.: MySQL, PostgreSQL, SQL Server). Resposta: MariaDB. Pergunta 10: Qual a versão da engine atual do banco de dados? Resposta: Versão 8.0.30. Pergunta 11: O LMS deverá trabalhar com alta disponibilidade, tendo recursos em múltiplas AZ (servidores em replica funcionando em áreas geográficas diferentes)? Resposta: Deverá haver a disponibilidade mínima de 99,5% e operação contínua em regime 24x7, não havendo exigência expressa de múltiplas zonas de disponibilidade ou regiões geográficas distintas. Pergunta 12: Para o envio de e-mails do LMS, a CONTRATANTE disponibilizará um e-mail com propriedade e domínio dela, sem duplo fator de autenticação? Resposta: Correto. Pergunta 13: O LMS terá um subdomínio ou domínio fornecido pela CONTRATANTE? Resposta: Está correto o entendimento. Pergunta 14: Será disponibilizado o certificado SSL do domínio/subdomínio? Resposta: Sim. Está correto. Pergunta 15: Será um subdomínio específico de um domínio já existente? Resposta: Correto. Pergunta 16: Existe uma equipe/profissional de TI que fará o apontamento de DNS para o servidor da CONTRATADA? Resposta: Sim. Pergunta 17: É necessário ter alta disponibilidade (servidores em diferentes regiões geográficas)? Resposta: Deverá haver a disponibilidade mínima de 99,5% e operação contínua em regime 24x7, não havendo exigência expressa de múltiplas zonas de disponibilidade ou regiões geográficas distintas. Pergunta 18: Terá ambiente de homologação/desenvolvimento? Resposta: Conforme previsto no Termo de Referência, a CONTRATADA deve criar e oferecer um ambiente de homologação para testes que seja um espelho da plataforma em produção. Pergunta 19: Qual a quantidade de dias de retenção de backups? Resposta: \"Devem ser executados backups diários e automáticos da aplicação e do banco de dados. A política de retenção deve incluir cópias diárias com retenção de dois dias e cópias semanais com retenção de trinta dias.\" Pergunta 20: Qual a média de volumes de dados armazenados? Resposta: Deve ser considerado o tamanho da pasta moodledata, que tem aproximadamente 9 Gb. Pergunta 21: Qual o uptime do(s) servidore(s)? Resposta: 31 dias. Pergunta 22: Quais os plugins atuais que a plataforma utiliza? Resposta: Plugin - Presença (mod_attendance) - Versão: 2024072400, Plugin - Checklist (mod_checklist) - Versão: 2024101900, Plugin - Certificado personalizado (mod_customcert) - Versão: 2024042207, Plugin - Configurable Reports (block_configurable_reports) - Versão: 2024051300, Plugin - Correio eletrônico (block_quickmail) - Versão: 2024101701, Plugin - Filter Codes (filter_filtercodes) - Versão: 2024100701, Plugin - Flexible sections format (format_flexsections) - Versão: 2024052200.\nAnexo I (Número do Documento SEI)\n155024365\nData de Publicação\n23/04/2026",
+  "tipo": "ato",
+  "titulo": "RESPOSTAS AO PEDIDO DE ESCLARECIMENTOS - Processo: TC/0120213/2025 - Pregão Eletrônico nº 90.004/2026 - Objeto: Contratação de serviço especializado em hospedagem gerenciada para a plataforma Moodle, incluindo migração, implantação e customização, além de serviços contínuos de manutenção e suporte t",
+  "unidade": "Comissão de Licitação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-ci9AhA-0OFR5TO6RzG9DGaKfxKhKPZACFNlOIKDa0yHRdniv13lsiRmS1Q0n1-yjFl8CG_jtxKUFNpM7uZtkt3p-ZgDSWNifx_bFW3ErU9580_2uN4knxSCbOeh_Qud",
+  "url_pdf": null,
+  "valor": null
+}

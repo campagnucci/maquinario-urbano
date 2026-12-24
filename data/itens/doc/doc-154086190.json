@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata da renovação de um contrato de segurança digital (firewall) da empresa municipal de tecnologia, o que tem efeito real, mas limitado, sobre a proteção de sistemas da prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prodam prorrogou por 24 meses, até abril de 2028, um contrato com a empresa Tracenet, no valor de R$ 1,25 milhão, para manter equipamentos de segurança de rede (firewall). Também foram retirados do contrato os serviços de instalação e de treinamento, que já tinham sido feitos e pagos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:26-03:00",
+  "data": "2026-04-06",
+  "documento": "154086190",
+  "edicao": "Ano 71 / 85 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154086190",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "original": {
+    "texto": "Principal\nNúmero do Contrato\nCO/TA-09.03/2026\nContratado(a)\nTRACENET TREINAMENTO E COMÉRCIO EM INFORMÁTICA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n10.242.293/0003-39\nData da Assinatura\n02/04/2026\nPrazo do Contrato\n24\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE ADITAMENTO. TERMO DE ADITAMENTO Nº CO/TA-09.03/2026. PROCESSO SEI Nº 7010.2022/0007355-1. PREGÃO ELETRÔNICO Nº 09.002/2022. FUNDAMENTO LEGAL: ARTIGO 71 DA LEI Nº 13.303/16. CONTRATANTE: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A. CONTRATADA: TRACENET TREINAMENTO E COMÉRCIO EM INFORMÁTICA LTDA (CNPJ: 10.242.293/0003-39). OBJETOS: (I) A PRORROGAÇÃO DO PRAZO DE VIGÊNCIA DO CONTRATO CO-18.03/2023, PELO PERÍODO DE 24 (VINTE E QUATRO) MESES, CONTADOS A PARTIR DE 06/04/2026, COM TÉRMINO EM 05/04/2028; (II) A EXCLUSÃO DOS ITENS \"SERVIÇO DE INSTALAÇÃO E CONFIGURAÇÃO\" E \"TREINAMENTO NGFW\", OS QUAIS FORAM REALIZADOS E PAGOS DURANTE O PERÍODO DA CONTRATAÇÃO ORIGINAL, NÃO SE FAZENDO MAIS NECESSÁRIOS PARA O PERÍODO PRETENDIDO DE PRORROGAÇÃO. VALOR: O VALOR TOTAL DO TERMO ADITIVO PARA O PERÍODO ORA PRORROGADO PASSA A SER DE R$ 1.248.720,00 (UM MILHÃO, DUZENTOS E QUARENTA E OITO MIL E SETECENTOS E VINTE REAIS).\nData de Publicação\n06/04/2026\nÍntegra do Contrato (Número do Documento SEI)\n154086176",
+    "titulo": "EXTRATO DE TERMO DE ADITAMENTO. TERMO DE ADITAMENTO Nº CO/TA-09.03/2026. PROCESSO SEI Nº 7010.2022/0007355-1. PREGÃO ELETRÔNICO Nº 09.002/2022. FUNDAMENTO LEGAL: ARTIGO 71 DA LEI Nº 13.303/16. CONTRATANTE: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A. C"
+  },
+  "referencia": "Extrato de Aditamento (NP) · doc. 154086190 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nnúmero do contrato\nco/ta-09.03/2026\ncontratado(a)\ntracenet treinamento e comércio em informática ltda\ntipo de pessoa\njurídica\nCPF /CNPJ/ rne\n10.242.293/0003-39\ndata da assinatura\n02/04/2026\nprazo do contrato\n24\ntipo do prazo\nmês\nsíntese (texto do despacho)\nextrato de termo de aditamento. Termo de aditamento nº co/ta-09.03/2026. Processo sei nº 7010.2022/0007355-1. Pregão eletrônico nº 09.002/2022. Fundamento legal: artigo 71 da lei nº 13.303/16. Contratante: empresa de tecnologia da informação e comunicação do município de são paulo - prodam-sp s/a. Contratada: tracenet treinamento e comércio em informática ltda (CNPJ: 10.242.293/0003-39). Objetos: (i) a prorrogação do prazo de vigência do contrato co-18.03/2023, pelo período de 24 (vinte e quatro) meses, contados a partir de 06/04/2026, com término em 05/04/2028; (II) a exclusão dos itens \"serviço de instalação e configuração\" e \"treinamento ngfw\", os quais foram realizados e pagos durante o período da contratação original, não se fazendo mais necessários para o período pretendido de prorrogação. Valor: o valor total do termo aditivo para o período ora prorrogado passa a ser de r$ 1.248.720,00 (um milhão, duzentos e quarenta e oito mil e setecentos e vinte reais).\nData de publicação\n06/04/2026\níntegra do contrato (número do documento sei)\n154086176",
+  "tipo": "ato",
+  "titulo": "Extrato de termo de aditamento. Termo de aditamento nº co/ta-09.03/2026. Processo sei nº 7010.2022/0007355-1. Pregão eletrônico nº 09.002/2022. Fundamento legal: artigo 71 da lei nº 13.303/16. Contratante: empresa de tecnologia da informação e comunicação do município de são paulo - prodam-sp s/a. C",
+  "unidade": "Gerência Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?yYoCe33-DYDXnNFF9NVptrn_vm1nSqLo5RC_duFfCsXqxmLFMZwJ1lErRVgf0zi7UJec9Lcu6ZePxQIP78m9huC4Ium1ws5VPPcW0mjZ1ZwnKbATlfI2Khzoi1SO_nfI",
+  "url_pdf": null,
+  "valor": null
+}

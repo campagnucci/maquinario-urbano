@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI da prefeitura, mas se trata de uma prorrogação temporária de manutenção e desenvolvimento de software sem detalhes sobre o que o sistema faz com dados ou com o público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda prorrogou por 90 dias um contrato com a empresa BASIS Tecnologia da Informação para projeto e manutenção de software. O valor estimado é de cerca de R$ 2,9 milhões, até que uma nova empresa seja escolhida em licitação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:42-03:00",
+  "data": "2026-04-22",
+  "documento": "154973153",
+  "edicao": "Ano 71 / 99 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao",
+      "desenvolvimento de sistema*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154973153",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 154973153 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho autorizatorio - Prorrogação do Prazo de Vigência\nSíntese (Texto do Despacho)\nEm face dos elementos constantes dos autos do administrativo nº 6017.2020/0050738-3, em especial as solicitações e justificativas sob nºs 152881652 e 153542373, a documentação demonstrando a regularidade fiscal e que em nome da empresa não constam pendências no Cadastro Informativo Municipal (153542326), a justificativa quanto a compatibilidade dos preços contratados (153542373), a reserva de recursos para suportar a despesa no presente exercício (153897912) e o Parecer da Coordenadoria Jurídica ( 154668066), com fundamento no § 4º do Art. 57 da Lei nº 8.666/93, obedecidas as formalidades legais e cautelas de praxe, AUTORIZO a alteração do Contrato SF nº 15/2021, firmado com a empresa BASIS TECNOLOGIA DA INFORMAÇÃO S.A, CNPJ 11.777.162/0005-80, cujo objeto é a prestação do \"Serviço de Projeto e Manutenção de Software para desenvolvimento de sistemas conforme consta do respectivo Termo de Referência, a fim de prorrogar o prazo de vigência por mais 90 (noventa) dias ou até o início da prestação de serviços por empresa a ser selecionada em procedimento licitatório em curso, o que ocorrer primeiro, pelo valor total estimado de R$ 2.899.639,65 (dois milhões, oitocentos e noventa e nove mil, seiscentos e trinta e nove reais e sessenta e cinco centavos).AUTORIZO, ainda, o empenho de recursos para suportar a despesa no presente exercício, onerando as dotações nºs 17.20.04.126.4002.1.220.4.4.90.40.00.08.1.759.1383, no valor de R$ 1.135.000,00 (um milhão e cento e trinta e cinco mil reais), e 17.20.04.126.4001.2.171.3.3.90.40.00.08.1.759.1383), no valor de R$ 1.445.000,00 (um milhão e quatrocentos e quarenta e cinco mil reais), para as despesas do período de 07/05/2026 a 04/08/2026.\nAnexo I (Número do Documento SEI)\n154669756\nData de Publicação\n22/04/2026",
+  "tipo": "ato",
+  "titulo": "Em face dos elementos constantes dos autos do administrativo nº 6017.2020/0050738-3, em especial as solicitações e justificativas sob nºs 152881652 e 153542373, a documentação demonstrando a regularidade fiscal e que em nome da empresa não constam pendências no Cadastro Informativo Municipal (153542",
+  "unidade": "Coordenadoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5_TcGPLkwrhwg_9IdH9wx1-eduEIuoblUxE7WzQcw2vraF0LWDd2XPoCaofLKKqebu5pw073sk5igNvaFg2VC34UPzwJ9hlP03D-8C15jO49__nvrufbnXATbFotY2xh",
+  "url_pdf": null,
+  "valor": null
+}

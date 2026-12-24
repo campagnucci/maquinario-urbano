@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata da rescisão de um contrato comum de telefonia e infraestrutura de rotina, sem componente de dados, vigilância ou inteligência artificial.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Instituto de Previdência Municipal encerrou, a partir de 1º de abril de 2026, o contrato de telefonia fixa com a Telefônica. O extrato não informa motivo detalhado nem valores.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:10-03:00",
+  "data": "2026-04-14",
+  "documento": "154598357",
+  "edicao": "Ano 71 / 94 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digitais"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154598357",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "referencia": "Extrato · doc. 154598357 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "EXTRATO DO TERMO DE RESCISÃO AMIGÁVEL E CONSENSUAL Nº 04/IPREM/2026 AO CONTRATO Nº 011/IPREM/2021\nPROCESSO SEI N° 6310.2021/0002645-2\nCONTRATADA: TELEFÔNICA BRASIL S/A\nCNPJ: 02.558.157/0001-62\nCONTRATANTE: INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE SÃO PAULO - IPREM-SP\nCNPJ: 47.109.087/0001-01\nOBJETO DO CONTRATO: Prestação de Serviço Telefônico Fixo Comutado (STFC) por meio de entroncamentos digitais (links E1 com sinalização CAS-R2/DTMF) e serviços de discagem direta a ramal (DDR), destinados ao Instituto de Previdência Municipal de São Paulo - IPREM.\nOBJETO DO TERMO: As partes acima qualificadas resolvem, de comum acordo, RESCINDIR O CONTRATO, com fundamento no artigo 79, inciso II da Lei Federal 8.666/93, a partir de 01/04/2026.\nDATA DA ASSINATURA: 31/03/2026",
+  "tipo": "ato",
+  "titulo": "Prestação de Serviço Telefônico Fixo Comutado (STFC) por meio de entroncamentos digitais (links E1 com sinalização CAS-R2/DTMF) e serviços de discagem direta a ramal (DDR), destinados ao Instituto de Previdência Municipal de São Paulo - IPREM.",
+  "unidade": "Divisão de Gestão Administrativa",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LvVuTkbhjUheR3ZGwGGLktXjKputxc_AuUa3wSQbOwz_I86F8bL06r2yz4kJFboep0e-cJ3aBdMU2kXl2xBG1rj5SNhuswLkVXytOvmvFLN6dQKu0jTLeNk-5RDpTBcN",
+  "url_pdf": null,
+  "valor": null
+}

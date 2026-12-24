@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Trata da rescisão de um contrato de TI que inclui conectividade e segurança da rede de um órgão público, mas sem detalhes que mudem serviços ou dados das pessoas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Instituto de Previdência Municipal encerrou, de comum acordo, um contrato de internet de 120 Mbps com serviço de segurança digital para sua rede de computadores. O documento não explica o motivo nem diz como o serviço será substituído.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:26-03:00",
+  "data": "2026-04-06",
+  "documento": "153995813",
+  "edicao": "Ano 71 / 85 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "telecomunica*",
+      "rede de dados"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153995813",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "referencia": "Extrato · doc. 153995813 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "EXTRATO DO TERMO DE RESCISÃO AMIGÁVEL E CONSENSUAL Nº 02/IPREM/2026 AO CONTRATO Nº 015/IPREM/2021\nPROCESSO SEI N° 6310.2021/0002646-0\nCONTRATADA: VOGEL SOLUÇÕES EM TELECOMUNICAÇÕES E INFORMÁTICA S/A\nCNPJ: 05.872.814/0001-30\nCONTRATANTE: INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE SÃO PAULO - IPREM-SP\nCNPJ: 47.109.087/0001-01\nOBJETO DO CONTRATO: Contratação de empresa especializada no fornecimento de Link de 120 Mbps, com serviço de segurança MSS (Managed Security Services) suportado por uma plataforma integrada com equipamento (UTM) Unified Threat Management, possibilitando a execução de múltiplas funções de segurança em um único dispositivo: firewall, prevenção de intrusões de rede, antivírus, VPN, filtragem de conteúdo, balanceamento de carga e geração de relatórios informativos e gerenciais sobre a Rede de Dados.\nOBJETO DO TERMO: As partes acima qualificadas resolvem, de comum acordo, RESCINDIR O CONTRATO, com fundamento no artigo 79, inciso II da Lei Federal 8.666/93, a partir de 01/04/2026.\nDATA DA ASSINATURA: 01/04/2026",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada no fornecimento de Link de 120 Mbps, com serviço de segurança MSS (Managed Security Services) suportado por uma plataforma integrada com equipamento (UTM) Unified Threat Management, possibilitando a execução de múltiplas funções de segurança em um único dispositi",
+  "unidade": "Divisão de Gestão Administrativa",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BFYkp9wQtD_quhhxIPsmk0MwEAwPVdvvwY7PJ1tvieXaooXn1reg21nav2-mlN8pwW0V-WrLJ5V9avbMt_oL6Bz6GJORfFra4u6OJ5fHaf32reSCQU8tBC-qB4tUCZld",
+  "url_pdf": null,
+  "valor": null
+}

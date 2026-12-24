@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Está no radar porque envolve um sistema digital que trata dados pessoais dos servidores municipais, embora o efeito para a população seja limitado e o ato seja apenas um ajuste de cronograma.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura autorizou R$ 67,5 mil para a PRODESP ajustar o cronograma de um contrato de sistema digital que reúne recadastramento, informações organizacionais e carteira funcional eletrônica dos servidores. O valor total do contrato não muda, só o calendário de pagamentos e entregas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:19-03:00",
+  "data": "2026-04-02",
+  "documento": "153602473",
+  "edicao": "Ano 71 / 83 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153602473",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho Autorizatório · doc. 153602473 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "INTERESSADA: Secretaria Municipal de Gestão - SEGES e Companhia de Processamento de Dados do Estado de São Paulo - PRODESP, CNPJ nº 62.577.929/0001-35.\nASSUNTO: Termo de Contrato nº 37/SEGES/2025 (SEI nº 144838406), que tem por objeto a Prestação de serviços técnicos para a implantação, documentação e manutenção e suporte de uma solução tecnológica que combine entre si as funcionalidades de Recadastramento Digital, de Gerenciamento de Informações Organizacionais e de Carteira Eletrônica Funcional para a Prefeitura Municipal de São Paulo (PMSP). Ajuste de Cronograma Físico-Financeiro.\nD E S P A C H O A U T O R I Z A T Ó R I O\nI - À vista do exposto no Processo nº 6013.2025/0005980-9, em especial a manifestação da Divisão de Gestão de Contratos (SEI nº 153350237), que acolho, e pela competência prevista no artigo 2º do Decreto Municipal nº 62.100/2022, AUTORIZO a emissão de Nota de Empenho no valor total de R$ 67.500,00 (sessenta e sete mil e quinhentos reais), onerando a dotação orçamentária nº 13.10.04.126.4002.2818.3.3.90.40.00.00.1.500.9001.1, em favor da Companhia de Processamento de Dados do Estado de São Paulo - PRODESP, CNPJ nº 62.577.929/0001-35, com a finalidade de ajustar o Cronograma Físico-Financeiro (SEI nº 153248855) do Contrato nº 37/SEGES/2025 (SEI nº 144838406), que tem por objeto a Prestação de serviços técnicos para a implantação, documentação e manutenção e suporte de uma solução tecnológica que combine entre si as funcionalidades de Recadastramento Digital, de Gerenciamento de Informações Organizacionais e de Carteira Eletrônica Funcional para a Prefeitura Municipal de São Paulo (PMSP).\nII - O ajuste do Cronograma Físico-Financeiro exposto no item I não altera o valor do Contrato nº 37/SEGES/2025 (SEI nº 144838406).\nIII - Ficam mantidas as designações fiscais proferidas no Despacho nº 144841303, publicado em 24/10/2025.\nIV - Publique-se. Após, encaminhe-se à SEGES/CAF/DOF para prosseguimento.",
+  "tipo": "ato",
+  "titulo": "Termo de Contrato nº 37/SEGES/2025 (SEI nº 144838406), que tem por objeto a Prestação de serviços técnicos para a implantação, documentação e manutenção e suporte de uma solução tecnológica que combine entre si as funcionalidades de Recadastramento Digital, de Gerenciamento de Informações Organizaci",
+  "unidade": "Núcleo de Gestão de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?RUPbyMZ15ATA3GnRKvUMZ8CUZsNRLlZ4JmTyNcyC4kUeulA5x9o6Zb75Tbv8wzjQ5jWv90R67bCPTDA0qG2Ru3-YaRq96pHuqcuak4qz04z-ipMil6GmGu1DqAOD97-a",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Trata do portal de transparência de um órgão municipal, mas é apenas a designação de membros de um grupo de trabalho, sem mudança concreta de regra, dados ou compra.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município criou um grupo de servidores para avaliar o Portal de Transparência e propor melhorias. A portaria apenas define quem faz parte do grupo, sem decisões sobre tecnologia ainda.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:10-03:00",
+  "data": "2026-04-14",
+  "documento": "154617333",
+  "edicao": "Ano 71 / 94 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154617333",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "original": {
+    "texto": "PORTARIA DO SECRETÁRIO-GERAL - TCMSP\nPORTARIA Nº 184/2026\nELIO ESTEVES JUNIOR, SECRETÁRIO-GERAL DO TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO, no uso de suas atribuições legais e de acordo com o decidido no TC 003025/2025,\nRESOLVE:\nO Grupo de Trabalho para avaliação do panorama atual e apresentação de proposta de melhoria ao Portal de Transparência Pública do Tribunal de Contas do Município de São Paulo, instituído pela Portaria nº 275/2025, passa a ser composto pelos seguintes servidores:\nI - Carolina Rocha Malheiros, RF 1.671 (Coordenadora) - Núcleo de Governança e Gestão;\nII - Rogerio Aparecido da Silva, RF 1.535 - Gabinete da Presidência;\nIII - Celi Caffer, RF 511.663 - Ouvidoria;\nIV - Ana Maria Brambilla, RF 1.649 - Assessoria de Comunicação e Relações Institucionais;\nV - Daniella Pirani Puzziello, RF 1.480 - Núcleo de Tecnologia da Informação;\nVI - Alessandra Mara Cornazzani Sales, RF 1.569 - Secretaria Geral;\nVII - Adriana Manolio, RF 20.123 - Coordenadoria Processual;\nVIII - Viviane Giongo, RF 1.343 - Gestão das Relações do Trabalho;\nIX - Rita de Cássia D’Angelo, RF 603.026 - Unidade Técnica de Biblioteca e Documentação;\nX - João Vieira Barros, RF 1.486 - Núcleo de Jurisprudência e Súmula;\nXI - Glaucio Teixeira Tavares, RF 20.146 - Secretaria Administrava;\nXII - Rafael Oshiro Kobashigawa, RF 20.284 - Coordenadoria de Contabilidade e Finanças;\nXIII - Iara Conceição Cirosi, RF 746 - Coordenadoria de Recursos Humanos;\nXIV - Cristiane Kaori Morita, RF 20.361 - Coordenadoria de Contratos;\nXV - Flávio Buassaly Berto, RF 20.196 - Coordenadoria Administrava;\nXVI - Nilson Neves Nascimento, RF 1.550 - Secretaria de Controle Externo;\nXVII - Luciana da Cunha de Castro Guerra, RF 20.231 - Unidade de Informações Estratégicas;\nXVIII - Maria Fernanda Pessatti de Toledo Waissman, RF 1.592 - Encarregada de Dados.\na) ELIO ESTEVES JUNIOR - Secretário-Geral",
+    "titulo": "PORTARIA DO SECRETÁRIO-GERAL - TCMSP"
+  },
+  "referencia": "[TCM] Portaria · doc. 154617333 · Tribunal de Contas do Município",
+  "secao": "Atos do TCM-SP",
+  "status": "Publicado",
+  "subtipo": "[TCM] Portaria",
+  "texto": "PORTARIA DO SECRETÁRIO-GERAL - TCMSP\nPORTARIA Nº 184/2026\nELIO ESTEVES JUNIOR, SECRETÁRIO-GERAL DO TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO, no uso de suas atribuições legais e de acordo com o decidido no TC 003025/2025,\nRESOLVE:\nO Grupo de Trabalho para avaliação do panorama atual e apresentação de proposta de melhoria ao Portal de Transparência Pública do Tribunal de Contas do Município de São Paulo, instituído pela Portaria nº 275/2025, passa a ser composto pelos seguintes servidores:\nI - Carolina Rocha Malheiros, RF 1.671 (Coordenadora) - Núcleo de Governança e Gestão;\nII - Rogerio Aparecido da Silva, RF 1.535 - Gabinete da Presidência;\nIII - Celi Caffer, RF 511.663 - Ouvidoria;\nIV - Ana Maria Brambilla, RF 1.649 - Assessoria de Comunicação e Relações Institucionais;\nV - Daniella Pirani Puzziello, RF 1.480 - Núcleo de Tecnologia da Informação;\nVI - Alessandra Mara Cornazzani Sales, RF 1.569 - Secretaria Geral;\nVII - Adriana Manolio, RF 20.123 - Coordenadoria Processual;\nVIII - Viviane Giongo, RF 1.343 - Gestão das Relações do Trabalho;\nIX - Rita de Cássia D’Angelo, RF 603.026 - Unidade Técnica de Biblioteca e Documentação;\nX - João Vieira Barros, RF 1.486 - Núcleo de Jurisprudência e Súmula;\nXI - Glaucio Teixeira Tavares, RF 20.146 - Secretaria Administrava;\nXII - Rafael Oshiro Kobashigawa, RF 20.284 - Coordenadoria de Contabilidade e Finanças;\nXIII - Iara Conceição Cirosi, RF 746 - Coordenadoria de Recursos Humanos;\nXIV - Cristiane Kaori Morita, RF 20.361 - Coordenadoria de Contratos;\nXV - Flávio Buassaly Berto, RF 20.196 - Coordenadoria Administrava;\nXVI - Nilson Neves Nascimento, RF 1.550 - Secretaria de Controle Externo;\nXVII - Luciana da Cunha de Castro Guerra, RF 20.231 - Unidade de Informações Estratégicas;\nXVIII - Maria Fernanda Pessatti de Toledo Waissman, RF 1.592 - Encarregada de Dados.\na) ELIO ESTEVES JUNIOR - Secretário-Geral",
+  "tipo": "ato",
+  "titulo": "Portaria do secretário-geral - TCMSP",
+  "unidade": "Coordenadoria de Recursos Humanos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ps0hxivbbqvAT_BbaMptvPk6SxRJGuy3n0yPFS2yv6Kczl66Sahg9EkYkG4I-qWEL5XwXcMu-d-8TCie5EFxLteWrYQX76EFw8LzZTr_g85mTySQy4FnGv1qQRyJVjHm",
+  "url_pdf": null,
+  "valor": null
+}

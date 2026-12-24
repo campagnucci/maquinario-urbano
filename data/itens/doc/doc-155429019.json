@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Entra no radar por ser compra de TI do poder público, mas é uma prorrogação de manutenção genérica de sistemas, sem mudança de regras nem nova vigilância ou tratamento de dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda prorrogou por 90 dias, de 7/5 a 4/8/2026, o contrato de manutenção e desenvolvimento de sistemas com a empresa Basis, ao custo de cerca de R$ 2,9 milhões. Trata-se de serviço de rotina para manter os sistemas internos da prefeitura funcionando.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:31:21-03:00",
+  "data": "2026-04-29",
+  "documento": "155429019",
+  "edicao": "Ano 71 / 105 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao",
+      "desenvolvimento de sistema*",
+      "base de dados"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155429019",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Extrato de Aditamento (NP) · doc. 155429019 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n152021\nContratado(a)\nBASIS TECNOLOGIA DA INFORMAÇÃO S.A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n11.777.162/0005-80\nData da Assinatura\n24/04/2026\nPrazo do Contrato\n90\nTipo do Prazo\nDia\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO ADITIVO 08 AO CONTRATO SF 15/2021 PROCESSO: 6017.2020/0050738-3 OBJETO: Contratação do Serviço de Projeto e Manutenção de Software para desenvolvimento de sistemas, inclusive de projetos data-warehouse e data-mart, melhoria e manutenção de software, para confecção e atualização de relatórios, páginas estáticas, para execução da verificação, correção de ocorrências e acompanhamento de sistemas em produção, para a documentação de sistemas, extrações e carga de base de dados, a serem prestados em conformidade com o processo de software, normas e modelo de operação da CONTRATANTE, mediante Ordens de Execução de Serviço (OS) abertas para PROJETO ou MANUTENÇÃO, sem exceder o quantitativo máximo de postos de trabalho previstos no Termo de Referência. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: BASIS TECNOLOGIA DA INFORMAÇÃO S.A, CNPJ nº 11.777.162/0005-80 OBJETO DO ADITAMENTO: Prorrogação contratual NOTA DE EMPENHO: 45.219/2026 e 45.227/2026 DOTAÇÃO A SER ONERADA: 17.20.04.126.4002.1220.4.4.90.40.00.08.1.759.1383 e 17.20.04.126.4001.2171.3.3.90.40.00.08.1.759.1383 VALOR DO ADITAMENTO: R$ 2.899.639,65 (dois milhões, oitocentos e noventa e nove mil seiscentos e trinta e nove reais e sessenta e cinco centavos). DATA DA ASSINATURA: 24/04/2026 INÍCIO VIGÊNCIA: 07/05/2026 TÉRMINO VIGÊNCIA: 04/08/2026 Termo Aditivo (155320438).\nData de Publicação\n29/04/2026\nÍntegra do Contrato (Número do Documento SEI)\n155320438",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO ADITIVO 08 AO CONTRATO SF 15/2021 PROCESSO: 6017.2020/0050738-3 OBJETO: Contratação do Serviço de Projeto e Manutenção de Software para desenvolvimento de sistemas, inclusive de projetos data-warehouse e data-mart, melhoria e manutenção de software, para confecção e atualização de r",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Op0omn1DbuwqxA-elEnca62aVM_OfDr0_OlTEdw8WFf7ZvePcMpV_8oQWUnc9Ud-8K1e318hYBJGtKeAWrabFDyb4iQ-ZjXnzUTYUtKiTYY3fXdoK1zXE5iIcCqNo2UT",
+  "url_pdf": null,
+  "valor": null
+}

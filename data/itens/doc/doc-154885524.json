@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma renovação de contratação de TI para hospedagem e suporte de sistemas, mas de valor pequeno e sem indicação de uso de dados pessoais ou de atendimento direto ao público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Companhia Metropolitana de Habitação autorizou estender por 24 meses, até maio de 2028, um contrato de hospedagem e suporte de aplicações em data center com a empresa DATAMACE. O custo previsto é de R$ 65.520,00, cerca de R$ 2.730 por mês.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:54-03:00",
+  "data": "2026-04-24",
+  "documento": "154885524",
+  "edicao": "Ano 71 / 101 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "data center"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154885524",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorização · doc. 154885524 · Companhia Metropolitana de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "DESPACHO\n1. À vista das informações constantes do Processo SEI nº 7610.2024/0000452-0, e considerando as justificativas apresentadas pela Diretoria Administrativa, bem como o parecer jurídico que acolho, AUTORIZO a formalização de Termo de Aditamento ao Contrato nº 114/2024, firmado com a empresa DATAMACE INFORMÁTICA LTDA., inscrita no CNPJ sob o nº 57.195.497/0001-68, cujo objeto é a prestação de serviços de solução para hospedagem e suporte de aplicações fornecidas pela DATAMACE em Data Center, para, com fundamento nos artigos 71 e 72 da Lei Federal nº 13.303/16 e amparo na Cláusula 4.1 do ajuste, prorrogar o prazo de vigência do contrato por 24 (vinte e quatro) meses, com início em 10/05/2026 e término em 09/05/2028, sob o custo mensal de R$ 2.730,00 (dois mil, setecentos e trinta reais), perfazendo o valor global de R$ 65.520,00 (sessenta e cinco mil e quinhentos e vinte reais). Em decorrência, emita-se Nota de Empenho onerando a dotação orçamentária nº 83.10.16.126.4001.2.171.3.3.90.40.00.09.1.501.9001.0, observando o princípio da anualidade.\n2. À GJADM para providenciar a publicação deste Despacho.\n3. À GPCFI para emissão das competentes Notas de Empenho, e posterior encaminhamento à GJADM para a formalização do Termo de Aditamento.",
+  "tipo": "ato",
+  "titulo": "1. À vista das informações constantes do Processo SEI nº 7610.2024/0000452-0, e considerando as justificativas apresentadas pela Diretoria Administrativa, bem como o parecer jurídico que acolho, AUTORIZO a formalização de Termo de Aditamento ao Contrato nº 114/2024, firmado com a empresa DATAMACE IN",
+  "unidade": "SUJUR/Gerência Jurídica Administrativa/PROCURADOR B",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-U_7IxmQbT4-RJq1zZw8qR55kg-7oNkxKPJfbjvupK9Foip1_w8jF4N5aYHKHtNXo5ENXGqttFNccNE9zJbVraYOzdA0wRxUPvwSSGRrwldC7G1ytVXM1U9ElMGVR15w",
+  "url_pdf": null,
+  "valor": null
+}

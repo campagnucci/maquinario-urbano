@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "O item mostra o uso de dados pessoais de milhões de cidadãos pelo sistema de notas fiscais para um sorteio, o que merece acompanhamento, embora seja um ato de rotina.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura realizou o sorteio 177 do Programa Nota Fiscal Paulistana, que gerou mais de 3 milhões de bilhetes ligados aos CPFs de quem pediu nota fiscal. A lista completa de números e titulares fica num arquivo eletrônico, cuja integridade é conferida por um código digital (hash).",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:31:21-03:00",
+  "data": "2026-04-29",
+  "documento": "155402940",
+  "edicao": "Ano 71 / 105 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "algoritm*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155402940",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Portaria · doc. 155402940 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria SF/SUREM nº 21, de 27 de abril de 2026\nDispõe sobre o sorteio de prêmios para tomador de serviço identificado na NFS-e\nO SUBSECRETÁRIO DA RECEITA MUNICIPAL , no uso das atribuições que lhe são conferidas por lei, e considerando o disposto no artigo 3º-A da Lei nº 14.097/2005, e no artigo 8°, I, a, da Instrução Normativa SF/SUREM nº 09, de 01 de agosto de 2011,\nRESOLVE:\nArt. 1º Para o sorteio número 177 do Programa Nota Fiscal Paulistana, foram gerados 3.033.873 bilhetes eletrônicos, os quais podem ser consultados no endereço eletrônico http://notadomilhao.prefeitura.sp.gov.br.\nParágrafo único. Com o objetivo de assegurar a integridade do arquivo eletrônico que contém a relação de todos os números dos bilhetes e seus respectivos titulares, foi gerado o hash 8ffe7a0efa6a0ed359fb54e061a83b64.\nArt. 2º O código hash mencionado no artigo 1° refere-se à codificação gerada pelo algoritmo público denominado Message Digest Algorithm 5 - MD5.\nArt. 3º Esta Portaria entrará em vigor na data da sua publicação.\nThiago Rubio Salvioni\nSubsecretário da Receita Municipal",
+  "tipo": "ato",
+  "titulo": "Portaria SF/SUREM nº 21, de 27 de abril de 2026",
+  "unidade": "Subsecretaria da Receita Municipal",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?dg_BrUHtPS9S5WU09BmXXTFSxU_2lp8XH-agmxAq2nMkMEfwkBjopbe6EO_6sB2HeX5_2_M7w2vLcdstKrPoHL1AE1wxzCmFsOTHhvSCHW5SXjMCm0vLcNpo3wszzYeZ",
+  "url_pdf": null,
+  "valor": null
+}

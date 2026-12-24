@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É um pagamento por serviço de TI já prestado a um órgão público, mas o extrato não mostra se houve sistemas, dados ou sistemas de votação digitais, então o impacto é baixo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Urbanismo quitou um contrato com a PRODAM, a empresa municipal de tecnologia, para apoiar a eleição do Conselho Municipal de Política Urbana. O documento não detalha quais ferramentas tecnológicas foram usadas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:10-03:00",
+  "data": "2026-04-14",
+  "documento": "154602996",
+  "edicao": "Ano 71 / 94 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154602996",
+  "orgao_autor": "Secretaria Municipal de Urbanismo e Licenciamento",
+  "referencia": "Extrato · doc. 154602996 · Secretaria Municipal de Urbanismo e Licenciamento",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "EXTRATO DO TERMO DE RECEBIMENTO DEFINITIVO DE QUITAÇÃO DE OBRIGAÇÕES Nº 15/2026/SMUL\nProcesso SEI nº 6068.2024/0011442-5\nContrato nº: 02/2025/SMUL\nContratante: SECRETARIA MUNICIPAL DE URBANISMO E LICENCIAMENTO - SMUL\nCNPJ: 33.840.043/0001-34\nContratada: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A.\nCNPJ: 43.076.702/0001-61\nObjeto: Contratação de Prestação de Serviços para Apoio ao Processo Eleitoral da Eleição do Conselho Municipal de Política Urbana 2025/2027, para atender à necessidade da Secretaria Municipal de Urbanismo e Licenciamento - SMUL.\nData da lavratura: 25/03/2026.",
+  "tipo": "ato",
+  "titulo": "Contratação de Prestação de Serviços para Apoio ao Processo Eleitoral da Eleição do Conselho Municipal de Política Urbana 2025/2027, para atender à necessidade da Secretaria Municipal de Urbanismo e Licenciamento - SMUL.",
+  "unidade": "Divisão de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?intDDKN2MbUq4F-FHv7iTdULrayVe1xn2572LXF7Tt4-5oyxc3ppYXXqU4BkDV3jJCauRLcKt0s5fAgKxNaYTw24HgWjOanV2eMtzx7i7CnFsMJcc61Gah6N7BLEWXXw",
+  "url_pdf": null,
+  "valor": null
+}

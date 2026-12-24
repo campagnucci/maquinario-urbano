@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Entre as despesas de rotina aparecem pagamentos a sistemas de benefícios fiscais e creditícios, softwares e nuvem, que mostram como a Fazenda gasta com tecnologia, embora sejam pagamentos de contratos já existentes.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda pagou em março de 2026 contratos de tecnologia, como a nuvem da Prodam, um sistema de benefícios financeiros e a manutenção de softwares da Basis. O relatório também lista viagens, cursos e jetons, que são despesas de rotina.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:26-03:00",
+  "data": "2026-04-06",
+  "documento": "154023098",
+  "edicao": "Ano 71 / 85 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "digital",
+      "digitalizacao",
+      "tecnologia da informacao",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154023098",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Relatório · doc. 154023098 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Relatório",
+  "texto": "DEMONSTRATIVO DE EMPENHAMENTOS PROCESSADOS PELA ADMINISTRAÇÃO DO GABINETE DA SECRETARIA MUNICIPAL DA FAZENDA EM MARÇO DE 2026, DE ACORDO COM O ARTIGO 116 DA LEI ORGÂNICA DO MUNICÍPIO DE SÃO PAULO\nRelação de notas de empenho emitidas\nNOTA DE EMPENHO\nCREDOR\nOBJETO\nVALOR\n30289\nLOC WORKMATES SERVICOS LTDA\nDEA - Serviços de copeiragem (insumos)\n735,56\n30624\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP SA\nDEA - TC 13/2024 - Crédito em Nuvem\n68.682,08\n35558\nVIVA A MAIS LTDA\nAquisição de 300 (trezentos) Headsets\n20.997,00\n38023\nLOCALIZA VEICULOS ESPECIAIS SA\nDEA - TC 05/2023 - Locação de veiculo com motorista\n10.475,53\n38026\nLOCALIZA VEICULOS ESPECIAIS SA\nDEA - TC 05/2023 - Locação de veiculo com motorista\n7.682,06\n29293\nFAGNER ELIAS DOS SANTOS\nAdiantamento inscrição na Expo Contábil 2026, dia 10/03/2026 em SP\n60,00\n29360\nGABRIEL SEABRA FERREIRA 06788886636\nServiços de cópia, digitalização e plotagem (com operador)\n99.000,00\n29473\nGABRIEL SEABRA FERREIRA 06788886636\nServiços de cópia, digitalização e plotagem (sem operador)\n57.159,00\n29996\nGUILHERME HERVILHA LIGERO\nAdiantamento inscrição 13° Cong. Inter. de Compliance de 05 a 07/05 em SP\n4.070,00\n29999\nFABIANA APARECIDA OLIVEIRA PEREIRA\nAdiantamento no 21º Cong. Bras. de Pregoeiros e Agentes de contratação de 23 a 26/03 em Foz do Iguaçu/PR\n12.000,00\n30476\nJONATHAN BARROS VITA\nJetons de conselheiros do CMT - Turma 2024/2026\n1.981,20\n30498\nSEMIRAMIS DE OLIVEIRA DURO\nJetons de conselheiros do CMT - Turma 2024/2026\n1.981,20\n30501\nMARINA VIEIRA DE FIGUEIREDO\nJetons de conselheiros do CMT - Turma 2024/2026\n1.981,20\n30543\nROSE CUSTODIO NOGUEIRA TULLY\nAdiantamento - Inscrição RSA Conference - 22 à 26/03/2026 - São Francisco/EUA\n32.000,00\n30585\nFABIO LEMOS CURY\nJetons de conselheiros do CMT - Turma 2024/2026\n2.971,80\n30589\nSARINA SASAKI MANATA\nJetons de conselheiros do CMT - Turma 2024/2026\n2.971,80\n30592\nMARCIO CESAR COSTA\nJetons de conselheiros do CMT - Turma 2024/2026\n2.971,80\n30595\nFATIMA PACHECO HAIDAR\nJetons de conselheiros do CMT - Turma 2024/2026\n2.971,80\n30602\nMICHELL PRZEPIORKA VIEIRA\nJetons de conselheiros do CMT - Turma 2024/2026\n2.971,80\n30607\nSILVIO LUIS DE CAMARGO SAIKI\nJetons de conselheiros do CMT - Turma 2024/2026\n1.981,20\n30610\nRAQUEL HARUMI IWASE\nJetons de conselheiros do CMT - Turma 2024/2026\n2.971,80\n30611\nEDUARDO DE PAIVA GOMES\nJetons de conselheiros do CMT - Turma 2024/2026\n1.981,20\n30612\nRUTI KAZUMI NAKAGAKI\nJetons de conselheiros do CMT - Turma 2024/2026\n1.981,20\n30614\nVANESSA KAEDA BULARA DE ANDRADE\nJetons de conselheiros do CMT - Turma 2024/2026\n1.981,20\n31030\nNAVISYSTEM IMPORTACAO LTDA\nTC nº 03/2023 - Locação e manutenção de leitores/scanner de microfichas.\n31.458,00\n31077\nFLORINDA ROQUE\nAdiantamento - Inscrição Curso: Estudo e Elab. de Planilha de Custos e Formação de Preços, Repactuação, Reajuste e Julgamento da Exequibilidade de Planilha nas contratações - 14 à 17/04 - João Pessoa/PB\n4.995,00\n31146\nACADEMIA PAULISTA DE ESTUDOS TRIBUTRIOS LTDA APET\nContrat. de Curso Transação e outros meios extrajudiciais de solução de conflitos em matéria tributária\n2.700,00\n31156\nACADEMIA PAULISTA DE ESTUDOS TRIBUTRIOS LTDA APET\nContrat. de Curso Extensão Economia Digital e a Nova Tributação do Consumo no Brasil\n8.100,00\n31279\nACADEMIA PAULISTA DE ESTUDOS TRIBUTRIOS LTDA APET\nContrat. de Curso Teoria do Direito Aplicada ao Direito Tributário\n3.200,00\n33324\nINDUSTRIA GRAFICA BRASILEIRA LTDA\nTC 07/2024 - Impressão de documentos eletrônicos\n72.411,63\n33875\nFABIANA SILVA ZAVATTO\nAdiantamento - Inscrição - Congr. Bras. de Licitações e Contratos - 25 a 28/05 - Brasília/DF\n6.545,50\n34488\nDATAVIRTUS TREINAMENTOS LTDA\nContrat. de Curso Análise Financeira\n3.113,50\n34924\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP AS\nTC 13/2024 - Crédito em Nuvem\n5.407.075,62\n35133\nAMBP PROMOCOES E EVENTOS EMPRESARIAIS LTDA\nTC 15/2024 - Coffee Break\n4.500,00\n35606\nGILBERTO MELO ENGENHARIA JURIDICA LTDA\nContrat. de curso Cálc. Judiciais e de Precatórios na Justiça Comum\n5.488,00\n36204\nAVANTE BOMBEIROS E SERVICOS ESPECIALIZADOS LTDA\nBrigada de incêndio\n196.095,60\n36605\nFUNDACAO DE APOIO A UNIVERSIDADE DE SAO PAULO\nContrat. de curso MBA em Compliance e ESG - USP Esalq\n11.820,60\n36917\nFAGNER ELIAS DOS SANTOS\nAdiantamento inscrição evento \"IA Summit\" Imersão em IA para os fluxos e rotinas da Adm. Pública de 27 a 29/05, em Blumenau/SC\"\n11.380,00\n37013\nJK TRANSPORTES LOCACOES E SERVICOS LTDA\nTC nº 11/2022 - Serv. de loc. de veículos com motorista\n163.901,28\n37017\nJK TRANSPORTES LOCACOES E SERVICOS LTDA\nTC nº 11/2022 - Serv. de loc. de veículos com motorista - Pedágio/estacionamento\n597,92\n37305\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP SA\nTC nº 50/2024- Sistema de Benefícios Financeiros e Creditícios\n505.222,28\n37309\nBASIS TECNOLOGIA DA INFORMACAO SA\nTC nº 15/2021 - Projeto e manutenção de softwares\n1.491.048,77\n38053\nVALDECIR GOMES DE MAGALHAES\nAdiantamento inscrição evento E-Social e EFD-Reinf com foco na DCTF Web para Órgãos Públicos: Obrigações fiscais e trabalhistas simplificadas, de 06 a 08/05 em São Paulo/SP.\n3.990,00\nValor total das notas de empenho emitidas em março de 2026\n8.278.204,13\nRelação de notas de empenho anuladas\nNOTA DE EMPENHO\nCREDOR\nOBJETO\nVALOR\n6423\nGABRIEL HERVILHA LIGERO\nAdiantamento para aquisição de licenças Full Seat do plano Figma Organization\n5.790,97\n10627\nGABRIEL HERVILHA LIGERO\nAdiantamento - CCD Pequeno vulto\n1.931,50\n25511\nISAAC LIBARDI GODOY\nAdiantamento inscrição evento \"Legalweek 2026\", de 09 a 12/03, em Nova Iorque/ EUA\n2.511,08\n26475\nFABRICIO BUSTO DE FAZIO\nAdiantamento inscrição evento 20° MBA Auditoria Interna, de 22 a 30/04 em Coimbra/Portugal\n980,62\n31030\nNAVISYSTEM IMPORTACAO LTDA\nTC nº 03/2023 - Locação e manutenção de leitores/scanner de microfichas.\n313,41\n26263\nRAFAEL MALOWSKI BELDA\nAdiantamento inscrição evento \"FABCON 2026\", de 16 a 20/03 em Atlanta/EUA\n3.005,93\n30543\nROSE CUSTODIO NOGUEIRA TULLY\nAdiantamento inscrição evento \"RSA Conference\", de 22 à 26/03 em São Francisco/EUA\n7.518,72\n16715\nBASIS TECNOLOGIA DA INFORMACAO SA\nTC nº 15/2021 - Projeto e manutenção de softwares\n1.191.048,77\n16727\nBASIS TECNOLOGIA DA INFORMACAO SA\nTC nº 15/2021 - Projeto e manutenção de softwares\n140.000,00\n16998\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP SA\nTC nº 50/2024 - Sistema de Benefícios Financeiros e Creditícios\n264.609,34\nValor total das notas de empenho anuladas em março de 2026\n1.617.710,34",
+  "tipo": "ato",
+  "titulo": "VALOR",
+  "unidade": "Divisão de Execução Orçamentária e Financeira",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?oqASHCrOXAbRys6QxSs7tq9b-NBJ8W8uLery7qU6QJPOGb_hSOFvvfk-fGlfDlvWW9Dcer3nE46eRaW8q-Nuizy1huu0vxd1rtyL1KL9NA_5xEtahL6bbzUvU8-hA9I1",
+  "url_pdf": null,
+  "valor": null
+}

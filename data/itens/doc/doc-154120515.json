@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de compra de TI para a infraestrutura que guarda dados do poder público, com efeito real sobre segurança digital, embora limitado a manutenção.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda vai contratar por 36 meses a manutenção de um datacenter com sala-cofre, que guarda equipamentos e dados da prefeitura. Empresas disputaram se a sala precisa de recertificação técnica, e a prefeitura decidiu manter a exigência.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:32-03:00",
+  "data": "2026-04-07",
+  "documento": "154120515",
+  "edicao": "Ano 71 / 86 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "datacenter",
+      "data center"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154120515",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 154120515 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nPedido de Esclarecimento\nSíntese (Texto do Despacho)\nSECRETARIA MUNICIPAL DA FAZENDA - COMISSÃO PERMANENTE DE CONTRATAÇÃO - PREGÃO ELETRÔNICO nº 90005/2026 - PROCESSO: 6017.2026/0004787-1 - OBJETO: Contratação compreende o serviço de manutenção preventiva e corretiva de um datacenter do tipo Sala Cofre certificado por Organismo Certificador Independente acreditado pelo INMETRO conforme norma ABNT NBR 15.247 e NBR 60.529, incluindo toda a infraestrutura auxiliar necessária para sua operação segura e contínua pelo período de 36 meses, conforme especificações do Termo de Referência - PEDIDO DE ESCLARECIMENTO - Em atenção ao pedido de esclarecimento da empresa GEMELO DO BRASIL DATA CENTERS, COMÉRCIO E SERVIÇOS LTDA (SEI 154012790), enviado por email de acordo com o edital, a Unidade Requisitante respondeu que:PERGUNTA - A exigência de recertificação da ABNT NBR 15247 para salas-cofre não é mais viável porque esse processo implica em realizar testes destrutivos de resistência ao fogo, algo que é impossível de executar em um data center ativo. Realizar esses testes significaria colocar em risco toda a infraestrutura e operação de um data center, que deve continuar funcionando ininterruptamente. Além disso, decisões recentes e documentos de órgãos como o Tribunal de Contas da União e a Polícia Federal mostram que a exigência da recertificação apenas encarece os processos sem trazer benefícios reais, configurando reserva de mercado. O que agora é necessário é a manutenção das características originais da sala-cofre por meio de especialistas qualificados e certificados. Esses especialistas podem verificar se a sala continua em conformidade com os padrões sem a necessidade de testes destrutivos. Isso mantém a integridade do ambiente, reduz custos e atende às exigências de segurança, sem a necessidade de recertificação. Até porque é de conhecimento de todo mercado de manutenção de Data Centers que apenas uma empresa é capaz de re-certificar junta a norma ABNT 15.247, então a fim de não haver um possível direcionamento em forma de pregão será exigido das empresas licitantes que apenas seja mantida a \"CONFORMIDADE DA SALA COFRE\" conforme norma 15.247 e teste de estanqueidade em conformidade com a PE-047. Está correto nosso entendimento?RESPOSTA: Não está correto o seu entendimento.Preliminarmente apontamos que a Empresa Impugnante apresenta \"afirmações assertivas\" (potencial questionamento direto), porém não veicula dúvidas ou solicita esclarecimentos sobre os aspectos técnicos do T.R. Identificamos que os argumentos ofertados como tese jurídica são arduamente defendidos desde o Pregão Eletrônico 01/2021, os quais dissertam sobre a hipótese: o não cabimento de exigir teste (ensaio) para certificação de estanqueidade da Sala Cofre. Frisando o ponto, com a devida vênia pela prolixidade, a empresa GEMELO DO BRASIL insurge-se contra a exigência editalícia de promover ensaio não destrutivo periódico para comprovação e certificação da ESTANQUEIDADE e da CONFORMIDADE TÉCNICA da célula estanque (Sala Cofre). As exigências colocadas no T.R. descrevem a necessária observância de várias normas técnicas associadas e correlatas, notadamente a ABNT NBR 15247 e a ABNT NBR IEC 60529, estas tomadas e interpretadas em conjunto como base normativa técnica para permitir realizar o ensaio de ESTANQUEIDADE, sem descartar todas as demais normas técnicas envolvidas neste pregão. Pondere-se que considerar este específico ensaio técnico de estanqueidade como sendo destrutivo é uma falácia: existem ensaios destrutivos (ED), ensaios semidestrutivos (ESD), e ensaios não destrutivos (END), entre outros possíveis. Principais Ensaios e Certificações Técnicas, entre outros: Resistência ao Fogo (NBR 15247/NBR 10636): Testes de estanqueidade, estabilidade e isolamento térmico, onde a sala deve manter temperaturas internas seguras para equipamentos eletrônicos, mesmo com o ambiente externo a 960°C.Ensaios de Impacto Mecânico (Tipo B - 3000 Nm): Testes de resistência a escombros, simulando a queda de um peso de 200kg de uma altura de 1,5m sobre a estrutura.Estanqueidade à Água e Pó (NBR IEC 60529 - IP 66): Testes para garantir a vedação contra jatos de água (como sprinklers) e penetração de poeira pressurizada.Compatibilidade Eletromagnética (EN 50147-1): Avaliação da eficiência da blindagem contra interferências eletromagnéticas que podem corromper dados.Resistência a Incêndio/Fumaça (ASTM E 2226-15B/UL): Testes contra jatos de água de combate a incêndio e vedação contra fumaça. Julgamos que a celeuma técnica-normativa deveria ser pacificada primeiro nos tribunais superiores (Poder Judiciário), remetida ao Poder Legislativo para ser vertida em linguagem competente (em Norma Jurídica Positiva; enunciado prescritivo), e, por fim, ser apresentada aos operadores do direito em nível inferior de competência, ressalvadas as opiniões contrárias. Por fim, afirmamos que não é atribuída competência ao operador de direito pertencente ao poder executivo, investido na qualidade de servidor público, julgar o cabimento ou não de matéria de competência exclusiva de órgão legiferante ou de órgão judicante. Assim, considerando a importância da contratação proposta pela Secretaria da Fazenda do Município de São Paulo, julgamos que se deve priorizar o princípio da prudência, mantendo-se a exigência de certificação ABNT NBR 15.247 para o certame em apreço.\nAnexo I (Número do Documento SEI)\n154118682\nData de Publicação\n07/04/2026",
+  "tipo": "ato",
+  "titulo": "SECRETARIA MUNICIPAL DA FAZENDA - COMISSÃO PERMANENTE DE CONTRATAÇÃO - PREGÃO ELETRÔNICO nº 90005/2026 - PROCESSO: 6017.2026/0004787-1 - OBJETO: Contratação compreende o serviço de manutenção preventiva e corretiva de um datacenter do tipo Sala Cofre certificado por Organismo Certificador Independen",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?OBWsP_9VnceFOPaoBQyAzegySwJMZYJi3a7qL29YzAx8diIVHyGGjcIa2kzH3MrZXo0rpgFFh-W2Afzf_gAu86_dIR1BL1GznGRK1kzEYLcEBYcGLPFw3pFqile6xoda",
+  "url_pdf": null,
+  "valor": null
+}

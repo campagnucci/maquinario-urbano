@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Envolve o compartilhamento de dados pessoais (CPF) entre órgãos públicos por meio de uma nova tecnologia, o que muda o tratamento de dados de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município vai contratar a Dataprev, sem licitação, para consultar por tecnologia blockchain dados cadastrais de CPF e CNPJ da Receita Federal. O contrato dura cinco anos e custa cerca de R$ 168 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:54-03:00",
+  "data": "2026-04-10",
+  "documento": "154425204",
+  "edicao": "Ano 71 / 91 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154425204",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Despacho autorizatório (NP) · doc. 154425204 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Despacho autorizatório (NP)",
+  "texto": "Dados da Licitação\nNúmero\nDispensa\nCotação Eletrônica\nSim\nNatureza\nServiços comuns\nDescrição da natureza\nDados cadastaris CPF e CNPJ\nObjeto da licitação\nPrestação de serviço de disponibilização,por meio de tecnologia blockchain, de dados cadastrais de pessoas físicas (CPF) e pessoas jurídicas(CNPJ), no âmbito do acordo de cooperação técnica celebrado entre o TCM-SP e a Receita Federal.\nProcesso\n01837/2026\nLocal de execução\nSão Paulo - SP\nData da Publicação\n10/04/2026\nTexto do despacho\nDESPACHO DO PRESIDENTE Processo TC/001837/2026 Interessados: TCMSP / EMPRESA DE TECNOLOGIA E INFORMAÇÕES DA PREVIDÊNCIA SOCIAL - DATAPREV Objeto: Autorização DESPACHO: À vista dos elementos de instrução constantes nos autos, notadamente as manifestações da Assessoria Jurídica, da Secretaria Administrativa e da Secretaria Geral, que adoto como razões de decidir, AUTORIZO, com fundamento no art. art. 75, inciso IX, da Lei Federal nº 14.133/2021, a adoção das seguintes providências: I- Contratação direta, por dispensa de licitação, da EMPRESA DE TECNOLOGIA E INFORMAÇÕES DA PREVIDÊNCIA SOCIAL - DATAPREV, para prestação de serviço de disponibilização, por meio de tecnologia blockchain, de dados cadastrais de pessoas físicas (CPF) e pessoas jurídicas (CNPJ), no âmbito do acordo de cooperação técnica celebrado entre o TCM-SP e a Receita Federal, pelo período de 05 (cinco) anos, no valor total estimado de R$168.172,80 (cento e sessenta e oito mil, cento e setenta e dois reais e oitenta centavos); II- Emissão de Notas de Empenho, Pagamentos e Cancelamentos do saldo, se houver, em nome da referida empresa, inscrita no CNPJ sob nº 42.422.253/0001-01, no valor total de R$ 168.172,80, para atender às despesas da contratação, onerando a dotação orçamentária 10.10.01.122.4001.2100.3390.39 - Outros Serviços de Terceiros - Pessoa Jurídica;; III- Lavratura do Termo de Contrato, conforme minuta de peça 28;\nArquivo (Número do documento SEI)\n154424517",
+  "tipo": "ato",
+  "titulo": "Prestação de serviço de disponibilização,por meio de tecnologia blockchain, de dados cadastrais de pessoas físicas (CPF) e pessoas jurídicas(CNPJ), no âmbito do acordo de cooperação técnica celebrado entre o TCM-SP e a Receita Federal.",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Au53RBtkGIMmLM-dGYLJfjC5wQ4XxXoOeHqi9KZlFDR0imQJGDYtBjrebobjGHSybBPrVd1i06MlQmUZ5qN8-ysiLnzUzDu2P8A5kNRuLu1f2liDjeUxRRXqWfN-E3Ck",
+  "url_pdf": null,
+  "valor": null
+}

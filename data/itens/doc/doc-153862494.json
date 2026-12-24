@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de fiscalização de um contrato de software de gestão hospitalar, mas é apenas troca de fiscais, sem mudança relevante no uso de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde trocou os servidores responsáveis por fiscalizar um contrato de software de gestão hospitalar com a empresa Liberty. Não há mudança de regra, nem valor ou dados pessoais citados.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:40-03:00",
+  "data": "2026-04-08",
+  "documento": "153862494",
+  "edicao": "Ano 71 / 87 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153862494",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Portaria · doc. 153862494 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria de Fiscalização nº 204/2026/SMS.G\nO Secretário Municipal da Saúde, no uso de suas atribuições legais e,\nCONSIDERANDO o Termo de Contrato nº 065/2022/SMS-1/CONTRATOS, firmado com a empresa LIBERTY COMÉRCIO E SERVIÇOS LTDA., cujo objeto é a contratação de serviços técnicos especializados em implantação de software de gestão hospitalar, compreendendo as atividades de planejamento, desenvolvimento e manutenção evolutiva, implantação, treinamento, suporte, apoio à gestão de operação.\nConsiderando a necessidade de disciplinar a gestão e fiscalização dos contratos administrativos, nos termos do que dispõe o Decreto Municipal nº 62.100/2022;\nRESOLVE:\nI - Designar a SMS/CAS/Divisão de Contratos Administrativos para a gestão administrativa do contrato supra referido;\nII - Designar a SMS/CTIC para a gestão técnica dos serviços contratados;\nIII - Excluir os servidores listados abaixo, do rol de responsáveis pela verificação da conformidade dos serviços com o objeto ajustado, de forma a assegurar o seu exato cumprimento:\nSr. Leandro de Souza Zan - RF: 878.105.2 (SMS/CTIC)\nIV - Designar os servidores abaixo listados, os quais serão responsáveis pela verificação da conformidade dos serviços com o objeto contratado, de forma a assegurar o seu exato cumprimento:\nSra. Suzana Carvalho do Nascimento - R.F.: 878.310-1 (SMS/CTIC)\nSr. Felipe Soares Neves - R.F.: 878.105-2 (SMS/CTIC)\nVI - Esta Portaria entrará em vigor na data de sua publicação, revogadas as disposições em contrário, em especial a Portaria de Fiscalização nº 320/2022/SMS.G, publicada em D.O.C. de 26 de maio de 2022, página 29.\nPUBLIQUE-SE",
+  "tipo": "ato",
+  "titulo": "Portaria de Fiscalização nº 204/2026/SMS.G",
+  "unidade": "Setor de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?narvD147uUDRmWVAqVaDGvobQ6Lpwqdwek4QNpMN5EamCmax_ELyQYEE_yVO5AHL26mplNgyR7GCRspSHVK2QS5Pe5BKnadNu1nhhAibsk3O6-zZomhlxrZfM_0ggl2-",
+  "url_pdf": null,
+  "valor": null
+}

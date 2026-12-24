@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "ia e algoritmos"
+    ],
+    "justificativa": "Trata de uma nova contratação de serviços de TI que inclui inteligência artificial e dados, mas sem valor informado e com efeito limitado sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda abriu licitação para contratar empresas que vão desenvolver, manter e dar suporte aos sistemas de informação da prefeitura, incluindo ciência de dados e inteligência artificial. O texto não informa o valor, e a publicação é principalmente um pedido de esclarecimento sobre planilhas de preço.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:27-03:00",
+  "data": "2026-04-16",
+  "documento": "154778706",
+  "edicao": "Ano 71 / 96 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistemas de informacao",
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154778706",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 154778706 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nPedido de Esclarecimento\nSíntese (Texto do Despacho)\nSECRETARIA MUNICIPAL DA FAZENDA - COMISSÃO PERMANENTE DE CONTRATAÇÃO - PREGÃO ELETRÔNICO nº 90006/2026 - PROCESSO: 6017.2026/0011460-9 - OBJETO: Contratação de serviços técnicos de apoio a projetos, desenvolvimento, sustentação e manutenção de soluções de sistemas de informação, abrangendo, ainda, atividades de ciência e engenharia de dados e inteligência artificial, projetos de arquitetura de aplicações e design de interfaces e experiência do usuário (UX/UI), a serem executados de forma presencial ou remota, conforme demanda, na modalidade híbrida de remuneração, por postos de trabalho ajustada por resultados, mediante o cumprimento de níveis mínimos de serviço, em regime de empreitada por preço global, observadas as condições, especificações, quantitativos (sem garantia de quantitativo mínimo), perfis profissionais e exigências estabelecidas no Termo de Referência. PEDIDO DE ESCLARECIMENTO - Em atenção ao pedido de esclarecimento da empresa VTECH (SEI 154305943), enviado por email de acordo com o edital, a Pregoeira respondeu que:PERGUNTA - Para melhor formulação de preços, por gentileza, disponibilizar arquivo do ANEXO III - PROPOSTA DE PREÇO e ANEXO III-A - PLANILHA DE COMPOSIÇÃO DE CUSTOS - MODELO, disponibilização da planilha (excel).RESPOSTA: Informamos que não dispomos dos documentos em formato editável (excel).\nAnexo I (Número do Documento SEI)\n154306022\nData de Publicação\n16/04/2026",
+  "tipo": "ato",
+  "titulo": "SECRETARIA MUNICIPAL DA FAZENDA - COMISSÃO PERMANENTE DE CONTRATAÇÃO - PREGÃO ELETRÔNICO nº 90006/2026 - PROCESSO: 6017.2026/0011460-9 - OBJETO: Contratação de serviços técnicos de apoio a projetos, desenvolvimento, sustentação e manutenção de soluções de sistemas de informação, abrangendo, ainda, a",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?GApVMdYhFlarbnDUx9mRPY4JLgWVMdtwKNY_oJpwwap0woQ7lXVwTDWWMV2uNDaTznaGuc3pqLkf-RDA_W3eYT6OzhTsBW9kldtPisPsWF_SyTwtfUmYGBNvTHUtuAPU",
+  "url_pdf": null,
+  "valor": null
+}

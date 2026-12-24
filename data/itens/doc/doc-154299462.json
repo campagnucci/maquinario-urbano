@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Entra no radar por ser uma compra de sistema informatizado de gestão e digitalização de documentos que podem conter dados pessoais de saúde, embora o escopo seja de digitalização de rotina e de valor moderado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Saúde homologou a contratação de uma empresa para guardar, digitalizar e organizar informatizadamente o acervo de documentos das suas unidades, por cerca de R$ 1,5 milhão. Como o acervo pode conter prontuários e outros dados de pacientes, vale acompanhar como essas informações serão tratadas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:48-03:00",
+  "data": "2026-04-09",
+  "documento": "154299462",
+  "edicao": "Ano 71 / 88 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154299462",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 154299462 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Despacho de Homologação de Licitação\nI. À vista dos elementos constantes no processo administrativo 6018.2025/0005986-5, as quais adoto como razão de decidir, com fundamento no art. 71, inc. IV da Lei Federal nº 14.133/21 e ainda em face da competência delegada pela Portaria nº 890/2013- SMS-G, DECIDO:\nII. CONHECER o recurso interposto pela empresa ACCESS GESTAO DE DOCUMENTOS LTDA, CNPJ Nº 22.755.266/0001-87, posto que atendido o pressuposto de admissibilidade, e no mérito, NEGAR-LHE PROVIMENTO, uma vez que o certame e as decisões decorrentes respeitaram os estritos termos da Lei e de seu Edital regedor.\nIII. ADJUDICAR E HOMOLOGAR o Pregão Eletrônico nº 91240/2025/SMS, cujo objeto é a CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM PRESTAÇÃO DE SERVIÇO DE GERENCIAMENTO INFORMATIZADO DO ACERVO DE DOCUMENTOS DAS UNIDADES PERTENCENTES À SECRETARIA MUNICIPAL DA SAÚDE, INCLUINDO RECEBIMENTO, COLETA, ARQUIVAMENTO, GUARDA, ESCANEAMENTO, INDEXAÇÃO, DESARQUIVAMENTO E REARQUIVAMENTO PARA CONSULTA E TRANSFERÊNCIA, processado pela 9ª Comissão Permanente de Licitação da SMS, à empresa SKYBOX TECNOLOGIA E SEGURANCA PARA GUARDA DE DOCUMENTOS, CNPJ 10.916.915/0001-03, pelo valor mensal de R$ 118.818,46 (cento e dezoito mil e oitocentos e dezoito reais e quarenta e seis centavos) para as Fases 1 e 2, pelo valor total de R$ 74.668,63 (setenta e quatro mil e seiscentos e sessenta e oito reis e sessenta e três centavos) para a Fase 3 - Transferência Final e pelo valor anual de R$ 1.425.821,52 (um milhão e quatrocentos e vinte e cinco mil e oitocentos e vinte e um reais e cinquenta e dois centavos por apresentar o menor preço, possuir parecer técnico favorável e por atender aos demais requisitos do edital, perfazendo o valor total de R$ 1.500.490,15 (um milhão e quinhentos mil e quatrocentos e noventa reais e quinze centavos).\nIV. Para fins de atendimento aos requisitos administrativos:\nDotações orçamentárias:\n84.00.84.10.10.122.4001.2.100.3.3.90.39.00.00.1.500.9001.0;\n84.00.84.10.10.302.4016.2.507.3.3.90.39.00.00.1.500.9001.0; e\n84.00.84.10.10.302.4016.2.514.3.3.90.39.00.00.1.500.9001.0\nPrazo de realização da despesa:\nConforme disposto no edital e demais documentos do processo.\nV. PUBLIQUE-SE.\nVI. A seguir, à SMS/CFO/RES. E EMP./EMPENHO, para adoção das providências cabíveis.",
+  "tipo": "ato",
+  "titulo": "Despacho de Homologação de Licitação",
+  "unidade": "Comissão Permanente de Licitação-9",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?4O-cRItQ7NRs-slSCS59Bi86HPzwAKfd7Fc3VRA3IUZdEbcvjY_xKJ3C7ppZwEY6RKUcbRrNW8C6zP6z69BlO6HTYl2qMNk9LyA5MAzvgSi7AsXml0_3m1uBa3f-p7Y4",
+  "url_pdf": null,
+  "valor": null
+}

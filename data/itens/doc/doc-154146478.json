@@ -1,0 +1,50 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata-se de compra nova de infraestrutura de nuvem de uma big tech para hospedar sistemas da prefeitura, o que afeta onde ficam os dados dos serviços públicos, embora o valor seja baixo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prodam, empresa de tecnologia da prefeitura, foi autorizada a contratar sem licitação o Google Cloud por R$ 702 mil em 12 meses para hospedar sistemas e dados municipais. É uma contratação nova de infraestrutura de nuvem feita com uma big tech, com efeito real, mas limitado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:48-03:00",
+  "data": "2026-04-09",
+  "documento": "154146478",
+  "edicao": "Ano 71 / 88 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao",
+      "nuvem",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154146478",
+  "orgao_autor": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "original": {
+    "texto": "I - DESPACHO DIRETORIA COLEGIADA\n1. À vista dos elementos constantes do processo, os quais acolhem-se como razão de decidir, no exercício das atribuições delegadas pelo art. 10 da Lei nº 17.433/2020 c.c. art. 6º, inciso XII do Decreto Municipal nº 61.425/2022 e com fundamento no art. 75, inciso IX da Lei Federal nº 14.133/2021, c/c art. 6º, inciso XII do Decreto Municipal nº 62.100/2022, AUTORIZA-SE a contratação direta da EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM/SP S/A, inscrita no CNPJ sob n.º 43.076.702/0001-61, por 12 (doze) meses, no valor total de R$ 702.512,94 (setecentos e dois mil quinhentos e doze reais e noventa e quatro centavos), visando a prestação de serviços de infraestrutura em nuvem na plataforma Google Cloud, sob modelo Subscription Agreement (SA), conforme proposta PC-SP REGULA-251003-145 (doc. 151900586).\n2. Outrossim, APROVA-SE a minuta de contrato juntado em doc. 154025183.\nII - DESPACHO DIRETOR - PRESIDENTE\n1. AUTORIZA-SE, com fundamento na deliberação da Diretoria Colegiada, no exercício das atribuições delegadas pelo art. 9º da Lei nº 17.433/2020 c.c. Decreto Municipal nº 61.425/2022, a emissão da Nota de Empenho em favor da empresa acima mencionada, para atendimento das despesas, onerando a dotação nº 33.10.15.126.4001.2.171.33904000.00.1.500.9001.0 - Manutenção e Operação de Sistemas de Informação e Comunicação - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica, conforme Nota de Reserva n° 80/2026, em atendimento ao princípio da anualidade.\n2. Em atenção aos arts. 117 e 118 da Lei 14.133/2021 e do Decreto Municipal nº 62.100/2022, DESIGNAM-SE como Gestor do contrato, o Empregado Fernando Fortes Bissacot, R.F 000074, para fiscal titular o Empregado Alexandre Augusto Gorgulho Lamelas, R.F 000105 e para fiscal suplente o funcionário Patrick Cavalcante Gomes, R.F 000130.\nIII - PROVIDêNCIAS POSTERIORES\n2. Publique-se. Após, à Gerência de Contabilidade, Orçamento e Finanças para emissão da Nota de Empenho e demais providências correlatas, seguindo à SAF/GTI para prosseguimento do feito especialmente em relação a assinatura do ajuste.",
+    "titulo": "I - DESPACHO DIRETORIA COLEGIADA"
+  },
+  "referencia": "Despacho Autorizatório · doc. 154146478 · Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I - DESPACHO DIRETORIA COLEGIADA\n1. À vista dos elementos constantes do processo, os quais acolhem-se como razão de decidir, no exercício das atribuições delegadas pelo art. 10 da Lei nº 17.433/2020 c.c. art. 6º, inciso XII do Decreto Municipal nº 61.425/2022 e com fundamento no art. 75, inciso IX da Lei Federal nº 14.133/2021, c/c art. 6º, inciso XII do Decreto Municipal nº 62.100/2022, AUTORIZA-SE a contratação direta da EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM/SP S/A, inscrita no CNPJ sob n.º 43.076.702/0001-61, por 12 (doze) meses, no valor total de R$ 702.512,94 (setecentos e dois mil quinhentos e doze reais e noventa e quatro centavos), visando a prestação de serviços de infraestrutura em nuvem na plataforma Google Cloud, sob modelo Subscription Agreement (SA), conforme proposta PC-SP REGULA-251003-145 (doc. 151900586).\n2. Outrossim, APROVA-SE a minuta de contrato juntado em doc. 154025183.\nII - DESPACHO DIRETOR - PRESIDENTE\n1. AUTORIZA-SE, com fundamento na deliberação da Diretoria Colegiada, no exercício das atribuições delegadas pelo art. 9º da Lei nº 17.433/2020 c.c. Decreto Municipal nº 61.425/2022, a emissão da Nota de Empenho em favor da empresa acima mencionada, para atendimento das despesas, onerando a dotação nº 33.10.15.126.4001.2.171.33904000.00.1.500.9001.0 - Manutenção e Operação de Sistemas de Informação e Comunicação - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica, conforme Nota de Reserva n° 80/2026, em atendimento ao princípio da anualidade.\n2. Em atenção aos arts. 117 e 118 da Lei 14.133/2021 e do Decreto Municipal nº 62.100/2022, DESIGNAM-SE como Gestor do contrato, o Empregado Fernando Fortes Bissacot, R.F 000074, para fiscal titular o Empregado Alexandre Augusto Gorgulho Lamelas, R.F 000105 e para fiscal suplente o funcionário Patrick Cavalcante Gomes, R.F 000130.\nIII - PROVIDêNCIAS POSTERIORES\n2. Publique-se. Após, à Gerência de Contabilidade, Orçamento e Finanças para emissão da Nota de Empenho e demais providências correlatas, seguindo à SAF/GTI para prosseguimento do feito especialmente em relação a assinatura do ajuste.",
+  "tipo": "ato",
+  "titulo": "I - despacho diretoria colegiada",
+  "unidade": "Superintendência Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?vVUIZeXfp3Zrvlx16iZdN_Gv2xVaHe8UZFVSy8a34J8VFjXvmkuzPIM4zmB7U2cDHerK2IEMSNQFWUBd8GtnBdEwpdKWoUTbn0QmEZLdMpfad2IPQAyqAcuHuHKmlmF0",
+  "url_pdf": null,
+  "valor": null
+}

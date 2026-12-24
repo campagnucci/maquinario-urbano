@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de uma compra grande de serviços de dados geoespaciais e mapeamento digital pela prefeitura, mas o texto é um ato de remanejamento de empenhos e não detalha a tecnologia usada.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura, pela São Paulo Urbanismo, refez o pagamento de cerca de R$ 10,6 milhões a um consórcio formado por três empresas, que vão fazer serviços ligados a mapas digitais e levantamentos aéreos. O despacho troca a origem do dinheiro e não diz claramente o que será entregue.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:02-03:00",
+  "data": "2026-04-13",
+  "documento": "154471179",
+  "edicao": "Ano 71 / 93 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "digitais"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154471179",
+  "orgao_autor": "São Paulo Urbanismo",
+  "referencia": "Despacho Autorizatório · doc. 154471179 · São Paulo Urbanismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I - Em vista das informações constantes no Processo SEI n.º 7810.2025/0000978-5, em especial as manifestações técnicas (154069715 e 154175526), que utilizo como razões de decidir, AUTORIZO:\nII- O cancelamento das Notas de Empenho nº 28.746/2026 (151923045) no valor total de R$ 4.772.619,32 (quatro milhões, setecentos e setenta e dois mil seiscentos e dezenove reais e trinta e dois centavos), nº 28.747/2026 no valor de R$ R$ 4.772.619,32 (quatro milhões, setecentos e setenta e dois mil seiscentos e dezenove reais e trinta e dois centavos) e nº 28.750/2026 (151923055) no valor de R$ 1.060.582,03 (um milhão, sessenta mil quinhentos e oitenta e dois reais e três centavos) e consequentemente o cancelamento do saldo da Nota de Reserva nº 19.012/2026 (151466002);\nIII - A emissão de Notas de Empenho no valor total de R$ 10.605.820,67 (dez milhões, seiscentos e cinco mil oitocentos e vinte reais e sessenta e sete centavos) em favor do CONSÓRCIO ESG, sendo: R$ 4.772.619,32 (quatro milhões, setecentos e setenta e dois mil seiscentos e dezenove reais e trinta e dois centavos) para a empresa EPT - ENGENHARIA E PESQUISAS TECNOLÓGICAS S.A., inscrita no CNPJ nº 60.730.645/0001-01 (Empresa Líder), R$ 4.772.619,32 (quatro milhões, setecentos e setenta e dois mil seiscentos e dezenove reais e trinta e dois centavos) para a empresa SUM IP SERVIÇOS DE INFRAESTRUTURA LTDA, inscrita no CNPJ nº 36.162.226/0001-36 e R$ 1.060.582,03 (um milhão, sessenta mil quinhentos e oitenta e dois reais e três centavos) para a empresa GEOJA MAPAS DIGITAIS E AEROLEVANTAMENTO LTDA, inscrita no CNPJ nº 04.307.683/0001-85, tendo em vista a CLÁUSULA QUINTA - PARTICIPAÇÃO/ PRESTAÇÕES ESPECÍFICAS/ OBRIGAÇÕES do Termo de Compromisso de Constituição de Consórcio anexado nas páginas 4 a 10 do doc 150442262, onerando a dotação orçamentária nº 98.29.15.451.4020.1.241.4.4.90.39.00.08.1.759.0402.1, consoante Nota de Reserva com Transferência nº 28.783/2026 (doc 154069632) e Cronograma de doc 151481987, devendo no próximo exercício ser onerada dotação própria consignada, em observância ao princípio da anualidade orçamentária;\nIV - Mantenho inalterada a fiscalização contratual;\nV - PUBLIQUE-SE;\nVI - À PRE/GJU para publicação e, após, encaminhem-se os autos à DGC/GFI para empenhamento e posterior encaminhamento à Gerência de Compras, Licitações e Contratos para providências subsequentes visando o cumprimento da presente autorização.",
+  "tipo": "ato",
+  "titulo": "I - Em vista das informações constantes no Processo SEI n.º 7810.2025/0000978-5, em especial as manifestações técnicas (154069715 e 154175526), que utilizo como razões de decidir, AUTORIZO:",
+  "unidade": "Gerência Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?lTp50swHiFDP2Sfd6_9p_y51e_ulnr0D6OxoBZw6HRJ2F-ATU-NCkjST6EwJyujyNgkZDMEm1Zr3tZUPqjHWYtl2zbmsZwPLaUwjmE8HFpyuuATRhCQGgpFpjE08Bxcb",
+  "url_pdf": null,
+  "valor": null
+}

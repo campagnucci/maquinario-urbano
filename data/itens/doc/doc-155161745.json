@@ -1,0 +1,52 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata-se de uma compra de tecnologia da prefeitura para proteger dados públicos, com efeito real, mas limitado, e sem valor informado no texto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prodam abriu consulta pública para contratar um sistema de backup local e cópias de segurança dos dados da prefeitura na nuvem, por 36 meses. Empresas do setor também pediram que a compra seja dividida em partes separadas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:54-03:00",
+  "data": "2026-04-24",
+  "documento": "155161745",
+  "edicao": "Ano 71 / 101 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao",
+      "hardware",
+      "suporte tecnico",
+      "datacenter",
+      "nuvem",
+      "Prodam",
+      "protecao de dados",
+      "conectividade",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155161745",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "referencia": "Ata da Consulta (NP) · doc. 155161745 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Ata da Consulta (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nATA DA CONSULTA PÚBLICA Nº 002/2026 A EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A., nos termos do Decreto Municipal n° 62.100 de 27/12/2022, e em observância ao devido processo legal, bem como aos Princípios da Publicidade e da Legalidade que regem a presente contratação, torna públicas as respostas aos pedidos de esclarecimentos, bem como às sugestões e manifestações apresentadas no âmbito da Consulta Pública nº 002/2026, que tem por objeto a Contratação de solução integrada de proteção de dados, composta por appliance de backup local e serviços de contingência em nuvem, incluindo fornecimento de equipamentos, softwares, atualizações, suporte técnico e garantia total, pelo período de 36 (trinta e seis) meses. (SUGESTÕES, PERGUNTAS E RESPOSTAS) EMPRESA 1: IOSPERGUNTA 1: Itens 9.1 a 9.4 do Termo de Referência, relativos ao serviço de migração. Considerando os requisitos de continuidade operacional (backups existentes acessíveis para restauração, sem degradação de RPOs/RTOs, sem impacto aos ambientes produtivos), estratégia de coexistência temporária entre soluções atual e nova, plano de migração por fases com testes/estabilização e equipe técnica dedicada, esclareça se a contratada deverá obrigatoriamente disponibilizar todo o ambiente completo de staging para execução da migração dos dados. Para garantir a estratégia de coexistência, testes de restore amostral, validação em nuvem e migração sem impacto nos ambientes produtivos, a contratada deve fornecer todos os recursos de hardware e software necessários (appliances, licenças do software de backup, capacidade de armazenamento BE/FE, conectividade e ambiente de staging), de forma completa e dedicada, para absorver a volumetria de dados a serem migrados durante todo o período de transição? Esse entendimento está correto?RESPOSTA 1: Sim, seu entendimento está correto. PERGUNTA 2: Itens 4.1 a 4.1.19 do Termo de Referência, relativos aos requisitos de redundância.Considerando os requisitos de alta disponibilidade (hot swapping de fontes, fans e discos hotspare), redundância (fontes hot-swappable, RAID/Erasure Coding com tolerância à falha de 2 discos, PDUs redundantes) e continuidade de serviço (sem interrupção em ingestão/restauração/replicação), esclareça se, em soluções PBBA (Purpose-Built Backup Appliance), o mesmo princípio de tolerância à falha deve ser aplicado à camada de controle/gerência. Em caso de falha da controladora em equipamentos PBBA, esta deverá ser redundante, exigindo, obrigatoriamente, duas controladoras em modo HA para garantir a continuidade do serviço sem downtime, em conformidade com os itens/subitens descritos ao longo de todo o item 4.1. Esta premissa está correta?RESPOSTA 2: Sim, seu entendimento está correto. PERGUNTA 3: Itens 5 do Termo de Referência, relativo ao Servidor de Media Agent.Considerando que o item 5 descreve servidores dedicados para Media Agents (movimentadores de dados), com specs mínimas de CPU/RAM/discos/interfaces/RAID hardware/hot-swap, para resiliência e redirecionamento automático em caso de falha de nó, esclareça se este é obrigatório apenas para soluções que necessitam de servidores separados para essa função. Quando a solução de backup for entregue com appliances que já executam nativamente as funções de movimentadores de dados (gerenciadores de mídia/proxy), ingestão com compressão/desduplicação/replicação, console de gerenciamento central e catálogo independente, o item 5 ainda permanece obrigatório? Confirma-se que, caso a solução exija servidores separados para gerenciamento, movimentação e catálogo, estes deverão ser fornecidos conforme as especificações do item 5 e as práticas de referência do fabricante?RESPOSTA 3: Sim, seu entendimento está correto. Caso a solução ofertada necessite de servidores separados para as funções citadas, como movimentadores de dados (media agent, data mover ou media server), estes deverão ser considerados na proposta e fornecidos na composição da solução, conforme requisitos do Termo de Referência. PERGUNTA 4: Item 3.4.5 do Termo de Referência, referente ao licenciamento de NAS.Considerando o inventário apresentado (2x Dell EMC VNX/Celerra de 100 TB + 2x Huawei OceanStor de 300 TB), esclareça se o licenciamento do software de backup deverá abranger obrigatoriamente a totalidade da capacidade bruta dos equipamentos NAS, independentemente da utilização atual, ou será dimensionado exclusivamente com base no espaço efetivamente em uso. Entendemos que, devido à indicação da capacidade nominal dos equipamentos, toda essa capacidade deverá estar licenciada para backup. Está correto este entendimento?RESPOSTA 4: Sim, seu entendimento está correto. EMPRESA 2: IPNET/TELEFÔNICAPERGUNTA 1: 1. DA CONTEXTUALIZAÇÃO DO OBJETO E DO MODELO DE CONTRATAÇÃO O objeto da presente Consulta Pública visa a \"CONTRATAÇÃO DE SOLUÇÃO INTEGRADA DE PROTEÇÃO DE DADOS, COMPOSTA POR APPLIANCE DE BACKUP LOCAL E SERVIÇOS DE CONTINGÊNCIA EM NUVEM\", sob o regime de Empreitada por Preço Global. Ao analisar detalhadamente o Termo de Referência, nota-se que a Administração agrupou no mesmo lote o fornecimento de infraestrutura física de Datacenter (appliances de hardware, servidores físicos e switches) e a prestação de serviços de armazenamento e contingência em Nuvem Pública (Cloud Storage / DRaaS).2. DA FUNDAMENTAÇÃO TÉCNICA E LEGAL PARA O PARCELAMENTO (SÚMULA 247 DO TCU) O modelo atual de agrupamento em lote único (Preço Global) restringe severamente a competitividade do certame. O mercado de Tecnologia da Informação possui uma divisão clara de especializações: ? Empresas especialistas em fabricação e revenda de hardware on-premises. ? Empresas e integradores especialistas (Managed Service Providers - MSP) no fornecimento de infraestrutura de conectividade, segurança e arquiteturas em Nuvem Pública Multicloud, como é o caso das soluções integradas da TCloud / Vivo. Apesar de o grupo Telefônica-Vivo possuir capacidade técnica, financeira e de conectividade de infraestrutura inquestionáveis no mercado nacional, o modelo de aquisição de equipamentos físicos conjugado obrigatoriamente à nuvem limita a participação direta de grandes Cloud Service Providers (CSPs) e provedores de telecomunicações, que não operam como revendedores de hardware físico local. Exigir que um provedor de nuvem de grande porte forneça switches e appliances obriga a formação de consórcios (vedados no item 2.2, alínea 'c' do rascunho do edital) ou a subcontratação, o que reduz a eficiência técnica e eleva os custos. A jurisprudência pacificada do Tribunal de Contas da União (TCU), consolidada na Súmula nº 247, estabelece que \"é obrigatória a admissão da adjudicação por item e não por preço global, nos editais das licitações para a contratação de obras, serviços, compras e alienações, cujo objeto seja divisível, desde que não haja prejuízo para o conjunto ou complexo ou perda de economia de escala\". A divisão técnica entre a infraestrutura local (Hardware) e o repositório externo (Nuvem com conectividade segura) é perfeitamente viável por meio de gateways de conexão padrão de mercado, garantindo maior integridade e economia à solução de backup.3. DO REQUERIMENTO Considerando a fase de Consulta Pública, cujo objetivo é o aprimoramento do edital e a maximização da ampla concorrência, a TCloud solicita o seguinte esclarecimento e sugere a seguinte alteração: A PRODAM-SP avalia a possibilidade e a conveniência de promover o parcelamento do objeto, dividindo o certame em lotes independentes, conforme sugerido abaixo, a fim de garantir a conformidade com a Súmula 247 do TCU, ampliar a competitividade e buscar a proposta mais vantajosa para a Administração? ? Lote 1: Fornecimento de Infraestrutura Local (Appliance de Backup, Servidores Media Agent e Switches). ? Lote 2: Prestação de Serviços de Conectividade, Armazenamento, Gestão e Contingência em Nuvem Pública (BaaS / DRaaS). A adoção desta medida permiti",
+  "tipo": "ato",
+  "titulo": "ATA DA CONSULTA PÚBLICA Nº 002/2026 A EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A., nos termos do Decreto Municipal n° 62.100 de 27/12/2022, e em observância ao devido processo legal, bem como aos Princípios da Publicidade e da Legalidade que regem a p",
+  "unidade": "Núcleo de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?GTIw2t5B7GnWUZHd0HneCy5J6fM-p-cL30yZYMx1MT54U1aY5yydtLNxKz0X0cnv2P_i6bWlu6KzydLyk--biZDuWc4uLXpJJ8ynTbYpTZAKSGkq-LXPmvotVo9JkkcC",
+  "url_pdf": null,
+  "valor": null
+}

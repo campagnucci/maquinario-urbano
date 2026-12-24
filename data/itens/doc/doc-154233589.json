@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI do poder público, mas se trata de manutenção de infraestrutura de rotina, sem vigilância, IA ou novo serviço ao cidadão.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda abriu licitação para manter por 36 meses um datacenter de segurança máxima, que guarda os sistemas e dados da prefeitura. O esclarecimento trata de diesel dos geradores, baterias e troca de nobreaks, sem valor ou mudança de serviço ao público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:40-03:00",
+  "data": "2026-04-08",
+  "documento": "154233589",
+  "edicao": "Ano 71 / 87 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "suporte tecnico",
+      "datacenter"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154233589",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 154233589 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nPedido de Esclarecimento\nSíntese (Texto do Despacho)\nSECRETARIA MUNICIPAL DA FAZENDA - COMISSÃO PERMANENTE DE CONTRATAÇÃO - PREGÃO ELETRÔNICO nº 90005/2026 - PROCESSO: 6017.2026/0004787-1 - OBJETO: Contratação compreende o serviço de manutenção preventiva e corretiva de um datacenter do tipo Sala Cofre certificado por Organismo Certificador Independente acreditado pelo INMETRO conforme norma ABNT NBR 15.247 e NBR 60.529, incluindo toda a infraestrutura auxiliar necessária para sua operação segura e contínua pelo período de 36 meses, conforme especificações do Termo de Referência - PEDIDO DE ESCLARECIMENTO - Em atenção ao pedido de esclarecimento da empresa ENERLAB (SEI 154179854), enviado por email de acordo com o edital, a Unidade Requisitante respondeu que:PERGUNTA 1 - Conforme o Termo de Referência, a CONTRATADA deverá fornecer o óleo Diesel para o funcionamento dos geradores. Qual o consumo total mensal devemos adotar para a precificação? RESPOSTA: Sim, todo o fornecimento de diesel está incluso na prestação de serviços, como também a troca periódica de diesel vencido.(TR) \"4.6.7. A CONTRATADA deverá fornecer óleo diesel padrão S500 para reabastecimento dos tanques dos grupos geradores de modo a garantir a continuidade do fornecimento de energia elétrica para o datacenter;\"(TR) \"4.18.7.e.iv. necessidade de reabastecimento de diesel por conta de interrupção de fornecimento de energia da rede pública sem previsão de retorno;\"Entretanto não há consumo mensal medido porque os GMG?s só são efetivamente acionados em caso de falta de energia da rede pública, ou durante os testes nas manutenções programadas. Os dois grupos motogeradores STEMAC são acionados em eventos contingenciais.Assim sendo, não possuímos dados estatísticos de falhas ou de consumo de diesel, porquanto se tratam de eventos probabilísticos.PERGUNTA 2 - Qual a data da última substituição das baterias das UPSs?RESPOSTA: Está programada a troca das baterias até o término do contrato em vigor, ou seja, antes do início da operação da nova CONTRATADA.Elas já foram compradas, entregues no datacenter, e deverão ser trocadas em breve, salvo a ocorrência de algum evento excepcional que impeça a troca.Nesta hipótese improvável, apenas o ônus da troca caberá a nova CONTRATADA, mas não a aquisição das peças.PERGUNTA 3 - Todas as UPS estão em funcionamento e sem alarme? Caso haja alguma anomalia, o ônus do reparo será de responsabilidade da CONTRATANTE?RESPOSTA: Trata-se de pergunta com sentido ambíguo. Atualmente uma das unidades UPS apresentou falha não identificável, não rastreável, nem mesmo pela própria fabricante da unidade. A linha de alimentação elétrica X está sendo suprida por UPS autônoma cedida pela atual CONTRATADA.A completa substituição das unidades UPS por equipamentos novos é de responsabilidade de SF, em vista de que será realizada uma licitação para a compra de duas (2) novas UPS.(TR) \"3.3.2.1. Alternativamente poderão estar instaladas duas novas unidades UPS de 60 kVA, as quais serão adquiridas em momento anterior ou posterior da entrada em vigor do contrato de manutenção em tela;\"A nova CONTRATADA (desta presente licitação) deverá executar suporte técnico a futura fornecedora vencedora do certame das novas UPS para preservar as instalações da sala de UPS, mas, obviamente por questões de garantia contratual dos produtos, a fornecedora daquele certame deverá realizar a completa instalação, comissionamento e startup das unidades.Entretanto, durante a operação regular da sala de UPS, a manutenção corretiva e preventiva está inclusa no escopo dos serviços contratados com a nova CONTRATADA.PERGUNTA 4 - É possível enviar-nos os dados dos geradores, como fabricante, modelo e número de série?RESPOSTA: Por gentileza consultar o item 3.2. do Termo de Referência - INVENTÁRIO DE EQUIPAMENTOS - GERADORES.\nAnexo I (Número do Documento SEI)\n154231258\nData de Publicação\n08/04/2026",
+  "tipo": "ato",
+  "titulo": "SECRETARIA MUNICIPAL DA FAZENDA - COMISSÃO PERMANENTE DE CONTRATAÇÃO - PREGÃO ELETRÔNICO nº 90005/2026 - PROCESSO: 6017.2026/0004787-1 - OBJETO: Contratação compreende o serviço de manutenção preventiva e corretiva de um datacenter do tipo Sala Cofre certificado por Organismo Certificador Independen",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LojF6UAbowXMiMl05p00Le-8-aGNdEByo3sHwQz-ydKuDhg-AptqRK1EU2LErlBBLBMQgEcGOB4y_EOPGJkVBe7WkLXfIp-q_hi60zI3w8K-HlelaXsCARJ1nnY2J1uV",
+  "url_pdf": null,
+  "valor": null
+}

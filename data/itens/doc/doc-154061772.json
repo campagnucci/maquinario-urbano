@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra nova de conectividade e Wi-Fi pela CET, mas com valor abaixo de R$ 10 milhões e sem efeito direto sobre os cidadãos, por isso entra como relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Companhia de Engenharia de Tráfego (CET) contratou a Telefônica por R$ 4 milhões para 24 meses de internet, links de dados e rede Wi-Fi interna. Trata-se de infraestrutura de rede do órgão, sem uso direto de dados pessoais ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:26-03:00",
+  "data": "2026-04-06",
+  "documento": "154061772",
+  "edicao": "Ano 71 / 85 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "wi-fi",
+      "banda larga",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154061772",
+  "orgao_autor": "Companhia de Engenharia de Tráfego",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 154061772 · Companhia de Engenharia de Tráfego",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n012/2026,\nContratado(a)\nTELEFÔNICA BRASIL S.A.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n02.558.157/0001-62\nData da Assinatura\n02/04/2026\nPrazo do Contrato\n24\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXPEDIENTE Nº 0621/24 EXPEDIENTE Nº 0621/24 - FORMALIZAÇÃO CONTRATO Nº 012/2026, CELEBRADO ENTRE A COMPANHIA DE ENGENHARIA DE TRÁFEGO - CET E A EMPRESA TELEFÔNICA BRASIL S.A. - CNPJ sob o nº 02.558.157/0001-62, para contratação de empresa especializada em prestação de serviços de telecomunicações necessários à implantação, operação, manutenção e gerenciamento de uma rede IP multisserviços, com tecnologia SD-WAN, para conexão entre todas as unidades remotas da Companhia de Engenharia de Tráfego - CET com a sua unidade central, através de LINKS MPLS e BANDA LARGA, para conexão segura da CET à INTERNET através de LINKS DEDICADOS e também para conexão de diversos dispositivos, nas dependências da Companhia, através de uma rede WI-FI, pelo período de 24 (vinte e quatro) meses, contados a partir da data de sua assinatura, pelo valor de R$4.037.700,16 (quatro milhões, trinta e sete mil e setecentos reais e dezesseis centavos), obrigando-se a CONTRATADA, a executá-lo de acordo com o PREGÃO ELETRÔNICO Nº 056/24, de acordo com o Anexo I - Termo de Referência e seus Anexos, em conformidade com o Regulamento Interno de Licitações, Contratos e Convênios - RILCC da CET e com a Lei Federal nº 13.303/16 e com a Lei Complementar n° 123/06 e suas alterações posteriores. Formalizado em 02/04/2026\nData de Publicação\n06/04/2026\nÍntegra do Contrato (Número do Documento SEI)\n154060873",
+  "tipo": "ato",
+  "titulo": "EXPEDIENTE Nº 0621/24 EXPEDIENTE Nº 0621/24 - FORMALIZAÇÃO CONTRATO Nº 012/2026, CELEBRADO ENTRE A COMPANHIA DE ENGENHARIA DE TRÁFEGO - CET E A EMPRESA TELEFÔNICA BRASIL S.A. - CNPJ sob o nº 02.558.157/0001-62, para contratação de empresa especializada em prestação de serviços de telecomunicações ne",
+  "unidade": "Departamento de Aquisição de Bens e Serviços Especializados",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LAP5Jwxh9JxNt6Q0fvAwUSYCgvp88r3D2ygybyiCmhTXbuTimo4StZJ8txmG41LgyHXvo-I0gBU6SPAJZFCnHrh2xA47kVpdu16FReWPGJuCNzOt3uVWqMbX2vHcQ81d",
+  "url_pdf": null,
+  "valor": null
+}

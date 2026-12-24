@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "saúde digital"
+    ],
+    "justificativa": "Trata-se de compra e ampliação de software de gestão usado pelo poder público na saúde, com efeito real, mas limitado ao controle interno de estoque.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde aditou um contrato de software em nuvem para controlar o consumo de materiais da rede, agora com um módulo de gestão de estoque e armazém, por R$ 3,28 milhões. O sistema muda a forma como a prefeitura planeja e controla o abastecimento da saúde.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:31:03-03:00",
+  "data": "2026-04-27",
+  "documento": "155119867",
+  "edicao": "Ano 71 / 103 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licenca de uso"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155119867",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato · doc. 155119867 · Secretaria Municipal de Saúde",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Extrato - Processo 6018.2024/0076047-2 - Termo aditivo 02/2026 ao Termo de Contrato nº 018/2025/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 23/04/2026. Contratada: EKAN SOLUCOES E SISTEMAS INTEGRADOS LTDA, inscrita no CNPJ nº 23.993.897/0001-05. Vigência: 17/02/2026 a 17/02/2027. Objeto: Contratação de empresa especializada para implantação e fornecimento de licença de uso de solução de software, na modalidade de locação de software como serviço (saas - software as a service), para disponibilizar um sistema de gestão de consumo para a Secretaria Municipal de Saúde do Município de São Paulo. Objeto do aditamento: Acréscimo do objeto contratual, visando a inclusão do \"Módulo WMS\", a partir de 15/04/2026. Valor total do acréscimo: R$ 3.280.000,00 (três milhões duzentos e oitenta mil reais). Nota de empenho: nº 43090/2026 no valor de R$ 2.290.000,00. Dotação orçamentária nº: 84.10.10.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0.",
+  "tipo": "ato",
+  "titulo": "Extrato - Processo 6018.2024/0076047-2 - Termo aditivo 02/2026 ao Termo de Contrato nº 018/2025/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 23/04/2026. Contratada: EKAN SOLUCOES E SISTEMAS INTEGRADOS LTDA, inscrita no CNPJ nº 23.993.897/0",
+  "unidade": "Setor de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?fN5H1QuyoBX67ztL8Rknc0J-OXiV_bFHmGi2mrrulsGhm9me3RS5iG0tqZkX4Y8KMwvSb_8l5WKcz5sLxeRdh7_HMQbLRrUNHussZNPUf6zIfGaT9mTjkIzoTjgCrpWf",
+  "url_pdf": null,
+  "valor": null
+}

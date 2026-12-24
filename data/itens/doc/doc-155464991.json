@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É compra de tecnologia pelo poder público na saúde, mas se trata de renovação rotineira de comunicação por rádio, sem novos dados pessoais, vigilância ou IA.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde autorizou mais 4 meses de contrato para o rádio digital que o SAMU usa para falar entre equipes em campo e a central médica, ao custo estimado de R$ 3,7 milhões. Trata-se de renovação de uma infraestrutura de comunicação já existente, sem mudança aparente no serviço.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:31:21-03:00",
+  "data": "2026-04-29",
+  "documento": "155464991",
+  "edicao": "Ano 71 / 105 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155464991",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 155464991 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista dos elementos constantes do Processo SEI nº 6018.2019/0076399-5, em especial da manifestação do Setor de Contratos e da Assessoria Jurídica desta Pasta, as quais acolho como razão de decidir, no uso das atribuições que me são conferidas por Lei, com fundamento no artigo 57, §4°, da Lei Federal nº 8.666/93, AUTORIZO o Aditamento nº 06/2026 ao Termo de Contrato n.º 054/2021/SMS-1/CONTRATOS (SEI 043297587 e SEI 043329879), firmado junto a empresa STOCKTOTAL TELECOMUNICAÇÕES LTDA, inscrita no CNPJ sob o nº 00.915.129/0001-20, cujo objeto é locação com Implantação de um Sistema de Radiocomunicação Digital Troncalizado, em Pleno Funcionamento, Compreendendo o Fornecimento de Infraestrutura, Equipamentos, Materiais, Desenvolvimento, Serviços de Instalação e Programação, Serviços de Integração, Serviços de Manutenção Preventiva e Corretiva Durante a Vigência do Contrato, Treinamento e Demais Insumos, para Uso do Samu 192 Sp nas Comunicações de Voz Operacionais, sem Fio, entre seus Agentes de Campo e entre estes e sua Central de Regulação Médica, para fins de: (1) Formalizar a renúncia à aplicação de reajuste de preços; (2) consignar, a prorrogação do ajuste pelo período de 04 (quatro) meses, na excepcionalidade, a partir de 29/04/2026, com inclusão de cláusula resolutiva, no valor mensal estimado de R$ 931.160,30 (novecentos e trinta e um mil cento e sessenta reais e trinta centavos), perfazendo o valor total estimado de R$ 3.724.641,20 (três milhões, setecentos e vinte e quatro mil seiscentos e quarenta e um reais e vinte centavos), cujas despesas serão suportadas pela Dotação Orçamentária nº 84.10.10.302.4016.2.514.3.3.90.39.00.00.1.500.9001.0, conforme Nota de Reserva n° 35.415/2026 (155319882).\nII. PUBLIQUE-SE.\nIII. À SMS/CFO e, subsequentemente, à SMS/SMS-1/CONTRATOS para prosseguimento e cumprimento das recomendações exaradas pela SMS/AJ no Parecer SEI 155464881. Ato contínuo, à SMS/SAMU/CONTRATOS para que se confira a devida celeridade ao procedimento regular objeto do processo SEI 6018.2026/0032632-6.",
+  "tipo": "ato",
+  "titulo": "I. À vista dos elementos constantes do Processo SEI nº 6018.2019/0076399-5, em especial da manifestação do Setor de Contratos e da Assessoria Jurídica desta Pasta, as quais acolho como razão de decidir, no uso das atribuições que me são conferidas por Lei, com fundamento no artigo 57, §4°, da Lei Fe",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?tYvDYVRJPM8FwptjyY4AbXmy_j0Nb2j4S4zD4l2hzK39dcGVOGCpp6PHqxWo7k4YzNcrBIwMDno__AD6kfxP56ZNvw04_Tazxwiks8BndnfzLrsC6IKnEBrG95Qv0_L2",
+  "url_pdf": null,
+  "valor": null
+}

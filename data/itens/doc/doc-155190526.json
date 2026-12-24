@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar apenas como registro de uma decisão de contratação de TI da prefeitura, de baixo impacto sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Justiça encerrou, em 30/04/2026, um contrato com a Prodam para serviços de e-mail e escritório (Microsoft Office 365) e de controle de acesso à rede interna. O documento é uma rescisão amigável de rotina, sem mudança de regras nem novos dados coletados.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:54-03:00",
+  "data": "2026-04-24",
+  "documento": "155190526",
+  "edicao": "Ano 71 / 101 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155190526",
+  "orgao_autor": "Secretaria Municipal de Justiça",
+  "referencia": "Outras (NP) · doc. 155190526 · Secretaria Municipal de Justiça",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nRescisão Amigável\nSíntese (Texto do Despacho)\nPROCESSO N°: 6075.2023/0000088-4INTERESSADOS: Secretaria Municipal de JustiçaASSUNTO: Rescisão Amigável. CT 03/SMJ/2023. EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A. D E S P A C H O 1. À vista dos elementos contidos no processo, as informações de docs.: 152539928, 154502287, 154516062, 154679282, e em especial o parecer da Assessoria Jurídica desta Pasta, doc.: 154863520, com fundamento no Artigo 138, Inciso II da Lei Federal n.º 14.133/2021 e Decreto Municipal 62.100/2022, AUTORIZO, com base na delegação de competência promovida pela Portaria SMJ N.º 27/2025, observadas as formalidades legais e cautelas de estilo, a RESCISÃO amigável do Contrato n.º 003/SMJ/2023, celebrado com a EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A., inscrita no CNPJ sob n.º 43.076.702/0001-61, cujo objeto é a contratação de empresa para prestação de serviços Microsoft Office 365 e serviços de Comunicação de gerenciamento de acesso à rede corporativa, para o suporte dos negócios para a Secretaria Municipal de Justiça - SMJ, considerando o encerramento no dia 30/04/2026, último dia de prestação de serviços.\nAnexo I (Número do Documento SEI)\n154979596\nData de Publicação\n24/04/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO N°: 6075.2023/0000088-4INTERESSADOS: Secretaria Municipal de JustiçaASSUNTO: Rescisão Amigável. CT 03/SMJ/2023. EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A. D E S P A C H O 1. À vista dos elementos contidos no processo, as informações de doc",
+  "unidade": "Núcleo de Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6D5zJ6iCYWBExQ0ckcRyfFUTBWvQBr3eA0EwLxxsmUgBL7-wBhu4OSKFIK96mQbTbHP_MBgYN0ELoWt9fRvg0yM7Qt3bl6pspq8YEaGATVdgXcXsknwI0aIiee0NIg7M",
+  "url_pdf": null,
+  "valor": null
+}

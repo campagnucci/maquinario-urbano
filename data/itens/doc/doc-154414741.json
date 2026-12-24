@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "ia e algoritmos",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de compra de serviços de TI que inclui inteligência artificial e dados para sistemas da prefeitura, com efeito real, mas limitado, sem indicação de valor grande.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda abriu uma licitação para contratar empresas que vão desenvolver, manter e dar suporte a sistemas de informação da prefeitura, incluindo trabalhos com ciência de dados e inteligência artificial. O documento também esclarece regras da contratação, como salários mínimos, infraestrutura fornecida pela prefeitura e exigências para as empresas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:54-03:00",
+  "data": "2026-04-10",
+  "documento": "154414741",
+  "edicao": "Ano 71 / 91 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "sistemas de informacao",
+      "computador*",
+      "inteligencia artificial",
+      "notebook*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154414741",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 154414741 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nPedido de Esclarecimento\nSíntese (Texto do Despacho)\nSECRETARIA MUNICIPAL DA FAZENDA - COMISSÃO PERMANENTE DE CONTRATAÇÃO - PREGÃO ELETRÔNICO nº 90006/2026 - PROCESSO: 6017.2026/0011460-9 - OBJETO: Contratação de serviços técnicos de apoio a projetos, desenvolvimento, sustentação e manutenção de soluções de sistemas de informação, abrangendo, ainda, atividades de ciência e engenharia de dados e inteligência artificial, projetos de arquitetura de aplicações e design de interfaces e experiência do usuário (UX/UI), a serem executados de forma presencial ou remota, conforme demanda, na modalidade híbrida de remuneração, por postos de trabalho ajustada por resultados, mediante o cumprimento de níveis mínimos de serviço, em regime de empreitada por preço global, observadas as condições, especificações, quantitativos (sem garantia de quantitativo mínimo), perfis profissionais e exigências estabelecidas no Termo de Referência. PEDIDO DE ESCLARECIMENTO - Em atenção ao pedido de esclarecimento da empresa FSBR (SEI 154303716), enviado por email de acordo com o edital, a Pregoeira com o auxílio da Unidade Requisitante respondeu que:PERGUNTA 1 - Conforme os itens 1.1.7 e 1.18 do Termo de Referência, entendemos que as empresas que apresentarem salários inferiores, em sua proposta e planilha de preços, aos valores estabelecidos no Edital e no Termo de Referência serão desclassificadas. Está correto nosso entendimento?RESPOSTA: Sim, está correto.PERGUNTA 2 - Entendemos que o preposto poderá permanecer fora das dependências da contratante durante o horário administrativo, podendo realizar atendimentos de forma remota ou presencial sempre que demandado. Está correto nosso entendimentoRESPOSTA: Está correto, sem prejuízo das obrigações editalícias imputadas à CONTRATADA. Em regra, as atuações do preposto ocorrerão remotamente, podendo ser necessário o seu comparecimento presencial nas dependências da CONTRATANTE.PERGUNTA 3 - Qual o prazo previsto para o início da execução contratual?RESPOSTA: O prazo previsto para início da execução contratual seguirá o disposto na seção 5.1 Condições de execução do termo de referência.PERGUNTA 4 - Para fins de comprovação de capacidade técnica, entendemos que atestados apresentados em formato de postos de trabalho serão considerados na proporção de 1 (um) posto de trabalho equivalente a 176 horas/mês ou 176 USTs/mês. Serão aceitas outras métricas, como hora, UST ou ponto de função? Em caso positivo, como será realizada a conversão entre essas métricas?RESPOSTA: O entendimento não está correto. O Edital não estabelece conversão automática de \"postos de trabalho\" em quantitativo fixo de horas mensais ou em Unidades de Serviços Técnicos (UST), tampouco fixa a equivalência de 176 horas/mês para fins de comprovação de capacidade técnica.Para fins de habilitação técnica, conforme itens 8.2.3 e subitens do termo de referência, a comprovação deverá demonstrar, por parte da licitante, a execução de serviços por meio da alocação de postos de trabalho, observados os perfis e qualificação dos profissionais, o período mínimo de experiência exigido para a licitante os quantitativos previstos, conforme requisito editalício.PERGUNTA 5 - Entendemos que a contratante fornecerá toda a infraestrutura necessária para a execução dos serviços, tais como: softwares de monitoramento, ferramentas de gestão e abertura de chamados, computadores e/ou notebooks, mobiliário (mesas, cadeiras), entre outros. Está correto nosso entendimentoRESPOSTA: Consideradas as previsões editalícias, especialmente os itens 5.2.2 e 1.9 do ANEXO I do Termo de Referência, em regra, não será responsabilidade da CONTRATANTE o fornecimento do custo de infraestrutura física necessária para a prestação dos serviços.Não obstante, a CONTRATANTE fornecerá as licenças necessárias para a prestação dos serviços, tais como VPN, ou, dentre as alternativas técnicas a serem avaliadas durante a prestação dos serviços, disponibilizar licenças de estações virtuais de trabalho (VDI).PERGUNTA 6 - Haverá necessidade de customização ou parametrização das ferramentas de chamados ou monitoramento disponibilizadas pela contratante? Em caso afirmativo, qual o prazo estimado para a execução dessas atividadesRESPOSTA: Não há necessidade de customização de ferramentas de chamados ou monitoramento por ônus da CONTRATADA.PERGUNTA 7 - Qual Convenção Coletiva de Trabalho (CCT) deverá ser adotada como referência para a elaboração da proposta? Existem critérios de exequibilidade que deverão ser observados na elaboração da proposta e execução dos serviços? Em caso afirmativo, quais são esses critérios?RESPOSTA: A Convenção Coletiva de Trabalho a ser adotada deverá ser aquela aplicável à categoria profissional vinculada ao objeto da contratação e à base territorial de execução dos serviços. Compete à licitante identificar e aplicar corretamente a CCT pertinente, observando a legislação vigente e as características do objeto licitado, para fins de elaboração de sua proposta.PERGUNTA 8 - Existem critérios de exequibilidade que deverão ser observados na elaboração da proposta e execução dos serviços? Em caso afirmativo, quais são esses critérios?RESPOSTA: Sim. A exequibilidade da proposta será aferida a partir do atendimento integral aos requisitos estabelecidos no Edital, incluindo, obrigatoriamente, os níveis mínimos de serviço definidos no item 7.2 do termo de referência, bem como os salários mensais mínimos aceitáveis para cada perfil profissional, conforme disposto no item 1.1.7. Tais elementos subsidiarão a análise de exequibilidade a ser realizada pela Contratante.PERGUNTA 9 - Haverá exigência de fornecimento de uniformes e/ou crachás para os profissionais alocados ao contrato? RESPOSTA: Não haverá esta exigência.PERGUNTA 10 - O contrato prevê a adoção de conta vinculada para retenção de valores referentes a encargos trabalhistas (13º salário, férias, adicional de 1/3 constitucional, FGTS e multa rescisória), conforme disposto na Resolução CNJ nº 169/2013 ou normativa equivalente? Em caso positivo, qual o prazo máximo para liberação dos valores mediante solicitação regular da contratada?RESPOSTA: Não há essa previsão.PERGUNTA 11 - Está prevista a necessidade de sobreaviso ou realização de horas extras para os profissionais alocados ao contrato?RESPOSTA: Em regra, a prestação do serviço ocorrerá consoante item 5.1.2.1.7, excepcionalmente, incidindo os itens 5.1.2.1.6 e 5.1.2.1.8 do termo de referência.PERGUNTA 12 - Para fins de elaboração da proposta e composição de custos, a licitante deverá prever profissionais substitutos para cobertura de férias, afastamentos legais ou licenças dos colaboradores alocados ao contrato?Em caso positivo, solicitamos esclarecer:a) A substituição deverá ocorrer por meio de profissional adicional (reserva técnica); oub) A cobertura poderá ser realizada por remanejamento interno, sem acréscimo ao quantitativo mínimo exigido?RESPOSTA: A CONTRATADA deverá manter a devida alocação de postos durante a vigência contratual, especialmente quanto ao atendimento dos níveis mínimos de serviço. Considerar especialmente o item 7.2.7.1 do Termo de Referência.\nAnexo I (Número do Documento SEI)\n154304308\nData de Publicação\n10/04/2026",
+  "tipo": "ato",
+  "titulo": "SECRETARIA MUNICIPAL DA FAZENDA - COMISSÃO PERMANENTE DE CONTRATAÇÃO - PREGÃO ELETRÔNICO nº 90006/2026 - PROCESSO: 6017.2026/0011460-9 - OBJETO: Contratação de serviços técnicos de apoio a projetos, desenvolvimento, sustentação e manutenção de soluções de sistemas de informação, abrangendo, ainda, a",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?c0YEE83p2sYzMvvsOHeSyP5L2BkEinuBLo_jxpSIfsHWQUnwfhrgBevYG5_DsHj2OT8AcyHOKaYPmagqL6yoJRnwY-F9ZGYe5VVkTAdGch-NpOOwZ3AwK8awvYlR4tZ0",
+  "url_pdf": null,
+  "valor": null
+}

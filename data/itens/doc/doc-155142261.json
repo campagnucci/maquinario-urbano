@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "O despacho amplia a vigilância da população, porque junta imagens de câmeras privadas ao sistema municipal de monitoramento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana aprovou o cadastro de empresas, uma entidade de condomínio e um particular no Programa Smart Sampa. Com isso, as imagens de câmeras desses cadastrados passam a ser integradas aos sistemas da prefeitura.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:31:03-03:00",
+  "data": "2026-04-27",
+  "documento": "155142261",
+  "edicao": "Ano 71 / 103 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "Smart Sampa"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155142261",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Despacho · doc. 155142261 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Interessado: Secretaria Municipal de Segurança Urbana (SMSU).\nAssunto: Processamento das Propostas - Cadastramento no Programa SMART SAMPA\n1. À vista de todos os elementos de instrução constantes do presente processo administrativo, em especial a aprofundada análise, a fundamentação técnica e o parecer conclusivo exarado pela Assessoria Jurídica desta Pasta, e atuando no exercício regular da competência que me foi delegada nos termos normativos vigentes (Portaria nº 80/SMSU/2025), DEFIRO com fundamento expresso no item 6.1, alínea \"d\", do Edital de Chamamento Público nº 01/SMSU-GAB/2024, do pedido de cadastramento das seguintes empresas e entidades para participação ativa e gratuita no Programa SMART SAMPA:\n· POWER TRADE TECNOLOGIA LTDA (CNPJ: 23.256.475/0001-49);\n· ELLO SERVIÇOS DE MONITORAMENTO E CONTROLE LTDA (CNPJ: 04.352.234/0001-59);\n· SIBSE SEGURANÇA ELETRONICA LTDA. (CNPJ: 35.772.699/0001-92);\n· ANJOS DA GUARDA SEGURANCA E VIGILANCIA LTDA. (CNPJ: 65.136.566/0003-52);\n· JOSÉ ANSELMO MELO DE OLIVEIRA (CNPJ: 51.180.450/0001-44);\n· COND EDIF CENTRO ARQUITETONICO SANTANA (CNPJ: 67.837.740/0001-58);\nII. PUBLIQUE-SE;\nIII. Encaminhamento dos autos, logo após a publicação referida no item anterior, à Coordenadoria de Tecnologia, Integração e Segurança (CTIS) para a adoção das providências operacionais subsequentes, notadamente a efetiva inserção dos dados das entidades ora homologadas e habilitadas no site oficial e nos sistemas do Programa SMART SAMPA, bem como para a realização das demais comunicações pertinentes e necessárias à plena consecução da integração das imagens.",
+  "tipo": "ato",
+  "titulo": "Processamento das Propostas - Cadastramento no Programa SMART SAMPA",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?nOCSfbSOuLfyVElrKnXLOSMIrE_-SNWxqz8Sz2y-uYXGmV81PhMCmlF-EE0oTmHqw2hZyZwd-2aazLhIPIcA1eVRHF7YD4Dk-CMi7RQ5YvchN30wNkLDHv5GbAp200F_",
+  "url_pdf": null,
+  "valor": null
+}

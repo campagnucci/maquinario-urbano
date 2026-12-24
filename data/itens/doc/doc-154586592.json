@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de compra de tecnologia (tablets e software de coleta) para levantar dados de pessoas, mas o alcance é pequeno e ainda é apenas uma cotação de preços.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Parcerias abriu uma pesquisa de preços para contratar equipes de campo que farão entrevistas face a face usando tablets e um sistema próprio de coleta de dados. É uma etapa preliminar, sem contrato fechado e com escopo e valor não informados.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:10-03:00",
+  "data": "2026-04-14",
+  "documento": "154586592",
+  "edicao": "Ano 71 / 94 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "hardware",
+      "tablet*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154586592",
+  "orgao_autor": "São Paulo Parcerias S/A",
+  "referencia": "Comunicado (NP) · doc. 154586592 · São Paulo Parcerias S/A",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Comunicado (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nAVISO - PESQUISA DE PREÇOS. A São Paulo Parcerias S.A., sociedade de economia mista integrante da Administração Indireta do Município de São Paulo, CNPJ 11.702.587/0001-05, torna público, para ciência dos interessados, que está prorrogando a PESQUISA DE PREÇOS para os serviços de trabalho de campo, sob demanda, com aplicação de questionário em hardware (tablets e afins) e software (sistema de coleta de dados) próprios, através de método quantitativo para coleta de dados por meio de entrevistas face-a-face. O Termo de Referência nº 001/SPP/2026 com as especificações da contratação encontra-se disponível no site da SPP (https://www.spparcerias.com.br/fornecedores). Os interessados deverão enviar a proposta comercial para o e-mail compras@spparcerias.com.br, até o dia 21/04/2026. Eventuais prorrogações de prazo para envio de orçamento serão informadas no site.\nAnexo I (Número do Documento SEI)\n153969667\nData de Publicação\n14/04/2026",
+  "tipo": "ato",
+  "titulo": "AVISO - PESQUISA DE PREÇOS. A São Paulo Parcerias S.A., sociedade de economia mista integrante da Administração Indireta do Município de São Paulo, CNPJ 11.702.587/0001-05, torna público, para ciência dos interessados, que está prorrogando a PESQUISA DE PREÇOS para os serviços de trabalho de campo, ",
+  "unidade": "Núcleo de Aquisições de Bens e Serviços",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2qcxELmCqC9pMQKDhsb-pwt1ZBnSnypdT2xrksTs1kUKFACbEEb2G-NCtJfE8i-XM4YpRlQ-QZz9mv4KqVoL-n3hUAgO7NhWtEkrHCkv6EN8VhipJ9kznTRwt7F666HW",
+  "url_pdf": null,
+  "valor": null
+}

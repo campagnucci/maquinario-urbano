@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de equipamentos de TI pelo poder público, mas é infraestrutura de escritório de rotina, sem dados pessoais, vigilância ou IA.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura da Vila Prudente publicou o resumo de compras de março de 2026. A parte de tecnologia é só o aluguel de computadores, de valor pequeno, e uma dessas contratações foi cancelada.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:32-03:00",
+  "data": "2026-04-07",
+  "documento": "154124814",
+  "edicao": "Ano 71 / 86 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "computador*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154124814",
+  "orgao_autor": "Subprefeitura da Vila Prudente",
+  "original": {
+    "texto": "DEMONSTRATIVO DE COMPRAS E DOS SERVIÇOS CONTRATADOS POR SUB/VP - U.O. 69.10, RELATIVO AO MES DE março/26 DE ACORDO COM O ARTIGO 16 DA LEI FEDERAL 8.666/93 E ARTIGO 116- L.O.M.S.P.\nCompras Contratadas\nData Empenho CNPJ/CPF Fornecedor Valor da NE Descrição Quantidade Preço Unit. Total\n03/03/2026 29485 43.728.909/0001-73 CONSTRU BELO MATERIAIS DE CONSTRUCAO LTDA 4.200,00 Piso Tátil de Alerta - Amarelo - 40x40 cm, marca Construbelo 300 14,00 4.200,00\n4.200,00\n04/03/2026 30042 18.345.274/0001-88 ACOS CAIEIRAS COMERCIAL LTDA 11.097,00 AÇO CA-50 10,0 MM, VERGALHÃO, BARRA DE 12 m 300 36,99 11.097,00 11.097,00\n10/03/2026 31111 DPS GONCALVES INDUSTRIA E COMERCIO DE ALIMENTOS LTDA 10.147,50 CAFE TORRADO E MOIDO EMBALADO a VÁCUO, MARCA FRATERNO 330 30,75 10.147,50 10.147,50\n10/03/2026 31126 46.014.745/0001-00 CSR COMERCIO DE MATERIAIS PARA CONSTRUCAO LTDA 13.197,00 TABUA 2,5 X 30 CM EM PINUS, MISTA - PEÇA COM 3M 1.590 8,30 13.197,00 13.197,00\n30/03/2026 37066 30.500.671/0001-82 LA STOR COMERCIO E SERVIÇOS LTDA 5.940,00 circulador de ar de piso marca Britania 18 330,00 5.940,00\nTOTAL DAS COMPRAS 44.581,50\nCancelamentos no PeríodoData Empenho CNPJ/CPF Fornecedor Valor do Cancelamento\n06/03/2026 9800 53.713.226/0001-04 UNISERV BRASIL LTDA 12.338,40\nTOTAL DAS COMPRAS CANCELADAS 12.338,40\nServiços Contratados\nData Empenho CNPJ/CPF Fornecedor Valor da NE Descrição Quantidade Preço Unit. Total\n17/03/2026 34558 14.457.456/0001-90 SUPERDATTA TECNOLOGIA LTDA 5.580,91 locaçao de computadores 1 5.580,91 5.580,91\n23/03/2026 35540 58.853.169/0001-74 POTENZA ENGENHARIA E CONSTRUÇÃO LTDA 3.705.562,44 manutenção guias e sarjetas 1 3.705.562,44 3.705.562,44\n23/03/2026 35573 14.457.456/0001-90 SUPERDATTA TECNOLOGIA LTDA 419,77 locação computadores 1 419,77 419,77\n27/03/2026 36926 14.444.091/0001-69 VERSSATPREST SERVIÇOS DE MAO DE OBRA EIRELI 31.628,46 limpeza e conservação 1 31.628,46 31.628,46\n30/03/2026 37022 14.444.091/0001-69 VERSSATPREST SERVIÇOS DE MAO DE OBRA EIRELI 29.626,68 serviço de limpeza e conservação 1 29.626,68 29.626,68\n31/03/2026 37307 60.109.576/0001-13 MOLISE SERVIÇOS E CONSTRUÇÕES LTDA 2.322.586,67 manutenção areas verdes 1 2.322.586,67 2.322.586,67\n31/03/2026 37423 00.000.000/9999-62 FOLHA DE PAGAMEMTO_EXECUTIVO 36.317,02 Anexo da Nota de Empenho - Folha de Pagamento 1 36.317,02 36.317,02\n31/03/2026 37443 00.000.000/9999-62 FOLHA DE PAGAMENTO_EXECUTIVO 1.785,48 Anexo da Nota de Empenho - Folha de Pagamento 1 1.785,48 1.785,48\n31/03/2026 37557 00.000.000/9999-62 FOLHA DE PAGAMENTO_EXECUTIVO 41.333,82 Anexo da Nota de Empenho - Folha de Pagamento 1 41.333,82 41.333,82\n31/03/2026 37714 00.000.000/9999-62 FOLHA DE PAGAMENTO_EXECUTIVO 17.708,92 Anexo da Nota de Empenho - Folha de Pagamento 1 17.708,92 17.708,92\n31/03/2026 37746 00.000.000/9999-62 FOLHA DE PAGAMENTO_EXECUTIVO 417,85 Anexo da Nota de Empenho - Folha de Pagamento 1 417,85 417,85\n31/03/2026 37840 00.000.000/9999-62 FOLHA DE PAGAMENTO_EXECUTIVO 15.595,54 Anexo da Nota de Empenho - Folha de Pagamento 1 15.595,54 15.595,54\nTOTAL DOS SERVIÇOS 6.208.563,56\nCancelamentos no Período\nData Empenho CNPJ/CPF Fornecedor Valor do Cancelamento\n17/03/2026 15406 14.457.456/0001-90 SUPERDATTA TECNOLOGIA LTDA 5.580,91\n23/03/2026 15406 14.457.456/0001-90 SUPERDATTA TECNOLOGIA LTDA 419,77\n27/03/2026 1410 14.444.091/0001-69 VERSSATPREST SERVIÇOS DE MAO DE OBRA EIRELI 31.628,46\nTOTAL DOS SERVIÇOS CANCELADOS 37.629,14\nTotal das Compras e Serviços contratados 6.253.145,06\nTOTAL DE CANCELAMENTOS 49.967,54",
+    "titulo": "DEMONSTRATIVO DE COMPRAS E DOS SERVIÇOS CONTRATADOS POR SUB/VP - U.O. 69.10, RELATIVO AO MES DE março/26 DE ACORDO COM O ARTIGO 16 DA LEI FEDERAL 8.666/93 E ARTIGO 116- L.O.M.S.P."
+  },
+  "referencia": "Demonstrativo de Compras · doc. 154124814 · Subprefeitura da Vila Prudente",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Demonstrativo de Compras",
+  "texto": "DEMONSTRATIVO DE COMPRAS E DOS SERVIÇOS CONTRATADOS POR SUB/VP - U.O. 69.10, RELATIVO AO MES DE março/26 DE ACORDO COM O ARTIGO 16 DA LEI FEDERAL 8.666/93 E ARTIGO 116- L.O.M.S.P.\nCompras Contratadas\nData Empenho CNPJ/CPF Fornecedor Valor da NE Descrição Quantidade Preço Unit. Total\n03/03/2026 29485 43.728.909/0001-73 CONSTRU BELO MATERIAIS DE CONSTRUCAO LTDA 4.200,00 Piso Tátil de Alerta - Amarelo - 40x40 cm, marca Construbelo 300 14,00 4.200,00\n4.200,00\n04/03/2026 30042 18.345.274/0001-88 ACOS CAIEIRAS COMERCIAL LTDA 11.097,00 AÇO CA-50 10,0 MM, VERGALHÃO, BARRA DE 12 m 300 36,99 11.097,00 11.097,00\n10/03/2026 31111 DPS GONCALVES INDUSTRIA E COMERCIO DE ALIMENTOS LTDA 10.147,50 CAFE TORRADO E MOIDO EMBALADO a VÁCUO, MARCA FRATERNO 330 30,75 10.147,50 10.147,50\n10/03/2026 31126 46.014.745/0001-00 CSR COMERCIO DE MATERIAIS PARA CONSTRUCAO LTDA 13.197,00 TABUA 2,5 X 30 CM EM PINUS, MISTA - PEÇA COM 3M 1.590 8,30 13.197,00 13.197,00\n30/03/2026 37066 30.500.671/0001-82 LA STOR COMERCIO E SERVIÇOS LTDA 5.940,00 circulador de ar de piso marca Britania 18 330,00 5.940,00\nTOTAL DAS COMPRAS 44.581,50\nCancelamentos no PeríodoData Empenho CNPJ/CPF Fornecedor Valor do Cancelamento\n06/03/2026 9800 53.713.226/0001-04 UNISERV BRASIL LTDA 12.338,40\nTOTAL DAS COMPRAS CANCELADAS 12.338,40\nServiços Contratados\nData Empenho CNPJ/CPF Fornecedor Valor da NE Descrição Quantidade Preço Unit. Total\n17/03/2026 34558 14.457.456/0001-90 SUPERDATTA TECNOLOGIA LTDA 5.580,91 locaçao de computadores 1 5.580,91 5.580,91\n23/03/2026 35540 58.853.169/0001-74 POTENZA ENGENHARIA E CONSTRUÇÃO LTDA 3.705.562,44 manutenção guias e sarjetas 1 3.705.562,44 3.705.562,44\n23/03/2026 35573 14.457.456/0001-90 SUPERDATTA TECNOLOGIA LTDA 419,77 locação computadores 1 419,77 419,77\n27/03/2026 36926 14.444.091/0001-69 VERSSATPREST SERVIÇOS DE MAO DE OBRA EIRELI 31.628,46 limpeza e conservação 1 31.628,46 31.628,46\n30/03/2026 37022 14.444.091/0001-69 VERSSATPREST SERVIÇOS DE MAO DE OBRA EIRELI 29.626,68 serviço de limpeza e conservação 1 29.626,68 29.626,68\n31/03/2026 37307 60.109.576/0001-13 MOLISE SERVIÇOS E CONSTRUÇÕES LTDA 2.322.586,67 manutenção areas verdes 1 2.322.586,67 2.322.586,67\n31/03/2026 37423 00.000.000/9999-62 FOLHA DE PAGAMEMTO_EXECUTIVO 36.317,02 Anexo da Nota de Empenho - Folha de Pagamento 1 36.317,02 36.317,02\n31/03/2026 37443 00.000.000/9999-62 FOLHA DE PAGAMENTO_EXECUTIVO 1.785,48 Anexo da Nota de Empenho - Folha de Pagamento 1 1.785,48 1.785,48\n31/03/2026 37557 00.000.000/9999-62 FOLHA DE PAGAMENTO_EXECUTIVO 41.333,82 Anexo da Nota de Empenho - Folha de Pagamento 1 41.333,82 41.333,82\n31/03/2026 37714 00.000.000/9999-62 FOLHA DE PAGAMENTO_EXECUTIVO 17.708,92 Anexo da Nota de Empenho - Folha de Pagamento 1 17.708,92 17.708,92\n31/03/2026 37746 00.000.000/9999-62 FOLHA DE PAGAMENTO_EXECUTIVO 417,85 Anexo da Nota de Empenho - Folha de Pagamento 1 417,85 417,85\n31/03/2026 37840 00.000.000/9999-62 FOLHA DE PAGAMENTO_EXECUTIVO 15.595,54 Anexo da Nota de Empenho - Folha de Pagamento 1 15.595,54 15.595,54\nTOTAL DOS SERVIÇOS 6.208.563,56\nCancelamentos no Período\nData Empenho CNPJ/CPF Fornecedor Valor do Cancelamento\n17/03/2026 15406 14.457.456/0001-90 SUPERDATTA TECNOLOGIA LTDA 5.580,91\n23/03/2026 15406 14.457.456/0001-90 SUPERDATTA TECNOLOGIA LTDA 419,77\n27/03/2026 1410 14.444.091/0001-69 VERSSATPREST SERVIÇOS DE MAO DE OBRA EIRELI 31.628,46\nTOTAL DOS SERVIÇOS CANCELADOS 37.629,14\nTotal das Compras e Serviços contratados 6.253.145,06\nTOTAL DE CANCELAMENTOS 49.967,54",
+  "tipo": "ato",
+  "titulo": "Demonstrativo de compras e dos serviços contratados por sub/vp - u.o. 69.10, relativo ao mes de março/26 de acordo com o artigo 16 da lei federal 8.666/93 e artigo 116- l.o.m.s.p.",
+  "unidade": "Supervisão de Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?dG6jpBCoAQq7sB3rhVaGzYACiLfzxL017yCSoME2xRP8MVqWgz1_lD6s6Qj-KFa-Mtp-yapL1KWYvdsP5V5RFtPnJZO_gWhDVZQWDgYNBm-xBj5Due_3JGoNABH4aL5H",
+  "url_pdf": null,
+  "valor": null
+}

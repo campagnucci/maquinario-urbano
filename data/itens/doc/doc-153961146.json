@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de um sistema de controle de acesso com software e registro de identificação de pessoas, o que organiza a entrada em um prédio público, mas com efeito limitado a um único edifício.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Governo contratou uma empresa por cerca de R$ 4,65 milhões para controlar a entrada no Edifício Conde Matarazzo, com portarias, crachás e manutenção das catracas. O sistema usa software da própria prefeitura e registra quem entra e sai do prédio.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:19-03:00",
+  "data": "2026-04-02",
+  "documento": "153961146",
+  "edicao": "Ano 71 / 83 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153961146",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 153961146 · Secretaria de Governo Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\nn.º 09/2026-SGM\nContratado(a)\nPAINEIRAS LIMPEZA E SERVIÇOS GERAIS LTDA.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n55.905.350/0001-99\nData da Assinatura\n26/03/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nTERMO DE CONTRATO N.º 09/2026-SGM. Processo n.º 6011.2026/0000223-9. INTERESSADO: SGM/CAF CONTRATANTE: PREFEITURA DE SÃO PAULO - SECRETARIA DO GOVERNO MUNICIPAL CONTRATADA: PAINEIRAS LIMPEZA E SERVIÇOS GERAIS LTDA - CNPJ nº 55.905.350/0001-99. OBJETO: Contratação de empresa especializada na prestação de serviços de controle de acesso do Edifício Conde Matarazzo, abrangendo a cobertura efetiva das portarias, disponibilização de equipamentos de informática, a emissão de crachás e películas de identificação, bem como a manutenção preventiva e corretiva dos módulos de passagem, utilizando-se o software de propriedade da CONTRATANTE, com o fornecimento de peças necessárias. VALOR DO CONTRATO: R$ 4.652.499,96 (quatro milhões, seiscentos e cinquenta e dois mil quatrocentos e noventa e nove reais e noventa e seis centavos). Nota de Empenho:35.528/2026 - SGM. Dotação Orçamentária:11.20.04.122.4001.2.103.33903900.00.1.500.9001.0 a) - TARSILA AMARAL FABRE GODINHO, Chefe de Gabinete - SGM. b) - NATHALIA TIEMI UENO, Diretora - PAINEIRAS LIMPEZA E SERVIÇOS GERAIS LTDA.\nData de Publicação\n02/04/2026\nÍntegra do Contrato (Número do Documento SEI)\n153957813",
+  "tipo": "ato",
+  "titulo": "TERMO DE CONTRATO N.º 09/2026-SGM. Processo n.º 6011.2026/0000223-9. INTERESSADO: SGM/CAF CONTRATANTE: PREFEITURA DE SÃO PAULO - SECRETARIA DO GOVERNO MUNICIPAL CONTRATADA: PAINEIRAS LIMPEZA E SERVIÇOS GERAIS LTDA - CNPJ nº 55.905.350/0001-99. OBJETO: Contratação de empresa especializada na prestaçã",
+  "unidade": "Departamento de Compras, Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?pGVJoDjL6eXba1bpmllMuQqx8VFT4SQMHhbilCA6zd80DphM5PMN-HQvTXe5v1y7NDE_qs28ZReffIQU00OxMemJUanmiXcMEZFZPWWQbfIfb71Hy5vFKRZuV9YAQQHK",
+  "url_pdf": null,
+  "valor": null
+}

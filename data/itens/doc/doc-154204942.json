@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "educação"
+    ],
+    "justificativa": "Trata de software usado diretamente pelos estudantes da rede pública em dispositivos fornecidos pela prefeitura, o que cabe no tema de tecnologia na educação, embora o efeito seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura firmou um acordo com um grupo internacional para apoiar o uso do programa Octostudio nos tablets e dispositivos dos alunos da rede municipal. A ideia é estimular criatividade e resolução de problemas, sem custo financeiro para a Prefeitura.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:40-03:00",
+  "data": "2026-04-08",
+  "documento": "154204942",
+  "edicao": "Ano 71 / 87 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "digital",
+      "educacao digital"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154204942",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Extrato · doc. 154204942 · Secretaria Municipal da Educação",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Do Processo nº 6016.2024/0157135-4 EXTRATO DO MEMORANDO DE ENTENDIMENTO nº 01/2025\nPROCESSO SEI nº 6016.2024/0157135-4 PARTES: PREFEITURA DO MUNICÍPIO DE SÃO PAULO por meio da SECRETÁRIA MUNICIPAL DE EDUCAÇÃO SME e a SECRETARIA MUNICIPAL DE RELAÇÕES INTERNACIONAIS - SMRI e o GRUPO LIFELONG KINDERGARTEN (LLK) - OBJETO: O presente memorando de entendimento consiste na conjugação de esforços para a implementação do projeto de modo a envidar esforços para apoio e documentação no uso do software “Octostudio”, criado pela LLK e utilizado pela Rede Municipal de Educação de São Paulo nos dispositivos adquiridos para os estudantes, objeto presente no currículo de Tecnologias para Aprendizagens do Laboratório de Educação Digital, conforme Plano de Trabalho parte integrante e indissociável deste Termo. O referido projeto é de suma importancia pois visa fomentar o desenvolvimento da criatividade e outras habilidades a partir da resolução de problemas e criação de novos projetos. As AÇÕES não envolverão transferência de recursos ou ônus financeiro para a SECRETARIA. A vigência inicia em 26/05/2025 e término em 30/04/2026. Data da lavratura 26/05/2025. SIGNATÁRIOS: Angela Vidal Gandra Da Silva Martins - SMRI / Fernando Padula Novaes - SME / Mitchel Resnick - GRUPO LIFELONG KINDERGARTEN - LLK.",
+  "tipo": "ato",
+  "titulo": "Do Processo nº 6016.2024/0157135-4 EXTRATO DO MEMORANDO DE ENTENDIMENTO nº 01/2025",
+  "unidade": "Núcleo responsável pelos Acordos de Cooperação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?dLbcfhgW0TA42UmL4YPBRSRKNYD8UzKQfDKp9DQYY0TKSlPrg67RoFof19BA0wyxcKFHrRsR9aO6Neauq4FbQlA-y48HTvaC49wXWFLF9aC7DMycdSV5rEleh3d6QIMm",
+  "url_pdf": null,
+  "valor": null
+}

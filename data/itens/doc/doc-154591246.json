@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "dados e privacidade"
+    ],
+    "justificativa": "Item relevante porque concede acesso a um sistema digital de processos judiciais de um órgão a outro, o que envolve compartilhamento de dados entre órgãos, mas sem escala ou detalhes técnicos que o façam alto impacto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Procuradoria Geral do Município autorizou a CET a acessar o sistema digital de ações judiciais da Prefeitura, para ajudar a cumprir um decreto e uma portaria conjunta de 2021 e 2023. O acesso dá à CET uma visão de processos judiciais, o que envolve dados de pessoas entre dois órgãos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:54-03:00",
+  "data": "2026-04-24",
+  "documento": "154591246",
+  "edicao": "Ano 71 / 101 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digital",
+      "inovacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154591246",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "referencia": "Despacho · doc. 154591246 · Procuradoria Geral do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "SEI: 6021.2023/0070066-0\nDESPACHO Nº 91/2026-PGM\nI - À vista dos elementos constantes do Processo nº 6021.2023/0070066-0, especialmente das manifestações técnicas anteriormente produzidas pelo Departamento Judicial - JUD, pelo Núcleo de Inovação e Tecnologia - NIT e do parecer da Coordenadoria Geral de Gestão e Modernização 154591246, que acolho como razão de decidir, verifico a conveniência e oportunidade do prosseguimento das providências necessárias à formalização do ajuste em referência.\nII - Considerando a permanência do interesse público na implementação de solução destinada a facilitar o cumprimento do Decreto nº 60.982/2021 e da Portaria Conjunta PGM/CET nº 03/2023, bem como a exitosa validação operacional recentemente realizada entre as equipes técnicas da PGM e da CET, AUTORIZO a celebração do Acordo de Cooperação Técnica entre a Procuradoria Geral do Município e a Companhia de Engenharia de Tráfego - CET, para permissão de acesso ao Sistema Integrado de Ações Judiciais Digital - SIAJd, na forma da minuta constante dos autos, com os ajustes formais necessários à sua assinatura.\nIII - DESIGNO como fiscal do ajuste, no âmbito da Procuradoria Geral do Município, o Dr. William Alexandre Calado, RF nº 750.458.6.\nIV - Providencie-se a coleta das assinaturas competentes e, após, publique-se o extrato do ajuste no Diário Oficial da Cidade.\nV - Na sequência, ao PGM/CIT e ao Departamento Judicial, para adoção das providências técnicas e operacionais cabíveis ao início da execução.\nVI - Publique-se.\nVINICIUS GOMES DOS SANTOS\nProcurador Geral Adjunto\nOAB/SP 221.793\nPGM.G",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos constantes do Processo nº 6021.2023/0070066-0, especialmente das manifestações técnicas anteriormente produzidas pelo Departamento Judicial - JUD, pelo Núcleo de Inovação e Tecnologia - NIT e do parecer da Coordenadoria Geral de Gestão e Modernização 154591246, que acolho c",
+  "unidade": "Coordenadoria Geral de Gestão e Modernização",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Eiv3i4r50ITMagyX8O12OJrMHb1AjZhcslnGic6y7JlUWx6tnN2ZATSr4_fbGYKGOxMxujkuhL47pFg0CBY9Nigbe4c3NWIVvAS7ARcygz6FUegx6Tl87RyAAg-PFNsg",
+  "url_pdf": null,
+  "valor": null
+}

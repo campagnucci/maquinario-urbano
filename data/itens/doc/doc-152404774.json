@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de infraestrutura de rede de uma política de tecnologia da saúde, mas é um pagamento de rotina por serviço já prestado, sem mudança de regras, vigilância ou tratamento de dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde autorizou o pagamento de R$ 2,99 milhões à empresa Tera Soluções por serviços de rede de dados já prestados em dezembro de 2025. A rede conecta unidades administrativas, hospitais e postos de atenção básica.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:26-03:00",
+  "data": "2026-04-06",
+  "documento": "152404774",
+  "edicao": "Ano 71 / 85 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "digitais",
+      "rede de dados"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-152404774",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 152404774 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2026/0003643-3 em especial a manifestação de SMS/CTIC e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 57.630/17, RECONHEÇO e AUTORIZO o pagamento, a título de Despesa de Exercício Anterior - DEA, em favor da empresa Tera Soluções Tecnologias SLU Ltda., inscrita no CNPJ nº 31.961.361/0001-28, do valor de R$ 2.997.181,61 (dois milhões, novecentos e noventa e sete mil cento e oitenta e um reais e sessenta e um centavos), conforme as Notas Fiscais nº 734 (doc. 150043368), nº 52 (doc. 150043379), nº 711 (doc. 150043384), nº 712 (doc. 150043390), nº 736 (doc. 150043398), referente à prestação de serviços de implantação e manutenção de rede de dados de alta performance, sd-wan (software-defined wide area network) para modernização do conjunto de tecnologias de informação que viabilizam os processos digitais de planejamento, operação e gestão, abrangendo toda a rede de unidades administrativas, hospitalares e de atenção básica, no mês de dezembro de 2025.\nII. Publique-se.\nIII. Condiciona-se o pagamento à atualização e validade de toda a documentação jurídico-fiscal da empresa, caso necessário.\nÀ CFO para as providências de processamento da DEA, atendendo-se aos apontamentos da COJUR/SMS.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2026/0003643-3 em especial a manifestação de SMS/CTIC e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 57.630/17, RECONHEÇO e AUTORIZO o pagamento, a título de Despesa de Exercício Anterior - DEA, em favor da empresa Tera Soluções ",
+  "unidade": "Ação Judicial",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?H16rOThVgrDyV3IAginDzfzeJN4PC2t02351WsX6j0I9yXkwL1mIj4nV-NIOuXzBwPr-qQCGznZFlLlF_gYcG95mvJ23s7X9zvpJRPugMoN-lRS2_rjhorji4I3k6bua",
+  "url_pdf": null,
+  "valor": null
+}

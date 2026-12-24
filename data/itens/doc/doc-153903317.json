@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de TI do poder público, mas com escopo de telefonia corporativa e manutenção de rotina, por isso entra no radar só com relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Urbanismo contratou uma empresa por R$ 88,8 mil para manter, atualizar e dar suporte à central telefônica corporativa do órgão por 24 meses. É manutenção de infraestrutura de rotina, sem uso de dados pessoais ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:11-03:00",
+  "data": "2026-04-01",
+  "documento": "153903317",
+  "edicao": "Ano 71 / 81 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "informatica",
+      "suporte tecnico",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153903317",
+  "orgao_autor": "São Paulo Urbanismo",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 153903317 · São Paulo Urbanismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\nContrato 007/SP-URB/2026\nContratado(a)\nNETWARE TELECOMUNICAÇÕES E INFORMÁTICA LTDA - ME\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n19.452.240/0001-55\nData da Assinatura\n31/03/2026\nPrazo do Contrato\n24\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nCONTRATO Nº 007/SP-URB/2026 PROCESSO SEI Nº 7810.2025/0001503-3 PREGÃO ELETRÔNICO Nº 036/SP-URB/2025 CONTRATANTE: SÃO PAULO URBANISMO - SP URBANISMO CONTRATADA: NETWARE TELECOMUNICAÇÕES E INFORMÁTICA LTDA - ME OBJETO DO CONTRATO: Contratação de empresa especializada para prestação de serviços de manutenção preventiva, corretiva e evolutiva do sistema de telefonia corporativa PABX Alcatel-Lucent OMNIPCX Enterprise e seus acessórios e componentes associados, incluindo suporte técnico remoto e presencial, atualizações de software da central e sistemas de bilhetagem, monitoramento do desempenho e assistência técnica integral, conforme especificações do Termo de Referência deste Edital. VALOR TOTAL DO CONTRATO: R$ 88.800,00 (oitenta e oito mil e oitocentos reais) VIGÊNCIA DO CONTRATO: 24 (vinte e quatro) meses, contados a partir da data indicada na Ordem de Início dos Serviços DOTAÇÃO ORÇAMENTÁRIA Nº: 05.10.15.122.4001.2.100.3.3.90.39.00.09.1.501.9001 NOTA DE EMPENHO: 129/2026 DATA DA APRESENTAÇÃO DA PROPOSTA: 13/02/2026.\nData de Publicação\n01/04/2026\nÍntegra do Contrato (Número do Documento SEI)\n153802950",
+  "tipo": "ato",
+  "titulo": "CONTRATO Nº 007/SP-URB/2026 PROCESSO SEI Nº 7810.2025/0001503-3 PREGÃO ELETRÔNICO Nº 036/SP-URB/2025 CONTRATANTE: SÃO PAULO URBANISMO - SP URBANISMO CONTRATADA: NETWARE TELECOMUNICAÇÕES E INFORMÁTICA LTDA - ME OBJETO DO CONTRATO: Contratação de empresa especializada para prestação de serviços de man",
+  "unidade": "Núcleo de Licitações e Compras",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Uyu2JFEp_4GrYeoPilsS9oJCkOGEC-4ovtOLfqOrrP716y6GEOY7IwpdMjAuAyR7vyJqVmCKN0a1gSaIQi10CfY4aNBtnzM5E0wEtpKwsVK4IN9IeUapPA63jvnfjoRS",
+  "url_pdf": null,
+  "valor": null
+}

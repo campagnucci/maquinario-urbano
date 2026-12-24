@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Tecnologia de saúde comprada pela prefeitura, mas sem IA, vigilância, dados pessoais ou mudança de serviço, então entra no radar só como registro de baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde contratou por R$ 4,75 milhões a locação de um arco cirúrgico com detector digital para hospitais municipais, com manutenção e calibração por dois anos. É compra de equipamento de imagem médica, sem dados pessoais nem software novo.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:10-03:00",
+  "data": "2026-04-14",
+  "documento": "153954274",
+  "edicao": "Ano 71 / 94 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153954274",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato · doc. 153954274 · Secretaria Municipal de Saúde",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo nº 6018.2026/0027306-0 - Extrato do Termo de Contrato nº 041/2026/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde. Data de Assinatura: 01/04/2026. Contratada: SEEMED REPRESENTAÇÕES LTDA. e CNPJ nº 07.271.413/0003-11. Vigência: 01/04/2026 a 01/04/2028. Objeto: Contratação de empresa para locação de arco cirurgico detector digital, incluindo manutenção preventiva e corretiva com fornecimento de peças e acessórios, calibração e testes de segurança elétrica, com emissão de certificados, para os hospitais municipais vinculados à Secretaria Municipal de Saúde de São Paulo. Modalidade de Licitação: Ata de Registro de Preços nº 128/2026/SMS.G. Fundamento Legal: art.40 da lei nº 14.133/2021 e no art. 89 do Decreto Municipal nº 62.100/2022. Dotação Orçamentária: 84.10.10.302.4016.2507.3.3.90.39.00.00.1.500.9001.0. Valor Total: R$ 4.752.000,00 (quatro milhões setecentos e cinquenta e dois mil reais). Nota de Empenho nº 34.890/2026 no valor de R$ 1.854.000,00 (um milhão oitocentos e cinquenta e quatro mil reais).",
+  "tipo": "ato",
+  "titulo": "Processo nº 6018.2026/0027306-0 - Extrato do Termo de Contrato nº 041/2026/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde. Data de Assinatura: 01/04/2026. Contratada: SEEMED REPRESENTAÇÕES LTDA. e CNPJ nº 07.271.413/0003-11. Vigência: 01/04/2026 a 01/04/2028. Objeto: Contratação de empr",
+  "unidade": "Setor de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?MSon5KzusC9autpbQdaYJHtomuNtuLPl2HDv216jbjQxRQ4wUP1DxHn6MXL-V6zwLpo7x-t_jMI-J7JoAGPAhTs0TipKFdtrMCB9EC7cUTsd5cCcYHUX2O3WW-S4qEFd",
+  "url_pdf": null,
+  "valor": null
+}

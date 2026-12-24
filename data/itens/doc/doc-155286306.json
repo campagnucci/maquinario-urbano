@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI de rotina (telefonia e central de voz), com baixo impacto sobre direitos ou dados de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Perus vai contratar, por adesão a uma ata de preços, serviço de telefonia fixa e uma central de voz para seus ramais. É uma compra rotineira de infraestrutura de comunicação, sem vigilância ou tratamento de dados pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:31:21-03:00",
+  "data": "2026-04-29",
+  "documento": "155286306",
+  "edicao": "Ano 71 / 105 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155286306",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho Autorizatório · doc. 155286306 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Processo n.º: 6049.2026/0000392-5\nAssunto: Subprefeitura Perus (SUB PR)\nInteressado(a): Prestação de Serviço Telefônico Fixo Comutado (STFC), por meio de entroncamentos SIP e serviços de discagem direta a ramal (DDR), serviços estes destinados ao tráfego de chamadas locais, de longa distância nacional e de longa distância internacional, entre as unidades da Prefeitura do Município de São Paulo (PMSP) e a rede pública de telefonia, com fornecimento de Central de Comunicação de Voz Híbrida, com DDR, em regime de locação, com serviço de instalação, gerenciamento e manutenção, visando atender às unidades da PMSP, em concordância com os normativos publicados pela ANATEL/UIT-T.\nDESPACHO\nI - À vista dos elementos contidos no presente, especialmente as manifestações da Divisão de Gestão de Atas de Registro de Preços — DGARP em doc. SEI 154873412, de acordo com os artigos 110 e 111 do Decreto SEGES n.º 62.100/23, pela competência estabelecida no art. 4º, inciso III, da Portaria nº 110/SEGES/2024 , AUTORIZO a utilização por adesão da Ata de Registro de Preços nº 015/SEGES-COBES/2025 cujo objeto é a Prestação de Serviço Telefônico Fixo Comutado (STFC), por meio de entroncamentos SIP e serviços de discagem direta a ramal (DDR), serviços estes destinados ao tráfego de chamadas locais, de longa distância nacional e de longa distância internacional, entre as unidades da Prefeitura do Município de São Paulo (PMSP) e tem como detentora a empresa , CONSÓRCIO ALGAR TELECOM E MÉTODO 90005/2025, inscrita sob o CNPJ do consórcio nº 71.208.516/0001-74, integrado pelas empresas: Algar Telecom S.A., líder do consórcio, inscrita no CNPJ sob nº 71.208.516/0001-74 (matriz em Minas Gerais) e filial em Franca/SP cujo CNPJ é 71.208.516/0119-66 e Método Telecomunicações e Comércio Ltda, inscrita no CNPJ sob o nº 65.295.172/0001-85 (matriz em Minas Gerais) e filial em São Paulo/SP cujo CNPJ é 65.295.172/0006-90, pela Subprefeitura Perus (SUB PR), na condição de órgão não participante da ARP, para contratação do Item 9 - Configuração do equipamento PABX para o Serviço Telefônico Fixa Comutado (STFC) e Locação de Central de Comunicação de Voz Híbrida, para o endereço: Rua Ylidio Figueiredo, 349 Perus, Vila Perus, São Paulo/SP, não prevista anteriormente.\nII - Publique-se e após encaminhe-se à SEGES/COBES/DGAS/DGARP/Atas, para prosseguimento.",
+  "tipo": "ato",
+  "titulo": "Subprefeitura Perus (SUB PR)",
+  "unidade": "Coordenadoria de Gestão de Bens e Serviços",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?m6F9lRfen1c9L2hw0Q-MArX9Tk2qgkAYkvRxHoZ9jbggTXYNja4WFfLgVMSFZt0GV-pLug7wtCaGoB1GyO2GL-Bs08nhhkC6b_GgRjuJVzVwWvuKrsXhdA6TRPEOsNVn",
+  "url_pdf": null,
+  "valor": null
+}

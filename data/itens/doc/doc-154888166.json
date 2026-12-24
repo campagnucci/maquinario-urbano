@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Trata de um projeto de vigilância por imagens da cidade, com parceria privada e possível uso de análise avançada, e uma decisão do TCM que suspende a contratação.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município suspendeu a abertura de um chamamento da Prodam para escolher uma empresa parceira que explore o monitoramento e a análise avançada de imagens para a segurança pública. As empresas questionaram regras do edital, como licenças, exclusividade e acesso ao código-fonte.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:34-03:00",
+  "data": "2026-04-17",
+  "documento": "154888166",
+  "edicao": "Ano 71 / 98 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "tecnologia da informacao",
+      "Prodam",
+      "Smart Sampa"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154888166",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "[TCM] Despacho de Conselheiro · doc. 154888166 · Tribunal de Contas do Município",
+  "secao": "Atos do TCM-SP",
+  "status": "Publicado",
+  "subtipo": "[TCM] Despacho de Conselheiro",
+  "texto": "DESPACHO DO CONSELHEIRO RELATOR ROBERTO BRAGUIM\ne-TCM/004779/2026\nInteressado(s): Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - Prodam SP S/A, XSOLUTI Tecnologia Ltda., Marcos Roberto Tardim Moreira e Cristina Carloni Matias Fernandes\nAssunto: SUSPENSÃO - Chamamento Público - Seleção de pessoa jurídica de direito privado (empresas) que, em parceria com a PRODAM-SP S/A, possa explorar a oportunidade de negócio no “Monitoramento e Análise Avançada de Imagens para a Segurança Pública Municipal”\nReferencia: Memorando GAB-RB n.º 08/2026\nNotificado(s): Diretor Presidente da PRODAM - Francisco Padovan Forbes e Presidente da Comissão de Seleção - Mauricio Gonçalves Pimentel\nAdvogado(s): s/n\nObservações: Pede-se o uso das referências relevantes acima.\nI - Trata-se de Representações interpostas neste Tribunal por XSOLUTI Tecnologia Ltda., Marcos Roberto Tardim Moreira e Cristina Carloni Matias Fernandes (itens I, II e III), todas questionando o Edital de Chamamento Público PRODAM-SP S/A nº 001/2026, que objetiva selecionar pessoa jurídica de direito privado que, em parceria com a PRODAM-SP S/A, possa explorar a oportunidade de negócio no “Monitoramento e Análise Avançada de Imagens para a Segurança Pública Municipal”.\nII - Os Representantes afirmam que o Edital restringe a competitividade, afeta a isonomia entre os concorrentes e compromete a seleção da proposta mais vantajosa, questionando, assim, em síntese, o quanto segue. A primeira Representante (item I) aponta que a previsão de licença gratuita, irrevogável e não exclusiva sobre ativos preexistentes (incluindo integrações, evoluções e correções) é incompatível com modelos usuais de assinatura/sublicenciamento e risco de inexequibilidade e restrição de mercado; riscos e investimentos do parceiro, desproporcionais e limitadores da participação em decisões comerciais e de evolução da solução, com potencial efeito de desestimular e prejudicar a atratividade do certame; cláusulas de não concorrência abrangentes sem contrapartida proporcional (ausência de exclusividade e de garantia de demanda); desnecessidade técnica, como regra geral, de acesso irrestrito ao código-fonte para assegurar continuidade, auditabilidade e soberania, indicando a existência de alternativas; a incoerência entre disposições do Plano de Negócio Preliminar e a minuta contratual. Por sua vez, a segunda Representante (item II) assevera que o Chamamento, embora apresentado como parceria de desenvolvimento, teria efeitos de estruturação de canal de fornecimento/comercialização ao setor público em escala nacional; sustenta a “inexigibilidade artificial” e de burla ao dever de licitar em contratações futuras por outros entes, em razão da integração da solução à infraestrutura/governança da estatal e do argumento de “solução institucional” e possível direcionamento tecnológico/assimetria competitiva por vinculação a ecossistemas/sistemas já existentes (menção ao contexto “Smart Sampa”), com possível quebra de isonomia e lacuna quanto à disciplina da comercialização futura (precificação, transparência, governança, controles e exigência de licitação por terceiros). Já a terceira Representante (item III) questiona a adequação do uso de “chamamento”, alegando ausência de motivação concreta quanto à vantagem comercial específica para a PRODAM-SP, à superioridade/singularidade de eventual parceiro e, sobretudo, à inviabilidade de competição, enquanto o próprio Edital com a exigências de habilitação, prova de conceito e pontuação evidencia mercado competitivo e apto a fornecer a solução; questiona o prazo, que seria insuficiente para a apresentação de propostas e divergências entre o Plano de Negócios e a minuta contratual, imprecisões na habilitação e julgamento; a ausência de definição de quais os requisitos técnicos mínimos eliminatórios de habilitação e impugna a vedação automática à participação de empresas em recuperação judicial.\nIII- Desde logo, considerando tratar-se de Representações direcionadas ao mesmo Certame, determino o trâmite em conjunto delas, aguardando a manifestação das Áreas Técnicas desta Casa, nos termos já por mim determinados na data de ontem. Nada obstante, em análise preliminar e perfunctória é possível, desde logo, vislumbrar a presença do fumus boni iuris, notadamente frente ao elevado número de questionamentos trazidos nas Representações e a complexidade técnica do tema, ao que se agrega o curto espaço de tempo disponível, considerando-se a proximidade da abertura do Certame e o feriado do próximo dia 21 de abril, a caracterizar o periculum in mora. Desse modo, vejo-me na contingência de cautelarmente DETERMINAR, neste momento, com fundamento no artigo 196 do Regimento Interno deste Tribunal e com fulcro no Poder Geral de Cautela, a suspensão da abertura do Chamamento Público PRODAM-SP S/A nº 001/2026, com abertura prevista para o próximo dia 24 de abril, de modo a evitar riscos e prejuízos ao Erário e eventuais interessados em contratar com a Administração.\nIV - Com cópia deste Despacho e do inteiro teor dos e-TCM’s, dê-se ciência e intime-se por ofício, mediante email, com urgência, a PRODAM SP S/A, na pessoa de seu Presidente, e o responsável pelo Certame, para conhecimento e providências imediatas.\nPublique-se",
+  "tipo": "ato",
+  "titulo": "SUSPENSÃO - Chamamento Público - Seleção de pessoa jurídica de direito privado (empresas) que, em parceria com a PRODAM-SP S/A, possa explorar a oportunidade de negócio no “Monitoramento e Análise Avançada de Imagens para a Segurança Pública Municipal”",
+  "unidade": "Unidade Técnica de Ofícios",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ivues7nXKlwdfstsYu1_rvG9zyC6AtiBQacE8aif77z9NzswkdNV9as9FI32W-jKltB1jJEdK48NYHvVWdqgHSUno7N5andbbbFF7XUz28w6wydvLWfQxeIP7zBb8DzR",
+  "url_pdf": null,
+  "valor": null
+}

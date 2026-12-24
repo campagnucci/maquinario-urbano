@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "saúde digital"
+    ],
+    "justificativa": "Trata de pagamento por software de TI usado pela área de saúde, mas se refere a serviço já prestado, sem mudança de regra, dados ou atendimento à população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde autorizou o pagamento de R$ 25.446,02 à empresa Softplan por um software em modelo SaaS, com suporte e manutenção referentes a março de 2026. O despacho também manda abrir uma apuração sobre quem causou esse pagamento como indenização.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:31:21-03:00",
+  "data": "2026-04-29",
+  "documento": "155339265",
+  "edicao": "Ano 71 / 105 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155339265",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 155339265 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante no presente processo administrativo SEI nº 6018.2026/0045215-1, em especial a manifestação do Setor de Contratos e da Coordenadoria Jurídica desta Pasta, com fundamento no artigo 1º do Decreto Municipal nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em favor da SOFTPLAN PLANEJAMENTO E SISTEMAS S/A, inscrita no CNPJ nº 82.845.322/0001-04, no valor de R$ 25.446,02 (vinte e cinco mil, quatrocentos e quarenta e seis reais e dois centavos), conforme doc. 154529383, referente à Nota Fiscal nº 2.023 (doc. 154529088), em razão da prestação de serviços referentes à disponibilização de solução de software no modelo SaaS, suporte e manutenção no período de 01/03/2026 a 31/03/2026.\nII. O presente pagamento onerará a dotação orçamentária nº 84.10.10.126.4001.2.171.33904000.00.1.500.9001.0, conforme Nota de Reserva nº 34.737/2026.\nIII. Condiciona-se o pagamento à atualização e validade de toda a documentação jurídico-fiscal da empresa, caso necessário.\nIV. À CFO para as providências de processamento de Indenização.\nV. Após, à SMS-1 - Contratos, para ciência da recomendação contida no Parecer 155327969; e, após, à chefia da Unidade Responsável para providenciar a autuação do Relatório de Ocorrência, nos termos do artigo 7º da Portaria 66/2023-SMS.G, para apuração de eventual responsabilidade funcional de quem deu causa ao pagamento de Indenização.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante no presente processo administrativo SEI nº 6018.2026/0045215-1, em especial a manifestação do Setor de Contratos e da Coordenadoria Jurídica desta Pasta, com fundamento no artigo 1º do Decreto Municipal nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o paga",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?w4aWU3s-RzjrUfdnVf39yZNVrXjkQFpMPx8VfrEPhtjQ8-wi9O9_LZNRbmnwk3o_sS-B93Q0ofaYTb_uKtZpBG8T1yd0wwe1w8Qyrn-BgWamZBbvVmJMMpRnluGZNqt2",
+  "url_pdf": null,
+  "valor": null
+}

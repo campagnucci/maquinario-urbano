@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra de inteligência artificial pelo poder público municipal, com efeito real mas limitado, por ser um assistente de uso interno e de valor pequeno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Cohab-SP vai contratar sem licitação a empresa Justice AI para usar uma plataforma de inteligência artificial com 55 licenças por 12 meses, ao custo estimado de R$ 126 mil. A ferramenta deve ajudar em tarefas jurídicas e administrativas, como a elaboração de minutas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:19-03:00",
+  "data": "2026-04-15",
+  "documento": "154636254",
+  "edicao": "Ano 71 / 95 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "digital",
+      "licencas de uso",
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154636254",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorizatório · doc. 154636254 · Companhia Metropolitana de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "DESPACHO AUTORIZATÓRIO\n1. À vista das informações constantes do Processo SEI nº 7610.2025/0004094-4, e considerando os elementos apresentados pela Diretoria Administrativa, e o parecer jurídico que acolho, AUTORIZO, com fundamento no Art. 30, Inciso I, da Lei Federal nº 13.303/2016 e no Art. 108, Inciso I, do Regulamento Interno de Licitações e Contratos - RILC desta COHAB-SP, a Contratação Direta, pela COHAB-SP, por Inexigibilidade de Licitação, da empresa Justice AI LTDA. — nome fantasia jAI, inscrita no CNPJ sob o nº 57.027.539/0001-51, pessoa jurídica especializada para licenciamento de uso da plataforma de Inteligência Artificial denominada \"Ecossistema jAI\", composta pelos módulos MinutaIA e MinutaIA Conecta, na modalidade Software como Serviço (SaaS), com 55 (cinquenta e cinco) licenças de uso e infraestrutura dedicada, com acesso remoto e digital, destinada à otimização das atividades jurídicas e administrativas da COHAB-SP, pelo prazo de 12 (doze) meses, ao valor total estimado de R$ 126.000,00 (cento e vinte e seis mil reais). Em decorrência, emita-se Nota de Empenho, onerando a dotação orçamentária nº 83.00 83.10 16.126.4001.2.171 3.3.90.40.00 09.1.501.9001 0 (NR 245/26), observando-se o Princípio da Anualidade.\n2. À GJADM para publicação deste despacho;\n3. À GPCFI para emissão da competente Nota de Empenho; e\n4. À GJADM para formalização do Contrato.",
+  "tipo": "ato",
+  "titulo": "1. À vista das informações constantes do Processo SEI nº 7610.2025/0004094-4, e considerando os elementos apresentados pela Diretoria Administrativa, e o parecer jurídico que acolho, AUTORIZO, com fundamento no Art. 30, Inciso I, da Lei Federal nº 13.303/2016 e no Art. 108, Inciso I, do Regulamento ",
+  "unidade": "SUJUR/Gerência Jurídica Administrativa/PROCURADOR D",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?DqmYKBFE1CgwK242mdfZbe-k3EBV-N3y8rtMbTCD-Jdm4HlAZJHJOBVcxGycW08s5l6ib2sUP43kB_T7RAJho3lx30lt_0JQPFky_fxf6LtouvOqz0rITWIEW3crRzKW",
+  "url_pdf": null,
+  "valor": null
+}

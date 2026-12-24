@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Cancela o saldo de um grande contrato de tecnologia da Secretaria de Segurança Urbana, mas o despacho não explica o que era entregue, então o efeito real na vigilância é incerto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana cancelou R$ 18 milhões que ainda estavam reservados para um contrato com o Consórcio Smart City SP. O texto não detalha o serviço, mas o contrato é de tecnologia ligada à segurança da cidade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:34-03:00",
+  "data": "2026-04-17",
+  "documento": "154868382",
+  "edicao": "Ano 71 / 98 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "smart city"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154868382",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Outras (NP) · doc. 154868382 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nCancelamento do saldo remanescente da Nota de Empenho nº 8.224/2026\nSíntese (Texto do Despacho)\nNo uso de minhas atribuições legais, com fundamento na Portaria nº 080/SMSU/2025, diante dos elementos informativos que instruem o presente SEI 6029.2021/0015253-1, especialmente a manifestação da Divisão de Orçamento e Finanças, AUTORIZO, observadas as formalidades legais e cautelas de estilo, o cancelamento do saldo remanescente da Nota de Empenho nº 8.224/2026, no valor de R$ 18.021.299,67 (dezoito milhões, vinte e um mil duzentos e noventa e nove reais e sessenta e sete centavos), conforme Extrato de Empenho doc. Sei (154762033), atinente ao Termo de Contrato n° 032/SMSU/2023, emitida em favor do CONSORCIO SMART CITY SP, inscrita no CNPJ sob o nº 51.604.560/0001-96, conforme contido no encaminhamento SMSU/CAF/DOF (link. 154770059) e SMSU/CTIS (154767917).\nAnexo I (Número do Documento SEI)\n154776747\nData de Publicação\n17/04/2026",
+  "tipo": "ato",
+  "titulo": "No uso de minhas atribuições legais, com fundamento na Portaria nº 080/SMSU/2025, diante dos elementos informativos que instruem o presente SEI 6029.2021/0015253-1, especialmente a manifestação da Divisão de Orçamento e Finanças, AUTORIZO, observadas as formalidades legais e cautelas de estilo, o ca",
+  "unidade": "Setor de Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZrvICDxk08Bt96Q84hiN_hTUx6j7lwdP1_qlokOHtEK9jzJLvolcXjDE-x3Rb3fRFjEarfJQv_aObz41yrRntNa--S0uApxlv7HNpsQPWlHCIKPtQjfFY1_4esnr1tnw",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de contratação ligada à inteligência artificial pelo poder público, mesmo sendo um curso pequeno e sem efeito direto sobre os cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda autorizou a compra de um curso de inteligência artificial com RAG para dois servidores, por R$ 2.960. É uma capacitação pequena, sem sistema novo para o público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:19-03:00",
+  "data": "2026-04-15",
+  "documento": "154652346",
+  "edicao": "Ano 71 / 95 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154652346",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 154652346 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatório\nSíntese (Texto do Despacho)\nSECRETARIA MUNICIPAL DA FAZENDA - COORDENADORIA DE ADMINISTRAÇÃO - ATOS E DESPACHOS DO COORDENADOR - DESPACHO: Em face dos elementos constantes do processo, em especial os sumariados na manifestação jurídica que subsidia este despacho; com fundamento no caput do art. 74, I da Lei 14.133 de 2021, com regulamentação dada, no âmbito municipal, pelo Decreto 62.100\\2022, e nos termos do art. 4º, II, \"l\" da Portaria SF nº 78/2019, AUTORIZO a contratação direta da empresa Sucesso Tecnologia e Informação Ltda (CNPJ 13.183.890/0001-66), visando a participação de 02 (dois) servidores desta Secretaria no \"Curso Inteligência Aumentada com RAG, Graph RAG e Agentic RAG\", conforme aprovado no Plano de Capacitação de 2026, SEI nº 152952194, bem como especificações estabelecidas no Estudo Técnico Preliminar 09/2026 SEI 152952462 e Termo de Referência SEI 152952538, pelo preço total de R$ 2.960,00 (dois mil novecentos e sessenta reais). 2. Autorizo ainda empenhar o respectivo valor ao fornecedor acima citado, onerando a dotação n.º 17.20.04.128.4002.2.180.3.3.90.39.00.08.1.759.1383.3. Indico como Fiscal e Suplente, respectivamente, Solange Cirelli Lopes Monteiro, RF 730.427-7 e Margarete Santos Fonseca- RF: 636.976.6. Designados gestores os servidores Gesner Batista Ferreira - RF 633.042-8 como titular e Lincoln de Freitas Almeida RF 923.744-5 como suplente.\nAnexo I (Número do Documento SEI)\n154520983\nData de Publicação\n15/04/2026",
+  "tipo": "ato",
+  "titulo": "SECRETARIA MUNICIPAL DA FAZENDA - COORDENADORIA DE ADMINISTRAÇÃO - ATOS E DESPACHOS DO COORDENADOR - DESPACHO: Em face dos elementos constantes do processo, em especial os sumariados na manifestação jurídica que subsidia este despacho; com fundamento no caput do art. 74, I da Lei 14.133 de 2021, com",
+  "unidade": "Coordenadoria de Administração",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ggD_Z1PdsPYcZrTDe53xAD4B8VDSpaDuYeCk4FrT0SIaDyqw1UJkuVu6JjjyD9r_IRYSMTCyWBuE60lMD0XE_UbdjnHqKOs5punoV5FcYEgPY6EzZfQAnmI5Dxh1vsKl",
+  "url_pdf": null,
+  "valor": null
+}

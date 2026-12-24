@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de um sistema digital que organiza o atendimento e a fila de pacientes na rede pública de saúde, e de um pagamento feito de forma irregular, sem empenho prévio.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde autorizou o pagamento de R$ 902 mil à empresa Tolife pelo sistema que classifica o risco dos pacientes e controla as filas nas unidades de saúde, referente a fevereiro de 2026. O pagamento foi feito como indenização, sem empenho prévio, e a própria prefeitura mandou apurar responsabilidades.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:26-03:00",
+  "data": "2026-04-06",
+  "documento": "153740484",
+  "edicao": "Ano 71 / 85 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistema informatizado"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153740484",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 153740484 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2026/0034934-2, em especial da manifestação da SMS/CTIC e da Assessoria Jurídica desta Pasta (SMS/AJ), com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em favor da empresa TOLIFE TECNOLOGIA PARA A SAÚDE S.A, inscrita no CNPJ nº 11.267.250/0001-09, do valor de R$ 902.769,09 (novecentos e dois mil, setecentos e sessenta e nove reais e nove centavos), conforme Nota Fiscal nº 112 (doc. 153270494), referente à disponibilização, manutenção e suporte de sistema informatizado de classificação de risco e controle de filas, baseado no Protocolo de Manchester, utilizado nas unidades de saúde da rede municipal, durante o período de 01 à 28 de fevereiro de 2026.\nII. O presente pagamento onerará a dotação orçamentária nº 84.10.10.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0, conforme Nota de Reserva nº 26.890/2026.\nIII. Publique-se.\nIV. Previamente ao efetivo pagamento, as áreas técnicas deverão proceder à atualização e validação de toda a documentação jurídico-fiscal da empresa, caso necessário.\nV. À CFO, para as providências de processamento da Indenização, observadas as determinações constantes deste despacho e os apontamentos da SMS/AJ.\nVI. Após, à SMS/CTIC, para ciência da recomendação contida no Parecer 153740173; e, após, à chefia da Unidade Responsável para providenciar a autuação do Relatório de Ocorrência, nos termos do artigo 7º da Portaria 66/2023-SMS.G, para apuração de eventual responsabilidade funcional de quem deu causa ao pagamento de Indenização e à realização de despesa sem prévio empenho.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2026/0034934-2, em especial da manifestação da SMS/CTIC e da Assessoria Jurídica desta Pasta (SMS/AJ), com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em favor da empresa TOLIFE TECNOLOGIA PARA ",
+  "unidade": "Ação Judicial",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?jH2Le-IC91pvzenbuM84fuaWfh126RehqabveRORyDwP4MqUhuQwZyYxvR_mOG46EhQkd8enaw1Vz-hmu54aLBntv-zNLtSgxR0tbf5rbArtciw3htCkQcEMQNI0jofd",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Retira recursos de uma política identificada de monitoramento remoto da cidade, o que muda como a prefeitura gasta com vigilância, mas o efeito é de realocação orçamentária e não cria nova vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura remaneja R$ 18 milhões da manutenção de redes de monitoramento remoto de segurança urbana para a Guarda Civil Metropolitana. O dinheiro sai de uma linha de tecnologia de vigilância e vai para serviços gerais da GCM.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:42-03:00",
+  "data": "2026-04-22",
+  "documento": "154875295",
+  "edicao": "Ano 71 / 99 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154875295",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "original": {
+    "texto": "PORTARIA SECRETARIA MUNICIPAL DE SEGURANÇA URBANA Nº 39/SMSU - GAB/2026 DE 16 DE ABRIL DE 2026.\nAbre Crédito Adicional de R$ 18.021.299,67 (Dezoito Milhões e Vinte e Um Mil e Duzentos e Noventa e Nove Reais e Sessenta e Sete Centavos) de acordo com a Lei nº 18.377/2025.\nAdmir Donizeti Ferro, Chefe de Gabinete da Secretaria Municipal de Segurança Urbana, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da(o) Secretaria Municipal de Segurança Urbana,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 18.021.299,67(Dezoito Milhões e Vinte e Um Mil e Duzentos e Noventa e Nove Reais e Sessenta e Sete Centavos), à seguinte dotação do orçamento vigente:\nCÓDIGO\nNOME\nVALOR\n38.10.06.181.4008.2192\nManutenção e Operação da Guarda Civil Metropolitana\n33903900.00.1.501.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n18.021.299,67\n18.021.299,67\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO\nNOME\nVALOR\n38.10.06.122.4008.2199\nManutenção e Operação de Redes de Monitoramento Remoto para Segurança Urbana\n33904000.00.1.501.9001.0\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n18.021.299,67\n18.021.299,67\nArtigo 3º Este(a) portaria entrará em vigor na data de sua publicação.\nAdmir Donizeti Ferro\nChefe de Gabinete da Secretaria Municipal de Segurança Urbana",
+    "titulo": "PORTARIA SECRETARIA MUNICIPAL DE SEGURANÇA URBANA Nº 39/SMSU - GAB/2026 DE 16 DE ABRIL DE 2026."
+  },
+  "referencia": "Portaria · doc. 154875295 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA SECRETARIA MUNICIPAL DE SEGURANÇA URBANA Nº 39/SMSU - GAB/2026 DE 16 DE ABRIL DE 2026.\nAbre Crédito Adicional de R$ 18.021.299,67 (Dezoito Milhões e Vinte e Um Mil e Duzentos e Noventa e Nove Reais e Sessenta e Sete Centavos) de acordo com a Lei nº 18.377/2025.\nAdmir Donizeti Ferro, Chefe de Gabinete da Secretaria Municipal de Segurança Urbana, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da(o) Secretaria Municipal de Segurança Urbana,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 18.021.299,67(Dezoito Milhões e Vinte e Um Mil e Duzentos e Noventa e Nove Reais e Sessenta e Sete Centavos), à seguinte dotação do orçamento vigente:\nCÓDIGO\nNOME\nVALOR\n38.10.06.181.4008.2192\nManutenção e Operação da Guarda Civil Metropolitana\n33903900.00.1.501.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n18.021.299,67\n18.021.299,67\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO\nNOME\nVALOR\n38.10.06.122.4008.2199\nManutenção e Operação de Redes de Monitoramento Remoto para Segurança Urbana\n33904000.00.1.501.9001.0\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n18.021.299,67\n18.021.299,67\nArtigo 3º Este(a) portaria entrará em vigor na data de sua publicação.\nAdmir Donizeti Ferro\nChefe de Gabinete da Secretaria Municipal de Segurança Urbana",
+  "tipo": "ato",
+  "titulo": "Portaria secretaria municipal de segurança urbana nº 39/smsu - gab/2026 de 16 de abril de 2026.",
+  "unidade": "Núcleo de Gestão de Orçamento",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?TG4k2ckc9Lcl7-Es4YlgA_XXBnWG5SxwUDl4P2WVwJUGU1OJbmNVKvhBwRe72FANF4nNCnF0Ahv413NFTOVchfuU1ABOz83d4puJ2sO05lL5hHO__CvNxuQ7O4JrhDVy",
+  "url_pdf": null,
+  "valor": null
+}

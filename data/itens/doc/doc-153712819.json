@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É compra de tecnologia pelo poder público, mas de telefonia comum de escritório, por isso entra com relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo abriu uma dispensa eletrônica para contratar empresa de telefonia fixa, com ligações por linhas digitais ou por internet (SIP). É uma compra de infraestrutura de rotina, sem coleta de dados pessoais nem uso de inteligência artificial.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:29:19-03:00",
+  "data": "2026-04-02",
+  "documento": "153712819",
+  "edicao": "Ano 71 / 83 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digitais",
+      "inovacao",
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153712819",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Despacho Autorizatório de Abertura de Licitação · doc. 153712819 · São Paulo Turismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório de Abertura de Licitação",
+  "texto": "INTERESSADO: SP-TURIS/DPR/GEM/GTI\nASSUNTO: Contratação de empresa especializada para a prestação de Serviço Telefônico Fixo Comutado (STFC), via entroncamentos digitais (links E1 com sinalização CAS R2/DTMF) ou tecnologia SIP (Session Initiation Protocol), com serviços de Discagem Direta a Ramal (DDR).\nI - À vista dos elementos contidos no presente Processo Sei 7210.2026/0001914-4, manifestação da Gerência de Licitações e Contratos (doc. 153769106), no uso das atribuições conferidas pelo Ato DPR nº 10/2022, AUTORIZO a abertura da Dispensa Eletrônica, por meio do sistema eletrônico \" Licitações-e\" sob o número 1090458, visando a contratação de empresa especializada para a prestação de Serviço Telefônico Fixo Comutado (STFC), via entroncamentos digitais (links E1 com sinalização CAS R2/DTMF) ou tecnologia SIP (Session Initiation Protocol), com serviços de Discagem Direta a Ramal (DDR), conforme solicitado pela Gerência de Tecnologia, Inovação e Inteligência Artificial, com base na Comissão de Contratação, promovida pelo Ato DPR nº 014/25, DESIGNO a Sra. Elisa Yayoi Utimura e equipe de apoio, para conduzir a sessão pública agendada para o dia 07/04/2026 a partir das 09h45m.\nII - PUBLIQUE -SE\n(assinado eletronicamente)\nRODRIGO KLUSKA\nDiretor de Gestão e de Relação com Investidores\nSP-TURIS/DGE",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada para a prestação de Serviço Telefônico Fixo Comutado (STFC), via entroncamentos digitais (links E1 com sinalização CAS R2/DTMF) ou tecnologia SIP (Session Initiation Protocol), com serviços de Discagem Direta a Ramal (DDR).",
+  "unidade": "Coordenadoria de Licitações e Contratos - Dispensa",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6EqCkeIvQyHfnW2ILXwvuBIQgV525AQHM22m5xVVOZ08pqBPaL62ur__7yp1PbMvPdtYyr-8aUpgQUqm7649qRG72Zmrw0MVY2Wkregku1mvVVa0RMtrw6hVBm9tJuU-",
+  "url_pdf": null,
+  "valor": null
+}

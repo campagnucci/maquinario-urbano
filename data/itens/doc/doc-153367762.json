@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de penalidade em contrato de desenvolvimento de uma plataforma digital da prefeitura, o que mostra como o poder público fiscaliza e cobra entregas de tecnologia, embora o valor seja pequeno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Controladoria aplicou multa de R$ 870,80 à Prodam porque uma plataforma digital entregue pela empresa teve erros que a deixaram sem funcionar por 17 dias. A empresa pediu para não pagar a multa, mas o pedido foi recusado em parte.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:34-03:00",
+  "data": "2026-04-17",
+  "documento": "153367762",
+  "edicao": "Ano 71 / 98 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153367762",
+  "orgao_autor": "Controladoria Geral do Município",
+  "referencia": "Despacho · doc. 153367762 · Controladoria Geral do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I - À vista dos elementos que instruem o processo administrativo nº 6067.2025/0026018-5, em especial as manifestações da fiscalização (143654255 e 152063200) e da Assessoria Jurídica desta pasta, no exercício da competência a mim delegada pelo art. 1º, inciso XI, da Portaria CGM nº 131/2021, CONHEÇO da Defesa Prévia apresentada pela EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP, inscrita no CNPJ sob o nº 43.076.702/0001-61, uma vez que tempestiva e formalmente regular, para no mérito DEFERIR PARCIALMENTE os pedidos formulados, conforme os itens subsequentes deste despacho. O descumprimento contratual versa sobre a entrega parcial da Ordem de Serviço nº 587/25, referente ao Contrato nº 16/CGM/2024.\nII - DEFIRO o pedido de afastamento da multa por atraso no início da execução, deixando de aplicá-la, visto que entregue o serviço dentro do prazo previsto na OS nº 587/25.\nIII - INDEFIRO o pedido de afastamento da multa por inexecução parcial. A entrega de uma plataforma com erros que comprometeram sua funcionalidade por 17 (desessete) dias caracteriza a hipótese da subcláusula 9.2.3 do contrato. Destarte, aplico à contratada a penalidade de multa no valor de R$ 870,80 (oitocentos e setenta reais e oitenta centavos), correspondente a 5% (cinco por cento) sobre o valor da Ordem de Serviço.\nIV - A cobrança da multa deverá ocorrer preferencialmente por meio de retenção no próximo pagamento à contratada em decorrência do Contrato nº 16/CGM/2024. Não havendo pagamento devido, o valor deverá ser recolhido por meio de guia DAMSP.\nV - Publique-se.\nVI - Fica aberto o prazo de 15 (quinze) dias úteis para eventual interposição de recurso administrativo, nos termos do art. 166 da Lei Federal nº 14.133/21, a ser protocolado na Divisão de Licitações e Contratos por meio do e-mail dliccgm@prefeitura.sp.gov.br, mediante recolhimento do preço público específico de acordo com o Decreto nº 64.877/2025.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos que instruem o processo administrativo nº 6067.2025/0026018-5, em especial as manifestações da fiscalização (143654255 e 152063200) e da Assessoria Jurídica desta pasta, no exercício da competência a mim delegada pelo art. 1º, inciso XI, da Portaria CGM nº 131/2021, CONHEÇO",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?iLAo5A2btyQ2HTjRFdgCHcmyK3P1SVBVyWKrEEta6sS3EhRtp3nD1ckKA1V4GrHfDT0TNX2eKyNcw_yQ10Zhm-hCtpsATJmcxFi-x5vUdKue_APPhlB3VS1K-pd4eIMT",
+  "url_pdf": null,
+  "valor": null
+}

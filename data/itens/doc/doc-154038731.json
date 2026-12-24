@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:34:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "saúde digital"
+    ],
+    "justificativa": "Trata de software contratado pelo poder público para organizar o planejamento e o consumo da saúde, mas o efeito é limitado e não atinge diretamente os cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde aprovou um aditivo de R$ 3,28 milhões a um contrato de software em nuvem para controlar o consumo de materiais. O aditivo inclui um novo módulo de gestão de estoque (WMS) a partir de 15/04/2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:30:19-03:00",
+  "data": "2026-04-15",
+  "documento": "154038731",
+  "edicao": "Ano 71 / 95 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licenca de uso"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154038731",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 154038731 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I - À vista do constante do Processo 6018.2024/0076047-2, em especial da manifestação da Assessoria Jurídica desta pasta, com fundamento no art. 124, inciso I, art. 125, art. 6º, inciso XVII, da Lei Federal nº 14.133/21, AUTORIZO o Aditamento nº 02/2026 ao Termo de Contrato nº 018/2025/SMS-1/CONTRATOS, celebrado entre a Prefeitura Municipal de São Paulo/Secretaria Municipal da Saúde, e a pessoa jurídica de direito privado EKAN SOLUCOES E SISTEMAS INTEGRADOS LTDA, inscrita no CNPJ/MF sob nº 23.993.897/0001-05, cujo objeto é a contratação de empresa especializada para implantação e fornecimento de licença de uso de solução de software, na modalidade de locação de software como serviço (saas - software as a service), para disponibilizar um sistema de gestão de consumo para a Secretaria Municipal de Saúde do Município de São Paulo, para fins de consignar o: Acréscimo do objeto contratual, visando a inclusão do \"Módulo WMS\", a partir de 15/04/2026, perfazendo o valor total de R$ 3.280.000,00 (três milhões duzentos e oitenta mil reais).\nII - As despesas decorrentes do presente aditamento serão suportadas, no presente exercício, pela Nota de Reserva nº 23.532/2026 (SEI 152549786), onerando a dotação orçamentária nº 84.10.10.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0.\nIII - Publique-se.\nIV - Após, à SMS/CFO para providências e, na sequência, à SMS-1/CONTRATOS para demais providências.",
+  "tipo": "ato",
+  "titulo": "I - À vista do constante do Processo 6018.2024/0076047-2, em especial da manifestação da Assessoria Jurídica desta pasta, com fundamento no art. 124, inciso I, art. 125, art. 6º, inciso XVII, da Lei Federal nº 14.133/21, AUTORIZO o Aditamento nº 02/2026 ao Termo de Contrato nº 018/2025/SMS-1/CONTRAT",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?V1lGvy7Im1HOcKzLxvhD9nc8P63iwRtaHNRANG-Sm4ukO3OuZCVU128mRlYqBh26uiuUc8d5efF-aeZuGv5MIbfcIkVWyiNDzE_-ZXuJu4YD_N2ffw0oEqxFBwYXRCB0",
+  "url_pdf": null,
+  "valor": null
+}
