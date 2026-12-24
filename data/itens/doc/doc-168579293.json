@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "O contrato instala reconhecimento facial para controlar a entrada de pessoas em prédios públicos, o que envolve biometria e dados pessoais, mas em escala limitada.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Procuradoria Geral do Município contratou por R$ 879 mil, em regime de aluguel por 12 meses, uma empresa para cuidar das portarias e do controle de acesso de seus prédios. O sistema inclui catracas, cancela de veículos e terminais de reconhecimento facial, que registram quem entra.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:42-03:00",
+  "data": "2026-11-11",
+  "documento": "168579293",
+  "edicao": "Ano 71 / 289 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "reconhecimento facial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168579293",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 168579293 · Procuradoria Geral do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n38\nContratado(a)\nFULL GESTÃO TOTAL DE SERVIÇOS LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n05454489000195\nData da Assinatura\n10/11/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nPROCESSO SEI Nº: 6021.2026/0047540-9 PREGÃO ELETRÔNICO Nº: 925059-42/PGM/2026 OBJETO: Contratação de empresa especializada na prestação de serviço contínuo com dedicação de mão de obra exclusiva e fornecimento de equipamentos em regime de locação, compreendendo os serviços de controle, operação e fiscalização das portarias nos prédios onde estão instaladas as unidades da Procuradoria Geral do Município, incluindo o fornecimento, instalação e manutenção, em regime de locação, do sistema de controle de acesso (catracas eletrônicas, cancela veicular, terminais de reconhecimento facial, microcomputadores, software de gerenciamento e nobreaks), de acordo com os quantitativos, especificações e condições constantes do Anexo I do Edital que precedeu a contratação e dela faz parte integrante. CONTRATANTE: MUNICÍPIO DE SÃO PAULO - PROCURADORIA GERAL DO MUNICÍPIO. CONTRATADA: \"FULL GESTÃO TOTAL DE SERVIÇOS -LTDA\" - CNPJ VALOR TOTAL GLOBAL DO CONTRATO: R$ 879.999,96 ( oitocentos e setenta e nove mil, novecentos e noventa e nove reais e noventa e seis centavos ) e valor mensal de R$ 73.333,33 ( setenta e três mil, trezentos e trinta e três reais e trinta e três centavos) DOTAÇÕES A SEREM ONERADAS: 21.10.03.122.4001.2100.3.3.90.39.00.00.1.500.9001.0.79.05 NOTA DE EMPENHO: Nº: 115.527/2026 (serviços).\nData de Publicação\n11/11/2026\nÍntegra do Contrato (Número do Documento SEI)\n168571582",
+  "tipo": "ato",
+  "titulo": "PROCESSO SEI Nº: 6021.2026/0047540-9 PREGÃO ELETRÔNICO Nº: 925059-42/PGM/2026 OBJETO: Contratação de empresa especializada na prestação de serviço contínuo com dedicação de mão de obra exclusiva e fornecimento de equipamentos em regime de locação, compreendendo os serviços de controle, operação e fi",
+  "unidade": "PGM/CGGM/SAF/Divisão de Compras e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?QH1ziH8vMpOGUhRszBXQyPCs3ctvfOA7jIirf78LRIIjEAMD8aHu3d9uNzps7fL48lLs59jvCj6emFuuevU5UntN9rAh0qeljRk_LkpSeY2y0OKeWWbTWlHBmsK_ZPAQ",
+  "url_pdf": null,
+  "valor": null
+}

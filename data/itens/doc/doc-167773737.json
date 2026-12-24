@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma renovação pequena de software de compras usado internamente pela prefeitura, com pouco efeito sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A prefeitura decidiu renovar por mais 12 meses uma licença do Banco de Preços, sistema usado para pesquisar preços em compras públicas. O valor é de R$ 12.720,82 e a licença é de uso interno, sem mudança de regra.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:05-03:00",
+  "data": "2026-11-03",
+  "documento": "167773737",
+  "edicao": "Ano 71 / 280 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167773737",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho · doc. 167773737 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Interessadas: Secretaria Municipal de Gestão (SEGES) e NP Tecnologia e Gestão de Dados Ltda.\nAssunto: Proposta de terceiro aditamento ao contrato n. 25/SEGES/2023, cujo objeto é o licenciamento do uso do Sistema Banco de Preços em sua versão Plus, visando a prorrogação de sua vigência por mais 12 (doze) meses.\n­­­­\nDESPACHO\nI - À vista dos elementos contidos neste processo, em especial as manifestações de SEGES/COBES (SEI nºs 157274632, 163460088 e 163777008), SEGES/CAF (SEI nº 166435632 e 166516307) e SEGES/AJ (SEI nº 167759266), que adoto como razões de decidir, com fundamento na lei federal nº 14.133/2021 e nos decretos municipais nº 62.100/2022 e 62.208/23, AUTORIZO o aditamento do contrato nº 25/SEGES/2023 (SEI nº 092674006) celebrado com a empresa NP TECNOLOGIA E GESTÃO DE DADOS LTDA, inscrita no CNPJ sob o nº 07.797.967/0001-95, visando à sua prorrogação por mais 12 (doze) meses, a partir de 14/11/2026 (inclusive), cujo objeto é a aquisição de 01 (uma) licença do sistema Banco de Preços versão 'Plus', pelo valor unitário e total de R$ 12.720,82 (doze mil, setecentos e vinte reais e oitenta e dois centavos), conforme minuta de aditamento contratual juntada sob SEI nº 166445416.\nII - AUTORIZO, outrossim, a emissão da respectiva nota de empenho em favor da empresa acima mencionada, a onerar a dotação orçamentária nº 13.10.04.126.4002.2818.4.4.90.40.00.00.1.500.9001.1;\nIII - Mantenho os fiscais nomeados anteriormente; e\nIV - PUBLIQUE-SE.\nV - Após, encaminhem o SEI à SEGES/CAF para emissão da nota de empenho e formalização do termo aditivo, observando-se os apontamentos da SEGES/AJ no documento 167759266.",
+  "tipo": "ato",
+  "titulo": "Proposta de terceiro aditamento ao contrato n. 25/SEGES/2023, cujo objeto é o licenciamento do uso do Sistema Banco de Preços em sua versão Plus, visando a prorrogação de sua vigência por mais 12 (doze) meses.",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?IoDyqR3pJka9KuD7uM9V2U_J0uzCoTv9SkSm144xWKgeXTm8WUgOFM0pDhusEQpB_uKPRli-mKdXgu7g5khYInX6GSVRIMeumTVw9xdudgr5ayrca7-P_MF6LVeJVXbd",
+  "url_pdf": null,
+  "valor": null
+}

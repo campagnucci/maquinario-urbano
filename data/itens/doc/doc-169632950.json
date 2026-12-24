@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "compras de ti"
+    ],
+    "justificativa": "Trata da contratação de software e de um CRM pela prefeitura, que pode organizar o atendimento ao público, mas o valor e o detalhe de uso não são informados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria do Desenvolvimento Econômico e Trabalho prorrogou por mais um ano um contrato com a PRODAM para usar programas de gestão de relacionamento (CRM) e plataformas de criar sistemas sem programação. Também cancelou as horas previstas para implantar esses sistemas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:58-03:00",
+  "data": "2026-11-27",
+  "documento": "169632950",
+  "edicao": "Ano 71 / 306 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169632950",
+  "orgao_autor": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "referencia": "Extrato de Aditamento (NP) · doc. 169632950 · Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n05/2024/SMDET\nContratado(a)\nEmpresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n43.076.702/0001-61\nData da Assinatura\n29/10/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nAditamento 1º Processo Administrativo: 6064.2024/0000532-2 Contrato: 05/2024/SMDET Contratante: Secretaria Municipal de Desenvolvimento Econômico e Trabalho, CNPJ 04.537.740/0001-12 Contratada: Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM, CNPJ 43.076.702/0001-61 Objeto contratual: Contratação de licenciamento de Softwares como Serviços (SaaS), de Plataforma Low Code e No Code e \"Customer Relationship Management\" (CRM). Objeto do aditamento: Prorrogação de prazo contratual e cancelamento das horas de implantação. Fundamentação: Art. 107 da Lei Federal 14.133/2021. Vigência: 29/10/2026 à 29/10/2027. Dotação orçamentária: 30.10.11.126.4002.2.818.33904000.00.1.500.9001. Data de assinatura: 26/10/2026. Signatários: Rodrigo Hayashi Goulart, Secretário, pela Secretaria Municipal de Desenvolvimento Econômico e Trabalho - SMDET; Thiago Miguel da Silva Luz e Luciano Felipe de Paula Capato, Diretores, de Relacionamento e Inteligência de Mercado DRM e de Administração e Finanças, pela Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM. Publicado por omissão.\nData de Publicação\n27/11/2026\nÍntegra do Contrato (Número do Documento SEI)\n169616208",
+  "tipo": "ato",
+  "titulo": "Aditamento 1º Processo Administrativo: 6064.2024/0000532-2 Contrato: 05/2024/SMDET Contratante: Secretaria Municipal de Desenvolvimento Econômico e Trabalho, CNPJ 04.537.740/0001-12 Contratada: Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM, CNPJ 43.076.702/0001",
+  "unidade": "Núcleo de Publicação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?XciH-tAkiE6Hf8ewSQer83WiPwBEXmLNjGfer8r8rOw6Pd_1N0A5EY4badt860aYcja5J6ZLcCLAyZW03f0ZsrDbOCyIXfYn3r-GDBTS-gi5D-fZfp5tPiafn9D8xGri",
+  "url_pdf": null,
+  "valor": null
+}

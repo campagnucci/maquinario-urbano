@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "governo digital e serviços"
+    ],
+    "justificativa": "O item mostra o poder público planejando usar monitoramento remoto pelo Smart Sampa para fiscalizar a cidade, embora ainda seja apenas uma reunião de estudos sem decisão concreta.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município vai reunir técnicos para estudar como coibir o descarte irregular de concreto em ruas, usando tecnologias digitais e monitoramento remoto. A ideia é aproveitar o Smart Sampa, plataforma de monitoramento da prefeitura, e os resultados devem sair em 10 dias.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:18-03:00",
+  "data": "2026-11-05",
+  "documento": "168221893",
+  "edicao": "Ano 71 / 284 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digitais",
+      "Smart Sampa"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168221893",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Nota Técnica · doc. 168221893 · Tribunal de Contas do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Nota Técnica",
+  "texto": "De ordem do Conselheiro Presidente do Tribunal de Contas do Município de São Paulo Domingos Dissei, ficam convocados os representantes dos Gabinetes dos Conselheiros, da Secretaria de Controle Externo, da Assessoria Jurídica e da Secretaria Geral para reunião de estudos sobre DESCARTES IRREGULARES DE CONCRETO em vias públicas, a ser realizada em 09/11/2026, às 10 horas. Tais práticas acarretam prejuízos aos cofres públicos, em razão dos seguintes efeitos: a) Danos ao pavimento asfáltico, que demandam a realização de reparos; b) Entupimento de bueiros e de ramais de galerias; c) Despesas adicionais com serviços de limpeza e desobstrução, bem como com o transporte do material para aterros. O objetivo é identificar medidas para coibir o descarte irregular de concreto oriundos de obras públicas e particulares, por meio do uso de tecnologias digitais e do monitoramento remoto, com o auxílio do Smart Sampa. Os resultados dos estudos deverão ser apresentados no prazo de 10 (dez) dias, tendo em vista a recorrência de reportagens sobre essa prática irregular, a exemplo da matéria veiculada no SPTV 2ª Edição, exibida em 03 de novembro de 2026 (https://globoplay.globo.com/v/15156615/?s=0s).\na) RUBENS CHAMMAS - Chefe de Gabinete da Presidência",
+  "tipo": "ato",
+  "titulo": "De ordem do Conselheiro Presidente do Tribunal de Contas do Município de São Paulo Domingos Dissei, ficam convocados os representantes dos Gabinetes dos Conselheiros, da Secretaria de Controle Externo, da Assessoria Jurídica e da Secretaria Geral para reunião de estudos sobre DESCARTES IRREGULARES D",
+  "unidade": "Secretaria Administrativa",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?7BbFK6GBUM22o4uj1QLq4Hshglj-eCDhd1XbEWQU38Gq2EOSsNjpPBFEVU8jeho7DZrNKv_n8QQe5dSjYKu-puw-d1xMzX1TAW8UMxIXLsYVVBGYRnbUnVj4qZ3l1YeJ",
+  "url_pdf": null,
+  "valor": null
+}

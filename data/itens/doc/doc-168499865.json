@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de compra de tecnologia pelo poder público e de armazenamento de dados da prefeitura em nuvem, com efeito real mas limitado pelo valor e pelo escopo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A prefeitura, por meio da SP Obras, contratou a empresa MGDATA por R$ 198 mil para guardar cópias de segurança de seus dados em nuvem por 36 meses. A decisão encerra um recurso de outra empresa concorrente e confirma a vencedora.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:42-03:00",
+  "data": "2026-11-11",
+  "documento": "168499865",
+  "edicao": "Ano 71 / 289 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168499865",
+  "orgao_autor": "São Paulo Obras",
+  "referencia": "Despacho · doc. 168499865 · São Paulo Obras",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "PREGÃO ELETRÔNICO n.º 04/2026\nPROCESSO SEI n.º 7910.2026/0001380-0\nOBJETO: Contratação de empresa especializada para contratação de solução corporativa de backup em nuvem privada (saas), incluindo armazenamento, licenciamento, implantação, suporte, manutenção e garantia, conforme especificações constantes do Anexo I - Termo de Referência, deste Edital.\n.\nDESPACHO\nI - A vista do contido no Processo SEI nº 7910.2026/0001380-0, em especial da manifestação da Pregoeira documento SEI nº. 155572262, cuja fundamentação acolho, recebo por tempestivo o recurso administrativo interposto pela empresa D.C CONSULTORIA E GESTAO EM INFRAESTRUTURA DE TECNOLOGIA LTDA, bem como as Contrarrazões apresentadas pela empresa MGDATA TECNOLOGIA LTDA, e, no mérito, DECIDO PELO NÃO PROVIMENTO, do recurso interposto, mantendo-se a decisão de classificação e habilitação da empresa MGDATA TECNOLOGIA LTDA.\nII - Nos termos do inciso IV do art. 71 da Lei 14.133/21, ADJUDICO O OBJETO do PREGÃO ELETRÔNICO nº 004/2026 ao Licitante Vencedor: MGDATA TECNOLOGIA LTDA, pelo valor total de R$ 198.000,00 (cento e noventa e oito mil reais), para o período de 36 (trinta e seis) meses.\nIII - HOMOLOGO o resultado deste procedimento licitatório.’\nIV - Publique-se\nV - Após, encaminhe ao GLC para providências subsequentes.\nSão Paulo, 10 de novembro de 2026.\n1 MARCO ALESSIO ANTUNES\n2 PRESIDENTE DA SPOBRAS",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada para contratação de solução corporativa de backup em nuvem privada (saas), incluindo armazenamento, licenciamento, implantação, suporte, manutenção e garantia, conforme especificações constantes do Anexo I - Termo de Referência, deste Edital.",
+  "unidade": "Gerência de Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?J5Q653UOCZpB8qR0eL4r6pqkIEV7IVPxD5TfGD1j5le6Yb0ySP3IqRTg6cXD19k92x6kv26J5l2KSIjto3U_ZjBgCoj8Nv-u5FCcgQvzG2027E7o7DGt0Z23xTOWtRJ4",
+  "url_pdf": null,
+  "valor": null
+}

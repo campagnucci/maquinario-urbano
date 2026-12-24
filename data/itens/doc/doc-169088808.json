@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "dados e privacidade"
+    ],
+    "justificativa": "Estabelece regra de proteção de dados para o uso de IA corporativa pela PGM-SP, com efeito real mas limitado a um órgão.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Procuradoria-Geral do Município passa a exigir que as ferramentas de inteligência artificial contratadas não guardem nem usem para treinar modelos os textos e documentos enviados pelos servidores. Ferramentas sem essa garantia ficam proibidas para tratar dados pessoais sensíveis e informações sigilosas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:24-03:00",
+  "data": "2026-11-19",
+  "documento": "169088808",
+  "edicao": "Ano 71 / 297 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "dados pessoais",
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169088808",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "original": {
+    "texto": "PORTARIA PGM Nº 212, DE 18 DE NOVEMBRO DE 2026\nAcrescenta o art. 4º-A à Portaria PGM nº 192, de 11 de novembro de 2025, para estabelecer critérios de retenção de dados na contratação e utilização de ferramentas corporativas de Inteligência Artificial.\nA PROCURADORA GERAL DO MUNICÍPIO DE SÃO PAULO, no uso das atribuições que lhe são conferidas por lei,\nRESOLVE:\nArt. 1º Fica acrescido o art. 4º-A à Portaria PGM nº 192, de 06 de novembro de 2025, com a seguinte redação:\nArt. 4º-A Na contratação, adesão, renovação ou prorrogação de ferramentas corporativas de Inteligência Artificial pela PGM-SP, deve-se verificar se o instrumento contratual, os termos de serviço ou o acordo de processamento de dados contêm cláusula de retenção zero de dados (Zero Data Retention - ZDR).\n§ 1º Para os fins desta Portaria, entende-se por cláusula de retenção zero de dados aquela pela qual o fornecedor se obriga a:\nI - não armazenar as entradas (prompts), os documentos submetidos e as respostas geradas além do tempo estritamente necessário ao processamento da requisição;\nII - não utilizar esses dados para treinar, aperfeiçoar ou ajustar modelos de IA;\nIII - não compartilhar esses dados com terceiros, salvo por determinação legal ou judicial, com prévia comunicação à PGM-SP sempre que admitido.\n§ 2º Não descaracteriza a cláusula de retenção zero de dados a persistência de dados pelo fornecedor nas seguintes hipóteses:\nI - para registro de operações (logs), desde que os dados sejam criptografados e utilizados exclusivamente para essa finalidade;\nII - para armazenamento temporário em memória intermediária (caching), desde que os dados sejam criptografados, isolados por cliente, mantidos apenas pelo tempo tecnicamente necessário e utilizados exclusivamente para otimizar o processamento das requisições.\nIII - mediante definição de Tempo de Vida (TTL - Time to Live) configurável pelo gestor do contrato\n§ 3º A verificação de que trata o caput deve constar expressamente dos autos do processo de contratação, com manifestação da CIT.\n§ 4º A ferramenta contratada sem cláusula de retenção zero de dados não poderá ser utilizada em atividades que envolvam:\nI - dados pessoais sensíveis, nos termos do art. 5º, inciso II, da Lei Federal nº 13.709/2018;\nII - informações protegidas por sigilo legal ou que possam expor estratégias processuais do Município.\n§ 5º A CIT manterá registro atualizado das ferramentas de Inteligência Artificial corporativas para uso na PGM-SP, indicando, para cada uma, se possui cláusula de retenção zero de dados e, em caso negativo, as restrições de uso aplicáveis.\"\nArt. 2º Esta Portaria entra em vigor na data de sua publicação.",
+    "titulo": "PORTARIA PGM Nº 212, DE 18 DE NOVEMBRO DE 2026"
+  },
+  "referencia": "Portaria · doc. 169088808 · Procuradoria Geral do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA PGM Nº 212, DE 18 DE NOVEMBRO DE 2026\nAcrescenta o art. 4º-A à Portaria PGM nº 192, de 11 de novembro de 2025, para estabelecer critérios de retenção de dados na contratação e utilização de ferramentas corporativas de Inteligência Artificial.\nA PROCURADORA GERAL DO MUNICÍPIO DE SÃO PAULO, no uso das atribuições que lhe são conferidas por lei,\nRESOLVE:\nArt. 1º Fica acrescido o art. 4º-A à Portaria PGM nº 192, de 06 de novembro de 2025, com a seguinte redação:\nArt. 4º-A Na contratação, adesão, renovação ou prorrogação de ferramentas corporativas de Inteligência Artificial pela PGM-SP, deve-se verificar se o instrumento contratual, os termos de serviço ou o acordo de processamento de dados contêm cláusula de retenção zero de dados (Zero Data Retention - ZDR).\n§ 1º Para os fins desta Portaria, entende-se por cláusula de retenção zero de dados aquela pela qual o fornecedor se obriga a:\nI - não armazenar as entradas (prompts), os documentos submetidos e as respostas geradas além do tempo estritamente necessário ao processamento da requisição;\nII - não utilizar esses dados para treinar, aperfeiçoar ou ajustar modelos de IA;\nIII - não compartilhar esses dados com terceiros, salvo por determinação legal ou judicial, com prévia comunicação à PGM-SP sempre que admitido.\n§ 2º Não descaracteriza a cláusula de retenção zero de dados a persistência de dados pelo fornecedor nas seguintes hipóteses:\nI - para registro de operações (logs), desde que os dados sejam criptografados e utilizados exclusivamente para essa finalidade;\nII - para armazenamento temporário em memória intermediária (caching), desde que os dados sejam criptografados, isolados por cliente, mantidos apenas pelo tempo tecnicamente necessário e utilizados exclusivamente para otimizar o processamento das requisições.\nIII - mediante definição de Tempo de Vida (TTL - Time to Live) configurável pelo gestor do contrato\n§ 3º A verificação de que trata o caput deve constar expressamente dos autos do processo de contratação, com manifestação da CIT.\n§ 4º A ferramenta contratada sem cláusula de retenção zero de dados não poderá ser utilizada em atividades que envolvam:\nI - dados pessoais sensíveis, nos termos do art. 5º, inciso II, da Lei Federal nº 13.709/2018;\nII - informações protegidas por sigilo legal ou que possam expor estratégias processuais do Município.\n§ 5º A CIT manterá registro atualizado das ferramentas de Inteligência Artificial corporativas para uso na PGM-SP, indicando, para cada uma, se possui cláusula de retenção zero de dados e, em caso negativo, as restrições de uso aplicáveis.\"\nArt. 2º Esta Portaria entra em vigor na data de sua publicação.",
+  "tipo": "ato",
+  "titulo": "Portaria pgm nº 212, de 18 de novembro de 2026",
+  "unidade": "PGM/Gabinete do Procurador Geral",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?EKJQvAGBoTLS89ehHN9DPmgcuXZy5S0qpQjo7YNBu_h1zO4KFV7FE8-3Kthun6GZ9-iWouF70na6CaCv8rArV3TJjRAIC0f7NTNcBseOiyLd2SZZpgjn_8MlukGjlYl9",
+  "url_pdf": null,
+  "valor": null
+}

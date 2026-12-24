@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "compras de ti"
+    ],
+    "justificativa": "É uma contratação nova de tecnologia para atendimento de saúde, ligada a um sistema que lida com dados de pacientes, embora o valor não seja informado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura vai abrir uma licitação para alugar equipamentos de teleconsulta, como totens e carrinhos com aparelhos médicos, para UBS, UPAs, AMAs e hospitais municipais. Os equipamentos vão ser ligados ao sistema e-saúdeSP, que organiza o atendimento de saúde na cidade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:47-03:00",
+  "data": "2026-11-25",
+  "documento": "169373821",
+  "edicao": "Ano 71 / 303 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "teleconsulta"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169373821",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho Autorizatório de Abertura de Licitação · doc. 169373821 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório de Abertura de Licitação",
+  "texto": "Despacho Autorizatório\nI- Em face da competência delegada pela Portaria nº 890/2013-SMS.G, AUTORIZO a abertura do procedimento licitatório na modalidade Pregão Eletrônico, objetivando o Registro de preços para futura e eventual locação mensal de solução integrada de equipamentos de telepropedêutica para auxílio à teleconsulta nas unidades de saúde municipais, compreendendo totens, carts e equipamentos médicos (produtos para saúde) conectados com o ecossistema e-saúdeSP, com disponibilização, instalação, configuração, integração ao e-saúdeSP, treinamento, manutenção preventiva e corretiva, assistência técnica, substituição, licenças e suporte durante toda a vigência, destinados às UBS, UPAs, AMAs e hospitais municipais de administração direta da Prefeitura de São Paulo, com fundamento na Lei Municipal nº 13.278 de 07 de janeiro de 2002, Decreto Municipal 62.100 de 27 de dezembro de 2022 e Lei Federal 14.133 de 1º de abril de 2021, e APROVO a minuta do edital (SEI 169373205) anexo ao presente processo.\nII-DESIGNO a servidora Dayane Alves da Silva Santos - RF. 920.210.2, para atuar como Pregoeira e conduzir o procedimento licitatório, mediante apoio da equipe relacionada na Portaria 614/2025-SMS.G.\nIII-PUBLIQUE-SE.",
+  "tipo": "ato",
+  "titulo": "I- Em face da competência delegada pela Portaria nº 890/2013-SMS.G, AUTORIZO a abertura do procedimento licitatório na modalidade Pregão Eletrônico, objetivando o Registro de preços para futura e eventual locação mensal de solução integrada de equipamentos de telepropedêutica para auxílio à telecons",
+  "unidade": "Comissão Permanente de Licitação-5",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?qaODvRGiD7LFOq2Uy1saqBpIgGRwacfW4rwKR88YFRqdjoQngGLsKocBH2Kfedrp1gR7aldfTT2e3DyoWauS2BBX4rKgXw_bb18zTE2_QTuXXs9ld8kWnyZMLkyRUB1G",
+  "url_pdf": null,
+  "valor": null
+}

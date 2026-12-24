@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de licenças de software de TI pelo poder público, mas com foco em ferramentas comuns de desenvolvimento, sem vigilância, dados pessoais ou inteligência artificial.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Educação esclareceu as regras de uma licitação para contratar licenças de software Microsoft, incluindo a ferramenta de desenvolvimento Azure DevOps. A contratação pode ser feita por meio de assinatura na nuvem, desde que a solução atenda aos requisitos do edital.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:33-03:00",
+  "data": "2026-11-23",
+  "documento": "169236167",
+  "edicao": "Ano 71 / 300 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169236167",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Comunicado (NP) · doc. 169236167 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Comunicado (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nPREGÃO ELETRÔNICO N° 90020/SME/2026 PROCESSO ELETRÔNICO nº 6016.2026/0121147-5 PREGÃO ELETRÔNICO Nº 160/2026 - Contratação de empresa especializada na prestação de serviços de LICENCIAMENTO DE PRODUTOS DE SOFTWARES MICROSOFT E SERVIÇOS TÉCNICOS ESPECIALIZADOS ASSOCIADOS, para atendimento às demandas da Secretaria Municipal de Educação da Prefeitura Municipal de São Paulo, conforme condições, quantidades, exigências e especificações estabelecidas neste instrumento e em seus anexos. QUESTIONAMENTO I Em análise ao questionamento I tempestivo apresentada pela Empresa BRASOFTWARE, conforme abaixo:QUESTIONAMENTO 1: O item Azure DevOps Services Basic poderá ser contratado/disponibilizado através de uma assinatura Azure;QUESTIONAMENTO 2: Para fins de composição da proposta comercial e contratação, poderá ser considerada 45 unidades da SKU 6QK-00001 - Azure Prepayment / ano, destinada ao consumo correspondente ao Azure DevOps/ano;A Unidade Técnica, a saber SME/COTIC, se manifesta conforme segue:ESCLARECIMENTO 1: Sim. O item Azure DevOps Services Basic poderá ser disponibilizado por meio de assinatura Azure, desde que sejam atendidos integralmente os quantitativos, funcionalidades e demais requisitos técnicos previstos no Edital, Termo de Referência e Estudo Técnico Preliminar, incluindo a disponibilização em ambiente de titularidade da Administração e observância das condições de licenciamento da Microsoft. ESCLARECIMENTO 2: Sim. Para fins de composição da proposta comercial, poderão ser consideradas a disponibilização do item Azure DevOps Services Basic por meio da SKU 6QK-00001 - Azure Prepayment, observando-se quantitativo compatível com a necessidade da Administração, correspondente a 45 licenças pagas do Azure DevOps Services Basic, uma vez que as 5 primeiras licenças são disponibilizadas gratuitamente pela Microsoft. Ressalta-se que a forma de disponibilização do licenciamento deverá assegurar o pleno atendimento às funcionalidades, quantitativos e requisitos técnicos previstos no Edital, no Termo de Referência e seus anexos, especialmente quanto à disponibilização de ambiente próprio da Administração, suporte aos recursos do Azure DevOps Services Basic e demais condições estabelecidas para o objeto da contratação. Dest a forma, será aceita a utilização da SKU 6QK-00001 - Azure Prepayment como mecanismo de contratação do consumo correspondente ao Azure DevOps, desde que a solução ofertada atenda integralmente às especificações e condições previstas no certame.\nAnexo I (Número do Documento SEI)\n169235841\nData de Publicação\n23/11/2026",
+  "tipo": "ato",
+  "titulo": "PREGÃO ELETRÔNICO N° 90020/SME/2026 PROCESSO ELETRÔNICO nº 6016.2026/0121147-5 PREGÃO ELETRÔNICO Nº 160/2026 - Contratação de empresa especializada na prestação de serviços de LICENCIAMENTO DE PRODUTOS DE SOFTWARES MICROSOFT E SERVIÇOS TÉCNICOS ESPECIALIZADOS ASSOCIADOS, para atendimento às demandas",
+  "unidade": "Núcleo de Licitação e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ydKQqI30xESCS686PXgkC7RktxLusWjprIfJMwCVAHE_mmqjZKI-d32HzV24PP1CUzyUijNyhQLPbvkoWuD82i_Pfv7pE5wZS7FWBtHVkq20Yss63H1IBnlwK7zvZqt9",
+  "url_pdf": null,
+  "valor": null
+}

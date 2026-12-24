@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de infraestrutura de TI pelo poder público, mas rotineira, sem vigilância, dados pessoais ou efeito direto sobre os serviços prestados à população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município aumentou em R$ 66.834,04 um contrato de aluguel de nobreaks, aparelhos que mantêm computadores e o telão do plenário ligados durante quedas de energia. Inclui instalação e manutenção mensal dos equipamentos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:33-03:00",
+  "data": "2026-11-23",
+  "documento": "169256253",
+  "edicao": "Ano 71 / 300 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "computador*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169256253",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Aditamento (NP) · doc. 169256253 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n10/2025\nContratado(a)\nTRANSFER SISTEMAS DE ENERGIA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n07.140.762/0001-32\nData da Assinatura\n19/11/2026\nPrazo do Contrato\n60\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE ADITAMENTO 1º ADITAMENTO AO CONTRATO Nº 10/2025 OBJETO DO ADITAMENTO: Acréscimo contratual. CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: TRANSFER SISTEMAS DE ENERGIA LTDA CNPJ: 07.140.762/0001-32 OBJETO DO CONTRATO: Locação de fontes de energia ininterrupta, também denominados como UPS ou Nobreak, de várias potências, cada equipamento contendo um banco de baterias seladas VRLA (Valve-Regulated Lead-Acid), com autonomia de 10 (dez) minutos, incluindo os serviços de instalação aos pontos da rede e os serviços mensais de manutenção preventiva e corretiva, com reposição de peças, para atendimento a todos os computadores e monitores da rede do TCMSP e do Telão do Plenário. VALOR DO ADITAMENTO: R$ 66.834,04 PROCESSO TC/010549/2024 DATA DA ASSINATURA: 19/11/2026\nData de Publicação\n23/11/2026\nÍntegra do Contrato (Número do Documento SEI)\n169254417",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE ADITAMENTO 1º ADITAMENTO AO CONTRATO Nº 10/2025 OBJETO DO ADITAMENTO: Acréscimo contratual. CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: TRANSFER SISTEMAS DE ENERGIA LTDA CNPJ: 07.140.762/0001-32 OBJETO DO CONTRATO: Locação de fontes de energia ininterrup",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?XGkvFWqX9uzFAs28_dx4vJgyum6oXE4-TadJQRw9yuWCuEn6Aif7uS32nOQD9BkAnT6UOwRpw9LiFzkLVynhvU2NfVG4mly6J6yyQ1X9mGUTzILVzRu0YWVZzxv27yH9",
+  "url_pdf": null,
+  "valor": null
+}

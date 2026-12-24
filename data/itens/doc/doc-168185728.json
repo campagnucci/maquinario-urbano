@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "Envolve contratação pública ligada a inteligência artificial, mas é uma capacitação de um único servidor, com efeito limitado sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda autorizou a compra de um curso de criação de agentes de inteligência artificial para um servidor, por R$ 1.699. É um gasto pequeno, mas mostra que a prefeitura está preparando equipe para usar IA.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:18-03:00",
+  "data": "2026-11-05",
+  "documento": "168185728",
+  "edicao": "Ano 71 / 284 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168185728",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 168185728 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatório\nSíntese (Texto do Despacho)\nSECRETARIA MUNICIPAL DA FAZENDA - COORDENADORIA DE ADMINISTRAÇÃO - ATOS E DESPACHOS DO COORDENADOR - DESPACHO: Em face dos elementos constantes do processo, em especial os sumariados na manifestação jurídica que subsidia este despacho; com fundamento no caput do art. 74, I da Lei 14.133 de 2021, com regulamentação dada, no âmbito municipal, pelo Decreto 62.100\\2022, e nos termos do art. 4º, II, \"l\" da Portaria SF nº 78/2019, AUTORIZO a contratação direta da empresa empresa Sucesso Tecnologia e Informação Ltda (CNPJ 13.183.890/0001-66), visando a participação de 01 (um) servidor desta Secretaria no curso \"Construção e Deploy de Agentes de IA\", conforme aprovado no Plano de Capacitação de 2026, SEI 165572282, Estudo Técnico Preliminar 38/2026 SEI 165572433 e Termo de Referência em SEI 165572517, pelo preço total de R$ 1.699,00 (um mil seiscentos e noventa e nove reais). 2. Autorizo ainda empenhar o respectivo valor ao fornecedor acima citado, onerando a dotação n.º 17.20.04.128.4002.2.180.3.3.90.39.00.08.1.759.1383. 3. Indico como Fiscal e Suplente, respectivamente, Flavia Fernandes da Silva Prattes, RF 739.472-1 e Tatiana Nascimento Cassiano, RF 784.986-9. Designados gestores os servidores Marcelo Tadeu Ribeiro - RF 928.231-9, como titular, e Anderson Costa Bandeira - RF 789.434-1 , como suplente.\nAnexo I (Número do Documento SEI)\n168127309\nData de Publicação\n05/11/2026",
+  "tipo": "ato",
+  "titulo": "SECRETARIA MUNICIPAL DA FAZENDA - COORDENADORIA DE ADMINISTRAÇÃO - ATOS E DESPACHOS DO COORDENADOR - DESPACHO: Em face dos elementos constantes do processo, em especial os sumariados na manifestação jurídica que subsidia este despacho; com fundamento no caput do art. 74, I da Lei 14.133 de 2021, com",
+  "unidade": "Coordenadoria de Administração",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?irdPWTbQ1Huo9Or5Uct6Ps3EzmCSniliNmEN0HaniS8pcIo0IiCcS5_kG3CxCalj2MwfPy9kV7Q9Yv7EFHSJrZjggGkS6Vj444zMB3RMdgYvrSADLxXstbRbQNJvBzLv",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de hardware de TI pelo poder público, mas de equipamento de rotina, sem finalidade descrita que afete a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Companhia Metropolitana de Habitação comprou uma placa de vídeo profissional por R$ 36.204,46. É um equipamento de informática comum, sem uso descrito para vigilância ou dados pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:03-03:00",
+  "data": "2026-11-16",
+  "documento": "168765123",
+  "edicao": "Ano 71 / 294 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168765123",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorização · doc. 168765123 · Companhia Metropolitana de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "DESPACHO\nÀ vista do constante no Processo SEI nº 7610.2026/0004009-1, AUTORIZO, a aquisição de 01 aceleradora gráfica profissional (GPU), conforme quadro demonstrativo e proposta (168350928), nos termos do inciso II, artigo 29 da Lei nº 13.303/2016. Em decorrência, emita-se a Nota de Empenho no valor de R$ 36.204,46 (trinta e seis mil, duzentos e quatro reais e quarenta e seis centavos), em favor da empresa SISTÉCNICA INFORMÁTICA E SERVIÇOS EIRELI, inscrita no CNPJ 53.249.470/0001-50, onerando a dotação orçamentária nº 83.10.16.482.4001.2.611.33903900.09.1.501.9001.0.\nQUANTIDADE\nDESCRIÇÃO\nVALOR UNITÁRIO\n01 unid.\nPlaca controladora vídeo - PNY VCNRTX5000ADA-PB\nR$ 36.204,46",
+  "tipo": "ato",
+  "titulo": "À vista do constante no Processo SEI nº 7610.2026/0004009-1, AUTORIZO, a aquisição de 01 aceleradora gráfica profissional (GPU), conforme quadro demonstrativo e proposta (168350928), nos termos do inciso II, artigo 29 da Lei nº 13.303/2016. Em decorrência, emita-se a Nota de Empenho no valor de R$ 3",
+  "unidade": "Gerência de Serviço Administrativo",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JVShrAV49d2eC6dWhiUtVSgCAS9U8_y8gPL7Yh2I5ZyzLlB92MHT8JuQpgOgVlrRGG6Zwwn0dG7ez5nyXTGIHt8zxZXXm-S07oXD-N5sLW4GUGPqcX2VqNiBSFhiUrNP",
+  "url_pdf": null,
+  "valor": null
+}

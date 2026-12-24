@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software pelo poder público, mas o documento não mostra função de vigilância, dados pessoais ou atendimento à população, e o valor é modesto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Governo Municipal contratou a empresa MCR Sistemas por R$ 323.995 para comprar licenças de uso de software por 12 meses. O extrato não detalha para que programas serviram nem que dados tratam.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:32-03:00",
+  "data": "2026-11-09",
+  "documento": "168413731",
+  "edicao": "Ano 71 / 286 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licencas de uso"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168413731",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 168413731 · Secretaria de Governo Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n37/2026-SGM\nContratado(a)\nMCR SISTEMAS E CONSULTORIA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n04.198.254/0001-17\nData da Assinatura\n06/11/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nTERMO DE CONTRATO Nº 37/2026-SGM. Processo nº 6011.2026/0002285-0. INTERESSADO: SGM/CAF CONTRATANTE: PREFEITURA DE SÃO PAULO - SECRETARIA DO GOVERNO MUNICIPAL CONTRATADA: MCR SISTEMAS E CONSULTORIA LTDA . OBJETO: Aquisição de licenças de uso de software, conforme condições e exigências estabelecidas no Termo de Referência. VALOR DO CONTRATO: R$ 323.995,00 (trezentos e vinte e três mil novecentos e noventa e cinco reais). Nota de Empenho: 112.474/2026 - SGM. Dotação Orçamentária: 11.20.04.126.4002.2.818.4.4.90.40.00.00.1.500.9001.0 a) - TARSILA AMARAL FABRE GODINHO, Chefe de Gabinete - SGM. b) - MÁRCIA CAETANO DA SILVA, Representante legal - MCR SISTEMAS E CONSULTORIA LTDA. (Empresa).\nData de Publicação\n09/11/2026\nÍntegra do Contrato (Número do Documento SEI)\n168413486",
+  "tipo": "ato",
+  "titulo": "TERMO DE CONTRATO Nº 37/2026-SGM. Processo nº 6011.2026/0002285-0. INTERESSADO: SGM/CAF CONTRATANTE: PREFEITURA DE SÃO PAULO - SECRETARIA DO GOVERNO MUNICIPAL CONTRATADA: MCR SISTEMAS E CONSULTORIA LTDA . OBJETO: Aquisição de licenças de uso de software, conforme condições e exigências estabelecidas",
+  "unidade": "Departamento de Compras, Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?y9L4eOV6n6DnZFehufvfj7Q13mjQX3Bmlk_uKGQDpbTaAps24U7w1jBTGKVqdcYCb3jJ9xY6AdUHSTZMhiNeUG9hwlXkqKRQNU6cnAG-2EYnxgUaxo3cxxhwgpgovPtU",
+  "url_pdf": null,
+  "valor": null
+}

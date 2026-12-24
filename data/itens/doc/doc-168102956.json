@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra rotineira de infraestrutura de escritório, sem vigilância nem dados pessoais, por isso entra no radar só como baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura de Pinheiros prorrogou por 12 meses o contrato de impressoras, manutenção e insumos com a MR Computer, por cerca de R$ 48 mil ao ano. Inclui também um sistema para acompanhar o consumo dos equipamentos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:11-03:00",
+  "data": "2026-11-04",
+  "documento": "168102956",
+  "edicao": "Ano 71 / 282 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168102956",
+  "orgao_autor": "Subprefeitura de Pinheiros",
+  "referencia": "Extrato de Aditamento (NP) · doc. 168102956 · Subprefeitura de Pinheiros",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n016\nContratado(a)\nMR COMPUTER INFORMÁTICA LTDA.,\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n00.495.124/0001-95\nData da Assinatura\n28/10/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\n5º TERMO DE ADITAMENTO - CONTRATO Nº 016/SUB-PI/2023- mantido com a empresa MR COMPUTER INFORMÁTICA LTDA., cujo é CNPJ nº 00.495.124/0001-95, cujo objeto é prestação de serviços de impressão, a partir de impressoras e multifuncionais a serem contratados, incluindo instalação, suporte técnico e manutenção onsite (incluindo peças), além do fornecimento de insumos (toner, cartucho, bastões, cilindros, fusores, papel, etc.) contemplando disponibilização de estoque nas unidades para cumprimento dos níveis de serviços e, por fim, solução de bilhetagem que permita gestão e monitoramento de consumo de parque de equipamentos, para atendimento das diversas unidades da Subprefeitura Pinheiros, para fazer consta sua prorrogação de 12 meses a partir de 01/11/2026, cujo valor anual é R$ 48.071,40 (quarenta e oito mil setenta e um reais e quarenta centavos), acrescido do reajuste quando conhecido o índice, onerando a dotação orçamentária nº 51.10.04.126.4002.2818. 3.3.90.40.00. 00.1.500.9001-0.\nData de Publicação\n04/11/2026\nÍntegra do Contrato (Número do Documento SEI)\n168071743",
+  "tipo": "ato",
+  "titulo": "5º TERMO DE ADITAMENTO - CONTRATO Nº 016/SUB-PI/2023- mantido com a empresa MR COMPUTER INFORMÁTICA LTDA., cujo é CNPJ nº 00.495.124/0001-95, cujo objeto é prestação de serviços de impressão, a partir de impressoras e multifuncionais a serem contratados, incluindo instalação, suporte técnico e manut",
+  "unidade": "Supervisão de Administração e Suprimentos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?EWb1hVzuOfobYxoZ9KVrt92u9hre4uOUSHE_4x1_LAxjQIbM3vN9d16fVAFNONkpVcmXwGP3XQ4OJSXGGxpsu6Z-ZnmVfh4F-SbGdHkRsDrdjtKxrVlN6YAIshweTju0",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de segurança digital e certificação de um sistema público de cadastros contratado de empresa privada, mas é um ato administrativo limitado e de rotina.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Controladoria Geral do Município autorizou um servidor a obter um certificado digital de segurança para o site bcadastros, usado pela prefeitura para cadastros. A medida ocorre sob um contrato com uma empresa privada de segurança digital.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:33-03:00",
+  "data": "2026-11-23",
+  "documento": "169081494",
+  "edicao": "Ano 71 / 300 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital",
+      "seguranca da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169081494",
+  "orgao_autor": "Controladoria Geral do Município",
+  "referencia": "Portaria · doc. 169081494 · Controladoria Geral do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria CGM nº 47/2026\nDelega competências, temporariamente e com finalidade específica, no âmbito da Controladoria Geral do Município.\nDANIEL FALCÃO, Controlador Geral do Município, no uso de suas atribuições legais e visando maior celeridade nos trâmites necessários para o início da utilização do sistema bcadastros,\nRESOLVE:\nArt. 1°. Delegar ao Chefe da Assessoria de Produção de Informações e Inteligência competência para:\nI - adotar as providências necessárias pela Controladoria Geral do Município de São Paulo no período de 90 (noventa) dias junto à autoridade certificadora SERPRO exclusivamente no que diz respeito à emissão do certificado digital SSL (Equipamento A1) referente ao domínio bcadastros.cgm.prefeitura.sp.gov.br, da Controladoria Geral do Município, CNPJ Nº 29.599.447/0001-00, situada à Rua Líbero Badaró, 293, 19º andar CEP 01.009.907, Centro, São Paulo/SP, no âmbito da contratação realizada com a empresa X.DIGITAL BRASIL SEGURANCA DA INFORMACAO LTDA (Contrato N. 19/CGM/2024, Processo 6067.2023/0024803-3), podendo cadastrar, assinar e receber documentos, enfim, resolver quaisquer questões para fins de cumprimento das exigências legais requeridas pela ICP-Brasil sobre a emissão do referido certificado digital.\nArt. 2º Esta Portaria passa a viger a partir da data da publicação.",
+  "tipo": "ato",
+  "titulo": "Delega competências, temporariamente e com finalidade específica, no âmbito da Controladoria Geral do Município.",
+  "unidade": "NÚCLEO DE COOPERAÇÃO TÉCNICA",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?1B5GGzSKfPXFQ9E6GNvUrgxaRoGpTqEPSP8oGPQv9oY1SA4W295oVmW3ziqr9_gE-M4oORK5wDle58VvwzJCato4n_jpYiCOLiK6uy_n_1bsZMNf7hPaNdEoViQKhhSr",
+  "url_pdf": null,
+  "valor": null
+}

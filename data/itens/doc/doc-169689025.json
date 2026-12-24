@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de aluguel de equipamentos de informática comuns para um evento, sem sistema, dado pessoal ou IA envolvidos, por isso a relevância é baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo contratou a Maktub Consulting por R$ 18,5 mil para fornecer computadores e equipe de atendimento no credenciamento do evento Contrata SP para pessoas com deficiência. O serviço dura 30 dias, a partir de 12/11/2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:58-03:00",
+  "data": "2026-11-27",
+  "documento": "169689025",
+  "edicao": "Ano 71 / 306 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169689025",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 169689025 · São Paulo Turismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n072\nContratado(a)\nMaktub Consulting Ltda\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n44.715.517/0001-32\nData da Assinatura\n12/11/2026\nPrazo do Contrato\n30\nTipo do Prazo\nDia\nSíntese (Texto do Despacho)\nEXTRATO DE CONRATO. Processo de compras SEI 7210.2026/0007610-5. Contrato GLC/CLC 072/26. Contratante: São Paulo Turismo S/A. Contratada: Maktub Consulting Ltda. CNPJ: 44.715.517/0001-32. Objeto do Contrato: Prestação de serviços de credenciamento, manuseio e atendimento, mediante disponibilização de equipamentos de informática, incluindo transporte, mão de obra, materiais e acessórios para seu funcionamento em atendimento ao evento: \"CONTRATA SP - PESSOA COM DEFICIÊNCIA 2026'', por um período de 30 (trinta) dias, contados a partir de 12/11/26, com término em 11/12/27. Valor estimado do contrato: R$ 18.500,00. Data da assinatura: 12/11/2026.\nData de Publicação\n27/11/2026\nÍntegra do Contrato (Número do Documento SEI)\n169541933",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE CONRATO. Processo de compras SEI 7210.2026/0007610-5. Contrato GLC/CLC 072/26. Contratante: São Paulo Turismo S/A. Contratada: Maktub Consulting Ltda. CNPJ: 44.715.517/0001-32. Objeto do Contrato: Prestação de serviços de credenciamento, manuseio e atendimento, mediante disponibilização d",
+  "unidade": "Coordenadoria de Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Lq8A-bgWmkGr_o88eaQTkWHc2O4JE3uuejjzEeME_STaOURe1BzqoH0CCXHks3RZrECmCrNnH1B1FyEwXfWFyvBCX82mSEkxeFDiUPEBwRZcxwLUJ15aLinhgmAbtAYs",
+  "url_pdf": null,
+  "valor": null
+}

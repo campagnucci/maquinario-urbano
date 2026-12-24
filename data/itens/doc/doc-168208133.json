@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria uma nova forma digital de compartilhar dados de devedores com cartórios de registro de imóveis, com efeito real mas limitado, sem valor financeiro envolvido.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura autorizou a adesão a um sistema eletrônico que permite enviar certidões de dívida ativa aos cartórios de imóveis. Não há repasse de dinheiro, mas dados de devedores passarão a circular por esse sistema nacional.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:32-03:00",
+  "data": "2026-11-09",
+  "documento": "168208133",
+  "edicao": "Ano 71 / 286 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "inovacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168208133",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "referencia": "Despacho · doc. 168208133 · Procuradoria Geral do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Interessado: Procuradoria Geral do Município de São Paulo\nAssunto: Termo de Adesão ao Módulo de Certidão de Dívida Ativa (MCDA) - SERP.\nDESPACHO 327/PGM.G/2026\nI - À vista dos elementos constantes dos autos, especialmente das manifestações favoráveis da Coordenadoria de Inovação Tecnológica - PGM/CIT 163648901, do Departamento Fiscal - PGM/FISC 167151358 e 167772752, e da Coordenadoria Geral de Gestão e Modernização - PGM/CGGM 168206374, e considerando o disposto no art. 320-R, parágrafo único, do Código Nacional de Normas da Corregedoria Nacional de Justiça, introduzido pelo Provimento CNJ nº 204/2025, AUTORIZO a celebração do Termo de Adesão ao Módulo de Certidão de Dívida Ativa (MCDA), integrante do Sistema Eletrônico dos Registros Públicos (SERP), administrado pelo Operador Nacional do Sistema de Registro Eletrônico de Imóveis (ONR), destinado ao envio eletrônico, à averbação e à autorização de cancelamento de averbações de Certidões de Dívida Ativa perante os Registros de Imóveis.\nII - DESIGNO o Procurador do Município Rogério Steffen, da PGM/FISC.8, como responsável pelo acompanhamento da execução do ajuste, inclusive na condição de Administrador Máster do MCDA, conforme indicação do Departamento Fiscal.\nIII - A formalização do ajuste não envolve transferência de recursos financeiros, e atende à exigência normativa de conveniamento para utilização do referido módulo, integrando as medidas de modernização da cobrança da dívida ativa municipal contempladas no Plano de Atualização dos Sistemas de Dívida Ativa - PASDA, no âmbito do qual deverão ser conduzidas as providências técnicas e operacionais necessárias à sua implementação.\nVI - PUBLIQUE-SE.\nV - Após a assinatura do instrumento, encaminhem-se os autos à PGM/CGGM para adoção das providências necessárias à efetivação da adesão, bem como à PGM/FISC e PGM/CIT para sua implementação, observadas as condições técnicas e operacionais estabelecidas pelo ONR.\nLuciana Sant’Ana Nardi\nProcuradora-Geral do Município de São Paulo",
+  "tipo": "ato",
+  "titulo": "Termo de Adesão ao Módulo de Certidão de Dívida Ativa (MCDA) - SERP.",
+  "unidade": "Coordenadoria Geral de Gestão e Modernização",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?1RU8tmQvPRke_yXxs8kcPL3aBxT-ZhVKfsqB-CL6AIXnLWfXgXttz_NUZJw7uVs7M7k7DfZeYzDyyc8IfidjI5kT647sO9maVPFEtxY2coX54NAn2HLffieIkSaQLTzD",
+  "url_pdf": null,
+  "valor": null
+}

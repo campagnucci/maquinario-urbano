@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar por ser compra de câmeras de vigilância e de controle eletrônico de acesso pelo poder público, ainda que pequena e restrita às salas de servidores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Companhia Metropolitana de Habitação vai comprar câmeras, fechaduras eletrônicas e monitores para proteger as salas de servidores de dados da empresa, por cerca de R$ 16,7 mil. É uma compra pequena e interna, mas envolve câmeras e controle de acesso.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:03-03:00",
+  "data": "2026-11-16",
+  "documento": "168657609",
+  "edicao": "Ano 71 / 294 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "camera*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168657609",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorização · doc. 168657609 · Companhia Metropolitana de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "DESPACHO\nÀ vista do constante no Processo SEI nº 7610.2025/0002749-2, AUTORIZO, a aquisição de equipamentos de monitoramento e segurança, conforme quadro demonstrativo e proposta (168384174), que serão instalados nas salas de servidores, nos termos do inciso II, artigo 29 da Lei nº 13.303/2016. Em decorrência, emita-se a Nota de Empenho no valor de R$ 16.755,00 (dezesseis mil, setecentos e cinquenta e cinco reais), em favor da empresa SISTÉCNICA INFORMÁTICA E SERVIÇOS EIRELI, inscrita no CNPJ 53.249.470/0001-50, onerando a dotação orçamentária nº 83.10.16.122.4001.2.100.3.3.90.30.00.09.1.501.9001.0.\nQUANTIDADE\nDESCRIÇÃO\nVALOR UNITÁRIO\n03 unid.\nMonitor ambiental para datacenters - DCM TECH SE-11\nR$ 3250,00\n03 unid.\nFechadura eletrônica com controle de acesso - INTELBRAS FR 320\nR$ 1.125,00\n03 unid.\nCâmera de segurança - UBIQUITI UVC-G6-BULLET\nR$ 1.210,00",
+  "tipo": "ato",
+  "titulo": "À vista do constante no Processo SEI nº 7610.2025/0002749-2, AUTORIZO, a aquisição de equipamentos de monitoramento e segurança, conforme quadro demonstrativo e proposta (168384174), que serão instalados nas salas de servidores, nos termos do inciso II, artigo 29 da Lei nº 13.303/2016. Em decorrênci",
+  "unidade": "Gerência de Serviço Administrativo",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Lki8PaJGAC9UblGNwOzRDI3ZTD4IYaSJeDEWiNKfDKZjMJgE-LuX6az48SkuE3cCJzpsh2Hmr4wvZ57frftojRyCS1qS4OkHwpsVdVvSm8H7vTIRx9tr6j1HIMNnajw6",
+  "url_pdf": null,
+  "valor": null
+}

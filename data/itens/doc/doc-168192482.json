@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de um contrato de câmeras de vigilância da prefeitura, e a penalidade por falhas nesse serviço mostra como o poder público fiscaliza uma tecnologia de vigilância, embora o efeito seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana decidiu multar em R$ 18,3 mil o consórcio que mantém o sistema de câmeras da cidade, porque parte delas ficou fora do ar em setembro de 2026. A empresa ainda pode apresentar defesa em 15 dias úteis.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:18-03:00",
+  "data": "2026-11-05",
+  "documento": "168192482",
+  "edicao": "Ano 71 / 284 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "camera*",
+      "smart city"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168192482",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Outras (NP) · doc. 168192482 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nPROPOSTA DE APLICAÇÃO DE PENALIDADE\nSíntese (Texto do Despacho)\nI - No exercício das atribuições a mim conferidas, nos termos da Lei nº 8.666/93 e Portaria nº 080/SMSU/2025, à vista dos elementos presentes nos autos SEI 6029.2026/0020652-5, especialmente as manifestações do responsável pelo acompanhamento da execução do Contrato e da Assessoria Jurídica desta Pasta, ACOLHO A PROPOSTA DE APLICAÇÃO DE PENALIDADE consistente na aplicação de pena pecuniária, nos termos da cláusula 10.2.2 do Termo de Contrato nº 032/SMSU/2023 (166667751), referente ao mês de setembro de 2026, em razão da inexecução parcial decorrente da indisponibilidade de câmeras (off-line), no montante de R$ 18.345,68 (dezoito mil trezentos e quarenta e cinco reais e sessenta e oito centavos), conforme demonstrado nos docs. SEI 166670936 e 166870467, a ser aplicada ao CONSÓRCIO SMART CITY SP, inscrito no CNPJ sob o nº 51.604.560/0001-96; II - Fica intimada a empresa acerca da respectiva penalidade, para apresentação de defesa, se assim entender, no prazo de 15 (quinze) dias úteis, a contar da publicação deste despacho no Diário Oficial da Cidade de São Paulo ou do recebimento do e-mail a ser encaminhado à empresa, iniciando-se a contagem do prazo para manifestação da empresa a partir do que ocorrer por último;\nAnexo I (Número do Documento SEI)\n167859711\nData de Publicação\n05/11/2026",
+  "tipo": "ato",
+  "titulo": "I - No exercício das atribuições a mim conferidas, nos termos da Lei nº 8.666/93 e Portaria nº 080/SMSU/2025, à vista dos elementos presentes nos autos SEI 6029.2026/0020652-5, especialmente as manifestações do responsável pelo acompanhamento da execução do Contrato e da Assessoria Jurídica desta Pa",
+  "unidade": "Setor de Publicação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?CDYbK_UZhcf6Ai_BeIHCPNagRF92_4U5KXJc6JceJlyRrJPwRvgxV7MFYxVKu17H_MN_YJANABE1SsXW1y_Aylhfa4ieM5s8Sl2cIXoi4M9AqhuX8-nm-PsUSR29hKUE",
+  "url_pdf": null,
+  "valor": null
+}

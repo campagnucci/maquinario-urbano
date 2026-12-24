@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI de sustentação rotineira, sem detalhes sobre dados pessoais, vigilância ou novos sistemas, por isso entra no radar como baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Procuradoria-Geral do Município prorrogou por três meses um contrato com a Prodam para suporte de tecnologia da informação do próprio órgão. O despacho autoriza o uso de verbas de 2026 para pagar esse período.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:53-03:00",
+  "data": "2026-11-26",
+  "documento": "169553265",
+  "edicao": "Ano 71 / 305 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169553265",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "referencia": "Outras (NP) · doc. 169553265 · Procuradoria Geral do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDESPACHO AUTORIZATÓRIO\nSíntese (Texto do Despacho)\nSEI: 6021.2024/0070335-1 INTERESSADA: Procuradoria Geral do MunicípioOBJETO:Contrato Nº 15/PGM/24 - EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S.A.. Prestação de Serviços Técnicos Especializados de Tecnologia da Informação, para Sustentação e Melhorias de Tecnologia da Informação e Comunicação, para o suporte dos negócios da Procuradoria Geral do Município - PGM, compatíveis com a sua finalidade.OBJETO DO TERMO ADITIVO: Prorrogação por mais 3 meses. Encerramento orçamentário. Autorização da utilização das Notas de Empenho 14.260 e 14.261/26 para o período da prorrogação no exercício de 2026. DESPACHO Nº 1436 /2026 - PGM/CGGMI - Em face dos elementos que instruem o presente, notadamente a manifestação da Divisão de Orçamento e Finanças de doc 169381400, e das disposições do Decreto nº 65.708/2026, que acolho como razões de decidir, no uso das atribuições que me foram conferidas pelo artigo 19, inciso V do Decreto nº 57.263/2016 e pelo artigo 2º incisos I e III da Portaria PGM.G nº 24/17, com a redação que lhe atribuiu a Portaria de nº PGM 71/2023, relativamente ao Contrato nº -15/PGM/2024, firmado com a EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A, inscrita no CNPJ sob nº 43.076.702/0001-61, cujo objeto é a prestação de Serviços Técnicos Especializados para Sustentação e Melhorias de Tecnologia da Informação e Comunicação, para o suporte dos negócios da Procuradoria Geral do Município - PGM, compatíveis com a sua finalidade, previstos na Proposta de Aditivo PA-PGM- 251015-159 (doc. 146453945), AUTORIZO a utilização das Notas de Empenho nº 24.260 e 14.261/2026 para o período da prorrogação no exercício de 2026 para suporte das despesas com a execução do contrato, no prazo de sua vigência, no presente exercício, onerando a dotação nº 21.10.04.126.3024.2.171.3.3.90.40.00.00.1.500.9001.0 do orçamento vigente, e, no próximo exercício, onerando dotação própria, em observância ao princípio da anualidade orçamentária. II - PUBLIQUE-SE, após, encaminhe-se o processo à Divisão de Contabilidade e à Divisão de Compras e Contratos para as demais providências cabíveis.\nAnexo I (Número do Documento SEI)\n169470536\nData de Publicação\n26/11/2026",
+  "tipo": "ato",
+  "titulo": "SEI: 6021.2024/0070335-1 INTERESSADA: Procuradoria Geral do MunicípioOBJETO:Contrato Nº 15/PGM/24 - EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S.A.. Prestação de Serviços Técnicos Especializados de Tecnologia da Informação, para Sustentação e Melhorias de",
+  "unidade": "PGM/CGGM/SAF/Divisão de Compras e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?AtQx6qCD1Zng78EgVM16XjDaghggQ3tovRKd5hpus13jPG1Qx96KTNXtDLF7fn5XfGhIZswTMHyHkp5gI2c_o28GlFf4PE2MbByDEDrrnz4FwMIlkAH77K1XONvBg1zv",
+  "url_pdf": null,
+  "valor": null
+}

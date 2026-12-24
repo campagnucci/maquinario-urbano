@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI nova, mas de infraestrutura interna de rotina, sem uso direto de dados pessoais de moradores nem de vigilância ou IA descritos no ato.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda autorizou a contratação direta, sem licitação, de uma empresa para fornecer equipamentos e serviços para o datacenter do próprio órgão. O contrato tem valor estimado de R$ 754 mil e duração de 60 meses.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:37-03:00",
+  "data": "2026-11-10",
+  "documento": "168418057",
+  "edicao": "Ano 71 / 288 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "datacenter"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168418057",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 168418057 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho autorizatório de contratação direta\nSíntese (Texto do Despacho)\nSECRETARIA MUNICIPAL DA FAZENDA - PROCESSO SEI Nº 6017.2025/0044190-0 - DESPACHO: Em face dos elementos constantes do processo, em especial os consignados no Encaminhamento SF/COADM/DICOM nº 168105272, considerando o fracasso do Pregão Eletrônico nº 47/2026, com fundamento no artigo 75, inciso III, alínea \"a\", da Lei Federal nº 14.133/2021, e em face da competência a mim delegada pela Portaria SF 78/2019:1. AUTORIZO a contratação direta da empresa CONNECT SERVICE - ENGENHARIA E SERVIÇOS LTDA, inscrita no CNPJ nº 41.571.618/0001-99, para aquisição de equipamentos e contratação de serviços para suprir as necessidades do datacenter da Secretaria Municipal da Fazenda, conforme especificações do Termo de Referência em SEI 162390021, pelo período de 60 (sessenta) meses, contados a partir da data de assinatura do contrato, pelo valor global estimado de R$ 754.000,00 (setecentos e cinquenta e quatro mil reais).2. AUTORIZO, ainda, a emissão da respectiva Nota de Empenho, na forma do Decreto Municipal nº 94.904/2026, onerando as dotações orçamentárias nº 17.20.04.126.4002.2.818.4.4.90.52.00.08.1.759.1383.1 e nº 17.20.04.126.4002.2.818.3.3.90.40.00.08.1.759.1383.0, para fazer frente às despesas da contratação.3. INDICO como fiscal titular o servidor Eneas Buriham Junior, RF 688.224-2, e como fiscal suplente o servidor Gustavo Grecchi Sarapo, RF 818.846-7, conforme Informação SF/COTEC/DESOP/DIOPI nº 144074203.4. INDICO como gestor titular o servidor Lincoln de Freitas Almeida, RF 923.744-5, e como gestor suplente o servidor Gesner Batista Ferreira, RF 633.042-8, conforme Encaminhamento SF/COADM/DICOM nº 163868597.Publiquem-se os itens anteriores. Após, encaminhem-se os autos à SF/COADM/DICOM para prosseguimento.\nAnexo I (Número do Documento SEI)\n168245381\nData de Publicação\n09/11/2026",
+  "tipo": "ato",
+  "titulo": "SECRETARIA MUNICIPAL DA FAZENDA - PROCESSO SEI Nº 6017.2025/0044190-0 - DESPACHO: Em face dos elementos constantes do processo, em especial os consignados no Encaminhamento SF/COADM/DICOM nº 168105272, considerando o fracasso do Pregão Eletrônico nº 47/2026, com fundamento no artigo 75, inciso III, ",
+  "unidade": "Equipe",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?564d8n42IIWTy6zmIt7TsTQRM4ZlqgPwdK6zSBeRRfJ09J2YHvIHroHbn0eATdgQ7-BQVrjr2I8geubyhRqox4maha-FTcsfjUxxzF5IrXihXm5BUs2zLKAkjkNfYTao",
+  "url_pdf": null,
+  "valor": null
+}

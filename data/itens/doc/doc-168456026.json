@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de tecnologia pelo poder público, mas se trata de locação rotineira de computadores, sem mudança de regras, dados ou serviços para a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura do Campo Limpo aditou um contrato com a empresa Superdata Tecnologia para alugar equipamentos de informática. O documento não informa valor nem prazo do aditamento.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:37-03:00",
+  "data": "2026-11-10",
+  "documento": "168456026",
+  "edicao": "Ano 71 / 288 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168456026",
+  "orgao_autor": "Subprefeitura do Campo Limpo",
+  "original": {
+    "texto": "LICITAÇÕES E CONTRATOS\nEXTRATO DE TERMO DE ADITAMENTO\nTERMO DE ADITAMENTO nº 001/2026\nTERMO DE CONTRATO nº 015/SUB-CL/LC/2025\nPROCESSO ADMINISTRATIVO nº 6032.2025/0003772-8\nPREGÃO ELETRÔNICO nº 012/2025\nATA DE R.P. N° 007/2025 CIDERSU - CONSÓRCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO REGIONAL SUSTENTÁVEL\nCONTRATANTE: SUBPREFEITURA CAMPO LIMPO\nCONTRATADA: SUPERDATA TECNOLOGIA LTDA\nOBJETO: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM LOCAÇÃO DE EQUIPAMENTOS PARA INFORMÁTICA\nOBJETO DESTE ADITAMENTO: ADITAMENTO CONTRATUAL",
+    "titulo": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM LOCAÇÃO DE EQUIPAMENTOS PARA INFORMÁTICA"
+  },
+  "referencia": "Comunicado · doc. 168456026 · Subprefeitura do Campo Limpo",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "Licitações e contratos\nextrato de termo de aditamento\ntermo de aditamento nº 001/2026\ntermo de contrato nº 015/sub-cl/LC/2025\nprocesso administrativo nº 6032.2025/0003772-8\npregão eletrônico nº 012/2025\nata de r.p. N° 007/2025 cidersu - consórcio intermunicipal para o desenvolvimento regional sustentável\ncontratante: subprefeitura campo limpo\ncontratada: superdata tecnologia ltda\nobjeto: contratação de empresa especializada em locação de equipamentos para informática\nobjeto deste aditamento: aditamento contratual",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada em locação de equipamentos para informática",
+  "unidade": "Unidade de Compras",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?iMozmUuwf-dZpS2yr0dxevmpv0i6F4MgMTXjf67eiOd-tYsKzaRB9Y9PPXuWysbhsx0aOjGeCRfH8xKbSEwqDnUAsJysoEGNYhbF8QBoa0uA-n_05K7k247shx6EJVXh",
+  "url_pdf": null,
+  "valor": null
+}

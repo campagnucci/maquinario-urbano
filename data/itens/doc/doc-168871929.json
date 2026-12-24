@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata-se de compra nova de software de gestão de identidades e de estações de trabalho pelo poder público, o que envolve segurança digital e dados de servidores, mas com alcance interno e limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou por 36 meses licenças de softwares para gerenciar os computadores de seus servidores e controlar o acesso de cada um aos sistemas internos. O contrato custa R$ 1,21 milhão e foi assinado em 13/11/2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:03-03:00",
+  "data": "2026-11-16",
+  "documento": "168871929",
+  "edicao": "Ano 71 / 294 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168871929",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 168871929 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n452026\nContratado(a)\nJGL TECNOLOGIA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n46.039.003/0001-30\nData da Assinatura\n13/11/2026\nPrazo do Contrato\n36\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO CONTRATO Nº 45/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: JGL TECNOLOGIA LTDA CNPJ: 46.039.003/0001-30 OBJETO DO CONTRATO: Fornecimento de licenças perpétuas de softwares Micro Focus/OpenText, contemplando as soluções ZENworks Configuration Management e Identity Manager Standard Edition, com manutenção oficial do fabricante pelo período de 36 (trinta e seis) meses, destinadas à continuidade da gestão centralizada das estações de trabalho e da gestão unificada de identidades corporativas do Tribunal de Contas do Município de São Paulo - TCMSP. VALOR CONTRATUAL: R$ 1.213.023,00 DOTAÇÃO: 10.10.01.126.4002.2818.4490.40 PROCESSO TC/011005/2026 PRAZO DE VIGÊNCIA: 36 (trinta e seis) meses DATA DA ASSINATURA: 13/11/2026\nData de Publicação\n16/11/2026\nÍntegra do Contrato (Número do Documento SEI)\n168871695",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO CONTRATO Nº 45/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: JGL TECNOLOGIA LTDA CNPJ: 46.039.003/0001-30 OBJETO DO CONTRATO: Fornecimento de licenças perpétuas de softwares Micro Focus/OpenText, contemplando as soluções ZENworks Configuratio",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Z7ue7CvYHCRm3HAxs7TmmkqkYvJcsQCznpQlWvJ2DWjQRAex9pkDm7AC_bKnhG84U94flGTrnGetQn1ny5XrpgaRz4Twv9qMSQ6Y1ve9CoCyDok3LZb6WGwbj9rVeEe2",
+  "url_pdf": null,
+  "valor": null
+}

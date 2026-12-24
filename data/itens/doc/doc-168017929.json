@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Drones costumam carregar câmeras e podem gerar imagens da cidade, mas o despacho não traz valor nem especificações, então o alcance real só se confirma no edital.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Subprefeitura do Itaim Paulista autorizou uma compra por dispensa eletrônica de um drone. O texto não mostra o valor nem para que o equipamento será usado, e isso está no anexo.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:18-03:00",
+  "data": "2026-11-05",
+  "documento": "168017929",
+  "edicao": "Ano 71 / 284 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "drone*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168017929",
+  "orgao_autor": "Subprefeitura do Itaim Paulista",
+  "referencia": "Despacho Autorizatório · doc. 168017929 · Subprefeitura do Itaim Paulista",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "DISPENSA ELETRÔNICA Nº: 35/SUB-IT/2026\nProcesso Eletrônico: 6040.2026/0001435-9\nTIPO: MENOR PREÇO TOTAL\nOBJETO: Aquisição de Aeronave Remotamente Pilotada (drone), cujas quantidades, características, especificações técnicas e condições de fornecimento encontram-se descritas no anexo I do Aviso de Dispensa.\nDESPACHO DE AUTORIZAÇÃO DE DISPENSA:\nI. À Vista dos elementos contidos no presente, com fundamento na Lei Federal nº 14.133/21, do Decreto Municipal nº 62.100/2022, Decreto Municipal nº 56.475/2015 e da Lei Complementar nº 123/2006, alterada pela Lei Complementar nº 147/2014, e das demais normas complementares aplicáveis. Aprovo o EDITAL e especificações técnicas juntado ao documento SEI 168017925 e Autorizo a DISPENSA ELETRÔNICA, objetivando a aeronave remotamente pilotada (drone), cujas quantidades, características, especificações técnicas e condições de fornecimento encontram-se descritas no anexo I do Aviso de Dispensa.\nII. Para o processamento do Certame designo o Agente de Contratação Marco Antonio Mendes, RF: 783.222.2, que terá como auxiliares os servidores integrantes da equipe de apoio constituída pela Portaria nº 94/SUB-IT/GAB/2025.\n03 de novembro de 2026.",
+  "tipo": "ato",
+  "titulo": "Aquisição de Aeronave Remotamente Pilotada (drone), cujas quantidades, características, especificações técnicas e condições de fornecimento encontram-se descritas no anexo I do Aviso de Dispensa.",
+  "unidade": "Unidade de Compras",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?DWEnYUOUCvZUSk4sc1gsfjJgE1yAKAINDAXfTMdCHYyqtIYDaV0VtgoFVNc4_uoqbYu7TlVSIdemKDaXBh-N-LCivxkURvxezKh-ovBlZT4l6uvdBLkw0LaR6V_Mk76X",
+  "url_pdf": null,
+  "valor": null
+}

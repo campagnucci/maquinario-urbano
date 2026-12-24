@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de tecnologia pelo poder público, mas se trata de hardware comum de escritório, sem efeito direto sobre os direitos ou dados de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Cidade Tiradentes fez um pregão para comprar 20 discos de armazenamento SSD para renovar os computadores do próprio órgão. É uma compra de equipamento de informática de rotina, sem uso de dados pessoais ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:23-03:00",
+  "data": "2026-11-06",
+  "documento": "168293889",
+  "edicao": "Ano 71 / 285 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168293889",
+  "orgao_autor": "Subprefeitura Cidade Tiradentes",
+  "referencia": "Ata da Licitação (NP) · doc. 168293889 · Subprefeitura Cidade Tiradentes",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Ata da Licitação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nATA DA REALIZAÇÃO DO PREGÃO ELETRÔNICO Nº 925071 11/2026 - UASG 925071 - PROCESSO: 6035.2026/0001413-0 - CRITÉRIO DE JULGAMENTO: MENOR PREÇO - OBJETO:Aquisição de 20 (vinte) Unidades de Estado Sólido (SSD), padrão M.2 2280, interface PCI Express, protocolo NVMe, com capacidade mínima de 250 GB, novas e de primeiro uso, destinadas à modernização e manutenção do parque de informática da Subprefeitura Cidade Tiradentes., conforme especificações constantes do Anexo I deste Edital.Nos Termos de Julgamento emitido pelo sistema compras.gov.br, referente ao Pregão Eletrônico nº 900011/SUB-CT/2026 - Processo Eletrônico nº : 6035.2026/0001413-0 encontra-se na íntegra disponível através do documento SEI nº 168263825 disponível no endereço www.gov.br/compras/pt-br - UASG 925071.RECURSOSDecorrido o prazo estabelecido para manifestação de intenção de recurso, houve interposição da empresa:68.210.259/0001-09 - 68.210.259 RITA ALVES SAMPAIO - Prazos Recursos e contrarrazões - Data limite para recursos: 10/11/2026 - Data limite para contrarrazões: 13/11/2026 - Data limite para decisão:03/12/2026\nAnexo I (Número do Documento SEI)\n168263825\nData de Publicação\n06/11/2026",
+  "tipo": "ato",
+  "titulo": "ATA DA REALIZAÇÃO DO PREGÃO ELETRÔNICO Nº 925071 11/2026 - UASG 925071 - PROCESSO: 6035.2026/0001413-0 - CRITÉRIO DE JULGAMENTO: MENOR PREÇO - OBJETO:Aquisição de 20 (vinte) Unidades de Estado Sólido (SSD), padrão M.2 2280, interface PCI Express, protocolo NVMe, com capacidade mínima de 250 GB, nova",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Q8VwRXfHCNs8-3ITq8VsjxADHx89EZ1heewOTTQReQw4IjFssMfLTJa1-_5XxuGH8aKkJokex0FKWA4CDgxCWhWk2vaHJIX11NkMAQhhGSBZoZKQjC1y_t6XRUvrvw50",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata-se de compra de tecnologia de segurança digital para a infraestrutura da prefeitura, com efeito real, mas limitado, sobre os sistemas do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda vai abrir uma licitação para comprar equipamentos e licenças de firewall, que funcionam como barreira de proteção da rede de computadores da prefeitura. O pacote inclui instalação e manutenção por 36 meses.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:10-03:00",
+  "data": "2026-11-17",
+  "documento": "168856775",
+  "edicao": "Ano 71 / 295 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "hardware",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168856775",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 168856775 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatório de Abertura de Licitação\nSíntese (Texto do Despacho)\nSECRETARIA MUNICIPAL DA FAZENDA - ATOS E DESPACHOS DO CHEFE DE GABINETE - PROCESSO: 6017.2026/0068864-8 - OBJETO: Aquisição de equipamentos firewall PA-560 (incluindo instalação), créditos de licenciamento para firewalls virtuais modelo VM-Series em nuvem e renovação de licença e suporte para o software de gerência centralizada Panorama, com plano de manutenção (subscrição e/ou garantia de hardware e software) por 36 (trinta e seis) meses, conforme condições e exigências estabelecidas no Termo de Referência.DESPACHO: I - AUTORIZO, obedecidas as formalidades legais, na modalidade PREGÃO ELETRÔNICO.\nAnexo I (Número do Documento SEI)\n168786581\nData de Publicação\n16/11/2026",
+  "tipo": "ato",
+  "titulo": "SECRETARIA MUNICIPAL DA FAZENDA - ATOS E DESPACHOS DO CHEFE DE GABINETE - PROCESSO: 6017.2026/0068864-8 - OBJETO: Aquisição de equipamentos firewall PA-560 (incluindo instalação), créditos de licenciamento para firewalls virtuais modelo VM-Series em nuvem e renovação de licença e suporte para o soft",
+  "unidade": "Divisão de Compras e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?QgLNC7PAFPiw0U4LXq2jF1vc0g95Z6Eln6X4sc3IBuLWw0Xp81VPHa2KmpVkI7ags7tOXPDU7kFsRa3tvf5GQccgq_5c561qWjO0wEwW0L1NrmBcY0SXSC5OKSy5unHE",
+  "url_pdf": null,
+  "valor": null
+}

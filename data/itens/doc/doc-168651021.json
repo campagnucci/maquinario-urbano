@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Trata da fiscalização de um contrato de câmeras com análise automatizada de imagens da cidade, o que é tema central do observatório, embora seja um ato de designação de rotina.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana nomeou um servidor para fiscalizar o contrato com a empresa Consórcio Smart City SP. O contrato é para instalar câmeras de videomonitoramento com análises automáticas na cidade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:51-03:00",
+  "data": "2026-11-12",
+  "documento": "168651021",
+  "edicao": "Ano 71 / 290 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "camera*",
+      "videomonitoramento",
+      "smart city"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168651021",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Outras (NP) · doc. 168651021 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDesignação de Gestor\nSíntese (Texto do Despacho)\nInteressado: Secretaria Municipal de Segurança Urbana.Assunto: Designação de Gestor. DESPACHO I - De acordo com as atribuições legais a mim conferidas, nos termos do artigo 121 do Decreto Municipal 62.100/22, DESIGNO os servidores abaixo descritos para atuarem na fiscalização e acompanhamento do Termo de Contrato nº 032/SMSU/2023, firmada com a empresa CONSORCIO SMART CITY SP, inscrita no CNPJ sob o nº 51.604.560/0001-96, que tem por objeto o cujo objeto é a contratação de Serviço para implantação de videomonitoramento através câmeras com analíticos, para visualização via plataforma web, contendo sistemas gerenciais de operação, que possibilite a integração com outros sistemas, com fornecimento de toda a estrutura, equipamentos e mão-de-obra necessária conforme quantidades e exigências. Gestor do contrato: Silvio Conceicao Thome - RF 845.884-7.\nAnexo I (Número do Documento SEI)\n167845210\nData de Publicação\n12/11/2026",
+  "tipo": "ato",
+  "titulo": "Interessado: Secretaria Municipal de Segurança Urbana.Assunto: Designação de Gestor. DESPACHO I - De acordo com as atribuições legais a mim conferidas, nos termos do artigo 121 do Decreto Municipal 62.100/22, DESIGNO os servidores abaixo descritos para atuarem na fiscalização e acompanhamento do Ter",
+  "unidade": "Setor de Publicação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?rUvdV2F-Umz0UeVuENhnIKwmCcdaroDMfS4O-x9ObtlQo7CLVh5vGRfNAE5lcvhXziF2298XvPm3Ie11GsCWN81MlLnqIw4AaGVWhTpaJXWoyBccnY3KEV6SIrx5sfpa",
+  "url_pdf": null,
+  "valor": null
+}

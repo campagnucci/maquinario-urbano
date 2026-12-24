@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de TI, mas se trata de renovação de suporte de infraestrutura de rotina, sem mudança nas regras, na vigilância ou nos dados pessoais dos cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda prorrogou por 12 meses, até novembro de 2027, o contrato de suporte de hardware e software do armazenamento de dados do seu datacenter. O aditivo custa R$ 936 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:16-03:00",
+  "data": "2026-11-18",
+  "documento": "169008892",
+  "edicao": "Ano 71 / 296 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "informatica",
+      "hardware",
+      "datacenter"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169008892",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Extrato de Aditamento (NP) · doc. 169008892 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\nSF 21/2025\nContratado(a)\nCOMPWIRE INFORMÁTICA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n01.181.242/0002-72\nData da Assinatura\n12/11/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO ADITIVO 02 AO CONTRATO SF 21/2025 PROCESSO: 6017.2025/0026259-2 OBJETO: Contratação de serviços de prestação de suporte de Hardware e Software para Storage em funcionamento no Datacenter da Secretaria Municipal da Fazenda, conforme especificações do Termo de Referência. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: COMPWIRE INFORMÁTICA LTDA, CNPJ nº 01.181.242/0002-72 OBJETO DO ADITAMENTO: Prorrogação contratual DOTAÇÃO A SER ONERADA: 17.20.04.126.4002.2818.3.3.90.40.00.08.1759.1383 e 17.10.04.126.4002.2.818.3.3.90.40.00.01.2.754.1911 VALOR DO ADITAMENTO: R$ 936.000,00 (novecentos e trinta e seis mil reais). DATA DA ASSINATURA: 12/11/2026 INÍCIO VIGÊNCIA: 14/11/2026 TÉRMINO VIGÊNCIA: 13/11/2027 Termo Aditivo assinado (168847075).\nData de Publicação\n18/11/2026\nÍntegra do Contrato (Número do Documento SEI)\n168847075",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO ADITIVO 02 AO CONTRATO SF 21/2025 PROCESSO: 6017.2025/0026259-2 OBJETO: Contratação de serviços de prestação de suporte de Hardware e Software para Storage em funcionamento no Datacenter da Secretaria Municipal da Fazenda, conforme especificações do Termo de Referência. CONTRATANTE:",
+  "unidade": "Equipe",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3HxonFAQcESiB1HfT4ZhhTGVQAvNdUbBU5-Ien3df0V2WWcxDhB-1DnsAVYAmwNXvTWjAtkHmYjBqN0rXkTb7UVN6LsqCj1gphKUdUYdIUPr2DlwssC3FCT8xglF36qS",
+  "url_pdf": null,
+  "valor": null
+}

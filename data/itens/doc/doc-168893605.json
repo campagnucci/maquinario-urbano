@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar por ser uma compra pública ligada a inteligência artificial, mesmo sendo apenas uma vaga de curso e sem efeito direto sobre os moradores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda chamou uma empresa para assinar contrato de uma vaga em um curso sobre como criar e colocar em funcionamento agentes de inteligência artificial. É uma compra pequena, de capacitação, sem sistema novo para o público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:03-03:00",
+  "data": "2026-11-16",
+  "documento": "168893605",
+  "edicao": "Ano 71 / 294 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168893605",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Comunicado (NP) · doc. 168893605 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Comunicado (NP)",
+  "texto": "SECRETARIA MUNICIPAL DA FAZENDA\nDIVISÃO DE COMPRAS E CONTRATOS - DICOM\nCOMUNICADO SF/COADM/DICOM 03/2026\nPROCESSO SEI Nº 6017.2026/0057299-2\nASSUNTO: Convocação para assinatura do TERMO DE CONTRATO SF 24/2026\nOBJETO: Contratação de 01 (uma) vaga para o curso Construção e Deploy de Agentes de IA, conforme condições e exigências estabelecidas no Termo de Referência nº 29/2026.\nFica a SUCESSO TECNOLOGIA E INFORMAÇÃO LTDA, CNPJ 13.183.890/0001-66, CONVOCADA para assinar o referido termo no prazo de 05 (cinco) dias úteis, contados desta publicação.",
+  "tipo": "ato",
+  "titulo": "Contratação de 01 (uma) vaga para o curso Construção e Deploy de Agentes de IA, conforme condições e exigências estabelecidas no Termo de Referência nº 29/2026.",
+  "unidade": "Equipe",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?N68ezZkQvI9ooqvirLDrcBUDXn7eOqPFDKQ5Vis2_jweYzzmi-ssp5sS_gRzfgODAMdkcV8tkv1vqPbQKKs0ELqYUWpRdFV_sbdFbmRizV-Iq35irhg6QiS61LXt_nFh",
+  "url_pdf": null,
+  "valor": null
+}

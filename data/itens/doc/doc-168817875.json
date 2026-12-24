@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "O contrato usa biometria e rastreia medicamentos ligados a pacientes em um sistema de saúde digital, o que envolve dados pessoais sensíveis, mas em escala limitada e como renovação.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde prorrogou por seis meses o aluguel de dispensários eletrônicos que guardam e entregam remédios para prevenção de HIV (PrEP e PEP), com leitura biométrica e QR code. Os equipamentos ligam a retirada de cada medicamento à prescrição e ao paciente.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:03-03:00",
+  "data": "2026-11-16",
+  "documento": "168817875",
+  "edicao": "Ano 71 / 294 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "computador*",
+      "automatizad*",
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168817875",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato de Aditamento (NP) · doc. 168817875 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n050/2026/SMS-1/CONTRATOS\nContratado(a)\nHOSPLOG LOGÍSTICA LTDA.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n32.240.883/0001-01\nData da Assinatura\n12/11/2026\nPrazo do Contrato\n6\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO ADITIVOExtrato - Processo 6018.2026/0019991-0 - Termo Aditivo nº 01/2026 ao Termo de Contrato nº 050/2026/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 12/11/2026. Contratada: HOSPLOG LOGÍSTICA LTDA., CNPJ nº 32.240.883/0001-01. Vigência: 05/11/2026 a 05/05/2027. Objeto do contrato: contratação de empresa especializada para locação sob demanda de 05 dispensários eletrônicos com nichos personalizados para armazenamento e dispensação controlada de medicamentos, computador embarcado com monitor touch, leitor biométrico e leitor de qrcode, acionamento por prescrição via qrcode e biometria, integração nativa e simultânea com os sistemas de gestão de estoque e prescrição da contratante, controle automatizado de níveis mínimos de estoque, rastreabilidade completa dos itens vinculada à prescrição e ao paciente, geração automática de relatórios detalhados e requisições, operação remota, sistema de backup e recuperação de desastres, além de certificações para distribuição automatizada de medicamentos prep e pep prescritos eletronicamente pela Coordenadoria de IST/AIDS no Município de São Paulo. Objeto do aditamento: Prorrogado da vigência do contrato emergencial, pelo período de 6 (seis) meses a partir de 05/11/2026, com inclusão de cláusula resolutiva. Valor totaL: R$ 556.415,94 (quinhentos e cinquenta e seis mil e quatrocentos e quinze reais e noventa e quatro centavos). Nota de empenho nº: 115138/2026 no valor de R$ 170.015,98. Dotação orçamentária: 84.10.10.304.4015.2.523.3.3.90.39.00.00.1.500.9001.0.\nData de Publicação\n16/11/2026\nÍntegra do Contrato (Número do Documento SEI)\n168803763",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO ADITIVOExtrato - Processo 6018.2026/0019991-0 - Termo Aditivo nº 01/2026 ao Termo de Contrato nº 050/2026/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 12/11/2026. Contratada: HOSPLOG LOGÍSTICA LTDA., CNPJ nº 32.240.883/000",
+  "unidade": "Setor de Publicação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?lso1tlmufNSYk_Cvy4tmWbdwg1oLI_R9JCOX3IgPeOBNvcnNruBVMh8g2-fAZKdSv-bdOd3kCz3A2FuOcAKJWPu-3jW6Oh5m0uGLkHfga9_MKaCKCS3jekRkbZogCsGH",
+  "url_pdf": null,
+  "valor": null
+}

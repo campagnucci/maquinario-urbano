@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Trata-se de uma compra pública de tecnologia de saúde com componente de software, mas é uma ata de registro de preços sem valor informado e sem sinais de coleta ou compartilhamento de dados de pacientes.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde registrou preços para fornecer kits de insulina com um sistema automatizado de gestão de insulina e sensores de glicose, usados em atendimentos decorrentes de ações judiciais. O extrato não informa valores nem quantidades, e a compra é de equipamentos de saúde, não de dados pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:18-03:00",
+  "data": "2026-11-05",
+  "documento": "168231126",
+  "edicao": "Ano 71 / 284 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "automatizad*",
+      "sensor*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168231126",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato de Ata de Registro de Preço (NP) · doc. 168231126 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Ata de Registro de Preço (NP)",
+  "texto": "Principal\nNúmero do Contrato\n772/2026-SMS-G\nContratado(a)\nALLIANCE PHARMA LTDA.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n52.181.411/0001-24\nData da Assinatura\n26/10/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nPROCESSO: 6018.2026/0101608-8SECRETARIA MUNICIPAL DE SAÚDESetor de Atas de Registro de PreçosRua Dr. Siqueira Campos, nº 172, 5.º andar - Bairro Liberdade - São Paulo/SP - CEP 01509-020Telefone: (11) 5461-8887 COMUNICADO DE EXTRATO DE ATA DE REGISTRO DE PREÇOS Processo 6018.2026/0101608-8Pregão 475/2026/SMS.GObjeto: REGISTRO DE PREÇOS PARA O FORNECIMENTO DE INSUMOS PARA DIABÉTICOS DE AÇÃO JUDICIAL: KIT INICIAL TOUCHCARE NANO - SISTEMA AUTOMATIZADO DE GESTÃO DE INSULINA (SY-201) E SENSORES DE GLICOSE MD3658 Comunicamos a publicidade da Ata de Registro de Preços/Extrato:772/2026/SMS.G - sei n° 168220626 / sei nº 168220770\nData de Publicação\n05/11/2026\nÍntegra do Contrato (Número do Documento SEI)\n168220626",
+  "tipo": "ato",
+  "titulo": "PROCESSO: 6018.2026/0101608-8SECRETARIA MUNICIPAL DE SAÚDESetor de Atas de Registro de PreçosRua Dr. Siqueira Campos, nº 172, 5.º andar - Bairro Liberdade - São Paulo/SP - CEP 01509-020Telefone: (11) 5461-8887 COMUNICADO DE EXTRATO DE ATA DE REGISTRO DE PREÇOS Processo 6018.2026/0101608-8Pregão 475/",
+  "unidade": "Setor de Publicação - Suprimentos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?eEPCJMvu3tRpZF10qm8sZJ4mrNh5Qe1eIlfZeYW6KQUmUYse2xrnhm4krAzEB_XgOZ21e-as2BRO5boRC5krzCJiUMpapdm6pbXW0hhp_QySQVudQ8YtIMFjEoTOu_UI",
+  "url_pdf": null,
+  "valor": null
+}

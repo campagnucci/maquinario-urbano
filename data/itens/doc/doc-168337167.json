@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "educação"
+    ],
+    "justificativa": "É uma compra de computadores pela prefeitura para a educação, mas sem componente de dados, vigilância ou sistemas, por isso a relevância é baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Educação abriu consulta pública para contratar empresa que fornecerá notebooks, com suporte técnico e garantia. Um cidadão fez uma sugestão, e a prefeitura respondeu em documento anexo.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:32-03:00",
+  "data": "2026-11-09",
+  "documento": "168337167",
+  "edicao": "Ano 71 / 286 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "suporte tecnico",
+      "notebook*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168337167",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Ata da Consulta (NP) · doc. 168337167 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Ata da Consulta (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nCONSULTA PÚBLICA Nº 90013/SME/2026 - PROCESSO ELETRÔNICO: 6016.2026/0117874-5 - OBJETO: Consulta Pública - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE NOTEBOOKS, INCLUINDO SERVIÇOS DE SUPORTE TÉCNICO E GARANTIA, para atendimento às demandas da Secretaria Municipal de Educação da Prefeitura Municipal de São Paulo, conforme condições, quantidades, exigências e especificações estabelecidas no Termo de Referência e em seus anexos. - Em resposta a sugestão do Munícipe Sr. Gabriel da Silva, informamos que os esclarecimentos prestados se encontram em documento SEI nº 168314069, anexo a este comunicado.\nArquivo (Número do Documento SEI)\n168314069",
+  "tipo": "ato",
+  "titulo": "CONSULTA PÚBLICA Nº 90013/SME/2026 - PROCESSO ELETRÔNICO: 6016.2026/0117874-5 - OBJETO: Consulta Pública - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE NOTEBOOKS, INCLUINDO SERVIÇOS DE SUPORTE TÉCNICO E GARANTIA, para atendimento às demandas da Secretaria Municipal de Educação da Prefei",
+  "unidade": "Núcleo de Licitação e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?MScYqyewMUuhFfotGMq1BmH_ovzNdUa5Aqw_jiryiMjPQSTMMxaWAAfqE-YPMfk0H6juJNldXOsQ2vpENES3hqRX9D4a_OwiNhoF5ken7GGx61Pq_zlwlQGjfxIwXY6l",
+  "url_pdf": null,
+  "valor": null
+}

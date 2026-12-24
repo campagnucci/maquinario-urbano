@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de software pelo poder público municipal, mas se limita a licenças de programa comum de projeto, sem vigilância, dados pessoais ou IA.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo contratou a Frazillio por 12 meses para usar 3 licenças do AutoCAD, um programa de desenho técnico. O valor estimado é de R$ 27.750,00.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:56-03:00",
+  "data": "2026-11-13",
+  "documento": "168791450",
+  "edicao": "Ano 71 / 292 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168791450",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 168791450 · São Paulo Turismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n068\nContratado(a)\nFrazillio Soluções de Tecnologia Ltda\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n00.510.077/0001-01\nData da Assinatura\n10/11/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE CONTRATO. Processo de compras SEI 7210.2026/0006707-6. Contrato GLC/CLC 068/26. Contratante: São Paulo Turismo S/A. Contratada: Frazillio Soluções de Tecnologia Ltda. CNPJ: 00.510.077/0001-01. Objeto do Contrato: Contrato de aquisição de 3 (três) licenças de autocad, por um período de 12 (doze) meses, contados a partir de 10/11/26, com término em 09/11/2027. Valor estimado do contrato: R$ 27.750,00. Data da assinatura: 10/11/2026.\nData de Publicação\n13/11/2026\nÍntegra do Contrato (Número do Documento SEI)\n168381128",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE CONTRATO. Processo de compras SEI 7210.2026/0006707-6. Contrato GLC/CLC 068/26. Contratante: São Paulo Turismo S/A. Contratada: Frazillio Soluções de Tecnologia Ltda. CNPJ: 00.510.077/0001-01. Objeto do Contrato: Contrato de aquisição de 3 (três) licenças de autocad, por um período de 12 ",
+  "unidade": "Coordenadoria de Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Gs7rzwb5pHhfSn3B26Z3BRgH3EHXx1JjtQq-itqvm9vOvszEipjvshgUlQnjBeu3_CG4nA9rZISNqj-uvyzPDISoeHT5lfnv4BZngSioS2qRqc8GXL-uMsQyoRpZcHmM",
+  "url_pdf": null,
+  "valor": null
+}

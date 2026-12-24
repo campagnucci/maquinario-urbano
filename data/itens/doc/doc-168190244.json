@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar como compra de tecnologia pelo poder público, mas é telefonia comum, sem efeito direto sobre direitos ou dados de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Fundação Paulistana de Educação e Tecnologia prorrogou por um ano o contrato de telefonia fixa das unidades da Prefeitura, no valor de cerca de R$ 60 mil. É infraestrutura de rotina de telefonia, sem uso de dados pessoais ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:18-03:00",
+  "data": "2026-11-05",
+  "documento": "168190244",
+  "edicao": "Ano 71 / 284 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168190244",
+  "orgao_autor": "Fundação Paulistana de Educação e Tecnologia",
+  "referencia": "Extrato · doc. 168190244 · Fundação Paulistana de Educação e Tecnologia",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo nº 8110.2025/0000840-9 - Termo Aditivo nº 01 ao Contrato nº Nº 07/FPTEC/2025.\nContratante: Fundação Paulistana de Educação e Tecnologia.\nData de Assinatura: 14/10/2026\nContratada: CONSÓRCIO ALGAR TELECOM E MÉTODO 90005/2025, inscrita no CNPJ nº 61.305.528/0001-63\nDO OBJETO DO CONTRATO: Prestação de Serviço Telefônico Fixo Comutado (STFC), por meio de entroncamentos SIP e serviços de discagem direta a ramal (DDR), serviços estes destinados ao tráfego de chamadas locais, de longa distância nacional e de longa distância internacional, entre as unidades da Prefeitura do Município de São Paulo (PMSP) e a rede pública de telefonia, com fornecimento de Central de Comunicação de Voz Híbrida, com DDR, em regime de locação, com serviço de instalação, gerenciamento e manutenção, visando atender às unidades da PMSP, em concordância com os normativos publicados pela ANATEL/UITT, cujas características e especificações técnicas encontram-se descritas no Anexo II do edital do Pregão Eletrônico Nº 90005/2025-COBES.\nFundamento Legal: Lei nº 14.133/2021 e Decreto Municipal nº 62.100/2022.\nElemento de Despesa: 80.10.12.122.4001.2.100.3.3.90.39.00.00.1.500.9001.0 e 80.10.12.363.4012.2.881.33903000.00.1.500.9006.0\nValor Total: O valor global da contratação será de R$ 59.838,12 (cinquenta e nove mil oitocentos e trinta e oito reais e doze centavos)\nVigência da Prorrogação do Termo de Contrato: 15/10/2026 à 14/10/2027.",
+  "tipo": "ato",
+  "titulo": "Contratante: Fundação Paulistana de Educação e Tecnologia.",
+  "unidade": "Núcleo Administrativo",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?RpHbkyg9Y_68mNWEs79TNcLqmz3wSEhpDQTaxe2SnQhjRFuEuOVGFBdL5IQl1RwKb4VJrLMTBOKein_sSAWy9Ydap5tVMuu4fbKNrMMcMMFs1_1CbHt1h-ECLykQ31wz",
+  "url_pdf": null,
+  "valor": null
+}

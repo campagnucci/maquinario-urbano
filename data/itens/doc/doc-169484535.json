@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de serviços de TI pelo poder público, mas o valor é baixo e o ato é um pagamento de rotina sem mudança relevante para a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura autorizou o pagamento de R$ 1.061,61 à PRODAM, empresa municipal de tecnologia, como compensação por contratos de sistemas e infraestrutura de TI. É um pagamento pequeno e de rotina, sem detalhes sobre o que foi feito.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:58-03:00",
+  "data": "2026-11-27",
+  "documento": "169484535",
+  "edicao": "Ano 71 / 306 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao",
+      "manutencao de sistema*",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169484535",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho Autorizatório · doc. 169484535 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Interessadas: Coordenadoria de Tecnologia da Informação e Comunicação, da Secretaria Municipal de Gestão (SEGES/COTIC) / Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP S/A.\nAssunto: Contratação de serviços de desenvolvimento, melhoramento e manutenção de sistemas de informação e infraestrutura de tecnologia da informação e comunicação. Compensação financeira.\nDespacho Autorizatório\nI. À vista dos elementos constantes deste processo, em especial as manifestações de SEGES/CAF/DGESC (SEI nº 169480105), com fundamento na Lei Federal nº 14.133/2021 e no exercício da competência a mim delegada pelo artigo 2º, do Decreto Municipal nº 62.100/2022, AUTORIZO a emissão de Nota de Reserva e Nota de Empenho no valor de R$ 1.061,61 (um mil sessenta e um reais e sessenta e um centavos), onerando a dotação 13.10.04.126.4001.2171.3.3.90.40.00.00.1.500.9001.0., em favor da Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP S/A, inscrita no CNPJ sob nº 43.076.702/0001-61, para pagamento de compensação financeira, relacionado aos contratos 17/SEGES/2023 e 24/SEGES/2025;\nII. Consequentemente, AUTORIZO, também, a liquidação e pagamento no valor de R$ 1.061,61 (um mil sessenta e um reais e sessenta e um centavos) em favor da empresa supracitada referente à compensação financeira tratada no presente processo;\nIII. Publique-se. Após encaminhem os autos à SEGES/CAF/DOF para emissão da Nota de Reserva e Nota de Empenho e posterior liquidação e pagamento",
+  "tipo": "ato",
+  "titulo": "Contratação de serviços de desenvolvimento, melhoramento e manutenção de sistemas de informação e infraestrutura de tecnologia da informação e comunicação. Compensação financeira.",
+  "unidade": "Núcleo de Gestão de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-CE-XvG2Jb4AWRGdbg7-W4vxDDEQfbHfYZMrGwxpdW9GC2uDLY8YvAdz0NJjd_zMNvr_V0Wzf4cz2PrsgGZ94SWBIM9v8Ff0Ap7E5jfWctQdyEVXHGxco7EUXGOaTZ-S",
+  "url_pdf": null,
+  "valor": null
+}

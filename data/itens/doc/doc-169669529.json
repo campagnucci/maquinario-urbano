@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI feita por empresa pública municipal, e o firewall é um componente de segurança digital que protege a rede do órgão.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Parcerias está pesquisando preços para contratar por 12 meses uma internet de alta velocidade (500 Mbps) com firewall, incluindo equipamentos e suporte. Empresas interessadas devem enviar propostas até 7 de dezembro de 2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:58-03:00",
+  "data": "2026-11-27",
+  "documento": "169669529",
+  "edicao": "Ano 71 / 306 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169669529",
+  "orgao_autor": "São Paulo Parcerias S/A",
+  "referencia": "Comunicado (NP) · doc. 169669529 · São Paulo Parcerias S/A",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Comunicado (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nAVISO - PESQUISA DE PREÇOS. A São Paulo Parcerias S.A., sociedade de economia mista integrante da Administração Indireta do Município de São Paulo, CNPJ 11.702.587/0001-05, torna público, para ciência dos interessados, que está realizando PESQUISA DE PREÇOS para a implementação, operação e manutenção de um link de acesso síncrono e dedicado à internet com velocidade de 500Mbps (quinhentos megabits por segundo), com firewall, incluindo o fornecimento dos equipamentos necessários à execução do serviço e suporte técnico, pelo período de 12 (doze) meses. O Termo de Referência com as especificações da contratação encontra-se disponível no site da SPP (https://www.spparcerias.com.br/fornecedores). Os interessados deverão enviar a proposta comercial para o e-mail compras@spparcerias.com.br, até o dia 07/12/2026. Eventuais prorrogações de prazo para envio de orçamento serão informadas no site.\nAnexo I (Número do Documento SEI)\n169668998\nData de Publicação\n27/11/2026",
+  "tipo": "ato",
+  "titulo": "AVISO - PESQUISA DE PREÇOS. A São Paulo Parcerias S.A., sociedade de economia mista integrante da Administração Indireta do Município de São Paulo, CNPJ 11.702.587/0001-05, torna público, para ciência dos interessados, que está realizando PESQUISA DE PREÇOS para a implementação, operação e manutençã",
+  "unidade": "Núcleo de Aquisições de Bens e Serviços",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ynSMBzaY6ww9mhpGx-BHwmc24wC4QN8RwHW8WwFPZTigTeT4_OLoZnnjwmP1-F3N7ghPSF4m8aXtyvp7kT9OfrfZB3P6OadYUHgk-WLHR3jC9sbPzb04JOuWUXgFMY2m",
+  "url_pdf": null,
+  "valor": null
+}

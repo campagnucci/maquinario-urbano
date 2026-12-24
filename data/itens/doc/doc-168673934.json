@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI do poder público, mas se trata de material e software de manutenção rotineira, sem mudança em dados, vigilância ou serviços para a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Pessoa com Deficiência contratou por dispensa de licitação R$ 2.190,50 em acessórios e programas de informática, como gaveta para HD, conectores de rede e alicate. São ferramentas de manutenção do dia a dia, sem novidade para o público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:50-03:00",
+  "data": "2026-11-12",
+  "documento": "168673934",
+  "edicao": "Ano 71 / 290 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "aplicativo*",
+      "informatica",
+      "tecnologia da informacao",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168673934",
+  "orgao_autor": "Secretaria Municipal da Pessoa com Deficiência",
+  "referencia": "Extrato · doc. 168673934 · Secretaria Municipal da Pessoa com Deficiência",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo nº 6065.2026/0000824-0\nContrato/Notas de Empenho nº 116.303/2026 e 116.598/2026.\nContratante: Secretaria Municipal da Pessoa com Deficiência - CNPJ nº 08.082.743/0001-60.\nContratada: SISTÉCNICA INFORMÁTICA E SERVIÇOS EIRELI - CNPJ nº 53.249.470/0001-50\nData de Assinatura: 11/11/2026.\nVigência: 11/11/2026 a 11/01/2027.\nObjeto: Aquisição de acessórios, ferramentas e software de informática, destinados ao suporte técnico, à manutenção de equipamentos e à infraestrutura de tecnologia da informação, contemplando gaveta Dock Station, aplicativo para espelhamento de SSD e HD, alicate para crimpagem e conectores RJ45 vazados.\nProcedimento: Contratação nº 72/2026 - Dispensa de Licitação\nFundamento Legal: Artigo 75, inciso II, da Lei Federal nº 14.133/2021\nValor Total: R$ 2.190,50 (dois mil cento e noventa reais e cinquenta centavos).\nDotações orçamentárias: 36.10.14.122.4001.2100.33903000.00.1500.9001.0 e 36.10.14.122.4001.2100.44905200.00.1500.9001.1.",
+  "tipo": "ato",
+  "titulo": "Aquisição de acessórios, ferramentas e software de informática, destinados ao suporte técnico, à manutenção de equipamentos e à infraestrutura de tecnologia da informação, contemplando gaveta Dock Station, aplicativo para espelhamento de SSD e HD, alicate para crimpagem e conectores RJ45 vazados.",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Dnic74k1OmVCggm_j9Jn11hiZ8edsQP8tQmkyX43Rl1YZRHcOCnGW6-xyIP9mypDp8xbaCC2qK0CZmcjYgBrotbBliuVwyoRJheZBkMWCJ9iCF5-vkLDBvtB4aN1bOwU",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de software de TI pelo poder público, mas é uma licença de escritório de rotina, com efeito limitado para quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura do Itaim Paulista autorizou o pagamento de um reajuste provisório de 5% na contratação do pacote Microsoft 365, usado pelos escritórios da subprefeitura, com valor estimado de R$ 409,02. É um ajuste de licenças de programas de escritório, sem mudança nos serviços ao público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:11-03:00",
+  "data": "2026-11-04",
+  "documento": "167971312",
+  "edicao": "Ano 71 / 282 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167971312",
+  "orgao_autor": "Subprefeitura do Itaim Paulista",
+  "referencia": "Despacho · doc. 167971312 · Subprefeitura do Itaim Paulista",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Do Processo n.º 6040.2025/0002595-2.\nINTERESSADO: SUBPREFEITURA ITAIM PAULISTA\nCONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A.\nASSUNTO: Autorização para Empenhamento de reajuste PROVISÓRIO, a ser aplicado a partir de 18/11/2026.\n1. À vista dos elementos constantes no presente, notadamente a manifestação da contratada em proposta comercial encartada em link 146518505, a qual acolho como razão de decidir, no uso das atribuições de que me foram conferidas pela Lei Municipal 13.399/02, AUTORIZO, com fundamento no artigo 11 do Decreto nº 64.904 de 15/01/2026, a emissão da Nota de Empenho, referente a cálculo de reajuste provisório em 5%, aplicado a partir de 18/11/2026, a favor da empresa EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A, CNPJ nº 43.076.702/0001-61, cujo objeto é a contratação do pacote Microsoft 365 E1, E3 e E5 para a administrativas e tecnológicas da Subprefeitura de Itaim Paulista, cuja quantidade, características, especificações técnicas e condições de fornecimento encontram-se descritas na proposta comercial em link 146518505. O valor estimado da Nota de empenho será de R$ 409,02 (Quatrocentos e nove reais e dois centavos), onerando a dotação nº 64.10.04.126.3011.2.818.3.3.90.40.00.00.1.500.9001.0, do orçamento vigente;\n2. Publiquem o item 1;\n3. Encaminhe-se à Coordenadoria de Administração e Finanças desta Subprefeitura para prosseguimento",
+  "tipo": "ato",
+  "titulo": "Autorização para Empenhamento de reajuste PROVISÓRIO, a ser aplicado a partir de 18/11/2026.",
+  "unidade": "Gabinete do Subprefeito",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?RxEK6uuJOD8ifIYEZXspVvH_cGF7AooqevWd9VbLLig8pys_6wAUCnAypF1d93_YfteNVV7AXjtqWwCSQ0tr3HVo4cEF-VhEeKkzMEV7r6BLcMg6p-tiKh_9nRrMx6fi",
+  "url_pdf": null,
+  "valor": null
+}

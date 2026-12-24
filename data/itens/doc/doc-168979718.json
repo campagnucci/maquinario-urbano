@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "O item trata de compra de tecnologia pelo poder público, com migração de sistemas de gestão de eventos para uma plataforma web, o que muda a forma como o órgão organiza seu trabalho, embora o valor e o alcance sejam limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo autorizou um aumento de 45% no contrato de uma empresa que desenvolve e mantém sistemas internos em VBA e SQL. O trabalho inclui migrar esses sistemas para a plataforma web SGE, usada para gerenciar eventos, e o contrato passa a valer cerca de R$ 257 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:16-03:00",
+  "data": "2026-11-18",
+  "documento": "168979718",
+  "edicao": "Ano 71 / 296 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "inovacao",
+      "tecnologia da informacao",
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168979718",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Despacho Autorizatório · doc. 168979718 · São Paulo Turismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "INTERESSADO: Gerência de Tecnologia da Informação, Inovação e Inteligência Artificial - GTI\nASSUNTO: Pedido de autorização excepcional para acréscimo de 45% ao contrato GLC/CLC 052/24 (PLANO B CONSULTORIA EM AUTOMAÇÃO LTDA.) — Construção da plataforma de gestão de eventos (PGE)\nI - À vista dos elementos contidos no Processo SEI n° 7210.2024/0001073-9, considerando o parecer jurídico (doc. SEI 168824851), as manifestações e justificativas da área técnica (docs. SEI 168222810 e 168900784) e o que demais consta dos autos, com base na delegação de competência promovida pelo Ato DPR 010/2022, AUTORIZO com fundamento no art. 81, inciso II, da Lei Federal nº 13.303/2016 e nos arts. 235 e 236 do Regulamento de Licitações e Contratos da SPTuris, o aditamento ao contrato GLC/CLC nº 052/24, cujo objeto é prestação de serviço de desenvolvimento de aplicações em VBA e SQL, sob o regime de empreitada por preço unitário, de horas técnicas de empresa especializada em desenvolvimento de aplicações vba para suporte às aplicações já desenvolvidas em VBA, suporte às componentes já desenvolvidas em TRANSACT SQL, suporte à modelagem de dados em SQL SERVER e suporte à migração das aplicações, já desenvolvidas ou a serem desenvolvidas, para a plataforma SGE WEB, firmado com a empresa PLANO B CONSULTORIA EM AUTOMAÇÃO LTDA, para acrescer a quantidade de 675 (seiscentas e setenta e cinco) horas técnicas, o que corresponde a 45% do quantitativo originalmente contratado. Diante do acréscimo no valor de R$ 79.872,75 (setenta e nove mil oitocentos e setenta e dois reais e setenta e cinco centavos), o valor total estimado do contrato passa a ser R$ 257.367,75 (duzentos e cinquenta e sete mil trezentos e sessenta e sete reais e setenta e cinco centavos).\nII - DESIGNO, em cumprimento ao art. 40, inciso VII, da Lei Federal nº 13.303/2016, combinado com o art. 253 do Regulamento de Licitações e Contratos da SPTuris, Alberto Marcelo Parada - RF 8888 como gestor do contrato, Felipe Bila - RF 8900, como fiscal do contrato e Rodrigo Alves Barbosa - RF 7391, como suplente.\nIII - PUBLIQUE-SE, encaminhando para as providências subsequentes necessárias, adotando-se as formalidades legais, com as cautelas de estilo.\n(assinado eletronicamente)\nFERNANDO CESAR LORENCINI\nDiretor de Gestão e de Relação com Investidores\nSP-TURIS/DGE",
+  "tipo": "ato",
+  "titulo": "Pedido de autorização excepcional para acréscimo de 45% ao contrato GLC/CLC 052/24 (PLANO B CONSULTORIA EM AUTOMAÇÃO LTDA.) — Construção da plataforma de gestão de eventos (PGE)",
+  "unidade": "Coordenadoria de Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kwFu3n78cU1VMxonIzUhmcAGmTVkk2xDJqemuemr67vLA1_n6tRppFQNwQwYH_dSPf9dz3sO-kJTOq9By1Mz4mdlX9qbCppZ_N7NbCsL7Zw4L2QqHUD13kFE1dTLNT83",
+  "url_pdf": null,
+  "valor": null
+}

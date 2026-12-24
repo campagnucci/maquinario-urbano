@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Trata-se da renovação de um sistema de inteligência artificial que capta imagens da cidade por meio de veículos, o que tem efeito real, mas limitado, sobre a vigilância urbana.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura prorrogou por mais 12 meses um contrato com a empresa Intelicity para um sistema que usa visão computacional em sensores instalados em veículos, para monitorar a zeladoria urbana. O sistema registra imagens da cidade, e o contrato vai até novembro de 2027.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:05-03:00",
+  "data": "2026-11-03",
+  "documento": "167916716",
+  "edicao": "Ano 71 / 280 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "sensor*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-167916716",
+  "orgao_autor": "Secretaria Municipal das Subprefeituras",
+  "referencia": "Extrato de Aditamento (NP) · doc. 167916716 · Secretaria Municipal das Subprefeituras",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n170/SMSUB/COGEL/2022\nContratado(a)\nINTELICITY INFORMÁTICA, RASTREAMENTO E TELEMETRIA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n46.124.583/0001-63\nData da Assinatura\n29/10/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\n5º Termo de Aditamento - Objeto: Contratação dos serviços especializados para implantação e sustentação do sistema integrado de monitoramento da zeladoria urbana no município baseado em visão computacional com sensores instalados em veículos - SGZ, prorrogado por mais 12(doze) meses, contados a partir do dia 02/11/2026, com previsão de encerramento em01/11/2027, dotação orçamentária nº12.00.12.10.15.126.4001.2.171.3.3.90.40.0000.1.500.9001.1, e conforme Nota de Empenho n°113.651/2026.\nData de Publicação\n03/11/2026\nÍntegra do Contrato (Número do Documento SEI)\n167915175",
+  "tipo": "ato",
+  "titulo": "5º Termo de Aditamento - Objeto: Contratação dos serviços especializados para implantação e sustentação do sistema integrado de monitoramento da zeladoria urbana no município baseado em visão computacional com sensores instalados em veículos - SGZ, prorrogado por mais 12(doze) meses, contados a part",
+  "unidade": "Divisão de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?9fBnHMJRx6Gk4zCsLR-JAEfCKHcA115rj9xKrEOwjZduEOyrV2Q2g5yv4eJHNGq_VvDAaH4-K8KoIkZETNhR2snLanOOn_-Gf-7eDCB5X9jhYen5EmbvWhqn6PuxWUxk",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI que usa software do poder público, mas se trata de licenças de programas de escritório e de desenho sem impacto direto sobre dados ou serviços da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Vila Mariana vai abrir uma licitação para comprar licenças de programas de computador, como os de desenho técnico Revit e SketchUp, além de Canva Pro e Windows 11. É uma compra comum de software, sem coleta de dados dos moradores.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:47-03:00",
+  "data": "2026-11-25",
+  "documento": "169431281",
+  "edicao": "Ano 71 / 303 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licencas de uso"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169431281",
+  "orgao_autor": "Subprefeitura Vila Mariana",
+  "referencia": "Abertura (NP) · doc. 169431281 · Subprefeitura Vila Mariana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Abertura (NP)",
+  "texto": "Dados da Licitação\nNúmero\n90021/2026\nRegistro de preço\nNão\nTipo\nMenor preço\nNatureza\nServiços comuns\nDescrição da natureza\nAquisição de licença de cessão de uso\nObjeto da licitação\nContratação de licenças de uso e assinaturas de softwares (SketchUp Studio, Autodesk Revit, Canva Pro e Microsoft Windows 11 Pro), conforme especificações constantes do Anexo I deste Edital\nProcesso\n6059.2026/0006849-5\nLocal de execução\nSão Paulo - SP\nData da sessão\n09/12/2026\nHora do sessão\n11:00\nData da Publicação\n25/11/2026\nTexto do despacho\nNo exercício da competência que me foi conferida pelo artigo 9º da Lei Municipal nº 13.399/02 e Portaria Intersecretarial nº 06/02/SMSP/SGM/SGP, tendo em vista os elementos contidos no presente e a manifestação da Assessoria Jurídica em doc. 169221681, os quais acolho e, com fundamento na Lei Federal nº 14.133/21, do Decreto Municipal nº 62.100/2022, Decreto Municipal nº 56.475/2015 e da Lei Complementar nº 123/2006, alterada pela Lei Complementar nº 147/2014:I. AUTORIZO a abertura de procedimento licitatório na modalidade PREGÃO ELETRÔNICOII. APROVO o edital sob o documento SEI nº 169175937 e seus Anexos.III. DESIGNO para condução do certame o Agente de Contratação ANDREI VILLEGAS, Registro Funcional 937.617.8, e equipe de apoio, instituídos através da Portaria nº 198/SUB-VM/GAB/2026 (163948733).\nArquivo (Número do documento SEI)\n169262696",
+  "tipo": "ato",
+  "titulo": "Contratação de licenças de uso e assinaturas de softwares (SketchUp Studio, Autodesk Revit, Canva Pro e Microsoft Windows 11 Pro), conforme especificações constantes do Anexo I deste Edital",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?GZEut30eUfrhG8C4O2ddToUqvkNEx4QQBiYIjNBQmF39BVnKSzgbxUNegS2jpTSRMcl8U5Og4AvI3Napm9ludI9MeduFVOuHbNGWbGOhY1kvajp54ayNihnAdiSZGRLo",
+  "url_pdf": null,
+  "valor": null
+}

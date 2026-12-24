@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "dados e privacidade"
+    ],
+    "justificativa": "Há uso de biometria e de rastreamento de dados de pacientes em um serviço público de saúde, com valor de R$ 556 mil, o que coloca o caso no radar com relevância média.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura prorrogou por seis meses o aluguel de armários eletrônicos para guardar e entregar remédios de PrEP e PEP, usados na prevenção do HIV. A entrega é liberada por QR code e leitura biométrica, e o sistema registra cada item ligado ao paciente.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:03-03:00",
+  "data": "2026-11-16",
+  "documento": "168803778",
+  "edicao": "Ano 71 / 294 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "computador*",
+      "automatizad*",
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168803778",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "EXTRATO DE TERMO ADITIVO\nExtrato - Processo 6018.2026/0019991-0 - Termo Aditivo nº 01/2026 ao Termo de Contrato nº 050/2026/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 12/11/2026. Contratada: HOSPLOG LOGÍSTICA LTDA., CNPJ nº 32.240.883/0001-01. Vigência: 05/11/2026 a 05/05/2027. Objeto do contrato: contratação de empresa especializada para locação sob demanda de 05 dispensários eletrônicos com nichos personalizados para armazenamento e dispensação controlada de medicamentos, computador embarcado com monitor touch, leitor biométrico e leitor de qrcode, acionamento por prescrição via qrcode e biometria, integração nativa e simultânea com os sistemas de gestão de estoque e prescrição da contratante, controle automatizado de níveis mínimos de estoque, rastreabilidade completa dos itens vinculada à prescrição e ao paciente, geração automática de relatórios detalhados e requisições, operação remota, sistema de backup e recuperação de desastres, além de certificações para distribuição automatizada de medicamentos prep e pep prescritos eletronicamente pela Coordenadoria de IST/AIDS no Município de São Paulo. Objeto do aditamento: Prorrogado da vigência do contrato emergencial, pelo período de 6 (seis) meses a partir de 05/11/2026, com inclusão de cláusula resolutiva. Valor totaL: R$ 556.415,94 (quinhentos e cinquenta e seis mil e quatrocentos e quinze reais e noventa e quatro centavos). Nota de empenho nº: 115138/2026 no valor de R$ 170.015,98. Dotação orçamentária: 84.10.10.304.4015.2.523.3.3.90.39.00.00.1.500.9001.0.",
+    "titulo": "EXTRATO DE TERMO ADITIVO"
+  },
+  "referencia": "Extrato · doc. 168803778 · Secretaria Municipal de Saúde",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "EXTRATO DE TERMO ADITIVO\nExtrato - Processo 6018.2026/0019991-0 - Termo Aditivo nº 01/2026 ao Termo de Contrato nº 050/2026/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 12/11/2026. Contratada: HOSPLOG LOGÍSTICA LTDA., CNPJ nº 32.240.883/0001-01. Vigência: 05/11/2026 a 05/05/2027. Objeto do contrato: contratação de empresa especializada para locação sob demanda de 05 dispensários eletrônicos com nichos personalizados para armazenamento e dispensação controlada de medicamentos, computador embarcado com monitor touch, leitor biométrico e leitor de qrcode, acionamento por prescrição via qrcode e biometria, integração nativa e simultânea com os sistemas de gestão de estoque e prescrição da contratante, controle automatizado de níveis mínimos de estoque, rastreabilidade completa dos itens vinculada à prescrição e ao paciente, geração automática de relatórios detalhados e requisições, operação remota, sistema de backup e recuperação de desastres, além de certificações para distribuição automatizada de medicamentos prep e pep prescritos eletronicamente pela Coordenadoria de IST/AIDS no Município de São Paulo. Objeto do aditamento: Prorrogado da vigência do contrato emergencial, pelo período de 6 (seis) meses a partir de 05/11/2026, com inclusão de cláusula resolutiva. Valor totaL: R$ 556.415,94 (quinhentos e cinquenta e seis mil e quatrocentos e quinze reais e noventa e quatro centavos). Nota de empenho nº: 115138/2026 no valor de R$ 170.015,98. Dotação orçamentária: 84.10.10.304.4015.2.523.3.3.90.39.00.00.1.500.9001.0.",
+  "tipo": "ato",
+  "titulo": "Extrato de termo aditivo",
+  "unidade": "Setor de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?O79VSYxo06zO2El01ui9zUfMCuQZFPkmMReZ5qVNKKKrvo46pJ0TTIF2KSiq26EDl0FpUCobYVCAoV56Wkoe0oJ0YdJpu6-ywdcrEDfSsK18_klFtujT-RMO4_L-J6b-",
+  "url_pdf": null,
+  "valor": null
+}

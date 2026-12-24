@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Tira dinheiro de uma política identificada de serviços digitais (Descomplica SP), mas é um remanejamento pequeno, sem compra ou uso de tecnologia descrito no texto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Inovação e Tecnologia remaneja R$ 105 mil dentro do próprio orçamento. O dinheiro sai da manutenção do Descomplica SP, serviço digital da prefeitura, e vai para despesas administrativas da própria secretaria.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:33-03:00",
+  "data": "2026-11-23",
+  "documento": "169284877",
+  "edicao": "Ano 71 / 300 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "inovacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169284877",
+  "orgao_autor": "Secretaria Municipal de Inovação e Tecnologia",
+  "original": {
+    "texto": "PORTARIA SECRETARIA MUNICIPAL DE INOVAÇÃO E TECNOLOGIA Nº 35 DE 19 DE NOVEMBRO DE 2026.\nAbre Crédito Adicional de R$ 105.000,00 (Cento e Cinco Mil Reais) de acordo com a Lei nº 18.377/2025.\nHUMBERTO DE ALENCAR PIZZA DA SILVA, Secretário da Secretaria Municipal de Inovação e Tecnologia, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da(o) Secretaria Municipal de Inovação e Tecnologia,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 105.000,00(Cento e Cinco Mil Reais), à seguinte dotação do orçamento vigente:\nCÓDIGO\nNOME\nVALOR\n23.10.04.122.4001.2100\nAdministração da Unidade\n33903900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n105.000,00\n105.000,00\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO\nNOME\nVALOR\n23.10.04.126.4002.2403\nManutenção e Operação do Descomplica SP\n33903400.00.1.500.9001.1\nOutras Despesas de Pessoal Decorrentes de Contratos de Terceirização\n105.000,00\n105.000,00\nArtigo 3º Este(a) portaria entrará em vigor na data de sua publicação.\nHumberto de Alencar Pizza da Silva\nSecretário Municipal\nSMIT",
+    "titulo": "PORTARIA SECRETARIA MUNICIPAL DE INOVAÇÃO E TECNOLOGIA Nº 35 DE 19 DE NOVEMBRO DE 2026."
+  },
+  "referencia": "Portaria · doc. 169284877 · Secretaria Municipal de Inovação e Tecnologia",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA SECRETARIA MUNICIPAL DE INOVAÇÃO E TECNOLOGIA Nº 35 DE 19 DE NOVEMBRO DE 2026.\nAbre Crédito Adicional de R$ 105.000,00 (Cento e Cinco Mil Reais) de acordo com a Lei nº 18.377/2025.\nHUMBERTO DE ALENCAR PIZZA DA SILVA, Secretário da Secretaria Municipal de Inovação e Tecnologia, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da(o) Secretaria Municipal de Inovação e Tecnologia,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 105.000,00(Cento e Cinco Mil Reais), à seguinte dotação do orçamento vigente:\nCÓDIGO\nNOME\nVALOR\n23.10.04.122.4001.2100\nAdministração da Unidade\n33903900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n105.000,00\n105.000,00\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO\nNOME\nVALOR\n23.10.04.126.4002.2403\nManutenção e Operação do Descomplica SP\n33903400.00.1.500.9001.1\nOutras Despesas de Pessoal Decorrentes de Contratos de Terceirização\n105.000,00\n105.000,00\nArtigo 3º Este(a) portaria entrará em vigor na data de sua publicação.\nHumberto de Alencar Pizza da Silva\nSecretário Municipal\nSMIT",
+  "tipo": "ato",
+  "titulo": "Portaria secretaria municipal de inovação e tecnologia nº 35 de 19 de novembro de 2026.",
+  "unidade": "Orçamentos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?9txcO-oVx5_ohMhe0na_UFsLGd32SxkUHT4GaLwnidWkBCXnmG5bgVe7KP_gxk3-0BSPOb7fdJmtKevTQ48nRi5xelaxocwr13tOmYk_VHx8kdd1IQLG_6_YZZ1fkdut",
+  "url_pdf": null,
+  "valor": null
+}

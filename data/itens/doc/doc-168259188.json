@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Um sistema com dados pessoais de servidores passa a ser compartilhado com outro município, o que envolve privacidade e o uso de software do poder público, mas o alcance é limitado a um órgão e a um grupo específico de pessoas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Controladoria de São Paulo autorizou que a Controladoria de Goiânia use o SISPATRI, sistema da Prodam que guarda dados sobre os bens patrimoniais de agentes públicos paulistanos. A cooperação é gratuita e vale por 60 meses.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:42-03:00",
+  "data": "2026-11-11",
+  "documento": "168259188",
+  "edicao": "Ano 71 / 289 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168259188",
+  "orgao_autor": "Controladoria Geral do Município",
+  "referencia": "Despacho Autorizatório · doc. 168259188 · Controladoria Geral do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I. No exercício das atribuições a mim conferidas de acordo com a Lei nº 15.764/2013 e à vista dos elementos contidos no processo administrativo nº 6067.2025/0019391-7, em especial a manifestação da Assessoria Jurídica deste Gabinete (168256597), com fundamento no art. 184 da Lei Federal nº 14.133/2021, AUTORIZO a celebração do Termo de Cooperação Técnica entre o Município de São Paulo por meio da Controladoria Geral do Município - CGM-SP e o Município de Goiânia por meio da Controladoria Geral do Município de Goiânia - CGM-GO, visando a mútua cooperação entre os partícipes para o compartilhamento e intercâmbio de informações e conhecimentos técnicos, com a finalidade específica de viabilizar a utilização, pela CGM-GO do Sistema de Controle de Bens Patrimoniais dos Agentes Públicos do Município de São Paulo - SISPATRI, de autoria da PRODAM - Empresa de Tecnologia da Informação e Comunicação de São Paulo, sem ônus financeiro para os partícipes, pelo período inicial de 60 (sessenta) meses a partir da assinatura.\nII. Publique-se.\nIII. Após, à CGM/APRI para formalização do termo de cooperação em consonância com a minuta acostada nos autos (147803230), após a revisão nos termos sugeridos pela Assessoria Jurídica (168256597).",
+  "tipo": "ato",
+  "titulo": "I. No exercício das atribuições a mim conferidas de acordo com a Lei nº 15.764/2013 e à vista dos elementos contidos no processo administrativo nº 6067.2025/0019391-7, em especial a manifestação da Assessoria Jurídica deste Gabinete (168256597), com fundamento no art. 184 da Lei Federal nº 14.133/20",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?E4Oxm4zQ1CFGoCc0rnWmu0OICF3POLNO06k_JGC4QX87PB8sozSefnSMzt9VzoT4rxYtijTXX7cyHs3949UcMutaOp_L0FTqaB38zJUdiVQHqzUTUPFnUKIJLCTaCnR7",
+  "url_pdf": null,
+  "valor": null
+}

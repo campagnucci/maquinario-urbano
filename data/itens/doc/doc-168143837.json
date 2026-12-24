@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra nova de software de segurança e governança de dados pessoais pelo poder público municipal, com efeito real mas limitado a um órgão e abaixo de R$ 10 milhões.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou por R$ 1,6 milhão uma ferramenta para proteger e monitorar arquivos com dados em 170 licenças, cobrindo os 800 servidores do órgão. O contrato dura 36 meses e inclui instalação e treinamento.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:18-03:00",
+  "data": "2026-11-05",
+  "documento": "168143837",
+  "edicao": "Ano 71 / 284 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168143837",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Outras (NP) · doc. 168143837 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO DE TERMO DE CONTRATO\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO CONTRATO Nº 44/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: ARVVO TECNOLOGIA, CONSULTORIA E SERVIÇOS LTDA. CNPJ: 25.359.140/0001-81 OBJETO DO CONTRATO: Aquisição de solução de segurança e governança de dados não estruturados (Data Security Posture Management - DSPM) Varonis, com suporte técnico e garantia por 36 meses, incluindo instalação, configuração e treinamento, para 170 licenças aptas a atender à totalidade dos 800 servidores do TCMSP. VALOR CONTRATUAL: R$ 1.642.617,85 DOTAÇÃO: 77.10.01.126.4002.2.818.3390.40 PROCESSO TC/009401/2026 PRAZO DE VIGÊNCIA: 36 (trinta e seis) meses DATA DA ASSINATURA: 03/11/2026\nAnexo I (Número do Documento SEI)\n168142767\nData de Publicação\n05/11/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO CONTRATO Nº 44/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: ARVVO TECNOLOGIA, CONSULTORIA E SERVIÇOS LTDA. CNPJ: 25.359.140/0001-81 OBJETO DO CONTRATO: Aquisição de solução de segurança e governança de dados não estruturados (Data Security P",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Z8s3NcGRRbinKR_bEEzrME9grJ6p2vJX8xWuNeOkKqsY3iw5xcrOXHDlAHqgWbIr5aIkCJ35xaeyEt-Va4dmMQQ-RodWIWWm8PINNeERpQWqndZ-t6kSLw355hBJ-RZ1",
+  "url_pdf": null,
+  "valor": null
+}

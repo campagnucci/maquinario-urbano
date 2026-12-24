@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de serviços de TI pelo poder público, mas se trata de sustentação genérica de sistemas, sem efeito direto sobre direitos ou dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Fundação Paulistana de Educação e Tecnologia renovou por um ano, com a PRODAM, um contrato de R$ 1,32 milhão para manter os sistemas de informática que dão suporte às suas atividades. É uma manutenção de rotina, sem mudança clara nos serviços ou nos dados dos cidadãos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:16-03:00",
+  "data": "2026-11-18",
+  "documento": "169063503",
+  "edicao": "Ano 71 / 296 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "TIC",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169063503",
+  "orgao_autor": "Fundação Paulistana de Educação e Tecnologia",
+  "referencia": "Extrato · doc. 169063503 · Fundação Paulistana de Educação e Tecnologia",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo nº 8110.2026/0000757-9 ao Contrato Nº 13/FPTEC/2026.\nContratante: Fundação Paulistana de Educação e Tecnologia.\nData de Assinatura: 16/11/2026\nContratada: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP inscrita no CNPJ nº 43.076.702/0001-61\nDO OBJETO DO CONTRATO: Constitui objeto do presente contrato a Prestação de Serviços Técnicos Especializados de Tecnologia da Informação, consistente Serviços de Sustentação de TIC, para o suporte dos negócios para a FPETC, compatíveis com a sua finalidade e relacionados na Proposta Comercial PC-FPETC-261015-994 - Versão 2 (Doc. SEI 168175245), parte integrante deste instrumento.\nFundamento Legal: Lei nº 14.133/2021 e Decreto Municipal nº 62.100/2022.\nElemento de Despesa: nº 80.10.12.126.4001.2.171.33904000.00.1.500.9001.0 e nº 80.10.12.126.4001.2.171.33904000.00.1.500.9001.1\nValor Total: O valor do presente Contrato é de R$ 1.321.069,30 (um milhão e trezentos e vinte e um mil e sessenta e nove reais e trinta centavos).\nVigência da Prorrogação do Termo de Contrato: 17/11/2026 à 16/11/2027.",
+  "tipo": "ato",
+  "titulo": "Contratante: Fundação Paulistana de Educação e Tecnologia.",
+  "unidade": "Núcleo Administrativo",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?WgZxysUX9v5KNDWeOeSUrJ5PvSFUTE-EsF81K0aYLHycqayAAlMo4jAQqeRDQlp59a-IJal9y1hpGygO1h2Ryw972l4dsklzmQfn5b_mH5nziJK179i0VWg0WQNAmyIb",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra pública com componente tecnológico, mas o aviso é genérico e o escopo técnico e o valor não aparecem, então o impacto é limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde abriu uma licitação para contratar empresa que forneça serviços e estrutura tecnológica para o Carnaval de Rua de 2027. O aviso não detalha quais equipamentos ou sistemas serão usados nem o valor.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:16-03:00",
+  "data": "2026-11-18",
+  "documento": "169079890",
+  "edicao": "Ano 71 / 296 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169079890",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "AVISO DE LICITAÇÃO\n5ª COMISSÃO PERMANENTE DE LICITAÇÕES/SMS\nPROCESSO: 6018.2026/0129929-2\nPREGÃO ELETRÔNICO N.º 672/2026/sms.g\nA SECRETARIA MUNICIPAL DA SAÚDE torna público o PREGÃO ELETRÔNICO Nº 672/2026-SMS.G, do tipo menor preço, processo nº 6018.2026/0129929-2, destinado a CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA SERVIÇOS ASSISTENCIAIS E INFRAESTRUTURA TECNOLÓGICA PARA O “CARNAVAL DE RUA DE SÃO PAULO 2027”. A abertura/realização da sessão pública do pregão ocorrerá a partir das 10h00m do dia 04 de dezembro de 2026, através da plataforma de compras, www.compras.gov.br, a cargo da 5ª Comissão Permanente de Licitações da Secretaria Municipal da Saúde. O edital deste pregão poderá ser consultado e/ou obtido pelo link SEI nº 169077010, pelo WWW.COMPRAS.GOV.BR ou pelo Painel de Negócios da PMSP,endereço https://diariooficial.prefeitura.sp.gov.br/md_epubli_controlador.php?acao=negocios_pesquisar.",
+    "titulo": "5ª COMISSÃO PERMANENTE DE LICITAÇÕES/SMS"
+  },
+  "referencia": "Aviso de Licitação · doc. 169079890 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Aviso de Licitação",
+  "texto": "AVISO DE LICITAÇÃO\n5ª COMISSÃO PERMANENTE DE LICITAÇÕES/SMS\nPROCESSO: 6018.2026/0129929-2\nPREGÃO ELETRÔNICO N.º 672/2026/sms.g\nA SECRETARIA MUNICIPAL DA SAÚDE torna público o PREGÃO ELETRÔNICO Nº 672/2026-SMS.G, do tipo menor preço, processo nº 6018.2026/0129929-2, destinado a CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA SERVIÇOS ASSISTENCIAIS E INFRAESTRUTURA TECNOLÓGICA PARA O “CARNAVAL DE RUA DE SÃO PAULO 2027”. A abertura/realização da sessão pública do pregão ocorrerá a partir das 10h00m do dia 04 de dezembro de 2026, através da plataforma de compras, www.compras.gov.br, a cargo da 5ª Comissão Permanente de Licitações da Secretaria Municipal da Saúde. O edital deste pregão poderá ser consultado e/ou obtido pelo link SEI nº 169077010, pelo WWW.COMPRAS.GOV.BR ou pelo Painel de Negócios da PMSP,endereço https://diariooficial.prefeitura.sp.gov.br/md_epubli_controlador.php?acao=negocios_pesquisar.",
+  "tipo": "ato",
+  "titulo": "5ª comissão permanente de licitações/SMS",
+  "unidade": "Comissão Permanente de Licitação-5",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3S8uZb5dgrZ8BK9LpjVgMAcRBx43PCl2ZLvCtwQFivgB63lsnpivc18FIuvrm9eXwYUFUQCFbrdxEbSUzOb4XVqv3n7zM5R7OfScIzt6G0cUwSnSnPKLv-3TltUfUVsc",
+  "url_pdf": null,
+  "valor": null
+}

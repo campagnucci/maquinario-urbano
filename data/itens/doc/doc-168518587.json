@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de serviço de TI pela prefeitura, mas o aviso trata só do adiamento de uma central de suporte de rotina, sem detalhes sobre o uso de dados ou de tecnologias sensíveis.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prodam adiou para 16/11/2026 a abertura de uma licitação para contratar uma central de atendimento técnico remoto (service desk) por três anos. O aviso só muda a data, por causa de muitos pedidos de esclarecimento.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:37-03:00",
+  "data": "2026-11-10",
+  "documento": "168518587",
+  "edicao": "Ano 71 / 288 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "suporte tecnico",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168518587",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "original": {
+    "texto": "Principal\nSíntese (Texto do Despacho)\nAVISO DE ADIAMENTO DE ABERTURA PREGÃO ELETRÔNICO Nº 03.002/2026 (COMPRAS.GOV 93002/2026) - SEI Nº 7010.2026/0001012-3 - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO, OPERAÇÃO E GESTÃO DE CENTRAL DE SERVIÇOS (SERVICE DESK), COM PRESTAÇÃO DE SUPORTE TÉCNICO REMOTO E NÃO PRESENCIAL, EXCLUSIVAMENTE ATENDIMENTOS DE 1º NÍVEL, MEDIANTE CESSÃO DE MÃO DE OBRA DEDICADA E EXCLUSIVA, CONFORME ESPECIFICAÇÕES TÉCNICAS, CATÁLOGO DE SERVIÇOS, NÍVEIS DE SERVIÇO (SLAS), PELO PERÍODO DE 3 (TRÊS) ANOS. O Pregoeiro suplente designado para condução do Pregão Eletrônico em epígrafe, pelo Sr. Diretor de Administração e Finanças e o Presidente da EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A., comunica que, a data de abertura da sessão pública, anteriormente designada para o dia 10/11/2026, às 10h:00, será adiada para o dia 16/11/2026, às 10 horas, em razão do expressivo volume de pedidos de esclarecimentos recebidos, os quais demandarão maior tempo para análise e elaboração das respectivas respostas.\nAnexo I (Número do Documento SEI)\n168507020\nData de Publicação\n10/11/2026",
+    "titulo": "AVISO DE ADIAMENTO DE ABERTURA PREGÃO ELETRÔNICO Nº 03.002/2026 (COMPRAS.GOV 93002/2026) - SEI Nº 7010.2026/0001012-3 - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO, OPERAÇÃO E GESTÃO DE CENTRAL DE SERVIÇOS (SERVICE DESK), COM PRESTAÇÃO DE SUPORTE TÉCNICO REMOTO E NÃO PRESENCIAL, EXCLUSIVAM"
+  },
+  "referencia": "Registro de adiamento (NP) · doc. 168518587 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Registro de adiamento (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nAVISO DE ADIAMENTO DE ABERTURA PREGÃO ELETRÔNICO Nº 03.002/2026 (COMPRAS.GOV 93002/2026) - SEI Nº 7010.2026/0001012-3 - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO, OPERAÇÃO E GESTÃO DE CENTRAL DE SERVIÇOS (SERVICE DESK), COM PRESTAÇÃO DE SUPORTE TÉCNICO REMOTO E NÃO PRESENCIAL, EXCLUSIVAMENTE ATENDIMENTOS DE 1º NÍVEL, MEDIANTE CESSÃO DE MÃO DE OBRA DEDICADA E EXCLUSIVA, CONFORME ESPECIFICAÇÕES TÉCNICAS, CATÁLOGO DE SERVIÇOS, NÍVEIS DE SERVIÇO (SLAS), PELO PERÍODO DE 3 (TRÊS) ANOS. O Pregoeiro suplente designado para condução do Pregão Eletrônico em epígrafe, pelo Sr. Diretor de Administração e Finanças e o Presidente da EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A., comunica que, a data de abertura da sessão pública, anteriormente designada para o dia 10/11/2026, às 10h:00, será adiada para o dia 16/11/2026, às 10 horas, em razão do expressivo volume de pedidos de esclarecimentos recebidos, os quais demandarão maior tempo para análise e elaboração das respectivas respostas.\nAnexo I (Número do Documento SEI)\n168507020\nData de Publicação\n10/11/2026",
+  "tipo": "ato",
+  "titulo": "Aviso de adiamento de abertura pregão eletrônico nº 03.002/2026 (compras.gov 93002/2026) - sei nº 7010.2026/0001012-3 - contratação de empresa especializada para implantação, operação e gestão de central de serviços (service desk), com prestação de suporte técnico remoto e não presencial, exclusivam",
+  "unidade": "Núcleo de Licitações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?pRMhmwfUZydCkpJOnBFPIUudpqyq2qMZuYgBf4lCtP4IhjTeCRcUYJKNDD51QSCBKllCNeKafn-tpY81r73hffhhSDAMeK_N0jVUkPODwdTqsLsmp4Fo_AZP4_-uvnN1",
+  "url_pdf": null,
+  "valor": null
+}

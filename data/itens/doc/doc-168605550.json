@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra rotineira de infraestrutura de TI do próprio órgão, sem uso de dados pessoais, vigilância ou inteligência artificial, por isso fica no radar com relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município aprovou um aditivo de cerca de 5% no contrato de nobreaks, equipamentos que mantêm computadores e monitores ligados em caso de queda de energia. O custo estimado do ajuste é de R$ 66 mil até 2030.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:42-03:00",
+  "data": "2026-11-11",
+  "documento": "168605550",
+  "edicao": "Ano 71 / 289 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "computador*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168605550",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Outras (NP) · doc. 168605550 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatório\nSíntese (Texto do Despacho)\nDESPACHO DO PRESIDENTE Processo TC/10549/2024 Interessados: TCMSP / TRANSFER SISTEMAS DE ENERGIA LTDA. Objeto: Autorização DESPACHO: À vista das informações constantes do presente, nos termos das manifestações da Assessoria Jurídica, da Secretaria Administrativa e da Secretaria Geral, que adoto como razões de decidir, AUTORIZO, com fundamento nos arts. 124, inciso I, alínea \"b\" e 125 da Lei Federal nº 14.133/2021, ao Termo de Contrato nº 010/2025, celebrado com a empresa TRANSFER SISTEMAS DE ENERGIA LTDA., cujo objeto consiste na locação de fontes de energia ininterrupta, também denominados como UPS ou Nobreak, de várias potências, cada equipamento contendo um banco de baterias seladas VRLA (Valve-Regulated Lead-Acid), com autonomia de 10 (dez) minutos, incluindo os serviços de instalação aos pontos da rede e os serviços mensais de manutenção preventiva e corretiva, com reposição de peças, para atendimento a todos os computadores e monitores da rede do TCMSP e do Telão do Plenário, com vigência programada até 26/05/2030, a adoção das seguintes medidas: I - Alteração quantitativa contratual, consistente no acréscimo de 01 nobreak de 15 KVA, devidamente especificado no item NB-4 do objeto contratado, com a consequente elevação do valor mensal do contrato de R$ 30.878,34 para R$ 32.432,62, representando acréscimo de aproximadamente 5,03% sobre o valor originalatualizado do ajuste; II - Emissão de Notas de Empenho, Pagamentos e Cancelamentos do saldo, se houver, em nome da referida empresa, inscrita no CNPJ sob nº 07.140.762/0001-32, no valor total estimado de R$ 66.834,04 (sessenta e seis mil, oitocentos e trinta e quatro reais e quatro centavos), sendo R$ 3.315,80 (três mil, trezentos e quinze reais e oitenta centavos) correspondentes às despesas do exercício de 2026; R$ 18.651,36 (dezoito mil, seiscentos e cinquenta e um reais e trinta e seis centavos) a cada um dos exercícios de 2027 a 2029; e R$ 7.564,16 (sete mil, quinhentos e sessenta e quatro reais e dezesseis centavos) ao período de 01/01 a 26/05/2030, onerando-se a dotação 10.10.01.122.4001.2100.3390.39 - Outros Serviços de Terceiros - Pessoa Jurídica, assim como as dotações correspondentes ao atendimento das despesas relativas aos períodos acima especificados, sem prejuízo da realização de ajustes para adequação dos saldos empenhados nesses exercícios, se necessário; III - Lavratura do Termo de Aditamento, conforme minuta constante de peça 304.\nAnexo I (Número do Documento SEI)\n168605260\nData de Publicação\n11/11/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO DO PRESIDENTE Processo TC/10549/2024 Interessados: TCMSP / TRANSFER SISTEMAS DE ENERGIA LTDA. Objeto: Autorização DESPACHO: À vista das informações constantes do presente, nos termos das manifestações da Assessoria Jurídica, da Secretaria Administrativa e da Secretaria Geral, que adoto como",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?1FmiulzRVo49zq3-oRaXtiVR5mS_FxMAapiRz5JI0NjD3yh9_0xIISifzdOMPaUMb65EwVWBGZ-Nq5Z6JAoNoOcumknPFCZTvTosi1GdJSvYTCD2FIcMmTuPT7CudNMR",
+  "url_pdf": null,
+  "valor": null
+}

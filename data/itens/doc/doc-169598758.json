@@ -1,0 +1,50 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "A decisão suspende um projeto de câmeras e análise de imagens da cidade, com impacto sobre dados de moradores, mas trata de uma pausa cautelar e não de uma nova regra ou contratação definitiva.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município suspendeu, por enquanto, a seleção de uma empresa privada parceira da Prodam para explorar o Smart Sampa, sistema de monitoramento e análise de imagens para a segurança pública. A suspensão vale até nova decisão do Tribunal, que analisará as dúvidas sobre as regras do edital, inclusive sobre proteção de dados pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:53-03:00",
+  "data": "2026-11-26",
+  "documento": "169598758",
+  "edicao": "Ano 71 / 305 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "tecnologia da informacao",
+      "Prodam",
+      "dados pessoais",
+      "protecao de dados",
+      "camera*",
+      "Smart Sampa"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169598758",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "[TCM] Despacho de Conselheiro · doc. 169598758 · Tribunal de Contas do Município",
+  "secao": "Atos do TCM-SP",
+  "status": "Publicado",
+  "subtipo": "[TCM] Despacho de Conselheiro",
+  "texto": "DESPACHO DO CONSELHEIRO RELATOR ROBERTO BRAGUIM\nProcesso TC/017216/2026\nInteressado(s): Empresa de Tecnologia da Informação e Comunicação do Municipio de São Paulo - PRODAM-SP S/A e Talentech Tecnologia Ltda.\nAssunto: Representação em face do Edital de Chamamento Público 1/2026 - Prodam, cujo objeto é a seleção de pessoa jurídica de direito privado (empresas) que, em parceria com a PRODAM-SP S/A, possa explorar a oportunidade de negócio especificada no Anexo I - Monitoramento e Análise Avançada de Imagens para a Segurança Pública Municipal.\nNotificado(s): Diretor-Presidente da PRODAM - Francisco de Padovan Forbes e a Comissão Especial para Seleção de Parceiro Privado - PRODAM.\nAdvogado(s): s/n\nObservações: Pede-se o uso das referências relevantes acima.\nI - Trata-se de Representação, com pedido de medida cautelar, apresentada por Talentech Tecnologia Ltda. em face do Edital de Chamamento Público nº 001/2026, em sua 4ª retificação, mediante o qual a Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP S/A pretende selecionar pessoa jurídica de direito privado para, em parceria, explorar oportunidade de negócio relacionada à solução Smart Sampa.\nII - Alega a Representante, em síntese, que o instrumento convocatório e a minuta do contrato associativo apresentam: (a) obrigação de não concorrência desproporcional e indeterminada (cláusulas 13.2, 13.3, 13.4.1, 13.5.2, 13.6.1 e 13.7.1); (b) contradição entre as disposições sobre exclusividade comercial (cláusulas 2.4.1, 11.10.1 e 20.8); (c) indefinição quanto ao modelo econômico, aos critérios de revisão do rateio, aos prazos de repasse e à apuração da Receita Operacional Líquida; (d) transferência desproporcional dos riscos relativos a câmeras, dispositivos de campo e vandalismo; (e) tratamento desequilibrado dos investimentos não amortizados em caso de rescisão (cláusulas 18.3.3 e 18.5); (f) amplitude indevida das licenças sobre ativos tecnológicos preexistentes (cláusulas 9.3.1, 9.8.2, 9.9.2 e 18.5.3); (g) indefinição dos limites de responsabilidade em matéria de proteção de dados pessoais (cláusulas 8.2, 16.6 e 16.7); (h) penalidades indeterminadas e ausência de procedimento adequado de defesa (cláusula 17); (i) lacuna de governança, precificação e alteração do modelo de negócio; e (j) inconsistências nos critérios de classificação e julgamento das propostas, entre as quais a ausência de nota mínima de corte frente aos Anexos IV e V e a divergência entre os totais de 140 e 210 pontos. Requer, ao final, a concessão de cautelar para suspender o Chamamento no estágio em que se encontrar, em especial quanto à classificação definitiva, à seleção da parceira e à formalização do contrato associativo.\nIII - Inicialmente, cumpre registrar que o objeto do pretendido foi submetido a Consulta Pública em fevereiro p.p. e o Chamamento Público foi lançado, em sua primeira publicação, em 24 de março p.p. com grande parte das matérias ora suscitadas pelo Representante, sendo, portanto, de conhecimento público, e a maioria delas já foi enfrentada por esta Corte de Contas, ainda que em sede de análise preliminar, nas Representações e Denúncias anteriormente autuadas sobre o mesmo Certame, nos e-TCM’s nºs 4625/2026, 4653/2026, 4660/2026, 4808/2026, 12059/2026, 12810/2026 e 12816/2026. Em especial, a Representação objeto do e-TCM nº 4625/2026 foi examinada no curso de Relatório Conclusivo de 14 de maio p.p., que a considerou improcedente em todos os itens, inclusive quanto à alegada desproporção da vedação concorrencial prevista nas cláusulas 13.2 e 13.3, em contraste com a cláusula 2.4.\nIV - Não obstante, a análise conjunta da presente Representação e das anteriores indica que, além do núcleo reiterado (cláusulas 13.2, 13.3 e 2.4, licença da cláusula 9.3.1 e temas gerais de competitividade, governança e habilitação técnica), a Representante traz argumentos novos, ainda não examinados por este Tribunal, dentre eles: o alcance da cláusula 13 sobre relações preexistentes, em razão do verbo “manter”; a configuração de conflito “potencial ou aparente” (13.4.1) e o critério unilateral da PRODAM-SP (13.5.2); a sanção prevista na cláusula 13.6.1 e a subsistência das obrigações por cinco anos após o término do contrato (13.7.1); a contradição entre a cláusula 13 e a pontuação por experiência; a contradição entre as cláusulas 2.4.1, 11.10.1 e 20.8; receitas, repasses e Receita Operacional Líquida; rescisão e investimentos não amortizados; proteção de dados pessoais; penalidades e devido processo; e as inconsistências de pontuação entre o item 5.4.2.2.1 e os Anexos III e V.\nV - Embora a presente Representação tenha ingressado nesta Corte de Contas em 24 de novembro p.p., também em momento consideravelmente posterior ao lançamento do Edital e às vésperas do término do prazo de envio da documentação e propostas, as matérias novas podem eventualmente repercutir sobre a elaboração das propostas e sobre as regras de classificação e julgamento, com risco de que a classificação definitiva e a seleção da parceira consolidem efeitos de difícil reversão antes do exame por este Tribunal. Desse modo, sendo indispensável conhecer-se a análise dos Órgãos Técnicos desta Casa e as justificativas e eventuais correções da Pasta, reputo prudente a adoção de medida cautelar, sem que isso represente juízo definitivo sobre a procedência das alegações.\nVI - Diante do exposto, com fundamento no artigo 196 do Regimento Interno deste Tribunal, DETERMINO a Suspensão “Ad Cautelam” do Chamamento Público PRODAM-SP S/A nº 001/2026, no estágio em que se encontrar, devendo a PRODAM-SP S/A abster-se de praticar abertura e os demais atos de análise, classificação definitiva, à seleção da parceira e à formalização do Contrato, até ulterior deliberação deste Tribunal.\nVII - Para que a demora na apresentação da Representante na impugnação das regras publicadas não prejudique o interesse público, mas sem prescindir da análise das disposições impugnadas, encaminhe-se ofício, com urgência, à PRODAM-SP S/A, na pessoa de seu Diretor-Presidente e do responsável pela condução do Chamamento, com cópia deste Despacho e do inteiro teor deste e-TCM, para ciência, adoção imediata das medidas de suspensão da abertura e apresentação, no prazo de 48 (quarenta e oito) horas de manifestação com justificativas e esclarecimentos, visando à correção ou à fundamentação das disposições questionadas.\nVIII - À Secretaria de Controle Externo - SCE, para que analise a Representação com urgência, limitando-se aos argumentos novos e aproveitando, quanto aos já enfrentados por este Tribunal, as análises anteriores, com indicação expressa dos pontos reiterados, sem prejuízo da consideração das justificativas e dos esclarecimentos que vierem a ser prestados pela PRODAM-SP S/A que poderão alcançar a apreciação em curso.\nIX - Publique-se.",
+  "tipo": "ato",
+  "titulo": "Representação em face do Edital de Chamamento Público 1/2026 - Prodam, cujo objeto é a seleção de pessoa jurídica de direito privado (empresas) que, em parceria com a PRODAM-SP S/A, possa explorar a oportunidade de negócio especificada no Anexo I - Monitoramento e Análise Avançada de Imagens para a ",
+  "unidade": "Unidade Técnica de Ofícios",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LAsyYJUf9rxwb1nYxxuONDAB5WOuN0RB2ukk-rNa_7vjgqLya2POATHSvJokvE3dc7HKm3B5JvhhDhX821GKDSMKY_EwqRUfBSlR7ggSvPAs5qZBWEKGzefURTwu5mxU",
+  "url_pdf": null,
+  "valor": null
+}

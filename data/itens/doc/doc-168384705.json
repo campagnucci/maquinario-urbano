@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI e conectividade pelo poder público, mas de valor baixo e uso comum de escritório, sem vigilância, dados pessoais em larga escala ou IA.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Freguesia do Ó/Brasilândia contratou da operadora TIM chips de celular com internet móvel de 40 GB, sem aparelho, por R$ 954,24. É uma compra pequena e de rotina de conectividade para o órgão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:32-03:00",
+  "data": "2026-11-09",
+  "documento": "168384705",
+  "edicao": "Ano 71 / 286 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "banda larga",
+      "5G"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168384705",
+  "orgao_autor": "Subprefeitura da Freguesia do Ó / Brasilândia",
+  "referencia": "Outras - GARP · doc. 168384705 · Subprefeitura da Freguesia do Ó / Brasilândia",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras - GARP",
+  "texto": "Principal\nNúmero do Processo SEI da Licitação que originou a Ata de Registro de Preços\n6013.2024/0001958-9\nTexto do Despacho\nPROCESSO SEI Nº 6037.2026/0002540-0 - ATA DE RP Nº: 006/SEGES-COBES/2026 - PREGÃO ELETRÔNICO: 90001/2026 - COBESOBJETO: Prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda larga móvel sem fio e encaminhamento de ligações de longa distância (STFC-LD), de acordo com as normas e regulamentos expedidos pela ANATEL, com a disponibilização de MICRO SIM CARDS ou NANO SIM CARDS GSM, com serviço móvel de tecnologia 5G ou superior, sem o fornecimento de terminal móvel em regime de comodato conforme especificações constantes neste Termo de Referência, parte integrante deste Edital - ITEM 4 - SIM CARD - com Acesso a 5G - Internet 40GB, sem aparelho, TIPO B. - CONTRATANTE: SUBPREFEITURA FREGUESIA/BRASILÂNDIA - CONTRATADA: TIM S/A.- VALOR DO CONTRATO: R$ 954,24 (Novecentos e cinquenta e quatro reais e vinte e quatro centavos) - DOTAÇÃO A SER ONERADA: 43.10.15.122.4001.2.100.3.3.90.39.00.00.1.500.9001.1 - NOTA DE EMPENHO: 103.379/2026\nAnexo I (Número do Documento SEI)\nAnexo I (Número do Documento SEI)\n166036361\nData de Publicação\n07/11/2026",
+  "tipo": "ato",
+  "titulo": "Anexo I (Número do Documento SEI)",
+  "unidade": "Supervisão de Administração e Suprimentos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?MPHc7VpXsujxljTE1bkmKQkKt4Ny6pFE0t9ctMThc3yuHgQ3QZmF68TOukIAzolakV-Rb8-aaxn9FONG94ns9M-vc5aHDuyLU1H2-cGeWr8G75_zoRsEcfRNGMPr6yKM",
+  "url_pdf": null,
+  "valor": null
+}

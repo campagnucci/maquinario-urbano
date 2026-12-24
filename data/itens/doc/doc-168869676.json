@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra de TI de infraestrutura de rede rotineira, sem vigilância, dados pessoais ou IA, por isso entra no radar só como baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria do Verde comprou equipamentos de rede, como switches, para suas unidades. A ata esclarece regras do pregão, como aceitar equipamentos de outras marcas e fontes internas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:03-03:00",
+  "data": "2026-11-16",
+  "documento": "168869676",
+  "edicao": "Ano 71 / 294 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "conectividade"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168869676",
+  "orgao_autor": "Secretaria Municipal do Verde e do Meio Ambiente",
+  "referencia": "Ata da Licitação (NP) · doc. 168869676 · Secretaria Municipal do Verde e do Meio Ambiente",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Ata da Licitação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nATA DE ESCLARECIMENTOS PROCESSO ADMINISTRATIVO Nº 6027.2025/0008248-3 PREGÃO ELETRONICO Nº 002/SVMA/2026 COMPRASGOV Nº 418/2026 UASG Nº: 925020 OBJETO: Aquisição de componentes de Infraestrutura de Tecnologia da Informação, visando atender a demanda das Unidades Internas e Externas da SVMA . Aos treze dias do mês de Novembro de 2026 às 16h10, reuniram-se a Pregoeira Andreia Marcelino Moreira e membros da equipe de apoio, instituída pela Portaria nº 045/SVMA-GAB/2023: Ana Carolina Garcia Barros, Raquel Oliveira da Silva e Silvana Rejane Leite, abaixo assinados, para análise, deliberação e oferecimento de informações quanto aos seguintes pedidos de esclarecimentos informados abaixo: I - A Senhora Pregoeira, amparada pela Equipe de Apoio e Equipe Técnica, considerando as exigências especificadas no Edital de Licitações e Anexos, e em obediência aos princípios basilares que norteiam os procedimentos licitatórios, especialmente, da Legalidade, da Isonomia, da Vinculação ao Instrumento Convocatório, da Moralidade e da Igualdade entre os Licitantes, e ouvida a Unidade Técnica e Requisitante, DECIDIRAM por unanimidade de seus membros reproduzirem as manifestações técnicas sob SEI 168842741, 168847564 e 168847652 quanto aos pedidos de esclarecimentos apresentados pelas empresas SAFENET TECNOLOGIA e ACOMPANY COM. DE EQUIP. em 12/11/2026. II - PEDIDOS DE ESCLARECIMENTO E RESPOSTAS Solicitação Esclarecimentos - 12/11/2026 - 09h06 - SAFENET TECNOLOGIA (SEI 168842741)Em relação à especificação técnica do item referente ao Switch Gigabit de 8 portas não gerenciável, consta como requisito a utilização de fonte de alimentação externa.Diante disso, solicitamos esclarecimento quanto à obrigatoriedade dessa característica, considerando que a utilização de fonte de alimentação interna ou externa está relacionada à arquitetura construtiva do equipamento, não representando, por si só, diferença de desempenho em relação às funcionalidades exigidas, como velocidade de transmissão, capacidade de comutação e operação das portas de rede.Dessa forma, questionamos: Pergunta nº 1: Será aceita a oferta de switch Gigabit que possua fonte de alimentação interna, desde que atenda integralmente aos demais requisitos técnicos estabelecidos no Termo de Referência, incluindo as características de desempenho, conectividade e funcionamento exigidas?Resposta: Sim, será aceita a oferta de Switch Gigabit de 8 portas não gerenciável que possua fonte de alimentação interna, desde que atenda integralmente aos demais requisitos técnicos estabelecidos no Termo de Referência, incluindo as características de desempenho, conectividade e funcionamento exigidas. Solicitação Esclarecimentos - 12/11/2026 - 09h54 - SAFENET TECNOLOGIA (SEI 168847564)Após análise das especificações técnicas do switch de 48 portas, identificamos uma possível divergência entre os requisitos de velocidade das portas e o consumo máximo de energia estabelecido no descritivo. Em nossa pesquisa, verificamos dois modelos que se aproximam das características solicitadas:? Primeiro modelo: atende às demais características técnicas exigidas, porém possui portas de rede 10/100 Mbps, não atendendo ao requisito de portas Gigabit.? Segundo modelo: possui 48 portas Gigabit, atendendo ao requisito de velocidade, porém apresenta consumo máximo de aproximadamente 34,85 W, cerca de 6 W acima do limite de 28,9 W estabelecido no descritivo.Diante disso, solicitamos os seguintes esclarecimentos: Pergunta nº 1: Nosso entendimento está correto quanto à possibilidade de utilização de um equipamento com consumo máximo aproximadamente 6 W superior ao especificado, desde que sejam atendidas as demais características técnicas e de desempenho exigidas?Resposta: Está correto. Pergunta nº 2: Caso essa diferença de consumo não seja aceita, solicitamos que seja indicado qual requisito técnico deverá ser considerado prioritário e qual característica do descritivo poderá ser revista, especialmente quanto à velocidade das portas ou ao consumo máximo de energia.Resposta: A diferença será aceita, desde que respeitando as demais características técnicas e de desempenho exigidas. Pergunta nº 3: Solicitamos, ainda, que seja avaliada a possibilidade de readequação de todas as especificações técnicas, de modo a permitir a participação de equipamentos que atendam à finalidade pretendida pela Administração, sem comprometer o desempenho e a funcionalidade do equipamento.Resposta: Não se aplica. Solicitação Esclarecimentos - 12/11/2026 - 15h16 - ACOMPANY COM. DE EQUIP. (SEI 168847652) Pergunta nº 1: Com relação a descrição do item 3, há especificações proprietárias da marca D-link (Safeguard Engine da D-Link / Utilitário SmartConsole / SNMP D-View). Será aceito switch equivalente de outras marcas?Resposta: Informamos que será aceita a utilização de switch equivalente, desde que possua protocolos e ferramentas compatíveis com as especificações solicitadas. III - CONCLUSÃODiante do exposto, a Senhora Pregoeira e os demais membros da equipe de apoio, ouvida a Unidade Técnica Requisitante, ACATAM integralmente as manifestações técnicas apresentadas em resposta aos pedidos de esclarecimento das empresas SAFENET TECNOLOGIA e ACOMPANY COM. DE EQUIP., adotando-as como razões de decidir. Fica MANTIDA a data de realização da sessão pública do Pregão Eletrônico nº 002/SVMA/2026 - COMPRASGOV Nº 418/2026, conforme previsto no Edital a ser realizada em 17 de Novembro de 2026 às 10h00, no portal ComprasGov (UASG 925020). Determina-se a publicação desta Ata no sítio eletrônico oficial e no portal de compras, para ciência dos interessados e para que passe a integrar o Edital para todos os fins. Cabe às licitantes acompanhar as publicações referentes ao certame. Nada mais havendo, foi lavrada a presente ata, que, lida e achada conforme, segue assinada por mim, Andreia Marcelino Moreira, e pelos demais membros da equipe de Apoio.\nAnexo I (Número do Documento SEI)\n168863788\nData de Publicação\n16/11/2026",
+  "tipo": "ato",
+  "titulo": "ATA DE ESCLARECIMENTOS PROCESSO ADMINISTRATIVO Nº 6027.2025/0008248-3 PREGÃO ELETRONICO Nº 002/SVMA/2026 COMPRASGOV Nº 418/2026 UASG Nº: 925020 OBJETO: Aquisição de componentes de Infraestrutura de Tecnologia da Informação, visando atender a demanda das Unidades Internas e Externas da SVMA . Aos tre",
+  "unidade": "Comissão Permanente de Licitação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ngYvkKGNvnpVJjMF7kBTs1VKSGlcS1VF9Lczdw3bUH1DXn243_uWm3p4fWkm_8hpjeBaoZlM8j8Od5BGvQ6E2N9_Vf7X2xPHIA5s4uHzHgDpEiNQDGcW7HB0jP0bzCKT",
+  "url_pdf": null,
+  "valor": null
+}

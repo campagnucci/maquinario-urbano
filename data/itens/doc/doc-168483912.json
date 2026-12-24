@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Software de análise de dados que pode mudar como a secretaria planeja, fiscaliza e presta contas, mas com alcance limitado e valor pequeno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria das Subprefeituras contratou 35 licenças do programa Power BI, da Microsoft, para criar painéis e relatórios com dados internos por 12 meses, ao custo de cerca de R$ 28,5 mil. O sistema serve para organizar e acompanhar informações da própria secretaria, não para atender diretamente a população.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:37-03:00",
+  "data": "2026-11-10",
+  "documento": "168483912",
+  "edicao": "Ano 71 / 288 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licencas de uso",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168483912",
+  "orgao_autor": "Secretaria Municipal das Subprefeituras",
+  "referencia": "Extrato de Aditamento (NP) · doc. 168483912 · Secretaria Municipal das Subprefeituras",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n124/SMSUB/COGEL/2026\nContratado(a)\nCDS SOLUTIONS LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n61.458.397/0001-54\nData da Assinatura\n06/11/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nContratação de empresa especializada para o fornecimento de 35 (trinta e cinco) licenças de uso dos softwares Microsoft Power BI Pro, incluindo suporte técnico e atualizações, na modalidade de subscrição por 12 (doze) meses, prorrogáveis pelo mesmo perı́odo até o limite previsto na legislação vigente, para uso pela Secretaria Municipal das Subprefeituras (SMSUB), a partir da Ordem de Fornecimento, prorrogável na forma do artigo 107 da Lei n° 14.133/2021 e do artigo 116 do Decreto Municipal n.º 62.100/2022, pelo período de 12 (doze) meses contados da data de assinatura, pelo valor de R$ 28.559,65 (vinte e oito mil, quinhentos e cinquenta e nove reais e sessenta e cinco centavso), onerando a dotação orçamentária nº 12.00.12.10.15.126.4002.2.818.4.4.90.40.00.00.1.500.9001.0, nota de empenho nº 111.641/2026.\nData de Publicação\n10/11/2026\nÍntegra do Contrato (Número do Documento SEI)\n168414919",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada para o fornecimento de 35 (trinta e cinco) licenças de uso dos softwares Microsoft Power BI Pro, incluindo suporte técnico e atualizações, na modalidade de subscrição por 12 (doze) meses, prorrogáveis pelo mesmo perı́odo até o limite previsto na legislação",
+  "unidade": "Divisão de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?NcNJyfJYixKfwDMTZ3j3rMDiNDoBFBoVP15YgV3_pYIRKjQeBTrd8MG7sBTgVDrr34HAUfZPvX9c6oRx49wS4i61iVIAQNd2OU3ne0or_MIXN_fm4fms0VCH3qCNDX9f",
+  "url_pdf": null,
+  "valor": null
+}

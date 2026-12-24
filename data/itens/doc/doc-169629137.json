@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É um contrato de tecnologia da prefeitura, mas o reajuste é de rotina e o documento não detalha o que a tecnologia faz, então o impacto é baixo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Cidade Tiradentes aprovou um reajuste de 4,59% no contrato com a empresa de tecnologia Superdatta. O documento não informa qual serviço de tecnologia é prestado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:58-03:00",
+  "data": "2026-11-27",
+  "documento": "169629137",
+  "edicao": "Ano 71 / 306 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169629137",
+  "orgao_autor": "Subprefeitura Cidade Tiradentes",
+  "referencia": "Extrato de Aditamento (NP) · doc. 169629137 · Subprefeitura Cidade Tiradentes",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n10/SUB-CT/2025\nContratado(a)\nSUPERDATTA TECNOLOGIA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n14.457.456/0001-90\nData da Assinatura\n11/11/2026\nPrazo do Contrato\n10/04/2028\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nAutorizado o Reajuste do Termo DE CONTRATO Nº 10/SUB-CT/2025 - SEI (141637444), no índice IPC-FIPE de 4,5900% de acordo com a publicação do ÍNDICE IPC-FIPE do mês de outubro/2026 - SEI (168142823), contados a partir de 11/10/2026.\nData de Publicação\n27/11/2026\nÍntegra do Contrato (Número do Documento SEI)\n168660633",
+  "tipo": "ato",
+  "titulo": "Autorizado o Reajuste do Termo DE CONTRATO Nº 10/SUB-CT/2025 - SEI (141637444), no índice IPC-FIPE de 4,5900% de acordo com a publicação do ÍNDICE IPC-FIPE do mês de outubro/2026 - SEI (168142823), contados a partir de 11/10/2026.",
+  "unidade": "CAF/Supervisão de Administração e Suprimentos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?vsuLsJlvVqYAZb-i_0fcxhp-Z3iBMWi3ojCDNwqLU2OQODhP9qfVjL0uEZLK2Bwpl2SKkc_PJL21ZH9wiHl9wHnqEmlqKDwGx2nbDLVRXxvBu-VP1J0UZ66JeveQ_SWc",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É compra de telefonia pelo poder público, mas é infraestrutura de rotina sem efeito direto sobre direitos ou dados das pessoas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana está contratando linhas e ramais de telefone fixo, por adesão a uma ata de preços já existente, para o prédio da pasta e o Serviço 199 da Comdec. Trata-se de telefonia comum de escritório, sem vigilância nem uso de dados pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:10-03:00",
+  "data": "2026-11-17",
+  "documento": "168836103",
+  "edicao": "Ano 71 / 295 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digitais",
+      "tecnologia da informacao",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168836103",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho Autorização · doc. 168836103 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "INTERESSADA: Secretaria Municipal de Segurança Urbana (SMSU)\nASSUNTO: Autorização para Adesão à Ata de Registro de Preço por órgão não participante\nOBJETO: Contratação de serviços/soluções de telecomunicação ou tecnologia da informação para atendimento das necessidades da [completar com o nome da unidade requisitante], por meio da Ata de Registro de Preços nº 015/SEGES-COBES/2025\nDESPACHO\nI - À vista dos elementos contidos no presente processo, especialmente as manifestações da Divisão de Gestão de Atas de Registro de Preços (DGARP) apresentadas no documento SEI nº 168682565, e nos termos dos artigos 110 e 111 do Decreto Municipal nº 62.100/2022, no exercício da competência estabelecida pelo artigo 4º, inciso III, da Portaria nº 110/SEGES/2024, AUTORIZO o acionamento adicional da Ata de Registro de Preços nº 015/SEGES-COBES/2025, na condição de órgão participante. A referida Ata tem como detentor o Consórcio Algar Telecom e Método 9005/2025, inscrito no CNPJ nº 71.208.516/0001-74, integrado pelas empresas Algar Telecom S.A., líder do consórcio, inscrita no CNPJ nº 71.208.516/0001-74 com matriz em Minas Gerais e filial em Franca/SP sob o CNPJ nº 71.208.516/0119-66, e Método Telecomunicações e Comércio Ltda, inscrita no CNPJ nº 65.295.172/0001-85 com matriz em Minas Gerais e filial em São Paulo/SP sob o CNPJ nº 65.295.172/0006-90. A autorização é concedida à Secretaria Municipal de Segurança Urbana (SMSU) para contratar Serviço Telefônico Fixa Comutado (STFC) e Locação de Central de Comunicação de Voz Híbrida, por meio da ata em voga, nos termos do formulário SEI nº 166732689 - 166732742, para os endereços abaixo:\nUNIDADE\n(Hospital, Coordenação etc.)\nENDEREÇO\n(rua, nº, bairro, cidade, estado, CEP)\nITENS\nQUANTIDADE A CONTRATAR\nSMSU\nPrédio Azurita\nRua Azurita, 100 - Canindé/SP\n1) Link SIP\n1\n2) Canais SIP\n10\n3) Ramais DDR\n40\n4) Ramais analógicos sem aparelho\n36\n5) Ramais digitais com aparelho\n3\n6) Ramais IP sem aparelho\n1\n7) Aparelhos telefônicos SIP Tipo 1\n0\n8) Aparelhos telefônicos SIP Tipo 2\n0\n9) Configuração do equipamento PABX\nConfiguração 1\n10) Minutos locais FIXO-FIXO (Mensal)\n10.000\n11) Minutos locais FIXO-MÓVEL (Mensal)\n300\n12) Minutos interestaduais FIXO-FIXO (Mensal)\n50\n13) Minutos intraestaduais FIXO-FIXO (Mensal)\n150\n14) Minutos interestaduais FIXO-MÓVEL (Mensal)\n50\n15) Minutos intraestaduais FIXO-MÓVEL (Mensal)\n150\n16) Minutos internacionais FIXO-FIXO (Mensal)\n0\n17) Minutos internacionais FIXO-MÓVEL (Mensal)\n0\nUNIDADE\n(Hospital, Coordenação etc.)\nENDEREÇO\n(rua, nº, bairro, cidade, estado, CEP)\nITENS\nQUANTIDADE A CONTRATAR\nSMSU\nCOMDEC Serviço 199\nRua do Hipódromo, 1024 - Mooca/SP\n1) Link SIP\n1\n2) Canais SIP\n10\n3) Ramais DDR\n40\n4) Ramais analógicos sem aparelho\n36\n5) Ramais digitais com aparelho\n3\n6) Ramais IP sem aparelho\n1\n7) Aparelhos telefônicos SIP Tipo 1\n0\n8) Aparelhos telefônicos SIP Tipo 2\n0\n9) Configuração do equipamento PABX\nConfiguração 1\n10) Minutos locais FIXO-FIXO (Mensal)\n10.000\n11) Minutos locais FIXO-MÓVEL (Mensal)\n300\n12) Minutos interestaduais FIXO-FIXO (Mensal)\n50\n13) Minutos intraestaduais FIXO-FIXO (Mensal)\n150\n14) Minutos interestaduais FIXO-MÓVEL (Mensal)\n50\n15) Minutos intraestaduais FIXO-MÓVEL (Mensal)\n150\n16) Minutos internacionais FIXO-FIXO (Mensal)\n0\n17) Minutos internacionais FIXO-MÓVEL (Mensal)\n0\nII - Publique-se.\nIII - Após, encaminhe-se à SEGES/COBES/DGAS/DGARP/Atas para prosseguimento.",
+  "tipo": "ato",
+  "titulo": "Contratação de serviços/soluções de telecomunicação ou tecnologia da informação para atendimento das necessidades da [completar com o nome da unidade requisitante], por meio da Ata de Registro de Preços nº 015/SEGES-COBES/2025",
+  "unidade": "Coordenadoria de Gestão de Bens e Serviços",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?03CGbCCXe1MbFIjk6rEfVRmKpheHoWgZy4veZcODY4emgibwWe7aoF9vdlzidnL6eHYTEfRwhI3q4DESIoCc6rGAwr5MxH_LiMw0PH3Z_67M47r7q7lLto2ZetcOS_Gd",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata-se de renovação de software e suporte de segurança digital usado para proteger a infraestrutura de sistemas de um órgão municipal de transporte, o que entra no radar como efeito real, porém limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A SPTrans renovou por 11 meses o serviço de segurança do firewall do seu data center, contratado da empresa ALLCOMNET por cerca de R$ 209 mil. O firewall é a barreira que protege os sistemas da empresa contra invasões e acessos indevidos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:24-03:00",
+  "data": "2026-11-19",
+  "documento": "169132060",
+  "edicao": "Ano 71 / 297 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "suporte tecnico",
+      "datacenter"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169132060",
+  "orgao_autor": "São Paulo Transporte S/A",
+  "referencia": "Extrato de Aditamento (NP) · doc. 169132060 · São Paulo Transporte S/A",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n2022/0537-01-02\nContratado(a)\nALLCOMNET TECNOLOGIA E SISTEMAS LTDA.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n04.424.094/0001-87\nData da Assinatura\n11/11/2026\nPrazo do Contrato\n11\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nRESUMO DE TERMO ADITIVO REGISTRADO NA GERÊNCIA DE CONTRATAÇÕES ADMINISTRATIVAS - DA/SAM/GCA DA SÃO PAULO TRANSPORTE S/A CONTRATADA: ALLCOMNET TECNOLOGIA E SISTEMAS LTDA. Renovação de licenciamento e suporte técnico de subscrição de segurança para NGFW para a solução de firewall Datacenter da SPTrans, conforme especificações constantes do Termo de ReferênciaObjeto do termo aditivo: prorrogação do prazo de execução e de vigênciaVALOR: R$ 209.218,17 - base outubro/2025PRAZO: 11 (onze) meses, iniciando-se em 10 de dezembro de 2026, encerrando-se em 09 de novembro de 2027REGISTRO: 2022/0537-01-02\nData de Publicação\n19/11/2026\nÍntegra do Contrato (Número do Documento SEI)\n169131473",
+  "tipo": "ato",
+  "titulo": "RESUMO DE TERMO ADITIVO REGISTRADO NA GERÊNCIA DE CONTRATAÇÕES ADMINISTRATIVAS - DA/SAM/GCA DA SÃO PAULO TRANSPORTE S/A CONTRATADA: ALLCOMNET TECNOLOGIA E SISTEMAS LTDA. Renovação de licenciamento e suporte técnico de subscrição de segurança para NGFW para a solução de firewall Datacenter da SPTrans",
+  "unidade": "Gerência de Contratações Administrativas",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?uWGgf8fvr1uatveX54n-EzWDcwxoyhbPxZYV9-jPd4LNd_T_H0-mY58ZkPlTM0mxUuTHqkFXLL0a5Az2ZjEVIqkCMcvsbPIccJXceAzI50fjH8KmvV8y36-izgP2cEn4",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra pública de software de gestão de equipamentos e de identidades digitais, o que se enquadra como compra de TI com componente de segurança digital, mas com alcance interno e limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município comprou, por cerca de R$ 1,2 milhão, licenças de software para gerenciar computadores e controlar o acesso de usuários aos sistemas internos, com manutenção por 36 meses. É uma compra de tecnologia interna, sem efeito direto sobre os serviços prestados ao cidadão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:23-03:00",
+  "data": "2026-11-06",
+  "documento": "168250449",
+  "edicao": "Ano 71 / 285 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168250449",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Homologação (NP) · doc. 168250449 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Homologação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nDESPACHO DO PRESIDENTE TC/011005/2026 Interessados: TCMSP / JGL TECNOLOGIA LTDA Objeto: Adjudicação e Homologação DESPACHO: Tendo em vista os elementos constantes dos autos, notadamente as manifestações da Secretaria Administrativa e da Secretaria Geral, que acolho como razões de decidir, AUTORIZO, com fundamento no art. 2º, §2º, inciso I, do Decreto Municipal nº 62.100/20221; no art. 71, inciso IV, da Lei Federal nº 14.133/2021 e no subitem 11.1 do Edital do Pregão Eletrônico nº 90.017/2026, a adoção das seguintes medidas administrativas: I - ADJUDICAÇÃO DO OBJETO à empresa JGL TECNOLOGIA LTDA., CNPJ nº 46.039.003/0001-30, pelo valor de R$ 1.213.023,00 (um milhão, duzentos e treze mil e vinte e três reais). II - HOMOLOGAÇÃO do Pregão Eletrônico nº 90.017/2026 - Ampla Concorrência (menor preço global), destinado ao fornecimento de licenças perpétuas dos softwares Micro Focus/OpenText, abrangendo as soluções ZENworks Configuration Management e Identity Manager Standard Edition, acompanhadas de manutenção oficial do fabricante pelo período de 36 (trinta e seis) meses. III - EMISSÃO DAS NOTAS DE EMPENHO, PAGAMENTOS E CANCELAMENTOS do saldo, se houver, em nome da referida empresa, onerando-se a dotação orçamentária 10.10.01.126.4002.2818.4490.40 - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica, sem prejuízo da realização de ajustes para adequação do saldo empenhado no decorrer dos exercícios, se necessário. IV - LAVRATURA DO TERMO DE CONTRATO, conforme minuta juntada a partir da página 34 da peça 49.\nAnexo I (Número do Documento SEI)\n168249591\nData de Publicação\n06/11/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO DO PRESIDENTE TC/011005/2026 Interessados: TCMSP / JGL TECNOLOGIA LTDA Objeto: Adjudicação e Homologação DESPACHO: Tendo em vista os elementos constantes dos autos, notadamente as manifestações da Secretaria Administrativa e da Secretaria Geral, que acolho como razões de decidir, AUTORIZO, ",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?lzlgmDSLNZAcKQq9H_PKzwaWE47XjEP3wd02aDXpn106fM8AXU8VcXX0MO3IGRp5kUifQIXXk4Lu8oiIs3lRZ71UZsi4M4npvPnsKFtaQaoxB0ZpQ_bauHaEtiuQGqCE",
+  "url_pdf": null,
+  "valor": null
+}

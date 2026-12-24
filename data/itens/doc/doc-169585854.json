@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI da prefeitura, mas de hardware comum de armazenamento, sem uso de dados pessoais, vigilância ou IA, por isso entra no radar com relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Cidade Tiradentes desclassificou uma empresa de um pregão para comprar 20 unidades de SSD, um tipo de memória de armazenamento para computadores. A decisão atendeu a um recurso que apontou falta de comprovação de recursos técnicos exigidos no edital.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:53-03:00",
+  "data": "2026-11-26",
+  "documento": "169585854",
+  "edicao": "Ano 71 / 305 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169585854",
+  "orgao_autor": "Subprefeitura Cidade Tiradentes",
+  "referencia": "Julgamento (NP) · doc. 169585854 · Subprefeitura Cidade Tiradentes",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Julgamento (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nDECISÃO DE RECURSO ADMINISTRATIVOPROCESSO SEI Nº: 6035.2026/0001413-0PREGÃO ELETRÔNICO Nº: 925071 - 11/2026OBJETO: Aquisição de 20 (vinte) Unidades de Estado Sólido (SSD), padrão M.2 2280, interface PCI Express, protocolo NVMe.RECORRENTE: 68.210.259 RITA ALVES SAMPAIO (CNPJ nº 68.210.259/0001-09)RECORRIDA: TWM SOLUÇÕES EM SUPRIMENTOS LTDA (CNPJ nº 62.925.921/0001-12)1. ADMISSIBILIDADEAnalisei o recurso apresentado pela licitante 68.210.259 Rita Alves Sampaio e verifiquei que ele é tempestivo e cumpre os requisitos legais do art. 165, inciso I, alínea \"b\", da Lei nº 14.133/2021 e do Decreto Municipal nº 62.100/2022. Por isso, conheço do recurso.2. ANÁLISE DO MÉRITO E PARECER TÉCNICOA recorrente pediu a revisão da aceitação da proposta da empresa TWM Soluções em Suprimentos Ltda, apontando que o SSD ofertado e o catálogo técnico apresentado não atendem às exigências mínimas do item 3 do Termo de Referência (SEI 165820844).Após analisar o recurso, as contrarrazões e a documentação técnica, a área requisitante manifestou-se de forma clara pela rejeição da proposta da recorrida Sei n 169558439 Os pontos decisivos levantados pela equipe técnica foram:? Falta de comprovação de recursos essenciais: o catálogo não demonstra que o produto conta com tecnologias SMART e TRIM, nem com mecanismo de correção de erros (ECC) ou tecnologia equivalente de integridade de dados, requisitos indispensáveis previstos no item 3 do Termo de Referência.? Incoerência na especificação da interface: o documento informa ao mesmo tempo \"PCIe 3.0 x4\" e taxa de \"20 Gb/s\" (compatível com padrão inferior), o que gera dúvida técnica e impede a confirmação segura da especificação exigida.Pela Lei nº 14.133/2021 (art. 5º e art. 59, inciso II), a Administração deve seguir o julgamento objetivo, a vinculação ao instrumento convocatório e desclassificar propostas que não atendam às exigências técnicas fixadas. Como o Termo de Referência (itens 4.2, 5.1 e 5.2) coloca sobre o licitante o dever de comprovar objetivamente que o item atende a tudo o que foi pedido, a ausência dessa demonstração impede a manutenção da proposta.3. DECISÃOCom base nos fundamentos da Lei nº 14.133/2021 (arts. 5º, 59, inciso II, e 165, § 2º), do Decreto Municipal nº 62.100/2022 e acolhendo a avaliação da área requisitante:1. CONHEÇO do recurso interposto por 68.210.259 RITA ALVES SAMPAIO e, no mérito, DOU-LHE PROVIMENTO;2. REVEJO a decisão anterior para DESCLASSIFICAR a proposta da TWM SOLUÇÕES EM SUPRIMENTOS LTDA, por não atender aos itens 3, 4.2 e 5.2 do Termo de Referência;3. DETERMINO a continuidade do pregão, chamando o próximo licitante na ordem de classificação para apresentar proposta e documentação técnica\nAnexo I (Número do Documento SEI)\n169557888\nData de Publicação\n26/11/2026",
+  "tipo": "ato",
+  "titulo": "DECISÃO DE RECURSO ADMINISTRATIVOPROCESSO SEI Nº: 6035.2026/0001413-0PREGÃO ELETRÔNICO Nº: 925071 - 11/2026OBJETO: Aquisição de 20 (vinte) Unidades de Estado Sólido (SSD), padrão M.2 2280, interface PCI Express, protocolo NVMe.RECORRENTE: 68.210.259 RITA ALVES SAMPAIO (CNPJ nº 68.210.259/0001-09)REC",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?jCWWPO3KrEpnrYRdFgLkYIlQta0cXnZrhspxwOI3ek3qja-dz-uPepIaNKHs-jlk1w6LVZbTc4ZnxJIRuGgrEh-UD-NvFxh4RMA4K6kYEyYTKNDAGIphZ3EDdA75Hs0U",
+  "url_pdf": null,
+  "valor": null
+}

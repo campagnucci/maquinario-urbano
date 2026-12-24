@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata do compartilhamento de um sistema municipal com dados patrimoniais de servidores entre duas prefeituras, o que envolve dados pessoais e software do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Controladoria de São Paulo autorizou a cidade de Jacareí a usar o SISPATRI, sistema da Prodam que controla os bens patrimoniais de agentes públicos. A parceria não tem custo e vale por 60 meses.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:42-03:00",
+  "data": "2026-11-11",
+  "documento": "168263793",
+  "edicao": "Ano 71 / 289 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168263793",
+  "orgao_autor": "Controladoria Geral do Município",
+  "referencia": "Despacho Autorizatório · doc. 168263793 · Controladoria Geral do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I. No exercício das atribuições a mim conferidas de acordo com a Lei nº 15.764/2013 e à vista dos elementos contidos no processo administrativo nº 6067.2026/0020833-9, em especial a manifestação da Assessoria Jurídica deste Gabinete (168263750) com fundamento no art. 184 da Lei Federal nº 14.133/2021, AUTORIZO a celebração do Termo de Cooperação Técnica entre o Município de São Paulo por meio da Controladoria Geral do Município - CGM-SP e o Município de Jacareí, inscrito no CNPJ/MJ sob o nº 46.694.139/0001-83, representado neste ato por seu Secretário de Administração e Recursos Humanos, CARLOS FELIPE SEPINHO APPARECIDO, visando a mútua cooperação entre os partícipes para o compartilhamento e intercâmbio de informações e conhecimentos técnicos, com a finalidade específica de viabilizar a utilização, pelo Município de Jacareí do Sistema de Controle de Bens Patrimoniais dos Agentes Públicos do Município de São Paulo - SISPATRI, de autoria da PRODAM - Empresa de Tecnologia da Informação e Comunicação de São Paulo, sem ônus financeiro para os partícipes, pelo período inicial de 60 (sessenta) meses a partir da assinatura.\nII. Publique-se.\nIII. Após, à CGM/APRI para formalização do termo de cooperação em consonância com a minuta acostada nos autos (163765343), bem como do plano de trabalho anexo.",
+  "tipo": "ato",
+  "titulo": "I. No exercício das atribuições a mim conferidas de acordo com a Lei nº 15.764/2013 e à vista dos elementos contidos no processo administrativo nº 6067.2026/0020833-9, em especial a manifestação da Assessoria Jurídica deste Gabinete (168263750) com fundamento no art. 184 da Lei Federal nº 14.133/202",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?a_MrT5z8IDaTrQ6MfE3kmwMUftxhqeyhbiEopR8jZa48ySWVZSRVh4ivmmcW3HbrTmh64VnCOkVw_VmuIF1x4tq6kSw0qU9iwKFBcJPjKVfwMTIJZrKnVqE2up9pfadY",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "educação",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de tecnologia educacional pela prefeitura, mas é apenas o cancelamento de um saldo de empenho, sem mudança de regra ou de uso de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A prefeitura cancelou o saldo de R$ 118 mil reservado para a Fundação Carlos Alberto Vanzolini. O dinheiro era de um contrato de soluções tecnológicas educacionais para a Escola Municipal de Administração Pública (EMASP). O despacho é um ato administrativo de rotina, sem detalhes sobre a tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:33-03:00",
+  "data": "2026-11-23",
+  "documento": "168963376",
+  "edicao": "Ano 71 / 300 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168963376",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho · doc. 168963376 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "INTERESSADA: Secretaria Municipal de Gestão - SEGES e FUNDAÇÃO CARLOS ALBERTO VANZOLINI - FCAV.\nASSUNTO: Termo de Contrato nº 24/SEGES/2024 (SEI nº 107864661) - Contratação de serviços técnicos especializados em apoio ao desenvolvimento institucional da ESCOLA MUNICIPAL DE ADMINISTRAÇÃO PÚBLICA DE SÃO PAULO - EMASP, considerando ações de implantação, execução, atualização, manutenção e acompanhamento de soluções tecnológicas educacionais integrada. Cancelamento de saldo de empenho.\nDESPACHO\nI - À vista dos elementos contidos no presente processo SEI nº 6013.2024/0003190-2, especialmente a manifestação da Divisão de Gestão de Contratos em SEI nº 168959881, e com fundamento na Lei 14.133/2021 e no Decreto 62.100/2022, AUTORIZO, para a melhor utilização dos recursos públicos, o cancelamento total da Nota de Empenho nº 4.218/2026 (SEI nº 149773064), no valor de 118.389,40 (cento e dezoito mil trezentos e oitenta e nove reais e quarenta centavos), emitida em favor a empresa FUNDAÇÃO CARLOS ALBERTO VANZOLINI, inscrita no CNPJ sob nº 62.145.750/0001-09.\nII - PUBLIQUE-SE. Encaminhe-se o processo à SEGES/CAF/DOF.",
+  "tipo": "ato",
+  "titulo": "Termo de Contrato nº 24/SEGES/2024 (SEI nº 107864661) - Contratação de serviços técnicos especializados em apoio ao desenvolvimento institucional da ESCOLA MUNICIPAL DE ADMINISTRAÇÃO PÚBLICA DE SÃO PAULO - EMASP, considerando ações de implantação, execução, atualização, manutenção e acompanhamento d",
+  "unidade": "Núcleo de Gestão de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5fsXpPwx3HDxqlr4TFIv4IvvTyo9tg0aUsNEEM6nq7tFd1XoZ1Z0VofSRny8w0lOI27PJQSKTmmc47g4gl_mOgNHUJTXH8pk9smxIxYjxBlYXZDvpMUF0a132FCfcomA",
+  "url_pdf": null,
+  "valor": null
+}

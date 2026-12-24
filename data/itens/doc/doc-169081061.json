@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "educação"
+    ],
+    "justificativa": "É uma compra de software online pelo poder público, mas com alcance pequeno, sem dados de cidadãos nem uso de IA ou vigilância, então entra no radar apenas como baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda autorizou a compra de licenças de uma plataforma de cursos online para 5 servidores, por R$ 7.500. É uma contratação pequena, voltada à capacitação interna da prefeitura.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:16-03:00",
+  "data": "2026-11-18",
+  "documento": "169081061",
+  "edicao": "Ano 71 / 296 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-169081061",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 169081061 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatório\nSíntese (Texto do Despacho)\nSECRETARIA MUNICIPAL DA FAZENDA - COORDENADORIA DE ADMINISTRAÇÃO - ATOS E DESPACHOS DO COORDENADOR - DESPACHO: 1. Em face dos elementos constantes do processo, em especial os sumariados na manifestação jurídica que subsidia este despacho, com fundamento no caput do art. 74, I da Lei 14.133 de 2021, com regulamentação dada, no âmbito municipal, pelo Decreto 62.100\\2022, e nos termos do art. 4º, II, \"l\" da Portaria SF nº 78/2019, AUTORIZO a contratação da AOVS Sistemas de Informática S.A - CNPJ 05.555.382/0001-33, para fornecimento de licenças para utilização de sua \"PLATAFORMA DE CURSOS ALURA\" para 5 (cinco) servidores, conforme especificações estabelecidas no Estudo Técnico Preliminar SEI (161279041) e Termo de Referência SEI (161279192), pelo preço total de R$ 7.500,00 (sete mil e quinhentos reais), perfazendo-se o ajuste conforme minuta de SEI 166504947, desde que seja corrigida cláusula décima de acordo com a minuta padrão elaborada pela PGM. 2. Autorizo ainda empenhar o respectivo valor ao fornecedor acima citado, onerando a dotação n.º 17.20.04.126.4002.2.818.33904000.08.1.759.1383.0. 3. Indico como Fiscal, Margarete Santos Fonseca, RF 636.976-6, e como suplentes Solange Cirelli Lopes Monteiro, RF 730.427-7. Designados gestores, os servidoras Lincoln de Freitas Almeida, RF923.744.5, como titular, e Gesner Batista Ferreira, RF 633.042.8, como suplente.\nAnexo I (Número do Documento SEI)\n168964095\nData de Publicação\n18/11/2026",
+  "tipo": "ato",
+  "titulo": "SECRETARIA MUNICIPAL DA FAZENDA - COORDENADORIA DE ADMINISTRAÇÃO - ATOS E DESPACHOS DO COORDENADOR - DESPACHO: 1. Em face dos elementos constantes do processo, em especial os sumariados na manifestação jurídica que subsidia este despacho, com fundamento no caput do art. 74, I da Lei 14.133 de 2021, ",
+  "unidade": "Coordenadoria de Administração",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wP7e_LlWzB8Sr9X97KJDFpxs1dLZ1HhsQtCLZQZiju8RqiNlpZ-0SRiaikshVcjRjZETKzP6ewn8W5pIUWFki7OtkiXcV7PHQh4GH9eJqX_Q_LeAq5d3dzUM9jXzL9Z2",
+  "url_pdf": null,
+  "valor": null
+}

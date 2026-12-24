@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Está no radar porque é compra de tecnologia pela prefeitura que usa localização por antena e Wi-Fi e imagens da cidade, embora seja apenas um reajuste de preço de contrato existente.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde aumentou em 3,42% o preço de um contrato com a empresa GeoAmbiente, que fornece mapas, imagens de ruas e localização por antena de celular ou Wi-Fi. É um reajuste de um serviço já contratado, mas envolve dados de localização da cidade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:37-03:00",
+  "data": "2026-11-10",
+  "documento": "168277821",
+  "edicao": "Ano 71 / 288 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "app",
+      "suporte tecnico",
+      "wifi",
+      "antena*",
+      "sensor*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168277821",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato · doc. 168277821 · Secretaria Municipal de Saúde",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo nº 6018.2022/0066742-8 - EXTRATO DO TERMO DE APOSTILAMENTO n.º 03/2026 ao TERMO DE CONTRATO Nº 154/2023/SMS-1. Contratante: Prefeitura de São Paulo/Secretaria Municipal de Saúde. Data de Assinatura: 05/11/2026. Contratada: GEOAMBIENTE SENSORIAMENTO REMOTO LTDA, CNPJ nº 00.033.757/0001-81. Objeto do contrato: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS DE PROCESSAMENTO, ARMAZENAMENTO E VISUALIZAÇÃO DE DADOS GEORREFERENCIADOS NA WEB/APP, COM ACESSO À BASE DE IMAGENS DE ALTA RESOLUÇÃO E ARRUAMENTOS COM COBERTURA GLOBAL, VISTA DE RUA, SERVIÇOS DE GEOLOCALIZAÇÃO DE ENDEREÇOS, GEOCODIFICAÇÃO, ROTEAMENTO, MATRIZ DE DISTÂNCIA E DE ELEVAÇÃO, LOCALIZAÇÃO BASEADA EM ANTENA DE CELULAR E/OU WIFI, LOCALIZAÇÃO DE PONTOS DE INTERESSE E DEMAIS SERVIÇOS TÉCNICOS ESPECIALIZADOS, INCLUINDO CHAVE DE USO, GARANTIA, MANUTENÇÃO E SUPORTE TÉCNICO; COM DISPONIBILIDADE DE ACESSO À PLATAFORMA GOOGLE MAPS NAS MODALIDADES API (APPLICATION PROGRAMMING INTERFACE) E SDK (SOFTWARE DEVELOPMENT KIT) DA SOLUÇÃO DE GIS (SISTEMA DE INFORMAÇÕES GEOGRÁFICAS) DE TECNOLOGIA GOOGLE E DOS SERVIÇOS DA PLATAFORMA GOOGLE MAPS. Objeto do apostilamento: REAJUSTE DEFINITIVO DE PREÇO, nos termos da Clausula Quarta - Item 4.4 e subitem 4.4.1, informa-se o percentual de 3,42% para fins de cálculo de Reajuste Definitivo ao TERMO DE CONTRATO Nº 154/2023/SMS-1, aplicado a partir de 19/09/2026. DOTAÇÃO ORÇAMENTÁRIA: 84.10.10.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0.",
+  "tipo": "ato",
+  "titulo": "Processo nº 6018.2022/0066742-8 - EXTRATO DO TERMO DE APOSTILAMENTO n.º 03/2026 ao TERMO DE CONTRATO Nº 154/2023/SMS-1. Contratante: Prefeitura de São Paulo/Secretaria Municipal de Saúde. Data de Assinatura: 05/11/2026. Contratada: GEOAMBIENTE SENSORIAMENTO REMOTO LTDA, CNPJ nº 00.033.757/0001-81. O",
+  "unidade": "Setor de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?rs1WGdQvlZ0Xf287-iavglABhnBJU95LwzAImeSgIlHB4HHHGLTYZv0yfeez9JmwX8WCfa7lr8d6PFrBdzeHlKLtRc38jelYiZsFbjG5iURlJ_Q0QkzyC7Xy9PGMElf3",
+  "url_pdf": null,
+  "valor": null
+}

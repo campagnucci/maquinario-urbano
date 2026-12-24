@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar como compra de TI do poder público, mas é uma prorrogação curta de sustentação genérica de infraestrutura, sem componente que altere serviços ou dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Urbanismo prorrogou por 13 dias um contrato com a PRODAM para manter a infraestrutura de informática do órgão, ao custo de cerca de R$ 1,17 milhão. Trata-se de manutenção rotineira, sem mudança direta nos serviços ou nos dados dos cidadãos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:56-03:00",
+  "data": "2026-11-13",
+  "documento": "168787149",
+  "edicao": "Ano 71 / 292 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "TIC",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168787149",
+  "orgao_autor": "Secretaria Municipal de Urbanismo e Licenciamento",
+  "referencia": "Despacho Autorizatório · doc. 168787149 · Secretaria Municipal de Urbanismo e Licenciamento",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "PROCESSO SEI: 6068.2024/0008654-5\nASSUNTO: Aditamento do Contrato nº 17/2024/SMUL - PRODAM-SP S.A.\nI - À vista do contido nos presentes autos, em especial das manifestações de CAF/DLC (doc. 168691750), e de ATAJ (doc. 168706136), às quais adoto como razão de decidir com fundamento no Art. 107 da Lei Federal nº 14.133/2021 e no Art. 116 do Decreto Municipal nº 62.100/2022 e, no uso das competências delegadas por meio do inciso X do Art. 4° da PORTARIA nº 64/2024/SMUL.G e suas alterações, AUTORIZO o aditamento do Termo de Contrato nº 17/2024/SMUL (113500492), cujo objeto é a Prestação de Serviços de Sustentação de Infraestrutura de Tecnologia da Informação e Comunicação (TIC), para suporte e operação dos negócios da Secretaria Municipal de Urbanismo e Licenciamento (SMUL), celebrado com a Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP S/A, inscrita no CNPJ sob o nº 43.076.702/0001-61, visando a prorrogação do prazo de vigência do contrato pelo período de 13 (treze) dias, a partir de 13/11/2026, no valor total de R$ 1.167.074,22 (um milhão, cento e sessenta e sete mil setenta e quatro reais e vinte e dois centavos).\nII - Em consequência, AUTORIZO o Empenhamento em favor da Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP S/A, inscrita no CNPJ sob o nº 43.076.702/0001-61, no valor total de R$ 1.167.074,22 (um milhão, cento e sessenta e sete mil setenta e quatro reais e vinte e dois centavos)., consoante as Nota de Reserva nº 83.361/2026 (168724885) e Nota de Reserva nº 83.362/2026 (168725024), onerando as dotações orçamentárias 29.10.15.126.4001.2171.3.3.90.40.00.00.1.500.9001.\nIII - APROVO a Minuta do Termo de Aditamento, acostada em doc. 168691473.\nIV - Publique-se.\nV - Após, à SMUL/CAF/DOF para providências.",
+  "tipo": "ato",
+  "titulo": "Aditamento do Contrato nº 17/2024/SMUL - PRODAM-SP S.A.",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?L-qwnq7FZCxrty317pKsoOaM5J_XmGlEfV_w4Sw561B4thW3Z1xLOl9Xn1FfMB8aMLXhb8XTcGuSdKpgEG1knPUCKOTzZCGfmJLsiy9aIUDs8DSJihQIEobFa8IBv9l8",
+  "url_pdf": null,
+  "valor": null
+}

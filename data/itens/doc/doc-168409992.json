@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata-se de uma contratação nova de hospedagem em nuvem de sistemas e bancos de dados da prefeitura, abaixo do limiar de R$ 10 milhões e sem vigilância ou uso de IA, por isso fica em média.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Cultura contratou por R$ 4,47 milhões, por 12 meses, uma empresa para hospedar sistemas e bancos de dados da pasta em nuvem. É uma contratação nova de infraestrutura de TI, com efeito real, mas limitado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:32-03:00",
+  "data": "2026-11-09",
+  "documento": "168409992",
+  "edicao": "Ano 71 / 286 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "informatica",
+      "tecnologia da informacao",
+      "suporte tecnico",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168409992",
+  "orgao_autor": "Secretaria Municipal de Cultura e Economia Criativa",
+  "referencia": "Homologação (NP) · doc. 168409992 · Secretaria Municipal de Cultura e Economia Criativa",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Homologação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nI - Em vista dos elementos constantes do presente, em especial do resultado indicado no Termo de Julgamento sob SEI 168196755, dos pareceres técnicos da Supervisão de Tecnologia da Informação (SEI 167559746) e da área contábil (SEI 167767575 e 167966078), do Encaminhamento do Pregoeiro (SEI 168197427) e demais elementos que instruem o feito, os quais adoto como razão de decidir, por atenderem às exigências legais e editalícias, ofertando preço compatível ao praticado no mercado, com fulcro na Lei Federal nº 14.133/2021, Decreto Municipal nº 62.100/2022 e Portaria nº 12/PGM-G/2023, no uso da competência a mim delegada pela Portaria nº 4/SMC-G/2026 e demais normas aplicáveis, ADJUDICO o objeto à empresa BNP - SERVIÇOS DE INFORMÁTICA LTDA, inscrita no CNPJ sob nº 00.454.453/0001-98, com proposta total de R$ 4.466.400,00 (quatro milhões, quatrocentos e sessenta e seis mil e quatrocentos reais), correspondente ao valor mensal de R$ 372.200,00 (trezentos e setenta e dois mil e duzentos reais), por 12 (doze) meses, conforme doc. SEI 167532608, e HOMOLOGO, para que produza efeitos, o Pregão Eletrônico nº 139/2026/SMC-G (SEI 165995793), para a contratação de empresa especializada em gestão de serviços em nuvem (Cloud), soluções tecnológicas e suporte técnico para a prestação de serviços de hospedagem em infraestrutura em nuvem, no modelo PaaS (Plataforma como um Serviço), IaaS (Infraestrutura como Serviço) e DBaaS (Banco de Dados como Serviço), para a Supervisão de Tecnologia da Informação da Secretaria Municipal de Cultura e Economia Criativa - SMC, conforme as especificações constantes do Termo de Referência que integra o Edital de Licitação do presente Pregão Eletrônico como Anexo I, e AUTORIZO a referida contratação, bem como o respectivo empenho, que onerará a dotação orçamentária nº 25.10.13.126.4002.2.818.33904000.00.1.500.9001.0, consubstanciada na Nota de Reserva nº 66.719/2026 (SEI 164831748), devendo as despesas dos exercícios seguintes onerar dotação própria, nos termos dos arts. 105 e 106 da Lei Federal nº 14.133/2021.II - Ficam designados como fiscal titular e suplente desta contratação os servidores indicados na Requisição SEI 152267893: Victor Hugo Albernaz Lemos, RF 821.019.5 (titular), e Larissa Lopes Buenos Ayres Rodrigues, RF 734.987.4 (suplente).\nAnexo I (Número do Documento SEI)\n168281979\nData de Publicação\n09/11/2026",
+  "tipo": "ato",
+  "titulo": "I - Em vista dos elementos constantes do presente, em especial do resultado indicado no Termo de Julgamento sob SEI 168196755, dos pareceres técnicos da Supervisão de Tecnologia da Informação (SEI 167559746) e da área contábil (SEI 167767575 e 167966078), do Encaminhamento do Pregoeiro (SEI 16819742",
+  "unidade": "Núcleo de Publicação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?gZ3_G5JmrnAxhComjpNph3vrCoFh360EEJzsv43sRU9PbMSDzPCCuT8AC1GgblQvfo51nIJXfdGBvWAZ-qaDTfVdw2phoLALjRkQkJW-VXnvymGqCSLdE2uWlV5g0HrI",
+  "url_pdf": null,
+  "valor": null
+}

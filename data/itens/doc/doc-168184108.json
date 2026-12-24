@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "dados e privacidade"
+    ],
+    "justificativa": "Está no radar porque usa biometria e registra a retirada de remédios vinculada ao paciente, mas o contrato é de valor e alcance limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura prorrogou por seis meses o aluguel de cinco armários eletrônicos para entregar remédios de prevenção ao HIV (PrEP e PEP) em unidades de saúde, por cerca de R$ 556 mil. Os equipamentos usam leitor biométrico e QR code e ficam ligados ao sistema de prescrição e ao paciente.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:18-03:00",
+  "data": "2026-11-05",
+  "documento": "168184108",
+  "edicao": "Ano 71 / 284 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "computador*",
+      "automatizad*",
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168184108",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 168184108 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I - À vista dos elementos contidos no Processo Administrativo SEI nº 6018.2026/0019991-0, em especial das manifestações de SMS/CG/DST-AIDS, da Gestão de Contratos (SMS/SMS-3/DIRETORIA), e da Assessoria Jurídica desta Pasta, no uso das atribuições legais, com fundamento no caput do artigo 2º do Decreto Municipal nº 62.100/2022 e art. 22 da LINDB, AUTORIZO o Aditamento 01/2026 ao TERMO DE CONTRATO Nº 050/2026/SMS-1/CONTRATOS (155557656), firmado com a empresa HOSPLOG Logística Ltda., inscrita no CNPJ sob nº 32.240.883/0001-01, cujo objeto é a locação sob demanda de 05 dispensários eletrônicos com nichos personalizados para armazenamento e dispensação controlada de medicamentos, computador embarcado com monitor touch, leitor biométrico e leitor de qrcode, acionamento por prescrição via qrcode e biometria, integração nativa e simultânea com os sistemas de gestão de estoque e prescrição da contratante, controle automatizado de níveis mínimos de estoque, rastreabilidade completa dos itens vinculada à prescrição e ao paciente, geração automática de relatórios detalhados e requisições, operação remota, sistema de backup e recuperação de desastres, além de certificações para distribuição automatizada de medicamentos prep e pep prescritos eletronicamente pela COORDENADORIA DE IST/AIDS NO MUNICÍPIO DE SÃO PAULO, para fins de prorrogar pelo período de 6 (seis) meses, com a inclusão de cláusula resolutiva, cujo valor mensal é de R$ 92.735,99 (noventa e dois mil setecentos e trinta e cinco reais e noventa e nove centavos), perfazendo o valor total da prorrogação de R$ 556.415,94 (quinhentos e cinquenta e seis mil quatrocentos e quinze reais e noventa e quatro centavos), a partir de 05/11/2026.\nII - As despesas irão onerar a dotação orçamentária nº 84.10.10.304.4015.2.523.3.3.90.39.00.00.1.500.9001.0, em conformidade com a Nota de Reserva nº 81.450/2026 (SEI 168175070).\nIII. Fica autorizada a antecipação dos efeitos do termo aditivo desde a assinatura da presente autorização, se necessário, para evitar descontinuidade contratual, nos termos dos arts. 20, 21 e 22 da LINDB.\nIV - Os documentos de regularidade fiscal da contratada deverão ser atualizados quando da assinatura do termo aditivo, caso necessário.\nV - Publique-se.\nVI - Após, à SMS/CG/DST-AIDS e SMS/SMS-3/DIRETORIA para providências cabíveis e para conhecimento e observância das recomendações constante do Parecer de SMS/AJ nº 168062090.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos contidos no Processo Administrativo SEI nº 6018.2026/0019991-0, em especial das manifestações de SMS/CG/DST-AIDS, da Gestão de Contratos (SMS/SMS-3/DIRETORIA), e da Assessoria Jurídica desta Pasta, no uso das atribuições legais, com fundamento no caput do artigo 2º do Decre",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2g7F3KlDjjBnc2y5LpCx137dFiTN6ODMPJHcJjlgDhvEsBx1pB3wwnNogtqcid8-ImJKGP72TcSPTxXeBlhM-RA8l8EHUuZ2AuRrrKAjr4C8LU69OOCUT-aGpshGlU_O",
+  "url_pdf": null,
+  "valor": null
+}

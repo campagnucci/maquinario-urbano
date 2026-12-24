@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Vigilância eletrônica em unidades públicas de saúde é renovada sem detalhes sobre o que é monitorado, o que justifica acompanhar o caso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde renovou por 12 meses um contrato com a empresa MAXITECH para monitoramento eletrônico e manutenção do sistema nas unidades da Coordenadoria Regional de Saúde Leste. O texto não detalha quais equipamentos são usados nem o valor.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:56-03:00",
+  "data": "2026-11-13",
+  "documento": "168762471",
+  "edicao": "Ano 71 / 292 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "monitoramento eletronico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168762471",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato do Termo Aditivo · doc. 168762471 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato do Termo Aditivo",
+  "texto": "TERMO ADITIVO 35/2026 - CRS.Leste\nPROCESSO 6018.2021/0076296-8\nCONTRATANTE: Prefeitura do Município de São Paulo/Secretaria Municipal da Saúde/Coordenadoria Regional de Saúde Leste\nCONTRATADA: MAXITECH SISTEMAS E TECNOLOGIA LTDA.\nOBJETO DO CONTRATO: Contratação de empresa especializada em serviços de monitoramento eletrônico com manutenção preventiva e corretiva do sistema para as Unidades da Coordenadoria Regional de Saúde Leste.\nOBJETO DO ADITAMENTO: PRORROGAÇÃO do contrato pelo período de 12 (doze) meses, a partir de 11/07/2026 (art. 57, inciso II da Lei Federal 8.666/93).\nDOTAÇÃO: 84.26.10.301.3003.2.520.3.3.90.39.00.00",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada em serviços de monitoramento eletrônico com manutenção preventiva e corretiva do sistema para as Unidades da Coordenadoria Regional de Saúde Leste.",
+  "unidade": "Assistência Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?QEeQPQoH-l1mV0xZ79_RJR3uk7WPaapzagUCMuzCgJVxCB5kqE0zUFVOd323c3oM8HkHnwzcypyIl9a9YtuZazSYacdqjoBWBTkWoZrfi3R1ktMCW-oEy8uUV6KfBwhr",
+  "url_pdf": null,
+  "valor": null
+}

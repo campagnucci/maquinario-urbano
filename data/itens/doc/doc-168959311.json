@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:22-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de infraestrutura de TI da prefeitura, mas se trata de reajuste de preço de equipamento de rotina, sem mudança de regra, vigilância ou tratamento de dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Educação reajustou em 2,23% o contrato com a empresa WiseIT para equipamentos de armazenamento de dados, como switches e software de monitoramento. O valor total passa a ser de R$ 800.166,48.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:10-03:00",
+  "data": "2026-11-17",
+  "documento": "168959311",
+  "edicao": "Ano 71 / 295 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168959311",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Outras (NP) · doc. 168959311 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAPOSTILAMENTO DO TC 403/SME/2025\nSíntese (Texto do Despacho)\nSão Paulo, 16 de novembro de 2026.TERMO DE CONTRATO Nº 403/SME/2026. PROCESSO ELETÔNICO Nº 6016.2026/0051376-1. EDITAL DE PREGÃO ELETRÔNICO N° 90008/2025 - TJAP. ATA DE REGISTRO DE PREÇOS N° 007/2025 - Tribunal de Justiça do Estado do Amapá (TJAP). CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - SECRETARIA MUNICIPAL DE EDUCAÇÃO. CONTRATADA: WISEIT - SISTEMAS E INFORMÁTICA LTDA - CNPJ: 05.795.607/0001-29. OBJETO: O objeto do presente instrumento é a aquisição de solução de sistema de rede SAN (Storage Area Network). APOSTILAMENTO. I- Considerando o Termo de Contrato Nº 403/SME/2026, constante em documento SEI 160087124, com extrato em SEI 160105032, publicado em DOC de 29/06/2026, faz necessário seu apostilamento para fazer constar o REAJUSTE DOS PREÇOS, de acordo com o solicitado em documento SEI 168665320 por SME/COTIC. a) Conforme planilha acostada em SEI 168649905, os novos valores totais representarão uma variação de 2,23% nos itens, com data-base 26/03/2025, conforme segue:ItemDescriçãoQtd.Valor Unitário ReajustadoValor Total Reajustado1Switch SAN Fibre Channel (CISCO MDS 9148T)2R$ 285.074,49R$ 570.148,982Ferramenta de monitoramento1R$ 138.010,50R$ 138.010,503Instalação e configuração da solução2R$ 46.003,50R$ 92.007,00VALOR GLOBAL REAJUSTADO:R$ 800.166,48 II- Os demais termos permanecem inalterados.\nAnexo I (Número do Documento SEI)\n168958967\nData de Publicação\n17/11/2026",
+  "tipo": "ato",
+  "titulo": "São Paulo, 16 de novembro de 2026.TERMO DE CONTRATO Nº 403/SME/2026. PROCESSO ELETÔNICO Nº 6016.2026/0051376-1. EDITAL DE PREGÃO ELETRÔNICO N° 90008/2025 - TJAP. ATA DE REGISTRO DE PREÇOS N° 007/2025 - Tribunal de Justiça do Estado do Amapá (TJAP). CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO -",
+  "unidade": "Núcleo de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?NS8LvGVmdx6dCSreisIoUiFnVhwEW9o4duL_B6NuW7PKrjR--YzCPgbXrV_psMMBs1A0ZuED9_U2M43wXNXtgY8Mr6nUYfrOijYA_cQWf0J3ubS-iqu3842rEHgHF7Uf",
+  "url_pdf": null,
+  "valor": null
+}

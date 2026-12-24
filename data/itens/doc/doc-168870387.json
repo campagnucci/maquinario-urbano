@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de software pelo poder público municipal, mas se trata de infraestrutura de escritório de rotina, sem efeito direto sobre direitos ou dados dos cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município prorrogou por 24 meses um contrato de licenças de acesso remoto e virtualização de computadores e aplicativos, com valor estimado de R$ 539 mil. Ao mesmo tempo, 75 das 300 licenças foram retiradas do contrato.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:32:03-03:00",
+  "data": "2026-11-16",
+  "documento": "168870387",
+  "edicao": "Ano 71 / 294 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licencas de uso"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168870387",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Aditamento (NP) · doc. 168870387 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n32/2024\nContratado(a)\nS2B SOFTWARE LTDA.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n51.036.780/0001-60\nData da Assinatura\n13/11/2026\nPrazo do Contrato\n24\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE ADITAMENTO 2º ADITAMENTO AO CONTRATO Nº 32/2024 OBJETO DO ADITAMENTO: Prorrogação do prazo contratual e supressão de 75 (setenta e cinco) licenças. CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: S2B SOFTWARE LTDA. CNPJ: 51.036.780/0001-60 OBJETO DO CONTRATO: Fornecimento de 300 (trezentas) Licenças de Uso, Concorrentes, da Solução de Acesso Remoto e de Virtualização de Desktops e de Aplicações para utilização em Dispositivos Móveis, Parallels Remote Application Server Subscription, com Serviço de Suporte pelo período de 24 (vinte e quatro) meses e Banco de Horas pelo período de 12 (doze) meses. VALOR DO ADITAMENTO: R$ 539.813,85 (estimado) DOTAÇÕES: 10.10.01.126.4002.2818.3390.40 e 10.10.01.126.4001.2171.3390.40 PROCESSO TC/015490/2024 DATA DA ASSINATURA: 13/11/2026\nData de Publicação\n16/11/2026\nÍntegra do Contrato (Número do Documento SEI)\n168870036",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE ADITAMENTO 2º ADITAMENTO AO CONTRATO Nº 32/2024 OBJETO DO ADITAMENTO: Prorrogação do prazo contratual e supressão de 75 (setenta e cinco) licenças. CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: S2B SOFTWARE LTDA. CNPJ: 51.036.780/0001-60 OBJETO DO CONTRATO",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?iKxtzTs2FQmYbDB0-0YcE0PWO7RXU6HFoIRZWXUbfw5GR3iNsjS3UsyfjEwMdXwrzGoBLPXRGwKRDa0e-dwz14jTqMW-KYtLtaU37SRzGWRFFlAsg4OEl7tMDnjs17pr",
+  "url_pdf": null,
+  "valor": null
+}

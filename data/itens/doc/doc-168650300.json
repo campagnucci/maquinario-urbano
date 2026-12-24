@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T15:36:21-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Embora seja um ato de rotina que apenas designa fiscais, ele envolve a fiscalização de um contrato de videomonitoramento com recursos analíticos, o que trata de vigilância por câmeras na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana nomeou servidores para fiscalizar um contrato com a empresa Consórcio Smart City SP. O contrato trata da instalação de câmeras com análise automática de imagens, acessíveis por plataforma web.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:31:51-03:00",
+  "data": "2026-11-12",
+  "documento": "168650300",
+  "edicao": "Ano 71 / 290 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "camera*",
+      "videomonitoramento",
+      "smart city"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-168650300",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Outras (NP) · doc. 168650300 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDesignação de Fiscal\nSíntese (Texto do Despacho)\nInteressado: Secretaria Municipal de Segurança Urbana.Assunto: Designação de Fiscal. DESPACHO I - De acordo com as atribuições legais a mim conferidas, nos termos do artigo 121 do Decreto Municipal 62.100/22, DESIGNO os servidores abaixo descritos para atuarem na fiscalização e acompanhamento do Termo de Contrato nº 032/SMSU/2023, firmada com a empresa CONSORCIO SMART CITY SP, inscrita no CNPJ sob o nº 51.604.560/0001-96, que tem por objeto o cujo objeto é a contratação de Serviço para implantação de videomonitoramento através câmeras com analíticos, para visualização via plataforma web, contendo sistemas gerenciais de operação, que possibilite a integração com outros sistemas, com fornecimento de toda a estrutura, equipamentos e mão-de-obra necessária conforme quantidades e exigências. Fiscal Titular: Vinicius Deodoro da Silva - RF 927.700-5.Fiscal Suplente: Fabiana Cristina de Almeida - RF 740.952-4.\nAnexo I (Número do Documento SEI)\n167473605\nData de Publicação\n12/11/2026",
+  "tipo": "ato",
+  "titulo": "Interessado: Secretaria Municipal de Segurança Urbana.Assunto: Designação de Fiscal. DESPACHO I - De acordo com as atribuições legais a mim conferidas, nos termos do artigo 121 do Decreto Municipal 62.100/22, DESIGNO os servidores abaixo descritos para atuarem na fiscalização e acompanhamento do Ter",
+  "unidade": "Setor de Publicação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5gJobzgHbhlr4lvwUNgHcXxlwwPAHQrv3sxOvREmwFuNuYWvmFzvOB-woPa1aLNUKee_9fg7cbDXItMQy4JjdZEO89o12pDRY6YZCyTJnbxjH6TmLySvtG1cHTyetDxF",
+  "url_pdf": null,
+  "valor": null
+}
