@@ -7,6 +7,8 @@ from __future__ import annotations
 
 import re
 
+from maquinario.common import hoje_sp
+
 COMISSOES = {
     "CCJ": "Constituição e Justiça",
     "FIN": "Finanças e Orçamento",
@@ -16,7 +18,8 @@ COMISSOES = {
     "SAUDE": "Saúde",
 }
 PROTOCOLO, APROVADO, ENCERRADO = "Aguardando comissões", "Aprovado em plenário", "Tramitação encerrada"
-NORMA, SEM_DESFECHO = "Virou norma", "Sem desfecho registrado"  # só no acervo histórico, que não traz a tramitação
+# Só no acervo histórico, que não traz a tramitação:
+NORMA, SEM_DESFECHO, SEM_MOVIMENTO = "Virou norma", "Sem desfecho registrado", "Sem movimento recente"
 
 # Trecho do evento -> frase para quem não conhece o rito da Câmara. Vale a primeira que casar.
 FRASES = [
@@ -56,6 +59,12 @@ def _frase(t: str) -> str:
     return t
 
 
+def desta_legislatura(it: dict) -> bool:
+    """Apresentado na legislatura atual (2025-2028, 2029-2032...). Sem encerramento registrado, ainda tramita."""
+    ano = hoje_sp().year
+    return (it.get("data") or "")[:4] >= str(ano - (ano - 2025) % 4)
+
+
 def andamento(it: dict) -> dict:
     """{fase, local, na_comissao, ultimo, data}: `local` é a comissão atual ou a última por onde o projeto passou."""
     eventos = [(ev.get("data") or "", _texto(ev)) for ev in it.get("eventos") or []]
@@ -64,6 +73,9 @@ def andamento(it: dict) -> dict:
     if not eventos and it.get("historico"):
         fim = it.get("desfecho") or {}
         local = {"norma": NORMA, "encerrado": ENCERRADO}.get(fim.get("situacao"), SEM_DESFECHO)
+        if not fim and desta_legislatura(it):
+            return {"fase": fase, "local": SEM_MOVIMENTO, "na_comissao": False, "data": it["data"][:10],
+                    "ultimo": "Em tramitação, sem movimento desde o início da coleta"}
         return {"fase": 5 if local == NORMA else fase, "local": local, "na_comissao": False,
                 "ultimo": fim.get("texto") or "Projeto apresentado", "data": (fim.get("data") or it.get("data") or "")[:10]}
     if not eventos:
@@ -92,6 +104,6 @@ def situacao(a: dict) -> str:
 
 def rotulo_local(a: dict) -> str:
     """'Comissão de Saúde' se está nela; 'Última comissão: Saúde' se já saiu."""
-    if a["local"] in (PROTOCOLO, APROVADO, ENCERRADO, NORMA, SEM_DESFECHO):
+    if a["local"] in (PROTOCOLO, APROVADO, ENCERRADO, NORMA, SEM_DESFECHO, SEM_MOVIMENTO):
         return a["local"]
     return f"Comissão de {a['local']}" if a["na_comissao"] else f"Última comissão: {a['local']}"

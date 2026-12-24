@@ -7,6 +7,7 @@ import shutil
 import sys
 import tempfile
 import unittest
+from datetime import date
 from pathlib import Path
 from unittest import mock
 
@@ -68,6 +69,13 @@ class TestHistorico(unittest.TestCase):
         a = projetos.andamento(g["cmsp-pl-2019-103"])
         self.assertEqual((a["local"], a["ultimo"], a["fase"]), ("Virou norma", "Virou a Lei nº 17.323/2020", 5))
         self.assertEqual(projetos.andamento(g["cmsp-pl-2019-64"])["local"], "Sem desfecho registrado")
+
+    def test_sem_encerramento_na_legislatura_atual_ainda_tramita(self):
+        aberto = {"historico": True, "eventos": [], "desfecho": None, "fase": 1}
+        with mock.patch.object(projetos, "hoje_sp", return_value=date(2026, 12, 24)):
+            novo, velho = (projetos.andamento({**aberto, "data": d}) for d in ("2025-03-01", "2024-12-31"))
+        self.assertEqual((projetos.situacao(novo), novo["local"]), ("tramitando", "Sem movimento recente"))
+        self.assertEqual(projetos.situacao(velho), "sem-desfecho")
 
     def test_pagina_separa_o_acervo_do_que_tramita(self):
         _, g = self.rodar("--gravar")
