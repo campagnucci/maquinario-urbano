@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de software que muda como a prefeitura planeja e fiscaliza obras, mas o valor e o alcance são limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou por dois anos uma licença de software para desenhar e fiscalizar obras públicas usando modelos digitais em 3D. O contrato custa cerca de R$ 50 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:31-03:00",
+  "data": "2026-02-09",
+  "documento": "150738402",
+  "edicao": "Ano 71 / 36 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150738402",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Outras (NP) · doc. 150738402 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nExtrato de Contrato\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO CONTRATO Nº 07/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: CAD TECHNOLOGY SISTEMAS DE INFORMÁTICA LTDA. CNPJ: 61.578.696/0001-22 OBJETO DO CONTRATO: Subscrição (assinatura) da licença flutuante e perpétua de software Solibri Office, última versão, destinado à elaboração e fiscalização de projetos e obras públicas com o uso da metodologia Building Information Modeling (BIM). VALOR CONTRATUAL: R$ 50.198,00 DOTAÇÃO: 10.10.01.126.4002.2818.4490.40 / 10.10.01.126.4002.2818.3390.40 PROCESSO TC/015387/2025 PRAZO DE VIGÊNCIA: 2 (dois) anos DATA DA ASSINATURA: 05/02/2026\nData de Publicação\n09/02/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO CONTRATO Nº 07/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: CAD TECHNOLOGY SISTEMAS DE INFORMÁTICA LTDA. CNPJ: 61.578.696/0001-22 OBJETO DO CONTRATO: Subscrição (assinatura) da licença flutuante e perpétua de software Solibri Office, última ",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?94mD07ErwquHir_yj0zFK135km3fLko3dWqgzU8xdG1_ORwfQ13Nf4iU69xI18FeBYa736M457LOQIkv-45bXsZXoDA3wluLvzjzA-VTkM1dJ-8emrdfUmi63KCa_r_w",
+  "url_pdf": null,
+  "valor": null
+}

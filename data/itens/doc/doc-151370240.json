@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de software pelo poder público, mas de uso interno e comum para desenho técnico, sem dados pessoais, vigilância ou inteligência artificial envolvidos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde autorizou a compra de 20 licenças do programa AutoCAD, usado para desenhar projetos, por R$ 186.816,80. A compra segue uma ata de preços já registrada pelo governo federal.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:44:08-03:00",
+  "data": "2026-02-20",
+  "documento": "151370240",
+  "edicao": "Ano 71 / 45 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "inovacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151370240",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 151370240 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "PROCESSO: 6018.2026/0003316-7\nDespacho Autorizatório\nÀ vista dos elementos contidos no presente e nos termos da competência delegada pelas Portarias nº 890/13-SMS.G , AUTORIZO a aquisição de 20 unidades de licença de software AutoCAD, por meio da Ata de Registro de Preços nº 040/2024 - Pregão Eletrônico nº 90.001/2024 - Processo Administrativo nº 19973.106576/2023-13 Ministério da Gestão e da Inovação em Serviços Públicos, cuja detentora é a empresa MCR Sistemas e Consultoria Ltda., CNPJ nº 04.198.254/0001-17, pelo valor de R$ 186.816,80 (cento e oitenta e seis mil oitocentos e dezesseis reais e oitenta centavos), onerando a dotação nº 84.10.10.126.4002.2.818.3.3.90.40.00.00.1.500.9001-0, por meio da Nota de Reserva nº 18.385/2026. A detentora receberá por meio do endereço eletrônico (SMS - Assessoria Administrativa CTIC smscticassadm@PREFEITURA.SP.GOV.BR) fornecido ao Grupo Técnico de Compras/GTC Área Técnica, a respectiva Nota de Empenho a ser emitida pela Coordenadoria Financeira Orçamentária/CFO e Ordem de Fornecimento emitida pelo SMS/DTIC, conforme PORTARIA SMS nº 1246/2016.",
+  "tipo": "ato",
+  "titulo": "À vista dos elementos contidos no presente e nos termos da competência delegada pelas Portarias nº 890/13-SMS.G , AUTORIZO a aquisição de 20 unidades de licença de software AutoCAD, por meio da Ata de Registro de Preços nº 040/2024 - Pregão Eletrônico nº 90.001/2024 - Processo Administrativo nº 1997",
+  "unidade": "Coordenadoria de Tecnologia da Informação e Comunicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?KY5kcziP2oMWc3XNLa9rzefmib35LmloYvnGX1l8-GFN8IdCCdxNalpk7gpAzobKzl72VUGCTWnYWBFVH92qhJpEtOLN2MCrR_6nmGxYKS3QHQXjUUKH8X5HSbVXPa91",
+  "url_pdf": null,
+  "valor": null
+}

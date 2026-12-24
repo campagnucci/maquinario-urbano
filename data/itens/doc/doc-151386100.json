@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software de TI do poder público, mas de licença comum e de baixo valor, sem uso de dados pessoais ou vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Parcerias contratou por dispensa de licitação uma licença de 12 meses da ferramenta Webflow, usada para criar sites, no valor de R$ 1.239,86. É uma compra pequena e de rotina de software.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:44:13-03:00",
+  "data": "2026-02-23",
+  "documento": "151386100",
+  "edicao": "Ano 71 / 46 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151386100",
+  "orgao_autor": "São Paulo Parcerias S/A",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 151386100 · São Paulo Parcerias S/A",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n038/SPP/2025\nContratado(a)\nWEBFLOW, INC.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n000000000000\nData da Assinatura\n16/02/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DA CONTRATAÇÃO. PROCESSO Nº: 7310.2025/0000243-0. MODALIDADE: DISPENSA DE LICITAÇÃO - Art. 29, inciso II da Lei Federal nº 13.303/2016. CONTRATANTE: SÃO PAULO PARCERIAS S/A. CONTRATADA: WEBFLOW, INC. OBJETO: Aquisição de 01 (um) plano Core da ferramenta Workspace do software Webflow. VALOR TOTAL: R$ 1.239,86. INÍCIO DA VIGÊNCIA: 16/02/2026.\nData de Publicação\n21/02/2026\nÍntegra do Contrato (Número do Documento SEI)\n151380305",
+  "tipo": "ato",
+  "titulo": "EXTRATO DA CONTRATAÇÃO. PROCESSO Nº: 7310.2025/0000243-0. MODALIDADE: DISPENSA DE LICITAÇÃO - Art. 29, inciso II da Lei Federal nº 13.303/2016. CONTRATANTE: SÃO PAULO PARCERIAS S/A. CONTRATADA: WEBFLOW, INC. OBJETO: Aquisição de 01 (um) plano Core da ferramenta Workspace do software Webflow. VALOR T",
+  "unidade": "Núcleo de Aquisições de Bens e Serviços",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?SF0BpCI7fEVH6G-LtmgmjvivOlk0M0StBX8vizHOUpPjsqnnQWoDpvjpJu33AUJ3PcrDCpZuIPI0px2vLeIGpigmiNITdzKSWrn5FbowR9KFVxuO7VuuXcJqUFMt0iWK",
+  "url_pdf": null,
+  "valor": null
+}

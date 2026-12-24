@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de software de escritório com valor baixo, sem uso de dados pessoais, vigilância ou IA, então entra no radar só como registro de compra de TI.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura da Mooca vai contratar licenças do Canva Pro, um programa de criação de designs, para as equipes por 12 meses. O valor estimado é de apenas R$ 350,33.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:14-03:00",
+  "data": "2026-02-04",
+  "documento": "150510122",
+  "edicao": "Ano 71 / 30 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150510122",
+  "orgao_autor": "Subprefeitura da Mooca",
+  "referencia": "Abertura (NP) · doc. 150510122 · Subprefeitura da Mooca",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Abertura (NP)",
+  "texto": "Dados da Licitação\nNúmero\n925082-64/2026\nCotação Eletrônica\nSim\nNatureza\nServiços comuns\nDescrição da natureza\nLicença de software\nObjeto da licitação\nAquisição de LICENÇAS DO SOFTWARE CANVA PRO PARA EQUIPES - Plano de 12 meses\nProcesso\n6046.2026/0000742-8\nLocal de execução\nSão Paulo - SP\nData da Publicação\n04/02/2026\nTexto do despacho\nAviso de Contratação Direta nº 925082-64/2026 CONTRATANTE: SUBPREFEITURA MOOCA (UASG 925082) PROCESSO ELETRÔNICO N° 6046.2026/0000742-8 OBJETO: AQUISIÇÃO DE LICENÇAS DO SOFTWARE CANVA PRO PARA EQUIPES VALOR ESTIMADO DA CONTRATAÇÃO: R$ 350,33 DATA DA SESSÃO: 09/02/2026 PERÍODO DE LANCES: Das 08:00 h às 14:00 h CRITÉRIO DE JULGAMENTO: MENOR PREÇO UNITÁRIO POR ITEM PREFERÊNCIA ME/EPP/EQUIPARADAS: SIM Torna-se público que a Subprefeitura Mooca, com sede na Rua Taquari, 549, em São Paulo/SP, inscrito no CNPJ sob o nº 05.611.299/0001-34, realizará Dispensa Eletrônica, com critério de julgamento de menor preço unitário por item, na hipótese do art. 75, inciso II, nos termos da Lei nº 14.133, de 1º de abril de 2021, e do artigo 56 do Decreto Municipal nº 62.100 de 27 de dezembro de 2022 e demais legislações aplicáveis.\nArquivo (Número do documento SEI)\n150509120",
+  "tipo": "ato",
+  "titulo": "Aquisição de LICENÇAS DO SOFTWARE CANVA PRO PARA EQUIPES - Plano de 12 meses",
+  "unidade": "Unidade de Compras",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?hEv0mk1aAZZ0Pw6m7UsVf8khIntOKBoF-b1lkM8Ly33fWq8upcVhI89k_2qVvpl91pq0tE1VHljV6MNILZ8-qiC04Ijq5HOdqDR7UQaTaJAqn6LJEPI45riMZlwVZhJY",
+  "url_pdf": null,
+  "valor": null
+}

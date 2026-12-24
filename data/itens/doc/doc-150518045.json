@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "Renovação de contrato para usar inteligência artificial generativa dentro da prefeitura, o que é um efeito real, ainda que limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda renovou por mais um ano, até dezembro de 2026, o contrato com a PRODAM para usar créditos do ChatGPT em projetos da prefeitura. O aditivo custa R$ 93 mil e corrige o reajuste dos valores.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:14-03:00",
+  "data": "2026-02-04",
+  "documento": "150518045",
+  "edicao": "Ano 71 / 30 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150518045",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 150518045 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO DE ADITAMENTO\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO ADITIVO 03 AO CONTRATO SF 03/2024PROCESSO: 6017.2023/0054951-0OBJETO: Utilização das ferramentas de modelagem e construção do ChatGPT, baseado no fornecimento de créditos para este projeto, conforme acordo de operacionalização com a empresa parceira, cujas características e detalhamento técnico encontram-se na Proposta Técnica Comercial - PC-SF-230830- 116 versão 1.0, no documento SEI nº 094811558 e Revalidação da Proposta Comercial, no documento SEI nº 097742345, que fica fazendo parte integrante deste instrumento.CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18CONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICIPIO DE SÃO PAULO - PRODAM-SP S/A, inscrita no CNPJ nº 43.076.702/0001-61OBJETO DO ADITAMENTO: Retificação do marco inicial de aplicação do reajuste, prorrogação do prazo de vigência contratual e reajuste dos valores contratuais.NOTA DE EMPENHO: 12.548/2026 e 12.664/2026DOTAÇÃO A SER ONERADA: 17.20.04.126.4002.2818.3.3.90.40.00.08.1759.1383VALOR DO ADITAMENTO R$ 93.162,96 (noventa e três mil cento e sessenta e dois reais e noventa e seis centavos).DATA DA ASSINATURA: 27/01/2026INÍCIO VIGÊNCIA: 15/02/2026TÉRMINO VIGÊNCIA: 14/12/2026Termo Aditivo assinado 150273822.\nAnexo I (Número do Documento SEI)\n150274685\nData de Publicação\n04/02/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO ADITIVO 03 AO CONTRATO SF 03/2024PROCESSO: 6017.2023/0054951-0OBJETO: Utilização das ferramentas de modelagem e construção do ChatGPT, baseado no fornecimento de créditos para este projeto, conforme acordo de operacionalização com a empresa parceira, cujas características e detalham",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?HV-7zF8F_cv4hhxZmGp3m-NGATkqxXNW4UJ4KzIiHGh_FgOSbZ0kBUOiEcpOSuV4jvTOMKLf1p5wzg8H1SdDl4aCnvF9B_l92xy8O4rGZky_3W0qhiqOeKz0vElGzSHn",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI da prefeitura, mas a renovação não descreve nenhum uso de dados, vigilância ou IA, então o efeito sobre a cidade parece limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Agência Reguladora de Serviços Públicos renovou por 12 meses, por cerca de R$ 1,8 milhão, um contrato com a empresa JOIN Tecnologia da Informática. O texto não detalha que sistema ou serviço de tecnologia está incluído.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:14-03:00",
+  "data": "2026-02-04",
+  "documento": "150478060",
+  "edicao": "Ano 71 / 30 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150478060",
+  "orgao_autor": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "referencia": "Extrato de Aditamento (NP) · doc. 150478060 · Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n001/SP-REGULA/2025\nContratado(a)\nJOIN TECNOLOGIA DA INFORMÁTICA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n11.914.229/0001- 58\nData da Assinatura\n28/01/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nÀ vista dos elementos constantes dos autos, especialmente amanifestação técnica da Superintendência Administrativa e Financeira - SAF,Gerência de Tecnologia da Informação - GTI, da Gerência de Contabilidade,Orçamento e Finanças - GCOF e da Superintendência Jurídica - SJUR, os quais seacolhem como razão de decidir, no exercício das atribuições delegadas pelo inciso VIdo art. 10 da Lei nº 17.433/2020 c.c inciso XII, art. 6º do Decreto Municipal nº61.425/2022, com fundamento no art.107 da Lei Federal Nº 14.133/2021 e art. 116do Decreto Municipal nº 62.100/2022, AUTORIZA-SE a prorrogação do Contrato nº001/SP-REGULA/2025, firmado com a empresa JOIN Tecnologia da Informática Ltda.,pelo prazo de 12 (doze) meses, a contar de 29/01/2026, no valor de R$ 1.831.971,84(um milhão, oitocentos e trinta e um mil, novecentos e setenta e um reais e oitentae quatro centavos\nData de Publicação\n29/01/2026\nÍntegra do Contrato (Número do Documento SEI)\n9310.2024/0002016-4",
+  "tipo": "ato",
+  "titulo": "À vista dos elementos constantes dos autos, especialmente amanifestação técnica da Superintendência Administrativa e Financeira - SAF,Gerência de Tecnologia da Informação - GTI, da Gerência de Contabilidade,Orçamento e Finanças - GCOF e da Superintendência Jurídica - SJUR, os quais seacolhem como ra",
+  "unidade": "Gerência de Tecnologia da Informação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?y1p2lHakCmKmuAIlK0hE1kAEie6f4f3KWKzoe5G5Cqq_ZOHQ6sUjelwAL6xByfO2IerNDF4yrwe0vtonuzykiaUgeNclRu73LzvIlMwW9uenUY8MuylHSyyL0DbYnPPY",
+  "url_pdf": null,
+  "valor": null
+}

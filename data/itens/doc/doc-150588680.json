@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de uma compra de software pelo poder público municipal para monitorar obras, mas é um efeito limitado, pois a licitação foi cancelada e não há novo contrato.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde cancelou a licitação de um programa de computador para acompanhar obras da secretaria, e uma empresa recorreu. A prefeitura manteve o cancelamento, alegando que o edital tinha prazos pouco claros.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:36-03:00",
+  "data": "2026-02-10",
+  "documento": "150588680",
+  "edicao": "Ano 71 / 37 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licenca de uso",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150588680",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Termo · doc. 150588680 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Termo",
+  "texto": "São Paulo, 04 de fevereiro de 2026.\nÀ CPL-17,\nSra. Pregoeira\nTrata-se de Recurso Administrativo interposto pela empresa POLIGRAPH SISTEMAS E REPRESENTAÇÕES LTDA., devidamente inscrita sob CNPJ nº 85.200.665/0001-00, qualificada nos autos, em razão da decisão de revogação do Pregão Eletrônico nº 91217/2025/SMS, cujo objeto consistia na CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO E FORNECIMENTO DE LICENÇA DE USO DE SOLUÇÃO DE SOFTWARE, NA MODALIDADE SOFTWARE COMO SERVIÇO (SAAS - SOFTWARE AS A SERVICE), PARA GESTÃO E MONITORAMENTO DE OBRAS DA SECRETARIA MUNICIPAL DA SAÚDE DO MUNICÍPIO DE SÃO PAULO (SMS-SP), COMPREENDENDO TAMBÉM ATIVIDADES DE IMPLANTAÇÃO, MIGRAÇÃO DE DADOS, AJUSTES PERSONALIZADOS (CUSTOMIZAÇÃO), DESENVOLVIMENTO EVOLUTIVO, SUPORTE TÉCNICO, MANUTENÇÃO CORRETIVA E ADAPTATIVA DE SUA PLATAFORMA DE SOFTWARE, CAPACITAÇÃO, FORNECIMENTO DE APOIO TÉCNICO E OPERACIONAL NAS DIFERENTES FASES DO PROJETO E ACOMPANHAMENTO NA IMPLANTAÇÃO DA SOLUÇÃO DE SOFTWARE IMPLANTADA, DISPONIBILIZAÇÃO E AMBIENTES COMPUTACIONAIS NECESSÁRIOS À OPERAÇÃO DESTE SISTEMA.\nApós análise detida do Termo de Referência, a área demandante decidiu pela revogação do certame (148511765), fundamentando sua decisão em inconsistências materiais no Termo de Referência, notadamente a indefinição do prazo de implantação e a insuficiência do período de operação assistida, fixado em apenas 10 (dez) dias, o que, segundo a área técnica, geraria riscos à execução contratual e ao interesse público.\nA Recorrente, em suas razões recursais, alega a ausência de motivação idônea para a revogação, bem como a inexistência de fato superveniente que justificasse tal medida. Argumenta, ainda, que o sistema objeto da licitação já se encontra em operação e que sua proposta se mostra vantajosa para a Administração, não havendo, em seu entender, motivos para a descontinuidade do processo licitatório.\nA Pregoeira (149957467) e a Assessoria de Planejamento (ASPLAN) (149859248) manifestaram-se nos autos, conforme anexos, opinando pelo indeferimento do recurso. A ASPLAN, em sua manifestação, reforçou a existência de vícios no Termo de Referência, apontando a indefinição do cronograma de implantação e a inadequação do período de operação assistida como elementos que comprometem a segurança jurídica e a efetividade da futura contratação, recomendando, assim, a manutenção da revogação.\nÉ o breve relatório.\nPasso a opinar.\nPreliminarmente, o recurso apresentado preenche os requisitos de admissibilidade visto que interposto dentro do prazo e por parte interessada no certame, portanto tempestivo e com legitimidade para interposição.\nA Administração Pública detém o poder-dever de autotutela, que lhe permite rever seus próprios atos quando eivados de ilegalidade ou inconveniência, de forma que pode anular seus próprios atos, quando eivados de vícios que os tornem ilegais, porque deles não se originam direitos, ou revogá-los, por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos, e ressalvada, em todos os casos, a apreciação judicial.\nNo caso em tela, a revogação do Pregão Eletrônico nº 91217/2025/SMS encontra amparo legal no artigo 71, inciso II, da Lei nº 14.133/2021, que dispõe:\n\"A Administração poderá revogar a licitação por motivo de conveniência e oportunidade, decorrente de fato superveniente devidamente comprovado, pertinente e suficiente para justificar tal conduta, devendo anulá-la por ilegalidade insanável, de ofício ou por provocação de terceiros.\"\nEm suas alegações a recorrente infere, a constatação de falhas e inconsistências materiais no Termo de Referência após a abertura do certame, que comprometam a segurança jurídica e a efetividade da futura contratação, configura motivo legítimo e suficiente para a revogação da licitação. O interesse público primário exige que o contrato administrativo nasça seguro, com todas as suas condições e requisitos claramente definidos, a fim de evitar prejuízos à Administração e garantir a correta prestação do serviço ou fornecimento do bem.\nA manifestação da ASPLAN, órgão técnico competente, é categórica ao apontar que a indefinição do cronograma de implantação e a insuficiência do período de operação assistida (apenas 10 dias) representam vícios graves no Termo de Referência. Tais inconsistências não são meros detalhes formais, mas sim elementos essenciais que podem inviabilizar a adequada execução contratual, gerar aditivos desnecessários ou, pior, resultar em um serviço ineficaz para a população. A ausência de um cronograma claro, por exemplo, impede o planejamento adequado e a fiscalização da execução, enquanto uma operação assistida insuficiente pode comprometer a transição e a plena funcionalidade do sistema.\n\"2. Do Risco na Indefinição do Cronograma de Implantação\nA recorrente defende a \"flexibilidade\" do cronograma atual. Contudo, a vinculação da entrega do sistema (Go-Live) à realização de um treinamento futuro cria uma lacuna contratual que impede a aplicação objetiva de mora em caso de atraso, como se identificou tempestivamente.\nO argumento da recorrente de que \"o sistema já se encontra implantado\" apenas corrobora a necessidade de revisão do Edital. A licitação pública deve garantir isonomia (Art. 5º da CF/88) e viabilidade técnica para qualquer licitante, não podendo o instrumento convocatório ser redigido sob a ótica da comodidade do atual prestador de serviços. O Edital deve prever prazos claros e objetivos para implantação por qualquer empresa que venha a vencer o certame, garantindo a ampla competitividade.\"\nQuanto ao argumento da Recorrente de que o sistema já existe e que sua proposta é vantajosa, cumpre ressaltar que o princípio da isonomia e a competitividade exigem que o edital seja claro, preciso e equânime para todos os potenciais licitantes, e não apenas para aqueles que já possuem familiaridade com o objeto ou que eventualmente já o forneçam. A indefinição de prazos e condições essenciais no Termo de Referência gera insegurança jurídica e pode, inclusive, restringir a participação de outros interessados, ferindo o caráter competitivo do certame. A vantajosidade de uma proposta deve ser avaliada em um contexto de edital hígido e livre de vícios.\nPortanto, a decisão de revogação não se baseou em mera discricionariedade, mas sim na necessidade de resguardar o interesse público diante de vícios que, se mantidos, poderiam comprometer a futura contratação. A revogação, neste caso, é um ato de prudência e responsabilidade da Administração, visando a uma futura licitação mais transparente e com condições mais adequadas para a consecução do objeto.\nDiante do exposto e em consonância com as manifestações da Pregoeira da CPL-17 e da Área Técnica (ASPLAN), que adoto e acolho, em todos os seus termos e fundamentos, recebo o recurso interposto, em relação aos requisitos de admissibilidade para, no mérito, julgá-lo improcedente, mantendo-se integralmente a decisão de revogação do Pregão Eletrônico nº 91217/2025/SMS, Processo SEI 6018.2024/0128458-5.\nPublique-se, dando ciência aos interessados.\nApós, retorne, se em termos.",
+  "tipo": "ato",
+  "titulo": "São Paulo, 04 de fevereiro de 2026.",
+  "unidade": "Divisão Técnica de Licitações,Compras e Serviços",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LMfKCbfi94dpDPU5--f7izpjdqGrz-9gqy9CpJyByi_qDGcCo1Xlwb1-WVGTkesGAHmhGYOGOsgWeoq_l56W1IgvGv7uayPFO0s9uRvWXy1QBOz1kaZwnFQrIO-7RTtf",
+  "url_pdf": null,
+  "valor": null
+}

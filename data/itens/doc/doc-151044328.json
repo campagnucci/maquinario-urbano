@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de como a administração municipal valida documentos digitais e de quais credenciais os cidadãos precisam usar, o que tem efeito real, ainda que limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A prefeitura corrigiu a definição de assinatura eletrônica usada em documentos oficiais. Pelo texto, a assinatura deve usar senha Gov.br de nível prata ou ouro, ou certificado digital credenciado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:47-03:00",
+  "data": "2026-02-12",
+  "documento": "151044328",
+  "edicao": "Ano 71 / 39 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151044328",
+  "orgao_autor": "Gabinete do Prefeito",
+  "original": {
+    "texto": "SEI 6017.2025/0011068-7\nRETIFICAÇÃO DA PUBLICAÇÃO DO DIA 11 DE FEVEREIRO DE 2026\nDECRETO Nº 64.952, DE 10 DE FEVEREIRO DE 2026\nNo inciso IV do artigo 2º do Decreto nº 56.223, de 1º de julho de 2015, alterado pelo artigo 1º do Decreto nº 64.952, de 10 de fevereiro de 2026, leia-se como segue e não como constou:\nArt. 2º .......................................\n..................................................\nIV - assinatura eletrônica: aquela que possibilite a identificação inequívoca do signatário e utilize senha Gov.br de nível prata ou ouro, ou certificado digital emitido por Autoridade Certificadora credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil, nos termos da lei federal específica, na seguinte conformidade:\n.................................................",
+    "titulo": "RETIFICAÇÃO DA PUBLICAÇÃO DO DIA 11 DE FEVEREIRO DE 2026"
+  },
+  "referencia": "Retificação de Decreto · doc. 151044328 · Gabinete do Prefeito",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Retificação de Decreto",
+  "texto": "SEI 6017.2025/0011068-7\nRETIFICAÇÃO DA PUBLICAÇÃO DO DIA 11 DE FEVEREIRO DE 2026\nDECRETO Nº 64.952, DE 10 DE FEVEREIRO DE 2026\nNo inciso IV do artigo 2º do Decreto nº 56.223, de 1º de julho de 2015, alterado pelo artigo 1º do Decreto nº 64.952, de 10 de fevereiro de 2026, leia-se como segue e não como constou:\nArt. 2º .......................................\n..................................................\nIV - assinatura eletrônica: aquela que possibilite a identificação inequívoca do signatário e utilize senha Gov.br de nível prata ou ouro, ou certificado digital emitido por Autoridade Certificadora credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil, nos termos da lei federal específica, na seguinte conformidade:\n.................................................",
+  "tipo": "ato",
+  "titulo": "Retificação da publicação do dia 11 de fevereiro de 2026",
+  "unidade": "Retificação de Decretos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Y-KmLnyu-rm3hdz8oT6fT7jvuR9WPeNZtjLZFHhv8jw7Ca-yHXWkEuL7JigQElJ0NX9fOb_3J6x5cRJEDVZ-v0HZSNa2_cnUb6RWk5oR0rLv0-PQEJwxUs0iyRr2st0z",
+  "url_pdf": null,
+  "valor": null
+}

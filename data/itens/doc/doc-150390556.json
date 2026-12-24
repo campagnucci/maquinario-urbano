@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "compras de ti"
+    ],
+    "justificativa": "Trata da renovação de um sistema de assinatura digital de um órgão municipal, o que envolve segurança digital e a forma como a prefeitura assina e formaliza documentos, mas com efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Pessoa com Deficiência prorrogou por 12 meses o contrato com a PRODESP para usar o assina.sp, ferramenta de assinatura digital de documentos. O valor é pequeno, de R$ 6.284,85.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:06-03:00",
+  "data": "2026-02-03",
+  "documento": "150390556",
+  "edicao": "Ano 71 / 29 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150390556",
+  "orgao_autor": "Secretaria Municipal da Pessoa com Deficiência",
+  "referencia": "Outras (NP) · doc. 150390556 · Secretaria Municipal da Pessoa com Deficiência",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAditamento N°4 para prorrogação do Contrato N° 01/SMPED/2022\nSíntese (Texto do Despacho)\nI - Considerando os elementos constantes do Processo Eletrônico SEI nº 6065.2022/0000037-3 e no exercício da minha competência legal, AUTORIZO, com fundamento no artigo 57, II, da Lei Federal nº 8.666/1993, a celebração do Termo de Aditamento n° 04 ao Contrato nº 01/SMPED/2022, firmado entre esta Secretaria Municipal da Pessoa com Deficiência - SMPED e a Companhia de Processamento de Dados do Estado de São Paulo - PRODESP, inscrita no CNPJ sob o n° 62.577.929/0001-35, destinado à prestação de serviços de informática referentes aos Pacotes de Assinatura Digital assina.sp - Plano Fácil e de Certificado de Atributo, para a prorrogação de sua vigência pelo prazo de 12 (doze) meses a partir do dia 11/02/2026.II - O valor total do aditamento é de R$ 6.284,85 (seis mil, duzentos e oitenta e quatro reais e oitenta e cinco centavos) e, para atendimento das despesas, há a nota de reserva nº 5077, onerando a dotação orçamentária nº 36.10.14.126.4002.2818.33.90.40.00, ficando autorizado, desde já, o empenho em favor da pessoa jurídica acima qualificada, bem como o cancelamento de eventual saldo remanescente.III - PUBLIQUE-SE.IV - A seguir, encaminhem-se os autos à Coordenação de Administração e Finanças - CAF para, nos termos da competência prevista na Lei Municipal nº 14.659/2007 e no Decreto Municipal nº 58.031/2017, adotar as providências cabíveis. São Paulo, 02 de fevereiro de 2026. Flávio Adauto Fenólio Chefe de Gabinete SMPED/GAB/CG.\nAnexo I (Número do Documento SEI)\n150353941\nData de Publicação\n03/02/2026",
+  "tipo": "ato",
+  "titulo": "I - Considerando os elementos constantes do Processo Eletrônico SEI nº 6065.2022/0000037-3 e no exercício da minha competência legal, AUTORIZO, com fundamento no artigo 57, II, da Lei Federal nº 8.666/1993, a celebração do Termo de Aditamento n° 04 ao Contrato nº 01/SMPED/2022, firmado entre esta Se",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?8HJX1t8dJnxhudlKg_k-I-kGF8VzvVW8vC0NDQGlHWJ5Gj0FcqVMW1u4FsjQNU0f7P5aeVf-MUiTXdwfCvPkQ_gGsTJYBmWRS8-HOscUWZFtEZ3LM4iAW0OiVByxL5-w",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É a renovação de um software de gestão interna de uma estatal, com pequeno alcance e sem efeito direto sobre o público, por isso fica no radar como baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo renovou por 12 meses o contrato com a TOTVS para um software de controle de ponto dos seus funcionários. O valor total passa a ser R$ 16.717,08, com reajuste de 5,41%.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:31-03:00",
+  "data": "2026-02-09",
+  "documento": "150736280",
+  "edicao": "Ano 71 / 36 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licenca de uso"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150736280",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Despacho Autorizatório · doc. 150736280 · São Paulo Turismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I - À vista dos elementos contidos no Processo SEI n° 7210.2022/0004481-8 , considerando o parecer jurídico (doc. SEI 150731005) , a justificativa da área técnica (doc. SEI 149653367), e o que demais consta dos autos, com base na delegação de competência promovida pelo Ato DPR 010/2022, AUTORIZO com fundamento no art. 71, 81, parágrafo sétimo, da Lei Federal nº 13.303/16, art. 167, 176, parágrafo sétimo, do RLC/18, Decreto Municipal nº 60.041/2020, o aditamento ao contrato CCN/GCO nº 015/23, cujo objeto é ferramenta TOTVS - software para marcação de ponto \"CLOCK-IN BY CAROL\", com licença de uso software totvs saas e implantação padrão remota , firmado com a empresa TOTVS S.A, para prorrogar o prazo contratual por 12 (doze) meses, contados a partir do dia 08/02/2026, para viger até 07/02/2026, com reajuste devido de 31/10/2025, para ser aplicado a partir de 08/02/2026 pelo índice IPC/FIPE de out/24 a set/25, apurado em 5,41%. O valor total do contrato passa a ser R$ 16.717,08 (dezesseis mil, setecentos e dezessete reais e oito centavos).\nII - PUBLIQUE-SE, encaminhando para as providências subsequentes necessárias, adotando-se as formalidades legais, com as cautelas de estilo.\n(assinado eletronicamente)\nRODRIGO KLUSKA\nDiretor de Gestão e de Relação com Investidores\nSP-TURIS/DGE",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos contidos no Processo SEI n° 7210.2022/0004481-8 , considerando o parecer jurídico (doc. SEI 150731005) , a justificativa da área técnica (doc. SEI 149653367), e o que demais consta dos autos, com base na delegação de competência promovida pelo Ato DPR 010/2022, AUTORIZO com",
+  "unidade": "Coordenadoria de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?gqEN3F9Dp8xEoaSqo902YV8zS9QAJidnweVlQ46hoD6D4SixQCXRzlpNCBDuWG8q2pmUbGW-6nKOQQ8Sa3NoPBb-i-K87FFxeZtSqUsXeNN8_K9gfE8VtWg3Sheubkb_",
+  "url_pdf": null,
+  "valor": null
+}

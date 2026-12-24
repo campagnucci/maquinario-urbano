@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de uma compra de tecnologia de segurança digital usada para acessar e validar sistemas do poder público, mas em escala pequena e sem mudança de regras.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura vai comprar, por dispensa eletrônica, um certificado digital e-CNPJ tipo A1 com validade de um ano. Ele serve para autenticar a Prefeitura em sistemas eletrônicos que exigem identificação digital.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:31-03:00",
+  "data": "2026-02-09",
+  "documento": "150716577",
+  "edicao": "Ano 71 / 36 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150716577",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Abertura (NP) · doc. 150716577 · Secretaria de Governo Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Abertura (NP)",
+  "texto": "Dados da Licitação\nNúmero\n131/2026\nCotação Eletrônica\nNão\nNatureza\nServiços comuns\nDescrição da natureza\nServiços comuns\nObjeto da licitação\nAquisição de certificado digital e-CNPJ - tipo A1\nProcesso\n6011.2026/0000379-0\nLocal de execução\nSão Paulo - SP\nData da Publicação\n09/02/2026\nTexto do despacho\nPROCESSO: 6011.2026/0000379-0INTERRESSADO: SGM/CAFASSUNTO: Aquisição de certificado digital e-CNPJ - tipo A1 I - À vista dos elementos contidos no presente, observados as formalidades legais e cautelas de estilo, com fundamento na Lei Federal nº 14.133/21 regulamentada pelo Decreto nº 62.100/22, AUTORIZO, com base na designação promovida pela Portaria n.º 219/2018-SGM a contratação direta, por dispensa eletrônica de licitação com disputa, nos termos do art. 75, inciso II, da Lei nº 14.133/2021, visando a aquisição de certificado digital do tipo A1 - e-CNPJ com validade de 01 ano, a aquisição se faz necessária para utilização do e-CNPJ, certificado digital do tipo A1, em nome da Prefeitura Municipal de São Paulo, inscrita sob CNPJ: 46.395.000/0001-39, uma vez que o certificado digital A1 tem validade de 1 (um) ano e é necessário para validação, consulta, emissão, autorização e demais validações correlatas, nos sistemas eletrônicos que exigem autenticação eletrônica, conforme Requisição de Material (150575423), através da dispensa eletrônica nº 131/2026.II - DESIGNO a servidora Beatriz Silva Brasil, RF: 951.518 -6 e demais membros da equipe de apoio equipe de apoio, Portaria 01/2026-SGM/CHG, para conduzir a sessão pública.\nArquivo (Número do documento SEI)\n150635712",
+  "tipo": "ato",
+  "titulo": "Aquisição de certificado digital e-CNPJ - tipo A1",
+  "unidade": "Departamento de Compras, Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?twQJa7FU_SLYkUW7loYrz81Oj6ecG_Lsyaoxe6-dlQPuQrTUIcZ_kdtURbsQaWm7s6I8ankFfThTMUkN2tuCNQq-DqfkB-nbMphThwQfspeUAWKg-Qc7p8nFKIi7rZcj",
+  "url_pdf": null,
+  "valor": null
+}

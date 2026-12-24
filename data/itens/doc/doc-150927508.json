@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de política de proteção de dados pessoais pelo poder público municipal, mas se limita a um grupo de trabalho interno de um único órgão, sem novos sistemas ou vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Cultura criou um grupo de trabalho para adequar o órgão à lei que protege dados pessoais. O grupo também fará um diagnóstico de como os dados das pessoas são tratados hoje.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:55-03:00",
+  "data": "2026-02-13",
+  "documento": "150927508",
+  "edicao": "Ano 71 / 40 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150927508",
+  "orgao_autor": "Secretaria Municipal de Cultura e Economia Criativa",
+  "referencia": "Portaria · doc. 150927508 · Secretaria Municipal de Cultura e Economia Criativa",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria Secretaria Municipal de Cultura e Economia Criativa - SMC nº 026/2026\nInstitui o Grupo de Trabalho da Secretaria Municipal de Cultura e Economia Criativa com o objetivo de discutir, propor e implementar o “Plano de Adequação da Pasta à Lei Geral de Proteção de Dados (LGPD)” e o “Diagnóstico de Maturidade em Proteção de Dados Pessoais”.\nJOSÉ ANTÔNIO DA SILVA PARENTE, Secretário da Cultura e Economia Criativa do Município de São Paulo, no uso de suas atribuições legais e,\nCONSIDERANDO a Lei Federal nº. 13.709, de 14 de agosto de 2018, o Decreto Municipal nº 59.767, de 15 de setembro de 2020, a Instrução Normativa CGM nº 02/2024 e o Plano de Integridade e Boas Práticas da SMC e as ações de Controle Interno da Pasta, que preveem ações para a adequação da Pasta à Lei Geral de Proteção de Dados,\nRESOLVE:\nArt. 1º Instituir Grupo de Trabalho com o objetivo de discutir, propor e implementar um Plano de Adequação da Pasta à Lei Geral de Proteção de Dados (LGPD) previsto no art. 4º, inciso III do Decreto Municipal nº 59.767/2020, e o Diagnóstico de Maturidade em Proteção de Dados Pessoais, conforme a Instrução Normativa CGM nº 02/2024.\nArt. 2º O Grupo de Trabalho será composto por:\nI - Alessandra Tonelli Távora, RF 928.381-1;\nII - Claudio Aguiar Almeida, RF 639.460-4;\nIII - Daniela Abruzzezze do Nascimento Canfora, RF 921.882- 3;\nIV - Juliana Pereira Cardoso, RF: 891.490-7;\nV- Nayara Maria dos Santos, RF: 898.465-4\nVI - Paula Andreoli, RF: 896.013-5\nVII - Renan Ryoiti Tokuyochi, RF: 898.039-0\nArt. 3º Esta Portaria entra em vigor na data de sua publicação.",
+  "tipo": "ato",
+  "titulo": "Portaria Secretaria Municipal de Cultura e Economia Criativa - SMC nº 026/2026",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?0AuuFYASKiVGxqaDWZtjXE40y04ueQynOuxzv2fP4vDoGcCaKxSWyBcdKjYFyyxjhUwLJCeoMaOmt3duY2JI2YFA8Jf7ewNYMYB8GOEskLlR3H7axgCRXW0QaJ-gdLPk",
+  "url_pdf": null,
+  "valor": null
+}

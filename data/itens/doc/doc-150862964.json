@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Está no radar por ser uma compra de software e serviços que muda a forma como um órgão municipal planeja e fiscaliza obras, embora o valor e o alcance sejam limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Companhia Metropolitana de Habitação autorizou gastar R$ 811 mil com licenças do programa Autodesk e com serviços para implantar a tecnologia BIM, que usa modelos digitais para projetar e acompanhar obras. A mudança afeta como a companhia planeja e fiscaliza construções, mas o alcance é limitado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:47-03:00",
+  "data": "2026-02-12",
+  "documento": "150862964",
+  "edicao": "Ano 71 / 39 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150862964",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorizatório · doc. 150862964 · Companhia Metropolitana de Habitação",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "À vista das informações constantes no Processo SEI 7610.2023/0001946-1, e em especial as manifestações de fls. nº 150690781, que acolho, AUTORIZO, o empenho a favor de MAPDATA-TECNOLOGIA,INFORMATICA E COMERCIO LTDA - CNPJ nº 66.582.784/0001-11, para pagamento de despesas com assinatura de licenças de softwares autodesk e contratação de serviços especializados em implantação de tecnologia BIM (Building Information Modeling), com fundamentação legal na Portaria nº 002/25-COHAB-SP, de 09 de Janeiro de 2025 (117529216), no Decreto Municipal nº 64.904, de 15 de janeiro de 2026, nas Leis Federais 13.303/16, 4.320/64 e suas alterações e na Legislação Municipal vigente.\nEm decorrência, emita-se nota de empenho no valor de R$ 811.369,32 (oitocentos e onze mil e trezentos e sessenta e nove reais e trinta e dois centavos), demais empenhamentos e/ou cancelamentos e suplementações que vierem a ocorrer durante o exercício de 2026, que deverá onerar a dotação 83.10.16.126.4002.2.818.4.4.90.40.00.09.1.501.9001.0.\nPROVIDÊNCIAS POSTERIORES:\nÀ GPCFI para para emissão da respectiva Nota de Empenho e demais providências que julgar necessárias.",
+  "tipo": "ato",
+  "titulo": "À vista das informações constantes no Processo SEI 7610.2023/0001946-1, e em especial as manifestações de fls. nº 150690781, que acolho, AUTORIZO, o empenho a favor de MAPDATA-TECNOLOGIA,INFORMATICA E COMERCIO LTDA - CNPJ nº 66.582.784/0001-11, para pagamento de despesas com assinatura de licenças d",
+  "unidade": "DIFIN/Gerência de Planejamento e Controle Financeiro",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?MprLyyOIeapoq5MOXGbxVw2PUuaBIser8uEuUT5d3eLdY_tIqfq876UFVXF0l_ygOOLHW0mAfUqV0wg_BSBbdU4H3V0ZmDuDYfvaTj6c09KYI8luQQUEbdfh8Y2toWP8",
+  "url_pdf": null,
+  "valor": null
+}

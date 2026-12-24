@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de renovação de contrato de software e sistemas de saúde pública, com integração de sistemas que lidam com dados de saúde da população, mas sem ampliação acima de R$ 10 milhões.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A prefeitura renovou por mais 12 meses um contrato de cerca de R$ 8,1 milhões com uma empresa que desenvolve e mantém sistemas de informação para a vigilância em saúde da cidade. O acordo também inclui a integração entre sistemas e a capacitação das equipes que vão usá-los.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:55-03:00",
+  "data": "2026-02-13",
+  "documento": "150572296",
+  "edicao": "Ano 71 / 40 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "sistemas de informacao",
+      "manutencao de sistema*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150572296",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 150572296 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2024/0054708-6, em especial da manifestação do Setor de Contratos e da Assessoria Jurídica desta pasta, fundamentado pelo artigo 107, da Lei Federal nº 14.133/21, AUTORIZO o Aditamento nº 01/2026 ao Termo de Contrato nº 019/2025/SMS-1/CONTRATOS (119666342), firmado junto a empresa AUGURI SOLUÇÕES EM SAÚDE LTDA, inscrita no CNPJ sob o nº 10.301.312/0001-99, para a prestação de serviços de consultoria especializada em gestão de processos de qualidade em saúde e em desenvolvimento de soluções tecnológicas, para criação, implementação e manutenção de sistemas de informação que atendam às necessidades do Sistema Municipal de Vigilância em Saúde, compreendendo a revisão e adequação dos processos internos; a integração, interoperabilização; e a capacitação das equipes envolvidas na implantação dos projetos na Secretaria Municipal da Saúde, para fins de: (1) prorrogar o ajuste, por mais 12 (doze) meses, a partir de 12/02/2026, com valor mensal estimado para a prorrogação de R$ 675.165,33 (seiscentos e setenta e cinco mil cento e sessenta e cinco reais e trinta e três centavos), perfazendo o valor total estimado da pretendida prorrogação de R$ 8.101.983,96 (oito milhões, cento e um mil novecentos e oitenta e três reais e noventa e seis centavos); (2) Consignar a renúncia à aplicação do reajuste anual.\nII. As despesas onerarão a Dotação Orçamentária nº 84.10.10.126.4001.2.171.3.3.90.40.00.00.1.500.9001, conforme Nota de Reserva nº 13.723/2026 (150416360).\nIII. Publique-se.\nIV. No ato da formalização do aditivo, deverá ser exigida da contratada, caso necessário, a apresentação atualizada dos documentos elencados no artigo 68 da Lei Federal nº 14.133/2021.\nV. Após, à SMS/CFO.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2024/0054708-6, em especial da manifestação do Setor de Contratos e da Assessoria Jurídica desta pasta, fundamentado pelo artigo 107, da Lei Federal nº 14.133/21, AUTORIZO o Aditamento nº 01/2026 ao Termo de Contrato nº 019/2025/SMS-1/CONTRATOS (119666",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?0LCFNO5zToIx3v8ARv8RoEPe_UdxlKxGVaymGccA_CFW4HtY_P6sc-yANdGn5jk_TeliPtBx2MOeV9xc1Kpr6xo2U9UedXsiM1xAc3Y14hP1GqoAxEAIcQZIuoG_QqCJ",
+  "url_pdf": null,
+  "valor": null
+}

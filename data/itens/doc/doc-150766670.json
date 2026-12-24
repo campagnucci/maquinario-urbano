@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Contrata um software que muda como a agência planeja e fiscaliza serviços delegados, com valor abaixo do limite de alta relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A agência reguladora de serviços públicos autorizou um pagamento de cerca de R$ 1,77 milhão à empresa CSJ Consultoria por um sistema online usado para fiscalizar empresas que prestam serviços delegados pela prefeitura. O contrato é de software como serviço (SaaS), ou seja, o sistema fica na nuvem e é alugado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:36-03:00",
+  "data": "2026-02-10",
+  "documento": "150766670",
+  "edicao": "Ano 71 / 37 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "sistemas de informacao",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150766670",
+  "orgao_autor": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "referencia": "Despacho Autorizatório · doc. 150766670 · Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "DESPACHO AUTORIZATÓRIO\nI - À vista dos elementos contidos no presente e na qualidade de Ordenador de Despesa desta Agência Reguladora de Serviços Públicos do Município de São Paulo - SP REGULA AUTORIZO a emissão da(s) nota(s) de empenho(s) em favor da empresa CSJ CONSULTORIA LTDA, inscrita no CNPJ sob o nº 09.488.748/0001-50, referente à prestação de serviços de disponibilização de Sistema de Tecnologia de apoio a gestão de ações de fiscalização dos serviços delegados, no modelo software como serviço SAAS, no valor de R$ 1.766.666,64 (um milhão, setecentos e sessenta e seis mil seiscentos e sessenta e seis reais e sessenta e quatro centavos), onerando a dotação nº 33.10.15.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0 - Manutenção e Operação de Sistemas de Informação e Comunicação - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica, e demais empenhamentos e cancelamentos que vierem a ocorrer no exercício de 2026, onerando a mesma dotação, respeitando-se o princípio da anualidade;\nII - PUBLIQUE-SE\nIII - Após, a SAF/GCOF para emissão de respectiva Nota de Empenho e demais providências.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos contidos no presente e na qualidade de Ordenador de Despesa desta Agência Reguladora de Serviços Públicos do Município de São Paulo - SP REGULA AUTORIZO a emissão da(s) nota(s) de empenho(s) em favor da empresa CSJ CONSULTORIA LTDA, inscrita no CNPJ sob o nº 09.488.748/0001",
+  "unidade": "Gerência de Contabilidade, Orçamento e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Vts28jrbkl4o6e3H-lIWn_wFksm5Zz8ytNWgdmQQAyhq-lfRHAJBHKUjfLEEgGj-af-oqKdqtv76yAFywHZz4PjbfgyMm06I0_RLg2nSS7wysLSO2g3tBan8_jnY0CS0",
+  "url_pdf": null,
+  "valor": null
+}

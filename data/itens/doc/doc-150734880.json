@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de tecnologia de rotina pelo poder público, com valor alto, mas sem uso de dados pessoais, vigilância ou inteligência artificial, e a publicação não detalha o que será fornecido.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Saúde prorrogou por dois anos um contrato de compra de equipamentos de informática e automação com a empresa Autopel. O valor anual previsto é de cerca de R$ 507 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:55-03:00",
+  "data": "2026-02-13",
+  "documento": "150734880",
+  "edicao": "Ano 71 / 40 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150734880",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato do Termo Aditivo · doc. 150734880 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato do Termo Aditivo",
+  "texto": "REF.: PREGÃO ELETRÔNICO N° 90790/24-SMS.G\nPROCESSO: 6018.2024/0065064-2\nEXTRATO DO TERMO ADITIVO Nº 001/25 À ATA DE REGISTRO DE PREÇOS Nº 372/25-SMS.G\nCONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO / SECRETARIA MUNICIPAL DA SAÚDE\nCONTRATADA / DETENTORA: AUTOPEL AUTOMAÇÃO COMERCIAL E INFORMÁTICA LTDA - CNPJ nº 06.698.091/0005-90\nOBJETO DO ADITAMENTO: Prorrogação da Ata de Registro de Preços nº 372/25-SMS.G, pelo período de 30/04/2026 a 30/04/2027, conforme despacho autorizatório publicado no DOC/SP de 23/01/2026 pág. 230, ficando mantidas e inalteradas as demais Cláusulas da Ata no que não colidirem com o citado Termo.\nCONSUMO ANUAL GLOBAL: R$ 507.566,16 (quinhentos e sete mil quinhentos e sessenta e seis reais e dezesseis centavos)\nVIGÊNCIA: 30/04/2025 a 30/04/2027 (24 MESES)",
+  "tipo": "ato",
+  "titulo": "Prorrogação da Ata de Registro de Preços nº 372/25-SMS.G, pelo período de 30/04/2026 a 30/04/2027, conforme despacho autorizatório publicado no DOC/SP de 23/01/2026 pág. 230, ficando mantidas e inalteradas as demais Cláusulas da Ata no que não colidirem com o citado Termo.",
+  "unidade": "Setor de Atas de Registro de Preços",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?IH_Y24DSrt9IandRQKHR8fk-WFjel7lP_o4LPKJOhlSpvnfkuJQTSn5w7DUy0MvGXPK9rDORlUkWuewfqwDPmtjnaVE_LlHXZKkvJ-iLINV29UO-Mz3HKPsGtj6SoVub",
+  "url_pdf": null,
+  "valor": null
+}

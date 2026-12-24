@@ -1,0 +1,56 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "O relatório reúne pagamentos de tecnologia ligados a câmeras, dados pessoais cadastrais e segurança digital, mas o efeito de cada um é limitado e a maior parte do documento trata de despesas rotineiras.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Lista de pagamentos da Secretaria da Fazenda em janeiro de 2026, a maioria com despesas comuns. Entre elas há contratos de câmeras e catracas, consulta a dados cadastrais, segurança da informação e licenças de software.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:06-03:00",
+  "data": "2026-02-03",
+  "documento": "150407914",
+  "edicao": "Ano 71 / 29 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "software*",
+      "informatica",
+      "digitais",
+      "digitalizacao",
+      "tecnologia da informacao",
+      "manutencao de sistema*",
+      "data center",
+      "nuvem",
+      "seguranca da informacao",
+      "camera*",
+      "telecomunica*",
+      "servicos digitais"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150407914",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Relatório · doc. 150407914 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Relatório",
+  "texto": "DEMONSTRATIVO DE EMPENHAMENTOS PROCESSADOS PELA ADMINISTRAÇÃO DO GABINETE DA SECRETARIA MUNICIPAL DA FAZENDA EM JANEIRO DE 2026, DE ACORDO COM O ARTIGO 116 DA LEI ORGÂNICA DO MUNICÍPIO DE SÃO PAULO\nRelação de notas de empenhos emitidas\nNOTA DE EMPENHO\nCREDOR\nOBJETO\nVALOR\n231\nLOC WORKMATES SERVICOS LTDA\nServiços de copeiragem (materiais/insumos)\n500,00\n275\nMANUTESP COMERCIO E SERVICOS LTDA\nManutenção de Grupo Gerador (combustível)\n9.500,00\n436\nLOC WORKMATES SERVICOS LTDA\nServiços de copeiragem (materiais/insumos) - aditamento\n11.500,00\n1656\nCM COMANDOS LINEARES LTDA\nManutenção Nobreak (peças)\n150.000,00\n2191\nADVANCIS MAX EQUIPAMENTOS ELETRONICOS LTDA\nSoluções de CFTV - catracas e câmeras\n12.000,00\n2417\nADVANCIS MAX EQUIPAMENTOS ELETRONICOS LTDA\nSoluções de CFTV - catracas e câmeras\n12.000,00\n3206\nECOCLIMA SISTEMAS DE AR CONDICIONADO LTDA\nManutenção de sistema de climatização (peças e componentes)\n98.016,67\n9403\nDNA COMERCIO E REPRESENTACOES LTDA\nAquisição de açúcar refinado amorfo/microcristalino\n6.889,00\n66\nINSTITUTO NACIONAL DO SEGURO SOCIAL\nINSS de conselheiros do CMT (Jetons) - Turma 2024-2026\n86.124,23\n76\nLNX TRAVEL VIAGENS E TURISMO LTDA\nAgenciamento de passagens aéreas nacionais\n163.333,33\n83\nPLM AUDITORIA E CONSULTORIA LTDA\nAuditoria para o programa sua nota vale 1 milhão\n4.080,00\n208\nLOC WORKMATES SERVICOS LTDA\nServiços de copeiragem (mão-de-obra)\n9.511,25\n260\nMANUTESP COMERCIO E SERVICOS LTDA\nManutenção de Grupo Gerador (manutenção)\n12.211,08\n569\nMIHL MANUTENCAO DE ELEVADORES LTDA\nManutenção de plataforma elevatória de acessibilidade\n3.222,28\n797\nLOC WORKMATES SERVICOS LTDA\nServiços de copeiragem (mão-de-obra) - Aditamento\n180.713,71\n1669\nCM COMANDOS LINEARES LTDA\nManutenção Nobreak (seviços)\n92.728,80\n1942\nCOMPANHIA SAO PAULO DE DESENVOLVIMENTO E MOBILIZACAO DE ATIVOS SPDA\nConsultoria à promoção do desenvolvimento econômico e social\n246.855,16\n2030\nRECOZ SERVIÇO E COMÉRCIO DE EQUIPAMENTOS LTDA\nManutenção preventiva e corretiva de eletrodomésticos, com fornecimento de peças e mão de obra especializada\n45.937,46\n2098\nADVANCIS MAX EQUIPAMENTOS ELETRONICOS LTDA\nSoluções de CFTV, de controle de acesso e sistema de integração\n57.123,06\n2437\nBRASOFTWARE INFORMATICA LTDA\nLicença: Softwares Microsoft 365\n2.846.447,12\n3241\nECOCLIMA SISTEMAS DE AR CONDICIONADO LTDA\nManutenção de sistema de climatização (Mão de obra)\n1.341.400,00\n3621\nRIBEIRO TECNOLOGIA LTDA\nAgenciamento de serviços de transporte individual\n180.000,00\n4252\nJK TRANSPORTES LOCACOES E SERVICOS LTDA\nServiço de locação de veículos com motorista\n124.532,84\n4685\nR BARBOSA MARQUES\nConfecção de carimbos diversos\n400,00\n4712\nR BARBOSA MARQUES\nConfecção de carimbos diversos - aditamento\n1.500,00\n4728\nJK TRANSPORTES LOCACOES E SERVICOS LTDA\nServiço de locação de veículos com motorista (pedágio/estacionamento)\n430,56\n4860\nBRAZON MAXFILTER INDUSTRIA E LOCACAO DE PURIFICADORES DE AGUA LTDA\nLocação de Bebedouros\n11.326,50\n5012\nEVOTUR VIAGENS E TURISMO LTDA\nAgenciamento de Passagens Aéreas Internacionais\n15.666,67\n5036\nHIDRO JUNIOR MANUTENCAO COMERCIO E SERVICOS LTDA\nManutenção preventiva e corretiva do sistema de bombas\n13.588,42\n5213\nELETROPAULO METROPOLITANA ELETRICIDADE DE SAO PAULO SA\nSistema de bombas de incêndio da SF\n1.215,67\n5537\nFUNDAÇÃO INSTITUTO DE PESQUISAS ECONÔMICAS FIPE\nPesquisa do índice de preços ao consumidor\n141.007,76\n5757\nPAINEIRAS LIMPEZA E SERVICOS GERAIS LTDA\nLimpeza de Ambientes\n1.261.510,82\n5840\nRENASEB EMPRESA DE SEGURANCA E VIGILANCIA LTDA\nSegurança Patrimonial\n466.921,02\n5933\nLONGO ROSETTE CONSULTORIA ORGANIZACIONAL LTDA\nConsultoria - implantação de Política de Gestão do Conhecimento\n257.220,00\n6096\nGREEN4T SOLUCOES TI SA\nManutenção preventiva e corretiva do Data Center\n231.146,51\n6308\nPANTERA COMERCIO E SERVICOS LTDA\nServiços de chavearia\n9.648,78\n6423\nGABRIEL HERVILHA LIGERO\nAdiantamento para aquisição de 3 (três) licenças Full Seat do plano Figma Organization\n16.500,00\n6794\nGABRIEL SEABRA FERREIRA 06788886636\nServiços de cópia, digitalização e plotagem (com operador)\n23.724,99\n6798\nGABRIEL SEABRA FERREIRA 06788886636\nServiços de cópia, digitalização e plotagem (impressora+insumos)\n16.309,50\n6846\nPA ARQUIVOS LTDA.\nGestão de Documentos\n174.866,67\n7123\nINDUSTRIA GRAFICA BRASILEIRA LTDA\nImpressão de documentos eletrônicos\n1.490.369,36\n7160\nSEMPRE VIDAS SERVICOS LTDA\nBrigada de Incêndio\n21.944,85\n7209\nBRHOST SERVICOS DIGITAIS LTDA\nCertificados SSL Raiz Internacional\n10.479,96\n8226\nINDRA BRASIL SOLUCOES E SERVICOS TECNOLOGICOS LTDA\nSuporte ao usuário\n7.186.631,32\n8991\nCENTRO DE INTEGRACAO EMPRESA ESCOLA CIEE\nPrograma de estágio (Bolsa-Auxílio)\n694.000,00\n9007\nCENTRO DE INTEGRACAO EMPRESA ESCOLA CIEE\nPrograma de estágio (Auxílio Refeição)\n280.562,48\n9017\nCENTRO DE INTEGRACAO EMPRESA ESCOLA CIEE\nPrograma de estágio (Auxílio Transporte)\n116.186,40\n9031\nCENTRO DE INTEGRACAO EMPRESA ESCOLA CIEE\nPrograma de estágio (Taxa Administrativa)\n2.674,83\n9341\nSIMPRESS COMERCIO LOCACAO E SERVICOS LTDA\nImpressão corporativa (outsourcing)\n141.000,00\n9448\nNAVISYSTEM IMPORTACAO LTDA\nLocação e manutenção de leitores/scanner de microfichas\n3.640,00\n9502\nCOMPANHIA DE SANEAMENTO BASICO DO ESTADO DE SAO PAULO SABESP\nServiço de esgoto e consumo de água\n252.000,00\n9655\nEMPRESA DE TECNOLOGIA DA INFORMACAO E COMUNICACAO DO MUNICIPIO DE SAO PAULO PRODAMSP SA\nTC nº 13/2024-Serviços de fornecimento de infraestrutura e armazenamento\n535.570,00\n10627\nGABRIEL HERVILHA LIGERO\nAdiantamento - CCD Pequeno Vulto - Fevereiro 2026\n2.000,00\n10767\nEMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS\nPacote de serviços dos Correios\n24.000.000,00\n11085\nSTEFANINI CYBER SEGURANCA E DEFESA SA\nServiços de Segurança da Informação\n999.999,96\n11095\nVOGEL SOLUCOES EM TELECOMUNICACOES E INFORMATICA SA\nSolução de link de telecomunicação\n57.189,55\n11105\nFIBRION INTERNET LTDA\nSolução de link de telecomunicação\n101.850,47\n11115\nTELEFONICA BRASIL SA\nSolução de link de telecomunicação\n58.200,00\n11143\nTELEFONICA BRASIL SA\nServiço telefônico comutado - SFTC\n32.001,06\n11199\nCLARO SA\nServiço móvel pessoal (voz e dados)\n3.116,29\n11276\nEVOTUR VIAGENS E TURISMO LTDA\nAgenciamento de Passagens Aéreas Internacionais - aditamento\n104.333,33\n11647\nELETROPAULO METROPOLITANA ELETRICIDADE DE SAO PAULO SA\nSistema de bombas de incêndio da SF - aditamento\n136,02\n12548\nEMPRESA DE TECNOLOGIA DA INFORMACAO E COMUNICACAO DO MUNICIPIO DE SAO PAULO PRODAMSP SA\nTC nº 03/2024 - Nuvem pública Microsoft Azure\n13.663,91\n12664\nEMPRESA DE TECNOLOGIA DA INFORMACAO E COMUNICACAO DO MUNICIPIO DE SAO PAULO PRODAMSP SA\nTC nº 03/2024 - Nuvem pública Microsoft Azure - aditamento\n93.162,96\n13320\nSERVICO FEDERAL DE PROCESSAMENTO DE DADOS SERPRO\nAssinatura da plataforma b-cadastros\n66.408,31\nValor total das notas de empenho emitidas em janeiro 2026\n44.604.730,92",
+  "tipo": "ato",
+  "titulo": "VALOR",
+  "unidade": "Divisão de Execução Orçamentária e Financeira",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?1ehBT5rmj9n45wR0f-BYIBasuWablNJOaOFjN4Q6j4qwKy7PvNhZp-aU1eEbJKnW48gWxAg-E5t4Tkj2yBqotdFEO4eVPr8eeonr3E5ENF3w6dAQZ5eSpDn9g4sUGHL-",
+  "url_pdf": null,
+  "valor": null
+}

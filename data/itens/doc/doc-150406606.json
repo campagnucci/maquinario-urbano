@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI de valor alto, mas trata só de aluguel e manutenção de computadores, sem componente de dados, algoritmos ou vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A CET contratou a empresa Simpress por 60 meses para alugar, instalar, manter e dar suporte a computadores e notebooks, por cerca de R$ 37,4 milhões. É uma compra de infraestrutura de escritório, sem uso de dados pessoais, IA ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:06-03:00",
+  "data": "2026-02-03",
+  "documento": "150406606",
+  "edicao": "Ano 71 / 29 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "computador*",
+      "suporte tecnico",
+      "notebook*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150406606",
+  "orgao_autor": "Companhia de Engenharia de Tráfego",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 150406606 · Companhia de Engenharia de Tráfego",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n0032026\nContratado(a)\nSIMPRESS COMÉRCIO LOCAÇÃO E SERVIÇOS LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n07.432.517/0001-07\nData da Assinatura\n02/02/2026\nPrazo do Contrato\n60\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nExpediente nº 0086/25 Formalização do Contrato nº 003/2026, referente ao Pregão Eletrônico nº 012/2025, celebrado com a empresa SIMPRESS COMÉRCIO LOCAÇÃO E SERVIÇOS LTDA, CNPJ Nº 07.432.517/0001-07, para a prestação de serviços de outsourcing de computadores e notebooks, abrangendo o fornecimento, instalação, substituição, manutenção e suporte técnico dos equipamentos, pelo valor total R$ 37.456.725,60 (trinta e sete milhões, quatrocentos e cinquenta e seis mil setecentos e vinte e cinco reais e sessenta centavos) e prazo total de 60 (sessenta) meses, contados a partir da data da assinatura do contrato, em conformidade com o Regulamento Interno de Licitações, Contratos e Convênios - RILCC da CET, com a Lei Federal 13.303/16, com o Decreto Federal 10.024/19 e com a Lei Complementar n° 123/06 e suas alterações posteriores. Formalizado em 02/02/26.\nData de Publicação\n03/02/2026\nÍntegra do Contrato (Número do Documento SEI)\n150406223",
+  "tipo": "ato",
+  "titulo": "Expediente nº 0086/25 Formalização do Contrato nº 003/2026, referente ao Pregão Eletrônico nº 012/2025, celebrado com a empresa SIMPRESS COMÉRCIO LOCAÇÃO E SERVIÇOS LTDA, CNPJ Nº 07.432.517/0001-07, para a prestação de serviços de outsourcing de computadores e notebooks, abrangendo o fornecimento, i",
+  "unidade": "Departamento de Aquisição de Bens e Serviços Especializados",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Jk9R5CeDf8VwYspdZf14u1qE6G_4pRxzEgCtvAJKfrchb8_81D1i36DEmU42_qC656y0qU_G_Ia2no417BEPTfKTCA-BhPdBM0z1l2eDTyyo4Cn8G9EKp2WrX2ANggDQ",
+  "url_pdf": null,
+  "valor": null
+}

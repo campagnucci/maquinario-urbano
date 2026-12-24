@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de práticas de proteção de dados pessoais dentro de um órgão municipal, com efeito real mas limitado, já que é uma portaria de constituição de grupo de trabalho interno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Direitos Humanos cria um grupo de servidores para verificar como ela coleta, guarda e compartilha dados pessoais dos cidadãos. O grupo também vai propor melhorias para cumprir a lei de proteção de dados.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:47-03:00",
+  "data": "2026-02-12",
+  "documento": "150968904",
+  "edicao": "Ano 71 / 39 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "seguranca da informacao",
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150968904",
+  "orgao_autor": "Secretaria Municipal de Direitos Humanos e Cidadania",
+  "referencia": "Portaria · doc. 150968904 · Secretaria Municipal de Direitos Humanos e Cidadania",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "nº 012/SMDHC/2026\nInstitui o Grupo de Trabalho para o Diagnóstico de Maturidade em Proteção de Dados Pessoais - GT-LGPD, no âmbito da Secretaria Municipal de Direitos Humanos e Cidadania - SMDHC, e dá outras providências.\nREGINA CÉLIA DA SILVEIRA SANTANA, Secretária Municipal de Direitos Humanos e Cidadania, no uso de suas atribuições legais,\nCONSIDERANDO a Lei Federal nº 13.709, de 14 de agosto de 2018 - Lei Geral de Proteção de Dados Pessoais - LGPD;\nCONSIDERANDO o Decreto Municipal nº 59.767, de 15 de setembro de 2020, que regulamenta a aplicação da LGPD no âmbito do Poder Executivo do Município de São Paulo;\nCONSIDERANDO a Instrução Normativa Controladoria Geral do Município - CGM nº 02, de 23 de dezembro de 2024, que institui o Diagnóstico de Maturidade em Proteção de Dados Pessoais;\nCONSIDERANDO a necessidade de organizar, no âmbito da Secretaria Municipal de Direitos Humanos e Cidadania - SMDHC, ações coordenadas de diagnóstico, planejamento e aprimoramento das práticas de governança e proteção de dados pessoais;\nCONSIDERANDO o constante dos autos do processo SEI nº 6067.2026/0000505-5.\nRESOLVE:\nArt. 1º Fica constituído o Grupo de Trabalho para o Diagnóstico de Maturidade em Proteção de Dados Pessoais - GT-LGPD, com a finalidade de coordenar, no âmbito da SMDHC, as ações relacionadas ao diagnóstico, ao planejamento e à adequação às normas de proteção de dados pessoais.\nArt. 2º O Grupo de Trabalho será composto pelos seguintes representantes:\nI - Coordenadoria de Planejamento e Informação - CPI\nNathan de Sousa Faita - RF 952.900-4\nAlessandro Lopes Soares - RF 856.643-7\nII - Departamento de Gestão de Parcerias - DGP\nDanielle Cristine Ligabo Marton - RF 949.752-0\nIII - Coordenadoria de Proteção e Defesa dos Direitos Humanos - CPDDH\nRaphael Sabetta Domingues Gameiro - RF 944.050-0\nLilian Santos de Souza Abade - RF 952.929-2\nIV - Ouvidoria de Direitos Humanos\nJuliana Schunfeld de Abreu Costa - RF 950.299-5\nV - Coordenadoria de Administração e Finanças - CAF\na) Departamento de Tecnologia da Informação - DTIC\nEdimilson Blanes Coutinho - RF 883.117-3\nRoberto Plácido Leite - RF 803.084-7\nb) Departamento de Administração - DA\nSelza Maria da Silva - RF 778.802-9\nc) Departamento de Apoio Administrativo - DAA\nAna Caroline Duarte Ferreira - RF 859.930-1\nMarcos de Sousa Paiva - RF 881.166-1\nd) Divisão de Licitações e Contratos - DLC\nVinícius Fernandes Guelere - RF 927.999-7\nAlessandra Izar Rodrigues Diniz - RF 793.823-3\ne) Departamento de Gestão de Pessoas - DGESP\nWagner Paulo da Silva - RF 740.259-7\nVI - Departamento de Participação Social - DPS\nMaria Elisa Santos Doppenschmitt - RF 914.164-2\nVII - Assessoria Jurídica - AJ\nNancy Salles - RF 710.519-3\nVIII - Assessoria de Comunicação - ASCOM\nThais Araujo de Jesus - RF 953.856-7\nIX - Assessoria Técnica do Gabinete\nWeslei Fernandes do Nascimento - RF 912.307-5\nVagner Bueno de Arruda - RF 843.823-0\nArt. 3º A coordenação dos trabalhos caberá à Coordenadoria de Planejamento e Informação - CPI, com apoio institucional do Gabinete da Secretária.\nArt. 4º Compete ao GT-LGPD:\nI - realizar o diagnóstico da maturidade da SMDHC em relação à proteção de dados pessoais, nos termos da LGPD e do Decreto nº 59.767/2020;\nII - elaborar relatórios ou registros sobre o nível de conformidade da Secretaria, identificando oportunidades de melhoria e propondo soluções;\nIII - Analisar e revisar as práticas e processos internos relacionados à coleta, armazenamento, tratamento e compartilhamento de dados pessoais na SMDHC;\nIV - propor e apoiar a adoção de políticas, fluxos e boas práticas de governança de dados pessoais e segurança da informação;\nV - promover orientações, treinamentos e ações de capacitação aos servidores;\nVI - sugerir ações corretivas e de melhoria contínua visando à conformidade com a legislação.\nArt. 5º O Grupo de Trabalho poderá solicitar informações às unidades da SMDHC e convidar servidores ou colaboradores para subsidiar seus trabalhos.\nArt. 6º O Grupo de Trabalho poderá elaborar relatórios ou registros das atividades desenvolvidas, inclusive aqueles previstos na Instrução Normativa CGM nº 02/2024, para fins de acompanhamento institucional e atendimento às orientações da Controladoria Geral do Município, podendo esses documentos ser juntados aos autos do processo SEI correspondente.\nArt. 7º A participação no Grupo de Trabalho será não remunerada e exercida sem prejuízo das atribuições ordinárias dos respectivos cargos ou funções.\nArt. 8º Esta Portaria entra em vigor na data de sua publicação.\n(assinatura eletrônica)\nREGINA CÉLIA DA SILVEIRA SANTANA\nSecretária Municipal de Direitos Humanos e Cidadania",
+  "tipo": "ato",
+  "titulo": "Institui o Grupo de Trabalho para o Diagnóstico de Maturidade em Proteção de Dados Pessoais - GT-LGPD, no âmbito da Secretaria Municipal de Direitos Humanos e Cidadania - SMDHC, e dá outras providências.",
+  "unidade": "Assessoria Técnica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3gXkAJ8emjn0GsFWrX3jzipAwpejv-nQplU5aArFGYpgsSI8nRMOC2qJ8MdpyP21WIJuTYTIxB_YLU8KACpmOGodoOkBYbYguRof9BYHN7m9Ra9EGTV7eG1pQNJiVUzW",
+  "url_pdf": null,
+  "valor": null
+}

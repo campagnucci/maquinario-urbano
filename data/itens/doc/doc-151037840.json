@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "A prefeitura passa a usar reconhecimento facial para controlar o acesso de pessoas, o que mexe com dados biométricos, mas o contrato é pequeno e limitado a um ponto de acesso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Mobilidade contratou por R$ 113,7 mil, por 36 meses, catracas que liberam a passagem por reconhecimento facial. O sistema registra o rosto de quem entra, o que envolve dados biométricos das pessoas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:47-03:00",
+  "data": "2026-02-12",
+  "documento": "151037840",
+  "edicao": "Ano 71 / 39 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "suporte tecnico",
+      "reconhecimento facial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151037840",
+  "orgao_autor": "Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 151037840 · Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n6/2026/SMT.GAB\nContratado(a)\nPIRES TECNOLOGIA E SERVIÇOS LTDA. ME\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n46.946.173/0001-06\nData da Assinatura\n10/02/2026\nPrazo do Contrato\n36\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DO CONTRATO Nº 6/2026/SMT.GAB PROCESSO: 6020.2025/0052232-9 PREGÃO ELETRÔNICO Nº: 90004/SMT/2025 OBJETO: Contratação em regime de locação de solução completa de controle de acesso por meio de catraca eletrônica com abertura automática, integrada ao sistema com reconhecimento facial, incluindo o fornecimento, instalação, configuração, software, suporte técnico, manutenção preventiva e corretiva, por um período de 36 (trinta e seis) meses, conforme especificações constantes do Edital. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO. SECRETARIA MUNICIPAL DE MOBILIDADE URBANA E TRANSPORTE CONTRATADA: PIRES TECNOLOGIA E SERVIÇOS LTDA. ME VALOR DO CONTRATO: R$ 113.700,00 (cento e treze mil e setecentos reais) DOTAÇÃO A SER ONERADA: 20.10.26.122.4001.2.100.3.3.90.39.00.00.1.500.9001.0 NOTA DE EMPENHO: 2.765/26\nData de Publicação\n12/02/2026\nÍntegra do Contrato (Número do Documento SEI)\n151034019",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO CONTRATO Nº 6/2026/SMT.GAB PROCESSO: 6020.2025/0052232-9 PREGÃO ELETRÔNICO Nº: 90004/SMT/2025 OBJETO: Contratação em regime de locação de solução completa de controle de acesso por meio de catraca eletrônica com abertura automática, integrada ao sistema com reconhecimento facial, incluind",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?aYc0YOjNxCih1MI5rtbcxJ_R0QPJnfKHo6DKp6wyCAQXXnhuLV2a-j707xqKtGkBffz-rRqyT0x4iUzfMNGIldYWTuLHISEr9R-5kecmDxgwpBa6DOwHz4BXVlmC1waD",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software de TI pelo poder público, mas de uso interno, valor pequeno e sem dados pessoais nem IA, por isso fica com relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde autorizou a contratação direta, por R$ 11.580,00, de uma empresa para dar acesso a um sistema de banco de preços. A ferramenta serve para o setor de compras pesquisar preços na Coordenadoria Regional de Saúde Norte.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:31-03:00",
+  "data": "2026-02-09",
+  "documento": "150682732",
+  "edicao": "Ano 71 / 36 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150682732",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 150682732 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I - Nos termos da artigo 74, inciso I e artigo 72 ambos da Lei Federal 14.133/2021 e suas alterações e em face da competência delegada pela Portaria 890/2013-SMS.G e Portaria 727/2018/SMS.G, providências constantes nos autos do Processo Administrativo SEI nº 6018.2026/0001021-3, do Setor de Suprimentos, bem como manifestação da Assistência Jurídica, a qual acolho, como razão de decidir AUTORIZO a contratação direta classificada como inexigibilidade de licitação por exclusividade, com a empresa proponente NP Tecnologia e Gestão de Dados Ltda., devidamente inscrita no CNPJ sob Nº 07.797.967/0001-95, empresa especializada para login para acesso no sistema banco de preços, cuja prestação e serviços encontra-se destina a esta Coordenadoria Regional de Saúde Norte, visando agilizar as demandas do Setor de Compras na fase de pesquisa de preços, perfazendo o valor total na quantia de R$ 11.580,00 (onze mil, quinhentos e oitenta reais), onerando-se a dotação orçamentária nº 84.23.10.301.4015.2.520.3.3.90.39.00.00.1.500.9001.0; Nota de Reserva nº 7.890/2026 (link 149877476) para o exercício de 2026, considerando a exclusividade atestada pela ABES - Associação Brasileira das Empresas de Software (link 148895793) e pela Associação Comercial do Paraná- ACP ( 148895792).\nII - Em consequência, AUTORIZO a emissão da Nota de Empenho em favor da Contratada, bem como o cancelamento de eventual saldo não utilizado tanto em relação à Nota de Reserva como da Nota de empenho.\nIII - Publique-se.\nIV - Após encaminhar o presente à Assessoria Jurídica para elaboração do Termo de Contrato.",
+  "tipo": "ato",
+  "titulo": "I - Nos termos da artigo 74, inciso I e artigo 72 ambos da Lei Federal 14.133/2021 e suas alterações e em face da competência delegada pela Portaria 890/2013-SMS.G e Portaria 727/2018/SMS.G, providências constantes nos autos do Processo Administrativo SEI nº 6018.2026/0001021-3, do Setor de Suprimen",
+  "unidade": "Assistência Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?lFsuKOstip5VNoTJirqXZfxNyGX5HC83AwbpLvxjmBranTYn7dIJQnQxR8qDu9lBw6XD1Q_UBs2Btu3tegeoZ5HUCz-3hopTMeAjfnLEn-Obj_f-Zcn0hmVmMoFsi1Po",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma renovação de contrato de TI com descrição genérica e valor baixo, que cobre sustentação rotineira de sistemas, sem mudança clara de regras ou de dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Pessoa com Deficiência prorrogou por mais um ano um contrato com a Prodesp para serviços gerais de informática, como manutenção de sistemas e processamento de dados. O valor é pequeno, de cerca de R$ 6,3 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:47-03:00",
+  "data": "2026-02-12",
+  "documento": "151014159",
+  "edicao": "Ano 71 / 39 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "manutencao de sistema*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151014159",
+  "orgao_autor": "Secretaria Municipal da Pessoa com Deficiência",
+  "referencia": "Extrato · doc. 151014159 · Secretaria Municipal da Pessoa com Deficiência",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo nº 6065.2022/0000037-3\nAditamento nº 04 ao Contrato nº 01/SMPED/2022.\nContratante: SECRETARIA MUNICIPAL DA PESSOA COM DEFICIÊNCIA - CNPJ n° 08.082.743/0001-60.\nContratada: COMPANHIA DE PROCESSAMENTO DE DADOS DO ESTADO DE SÃO PAULO - PRODESP - CNPJ nº 62.577.929/0001-35.\nData de Assinatura: 10/02/2026.\nVigência do Contrato: 11/02/2026 a 11/02/2027.\nObjeto do Contrato: Prestação de serviços de informática, pela CONTRATADA, abrangendo os serviços de consultoria, desenvolvimento e manutenção de sistemas, processamento de dados, tratamento de informações, microfilmagem, treinamento e outros serviços compatíveis com a sua finalidade, relacionados na Planilha de Orçamento (Anexo I - ID nº 057952097), na “Especificação de Serviços e Preços” nº E0220046 (Anexo II - ID nº 057952172).\nObjeto do Aditamento: Prorrogar a vigência do Contrato nº 01/SMPED/2022 -PD022035, por mais 12 (doze) meses, de 11/02/2026 a 11/02/2027.\nModalidade de Licitação: Dispensa de Licitação.\nFundamento Legal: artigo 57, II, da Lei Federal nº 8.666/1993.\nDotação orçamentária: 36.10.14.126.4002.2818.33.90.40.00.00.1500.9001.0\nValor Total: R$ 6.284,85 (seis mil duzentos e oitenta e quatro reais e oitenta e cinco centavos).\nNota de Empenho N°: 15639/2025.\nDesembolso no exercício estimado: R$ 6.284,85 (seis mil duzentos e oitenta e quatro reais e oitenta e cinco centavos).",
+  "tipo": "ato",
+  "titulo": "Prestação de serviços de informática, pela CONTRATADA, abrangendo os serviços de consultoria, desenvolvimento e manutenção de sistemas, processamento de dados, tratamento de informações, microfilmagem, treinamento e outros serviços compatíveis com a sua finalidade, relacionados na Planilha de Orçame",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?qkDHjXN2aQZwdwdB_f8jR5p57c2kRYB6VOMx_dmc-lNfoKllU54G_myPzSYQMcm7-ABI0eg1-UgVxQPniCrQeeSjMQwtVuaijjcFqL8CHRJ1-lR7PO9xKLa6J8OJiAl7",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Decisão do TCM que questiona uma compra de tecnologia da prefeitura para transformar arquivos físicos em bases digitais, o que pesa na forma como a cidade gasta com sistemas de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas analisa uma representação contra um pregão da Secretaria de Inovação para digitalizar e organizar documentos antigos da prefeitura, com apoio de sistemas e recursos de busca. O processo de contratação segue sob questionamento, e a decisão apenas encaminha o caso para nova análise técnica.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:20-03:00",
+  "data": "2026-02-05",
+  "documento": "150616802",
+  "edicao": "Ano 71 / 33 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "digitais",
+      "inovacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150616802",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "[TCM] Despacho de Conselheiro · doc. 150616802 · Tribunal de Contas do Município",
+  "secao": "Atos do TCM-SP",
+  "status": "Publicado",
+  "subtipo": "[TCM] Despacho de Conselheiro",
+  "texto": "DESPACHO DO CONSELHEIRO RELATOR ROBERTO BRAGUIM\nProcesso TC/001329/2026\nInteressado(s): Secretaria Municipal de Inovação e Tecnologia e Pablo Ricardo Penaloza Gama.\nAssunto: Representação em face do Edital de Pregão Eletrônico SRP 90001/SMIT/2026, cujo objeto é o registro de preços para futura e eventual contratação de solução integrada para processamento, otimização de dados não estruturados, transformação de registros analógicos em bases digitais e preservação de ativos informacionais, com migração assistida de suportes físicos para ambientes estruturados e recuperação inteligente, a serem executados com regime em dedicação exclusiva de mão de obra, para a Prefeitura Municipal de São Paulo. Republicação do Edital de Pregão Eletrônico SRP 90006/SMIT/2025.\nNotificado(s): s/n\nAdvogado(s): s/n\nObservações: Pede-se o uso das referências relevantes acima.\nI) Trata-se de Representação interposta por Pablo Ricardo Penaloza Gama, em face do Edital do Pregão Eletrônico nº 90001/SMIT/2025, lançado pela Secretaria Municipal de Inovação e Tecnologia - SMIT, cujo objeto é Registro de Preços para futura e eventual contratação de solução integrada para processamento, otimização de dados não estruturados, transformação de registros analógicos em bases digitais e preservação de ativos informacionais, com migração assistida de suportes físicos para ambientes estruturados e recuperação inteligente, a serem executados com regime sem dedicação exclusiva de mão de obra.\nII) O Representante assevera que o Edital descaracteriza o objeto, apresentando-o como solução tecnológica, embora o Termo de Referência exija atividades arquivísticas estruturantes (instrumentos de classificação e temporalidade, CPAD, governança documental, avaliação e tratamento técnico do acervo). Alega que o objeto está impreciso e mascarado por terminologia de TI, o que afeta a competitividade e o planejamento. A pesquisa de preços teria sido conduzida com foco em empresas de tecnologia, sem representar o mercado arquivístico, apresentando baixa dispersão entre propostas. Aponta, ainda, exigências restritivas que, combinadas, podem configurar direcionamento: credenciamento e revenda autorizada, exigência de registro no INPI e carta de solidariedade do fabricante, vistoria de galpão com exigência de 100% de conformidade e capacidade operacional extrema (recebimento de 150 mil caixas em 15 dias). Sustenta, também, que o ARQUIP, órgão técnico municipal, confirmou dissonâncias no objeto.\nIII) Assim, requer a suspensão imediata, revisão do Estudo Técnico Preliminar e do Termo de Referência, com nova pesquisa de preços, ajustes de exigências restritivas e, no mérito, o reconhecimento da procedência.\nIV) Considerando que nos autos do e- TCM nº 13220/2025 determinei a Suspensão “Ad Cautelam” da abertura do Pregão Eletrônico nº 90001/SMIT/2025, com fundamento no artigo 196 do Regimento Interno deste Tribunal, de modo a evitar riscos e prejuízos ao Erário e ao interesse público, fica prejudicada, neste momento, a apreciação da medida cautelar.\nV) Em regular instrução, encaminho os autos para análise da Secretaria de Controle Externo, notadamente para, se o caso, abranger questões que ainda não tenham sido analisadas nos autos do e-TCM nº 13220/2025.\nPublique-se.",
+  "tipo": "ato",
+  "titulo": "Representação em face do Edital de Pregão Eletrônico SRP 90001/SMIT/2026, cujo objeto é o registro de preços para futura e eventual contratação de solução integrada para processamento, otimização de dados não estruturados, transformação de registros analógicos em bases digitais e preservação de ativ",
+  "unidade": "Unidade Técnica de Ofícios",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?XsqylTAZoppcoYbszCYKk2a7gTzBlvHU2_NdYdMcIWymUQs_gkFyC6DnttrbU_Xld4BYVdCMQuEp-HrS7CfTN56DR1bHgbHT29oZru-l_AjRpxta_GtlPd6olCM0TYUH",
+  "url_pdf": null,
+  "valor": null
+}

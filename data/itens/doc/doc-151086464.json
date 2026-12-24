@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "ia e algoritmos"
+    ],
+    "justificativa": "Trata de compra de software de TI com componente de inteligência artificial (Copilot) e de painéis de dados, e a decisão mostra como o órgão contrata tecnologia, mesmo sem valor informado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo cancelou a licitação para contratar pacotes de software da Microsoft por 36 meses, incluindo um assistente de inteligência artificial. Nenhuma empresa foi aprovada, e o processo terá de ser refeito ou revisto.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:55-03:00",
+  "data": "2026-02-13",
+  "documento": "151086464",
+  "edicao": "Ano 71 / 40 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "suporte tecnico",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151086464",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Despacho Autorizatório · doc. 151086464 · São Paulo Turismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I - À vista dos elementos contidos no encaminhamento (doc. 151086051) do Processo SEI 7210.2025/0007212-4, HOMOLOGO O FRACASSO, pela desclassificação motivada de todas as licitantes, do PREGÃO ELETRÔNICO nº 041/25 inserido no sistema ‘Licitações-e’ sob o número 1085285. que trata da Contratação, sob o regime de empreitada por preço global, dos serviços Microsoft de licenciamento de automação de escritórios em nuvem, incluindo a plataforma de nuvem MS 365 (pacote de aplicação MS 365 E3) em português do Brasil, os sistemas para os serviços instalados localmente (sistemas operacionais Windows Server), os bancos de dados (SQL Server), o sistema de Gestão de Projetos na Nuvem (Project), o serviço de apoio e automação baseado em I.A. (Copilot), o serviço de geração de Dashboards e relatórios customizáveis (Power BI) incluindo horas técnicas de consultoria/projetos sob demanda (UST’s), o suporte técnico com apoio em dúvida técnicas, tanto dos recursos nuvem MS 365 quanto dos serviços instalados localmente de todo o ambiente, por um período de 36 (trinta e seis) meses, prorrogáveis, conforme bases, especificações e condições do Edital e seus Anexos,\nII - PUBLIQUE-SE\n(assinado eletronicamente)\nRODRIGO KLUSKA\nDiretor de Gestão e de Relação com Investidores\nSP-TURIS/DGE",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos contidos no encaminhamento (doc. 151086051) do Processo SEI 7210.2025/0007212-4, HOMOLOGO O FRACASSO, pela desclassificação motivada de todas as licitantes, do PREGÃO ELETRÔNICO nº 041/25 inserido no sistema ‘Licitações-e’ sob o número 1085285. que trata da Contratação, sob",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?HfX7sA3rfFX0XZQMNqD__f9uewAX8_drvXW0YDJeaVrsl-3biUx6Fa8UPuHEVjlve14iIgUc8sMcgbzRBs-pspVfJoPOX4SXZQ6uk87i_EZZ18rglTdkLqbyC_G7yYWv",
+  "url_pdf": null,
+  "valor": null
+}

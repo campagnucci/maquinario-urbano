@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata-se de compra de serviço de rede para o poder público, mas de infraestrutura comum e de valor baixo, sem efeito direto sobre dados pessoais ou serviços ao público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Agência autorizou o pagamento de R$ 49,5 mil à Prodam pela rede de comunicação de dados SD-WAN, que liga unidades da prefeitura. É um gasto de infraestrutura de rotina, sem mudança direta para quem vive na cidade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:36-03:00",
+  "data": "2026-02-10",
+  "documento": "150732577",
+  "edicao": "Ano 71 / 37 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150732577",
+  "orgao_autor": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "referencia": "Despacho Autorizatório · doc. 150732577 · Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "DESPACHO AUTORIZATÓRIO\nI - À vista dos elementos contidos no presente e na qualidade de Ordenador de Despesa desta Agência Reguladora de Serviços Públicos do Município de São Paulo - SP REGULA AUTORIZO a emissão da(s) nota(s) de empenho(s) em favor da EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM/SP S/A, inscrita no CNPJ sob o nº 43.076.702/0001-61, referente à prestação dos serviços de Comunicação de Dados SD-WAN, no valor de R$ 49.545,56 (quarenta e nove mil quinhentos e quarenta e cinco reais e cinquenta e seis centavos), onerando a dotação nº 33.10.15.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0 - Manutenção e Operação de Sistemas de Informação e Comunicação - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica, e demais empenhamentos e cancelamentos que vierem a ocorrer no exercício de 2026, onerando a mesma dotação, respeitando-se o princípio da anualidade;\nII - PUBLIQUE-SE\nIII - Após, a SAF/GCOF para emissão de respectiva Nota de Empenho e demais providências.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos contidos no presente e na qualidade de Ordenador de Despesa desta Agência Reguladora de Serviços Públicos do Município de São Paulo - SP REGULA AUTORIZO a emissão da(s) nota(s) de empenho(s) em favor da EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO P",
+  "unidade": "Gerência de Contabilidade, Orçamento e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Iv8S5j8ApY64MSygmE2HHmY4ueQZmn9Wy-brmD8Zi3xqpLlwYwQRuKZdmDhnpx51N7SiGEkg11wjn5j6KqEI-l_ufqohRI2oSdu3RTf0moK7nDiVU27W1JQ2Bij4Jrr8",
+  "url_pdf": null,
+  "valor": null
+}

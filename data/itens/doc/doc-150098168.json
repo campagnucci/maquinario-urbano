@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar como compra de tecnologia do poder público, mas tem baixo impacto por ser infraestrutura comum de escritório.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Companhia Metropolitana de Habitação autorizou um pagamento de cerca de R$ 359 mil à empresa Simpress para serviços de impressão, cópia e digitalização de documentos. É um serviço de escritório contratado de forma terceirizada, sem uso de dados pessoais ou inteligência artificial.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:42:59-03:00",
+  "data": "2026-02-02",
+  "documento": "150098168",
+  "edicao": "Ano 71 / 28 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digitalizacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150098168",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorizatório · doc. 150098168 · Companhia Metropolitana de Habitação",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Despacho Autorizatório\nÀ vista das informações constantes no Processo SEI 7610.2024/0000840-2, e em especial as manifestações de fls. nº 149862970, que acolho, AUTORIZO, o empenho a favor de SIMPRESS COMÉRCIO LOCAÇÃO E SERVIÇOS LTDA - CNPJ nº 07.432.517/0001-07, para pagamento de despesas de prestação de serviços de impressão, cópia, digitalização, caracterizados como \"outsourcing de impressão\", com fundamentação legal na Portaria nº 002/25-COHAB-SP, de 09 de Janeiro de 2025 (117529216), no Decreto Municipal n° 64.904, de 15 de janeiro de 2026, nas Leis Federais 13.303/16, 4.320/64 e suas alterações e na Legislação Municipal vigente.\nEm decorrência, emita-se nota de empenho no valor de R$ 359.495,04 (trezentos e cinquenta e nove mil quatrocentos e noventa e cinco reais e quatro centavos), e demais empenhamentos e/ou cancelamentos necessários durante o exercício de 2026, que deverão onerar a dotação 83.10.16.126.4001.2.171.33904000.09.1.501.9001.0 e demais suplementações que vierem a ocorrer.\nPROVIDÊNCIAS POSTERIORES:\nÀ GPCFI para emissão das respectivas Notas de Empenho e demais providências que julgar necessárias.",
+  "tipo": "ato",
+  "titulo": "À vista das informações constantes no Processo SEI 7610.2024/0000840-2, e em especial as manifestações de fls. nº 149862970, que acolho, AUTORIZO, o empenho a favor de SIMPRESS COMÉRCIO LOCAÇÃO E SERVIÇOS LTDA - CNPJ nº 07.432.517/0001-07, para pagamento de despesas de prestação de serviços de impre",
+  "unidade": "DIFIN/Gerência de Planejamento e Controle Financeiro",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?NgPi4pfkHOOqUXP0xDjrXThdgtmrpafLWU6xSz7zdkb8H_ZZaKVsv801_LumboQ2shMvrvgTa4JlZyMaF6B3O6XIlqI6qdMi1u6z2517DEXhMeMrRxI6EAGZz7fT5nNg",
+  "url_pdf": null,
+  "valor": null
+}

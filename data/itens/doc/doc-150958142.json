@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de como a própria prefeitura organiza a proteção de dados pessoais, tema de privacidade, mas é uma medida interna de governança com efeito limitado sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Procuradoria Geral do Município criou um grupo de trabalho permanente para cuidar da proteção dos dados pessoais que o órgão usa. O grupo vai acompanhar as regras da Lei Geral de Proteção de Dados nas rotinas internas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:55-03:00",
+  "data": "2026-02-13",
+  "documento": "150958142",
+  "edicao": "Ano 71 / 40 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "inovacao",
+      "seguranca da informacao",
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD",
+      "privacidade"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150958142",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "referencia": "Portaria · doc. 150958142 · Procuradoria Geral do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA PGM Nº 19/2026\nInstitui Grupo de Trabalho responsável pela implementação e acompanhamento da Política de Proteção de Dados Pessoais, nos termos da Lei Geral de Proteção de Dados Pessoais (LGPD), no âmbito da Procuradoria Geral do Município de São Paulo, e dá outras providências.\nA PROCURADORA-GERAL DO MUNICÍPIO DE SÃO PAULO, no uso das atribuições que lhe são conferidas por lei,\nCONSIDERANDO o disposto na Lei Federal nº 13.709, de 14 de agosto de 2018, que institui a Lei Geral de Proteção de Dados Pessoais (LGPD), e sua regulamentação no âmbito municipal pelo Decreto nº 59.767, de 15 de setembro de 2020.\nCONSIDERANDO a necessidade de assegurar a conformidade das atividades desenvolvidas pela Procuradoria Geral do Município com as normas de proteção de dados pessoais, promovendo a cultura da privacidade e da proteção de dados em suas rotinas.\nCONSIDERANDO as diretrizes da Controladoria Geral do Município e da Instrução Normativa CGM/SP nº 02/2024, que indica como boa prática a criação de um grupo de trabalho para coordenar a implementação das ações de adequação à LGPD.\nRESOLVE:\nArt. 1º Fica instituído o Grupo de Trabalho de Proteção de Dados Pessoais da Procuradoria Geral do Município (GT-LGPD/PGM), de caráter permanente, responsável por coordenar a implementação, o acompanhamento e o aprimoramento da Política de Proteção de Dados Pessoais no âmbito da Procuradoria Geral do Município de São Paulo.\nArt. 2º O Grupo de Trabalho será composto pelos seguintes membros:\nI - Vinicius Gomes dos Santos, Procurador Geral Adjunto, RF 792.230-2;\nII - Fábio Vicente Vetritti Filho, Procurador Coordenador da Coordenadoria Geral de Gestão e Modernização - CGGM, RF 793.733-4;\nIII - Beatriz Gaiotto Alves, Procuradora do Município, representante da Assessoria Técnica da Coordenadoria Geral de Gestão e Modernização - CGGM, RF 800.807-8;\nIV - Victor Minolli dos Santos Sato, Procurador do Município, representante da Coordenadoria de Inovação Tecnológica - CIT, RF 826.167-9;\nV - Maria Camila Florêncio Dotto, Chefe de Equipe, Analista de Políticas Públicas e Gestão Governamental da Coordenadoria Geral de Gestão e Modernização - CGGM, RF 841.461-1;\nVI - Rafael Oliveira Souza, Assessor da Assessoria Técnico-Judicial do Gabinete, RF 878.878-2.\nParágrafo único. A coordenação do Grupo de Trabalho caberá ao membro referido no inciso I.\nArt. 3º Compete ao GT-LGPD/PGM:\nI - Coordenar a implementação da Política de Proteção de Dados Pessoais no âmbito da Procuradoria Geral do Município;\nII - Consolidar, revisar e propor a atualização de normas e procedimentos internos relacionados à LGPD;\nIII - Acompanhar o mapeamento de fluxos de tratamento de dados pessoais, a análise de riscos e as medidas de segurança da informação;\nIV - Propor ações de adequação organizacional, técnica e procedimental necessárias ao cumprimento da LGPD;\nV - Atuar de forma articulada com as áreas da PGM para a disseminação da cultura de proteção de dados pessoais;\nVI - Elaborar relatórios e responder a demandas da Controladoria Geral do Município e de outros órgãos sobre o tema.\nArt. 4º O Grupo de Trabalho poderá, sempre que julgar necessário, convidar representantes de outras unidades, coordenadorias, departamentos ou assessorias da Procuradoria Geral do Município para colaborar tecnicamente com os trabalhos, sem prejuízo das atribuições de suas unidades de origem.\nArt. 5º Ficam revogadas as disposições em contrário, em especial as Ordens Internas PGM/NIT nº 01/2025 e 02/2025.\nArt. 6º Esta Portaria entra em vigor na data de sua publicação.\nLUCIANA SANT’ANA NARDI\nProcuradora Geral do Município de São Paulo",
+  "tipo": "ato",
+  "titulo": "Institui Grupo de Trabalho responsável pela implementação e acompanhamento da Política de Proteção de Dados Pessoais, nos termos da Lei Geral de Proteção de Dados Pessoais (LGPD), no âmbito da Procuradoria Geral do Município de São Paulo, e dá outras providências.",
+  "unidade": "Coordenadoria Geral de Gestão e Modernização",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?pH7m1QfODydHocni0Tix4VhWrmG5vydzt0CUZmKUWZfig_c51vSupBBAjXSKXZTyqOc6tdUV43dQE9oG2YIXhjDA7yzRYPL1hrgpio3SU7btcXRh495LTmIU8BErOc4l",
+  "url_pdf": null,
+  "valor": null
+}

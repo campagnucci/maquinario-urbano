@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Trata de tecnologia de saúde usada pela prefeitura, mas é apenas um registro de preços sem componente de dados, valor ou uso detalhado que mude a relação do poder público com os pacientes.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde registrou preços para sensores de monitorização contínua de glicose, aparelhos que medem o açúcar no sangue e são emprestados a pacientes para uso em casa. É uma ata de preços, sem detalhes sobre dados ou aplicativos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:47-03:00",
+  "data": "2026-02-12",
+  "documento": "150862144",
+  "edicao": "Ano 71 / 39 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150862144",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "COMUNICADO DE EXTRATO DE ATA DE REGISTRO DE PREÇOS\nProcesso 6018.2025/0122649-8\nPregão 91232/2025/SMS.G\nObjeto: REGISTRO DE PREÇOS PARA O FORNECIMENTO DE PAMG - SENSOR PARA MONITORIZAÇÃO CONTÍNUA DE GLICOSE COM LEITOR, USO DOMICILIAR - COM COMODATO e PAMG - SENSOR PARA MONITORIZAÇÃO CONTÍNUA DE GLICOSE, USO DOMICILIAR - COM COMODATO\nComunicamos a publicidade da Ata de Registro de Preços/Extrato:\n123/2026/SMS.G - sei n° 150861222 / sei nº 150861813\n124/2026/SMS.G - sei n° 150861975 / sei nº 150862082",
+    "titulo": "REGISTRO DE PREÇOS PARA O FORNECIMENTO DE PAMG - SENSOR PARA MONITORIZAÇÃO CONTÍNUA DE GLICOSE COM LEITOR, USO DOMICILIAR - COM COMODATO e PAMG - SENSOR PARA MONITORIZAÇÃO CONTÍNUA DE GLICOSE, USO DOMICILIAR - COM COMODATO"
+  },
+  "referencia": "Comunicado · doc. 150862144 · Secretaria Municipal de Saúde",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "COMUNICADO DE EXTRATO DE ATA DE REGISTRO DE PREÇOS\nProcesso 6018.2025/0122649-8\nPregão 91232/2025/SMS.G\nObjeto: REGISTRO DE PREÇOS PARA O FORNECIMENTO DE PAMG - SENSOR PARA MONITORIZAÇÃO CONTÍNUA DE GLICOSE COM LEITOR, USO DOMICILIAR - COM COMODATO e PAMG - SENSOR PARA MONITORIZAÇÃO CONTÍNUA DE GLICOSE, USO DOMICILIAR - COM COMODATO\nComunicamos a publicidade da Ata de Registro de Preços/Extrato:\n123/2026/SMS.G - sei n° 150861222 / sei nº 150861813\n124/2026/SMS.G - sei n° 150861975 / sei nº 150862082",
+  "tipo": "ato",
+  "titulo": "Registro de preços para o fornecimento de pamg - sensor para monitorização contínua de glicose com leitor, uso domiciliar - com comodato e pamg - sensor para monitorização contínua de glicose, uso domiciliar - com comodato",
+  "unidade": "Setor de Atas de Registro de Preços",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6k-ahyg0nMv38uS2NdqvpGmwYj0glub7wH4OpRYbIZEzjyzXZWyiQ7YaSA6_E2YnnPzlZK1JeQyUkzMla699OWnnclroLr2ftvs77mnNEAz5I9I4k70vnDNO6cvwi71p",
+  "url_pdf": null,
+  "valor": null
+}

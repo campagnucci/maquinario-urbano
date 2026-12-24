@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de serviço de conectividade pelo poder público, mas é um pagamento mensal de baixo valor e sem efeito direto sobre direitos ou dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Governo Municipal autorizou um pagamento de R$ 1.371,33 referente a janeiro de 2026 para chips de internet móvel 4G com 10 GB de franquia mensal. É uma despesa pequena e de rotina, de conectividade comum.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:31-03:00",
+  "data": "2026-02-09",
+  "documento": "150720174",
+  "edicao": "Ano 71 / 36 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "banda larga",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150720174",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Outras (NP) · doc. 150720174 · Secretaria de Governo Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatório\nSíntese (Texto do Despacho)\nPROCESSO N°: 6011.2023/0003098-9INTERESSADOS: SGM/CAF/ DTIASSUNTO: Emissão de Empenho - Contrato 07/2024 - SGM - DESCNET TELECOMUNICAÇÕES LTDA EPP. 1. À vista dos elementos contidos no processo, especialmente a informação sob doc. nº: 150524771, AUTORIZO, com base na delegação de competência promovida pela Portaria nº 219/2018-SGM, observadas as formalidades legais e cautelas de estilo, a emissão da Nota de Empenho no valor de R$ 1.371,33 (um mil trezentos e setenta e um reais e trinta e três centavos), referente ao período de 01/01/2026 a 22/01/2026, onerando respectivamente da dotação orçamentária 11.20.04.126.4002.2.818.3.3.90.4000.00.1.500.9001.0., para cobertura das despesas referentes a contratação celebrada com a empresa DESCNET TELECOMUNICAÇÕES LTDA EPP, inscrita sob o CNPJ 22.366.517/0001-31, cujo objeto é a assinatura mensal de SIM CARD de banda larga 4G com franquia mínima de 10GB.\nAnexo I (Número do Documento SEI)\n150543364\nData de Publicação\n09/02/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO N°: 6011.2023/0003098-9INTERESSADOS: SGM/CAF/ DTIASSUNTO: Emissão de Empenho - Contrato 07/2024 - SGM - DESCNET TELECOMUNICAÇÕES LTDA EPP. 1. À vista dos elementos contidos no processo, especialmente a informação sob doc. nº: 150524771, AUTORIZO, com base na delegação de competência promovi",
+  "unidade": "Departamento de Compras, Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?j37PN6Obb-tL229lnrmmZYJup03cfwB-61-RB0YpzNNgqFxeQCbFmfyxlqolUne-e7u0VJi0XNlWyU1qkK8vAJ2Q2gBJ6TZ9uidL37ZdLr2X7FVhbPsxq4TCAUV6v4EL",
+  "url_pdf": null,
+  "valor": null
+}

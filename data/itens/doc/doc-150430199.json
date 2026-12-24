@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI pela prefeitura com software associado, mas a locação de celulares e telefonia é infraestrutura de rotina, por isso a relevância é baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana autorizou o gasto de cerca de R$ 560 mil para alugar 900 celulares com softwares, suporte e plano de dados, de janeiro a junho de 2026. O contrato pode ser renovado nos anos seguintes, conforme o orçamento.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:06-03:00",
+  "data": "2026-02-03",
+  "documento": "150430199",
+  "edicao": "Ano 71 / 29 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150430199",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Emissão Nota de Empenho (NP) · doc. 150430199 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Emissão Nota de Empenho (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nI - À vista dos elementos contidos no presente SEI6029.2024/0004197-2, em especial a manifestação da SMSU/CAF/DOF doc. 149939606 que acolho como razão de decidir, AUTORIZO a emissão da nota de empenho em favor da empresa MGITECH COMERCIO, IMPORTACAO E EXPORTACAO LTDA, inscrita no CNPJ sob n. 17.590.881/0001-40, no valor de R$ 559.958,70 (quinhentos e cinquenta e nove mil novecentos e cinquenta e oito reais e setenta centavos), consoante a Nota de Reserva nº 8.913/2026 (149939594) onerando a dotação orçamentária nº 38.10.06.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0., a fim de atender a despesa no presente exercício, no período de 01/01/2026 à 30/06/2026, conforme as condições descritas no sei 149939606 referente ao contrato TC n°36/SMSU/2024, cujo objeto é a prestação de serviços de locação de 900 (novecentos) Terminais Móveis de Dados - TMD (Smartphone) com acessórios, manutenção, suporte, softwares associados, treinamento, plano de voz ilimitado e pacote de dados compartilhados. II - AUTORIZO o empenhamento das despesas desta contratação nos demais meses do presente exercício, bem como nos exercícios subsequentes, desde que haja disponibilidade orçamentária suficiente para tanto, e; III - Ultimado o reajustamento referente ao exercício de 2026, caso remanesça saldo na Nota de Reserva, proceda-se ao seu cancelamento; ou, se o saldo se mostrar insuficiente para suportar o total da despesa, promova-se o imediato reforço da reserva e, consequentemente, do empenhamento.\nAnexo I (Número do Documento SEI)\n150324220\nData de Publicação\n03/02/2026",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos contidos no presente SEI6029.2024/0004197-2, em especial a manifestação da SMSU/CAF/DOF doc. 149939606 que acolho como razão de decidir, AUTORIZO a emissão da nota de empenho em favor da empresa MGITECH COMERCIO, IMPORTACAO E EXPORTACAO LTDA, inscrita no CNPJ sob n. 17.590.",
+  "unidade": "Setor de Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?9ddw5c9A71psLpif-9C5VYDS8yKmA6bBHUemr0f2Mr1cgcgUxG6UNwDwVoDA-EL1a91J2jFKE00S6QiObsjFR36-bfMkqB9T2DUg8B4FfahLSMDE2OheJ-w2mXcduQ3u",
+  "url_pdf": null,
+  "valor": null
+}

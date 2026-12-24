@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de um contrato de impressão e digitalização com multa por descumprimento, mas é infraestrutura de escritório de rotina, sem uso de dados pessoais, vigilância ou IA.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde multou a empresa X Paper em R$ 238,73 por falhas em uma impressora com scanner na UBS Vila Ipojuca, que estava fora do ar para digitalização desde maio de 2025. A penalidade segue as regras de nível de serviço do contrato de impressão da Coordenadoria Regional de Saúde Oeste.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:31-03:00",
+  "data": "2026-02-09",
+  "documento": "150744354",
+  "edicao": "Ano 71 / 36 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*",
+      "digitalizacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150744354",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Outras (NP) · doc. 150744354 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nMulta Contratual\nSíntese (Texto do Despacho)\nApenação:AP.84.027.0029/2026 84.27 - Coordenadoria Regional de Saúde Oeste Apenado:00.559.912/0001-06 X PAPER COMERCIO E SERVICOS LTDA - Empenho: 13.193/2026 Tipo: Multa Multa: R$ 238,73 - I - 6018.2025/0059351-9 - À vista do noticiado no presente e em especial pela manifestação da Assistência Jurídica (SEI 149228205) e manifestação de DAF/Gestão de Contratos (SEI 145584476), que acolho como razão de decidir, e em conformidade com as atribuições a mim conferidas através do Decreto nº 59.685/2020 e da Portaria nº 727/2018-SMS.G e, com fundamento no art. 14 do Decreto Municipal n.º 64.008/2025, APLICO a penalidade de MULTA à empresa XPAPER COMERCIO E SERVIÇOS LTDA, inscrita no CNPJ sob o nº 00.559.912/0001-06, 1,5% (um e meio por cento) sobre o valor mensal do equipamento afetado, (custo fixo de todas as impressoras da unidade), multiplicado pelo número de horas úteis que excederem o limite estabelecido como meta, agravado de mais 1,5% para atendimentos que ultrapassarem: 16 horas úteis, conforme preceitua os item 9.8, da Cláusula 9. NÍVEL DE SERVIÇO, descrita no Termo de Contrato nº 001/CRSO/2025, em razão da impressora LASER JET MANAGED FLOW MFP E52645, nº de série BRBST24099, apresentar falha em seu scanner e não reconhecer o aplicativo para digitalização desde 08/05/2025, conforme informação da unidade de saúde UBS Vila Ipojuca (doc?s. 145530383 e 145532876), conforme compilado na manifestação SMS/CRS-O/DAF/CONTRATOS (doc. 145584476), referente aos serviços prestados em 01/05/2025 a 31/05/2025.\nAnexo I (Número do Documento SEI)\n150729801\nData de Publicação\n09/02/2026",
+  "tipo": "ato",
+  "titulo": "Apenação:AP.84.027.0029/2026 84.27 - Coordenadoria Regional de Saúde Oeste Apenado:00.559.912/0001-06 X PAPER COMERCIO E SERVICOS LTDA - Empenho: 13.193/2026 Tipo: Multa Multa: R$ 238,73 - I - 6018.2025/0059351-9 - À vista do noticiado no presente e em especial pela manifestação da Assistência Juríd",
+  "unidade": "Contabilidade",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?TjbN9H2p5-sI9E5_TPwIUbKAmnh1sVM6qrkr9NeIRa1HOS9jo5T3hbiDPObAXYFgDEM2B7wnxkkqG5pFq0huQ5OP4MZCjn-qe6LAkFy5vRjSZ_riciFpv74e5Co8FRpU",
+  "url_pdf": null,
+  "valor": null
+}

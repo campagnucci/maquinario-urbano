@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software de TI do poder público, porém pequena, de uso interno e sem dados pessoais nem efeito direto sobre os moradores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Itaim Paulista contratou por 12 meses uma ferramenta online de pesquisa de preços, que mostra quanto a administração pública já pagou por produtos e serviços. O valor é de R$ 11.960,00 e o uso é interno, para ajudar as compras.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:20-03:00",
+  "data": "2026-02-05",
+  "documento": "150549705",
+  "edicao": "Ano 71 / 33 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150549705",
+  "orgao_autor": "Subprefeitura do Itaim Paulista",
+  "referencia": "Extrato · doc. 150549705 · Subprefeitura do Itaim Paulista",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "6040.2026/0000058-7\nExtrato do Termo de Contrato n°003/SUB-IT/2026.\nPartes: Prefeitura do Município de São Paulo - SUBPREFEITURA ITAIM PAULISTA (Contratante) e NP TECNOLOGIA E GESTÃO DE DADOS LTDA, CNPJ n°07.797.967/0001-95.\nObjeto: Contratação da ferramenta banco de preços, de titularidade da empresa NP - TECNOLOGIA E GESTÃO DE DADOS LTDA, visa atender à necessidade institucional de subsidiar as áreas demandantes e de compras na realização de pesquisas de preços com base em contratações efetivamente realizadas pela administração pública, conforme descrição constante no Termo de Referência em SEI link 149014063.\nValor da contratação: R$ 11.960,00.\nPrazo: 12 (doze) meses.\nInício: A partir da emissão da ordem de Início.\nDotação orçamentária: nº64.10. 15.122.3024.2.100.3.3.90.39.00.00.1.500.9001.0",
+  "tipo": "ato",
+  "titulo": "Contratação da ferramenta banco de preços, de titularidade da empresa NP - TECNOLOGIA E GESTÃO DE DADOS LTDA, visa atender à necessidade institucional de subsidiar as áreas demandantes e de compras na realização de pesquisas de preços com base em contratações efetivamente realizadas pela administraç",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?rtg6k5J5-Rzybszb3eEpWx7BNZVgOIO4w1uI6ITrBFWJXi9gdG4z1srpADlOr9bEI9ITUBdqtzmVYDx6nO7Z9HtCMB0JWxi3ArOPuZefTt9wq_zIGknAYTS-UrUQwDx4",
+  "url_pdf": null,
+  "valor": null
+}

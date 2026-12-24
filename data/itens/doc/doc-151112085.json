@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata da manutenção de um sistema de câmeras e imagens da cidade, que tem efeito real sobre a vigilância da população, embora em escala limitada.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura renovou por mais 12 meses o contrato de câmeras de segurança (circuito fechado de TV) da Secretaria de Infraestrutura Urbana, com imagens armazenadas na nuvem e compartilhadas na plataforma City Câmeras. O valor estimado é de R$ 417 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:44:25-03:00",
+  "data": "2026-02-25",
+  "documento": "151112085",
+  "edicao": "Ano 71 / 48 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "nuvem",
+      "camera*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151112085",
+  "orgao_autor": "Secretaria Municipal de Infraestrutura Urbana",
+  "referencia": "Despacho Autorizatório · doc. 151112085 · Secretaria Municipal de Infraestrutura Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "SEI 6022.2021/0001230-8\nInt.: Suporte Serviços de Segurança Ltda.\nAss.: Contrato nº 270/SIURB/22\nRef.: Prorrogação de Prazo - Contratação de empresa especializada em prestação de serviços e Implantação da Instalação do Sistema de Segurança e Vigilância Eletrônica, com Circuito fechado de televisão CFTV e compartilhamento na Plataforma City Câmeras com armazenamento em \"Nuvem\", executados de forma contínua conforme especificações estabelecidas nas descrições e condições constantes do termo de Referência.\nDESPACHO:\nI - Face aos elementos constantes destes autos, especialmente da manifestação da Divisão Administrativa - DAF/DA (150666193) e da AJ (151105381), que acolho, e pela competência a mim delegada pela Portaria nº 002/SMSO.G/2017, com fundamento no inciso II, do artigo 57, da Lei Federal nº 8.666/93, na Lei Municipal nº 13.278/02, regulamentada pelo Decreto nº 44.279/03, que regem o Contrato nº 270/SIURB/22, celebrado com a empresa Suporte Serviços de Segurança Ltda., inscrita no CNPJ sob o nº 67.803.726/0001-33, AUTORIZO a prorrogação de prazo por mais 12 (doze) meses, a contar de 01/03/2026, pelo valor total estimado em R$ 417.656,52 (quatrocentos e dezessete mil, seiscentos e cinquenta e seis reais e cinquenta e dois centavos), conforme Cronograma de Desembolso (150665405).\nII - Ademais, nos termos da informação de SIURB/DAF/DF (150965897), há disponibilidade de recursos financeiros para o presente exercício, conforme Nota de Reserva nº 6.454/26 (149781898), onerando a dotação orçamentária nº 22.10.15.122.4001.2.100.3.3.90.39.00.00.1.500.9001.0\nIII - PUBLIQUE-SE.\nIV - Remeta-se o processo administrativo à SIURB/DAF/DF para providências contábeis cabíveis. Em seguida, para SIURB/DAF/DL/NCON para lavratura do termo de aditamento.\nV - A eficácia do presente despacho fica condicionada à apresentação dos documentos que comprovem que a contratada mantém a idoneidade para contratar com a Administração, que se traduzirá na inclusão, no presente expediente, das certidões de cautela e estilo, em conformidade com a orientação do Tribunal de Contas do Município.",
+  "tipo": "ato",
+  "titulo": "Int.: Suporte Serviços de Segurança Ltda.",
+  "unidade": "Assessoria Técnica e Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?fDITJf0_yegLZi3tGW0567qNKEhHoY4JyYFlbPTk4W7c-CM9xWqb8GxZdnHukN2kLq7Xiua22hKSQEj1JO6_fiE5rwjow3J0xIeind5Rkxk9aYqM39nFWgpgEPCk2FR8",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de punição a um contratado por falhas em um sistema de câmeras de vigilância usado pela prefeitura, o que mostra como esse serviço é fiscalizado e cobrado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura abriu um processo de multa de R$ 240 mil contra o consórcio que opera as câmeras de videomonitoramento da cidade. A punição se deve às câmeras que ficaram fora do ar durante todo o mês de dezembro de 2025.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:44:13-03:00",
+  "data": "2026-02-23",
+  "documento": "151480632",
+  "edicao": "Ano 71 / 46 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "camera*",
+      "videomonitoramento",
+      "smart city"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151480632",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Outras (NP) · doc. 151480632 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nPROPOSTA DE APLICAÇÃO DE PENALIDADE.\nSíntese (Texto do Despacho)\nNo exercício das atribuições a mim conferidas, nos termos da Portaria nº 80/SMSU/2025, e à vista dos elementos que instruem os autos do processo SEI n° 6029.2026/0000917-7, especialmente a manifestação do fiscal do contrato, (149359287), os cálculos a serem consolidados pela Divisão de Orçamento e Finanças e o parecer da Assessoria Jurídica que antecede, ACOLHO A PROPOSTA DE APLICAÇÃO DE PENALIDADE, para instaurar o procedimento sancionatório em face do CONSÓRCIO SMART CITY SP, inscrito no CNPJ sob o nº 51.604.560/0001-96. A sanção proposta consiste em pena pecuniária no valor de R$ 240.000,00 (duzentos e quarenta mil reais), em razão da inexecução parcial do contrato, caracterizada pela indisponibilidade sistêmica das câmeras de videomonitoramento durante o período de 01 de dezembro de 2025 até o dia 31 de dezembro de 2025, nos Termo de Contrato n.º 032/SMSU/2023, especificamente na Cláusula Décima, subitem 10.2.2. Fica concedido à contratada o prazo de 15 (quinze) dias úteis para apresentação de defesa prévia, contados da data da publicação deste despacho no Diário Oficial da Cidade de São Paulo ou do comprovado recebimento da notificação por e-mail, iniciando-se a contagem a partir do evento que ocorrer por último.\nAnexo I (Número do Documento SEI)\n151209420\nData de Publicação\n23/02/2026",
+  "tipo": "ato",
+  "titulo": "No exercício das atribuições a mim conferidas, nos termos da Portaria nº 80/SMSU/2025, e à vista dos elementos que instruem os autos do processo SEI n° 6029.2026/0000917-7, especialmente a manifestação do fiscal do contrato, (149359287), os cálculos a serem consolidados pela Divisão de Orçamento e F",
+  "unidade": "Setor de Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?QLwgrsjwLe0Xtg8Y_7OOU0q2aGDSqr4miNaI6VgQ_OqPz8LImSnsb_j2nG7V2VVR3tBkCns7ZPmTJUkvxAGPuWO4GELihjSqIyfZndM8p-lQrPpknvXCL74NDaQ_pmYh",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "O software trata dados de saúde de pacientes em larga escala e o valor do empenho é muito alto, por isso o item merece acompanhamento, embora seja um pagamento de contrato já existente.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde empenhou R$ 130,8 milhões para continuar fornecendo tiras de teste, aparelhos de glicemia emprestados e um software que organiza os dados de glicemia de pacientes em casa. O valor é de um aditivo a um contrato já existente, não de uma compra nova.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:44:13-03:00",
+  "data": "2026-02-23",
+  "documento": "151330703",
+  "edicao": "Ano 71 / 46 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151330703",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato · doc. 151330703 · Secretaria Municipal de Saúde",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo 6018.2022/0012543-9 - Extrato do Termo Apostilamento nº 01/2026 ao Termo de Contrato nº 016/2025/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 18/02/2026. Contratada: C.B.S MÉDICO CIENTÍFICA LTDA., CNPJ nº 48.791.685/0001-68. Objeto do contrato: Fornecimento contínuo de tiras reagentes para monitorização de glicose em sangue capilar, monitores de glicemia capilar em comodato e software para gerenciamento e controle de dados de glicemia e controle de consumo de tiras de teste em comodato, necessários para o automonitoramento glicêmico domiciliar. Objeto do Apostilamento: 1. Informa-se a emissão da Nota de Empenho nº 812/2026, no valor de R$ 130.857.508,80 (cento e trinta milhões, oitocentos e cinquenta e sete mil quinhentos e oito reais e oitenta centavos), a qual onerará a dotação orçamentário nº 84.10.301.4015.2530.3.3.90.30.00.00.1.500.9001.0, para as despesas do presente exercício.",
+  "tipo": "ato",
+  "titulo": "Processo 6018.2022/0012543-9 - Extrato do Termo Apostilamento nº 01/2026 ao Termo de Contrato nº 016/2025/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 18/02/2026. Contratada: C.B.S MÉDICO CIENTÍFICA LTDA., CNPJ nº 48.791.685/0001-68. Objet",
+  "unidade": "Setor de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?aX_rFS2YRz8ocRGqQSnBYdRz-nLNtylUg8hDVNU3oAi01ENgZ4yB9dS-qy_ME0iqliZDi8iHNgu56ECqeSRu-KYB2XDBIgBh-NPh1kE1ErjqP0xeFtEzfFjmYliRGK8P",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "A ata trata de um programa que define como a prefeitura seleciona e testa soluções tecnológicas, mas o efeito é limitado porque se trata de encaminhamentos procedimentais antes da publicação do edital.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Comitê Gestor do Sandbox Regulatório, que cria um ambiente de testes para soluções de cidades inteligentes, discutiu a regularização formal do processo e a preparação de um edital para escolher empresas que vão testar essas soluções. A reunião tratou de prazos e de pareceres, e a publicação do edital estava prevista para até 23/02/2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:44:13-03:00",
+  "data": "2026-02-23",
+  "documento": "150859976",
+  "edicao": "Ano 71 / 46 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "cidades inteligentes"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150859976",
+  "orgao_autor": "Secretaria Municipal de Inovação e Tecnologia",
+  "referencia": "Ata de Reunião · doc. 150859976 · Secretaria Municipal de Inovação e Tecnologia",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Ata de Reunião",
+  "texto": "Ata da 7ª Reunião Ordinária do Comitê Gestor do Sandbox Regulatório\nData: 05/02/2026\nHorário de Início: 10h00\nLocal: Reunião online via Microsoft Teams\nParticipantes:\nMusa Miranda\nHumberto de Alencar Pizza da Silva\nPriscilla Alessandra Widmann\nArmando de Almeida Pinto Junior\nSamuel Cotinguiba Nunes\nTomaz Fregni\nMaria Caroline Landgraf\nRicardo Moreira Muniz\nCarlos Eduardo Moraes\nAndré Aleotti\nDanilo Mizuta\nAndré Thiago Rebechi\nJady Gabrielle da Silva\nPauta da Reunião:\nAbertura e encaminhamentos formais do processo em apreciação pelo Comitê Gestor;\nDiscussão sobre aspectos formais do Edital de Chamamento;\nAlinhamento quanto às manifestações técnicas e jurídicas dos órgãos participantes do Comitê;\nDefinição de encaminhamentos e próximos passos;\n1. ABERTURA E ASSUNTOS INICIAIS\nA Sra. Priscilla Alessandra Widmann deu início à reunião, com a verificação de quórum e a constatação de que o mérito da matéria já havia sido previamente deliberado de forma favorável pelo Comitê, não havendo oposição quanto ao conteúdo principal da proposta.\nO Sr. Humberto de Alencar Pizza da Silva informou quanto à necessidade de adequação formal do processo SEI 6023.2025/0001614-4, especialmente no que se refere à existência e à juntada de parecer jurídico prévio de SMIT neste referido processo, tendo sido esclarecido que tal parecer existia, porém tramitou sob SEI 6023.2025/0001517-2, o que poderia gerar inconsistências formais.\nTambém foram mencionados pela Sra. Priscilla Alessandra Widmann e pelo Sr. Armando de Almeida Pinto Junior a existência de outro processo correlato que trata da alteração do Decreto Municipal nº. 62.561/2023, que regulamenta o Programa Sampa Sandbox, o qual tramita sob SEI 6023.2025/0001522-9, ainda não acessível a todos os membros, o que reforçou a importância de alinhamento e transparência documental para evitar questionamentos futuros pelas áreas jurídicas.\n2. DISCUSSÃO SOBRE ASPECTOS FORMAIS DO EDITAL DE CHAMAMENTO\nA Sra. Priscilla Alessandra Widmann expôs acerca das manifestações dos órgãos participantes do Comitê Gestor, e a necessidade de manifestação da representante da Câmara Municipal, uma vez que ainda não constava no processo de análise do Edital de Chamamento. Também sugeriu sobre o rito de instrução processual, considerando a necessidade de novo parecer técnico e jurídico de SMIT, considerando as manifestações de SMUL e SIURB, previamente à publicação do Edital de Chamamento.\nA Sra. Musa Miranda concordou com a sugestão, e ressaltou junto aos demais membros do Comitê Gestor a importância da publicação do Edital de Chamamento ainda em Fevereiro/2026.\n3. DISCUSSÃO QUANTO ÀS MANIFESTAÇÕES TÉCNICAS E JURÍDICAS DOS ÓRGÃOS PARTICIPANTES DO COMITÊ\nO Sr. Humberto de Alencar Pizza da Silva e o Sr. Samuel Contiguiba Nunes realizarão as manifestações técnicas e jurídicas, considerando todas as contribuições enviadas pelos demais órgãos.\nA Sra. Musa Miranda esclareceu que a ideia não é delimitar nenhum espaço territorial, sendo que o próprio Comitê havia deliberado sobre o assunto em reunião anterior.\nO Sr. Humberto de Alencar Pizza da Silva esclareceu que alguns pontos da chamada pública que diferem de uma licitação, em especial quanto à eventuais impugnações ou interposição de recursos, e da necessidade de um canal de esclarecimento, já previsto na minuta do edital.\n4. DEFINIÇÃO DE ENCAMINHAMENTOS E PRÓXIMOS PASSOS\nForam definidos os seguintes prazos previstos e demais encaminhamentos:\n1) A Câmara Municipal fará sua manifestação em SEI 6023.2025/0001614-4 até dia 09/02/26;\n2) A SMIT irá se manifestar no processo até 11/02/26;\n3) Encaminhamento do processo SEI 6023.2025/0001614-4 para as Pastas que integram o comitê, para ciência e resposta até o dia 20/02/26;\n4) A SMIT publicará o edital CHAMADA PÚBLICA PARA SELEÇÃO E EXPERIMENTAÇÃO DE SOLUÇÕES VOLTADAS AO AMBIENTE DE CIDADES INTELIGENTES, RESILIENTES E SUSTENTÁVEIS - PROGRAMA SAMPA SANDBOX até dia 23/02;\n5. ENCERRAMENTO\nNão havendo mais assuntos a tratar, o Sr. Priscilla Alessandra Widmann agradeceu a presença de todos e a reunião foi encerrada.",
+  "tipo": "ato",
+  "titulo": "Ata da 7ª Reunião Ordinária do Comitê Gestor do Sandbox Regulatório",
+  "unidade": "Comitê Gestor Sampa Sandbox",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?aRk3UvmnV5rCU-Hc1M-VbeLy_eALWl1_FfiE64Jv1S3oFTzjx9EbrNEMImHrUNTftwlBk83C7ptjcC5rRsKieIM_dyJXQnDIbD-9n4zH9RDAqqiIgiVdrQd-kmzFsfq6",
+  "url_pdf": null,
+  "valor": null
+}

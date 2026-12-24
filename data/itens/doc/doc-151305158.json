@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de infraestrutura de Wi-Fi em um serviço usado pelo público, com monitoramento de usuários conectados, o que tem efeito real, embora limitado, sobre quem usa a rede.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A prefeitura vai comprar dois equipamentos que distribuem o sinal de internet do Wi-Fi do Edifício Matarazzo, sede de órgãos municipais. Eles também acompanham quais aparelhos e pessoas estão conectados à rede.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:44:04-03:00",
+  "data": "2026-02-19",
+  "documento": "151305158",
+  "edicao": "Ano 71 / 43 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "wi-fi",
+      "antena*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-151305158",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Abertura (NP) · doc. 151305158 · Secretaria de Governo Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Abertura (NP)",
+  "texto": "Dados da Licitação\nNúmero\n133/2026\nCotação Eletrônica\nNão\nNatureza\nMateriais e equipamentos\nDescrição da natureza\nGateway de Rede Corporativo\nObjeto da licitação\nAquisição de 2 (dois) Gateway de Rede Corporativo com Controlador UniFi.\nProcesso\n6011.2026/0000277-8\nLocal de execução\nSão Paulo - SP\nData da Publicação\n19/02/2026\nTexto do despacho\nPROCESSO: 6011.2026/0000277-8 INTERESSADO: SGM/CAF/DTI ASSUNTO: Aquisição de 2 (dois) Gateway de Rede Corporativo com Controlador UniFi. I - À vista dos elementos contidos no presente, observados as formalidades legais e cautelas de estilo, com fundamento na Lei Federal nº 14.133/21 regulamentada pelo Decreto nº 62.100/22, AUTORIZO, com base na designação promovida pela Portaria n.º 219/2018-SGM a contratação direta, por dispensa eletrônica de licitação com disputa, nos termos do art. 75, inciso II, da Lei nº 14.133/2021, visando a aquisição de equipamento permanente, 2 (dois) Gateway de rede corporativo com controlador UniFi para o sistema de Wi-Fi do Edifício Matarazzo, o equipamento é responsável pela distribuição da conexão com a internet às antenas, bem como pelo monitoramento dos dispositivos e usuários conectados, conforme termo de referência (150022477), através da dispensa eletrônica nº 133/2026.II - DESIGNO a servidora Beatriz Silva Brasil, RF: 951.518-6 e demais membros da equipe de apoio equipe de apoio, Portaria 01/2026-SGM/CHG, para conduzir a sessão pública.\nArquivo (Número do documento SEI)\n151163485",
+  "tipo": "ato",
+  "titulo": "Aquisição de 2 (dois) Gateway de Rede Corporativo com Controlador UniFi.",
+  "unidade": "Departamento de Compras, Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?U913iB3bGHgcY7Rpb8Q7CBtFsnLauiyEdDvWuWQvHSR5-ZUYumxkPjjHOtY6hE91lHFCGFad4DS74MyXFFKrRFaCjI8Q9uZBK1wWu-hLDOA_6-Aur-_omqbha5qgUsan",
+  "url_pdf": null,
+  "valor": null
+}

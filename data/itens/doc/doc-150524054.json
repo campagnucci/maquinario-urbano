@@ -1,0 +1,49 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços",
+      "ia e algoritmos"
+    ],
+    "justificativa": "O ato só troca a dotação orçamentária, mas o contrato terceiriza a operação de sistemas da rede de educação e um atendimento automatizado por IA para o público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Educação ajustou o código orçamentário de um contrato de suporte de TI com um consórcio liderado pela Spassu. O serviço inclui um canal de atendimento que combina pessoas e robôs de inteligência artificial.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:14-03:00",
+  "data": "2026-02-04",
+  "documento": "150524054",
+  "edicao": "Ano 71 / 30 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "datacenter"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150524054",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "original": {
+    "texto": "Principal\nEspecificação de Outras\nAPOSTILAMENTO DO TC Nº 109/SME/2024\nSíntese (Texto do Despacho)\nTERMO DE CONTRATO Nº 109/SME/2024. PROCESSO ELETRÔNICO Nº 6016.2024/0039702-4. EDITAL DE PREGÃO ELETRÔNICO Nº 90002/SME/2024. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO através da SECRETARIA MUNICIPAL DE EDUCAÇÃO. CONTRATADA: CONSÓRCIO SAMPAVIX, CNPJ 56.950.608/0001-31, liderado pela empresa SPASSU TECNOLOGIA E SERVICOS S.A. - CNPJ: 39.273.768/0001-74. OBJETO: Contratação de empresa especializada na prestação de serviço técnico especializado de Operação, Sustentação e Suporte de Infraestrutura por meio do Service Desk e experiência do Usuário (N0/N1), do Atendimento à Campo e Logística (N2), do Centro de Operações de Inteligência de Observabilidade, Disponibilidade e Resiliência da Saúde Operacional de Datacenter, Campus e Rede Metropolitana (SNOC/N3) e da Governança dos Serviços de TI e Escritório de projetos: (GSTI/EP) e Projetos sob Demanda, com o objetivo de realizar o atendimento, operação, monitoramento, processamento, sustentação, suporte e governança dos serviços de disponibilidade continua do ambiente e computacional com fornecimento de barramento tecnológico de gerenciamento, orquestração e integração de canais omnichannel com serviço de atendimento humano e robótico (artificial) (robótica), envolvendo processos e negócios de forma rotineira, contínua e mensal e horas de serviço técnico especializado e projetos sob demanda de alta, baixa e média complexidade de forma eventual, pelo período de 12 (doze meses) meses, conforme especificações e condições do Edital e seus Anexos.APOSTILAMENTO.I- Considerando o Termo de Contrato Nº 109/SME/2024, constante em documento SEI 102181195, com extrato em SEI 102188925, publicado em DOC de 24/04/2024, faz necessário seu apostilamento para fazer constar a atualização da dotação orçamentária, de acordo com o solicitado por SME/CONT/DICONT/NUREM em SEI 150298305, e em encaminhamento da SME/COTIC em SEI 150375345.- Para que onde se lê: DOTAÇÃO ORÇAMENTÁRIA: 16.10.126.3011.2818.3.3.90.40.00.00.1.500.9001.0.- Leia-se: DOTAÇÃO ORÇAMENTÁRIA: 16.10.126.4002.2818.3.3.90.40.00.00.1.500.9001.0.II- Os demais itens deste termo permanecem inalterados.\nAnexo I (Número do Documento SEI)\n150523731\nData de Publicação\n04/02/2026",
+    "titulo": "TERMO DE CONTRATO Nº 109/SME/2024. PROCESSO ELETRÔNICO Nº 6016.2024/0039702-4. EDITAL DE PREGÃO ELETRÔNICO Nº 90002/SME/2024. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO através da SECRETARIA MUNICIPAL DE EDUCAÇÃO. CONTRATADA: CONSÓRCIO SAMPAVIX, CNPJ 56.950.608/0001-31, liderado pela empresa "
+  },
+  "referencia": "Outras (NP) · doc. 150524054 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAPOSTILAMENTO DO TC Nº 109/SME/2024\nSíntese (Texto do Despacho)\nTERMO DE CONTRATO Nº 109/SME/2024. PROCESSO ELETRÔNICO Nº 6016.2024/0039702-4. EDITAL DE PREGÃO ELETRÔNICO Nº 90002/SME/2024. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO através da SECRETARIA MUNICIPAL DE EDUCAÇÃO. CONTRATADA: CONSÓRCIO SAMPAVIX, CNPJ 56.950.608/0001-31, liderado pela empresa SPASSU TECNOLOGIA E SERVICOS S.A. - CNPJ: 39.273.768/0001-74. OBJETO: Contratação de empresa especializada na prestação de serviço técnico especializado de Operação, Sustentação e Suporte de Infraestrutura por meio do Service Desk e experiência do Usuário (N0/N1), do Atendimento à Campo e Logística (N2), do Centro de Operações de Inteligência de Observabilidade, Disponibilidade e Resiliência da Saúde Operacional de Datacenter, Campus e Rede Metropolitana (SNOC/N3) e da Governança dos Serviços de TI e Escritório de projetos: (GSTI/EP) e Projetos sob Demanda, com o objetivo de realizar o atendimento, operação, monitoramento, processamento, sustentação, suporte e governança dos serviços de disponibilidade continua do ambiente e computacional com fornecimento de barramento tecnológico de gerenciamento, orquestração e integração de canais omnichannel com serviço de atendimento humano e robótico (artificial) (robótica), envolvendo processos e negócios de forma rotineira, contínua e mensal e horas de serviço técnico especializado e projetos sob demanda de alta, baixa e média complexidade de forma eventual, pelo período de 12 (doze meses) meses, conforme especificações e condições do Edital e seus Anexos.APOSTILAMENTO.I- Considerando o Termo de Contrato Nº 109/SME/2024, constante em documento SEI 102181195, com extrato em SEI 102188925, publicado em DOC de 24/04/2024, faz necessário seu apostilamento para fazer constar a atualização da dotação orçamentária, de acordo com o solicitado por SME/CONT/DICONT/NUREM em SEI 150298305, e em encaminhamento da SME/COTIC em SEI 150375345.- Para que onde se lê: DOTAÇÃO ORÇAMENTÁRIA: 16.10.126.3011.2818.3.3.90.40.00.00.1.500.9001.0.- Leia-se: DOTAÇÃO ORÇAMENTÁRIA: 16.10.126.4002.2818.3.3.90.40.00.00.1.500.9001.0.II- Os demais itens deste termo permanecem inalterados.\nAnexo I (Número do Documento SEI)\n150523731\nData de Publicação\n04/02/2026",
+  "tipo": "ato",
+  "titulo": "Termo de contrato nº 109/SME/2024. Processo eletrônico nº 6016.2024/0039702-4. Edital de pregão eletrônico nº 90002/SME/2024. Contratante: prefeitura do município de são paulo através da secretaria municipal de educação. Contratada: consórcio sampavix, CNPJ 56.950.608/0001-31, liderado pela empresa ",
+  "unidade": "Núcleo de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-dV-iUCRrE0OXfK2QIormt8l1wU9EtQFw92fDgJm2bwsUMcbZd072mxXDiEEq9x19offypPAqlscGj3XukVSGe-WEFvY-SUKCnvsKgYg-hP83m9S5Z8dtc8dO9Jv1NNx",
+  "url_pdf": null,
+  "valor": null
+}

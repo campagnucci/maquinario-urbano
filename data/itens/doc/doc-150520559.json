@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra de software de TI pelo poder público municipal com componente de segurança e proteção de dados, mas em escala limitada e sem efeito direto sobre os cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município autorizou a compra de licenças e suporte do software Veeam, usado para fazer cópias de segurança dos dados do órgão, por R$ 492,7 mil em 36 meses. É uma contratação de TI com foco em proteger as informações internas da instituição.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:14-03:00",
+  "data": "2026-02-04",
+  "documento": "150520559",
+  "edicao": "Ano 71 / 30 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150520559",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Outras (NP) · doc. 150520559 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho\nSíntese (Texto do Despacho)\nDESPACHO DO PRESIDENTE Processo TC/016422/2025 Interessados: TCMSP / CLEAR TECNOLOGIA DA INFORMAÇÃO S.A. Objeto: Autorização DESPACHO: À vista dos elementos constantes nos autos, notadamente das manifestações da Assessoria Jurídica, dessa Secretaria e da Secretaria Geral, que adoto como razão de decidir, AUTORIZO, com fundamento no art. 6º, XLV, c/c o art. 86, §2º e §3º, I, todos da Lei Federal nº 14.133/2021, no art. 112 do Decreto Municipal nº 62.100/2022, e na subcláusula 4.14 da Ata de Registro de Preços nº 0018/2025 do Tribunal de Justiça do Estado do Amazonas, a adoção das seguintes providências: I - Contratação da empresa CLEAR TECNOLOGIA DA INFORMAÇÃO S.A., detentora da Ata de Registro de Preços em questão, para a contratação de licenciamento e suporte de 130 licenças do software Veeam Backup & Replication, Veeam Data Platform Foundation e Veeam Universal Licenses, em regime de suporte Production (24x7x365) para este Tribunal de Contas, pelo período de 36 (trinta e seis) meses; II - Emissão das Notas de Empenho, Pagamentos e Cancelamentos do saldo, se houver, em nome da referida empresa, inscrita no CNPJ sob nº 30.088.923/0003-70, no valor total de R$ 492.700,00 (quatrocentos e noventa e dois mil, e setecentos reais) para atender às despesas desta contratação, onerando a dotação orçamentária nº 10.10.01.126.4002.2818.3390.40 - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica; III - Lavratura do Termo de Contrato, conforme minuta de peça 16.\nAnexo I (Número do Documento SEI)\n150520263\nData de Publicação\n04/02/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO DO PRESIDENTE Processo TC/016422/2025 Interessados: TCMSP / CLEAR TECNOLOGIA DA INFORMAÇÃO S.A. Objeto: Autorização DESPACHO: À vista dos elementos constantes nos autos, notadamente das manifestações da Assessoria Jurídica, dessa Secretaria e da Secretaria Geral, que adoto como razão de dec",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?XCZKchb-AyRHX1OmEk50uHiirSsz22U-MVv1nXlK_O4tfr81sP6PNqHp3rq5MAdbKh07guG6rreXaazu9_8DMg2ZT8Ly_4V_xJZp-xxCv-l5iVfEuZ5kA5NQnPidBHVs",
+  "url_pdf": null,
+  "valor": null
+}

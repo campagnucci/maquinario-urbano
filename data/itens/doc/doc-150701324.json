@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Uma decisão de controle externo que suspende compra de tecnologia pela Secretaria de Inovação entra no radar como relevância média, por afetar um projeto de digitalização e recuperação de dados públicos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura suspendeu uma licitação para contratar uma solução que transforma papéis antigos em arquivos digitais e organiza dados não estruturados, a pedido do Tribunal de Contas do Município. A sessão marcada para 6 de fevereiro de 2026 foi cancelada, e a nova data ainda não foi definida.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:25-03:00",
+  "data": "2026-02-06",
+  "documento": "150701324",
+  "edicao": "Ano 71 / 34 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digitais",
+      "inovacao",
+      "TIC",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150701324",
+  "orgao_autor": "Secretaria Municipal de Inovação e Tecnologia",
+  "referencia": "Comunicado (NP) · doc. 150701324 · Secretaria Municipal de Inovação e Tecnologia",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Comunicado (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nPROCESSO ADMINISTRATIVO ELETRÔNICO: 6023.2025/0000482-0PREGÃO ELETRÔNICO N. 90001/SMIT/2026.CRITÉRIO DE JULGAMENTO: MENOR PREÇO GLOBAL.OBJETO: Registro de preços para futura e eventual contratação de solução integrada para processamento e otimização de dados não estruturados, incluindo transformação de registros analógicos em bases digitais, preservação de ativos informacionais e migração assistida de suportes físicos para ambientes estruturados, com recuperação inteligente, sem dedicação exclusiva de mão de obra, para atendimento da Secretaria Municipal de Inovação e Tecnologia da Prefeitura de São Paulo (SMIT). DESPACHO DE SUSPENSÃO A Secretaria Municipal de Inovação e Tecnologia - SMIT, por meio da Subcomissão Especial de Contratações em Tecnologia da Informação e Comunicação - SCEC-1/TIC, estabelecida pela Comissão Permanente de Contratação - CPC, instituída pela Portaria n. 22/SMIT/2025, COMUNICA aos interessados que a Sessão Pública do Pregão Eletrônico SRP n. 90001/2026, marcada para o dia 06/02/2026 às 11h00 por meio do Sistema de Compras do Governo Federal (www.gov.br/compras) através da UASG n. 926345 fica Suspensa \"Sine Die Ad Cautelam\", por motivos de controle externo pelo Tribunal de Contas do Município - TCM. Nova data será divulgada oportunamente através de publicações no DOC e do Sistema Comprasgov.\nAnexo I (Número do Documento SEI)\n150696738\nData de Publicação\n06/02/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO ADMINISTRATIVO ELETRÔNICO: 6023.2025/0000482-0PREGÃO ELETRÔNICO N. 90001/SMIT/2026.CRITÉRIO DE JULGAMENTO: MENOR PREÇO GLOBAL.OBJETO: Registro de preços para futura e eventual contratação de solução integrada para processamento e otimização de dados não estruturados, incluindo transformação",
+  "unidade": "Comissão Permanente de Contratação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?QC-p8nNL5g2KhkpslXHAA79YKoV6PUOrW2Wpnh8xrp5yBpOzBf2Dm_uy5vOy4lxFsfcYztWO-z9PAkG1PnRdgLq75jX510m0luN0HQYdQfM22pDzEu0fN33oq6r71ACP",
+  "url_pdf": null,
+  "valor": null
+}

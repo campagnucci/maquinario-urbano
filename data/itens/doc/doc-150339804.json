@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Entra no radar como compra de serviços de TI pelo poder público, mas é sustentação genérica de infraestrutura, sem vigilância, dados pessoais em larga escala ou IA.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Cohab-SP autorizou o pagamento de R$ 504,9 mil à Prodam para manter sistemas, redes e um data center que guardam e disponibilizam documentos da companhia. É a manutenção de rotina da infraestrutura de TI do órgão, sem mudança de regras ou uso novo de tecnologia sobre a população.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:06-03:00",
+  "data": "2026-02-03",
+  "documento": "150339804",
+  "edicao": "Ano 71 / 29 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "TIC",
+      "tecnologia da informacao",
+      "data center",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150339804",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorizatório · doc. 150339804 · Companhia Metropolitana de Habitação",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Despacho Autorizatório\nÀ vista das informações constantes no Processo SEI 7610.2021/0002813-0, e em especial as manifestações de fls. nº 150191936, que acolho, AUTORIZO, o empenho a favor de EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A - CNPJ nº 43.076.702/0001-61, para pagamento de despesas de Prestação de Serviços Técnicos Especializados de Sustentação de Tecnologia da Informação e Comunicação (Sustentação de TIC), para serviços de sistemas de Informação, Redes e Conectividades, Serviços de Comunicação e Data Center, que permitem o armazenamento e disponibilização de documentos geridos pela COHAB-SP, com fundamentação legal na Portaria nº 002/25-COHAB-SP, de 09 de Janeiro de 2025 (117529216), no Decreto Municipal n° 64.904, de 15 de janeiro de 2026, nas Leis Federais 13.303/16, 4.320/64 e suas alterações e na Legislação Municipal vigente.\nEm decorrência, emita-se nota de empenho no valor de R$ 504.932,64 (quinhentos e quatro mil novecentos e trinta e dois reais e sessenta e quatro centavos), e demais empenhamentos e/ou cancelamentos necessários durante o exercício de 2026, que deverão onerar a dotação 83.10.16.126.4001.2.171.33904000.09.1.501.9001.0 e demais suplementações que vierem a ocorrer.\nPROVIDÊNCIAS POSTERIORES:\nÀ GPCFI para emissão das respectivas Notas de Empenho e demais providências que julgar necessárias.",
+  "tipo": "ato",
+  "titulo": "À vista das informações constantes no Processo SEI 7610.2021/0002813-0, e em especial as manifestações de fls. nº 150191936, que acolho, AUTORIZO, o empenho a favor de EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A - CNPJ nº 43.076.702/0001-61, para pag",
+  "unidade": "DIFIN/Gerência de Planejamento e Controle Financeiro",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?cQ0jtKFng9uZlmXEH88QqXdLRzTT6Zt0LPgL4_rWEVUWKJUBvKexdUQ4EIivS6saupC_QyxArj0pDpnfMJqDUcEYFoEM8gWxuWIvCfaJoTXI69td0sHRDqhljBDA4QW5",
+  "url_pdf": null,
+  "valor": null
+}

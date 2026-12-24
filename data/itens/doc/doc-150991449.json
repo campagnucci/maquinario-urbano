@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "Embora o ato seja uma correção formal, ele se refere a um contrato de inteligência artificial usado por um órgão municipal, o que justifica acompanhar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda contratou, via PRODAM, o uso de ferramentas do ChatGPT por meio de créditos. Este extrato apenas corrige a numeração de uma cláusula do aditivo, sem mudar o conteúdo do contrato.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:47-03:00",
+  "data": "2026-02-12",
+  "documento": "150991449",
+  "edicao": "Ano 71 / 39 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150991449",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 150991449 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO APOSTILAMENTO\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE APOSTILAMENTO 01 AO CONTRATO SF 03/2024 PROCESSO: 6017.2023/0054951-0 OBJETO: Utilização das ferramentas de modelagem e construção do ChatGPT, baseado no fornecimento de créditos para este projeto, conforme acordo de operacionalização com a empresa parceira, cujas características e detalhamento técnico encontram-se na Proposta Técnica Comercial - PC-SF-230830- 116 versão 1.0, no documento SEI nº 094811558 e Revalidação da Proposta Comercial, no documento SEI nº 097742345, que fica fazendo parte integrante deste instrumento.CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICIPIO DE SÃO PAULO - PRODAM-SP S/A, inscrita no CNPJ nº 43.076.702/0001-61 OBJETO DO APOSTILAMENTO: Correção de erro material de numeração de cláusula constante no Termo Aditivo nº 03 ao Contrato SF nº 03/2024. DATA DA ASSINATURA: 10/02/2026 Termo de Apostilamento assinado 150878439\nAnexo I (Número do Documento SEI)\n150878461\nData de Publicação\n12/02/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE APOSTILAMENTO 01 AO CONTRATO SF 03/2024 PROCESSO: 6017.2023/0054951-0 OBJETO: Utilização das ferramentas de modelagem e construção do ChatGPT, baseado no fornecimento de créditos para este projeto, conforme acordo de operacionalização com a empresa parceira, cujas características",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2gK4AqvAXLYSQZkRo3U2hmhTsgksfqjmC_c6XnHY7e26l49ZFtMYOxK1yUbsUuQQhd3FmJhyk_BWLPAGzltp13lKtRbkZOrCvs2uGOkTyxxvjTcW-d1nEBC88xkIXo8d",
+  "url_pdf": null,
+  "valor": null
+}

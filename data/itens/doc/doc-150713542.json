@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra de TI do poder público, mas é uma renovação sem aumento de valor e de sustentação genérica, com efeito limitado para a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Educação prorrogou por mais um período, até julho de 2026, o contrato com a PRODAM para serviços de TI, como sistemas, redes e data center. O valor mensal e anual não muda.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:31-03:00",
+  "data": "2026-02-09",
+  "documento": "150713542",
+  "edicao": "Ano 71 / 36 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao",
+      "data center",
+      "Prodam",
+      "conectividade"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150713542",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Outras (NP) · doc. 150713542 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAditamento do contrato n.º 213/SME/2021 - PRODAM - SP\nSíntese (Texto do Despacho)\nProcesso SEI: 6016.2021/0048525-4Interessado: SME/COTIC Objeto: Aditamento do contrato n.º 213/SME/2021, firmado com a Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP-S/A, para prestação de serviços técnicos especializados em Tecnologia da Informação (Sistemas de Informação, Redes e Conectividade, Comunicação e Data Center), até o vencimento do contrato em 29/07/2026 I - À vista dos elementos contidos no presente, notadamente a solicitação da SME/COTIC - Coordenadoria da Tecnologia da Informação e Comunicação (documentos SEI nº. 150332946), a documentação de regularidade fiscal pertinente com prazo de validade em vigor (150322601), bem como o Parecer da Assessoria Jurídica a respeito (documento SEI nº 150510506) que acolho, nos termos da competência delegada pela Portaria nº. 5318/2020, no art. 24, inciso XVI, ao artigo 25, inciso II, da Lei nº 8.666/93, e em atendimento ao Decreto Municipal nº 54.873/2014, AUTORIZO o aditamento contratual com a EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM SP SA - CNPJ 43.076.702/0001-61 a partir da assinatura do Termo de Aditamento até seu vencimento em 29/07/2026), não havendo alteração de valores mensais e anual, mantendo todas as demais cláusulas contratuais, objetivando a prestação dos serviços retro indicados. II - PUBLIQUE-SE III - Após, à SME/COMPS/NCON para as demais providências que julgarem necessárias. Silvio VasconcelosCoordenadorSME/COTIC\nAnexo I (Número do Documento SEI)\n150712921\nData de Publicação\n09/02/2026",
+  "tipo": "ato",
+  "titulo": "Processo SEI: 6016.2021/0048525-4Interessado: SME/COTIC Objeto: Aditamento do contrato n.º 213/SME/2021, firmado com a Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP-S/A, para prestação de serviços técnicos especializados em Tecnologia da Informação (Sistemas",
+  "unidade": "Coordenadoria de Tecnologia da Informação e Comunicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?aom9bB7bBiYQdWeErdo-oUhsr5XN24UUhPXzZsGl7-18Tfr9zJwS5TnMMWp8ToIdmcEfwgDuoHIB8FgaMHhncJO-XU-5SzJIk1H_6xth-ocKseZUgiO50D1jz2TVFOPw",
+  "url_pdf": null,
+  "valor": null
+}

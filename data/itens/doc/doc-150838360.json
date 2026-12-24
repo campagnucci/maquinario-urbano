@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:47:48-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É um contrato de sistema web da prefeitura, mas este ato só troca a dotação orçamentária, sem mudar a tecnologia, os dados ou o serviço.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Educação ajustou apenas o código do orçamento de um contrato com a empresa Autopel para operar um almoxarifado virtual, um sistema web que fornece materiais de consumo às escolas. O texto não muda o que o sistema faz nem quem o usa.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:43:36-03:00",
+  "data": "2026-02-10",
+  "documento": "150838360",
+  "edicao": "Ano 71 / 37 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150838360",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Outras (NP) · doc. 150838360 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAPOSTILAMENTO\nSíntese (Texto do Despacho)\nSão Paulo, 09 de fevereiro de 2026.TERMO DE CONTRATO Nº 417/SME/2025 PROCESSO ELETRÔNICO Nº 6016.2025/0125217-0 ATA DE REGISTRO DE PREÇOS Nº 01/SME/2024 EDITAL DE PREGÃO ELETRÔNICO Nº 29/SME/2023 CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO, através da Secretaria Municipal de Educação.CONTRATADA: AUTOPEL AUTOMOCÃO COMERCIAL E INFORMÁTICA LTDA.CNPJ Nº 06.698.091/0005-90 OBJETO: Contratação de serviços continuados de outsourcing para operação de almoxarifado virtual, sob demanda, visando ao suprimento de materiais de consumo, via sistema web. OBJETO: Contratação de serviços continuados de outsourcing para operação e almoxarifado virtual, sob demanda, visando ao suprimento de materiais de consumo, via sistema web. APOSTILAMENTO. I- Considerando o Termo de Contrato Nº 417/SME/2025, constante em documento SEI 145686169, com extrato em SEI 145964429, publicado em DOC de 12/11/2025 faz necessário seu apostilamento para fazer constar a atualização da dotação orçamentária, de acordo com o solicitado por SME/CONT/DICONT/NUREM em SEI 150417862, e em encaminhamento da SME/COCEU em SEI 150435882. - Para que onde se lê: DOTAÇÃO ORÇAMENTÁRIA: 16.10.12.122.3024.2.100.33903000.00.1.500.9001.0. e 16.10.12.122.3024.2.100.33903900.00.1.500.9001.0 - Leia-se: DOTAÇÃO ORÇAMENTÁRIA: 16.10.12.122.4001.2.100.33903000.00.1.500.9001.0 e 16.10.12.122.4001.2.100.33903900.00.1.500.9001.0II- Os demais itens deste termo permanecem inalterados.\nAnexo I (Número do Documento SEI)\n150838112\nData de Publicação\n10/02/2026",
+  "tipo": "ato",
+  "titulo": "São Paulo, 09 de fevereiro de 2026.TERMO DE CONTRATO Nº 417/SME/2025 PROCESSO ELETRÔNICO Nº 6016.2025/0125217-0 ATA DE REGISTRO DE PREÇOS Nº 01/SME/2024 EDITAL DE PREGÃO ELETRÔNICO Nº 29/SME/2023 CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO, através da Secretaria Municipal de Educação.CONTRATAD",
+  "unidade": "Núcleo de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?F7onOwp9ZXnS9KPbfkiD6BIu8UkdAjnpEHfsZoxzP7ymT_-aul1jDjr5srAntoZKqjFz1U98GB9Aold6f6m0y586HWwOaw4917FEu8kikMsbJa_AA-Wjns8k1quHtt4w",
+  "url_pdf": null,
+  "valor": null
+}
