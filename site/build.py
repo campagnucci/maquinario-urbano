@@ -16,6 +16,7 @@ from collections import Counter
 from datetime import date, datetime, timedelta
 from email.utils import format_datetime
 from html import escape
+from itertools import islice
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -246,13 +247,17 @@ def pagina(titulo: str, corpo: str, *, nivel: str = "", atual: str = "", descric
 
 # ---------- componentes ----------
 
-def linha_meta(it: dict) -> str:
-    """Linha discreta sob o título: relevância, fonte, quem assina e data."""
+def quem_quando(it: dict) -> tuple[str, str]:
     if it["fonte"] == "camara":
         quem = f"{it.get('referencia', '')}, {rotulo_local(andamento(it)).lower()}"
     else:
         quem = orgao(it)
-    partes = [FONTE_CURTA[it["fonte"]], quem, dmy(atividade(it))]
+    return quem, dmy(atividade(it))
+
+
+def linha_meta(it: dict) -> str:
+    """Linha discreta sob o título: relevância, fonte, quem assina e data. filtros.js repete este formato no Radar."""
+    partes = [FONTE_CURTA[it["fonte"]], *quem_quando(it)]
     return f'<span class="meta">{marca_rel(it)}{"".join(f"<span>{e(x)}</span>" for x in partes if x)}</span>'
 
 
@@ -484,8 +489,29 @@ def home(itens: list[dict]) -> str:
     return pagina(SITE.get("nome", "maquinário urbano"), corpo, atual="inicio")
 
 
+RADAR_NA_PAGINA = 200  # itens que já vêm em radar.html; os mais antigos ficam em dados/radar-N.json
+RADAR_POR_ARQUIVO = 1000
+
+
+def linha_radar(it: dict) -> list:
+    """Um item do Radar para filtros.js montar o cartão: id, fonte, relevância, temas, título, quem, data e texto de busca."""
+    # O que já está no cartão não se repete no texto de busca.
+    busca = " ".join(x for x in (frases(it)[1], it.get("titulo") or "", it.get("orgao_autor") or "", it.get("referencia") or "") if x)
+    quem, quando = quem_quando(it)
+    return [it["id"], it["fonte"], nivel_rel(it), "|".join(slug_tema(t) for t in etiquetas(it)), chamada(it), quem, quando, busca]
+
+
+def arquivos_radar(itens: list[dict]) -> dict[str, str]:
+    """{nome: conteúdo} dos itens que não cabem na página, em blocos do mais recente para o mais antigo."""
+    resto = itens[RADAR_NA_PAGINA:]
+    return {f"radar-{n + 1}.json": json.dumps([linha_radar(it) for it in resto[i:i + RADAR_POR_ARQUIVO]], ensure_ascii=False, separators=(",", ":"))
+            for n, i in enumerate(range(0, len(resto), RADAR_POR_ARQUIVO))}
+
+
 def radar(itens: list[dict]) -> str:
-    """Todos os itens numa lista só, com busca e filtros por fonte, tema e relevância (site/static/filtros.js)."""
+    """Itens do mais recente para o mais antigo, com busca e filtros (site/static/filtros.js, que carrega os antigos quando precisa)."""
+    # O pedaço do conteúdo no endereço evita que o navegador use uma versão velha do arquivo.
+    antigos = " ".join(f"dados/{nome}?v={hashlib.sha1(txt.encode()).hexdigest()[:8]}" for nome, txt in arquivos_radar(itens).items())
     cont = Counter(it["fonte"] for it in itens)
     usados = {t for it in itens for t in etiquetas(it)}
     fontes = "".join(f'<option value="{k}">{e(r)}</option>' for k, r in FONTE_CURTA.items() if cont.get(k))
@@ -500,7 +526,8 @@ def radar(itens: list[dict]) -> str:
 </div>
 {semaforo(Counter(nivel_rel(it) for it in itens))}
 <p class="aviso"><span data-contagem aria-live="polite">{len(itens)} itens</span>. {AVISO_IA}</p>
-<div class="lista" data-lista>{"".join(cartao_item(it) for it in itens)}</div>
+<div class="lista" data-lista data-antigos="{e(antigos)}">{"".join(cartao_item(it) for it in itens[:RADAR_NA_PAGINA])}</div>
+<p class="aviso" data-carregando role="status" hidden></p>
 <p class="vazio" data-vazio hidden>Nenhum item com esses filtros.</p>
 <button type="button" class="btn" data-mais hidden>Mostrar mais</button>
 </section>
@@ -573,7 +600,7 @@ def ficha(it: dict, todos: list[dict]) -> str:
         leitura += f'<section class="bloco leitura" aria-labelledby="analises-item"><h2 id="analises-item">{rot_leitura}</h2><div class="lista">{cartoes}</div></section>'
 
     minhas = set(etiquetas(it))
-    rel_itens = [o for o in todos if o["id"] != it["id"] and minhas & set(etiquetas(o))][:3]
+    rel_itens = list(islice((o for o in todos if o["id"] != it["id"] and minhas & set(etiquetas(o))), 3))
     relacionados = ""
     if rel_itens:
         linhas = "".join(cartao_item(o, n) for o in rel_itens)
@@ -833,12 +860,14 @@ def construir(saida: Path) -> int:
     (saida / "analises").mkdir()
     (saida / "analises" / "index.html").write_text(indice_analises(ANALISES, por_id), encoding="utf-8")
     (saida / "analises" / "feed.xml").write_text(feed_analises(ANALISES, por_id), encoding="utf-8")
+    (saida / "dados").mkdir()
+    for nome, conteudo in arquivos_radar(itens).items():
+        (saida / "dados" / nome).write_text(conteudo, encoding="utf-8")
     for a in ANALISES:
         (saida / "analises" / f"{a.slug}.html").write_text(pagina_analise(a, ANALISES, por_id), encoding="utf-8")
     for it in itens:
         (saida / "item" / f"{it['id']}.html").write_text(ficha(it, itens), encoding="utf-8")
     (saida / "404.html").write_text(pagina("página não encontrada", '<section class="prosa"><h1>Página não encontrada</h1><p><a href="/">Voltar ao radar</a></p></section>', nivel="/"), encoding="utf-8")
-    (saida / "dados").mkdir()
     (saida / "dados" / "itens.json").write_text(json.dumps(itens, ensure_ascii=False), encoding="utf-8")
     import orcamento  # site/orcamento.py
     orcamento.construir(pagina, RAIZ / "data" / "orcamento", saida, itens)
