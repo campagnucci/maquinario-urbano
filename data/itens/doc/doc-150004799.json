@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra de TI da prefeitura, mas de infraestrutura de rotina e valor pequeno, sem efeito direto sobre dados ou serviços ao público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A prefeitura autorizou gastar R$ 139 mil com a Telefônica para dar celulares, modems e chips em comodato à Secretaria de Inovação e Tecnologia. É a contratação de telefonia e internet móvel para uso interno do órgão em 2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:41-03:00",
+  "data": "2026-01-30",
+  "documento": "150004799",
+  "edicao": "Ano 71 / 25 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "inovacao",
+      "banda larga"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150004799",
+  "orgao_autor": "Secretaria Municipal de Inovação e Tecnologia",
+  "referencia": "Despacho Autorizatório · doc. 150004799 · Secretaria Municipal de Inovação e Tecnologia",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I - À vista dos elementos constantes nos autos, notadamente as manifestações de SMIT/CAF, no uso da competência delegada pela Portaria nº 67 de 28 de agosto de 2018, AUTORIZO a emissão de Nota de Reserva e Nota de Empenho, em favor da empresa TELEFÔNICA BRASIL S/A , inscrita no CNPJ Nº 02.558.157/0001-62, para cobertura das despesas com fornecimento de prestação de serviços de telefonia móvel pessoal com dados, mensagens com acesso a internet, em banda larga móvel, sem fio com disponibilização de aparelhos em regime de comodato, tipo: celular/smartphone, modem e sim cards, da Secretaria Municipal de Inovação e Tecnologia - SMIT conforme especificações constantes no Termo de Referência - Anexo I do Edital, desta Secretaria, para o exercício de 2026, no valor de R$ 139.186,08 (Cento e trinta e nove mil cento e oitenta e seis reais e oito centavos), onerando a dotação nº 23.10.04.126.4002.2818.33904000.00.1.500.9006.0.\nII - PUBLIQUE-SE\nIII - Após, a SMIT/CAF/SEOF para emissão de respectiva Nota de Empenho e demais providências que julgar necessárias.\nSão Paulo, 26 de Janeiro de 2026.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos constantes nos autos, notadamente as manifestações de SMIT/CAF, no uso da competência delegada pela Portaria nº 67 de 28 de agosto de 2018, AUTORIZO a emissão de Nota de Reserva e Nota de Empenho, em favor da empresa TELEFÔNICA BRASIL S/A , inscrita no CNPJ Nº 02.558.157/00",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?tp--fmJabv8KlXEFai0zVuFZCC85tJiIO8bCkg9IyBAKPg3JU-33gaNxtN7ktzO5rF6Ux53DE7EQF3jrh5XC88GgWYzSs1BuRrm_YrGzegzHmKxZUKq7kDah9OOofgGN",
+  "url_pdf": null,
+  "valor": null
+}

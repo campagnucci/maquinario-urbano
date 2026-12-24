@@ -1,0 +1,49 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de uma contratação de rede e Wi-Fi do órgão de trânsito, mas o despacho é só um ato processual de rotina, sem mudar regras nem dados dos cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A CET rejeitou um pedido da empresa Claro para contestar a licitação de uma rede de internet e Wi-Fi para as suas unidades, por ter chegado fora do prazo. A disputa segue e a licitação continua na data marcada.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:26:31-03:00",
+  "data": "2026-01-05",
+  "documento": "148808122",
+  "edicao": "Ano 71 / 3 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "wi-fi",
+      "banda larga",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-148808122",
+  "orgao_autor": "Companhia de Engenharia de Tráfego",
+  "original": {
+    "texto": "Principal\nSíntese (Texto do Despacho)\nCOMPANHIA DE ENGENHARIA DE TRÁFEGO - CET EXPEDIENTE Nº 0621/24 MODALIDADE: PREGÃO ELETRÔNICO Nº 056/2024 CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE TELECOMUNICAÇÕES NECESSÁRIOS À IMPLANTAÇÃO, OPERAÇÃO, MANUTENÇÃO E GERENCIAMENTO DE UMA REDE IP MULTISSERVIÇOS, COM TECNOLOGIA SD-WAN, PARA CONEXÃO ENTRE TODAS AS UNIDADES REMOTAS DA COMPANHIA DE ENGENHARIA DE TRÁFEGO - CET COM SUA UNIDADE CENTRAL, ATRAVÉS ?DE LINKS MPLS E BANDA LARGA, PARA CONEXÃO SEGURA DA CET À INTERNET ATRAVÉS DE LINKS DEDICADOS E TAMBÉM PARA CONEXÃO DE DIVERSOS DISPOSITIVOS, NAS DEPENDÊNCIAS DA COMPANHIA, ATRAVÉS DE UMA REDE WI-FI, PELO PERÍODO DE 24 MESES.B REFERÊNCIA: IMPUGNAÇÃO AO EDITAL DO PREGÃO ELETRÔNICO Nº 056/2024 APRESENTADA PELA EMPRESA CLARO S.A, CNPJ Nº 40.432.544/0001-47. DESPACHO DE IMPUGNAÇÃO I - A vista dos elementos constantes dos autos, trata-se de impugnação ao Edital do certame em epígrafe, protocolada pelo interessado supra qualificado em 30/12/2025. A data limite para a apresentação de impugnações, conforme previsto no item 5.1 do Edital e em consonância com o Artigo 87, § 1º da Lei Federal nº 13.303/16 e Artigo 50 do Regulamento Interno de Licitações, Contratos e Convênios - RILCC da CET, era 23/12/2025, ou seja, foi concedido prazo de até 05 (cinco) dias úteis antes da data fixada para a abertura da licitação, marcada para o dia 05/01/2026. Sendo assim, verifica-se que a impugnação foi apresentada após o prazo legal e editalício estabelecido, sendo, portanto, INTEMPESTIVA. A tempestividade é um requisito formal e objetivo para o conhecimento da impugnação, essencial para garantir a segurança jurídica e o regular prosseguimento do procedimento licitatório. O descumprimento do prazo impede o conhecimento da peça, independentemente das razões de mérito apresentadas. Diante do exposto DECIDO pelo NÃO CONHECIMENTO da presente impugnação, em razão de sua manifesta intempestividade e pelo prosseguimento do processo licitatório na data e horários designados. II - Publique-se. São Paulo, 02 de janeiro de 2026. Diretor Administrativo e Financeiro\nData de Publicação\n05/01/2026",
+    "titulo": "COMPANHIA DE ENGENHARIA DE TRÁFEGO - CET EXPEDIENTE Nº 0621/24 MODALIDADE: PREGÃO ELETRÔNICO Nº 056/2024 CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE TELECOMUNICAÇÕES NECESSÁRIOS À IMPLANTAÇÃO, OPERAÇÃO, MANUTENÇÃO E GERENCIAMENTO DE UMA REDE IP MULTISSERVIÇOS, COM TECNOLOGIA S"
+  },
+  "referencia": "Impugnação (NP) · doc. 148808122 · Companhia de Engenharia de Tráfego",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Impugnação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nCOMPANHIA DE ENGENHARIA DE TRÁFEGO - CET EXPEDIENTE Nº 0621/24 MODALIDADE: PREGÃO ELETRÔNICO Nº 056/2024 CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE TELECOMUNICAÇÕES NECESSÁRIOS À IMPLANTAÇÃO, OPERAÇÃO, MANUTENÇÃO E GERENCIAMENTO DE UMA REDE IP MULTISSERVIÇOS, COM TECNOLOGIA SD-WAN, PARA CONEXÃO ENTRE TODAS AS UNIDADES REMOTAS DA COMPANHIA DE ENGENHARIA DE TRÁFEGO - CET COM SUA UNIDADE CENTRAL, ATRAVÉS ?DE LINKS MPLS E BANDA LARGA, PARA CONEXÃO SEGURA DA CET À INTERNET ATRAVÉS DE LINKS DEDICADOS E TAMBÉM PARA CONEXÃO DE DIVERSOS DISPOSITIVOS, NAS DEPENDÊNCIAS DA COMPANHIA, ATRAVÉS DE UMA REDE WI-FI, PELO PERÍODO DE 24 MESES.B REFERÊNCIA: IMPUGNAÇÃO AO EDITAL DO PREGÃO ELETRÔNICO Nº 056/2024 APRESENTADA PELA EMPRESA CLARO S.A, CNPJ Nº 40.432.544/0001-47. DESPACHO DE IMPUGNAÇÃO I - A vista dos elementos constantes dos autos, trata-se de impugnação ao Edital do certame em epígrafe, protocolada pelo interessado supra qualificado em 30/12/2025. A data limite para a apresentação de impugnações, conforme previsto no item 5.1 do Edital e em consonância com o Artigo 87, § 1º da Lei Federal nº 13.303/16 e Artigo 50 do Regulamento Interno de Licitações, Contratos e Convênios - RILCC da CET, era 23/12/2025, ou seja, foi concedido prazo de até 05 (cinco) dias úteis antes da data fixada para a abertura da licitação, marcada para o dia 05/01/2026. Sendo assim, verifica-se que a impugnação foi apresentada após o prazo legal e editalício estabelecido, sendo, portanto, INTEMPESTIVA. A tempestividade é um requisito formal e objetivo para o conhecimento da impugnação, essencial para garantir a segurança jurídica e o regular prosseguimento do procedimento licitatório. O descumprimento do prazo impede o conhecimento da peça, independentemente das razões de mérito apresentadas. Diante do exposto DECIDO pelo NÃO CONHECIMENTO da presente impugnação, em razão de sua manifesta intempestividade e pelo prosseguimento do processo licitatório na data e horários designados. II - Publique-se. São Paulo, 02 de janeiro de 2026. Diretor Administrativo e Financeiro\nData de Publicação\n05/01/2026",
+  "tipo": "ato",
+  "titulo": "Companhia de engenharia de tráfego - CET expediente nº 0621/24 modalidade: pregão eletrônico nº 056/2024 contratação de empresa especializada para prestação de serviços de telecomunicações necessários à implantação, operação, manutenção e gerenciamento de uma rede ip multisserviços, com tecnologia s",
+  "unidade": "Departamento de Aquisição de Bens e Serviços Especializados",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6j2DtP6t8jVXfnhSlNP9mIXjsvLAfozTB6OzSvBU9cPOpIR3I7zdg6PaeE0sclMxVKPKCmGQcjp4h3OpXEhf0cIXJ0pvwOZY_t7J-K7iBx90Wr0RBedkk5wBhRi0mFj8",
+  "url_pdf": null,
+  "valor": null
+}

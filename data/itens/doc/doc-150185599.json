@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É contratação de software novo que muda como a secretaria planeja e presta contas, mas o valor é limitado e o sistema não atende o público diretamente.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde contratou a empresa Softplan por cerca de R$ 1,4 milhão para usar um sistema online que controla financiamentos internacionais. O sistema será integrado ao sistema de orçamento e finanças da prefeitura.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:41-03:00",
+  "data": "2026-01-30",
+  "documento": "150185599",
+  "edicao": "Ano 71 / 25 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150185599",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 150185599 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "DESPACHO DE HOMOLOGAÇÃO\nI. À vista dos elementos constantes no processo administrativo 6018.2024/0116317-6, as quais adoto como razão de decidir, com fundamento no art. 71, inc. IV da Lei Federal nº 14.133/21 e pela competência delegada pela Portaria nº 890/2013- SMS-G, DECIDO:\nII. ADJUDICAR E HOMOLOGAR o Pregão Eletrônico nº 91220/2025/SMS, cujo objeto é a CONTRATAÇÃO DE EMPRESA PARA DISPONIBILIZAÇÃO DE SISTEMA PARA GESTÃO DE FINANCIAMENTOS INTERNACIONAIS NO MODELO DE SOFTWARE COMO SERVIÇO - SAAS., processado pela 5ª Comissão Permanente de Licitação da SMS, à SOFTPLAN PLANEJAMENTO E SISTEMAS S/A, CNPJ 82.845.322/0001-04, LOTE 01 - Disponibilização da solução, no valor unitário de R$ 64.343,37(sessenta e quatro mil trezentos e quarenta e três reais e trinta e sete centavos); Integração do sistema contratado com o sistema de Orçamento e Finanças - SOF da PMSP, no valor unitário de R$ 56.160,00 ( cinquenta seis mil cento e sessenta reais); Capacitação presencial dos usuários/ replicadores, no valor unitário de R$ 13.740,96 (treze mil setecentos e quarenta reais e noventa e seis centavos); Operação assistida em produção, no valor unitário de R$ 11.133,12 (onze mil cento e trinta e três reais e doze centavos); SERVIÇOS CONTINUADOS, Subscrição Mensal, no valor unitário de R$ 13.856,50 (treze mil cento e trinta e três reais e doze centavos), na quantidade de 60, perfazendo o valor total ANUAL de R$ 831.390,00 (oitocentos trinta e um mil trezentos e noventa reais) e SERVIÇOS SOB DEMANDA, Serviços de apoio e atividades técnicas sob demanda realizados na sede da CONTRATADA, no valor unitário de R$ 286,33 (duzentos e oitenta e seis reais e trinta e três centavos), na quantidade de 1.500, perfazendo o valor total anual de R$ 429.495,00( quatrocentos e vinte e nove mil, quatrocentos e noventa e cinco reais), por apresentarem os menores preços, possuírem manifestação técnica favorável e atenderam aos demais requisitos do edital.\nI. Onere-se a dotação 84.10.10.126.3024.2171.33904000.00.1.500.9001 com o Total Geral de R$ R$ 1.406.262,45 (um milhão quatrocentos e seis mil duzentos e sessenta e dois reais e quarenta cinco centavos).\nII. PUBLIQUE-SE.",
+  "tipo": "ato",
+  "titulo": "I. À vista dos elementos constantes no processo administrativo 6018.2024/0116317-6, as quais adoto como razão de decidir, com fundamento no art. 71, inc. IV da Lei Federal nº 14.133/21 e pela competência delegada pela Portaria nº 890/2013- SMS-G, DECIDO:",
+  "unidade": "Comissão Permanente de Licitação-5",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?pXrMvwh6tjkmk9gC82fKtjUVTBOWSjDLCeqmIrFe_nWeW_tYBPo1Hjjrc3TWYVxpQX4qCjUmFaogyPvRnGHf65BXS3n-hJTFiJfrwY7CLYXLhRVP9VgPLuvzQleZBTkt",
+  "url_pdf": null,
+  "valor": null
+}

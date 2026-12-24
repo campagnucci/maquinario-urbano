@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de serviço de TI pelo poder público, mas de suporte rotineiro e de baixo impacto para quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou a empresa NCF de Oliveira por R$ 50.960 para dar suporte técnico em programas da Microsoft durante 12 meses. É um serviço comum de manutenção de informática, sem uso de dados pessoais ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:26:40-03:00",
+  "data": "2026-01-09",
+  "documento": "149081406",
+  "edicao": "Ano 71 / 7 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica",
+      "tecnologia da informacao",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149081406",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Outras (NP) · doc. 149081406 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDESPACHO DO PRESIDENTE\nSíntese (Texto do Despacho)\nDESPACHO DO PRESIDENTE - TC/000916/2025 - Interessados: TCMSP / NCF DE OLIVEIRA - SOLUÇÕES EM TECNOLOGIA - Objeto: Adjudicação e Homologação - DESPACHO: À vista dos elementos constantes dos autos, notadamente das manifestações da Unidade Técnica de Licitações, da Secretaria Administrativa e da Secretaria Geral, que acolho como razões de decidir, AUTORIZO, com fundamento no art. 2º, §2º, inciso I, do Decreto Municipal nº 62.100/20221; no art. 71, inciso IV, da Lei Federal nº 14.133/2021 e no subitem 11.1 do Edital do Pregão Eletrônico nº 90.007/2025, a adoção das seguintes medidas administrativas: I - ADJUDICAÇÃO DO OBJETO da licitação à empresa NCF DE OLIVEIRA - SOLUÇÕES EM TECNOLOGIA, no valor total de R$ 50.960,00 (cinquenta mil, novecentos e sessenta reais); II - HOMOLOGAÇÃO DO PREGÃO ELETRÔNICO nº 90.007/2025 - Exclusivo ME/EPP (tipo menor preço global), reaberto para a prestação de serviços especializados de suporte preventivo e corretivo em informática para produtos da marca Microsoft, com o objetivo de fornecer suporte técnico, pelo período de 12 meses, conforme condições e exigências estabelecidas no edital e seus anexos; III - LAVRATURA DO TERMO DE CONTRATO, conforme minuta juntada à peça 64, págs. 31 a 40; IV - EMISSÃO DAS NOTAS DE EMPENHO, PAGAMENTOS E CANCELAMENTOS do saldo, se houver, em nome da referida empresa, inscrita no CNPJ sob nº 15.656.136/0001-21 no valor total de sua proposta comercial, para atender às despesas da contratação, onerando-se a dotação 10.10.01.126.4001.2171.3390.40 - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica, para o exercício de 2026, sem prejuízo da realização de ajustes para adequação do saldo empenhado no decorrer do exercício, se necessário.\nAnexo I (Número do Documento SEI)\n149081049\nData de Publicação\n09/01/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO DO PRESIDENTE - TC/000916/2025 - Interessados: TCMSP / NCF DE OLIVEIRA - SOLUÇÕES EM TECNOLOGIA - Objeto: Adjudicação e Homologação - DESPACHO: À vista dos elementos constantes dos autos, notadamente das manifestações da Unidade Técnica de Licitações, da Secretaria Administrativa e da Secre",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?WEGKHPvFBEitl6e3pBln7RU792kj3qVi2M3vHDTlfw1tmlUmBcG8rvszGFgimReJAat6YoiEMqN5gExLz0Ox3OGTyWdVbOrVCSmoyPAzFuRTauJPCaxP187suo06gOUL",
+  "url_pdf": null,
+  "valor": null
+}

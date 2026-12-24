@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma decisão do Tribunal de Contas que encerra uma compra de tecnologia (tablets com internet móvel) e obriga a refazer o processo, o que tem efeito real, ainda que limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município cancelou um pregão para alugar tablets, com capa, película e opção de chip 4G, porque nenhuma empresa apresentou proposta válida. A prefeitura vai abrir uma nova licitação depois de revisar o termo de referência e a pesquisa de mercado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:26:40-03:00",
+  "data": "2026-01-09",
+  "documento": "149091378",
+  "edicao": "Ano 71 / 7 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "suporte tecnico",
+      "tablet*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149091378",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Outras (NP) · doc. 149091378 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDESPACHO DO PRESIDENTE\nSíntese (Texto do Despacho)\nDESPACHO DO PRESIDENTE - TC/006556/2025 - Interessados: TCMSP - Objeto: Homologação - DESPACHO: À vista dos elementos constantes dos autos, notadamente das manifestações da Unidade Técnica de Licitações, da Secretaria Administrativa e da Secretaria Geral, que acolho como razões de decidir, AUTORIZO, com fundamento no art. 2º, §2º, primeira parte do inciso I, do Decreto Municipal nº 62.100/20221, e no art. 71, segunda parte do inciso IV, da Lei Federal nº 14.133/2021, a adoção das seguintes medidas administrativas: I - HOMOLOGAÇÃO do resultado que DECLAROU PREJUDICADO o Pregão Eletrônico nº 90.013/2025, para o Registro de preços, exclusivo para ME/EPP e por menor preço global, para locação de equipamentos eletrônicos do tipo tablet, com capa protetora e película, com entrega e retirada no TCMSP, e seguro e suporte técnico inclusos, contemplando a oferta de equipamento sem e com chip de conexão à internet (mínimo de 4G), porque FRACASSADA a obtenção de proposta válida e, consequentemente, de empresa(s) tecnicamente apta(s), conforme Ata de Reunião nº 071/2025, de abertura e julgamento da sessão pública; II - ABERTURA DE NOVO PROCEDIMENTO LICITATÓRIO para referido objeto, após prévia revisão técnica do Termo de Referência pela Unidade Demandante e atualização da pesquisa de mercado.\nAnexo I (Número do Documento SEI)\n149090920\nData de Publicação\n09/01/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO DO PRESIDENTE - TC/006556/2025 - Interessados: TCMSP - Objeto: Homologação - DESPACHO: À vista dos elementos constantes dos autos, notadamente das manifestações da Unidade Técnica de Licitações, da Secretaria Administrativa e da Secretaria Geral, que acolho como razões de decidir, AUTORIZO,",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?05S0W1rCicN8F7lpnWqwGVIjsB68YOptpo1FTy_MbgfLbPSiYy_bnLlc6s5h1wis2h5D6cE1YgwW2JkaUaN3mmP3kepF65X7n-jS1bEwCywveEndxF41mUmCYWNSluML",
+  "url_pdf": null,
+  "valor": null
+}

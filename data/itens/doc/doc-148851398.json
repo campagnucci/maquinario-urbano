@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI da prefeitura, mas se trata de pagamento retroativo de licenças e nuvem da Microsoft, sem mudar regras nem dados dos cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A prefeitura pagou R$ 2,89 milhões à empresa de tecnologia PRODAM pelo gerenciamento de contratos de softwares e nuvem da Microsoft usados pelo governo. O pagamento é referente a um período já passado, de novembro a dezembro de 2024.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:36-03:00",
+  "data": "2026-01-29",
+  "documento": "148851398",
+  "edicao": "Ano 71 / 23 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-148851398",
+  "orgao_autor": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "referencia": "Despacho Ratificação · doc. 148851398 · Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Ratificação",
+  "texto": "7010.2025/0002173-5\nI - À vista dos elementos constantes do processo em epígrafe, em especial as manifestações dos departamentos técnicos desta Pasta, no exercício da competência que me foi delegada pelo artigo 1º, caput, do Decreto Municipal n. 44.891, de 21 de junho de 2004, e com fulcro no parágrafo único do artigo 59 da Lei Federal n. 8.666, de 21 de junho de 1993, no artigo 884 da Lei Federal n. 10.406, de 10 de janeiro de 2002 (Código Civil) e no artigo 3º do Decreto Municipal n. 57.630, de 17 de março de 2017, RATIFICO as despesas do período de 01/11/2024 a 31/12/2024, a título indenizatório, referente prestação de serviços técnicos especializados de tecnologia da informação, consistente no gerenciamento de contratações de produtos e serviços Microsoft (Azure Motary Commit Shrdsvr, Alng Subbs Vl Mvl Commit), à Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM - CNPJ 43.076.702/0001-61, no valor total de R$ 2.889.508,61 (dois milhões, oitocentos e oitenta e nove mil e quinhentos e oito reais e sessenta e um centavos).\nII - PUBLIQUE-SE.\nIII - À Supervisão de Execução Orçamentária e Financeira para promover procedimento de abertura de crédito adicional suplementar, a fim de cobrir as despesas decorrentes do item I.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos constantes do processo em epígrafe, em especial as manifestações dos departamentos técnicos desta Pasta, no exercício da competência que me foi delegada pelo artigo 1º, caput, do Decreto Municipal n. 44.891, de 21 de junho de 2004, e com fulcro no parágrafo único do artigo ",
+  "unidade": "Gabinete do Secretário",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?tX3t4Aa6KASb3Y_fbsCT8oXU9TY4sytq6TuQePFLyX3uegEiYx1QN9oDGBMFnM7a_WrKUbRwJ5jmh5zEqSocQvz5dEh2bqIhVX78fFO4PmJx11O5YVXxaZ-RIm122Ixk",
+  "url_pdf": null,
+  "valor": null
+}

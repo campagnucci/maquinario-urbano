@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Contrata software de fiscalização que muda como a prefeitura acompanha e controla obras em vias públicas, mas o valor fica abaixo de R$ 10 milhões e não há vigilância da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura contratou uma empresa por R$ 6,3 milhões para fiscalizar, no local, obras de concessionárias nas ruas da cidade. O trabalho inclui um sistema informatizado para registrar, controlar e analisar essas intervenções.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:26:28-03:00",
+  "data": "2026-01-02",
+  "documento": "148721462",
+  "edicao": "Ano 71 / 1 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistema informatizado"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-148721462",
+  "orgao_autor": "Secretaria Municipal das Subprefeituras",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 148721462 · Secretaria Municipal das Subprefeituras",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n116/SMSUB/COGEL/2025\nContratado(a)\nPENTÁGONO SERVICOS DE ENGENHARIA CIVIL E CONSULTORIA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n47.026.679/0001-51\nData da Assinatura\n26/12/2025\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nContratação de empresa para monitoramento técnico \"in loco\" das obras e serviços de infraestrutura urbana realizados por concessionárias e permissionárias nas vias públicas do município de são paulo, com apoio de sistema informatizado de otimização que possibilite o registro, o controle e a análise das intervenções, assegurando a conformidade com as normas técnicas e regulamentações municipais vigentes, decorrente do acionamento da CONCORRÊNCIA ELETRÔNICA Nº 013/SMSUB/COGEL/2025, pelo período de12 (doze) meses contados da data de assinatura, pelo valor de R$6.327.585,84 (SEIS MILHÕES, TREZENTOS E VINTE E SETE MIL QUINHENTOS E OITENTA E CINCO REAIS E OITENTA E QUATRO CENTAVOS), onerando a dotação orçamentária nº 12.00.12.10.15.452.3022.2.341.3.3.90.39.00.00.1.500.9001.0, nota de empenho nº 167.832/2025.\nData de Publicação\n02/01/2026\nÍntegra do Contrato (Número do Documento SEI)\n148661396",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa para monitoramento técnico \"in loco\" das obras e serviços de infraestrutura urbana realizados por concessionárias e permissionárias nas vias públicas do município de são paulo, com apoio de sistema informatizado de otimização que possibilite o registro, o controle e a análise ",
+  "unidade": "Coordenadoria Geral de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?s8zYS5pV9yVTTP1_s7HV2b4ZfTRp4DwV9dbunrg4CPhigjjHR7xlinc1gWCYi1e9TSZQ8T7Rn8HrCJx8FMY6snsirq4AJliRWYOXPV76Adgq7VmrRx_2zGP1YHS3bSD8",
+  "url_pdf": null,
+  "valor": null
+}

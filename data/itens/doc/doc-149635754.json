@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de serviços de TI pelo poder público, mas se limita à sustentação e hospedagem de sistemas, sem mudar regras, dados pessoais ou serviços ao público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Companhia Metropolitana de Habitação autorizou um pagamento de R$ 11.180,03 à empresa Datamace Informática por serviços de hospedagem e suporte de aplicações em data center. É uma despesa de manutenção rotineira de sistemas de TI.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:22-03:00",
+  "data": "2026-01-26",
+  "documento": "149635754",
+  "edicao": "Ano 71 / 19 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "data center"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149635754",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorizatório · doc. 149635754 · Companhia Metropolitana de Habitação",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Despacho Autorizatório\nÀ vista das informações constantes no Processo SEI 7610.2024/0000452-0, e em especial as manifestações de fls. nº 149480549, que acolho, AUTORIZO, o empenho a favor de DATAMACE INFORMÁTICA LTDA - CNPJ nº 57.195.497/0001-68, para pagamento de serviços de solução para hospedagem e suporte de aplicações fornecidas pela DATAMACE em Data Center, com fundamentação legal na Portaria nº 002/25-COHAB-SP, de 09 de Janeiro de 2025 (117529216), nas Leis Federais 13.303/16, 4.320/64 e suas alterações e na Legislação Municipal vigente.\nEm decorrência, emita-se nota de empenho no valor de R$ 11.180,03 (onze mil cento e oitenta reais e três centavos), e demais empenhamentos e/ou cancelamentos necessários durante o exercício de 2026, que deverão onerar a dotação 83.10.16.126.4001.2.171.33904000.09.1.501.9001.0 e demais suplementações que vierem a ocorrer.\nPROVIDÊNCIAS POSTERIORES:\nÀ GPCFI para emissão da respectiva Nota de Empenho e demais providências que julgar necessárias.",
+  "tipo": "ato",
+  "titulo": "À vista das informações constantes no Processo SEI 7610.2024/0000452-0, e em especial as manifestações de fls. nº 149480549, que acolho, AUTORIZO, o empenho a favor de DATAMACE INFORMÁTICA LTDA - CNPJ nº 57.195.497/0001-68, para pagamento de serviços de solução para hospedagem e suporte de aplicaçõe",
+  "unidade": "DIFIN/Gerência de Planejamento e Controle Financeiro",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6yiJS2VIdyBRKX54veopAhfwJnHXnAOQ27SQjrOJ8YjJJVlRSg2Tu70-FRk8kola4LctKWHc_PAa_rcLjjkfrKXEdtIirU23kF-ay12iECw7yJLFVVxHC1Q8hSX8NLUu",
+  "url_pdf": null,
+  "valor": null
+}

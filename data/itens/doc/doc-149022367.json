@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de telefonia contratada pela prefeitura, uma infraestrutura de rotina sem impacto direto sobre dados pessoais ou serviços ao público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Controladoria Geral do Município confirmou o recebimento definitivo de um serviço de telefonia fixa usado pelas unidades da prefeitura. O contrato, com a Telefônica, venceu em fevereiro de 2024 e teve o valor executado de R$ 14.470,50.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:26:40-03:00",
+  "data": "2026-01-09",
+  "documento": "149022367",
+  "edicao": "Ano 71 / 7 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digitais"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149022367",
+  "orgao_autor": "Controladoria Geral do Município",
+  "referencia": "Extrato · doc. 149022367 · Controladoria Geral do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "EXTRATO DO TERMO DE RECEBIMENTO DEFINITIVO UNILATERAL\nPROCESSO ADMINISTRATIVO n.º 6067.2020/0001261-1\nCONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO / CONTROLADORIA GERAL DO MUNICÍPIO\nCONTRATADA: TELEFÔNICA BRASIL S.A - CNPJ nº 02.558.157/0001-62\nOBJETO DO CONTRATO: Prestação de Serviço Telefônico Fixo Comutado (STFC), por meio de entroncamentos digitais (links El com sinalização CAS-R2/DTMF) e serviços de discagem direta a ramal (DDR), serviços estes destinados ao tráfego de chamadas locais, de longa distância nacional e de longa distância internacional, entre as unidades da Prefeitura do Município de São Paulo (PMSP) e a rede pública de telefonia\nVALOR INICIAL DO CONTRATO: R$ 5.304,00 (cinco mil trezentos e quatro reais)\nVALOR EXECUTADO DO CONTRATO: R$ 14.470,50 (quatorze mil quatrocentos e setenta reais e cinquenta centavos)\nVIGÊNCIA CONTRATUAL: 21/02/2020 a 21/02/2024\nDATA DE ASSINATURA: 07/01/2026\na) Mariana Jerusa de Oliveira Pacheco, designada pela Portaria Nº 58/CGM-G/2025 de 27 de novembro de 2025.",
+  "tipo": "ato",
+  "titulo": "Prestação de Serviço Telefônico Fixo Comutado (STFC), por meio de entroncamentos digitais (links El com sinalização CAS-R2/DTMF) e serviços de discagem direta a ramal (DDR), serviços estes destinados ao tráfego de chamadas locais, de longa distância nacional e de longa distância internacional, entre",
+  "unidade": "Divisão de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?jxMJpiksbeIbFbdOC0ixrxPam0xhoN8yUhR6eyM_pFosnjmBsgMfi-QhcqmeGV1NIGD3fQYJG-Wm4xhr4bqu9pC0ZqtS331VSuII4omxWmz1fFvU8hxyU1KBcw0lwOEC",
+  "url_pdf": null,
+  "valor": null
+}

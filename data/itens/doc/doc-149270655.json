@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "compras de ti"
+    ],
+    "justificativa": "Contrata software de saúde usado pelo poder público, o que pode envolver dados pessoais de pacientes, embora o valor seja pequeno e o prazo curto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Hospital do Servidor Público Municipal contratou a Prodam por dispensa de licitação para liberar acesso ao sistema SBPM, por quatro meses, com valor de R$ 23.299,50. O sistema é usado na rotina do hospital, o que pode envolver dados de servidores atendidos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:26:50-03:00",
+  "data": "2026-01-14",
+  "documento": "149270655",
+  "edicao": "Ano 71 / 11 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149270655",
+  "orgao_autor": "Hospital do Servidor Público Municipal",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 149270655 · Hospital do Servidor Público Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n6022025\nContratado(a)\nEMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n43.076.702/0001-61\nData da Assinatura\n12/01/2026\nPrazo do Contrato\n04\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE CONTRATO PROCESSO: 6210.2025/0011100-3- HSPM TERMO Nº 602/2025 DE CONTRATOMODALIDADE: Dispensa de LicitaçãoCONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A.CNPJ: Nº 43.076.702/0001-61 OBJETO: Liberação de Acesso ao Sistema SBPM VIGÊNCIA: O prazo de vigência do contrato será de duração de 04 (quatro) meses, contados a partir da sua assinatura em 12/01/2026 à 12/05/2026VALOR CONTRATUAL: R$ 23.299,50DOTAÇÃO ORÇAMENTÁRIA: 02.10.10.126.3024.2171.3.3.90.40.00.06.1.501.9001NOTA DE EMPENHO Nº: 5.454/2025\nData de Publicação\n14/01/2026\nÍntegra do Contrato (Número do Documento SEI)\n148931083",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE CONTRATO PROCESSO: 6210.2025/0011100-3- HSPM TERMO Nº 602/2025 DE CONTRATOMODALIDADE: Dispensa de LicitaçãoCONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A.CNPJ: Nº 43.076.702/0001-61 OBJETO: Liberação de Acesso ao Sistema SBPM VIGÊ",
+  "unidade": "Divisão de Administração de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?tRu9AxofGYErAb6Ks5jzgWGEt6aOWKW6ymxsuRzsEdNnCjUZyV9yXYILIRf79NrmlQwnO0fySVT3W82zYqW-VFaB2K4EhCaTDAj871ALHrqMAv35Dcwn26ouYBdilSdg",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Ela trata de um contrato de tecnologia que integra dados assistenciais de saúde e oferece um aplicativo ao público, mas o texto é apenas a designação de fiscais, sem valores nem detalhes técnicos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Saúde nomeou servidores para fiscalizar o contrato com a Prodam que opera o e-saúdesp, o repositório de dados assistenciais, a plataforma de teleassistência e o aplicativo da saúde. A portaria em si é um ato de rotina, mas define quem vai acompanhar a gestão de dados de pacientes e de serviços digitais da rede municipal.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:26:28-03:00",
+  "data": "2026-01-02",
+  "documento": "148484638",
+  "edicao": "Ano 71 / 1 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "aplicativo*",
+      "tecnologia da informacao",
+      "suporte tecnico",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-148484638",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Portaria · doc. 148484638 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria de Fiscalização nº 930/2025/SMS.G\nO Secretário Municipal da Saúde, no uso de suas atribuições legais e,\nConsiderando o Termo de Contrato nº 105/2025/SMS-1/CONTRATOS, firmado com a EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICIPIO DE SÃO PAULO - PRODAM-SP S/A, inscrita no CNPJ nº 43.076.702/0001-61, cujo objeto é a contratação da prestação de serviços de tecnologia de informação e comunicação para assunção da operacionalização do “ecossistema e-saudesp”, incluindo as plataformas de integração de dados assistenciais de saúde (repositório municipal da saúde), a plataforma de teleassistência e o aplicativo e-saúdesp, compreendendo o desenvolvimento, manutenção, hospedagem, suporte técnico e integração de sistemas informatizados utilizados pela secretaria municipal da saude, de acordo com o descritivo técnico do termo de referência, com vistas a garantir a continuidade, segurança e eficiência das operações administrativas e assistenciais.\nConsiderando a necessidade de disciplinar a gestão e fiscalização dos contratos administrativos, nos termos do que dispõe o Decreto Municipal nº 62.100/2022;\nRESOLVE:\nI - Designar a SMS/CAS/Divisão de Contratos Administrativos para a gestão administrativa do contrato supra referido;\nII - Designar a SMS/UCP para a gestão técnica dos serviços contratados;\nIII - Designar os servidores abaixo listados, os quais serão responsáveis pela verificação da conformidade dos serviços com o objeto contratado, de forma a assegurar o seu exato cumprimento:\na) Fiscal: Marcelo Itiro Takano - RF 739.948-1 (SMS/UCP)\nb) Suplente: Laís Borba Casella - RF 609.728-6 (SMS/UCP)\nIV - Esta Portaria entrará em vigor na data de sua publicação.\nPUBLIQUE-SE.",
+  "tipo": "ato",
+  "titulo": "Portaria de Fiscalização nº 930/2025/SMS.G",
+  "unidade": "Setor de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?MHtfXv_RXkaN-n6R9enQ-B2EQl98-nqFO8I7fMVxoCCqR5wW7fkM6PqWAhRL43cRV5ezjIQMcyHdxSZMEFMzdelFnF2dgFbjm_Y9auNISwZfayHUoBhxyqYxDyFvVgdI",
+  "url_pdf": null,
+  "valor": null
+}

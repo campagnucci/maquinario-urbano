@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata da compra de um software de gestão pelo poder público, que muda como a Secretaria planeja e presta contas, mas com efeito limitado sobre os cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Saúde concluiu uma licitação para contratar um sistema online, em modelo de assinatura, para gerenciar financiamentos internacionais da pasta. O texto não informa valor nem detalhes técnicos do sistema.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:41-03:00",
+  "data": "2026-01-30",
+  "documento": "150261345",
+  "edicao": "Ano 71 / 25 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150261345",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "COMUNICADO DE HOMOLOGAÇÃO E ATA DE SESSÃO DE PREGÃO ELETRÔNICO\nPregão Eletrônico n° 91220/2025/SMS.G\nProcesso nº. 6018.2024/0116317-6\nInformamos que foi concluído processo licitatório conforme Relatório de Ata/Relatório de Julgamento de Pregão Eletrônico em documento sei 150260887, adjudicado e homologado por Autoridade Competente em documento sei 150260887, destinado para a CONTRATAÇÃO DE EMPRESA PARA DISPONIBILIZAÇÃO DE SISTEMA PARA GESTÃO DE FINANCIAMENTOS INTERNACIONAIS NO MODELO DE SOFTWARE COMO SERVIÇO - SAAS, a cargo da 5ª Comissão Permanente de Licitações, Dayane Alves da Silva Santos, da Secretaria Municipal da Saúde.",
+    "titulo": "COMUNICADO DE HOMOLOGAÇÃO E ATA DE SESSÃO DE PREGÃO ELETRÔNICO"
+  },
+  "referencia": "Comunicado · doc. 150261345 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "COMUNICADO DE HOMOLOGAÇÃO E ATA DE SESSÃO DE PREGÃO ELETRÔNICO\nPregão Eletrônico n° 91220/2025/SMS.G\nProcesso nº. 6018.2024/0116317-6\nInformamos que foi concluído processo licitatório conforme Relatório de Ata/Relatório de Julgamento de Pregão Eletrônico em documento sei 150260887, adjudicado e homologado por Autoridade Competente em documento sei 150260887, destinado para a CONTRATAÇÃO DE EMPRESA PARA DISPONIBILIZAÇÃO DE SISTEMA PARA GESTÃO DE FINANCIAMENTOS INTERNACIONAIS NO MODELO DE SOFTWARE COMO SERVIÇO - SAAS, a cargo da 5ª Comissão Permanente de Licitações, Dayane Alves da Silva Santos, da Secretaria Municipal da Saúde.",
+  "tipo": "ato",
+  "titulo": "Comunicado de homologação e ata de sessão de pregão eletrônico",
+  "unidade": "Comissão Permanente de Licitação-5",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?9jE-20rGp8AI05gl3WqOG0adHd4xv8vDk0JZq0E6ayIsgoxPFL5yP_Xo1ZBirERE7shoGxkXG2Me2YSqahExp7ZviyU_b6LObREiO8Rfle6iw7BgqZ3ZFSiopJFkMXCI",
+  "url_pdf": null,
+  "valor": null
+}

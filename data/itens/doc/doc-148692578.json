@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Define o preço de referência de todas as contratações de serviços de tecnologia do município, o que afeta como a prefeitura decide e gasta com TI, mas sem uso direto de dados pessoais ou vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A empresa municipal de tecnologia PRODAM publicou uma tabela de preços de referência para contratar serviços de TI da prefeitura. Ela passa a valer para novas contratações a partir da publicação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:26:28-03:00",
+  "data": "2026-01-02",
+  "documento": "148692578",
+  "edicao": "Ano 71 / 1 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-148692578",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "referencia": "Extrato · doc. 148692578 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "A Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo PRODAM-SP S/A, publica a Tabela de Preços de Serviços 148692565, que deverá ser utilizada como referência para contratações de serviços de Tecnologia da Informação e Comunicação, a partir de sua publicação.",
+  "tipo": "ato",
+  "titulo": "A Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo PRODAM-SP S/A, publica a Tabela de Preços de Serviços 148692565, que deverá ser utilizada como referência para contratações de serviços de Tecnologia da Informação e Comunicação, a partir de sua publicação.",
+  "unidade": "Núcleo de Administração de Vendas",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?SG8ItIey5orerHy-7tY4DPKfnxbgrteiTZkJ7zblB0X1hMMOko6WP4c3G99hwHRZeGdHPn6maVUyrL_i3WYG5Q3ZaF4bWVyI1QqFhjdpuCK0Zlpemq_CzaFyfTJuLdrC",
+  "url_pdf": null,
+  "valor": null
+}

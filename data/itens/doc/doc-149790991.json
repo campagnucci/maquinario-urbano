@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É compra nova de sistema de dados da SMIT com a expressão 'recuperação inteligente', que pode envolver IA, mas sem valor divulgado nem detalhes técnicos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura abre licitação para contratar, por registro de preços, uma solução que transforma papéis antigos em bases digitais e facilita a busca dessas informações. O valor é sigiloso, e o edital não deixa claro se há inteligência artificial no sistema.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:11-03:00",
+  "data": "2026-01-22",
+  "documento": "149790991",
+  "edicao": "Ano 71 / 17 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digitais",
+      "inovacao",
+      "TIC",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149790991",
+  "orgao_autor": "Secretaria Municipal de Inovação e Tecnologia",
+  "referencia": "Outras (NP) · doc. 149790991 · Secretaria Municipal de Inovação e Tecnologia",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAviso de Licitação\nSíntese (Texto do Despacho)\nProcesso SEI n. 6023.2025/0000482-0Pregão Eletrônico SRP n. 90001/SMIT/2026Tipo: Menor PreçoValor Estimado: SigilosoRegime de Execução: Empreitada por Preços UnitáriosObjeto: Registro de preços para futura e eventual contratação de solução integrada para processamento e otimização de dados não estruturados, incluindo transformação de registros analógicos em bases digitais, preservação de ativos informacionais e migração assistida de suportes físicos para ambientes estruturados, com recuperação inteligente, sem dedicação exclusiva de mão de obra, para atendimento da Secretaria Municipal de Inovação e Tecnologia da Prefeitura de São Paulo (SMIT). Aviso de Licitação A Secretaria Municipal de Inovação e Tecnologia - SMIT, por meio da Subcomissão Especial de Contratações em Tecnologia da Informação e Comunicação ? SCEC-1/TIC, da Comissão Permanente de Contratação - CPC, designada pela Portaria n. 022/SMIT/2025, torna público que se acha aberta, nesta unidade, situada na Rua Libero Badaró, n. 425 , São Paulo/SP, licitação na modalidade PREGÃO ELETRÔNICO, do tipo MENOR PREÇO, conforme art. 6º, inciso XLI, da Lei Federal n. 14.133/2021, a ser conduzida no MODO DE DISPUTA ABERTO, em observância às normas do Decreto Municipal n. 62.100/2022. Disponibilidade do Edital. O Edital e seus Anexos poderão ser obtidos no doc. SEI n. 149698708 ou mediante solicitação formal pelo e-mailsmitcpc@prefeitura.sp.gov.br com oassunto \"Pregão Eletrônico SRP n. 90001/SMIT/2026 - Solicitação de Edital\". Data e horário da Sessão Pública. Às 11h do dia 06.02.2026, no endereço eletrônico www.gov.br/comprasnet/pt-br/.\nAnexo I (Número do Documento SEI)\n149772638\nData de Publicação\n22/01/2026",
+  "tipo": "ato",
+  "titulo": "Processo SEI n. 6023.2025/0000482-0Pregão Eletrônico SRP n. 90001/SMIT/2026Tipo: Menor PreçoValor Estimado: SigilosoRegime de Execução: Empreitada por Preços UnitáriosObjeto: Registro de preços para futura e eventual contratação de solução integrada para processamento e otimização de dados não estru",
+  "unidade": "Comissão Permanente de Contratação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?jpQL19s0CKieWfxzGor4190GxIINf-2oeWGODhclQS5gfBAik8CP45UW2kVPuKedCvTVj9Puv6e_eWw937592yqTjFIw1cSNfNBZ1FmcnQbfSHjdFIv3xVut0PTMymRT",
+  "url_pdf": null,
+  "valor": null
+}

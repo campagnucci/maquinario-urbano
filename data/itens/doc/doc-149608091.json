@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de certificados de segurança digital pela prefeitura, um item que o observatório acompanha, embora o ato seja apenas uma atualização orçamentária.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda ajustou o orçamento de um contrato para comprar 60 certificados digitais, que são chaves que garantem a segurança de sites na internet. A mudança é só de dinheiro reservado, sem alterar o que será entregue.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:05-03:00",
+  "data": "2026-01-20",
+  "documento": "149608091",
+  "edicao": "Ano 71 / 15 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digitais",
+      "servicos digitais"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149608091",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 149608091 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nExtrato de Apostilamento\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE APOSTILAMENTO Nº 1 AO CONTRATO SF Nº 17/2024 PROCESSO: 6017.2024/0002264-6 OBJETO: \"1.1. O objeto do presente instrumento é a aquisição de 60 (sessenta) certificados digitais padrão SSL Raiz Internacional.\" CONTRATANTE: Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: BRHOST Serviços Digitais Ltda. - CNPJ 35.614.414/0001-95 OBJETO DO APOSTILAMENTO: Atualização de Dotação Orçamentária DATA DA ASSINATURA: 16/01/2026\nAnexo I (Número do Documento SEI)\n149590768\nData de Publicação\n20/01/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE APOSTILAMENTO Nº 1 AO CONTRATO SF Nº 17/2024 PROCESSO: 6017.2024/0002264-6 OBJETO: \"1.1. O objeto do presente instrumento é a aquisição de 60 (sessenta) certificados digitais padrão SSL Raiz Internacional.\" CONTRATANTE: Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CO",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?XdsWG6bNnSI5YRiFhfH9RJmGhss5QzJpe-yd1i1EFVWpvTOKqNRSxvTG6JCkQFCK6on3K_yTLetmFKhWzYjj_TezIpDq4jjwCiKEhZ7aqMOFywgWfROl_qAvmFn_VvxK",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata da composição do órgão que define como a prefeitura governa seus dados, mas é uma troca rotineira de nomes sem mudança de regra.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura troca integrantes do comitê que cuida das regras de governança dos dados da cidade. A mudança é de pessoas, sem alterar as regras em si.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:36-03:00",
+  "data": "2026-01-29",
+  "documento": "150194568",
+  "edicao": "Ano 71 / 23 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "inovacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150194568",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Portaria · doc. 150194568 · Secretaria de Governo Municipal",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria SGM nº 09 de 28 de janeiro de 2026\nProcesso SEI 6067.2023/0024556-5\nAltera a Portaria SGM º 221, de 22 de outubro de 2024\nEDSON APARECIDO DOS SANTOS, Secretário do Governo Municipal, usando das atribuições que lhe são conferidas pelo inciso III do artigo 2º do Decreto nº 42.060, de 29 de maio de 2002,\nRESOLVE:\nArt. 1º Alterar os incisos II e III da Portaria SGM º 221, de 22 de outubro de 2024 e designar para compor o Comitê Central de Governança de Dados, criado pelo Decreto nº 60.663, de 25 de outubro de 2021, e alterações do Decreto nº 63.639, de 7 de agosto de 2024, os seguintes membros:\nII - Secretaria Municipal de Gestão - SEGES\nSuplente: Wagner Santana Silveira, RF 841.183.2\nIII - Secretaria Municipal de Inovação e Tecnologia - SMIT\nTitular: Felipe Pires Ferrari, RF 951.173-3\nSuplente: Nobuyo Ishihara, RF 856.062-5\nArt. 2º Cessar, em consequência, a designação dos senhores Alisson Rodrigues Pinheiro, Rafael Neves e Adriano Pera, designados pela Portaria SGM nº 221, de 22 de outubro de 2024.\nArt. 3º Esta Portaria entra em vigor na data de sua publicação.\nSECRETARIA DO GOVERNO MUNICIPAL, aos 28 de janeiro de 2026.\nEDSON APARECIDO DOS SANTOS\nSecretário do Governo Municipal\nO seguinte documento publico integra este ato 150164800",
+  "tipo": "ato",
+  "titulo": "Portaria SGM nº 09 de 28 de janeiro de 2026",
+  "unidade": "Gabinete do Secretário",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?VRlsD4-H3P31tdsQh3pxqyaiptO4U9re4kI3iC0cob96CIr2Y0BHpUPpLxmahzcQFZHQQZ_GGLaeEfICZGwbpbtPgCiYfAiOns1XOZpvdxyM7xiKwvMz_dctZCkbRc4T",
+  "url_pdf": null,
+  "valor": null
+}

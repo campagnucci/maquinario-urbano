@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI da prefeitura, mas se trata de infraestrutura de rotina e de um ajuste orçamentário, sem mudança em dados pessoais, serviços ao público ou regras de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda fez um ajuste no contrato de suporte de equipamentos e programas de armazenamento de dados do seu datacenter. O ajuste trata apenas de dotação orçamentária, ou seja, de qual verba paga o serviço.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:36-03:00",
+  "data": "2026-01-29",
+  "documento": "150127026",
+  "edicao": "Ano 71 / 23 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "informatica",
+      "hardware",
+      "datacenter"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150127026",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 150127026 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nTermo de Apostilamento 01 ao Contrato SF nº 21/2025\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE APOSTILAMENTO 01 AO CONTRATO SF 21/2025 PROCESSO: 6017.2025/0026259-2 OBJETO: Contratação de serviços de prestação de suporte de Hardware e Software para Storage em funcionamento no Datacenter da Secretaria Municipal da Fazenda, conforme especificações do Termo de Referência. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: COMPWIRE INFORMÁTICA LTDA, CNPJ nº 01.181.242/0002-72 OBJETO DO APOSTILAMENTO: Dotação orçamentária DATA DA ASSINATURA: 22/01/2026 Termo de Apostilamento assinado (149751481).\nAnexo I (Número do Documento SEI)\n149751481\nData de Publicação\n29/01/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE APOSTILAMENTO 01 AO CONTRATO SF 21/2025 PROCESSO: 6017.2025/0026259-2 OBJETO: Contratação de serviços de prestação de suporte de Hardware e Software para Storage em funcionamento no Datacenter da Secretaria Municipal da Fazenda, conforme especificações do Termo de Referência. CON",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5b3nLevNwH8rQzv2LtELqKmPGytj490F_i6V4de8PS9T_ckAy6uL2tBcKetoaRp81o9FcsqnvzFqdshcd21fuRpf0OphdItkCJK9Tw-19LfGtz72UNYG6td5cdmISvai",
+  "url_pdf": null,
+  "valor": null
+}

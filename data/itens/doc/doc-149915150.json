@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de infraestrutura de TI de rotina, sem mudança nos dados, nos sistemas ou nos serviços prestados aos cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda ajustou o contrato de manutenção do seu data center e das telecomunicações que sustentam seus sistemas, com a empresa municipal Prodam. O ajuste trata apenas de mudança na dotação orçamentária, sem alterar o serviço.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:22-03:00",
+  "data": "2026-01-26",
+  "documento": "149915150",
+  "edicao": "Ano 71 / 19 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "TIC",
+      "tecnologia da informacao",
+      "data center",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149915150",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 149915150 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO APOSTILAMENTO\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE APOSTILAMENTO 01 AO CONTRATO SF 42/2024PROCESSO: 6017.2024/0034488-0OBJETO: Prestação de serviços de Sustentação de Infraestrutura de Tecnologia da Informação e Comunicação - TIC destinado à operação e manutenção de Data Center e dos Serviços de Telecomunicações que suportam os sistemas e serviços da Secretaria Municipal da Fazenda de São Paulo SF, cujas características e detalhamento técnico encontram-se na Proposta Comercial PC-SF-240710-97 versão 3.0, no documento SEI nº 108966419.CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18CONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICIPIO DE SÃO PAULO - PRODAMSP S/A - CNPJ 43.076.702/0001-61OBJETO DO APOSTILAMENTO: Dotação OrçamentáriaDATA DA ASSINATURA: 19/01/2026Termo de Apostilamento assinado 149722732\nAnexo I (Número do Documento SEI)\n149723777\nData de Publicação\n26/01/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE APOSTILAMENTO 01 AO CONTRATO SF 42/2024PROCESSO: 6017.2024/0034488-0OBJETO: Prestação de serviços de Sustentação de Infraestrutura de Tecnologia da Informação e Comunicação - TIC destinado à operação e manutenção de Data Center e dos Serviços de Telecomunicações que suportam os s",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xdUM4Aet7WiV9iDs0brm1BEaU47aT7msKhT6tUP-jO_ZOj-cXQLF-ImPe34oE2APn5fD2BEqGMrQG_Ij-wejYRduZJtYwhVq4PSBri1vgVT78lfihl6CdPMOMUK8Sy8H",
+  "url_pdf": null,
+  "valor": null
+}

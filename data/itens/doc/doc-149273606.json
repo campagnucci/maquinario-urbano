@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Trata de equipamentos de tecnologia ligados ao Smartsampa, programa de monitoramento por câmeras, com efeito real mas limitado, já que é apenas a correção de um valor.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura corrigiu o valor de equipamentos doados pela empresa Consórcio Smart City SP, que passou de R$ 148,5 mil para R$ 151,7 mil. Os equipamentos vão apoiar a exibição de dados do programa Smartsampa, ligado às câmeras da cidade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:16-03:00",
+  "data": "2026-01-23",
+  "documento": "149273606",
+  "edicao": "Ano 71 / 18 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "smart city"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149273606",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Despacho · doc. 149273606 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I.À vista dos elementos contidos no presente, especialmente a manifestação da área técnica documento SEI nº 148598202, e pela competência a mim estabelecida, RERRATIFICO o Despacho Autorizatório, documento SEI nº 148662047, publicado no DOC de 09 de janeiro de 2026, página 141 na seguinte conformidade:\nONDE SE LÊ:\n“(...)perfazendo o valor total estimado de R$ 148.500,00 (cento e quarenta e oito mil e quinhentos reais), oferecidos pela empresa Consórcio Smart City SP, inscrita no CNPJ/MF sob o nº 51.604.560/0001-96. Os referidos bens deverão ser incorporados ao patrimônio desta Secretaria Municipal de Segurança Urbana com destinação específica e exclusiva para o atendimento das necessidades da Coordenadoria de Tecnologia da Informação e Segurança (CTIS), com a finalidade de apoiar e visualizar a divulgação de dados e resultados obtidos por meio do programa Smartsampa, visando atender as necessidades da CTIS em prol da transparência e da eficiência da segurança urbana na Cidade de São Paulo.(...)”\nLEIA-SE:\n“(...)perfazendo o valor total R$151.715,04 (cento e cinquenta e um mil, setecentos e quinze reais e quatro centavos), oferecidos pela empresa Consórcio Smart City SP, inscrita no CNPJ/MF sob o nº 51.604.560/0001-96. Os referidos bens deverão ser incorporados ao patrimônio desta Secretaria Municipal de Segurança Urbana com destinação específica e exclusiva para o atendimento das necessidades da Coordenadoria de Tecnologia da Informação e Segurança (CTIS), com a finalidade de apoiar e visualizar a divulgação de dados e resultados obtidos por meio do programa Smartsampa, visando atender as necessidades da CTIS em prol da transparência e da eficiência da segurança urbana na Cidade de São Paulo.(...)”\nPermanecem inalteradas as demais informações.\nII - Publique-se e após encaminhe-se à CAF, para prosseguimento.",
+  "tipo": "ato",
+  "titulo": "I.À vista dos elementos contidos no presente, especialmente a manifestação da área técnica documento SEI nº 148598202, e pela competência a mim estabelecida, RERRATIFICO o Despacho Autorizatório, documento SEI nº 148662047, publicado no DOC de 09 de janeiro de 2026, página 141 na seguinte conformida",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?EYR6xKQiVnl6z9Jk9N6TvrOQ0gdCYj9myzgvTUQyzop5RTemsurMHJv6xAtNNw1uGatp45d7dZg3f5j_wcBpqwvnOFd6mHClOL9WHr-37-6p7pSZ0_-IeOcp3IBSjZA1",
+  "url_pdf": null,
+  "valor": null
+}

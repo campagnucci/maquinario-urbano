@@ -1,0 +1,49 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de proteção de dados pessoais e de uma contratação de TI de valor alto, embora o objeto seja consultoria e não um sistema operado pela prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo contratou por cerca de R$ 10,8 milhões a empresa 9Net Telecom para cuidar da proteção de dados pessoais pelos próximos 36 meses. O serviço inclui mapear processos, criar regras internas e dar suporte técnico para cumprir a LGPD.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:11-03:00",
+  "data": "2026-01-22",
+  "documento": "149720590",
+  "edicao": "Ano 71 / 17 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "suporte tecnico",
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149720590",
+  "orgao_autor": "São Paulo Turismo",
+  "original": {
+    "texto": "EXTRATO DE CONTRATO\nProcesso de compras SEI 7210.2025/0005870-9- Contrato GLC/CLC 086/25. Contratante: São Paulo Turismo S/A. Contratada: 9Net Telecom e Serviços Ltda. CNPJ: 12.247.352/0001-25. Objeto do Contrato: Prestação de serviços especializado para levantamento, mapeamento de processos, implementação, elaboração de políticas internas e acompanhamento do programa de conformidade à Lei Geral de Proteção de Dados Pessoais (LGPD), incluindo suporte técnico, por um período de 36 ( trinta e seis ) meses, contados a partir de 29/12/25 para viger até 28/12/2028. Valor estimado do contrato: R$ 10.789.995,60. Data da assinatura: 29/12/2025.",
+    "titulo": "EXTRATO DE CONTRATO"
+  },
+  "referencia": "Extrato · doc. 149720590 · São Paulo Turismo",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "EXTRATO DE CONTRATO\nProcesso de compras SEI 7210.2025/0005870-9- Contrato GLC/CLC 086/25. Contratante: São Paulo Turismo S/A. Contratada: 9Net Telecom e Serviços Ltda. CNPJ: 12.247.352/0001-25. Objeto do Contrato: Prestação de serviços especializado para levantamento, mapeamento de processos, implementação, elaboração de políticas internas e acompanhamento do programa de conformidade à Lei Geral de Proteção de Dados Pessoais (LGPD), incluindo suporte técnico, por um período de 36 ( trinta e seis ) meses, contados a partir de 29/12/25 para viger até 28/12/2028. Valor estimado do contrato: R$ 10.789.995,60. Data da assinatura: 29/12/2025.",
+  "tipo": "ato",
+  "titulo": "Extrato de contrato",
+  "unidade": "Coordenadoria de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JobzOQYD_EFziChGsgeA-26-LudMHMg-CCxCVGD_r_2Q7sV2jgYx9uFc3NF3xJ7SxrEBTeqWOwAHjkg6vE4w2Qe9M2cn0PkECPhVln3TdgiI_kmRS5mxY9-w9M6BOhlg",
+  "url_pdf": null,
+  "valor": null
+}

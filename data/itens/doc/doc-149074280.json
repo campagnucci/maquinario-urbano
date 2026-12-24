@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de telefonia de rotina contratada pela prefeitura, com rescisão sem detalhes sobre substituição, por isso tem relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Urbanismo encerrou por acordo o contrato de telefonia fixa com a Telefônico Brasil, com efeito a partir de 24/11/2025. O serviço era de ligações locais, de longa distância e internacionais usadas pelo órgão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:26:40-03:00",
+  "data": "2026-01-09",
+  "documento": "149074280",
+  "edicao": "Ano 71 / 7 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digitais"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149074280",
+  "orgao_autor": "São Paulo Urbanismo",
+  "referencia": "Outras (NP) · doc. 149074280 · São Paulo Urbanismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nTERMO DE RESCISÃO CONTRATUAL\nSíntese (Texto do Despacho)\nPROCESSO SEI Nº 7810.2020/0000399-0. EXTRATO DO TERMO DE RESCISÃO CONTRATUAL POR ACORDO ENTRE AS PARTES DO CONTRATO Nº 7810.2020/0000399-0. Objeto do Contrato: Prestação de Serviço Telefônico Fixo Comutado (STFC) por meio de entroncamentos digitais (links E1 com sinalização CAS-R2/DTMF) e serviços de discagem direta a ramal (DDR), serviços estes destinados ao tráfego de chamadas locais, de longa distância nacional e internacional, para atendimento das necessidades da SÃO PAULO URBANISMO - SPUrbanismo. Contratada: TELEFÔNICA BRASIL S/A. CNPJ: 02.558.157/0001-62. Assunto: Termo de Rescisão Contratual por acordo entre as partes e Encerramento Definitivo, a partir de 24/11/2025. Data de Assinatura: 07/01/2026.\nAnexo I (Número do Documento SEI)\n149069373\nData de Publicação\n09/01/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO SEI Nº 7810.2020/0000399-0. EXTRATO DO TERMO DE RESCISÃO CONTRATUAL POR ACORDO ENTRE AS PARTES DO CONTRATO Nº 7810.2020/0000399-0. Objeto do Contrato: Prestação de Serviço Telefônico Fixo Comutado (STFC) por meio de entroncamentos digitais (links E1 com sinalização CAS-R2/DTMF) e serviços d",
+  "unidade": "Núcleo de Gestão de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?hvGiY2L4GHUNAwawphD3rr7DJdjVhAPqeVp1urjvJHpBVF6IokemhWNJecDwmvvPUbtFoTRqe0kTvaUYXOAGcLYTFRaYVjLOCVf5uwijnl3kBBM9IirMjR_OIsFZb6Qy",
+  "url_pdf": null,
+  "valor": null
+}

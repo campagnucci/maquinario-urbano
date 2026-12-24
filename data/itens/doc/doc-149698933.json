@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de reajuste de um contrato de software que movimenta dados previdenciários pessoais entre órgãos, mas sem criação de sistema novo nem ampliação grande.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Instituto de Previdência Municipal reajustou o contrato com a Prodam para desenvolver um sistema que troca informações previdenciárias entre regimes de servidores. O reajuste soma cerca de R$ 191 mil e leva o contrato a R$ 3,2 milhões.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:11-03:00",
+  "data": "2026-01-22",
+  "documento": "149698933",
+  "edicao": "Ano 71 / 17 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149698933",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "referencia": "Extrato · doc. 149698933 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo SEI nº 6310.2023/0002601-4\nTermo de Contrato nº 19/IPREM/2023\nContratante: Instituto de Previdência Municipal de São Paulo - IPREM\nCNPJ da Contratante nº 47.109.087/0001-01\nContratada: Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP S/A\nCNPJ da Contratada nº 43.076.702/0001-61\nObjeto do Contrato: Contratação da Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM S/A para desenvolvimento do projeto de Compensação Previdenciária entre regimes previdenciários - COMPREV\nObjeto do Apostilamento: Reajuste definitivo do Termo de Contrato nº 19/IPREM/2023, conforme demonstrativo de cálculo de reajuste (doc. SEI nº 148686486), sendo: 3,165993% de jul/23 a jul/24, passando o valor unitário da hora/homem para R$ 224,59 (duzentos e vinte e quatro reais e cinquenta e nove centavos) a partir de 20/07/2024 e 5.074243% de jul/24 a jul/25, passando o valor unitário da hora/homem para R$ 235,99 (duzentos e trinta e cinco reais e noventa e nove centavos) a partir de 20/07/2025.\nValor do Apostilamento: O valor total do reajuste necessário é de R$ 191,734,96 (cento e noventa e um reais e setenta e três centavos e noventa e seis centavos), sendo: R$ 83.503,36 (oitenta e três mil quinhentos e três reais e trinta e seis centavos), referente às medições realizadas até 19/07/2025 e R$ 108.231,60 (cento e oito mil duzentos e trinta e um reais e sessenta centavos), referentes às medições a serem realizadas a partir de 20/07/2025, considerando o saldo do contrato e valor unitário reajustado, passando o total do contrato para R$ 3.247.807,56 (três milhões, duzentos e quarenta e sete mil oitocentos e sete reais e cinquenta e seis centavos), conforme demostrativo (doc. SEI nº 148686486) e Encaminhamento do Setor de Custos e Empenhos (doc. SEI nº 148685695).\nDotação Orçamentária: 03.10.09.126.3011.1220.4.4.90.40.00.00.1.500.9001",
+  "tipo": "ato",
+  "titulo": "Contratação da Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM S/A para desenvolvimento do projeto de Compensação Previdenciária entre regimes previdenciários - COMPREV",
+  "unidade": "Divisão de Gestão Administrativa",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?s3x9ADyZRyFP6pC25Xhg0sn4FYulllbrBy15s5-Af22eJ237gypSH-NNuMhfAyucN-f5QRGQ5yxg2RM_v7_yF0oJF_tFfHFkbPaPMKguJJu-2MHWliSxLDM8tCE2fD3R",
+  "url_pdf": null,
+  "valor": null
+}

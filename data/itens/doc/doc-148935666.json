@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de conectividade móvel pelo poder público, mas se trata de telefonia e internet de rotina, sem vigilância ou tratamento de dados da população, e o valor não consta no aviso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura abriu um pregão para registrar preços de linhas de celular com internet móvel 5G, incluindo chips e aparelhos emprestados. É uma compra de telefonia e conexão para os servidores, sem sinal de uso com dados dos cidadãos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:26:36-03:00",
+  "data": "2026-01-07",
+  "documento": "148935666",
+  "edicao": "Ano 71 / 5 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "banda larga",
+      "5G"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-148935666",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "original": {
+    "texto": "AVISO DE ABERTURA DE LICITAÇÃO\nTorna-se público o Pregão Eletrônico nº 90001/2026-COBES - Processo Administrativo SEI nº 6013.2024/0001958-9, Objeto Registro de preço para a prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda larga móvel sem fio, e encaminhamento de ligações de longa distância (STFC-LD), de acordo com as normas e regulamentos expedidos pela ANATEL, com a disponibilização de MICRO SIM CARDS ou NANO SIM CARDS GSM, com serviço móvel de tecnologia 5G ou superior e de terminais móveis em regime de comodato, com serviço móvel de tecnologia 5G ou superior, conforme especificações constantes no Termo de Referência.\nA abertura será procedida pela Comissão de Contratação, constituída pela Portaria n.º 37/SEGES/2025, indicando para tanto a agente de contratação Sra. Sandra Santana Sales - RF nº 748.157.8/7, a qual irá exercer a função de pregoeira, no dia 22/01/2026 às 10:00 horas.\nO Edital e seus anexos poderão ser adquiridos através da Internet pelos sites: https://diariooficial.prefeitura.sp.gov.br.e PNCP - Portal Nacional de Compras Púbicas, e https://www.gov.br/compras/pt-br.",
+    "titulo": "AVISO DE ABERTURA DE LICITAÇÃO"
+  },
+  "referencia": "Aviso de Licitação · doc. 148935666 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Aviso de Licitação",
+  "texto": "AVISO DE ABERTURA DE LICITAÇÃO\nTorna-se público o Pregão Eletrônico nº 90001/2026-COBES - Processo Administrativo SEI nº 6013.2024/0001958-9, Objeto Registro de preço para a prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda larga móvel sem fio, e encaminhamento de ligações de longa distância (STFC-LD), de acordo com as normas e regulamentos expedidos pela ANATEL, com a disponibilização de MICRO SIM CARDS ou NANO SIM CARDS GSM, com serviço móvel de tecnologia 5G ou superior e de terminais móveis em regime de comodato, com serviço móvel de tecnologia 5G ou superior, conforme especificações constantes no Termo de Referência.\nA abertura será procedida pela Comissão de Contratação, constituída pela Portaria n.º 37/SEGES/2025, indicando para tanto a agente de contratação Sra. Sandra Santana Sales - RF nº 748.157.8/7, a qual irá exercer a função de pregoeira, no dia 22/01/2026 às 10:00 horas.\nO Edital e seus anexos poderão ser adquiridos através da Internet pelos sites: https://diariooficial.prefeitura.sp.gov.br.e PNCP - Portal Nacional de Compras Púbicas, e https://www.gov.br/compras/pt-br.",
+  "tipo": "ato",
+  "titulo": "Aviso de abertura de licitação",
+  "unidade": "Comissão Permanente de Licitação 2",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2VRBP6jW_r02oMAF-KZnUhIWrM38vcUTv5deGPV6fcl5__nEY1NIsYpYDUseFZICUYzq6IJ0J1g8hVYS7wtncAAekD_Tumswl7cdUmaDfvkqUVUQcgMoX_nBbaMat7fC",
+  "url_pdf": null,
+  "valor": null
+}

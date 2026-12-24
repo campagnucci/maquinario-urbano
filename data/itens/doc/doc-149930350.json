@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de software pelo poder público, mas é licenciamento comum de infraestrutura, sem vigilância, dados pessoais ou mudança de serviço para o cidadão.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda ajustou um contrato para manter por 36 meses 48 licenças de um programa de banco de dados da Microsoft. Trata-se de um ajuste de orçamento para uma compra de software de rotina.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:22-03:00",
+  "data": "2026-01-26",
+  "documento": "149930350",
+  "edicao": "Ano 71 / 19 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149930350",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 149930350 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO APOSTILAMENTO\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE APOSTILAMENTO 02 AO CONTRATO SF 16/2024PROCESSO: 6017.2024/0003782-1OBJETO: Aquisição do direito de uso de 48 (quarenta e oito) licenças do MS SQL Server Standard de software assurance, Part Number 7NQ-00301, com validade de 36 (trinta e seis) meses, conforme condições e exigências constantes do Termo de Referência - Anexo II.CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18CONTRATADA: TELTEC SOLUTIONS LTDA, CNPJ Nº 04.892.991/0001-15OBJETO DO APOSTILAMENTO: Dotação orçamentáriaDATA DA ASSINATURA: 19/01/2026Termo de Apostilamento assinado (149791121).\nAnexo I (Número do Documento SEI)\n149791122\nData de Publicação\n26/01/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE APOSTILAMENTO 02 AO CONTRATO SF 16/2024PROCESSO: 6017.2024/0003782-1OBJETO: Aquisição do direito de uso de 48 (quarenta e oito) licenças do MS SQL Server Standard de software assurance, Part Number 7NQ-00301, com validade de 36 (trinta e seis) meses, conforme condições e exigênci",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Dd0FckqAOTUeUy32YeKD9QkRNCVaoSunBXp4YNofuT-8paoyybH_TPzdJt_vXG5Y1Dfxfzz7c6Jl2jmmTegZYuc3MHIn8cfsYOpjXZ3E4QpbPHXpVV5xXY0WCSaSsdkX",
+  "url_pdf": null,
+  "valor": null
+}

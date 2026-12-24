@@ -1,0 +1,50 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Contrata nova infraestrutura de armazenamento e backup do mainframe que roda os sistemas da prefeitura, o que tem efeito real, mas limitado, sobre os serviços e os dados da cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prodam contratou por 24 meses, por R$ 3,6 milhões, o aluguel de equipamentos para armazenar e guardar cópias de segurança dos dados do ambiente de produção e de contingência dos sistemas da prefeitura. Trata-se de infraestrutura que sustenta serviços usados pela população, mas não de uma nova ferramenta de vigilância ou de inteligência artificial.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:41-03:00",
+  "data": "2026-01-30",
+  "documento": "150250009",
+  "edicao": "Ano 71 / 25 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica",
+      "tecnologia da informacao",
+      "hardware",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150250009",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "original": {
+    "texto": "Principal\nNúmero do Contrato\nCO-26.01/2026\nContratado(a)\nKLADANN INFORMÁTICA COMÉRCIO E SERVIÇOS LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n59.916.395/0001-10\nData da Assinatura\n28/01/2026\nPrazo do Contrato\n24\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO. CONTRATO Nº CO-26.01/2026. PROCESSO SEI Nº 7010.2025/0010641-2. PREGÃO ELETRÔNICO Nº 10.004/2025. CONTRATANTE: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A. CONTRATADA: KLADANN INFORMÁTICA COMÉRCIO E SERVIÇOS LTDA (CNPJ: 59.916.395/0001-10). OBJETO: PRESTAÇÃO DE SERVIÇO DE LOCAÇÃO DE SOLUÇÃO DE PROCESSAMENTO, ARMAZENAMENTO E BACKUP VIRTUALIZADO PARA AMBIENTE IBM MAINFRAME DE PRODUÇÃO E DE CONTINGÊNCIA (D/R) INCLUINDO O FORNECIMENTO DE UNIDADES DE ARMAZENAMENTO DE DADOS E UNIDADE BACKUP VIRTUALIZADO DOS AMBIENTES INCLUINDO OS SERVIÇOS DE INSTALAÇÃO FÍSICA, CONFIGURAÇÃO DOS EQUIPAMENTOS, IMPLANTAÇÃO LÓGICA, MANUTENÇÃO TÉCNICA DE HARDWARE ESPECIALIZADA E FORNECIMENTO DE REPOSIÇÃO, PELO PERÍODO DE 24 (VINTE E QUATRO) MESES. VIGÊNCIA: 24 (VINTE E QUATRO) MESES, CONTADOS A PARTIR DE 28/01/2026. VALOR: O VALOR TOTAL DO PRESENTE CONTRATO É DE R$ 3.648.000,00 (TRÊS MILHÕES E SEISCENTOS E QUARENTA E OITO MIL REAIS).\nData de Publicação\n30/01/2026\nÍntegra do Contrato (Número do Documento SEI)\n150247975",
+    "titulo": "EXTRATO DE TERMO DE CONTRATO. CONTRATO Nº CO-26.01/2026. PROCESSO SEI Nº 7010.2025/0010641-2. PREGÃO ELETRÔNICO Nº 10.004/2025. CONTRATANTE: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A. CONTRATADA: KLADANN INFORMÁTICA COMÉRCIO E SERVIÇOS LTDA (CNPJ: 59"
+  },
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 150250009 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nnúmero do contrato\nco-26.01/2026\ncontratado(a)\nkladann informática comércio e serviços ltda\ntipo de pessoa\njurídica\nCPF /CNPJ/ rne\n59.916.395/0001-10\ndata da assinatura\n28/01/2026\nprazo do contrato\n24\ntipo do prazo\nmês\nsíntese (texto do despacho)\nextrato de termo de contrato. Contrato nº co-26.01/2026. Processo sei nº 7010.2025/0010641-2. Pregão eletrônico nº 10.004/2025. Contratante: empresa de tecnologia da informação e comunicação do município de são paulo - prodam-sp s/a. Contratada: kladann informática comércio e serviços ltda (CNPJ: 59.916.395/0001-10). Objeto: prestação de serviço de locação de solução de processamento, armazenamento e backup virtualizado para ambiente ibm mainframe de produção e de contingência (d/r) incluindo o fornecimento de unidades de armazenamento de dados e unidade backup virtualizado dos ambientes incluindo os serviços de instalação física, configuração dos equipamentos, implantação lógica, manutenção técnica de hardware especializada e fornecimento de reposição, pelo período de 24 (vinte e quatro) meses. Vigência: 24 (vinte e quatro) meses, contados a partir de 28/01/2026. Valor: o valor total do presente contrato é de r$ 3.648.000,00 (três milhões e seiscentos e quarenta e oito mil reais).\nData de publicação\n30/01/2026\níntegra do contrato (número do documento sei)\n150247975",
+  "tipo": "ato",
+  "titulo": "Extrato de termo de contrato. Contrato nº co-26.01/2026. Processo sei nº 7010.2025/0010641-2. Pregão eletrônico nº 10.004/2025. Contratante: empresa de tecnologia da informação e comunicação do município de são paulo - prodam-sp s/a. Contratada: kladann informática comércio e serviços ltda (CNPJ: 59",
+  "unidade": "Gerência Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Y1juGhyw88cHOISymmzRnob7rjv9Z9u7l_P7plOSD5TijcaG0TEcbDkHuUbWuhKG1VeS3dS6RVEaT-XSzT5AhNtTJ-vAIOnbaIgiNqgFU_445-XTK609RXDG-CJN-Jvw",
+  "url_pdf": null,
+  "valor": null
+}

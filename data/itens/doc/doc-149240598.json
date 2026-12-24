@@ -1,0 +1,50 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata-se de nova compra de TI pela prefeitura que sustenta a infraestrutura de dados do mainframe, com efeito real mas limitado, abaixo do limite de R$ 10 milhões para alta relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prodam contratou a empresa Kladann por R$ 3,6 milhões para alugar processamento, armazenamento e backup do computador central (mainframe) da prefeitura, em ambiente principal e de contingência, por 24 meses. Esse equipamento guarda e processa dados de sistemas municipais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:26:47-03:00",
+  "data": "2026-01-13",
+  "documento": "149240598",
+  "edicao": "Ano 71 / 10 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica",
+      "tecnologia da informacao",
+      "hardware",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149240598",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "original": {
+    "texto": "Principal\nSíntese (Texto do Despacho)\nPREGÃO ELETRÔNICO Nº 10.004/2025 (Compras.gov 91004/2025) - SEI Nº 7010.2025/0010641-2 - PRESTAÇÃO DE SERVIÇO DE LOCAÇÃO DE SOLUÇÃO DE PROCESSAMENTO, ARMAZENAMENTO E BACKUP VIRTUALIZADO PARA AMBIENTE IBM MAINFRAME DE PRODUÇÃO E DE CONTINGÊNCIA (D/R) INCLUINDO O FORNECIMENTO DE UNIDADES DE PROCESSAMENTO, UNIDADES DE ARMAZENAMENTO DE DADOS E UNIDADE DE BACKUP VIRTUALIZADO DOS AMBIENTES INCLUINDO OS SERVIÇOS DE INSTALAÇÃO FÍSICA, CONFIGURAÇÃO DOS EQUIPAMENTOS, IMPLANTAÇÃO LÓGICA, MANUTENÇÃO TÉCNICA DE HARDWARE ESPECIALIZADA E FORNECIMENTO DE PEÇAS DE REPOSIÇÃO, PELO PERÍODO DE 24 (VINTE E QUATRO) MESES. A EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A. inscrita no CNPJ sob Nº 43.076.702/0001-61 e no CCM (ISS) sob Nº 1.209.807-8, neste ato representada pela Autoridade Superior, em conformidade com o Parecer Jurídico nº 438/2025 encartado no processo licitatório, bem como pela deliberação na 2386ª Reunião de Diretoria, realizada em 09/01/2026, comunica que a empresa KLADANN INFORMÁTICA COMÉRCIO E SERVIÇOS LTDA., vencedora do certame supramencionado, cumpriu todas as exigências do Edital, bem como todas as etapas do processo licitatório, portanto, decide ADJUDICAR o objeto e HOMOLOGAR a licitação, para que produza os efeitos legais pelo valor total R$ 3.648.000,00 (três milhões, seiscentos e quarenta e oito mil reais), pelo período de 24 (vinte e quatro) meses.\nAnexo I (Número do Documento SEI)\n149219331\nData de Publicação\n13/01/2026",
+    "titulo": "PREGÃO ELETRÔNICO Nº 10.004/2025 (Compras.gov 91004/2025) - SEI Nº 7010.2025/0010641-2 - PRESTAÇÃO DE SERVIÇO DE LOCAÇÃO DE SOLUÇÃO DE PROCESSAMENTO, ARMAZENAMENTO E BACKUP VIRTUALIZADO PARA AMBIENTE IBM MAINFRAME DE PRODUÇÃO E DE CONTINGÊNCIA (D/R) INCLUINDO O FORNECIMENTO DE UNIDADES DE PROCESSAME"
+  },
+  "referencia": "Homologação (NP) · doc. 149240598 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Homologação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nPREGÃO ELETRÔNICO Nº 10.004/2025 (Compras.gov 91004/2025) - SEI Nº 7010.2025/0010641-2 - PRESTAÇÃO DE SERVIÇO DE LOCAÇÃO DE SOLUÇÃO DE PROCESSAMENTO, ARMAZENAMENTO E BACKUP VIRTUALIZADO PARA AMBIENTE IBM MAINFRAME DE PRODUÇÃO E DE CONTINGÊNCIA (D/R) INCLUINDO O FORNECIMENTO DE UNIDADES DE PROCESSAMENTO, UNIDADES DE ARMAZENAMENTO DE DADOS E UNIDADE DE BACKUP VIRTUALIZADO DOS AMBIENTES INCLUINDO OS SERVIÇOS DE INSTALAÇÃO FÍSICA, CONFIGURAÇÃO DOS EQUIPAMENTOS, IMPLANTAÇÃO LÓGICA, MANUTENÇÃO TÉCNICA DE HARDWARE ESPECIALIZADA E FORNECIMENTO DE PEÇAS DE REPOSIÇÃO, PELO PERÍODO DE 24 (VINTE E QUATRO) MESES. A EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A. inscrita no CNPJ sob Nº 43.076.702/0001-61 e no CCM (ISS) sob Nº 1.209.807-8, neste ato representada pela Autoridade Superior, em conformidade com o Parecer Jurídico nº 438/2025 encartado no processo licitatório, bem como pela deliberação na 2386ª Reunião de Diretoria, realizada em 09/01/2026, comunica que a empresa KLADANN INFORMÁTICA COMÉRCIO E SERVIÇOS LTDA., vencedora do certame supramencionado, cumpriu todas as exigências do Edital, bem como todas as etapas do processo licitatório, portanto, decide ADJUDICAR o objeto e HOMOLOGAR a licitação, para que produza os efeitos legais pelo valor total R$ 3.648.000,00 (três milhões, seiscentos e quarenta e oito mil reais), pelo período de 24 (vinte e quatro) meses.\nAnexo I (Número do Documento SEI)\n149219331\nData de Publicação\n13/01/2026",
+  "tipo": "ato",
+  "titulo": "Pregão eletrônico nº 10.004/2025 (compras.gov 91004/2025) - sei nº 7010.2025/0010641-2 - prestação de serviço de locação de solução de processamento, armazenamento e backup virtualizado para ambiente ibm mainframe de produção e de contingência (d/r) incluindo o fornecimento de unidades de processame",
+  "unidade": "Gerência de Compras e Contratações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?DVVuxis5Tys0lTpqn2etccGb7_HpwnKtX_LwKUk4OhW745ml0uWU78Eue2iZGEFaa3p5K2SbNQmzmsK2n-kfLQU4FyEPETAy7GQf0FVO2sHQPzfgUJ5Ze5R4h7R4LSlR",
+  "url_pdf": null,
+  "valor": null
+}

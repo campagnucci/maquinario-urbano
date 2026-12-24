@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Instalação de câmeras de vigilância pelo poder público em um prédio municipal, com efeito real mas limitado, sem alterar regras ou atender diretamente o público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Diretoria Regional de Educação de São Mateus autorizou um atestado para a empresa EMPIRECAM, que trocou a fiação e instalou 32 novas câmeras de segurança no prédio da unidade. É um ato administrativo que confirma a execução de um contrato de câmeras.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:41-03:00",
+  "data": "2026-01-30",
+  "documento": "149654184",
+  "edicao": "Ano 71 / 25 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "camera*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149654184",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "original": {
+    "texto": "DIRETORIA REGIONAL DE EDUCAÇÃO - SÃO MATEUS\nDESPACHO DO DIRETOR REGIONAL\nProcesso nº 6016.2026/0002598-8\nATESTADO DE CAPACIDADE TÉCNICA - I- À vista dos elementos contidos no presente, e no uso das atribuições a mim conferidas pela Portaria SME 5.318 DE 24/08/2020, AUTORIZO a emissão do Atestado de Capacidade Técnica da empresa EMPIRECAM, inscrita no Cadastro Nacional da Pessoa Jurídica - CNPJ sob nº 40.272.853/0001-05 pelo fornecimento de Executar a troca completa da infraestrutura de cabeamento e realizar a instalação de 32 novas câmeras de segurança no prédio da DRE SÃO MATEUS TERMO DE CONTRATO: Nº 90.026/2025. Lavre-se o Atestado de Capacidade Técnica mediante recolhimento dos emolumentos devidos.",
+    "titulo": "DIRETORIA REGIONAL DE EDUCAÇÃO - SÃO MATEUS"
+  },
+  "referencia": "Despacho · doc. 149654184 · Secretaria Municipal da Educação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "DIRETORIA REGIONAL DE EDUCAÇÃO - SÃO MATEUS\nDESPACHO DO DIRETOR REGIONAL\nProcesso nº 6016.2026/0002598-8\nATESTADO DE CAPACIDADE TÉCNICA - I- À vista dos elementos contidos no presente, e no uso das atribuições a mim conferidas pela Portaria SME 5.318 DE 24/08/2020, AUTORIZO a emissão do Atestado de Capacidade Técnica da empresa EMPIRECAM, inscrita no Cadastro Nacional da Pessoa Jurídica - CNPJ sob nº 40.272.853/0001-05 pelo fornecimento de Executar a troca completa da infraestrutura de cabeamento e realizar a instalação de 32 novas câmeras de segurança no prédio da DRE SÃO MATEUS TERMO DE CONTRATO: Nº 90.026/2025. Lavre-se o Atestado de Capacidade Técnica mediante recolhimento dos emolumentos devidos.",
+  "tipo": "ato",
+  "titulo": "Diretoria regional de educação - são mateus",
+  "unidade": "NÚCLEO DE COMPRAS E CONTRATOS - Aquisição",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?IMrKIwypMRQwThbzo6VrHQlBuSRKYhprI7L9TNvMhbgzLKmxPWULmFncHRFoB4LNOhYGwDjoYF4qfG4dhSxSfyyBA4K6wzpaBi-Z1dKjqNVoQPFYFaz0-eHjMETDBoVt",
+  "url_pdf": null,
+  "valor": null
+}

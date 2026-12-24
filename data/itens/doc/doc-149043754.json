@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Trata de equipamento de saúde com componente tecnológico, mas é uma compra pontual por registro de preços, com efeito limitado sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde abriu uma licitação para registrar preços de aparelhos de monitoramento contínuo de glicose, um sensor e um transmissor, usados para atender decisões judiciais. A compra não cria sistema novo nem amplia o uso de dados dos pacientes.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:26:44-03:00",
+  "data": "2026-01-12",
+  "documento": "149043754",
+  "edicao": "Ano 71 / 9 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149043754",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho Autorizatório de Abertura de Licitação · doc. 149043754 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório de Abertura de Licitação",
+  "texto": "Processo n.º 6018.2025/0100032-5\nI - Em face da competência delegada pela Portaria nº 890/2013-SMS.G, AUTORIZO a abertura do procedimento licitatório na modalidade Pregão Eletrônico, objetivando o REGISTRO DE PREÇOS PARA O FORNECIMENTO DE ACAO JUDICIAL - TRANSMISSOR GUARDIAN 4 MMT 7840 W8 e SENSOR GUARDIAN 4 MMT 7040C8, com fundamento na Lei Municipal nº 13.278 de 07 de janeiro de 2002, Decreto Municipal 62.100 de 27 de dezembro de 2022 e Lei Federal 14.133 de 1º de abril de 2021, e APROVO o edital SEI nº 149043307 anexo ao presente processo.\nII - DESIGNO a servidora Luana da Silva Assis, RF 8322121, para atuar como Pregoeira e conduzir o procedimento licitatório, mediante apoio da equipe relacionada na Portaria 614/2025 - SMS.G.",
+  "tipo": "ato",
+  "titulo": "I - Em face da competência delegada pela Portaria nº 890/2013-SMS.G, AUTORIZO a abertura do procedimento licitatório na modalidade Pregão Eletrônico, objetivando o REGISTRO DE PREÇOS PARA O FORNECIMENTO DE ACAO JUDICIAL - TRANSMISSOR GUARDIAN 4 MMT 7840 W8 e SENSOR GUARDIAN 4 MMT 7040C8, com fundame",
+  "unidade": "Comissão Permanente de Licitação-17",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?PaTN42koWvKpVBo2N-wUx6oCzr7OOyELfKE6WrUBJx-n4IHi-eiFpN0sPE7VCpLyXcNcCl4bFTBy2Yql0XgzFP_oYKd4PmrkZHOSCNdxWoUw8hqH6wR54gemu8VO10F2",
+  "url_pdf": null,
+  "valor": null
+}

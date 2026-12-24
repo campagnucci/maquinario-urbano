@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software como serviço pela prefeitura que muda como a Secretaria planeja e presta contas de recursos, embora não atenda diretamente o público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Saúde vai contratar, por pregão eletrônico, um sistema online para controlar os financiamentos internacionais da pasta. A disputa segue após uma etapa de prova de conceito marcada para 22/01/2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:09-03:00",
+  "data": "2026-01-21",
+  "documento": "149699658",
+  "edicao": "Ano 71 / 16 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149699658",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "COMUNICADO DE REABERTURA DO PREGÃO\nPROCESSO Nº 6018.2024/0116317-6\nPREGÃO ELETRÔNICO: 91220/2026/SMS\nOBJETO: CONTRATAÇÃO DE EMPRESA PARA DISPONIBILIZAÇÃO DE SISTEMA PARA GESTÃO DE FINANCIAMENTOS INTERNACIONAIS NO MODELO DE SOFTWARE COMO SERVIÇO - SAAS.\nI. A 5ª Comissão Permanente de Licitações da Secretaria Municipal da Saúde comunica aos interessados, que dando publicidade aos atos praticados, COMUNICA que dará prosseguimento aos trabalhos do referido Pregão, após a Prova de Conceito, dia 22/01/2026, às 10h00.",
+    "titulo": "CONTRATAÇÃO DE EMPRESA PARA DISPONIBILIZAÇÃO DE SISTEMA PARA GESTÃO DE FINANCIAMENTOS INTERNACIONAIS NO MODELO DE SOFTWARE COMO SERVIÇO - SAAS."
+  },
+  "referencia": "Comunicado · doc. 149699658 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "COMUNICADO DE REABERTURA DO PREGÃO\nPROCESSO Nº 6018.2024/0116317-6\nPREGÃO ELETRÔNICO: 91220/2026/SMS\nOBJETO: CONTRATAÇÃO DE EMPRESA PARA DISPONIBILIZAÇÃO DE SISTEMA PARA GESTÃO DE FINANCIAMENTOS INTERNACIONAIS NO MODELO DE SOFTWARE COMO SERVIÇO - SAAS.\nI. A 5ª Comissão Permanente de Licitações da Secretaria Municipal da Saúde comunica aos interessados, que dando publicidade aos atos praticados, COMUNICA que dará prosseguimento aos trabalhos do referido Pregão, após a Prova de Conceito, dia 22/01/2026, às 10h00.",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa para disponibilização de sistema para gestão de financiamentos internacionais no modelo de software como serviço - SAAS.",
+  "unidade": "Comissão Permanente de Licitação-5",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-ymFo-WA-osjxfrjoV-L6IA5sBwSe7_7-yEyCIVgRIGQ4-vsXHol6ZjTE1qI-nT2MJxOJZLeQiQUEIH9eDODOHdMyfRO2hLs_ZCE-SUm4JbTl_3DO8ill0tnr4W7S7kW",
+  "url_pdf": null,
+  "valor": null
+}

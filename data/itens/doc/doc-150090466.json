@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Está no radar por ser compra pública de tecnologia (conectividade e tablets), mas o valor é pequeno e o uso descrito é de rotina.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Companhia Metropolitana de Habitação autorizou a despesa de R$ 18.477,96 com internet móvel, um modem wi-fi, 10 tablets e 5 chips de celular. É uma compra rotineira de equipamentos e conexão, sem sinais de uso para vigiar ou classificar pessoas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:36-03:00",
+  "data": "2026-01-29",
+  "documento": "150090466",
+  "edicao": "Ano 71 / 23 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "wifi",
+      "tablet*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150090466",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorizatório · doc. 150090466 · Companhia Metropolitana de Habitação",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "DESPACHO AUTORIZATÓRIO\nÀ vista das informações constantes no Processo SEI [7610.2023/0002976-9], e em especial as manifestações de doc. SEI [149836983], que acolho, AUTORIZO o empenho a favor de TELEFONICA BRASIL SA - CNPJ nº 02.558.157/0001-62, para pagamentos ref. serviços de internet móvel de 40 GB de dados, modem wifi para utilização de internet móvel e aquisição de 10 tablets, com inclusão de 5 novos cartões SIM, com fundamentação legal na Portaria nº 002/25-COHAB-SP, de 09 de Janeiro de 2025 [117529216], no Decreto Municipal nº 64.904, de 15 de janeiro de 2026, nas Leis Federais 13.303/16, 4.320/64 e suas alterações e na Legislação Municipal vigente.\nEm decorrência, emita-se nota de empenho no valor de R$ 18.477,96 (dezoito mil quatrocentos e setenta e sete reais e noventa e seis centavos), que deverá onerar a dotação 83.10.16.126.4001.2.171.3.3.90.40.00.09.1.501.9001.0.\nPROVIDÊNCIAS POSTERIORES:\nÀ GPCFI para emissão da respectiva Nota de Empenho e demais providências que julgar necessárias.",
+  "tipo": "ato",
+  "titulo": "À vista das informações constantes no Processo SEI [7610.2023/0002976-9], e em especial as manifestações de doc. SEI [149836983], que acolho, AUTORIZO o empenho a favor de TELEFONICA BRASIL SA - CNPJ nº 02.558.157/0001-62, para pagamentos ref. serviços de internet móvel de 40 GB de dados, modem wifi",
+  "unidade": "DIFIN/Gerência de Planejamento e Controle Financeiro",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?mubdCw2sEfg63kL4IY_BGofGYxICBstZmv0EhNC0nh77638YfZwv6DJ-BLGQ5_1LNiblP78d7uGTY9iLM3lNAmU52biK6HUd2zoOe4f-i23kUJCCEZUCJDJhOiiCLwdM",
+  "url_pdf": null,
+  "valor": null
+}

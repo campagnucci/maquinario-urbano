@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI do poder público municipal, mas se limita a serviços genéricos e licenças de escritório, sem efeito direto sobre direitos ou dados dos moradores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura de Itaim Paulista contratou a Prodam por R$ 115 mil, por 12 meses, para serviços gerais de tecnologia e licenças do Microsoft Office 365. É uma compra de rotina de infraestrutura de escritório, sem uso de dados pessoais ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:16-03:00",
+  "data": "2026-01-23",
+  "documento": "149838940",
+  "edicao": "Ano 71 / 18 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "TIC",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149838940",
+  "orgao_autor": "Subprefeitura do Itaim Paulista",
+  "referencia": "Extrato · doc. 149838940 · Subprefeitura do Itaim Paulista",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "6040.2025/0002595-2\nExtrato do Termo de Contrato n°001/SUB-IT/2026.\nPartes: Prefeitura do Município de São Paulo - SUBPREFEITURA ITAIM PAULISTA (Contratante) e : EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A, CNPJ n° 43.076.702/0001-61.\nObjeto: Contratação de empresa para prestação de Serviços Técnicos Especializados de Tecnologia da Informação e Serviços de Microsoft Office 365 visando atender as necessidades de TIC para a Subprefeitura de Itaim Paulista, conforme descrição constante no Termo de Referência - anexo II do edital.\nValor total da contratação: R$ 115.006,20.\nPrazo: 12 (doze) meses.\nInício: A partir da emissão da ordem de Início.\nDotação orçamentária: nº64.10.04.126.3011.2.818.3.3.90.40.00.00.1.500.9001.0",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa para prestação de Serviços Técnicos Especializados de Tecnologia da Informação e Serviços de Microsoft Office 365 visando atender as necessidades de TIC para a Subprefeitura de Itaim Paulista, conforme descrição constante no Termo de Referência - anexo II do edital.",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3HRSW_MJF8yhYLIku7dmhE4ebo6PADu6atUyb278Ift3yfMtwbBnf37JJS16ajSeWJQC9gc3CjXXiobouMCyWPbeOuwGF7nLmSrPfmceeZXHkVPqNSvpNrJJnTomGJOV",
+  "url_pdf": null,
+  "valor": null
+}

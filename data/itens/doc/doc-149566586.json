@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de tecnologia pelo poder público, mas de telefonia corporativa comum, sem componente de vigilância, dados pessoais ou serviço ao público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Urbanismo autorizou a abertura de uma licitação para contratar empresa que faça manutenção do sistema de telefonia interna do órgão. Trata-se de infraestrutura de rotina, sem efeito direto sobre os dados ou serviços dos moradores.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:16-03:00",
+  "data": "2026-01-23",
+  "documento": "149566586",
+  "edicao": "Ano 71 / 18 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149566586",
+  "orgao_autor": "São Paulo Urbanismo",
+  "referencia": "Despacho Autorizatório · doc. 149566586 · São Paulo Urbanismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I - À vista dos elementos contidos no processo SEI n.º 7810.2025/0001503-3, em especial as manifestações técnicas (SEI n.º 146370110, 146370344, 146373248, 146373328, 146398466 e 148451940) e jurídica (SEI n.º 148848103), e o quanto decidido pela Diretoria Executiva da São Paulo Urbanismo por intermédio da Resolução de Diretoria DGC nº 01/2026 (SEI n.º 149505208), que adoto como razões de decidir, com fundamento nos artigos 31, 32, inciso IV, 42, inciso II e 54, inciso I da Lei n.º 13.303/16 e no Regulamento de Licitações e Contratos da São Paulo Urbanismo, AUTORIZO a abertura de licitação para contratação de empresa especializada, para prestação de serviços de manutenção preventiva, corretiva e evolutiva do sistema de telefonia corporativa PABX Alcatel-Lucent OMNIPCX Enterprise e seus acessórios e componentes associados, incluindo suporte técnico remoto e presencial, atualizações de software, monitoramento do desempenho e assistência técnica integral, conforme especificações descritas no Termo de Referência (146373248);\nII - Em consequência, APROVO a Minuta do instrumento convocatório juntada sob o SEI nº 148333095.\nIII - O presente certame será processado pelo Pregoeiro Sr. Sergio Antonio Tararkis - RF nº 627041 e Comissão de Licitação indicada em doc 148465696;\nIV - PUBLIQUE-SE\nV - À GJU para publicação deste despacho e, após, à GCL para providências subsequentes.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos contidos no processo SEI n.º 7810.2025/0001503-3, em especial as manifestações técnicas (SEI n.º 146370110, 146370344, 146373248, 146373328, 146398466 e 148451940) e jurídica (SEI n.º 148848103), e o quanto decidido pela Diretoria Executiva da São Paulo Urbanismo por interm",
+  "unidade": "Presidência",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?hPHNbwgCSk9YsxOoKQ9E1rQauSaGaHvaiCLeWX-tWUSzeyjubhC4Zdd-uwU4cNzBzcwYqlixq5yuUPkfjN6x56g9tmz7bZRKJTyBOAm9mQ8n48mi1i3YnQoGOWXFTvF9",
+  "url_pdf": null,
+  "valor": null
+}

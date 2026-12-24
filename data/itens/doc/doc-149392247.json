@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "compras de ti"
+    ],
+    "justificativa": "É um reajuste de contrato, mas envolve um sistema de software da Fazenda que organiza o acesso do público a benefícios financeiros, o que o coloca no radar em nível médio.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo, pela Secretaria da Fazenda, ajustou o preço de um contrato com a Prodam para desenvolver um sistema de benefícios financeiros e creditícios. O reajuste é de cerca de R$ 1,2 milhão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:26:55-03:00",
+  "data": "2026-01-15",
+  "documento": "149392247",
+  "edicao": "Ano 71 / 12 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149392247",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 149392247 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO DO TERMO DE APOSTILAMENTO 01 AO CONTRATO SF 50/2024\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE APOSTILAMENTO 01 AO CONTRATO SF 50/2024 PROCESSO: 6017.2024/0035905-5 OBJETO: Contratação o desenvolvimento do sistema de Benefícios Financeiros e Creditícios. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICIPIO DE SÃO PAULO - PRODAM S/A, CNPJ nº 43.076.702/0001-61 OBJETO DO APOSTILAMENTO: Reajuste contratual VALOR: R$ 1.199.848,54 (um milhão, cento e noventa e nove mil, oitocentos e quarenta e oito reais e cinquenta e quatro centavos). DATA DA ASSINATURA: 13/01/2026 Termo de Apostilamento assinado (149103781)\nAnexo I (Número do Documento SEI)\n149103793\nData de Publicação\n15/01/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE APOSTILAMENTO 01 AO CONTRATO SF 50/2024 PROCESSO: 6017.2024/0035905-5 OBJETO: Contratação o desenvolvimento do sistema de Benefícios Financeiros e Creditícios. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-DGaOBqTaR7GNO7uFn_P1u6tUXJDlNGEDmaIDH3sikegJku2yXGghaLQOAzVIcEwQzKHkhCIqIzGX-fux0l8Es2-ZqKZT_3dlYA8AqSa9-HZi079RYEIrVph-OpqC5jY",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É compra de conectividade pelo poder público, mas trata-se de infraestrutura de rotina e ajuste orçamentário, sem efeito direto sobre dados ou serviços da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura do Jabaquara ajustou o contrato de um link de internet dedicado de 100 Mbps, ligado 24 horas por dia, com a Telefônica. O ato apenas inclui uma nova dotação orçamentária, sem mudar as demais condições.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:36-03:00",
+  "data": "2026-01-29",
+  "documento": "150173431",
+  "edicao": "Ano 71 / 23 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "hardware",
+      "suporte tecnico",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150173431",
+  "orgao_autor": "Subprefeitura do Jabaquara",
+  "referencia": "Outras (NP) · doc. 150173431 · Subprefeitura do Jabaquara",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\n6º TERMO DE APOSTILAMENTO AO CONTRATO nº 08/SUB-JA/2021\nSíntese (Texto do Despacho)\nPROCESSO SEI Nº: 6042.2021/0001033-9 CONTRATADA: TELEFÔNICA BRASIL S.A - CNPJ : 02.558.157/0001-62 OBJETO: - Contratação de serviços de telecomunicações para a implantação, operação, instalação e manutenção de um link de acesso, síncrono, dedicado à internet, na velocidade de 100mbps (cem megabits por segundo) com disponibilidade 24 (vinte e quatro) horas por dia, durante 07 (sete) dias da semana, a partir de sua ativação até o término do contrato, a ser instalado na Subprefeitura Jabaquara, com fornecimento dos equipamentos necessários à execução do serviço, suporte técnico e ferramenta para medição do serviço prestado (mão de obra, software e hardware) OBJETO DESTE APOSTILAMENTO: Inclusão da dotação orçamentária: 55.10.04.126.4002.2.818.3.3.90.40.00.00.1.500.9006 1 . Aos 26 (vinte e seis) dias do mês de janeiro de 2026, na sede da Subprefeitura Jabaquara, à Av. Engº Armando de Arruda Pereira, 2.314, foi lavrado o presente APOSTILAMENTO ao Contrato 08/SUB-JA/2021, visando a inclusão da dotação orçamentária: 55.10.04.126.4002.2.818.3.3.90.40.00.00.1.500.9006 - Aquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação. 2. Ficam inalteradas todas as demais cláusulas e condições do Contrato. Assina o presente Apostilamento o Senhor Subprefeito.\nAnexo I (Número do Documento SEI)\n150129396\nData de Publicação\n29/01/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO SEI Nº: 6042.2021/0001033-9 CONTRATADA: TELEFÔNICA BRASIL S.A - CNPJ : 02.558.157/0001-62 OBJETO: - Contratação de serviços de telecomunicações para a implantação, operação, instalação e manutenção de um link de acesso, síncrono, dedicado à internet, na velocidade de 100mbps (cem megabits p",
+  "unidade": "Supervisão de Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?96M7uudlZS0QsC7k8X54SCGtk-xBZOdUfEmMTh_HpNDEYKP-fH3-Cw68K7Wv_NtE-5W6oF8qceEfEq4zLDHckfxpkRWJVZ4MgbNAHy4OKINX9pYYb9OgcN8NbJg1cFIA",
+  "url_pdf": null,
+  "valor": null
+}

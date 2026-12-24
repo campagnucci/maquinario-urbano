@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "compras de ti"
+    ],
+    "justificativa": "É compra de software da saúde municipal para organizar um serviço que atende o público, mas o despacho é genérico e não traz valor nem detalhes do uso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde escolheu, por pregão eletrônico, fornecedores para uma tecnologia chamada SOLO, usada no atendimento de ações judiciais na área da saúde. O texto não informa valores nem detalha a função do sistema.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:11-03:00",
+  "data": "2026-01-22",
+  "documento": "149749849",
+  "edicao": "Ano 71 / 17 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149749849",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Homologação (NP) · doc. 149749849 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Homologação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nHOMOLOGAÇÃO PREGÃO ELETRÔNICO - PROCESSO: 6018.2025/0027509-6 - PREGÃO ELETRÔNICO No. 91228/2025 - OBJETO: REGISTRO DE PREÇOS PARA O FORNECIMENTO DA TECNOLOGIA SOLO - AÇÃO JUDICIAL - Informamos que a homologação do procedimento licitatório do Pregão Eletrônico referido, se encontra juntado em seu processo sob SEI 149747953.\nAnexo I (Número do Documento SEI)\n149747953\nData de Publicação\n22/01/2026",
+  "tipo": "ato",
+  "titulo": "HOMOLOGAÇÃO PREGÃO ELETRÔNICO - PROCESSO: 6018.2025/0027509-6 - PREGÃO ELETRÔNICO No. 91228/2025 - OBJETO: REGISTRO DE PREÇOS PARA O FORNECIMENTO DA TECNOLOGIA SOLO - AÇÃO JUDICIAL - Informamos que a homologação do procedimento licitatório do Pregão Eletrônico referido, se encontra juntado em seu pr",
+  "unidade": "12ª COMISSÃO PERMANENTE DE LICITAÇÕES - SMS",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5qGaiTalgSkGnj9uQpX0CGjP19kiCxoRiY5Pxexob4miVlq_GcORwXafUQvnpZWH2QlUaGJe4XKZ2-i0bEvVxvudLFRvLhavF9sCDxJCAKkMJrmB4ImlpvR8PV5Q4i-H",
+  "url_pdf": null,
+  "valor": null
+}

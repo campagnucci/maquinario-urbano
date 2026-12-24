@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de pagamento de um contrato de câmeras e fornecimento de dados de tráfego usados pela prefeitura para fiscalizar motoristas, o que tem efeito real, ainda que limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura autorizou o pagamento de R$ 1,16 milhão a um consórcio privado que opera câmeras e barreiras eletrônicas de fiscalização de trânsito, pelo serviço prestado entre 18 e 31 de dezembro de 2023. O consórcio também fornece dados de tráfego, o que mostra que a cidade usa câmeras para vigiar e multar motoristas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:36-03:00",
+  "data": "2026-01-29",
+  "documento": "150178417",
+  "edicao": "Ano 71 / 23 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150178417",
+  "orgao_autor": "Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "referencia": "Despacho Autorizatório · doc. 150178417 · Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Interessado: Consorcio CDR FISCALIZA\nAssunto: Ratificação do Despacho de Reconhecimento de Dívida - Despesas de Exercícios Anteriores - DEA - Contrato nº 26/SMT/2023 - Lote 9 - Período: 18/12/2023 a 31/12/2023 - Valor R$ 1.165.414,60\nDESPACHO\nI. À vista dos elementos de convicção que instruem o presente, em especial a manifestação do Departamento de Administração e Finanças - SMT/DAF/DF desta Pasta (150176953) que acolho como razão de decidir, RATIFICO, nos termos do art. 3º do Decreto nº 57.630/17, o Despacho constante do doc. 099843577 publicado no DOC de 18/03/2024, pagina 40, que reconheceu a dívida existente em favor do CONSÓRCIO CDR FISCALIZA, inscrito no CNPJ sob nº 53.044.106/0001-53, constituído pelas empresas Consilux Tecnologia LTDA., DMK3 Tecnologia LTDA. e Rautaki Tecnologia LTDA., no valor de 1.165.414,60 (um milhão, cento e sessenta e cinco mil quatrocentos e quatorze reais e sessenta centavos), decorrente da prestação de serviços de fiscalização automática de trânsito e fornecimento de dados de tráfego, com Equipamento/Sistema Fixos e Barreiras Eletrônicas contemplando o serviço de sinalização viária horizontal e vertical, no Município de São Paulo Lote 9, relativamente ao Contrato nº 26/SMT/2023, realizados no período de 18/12/2023 a 31/12/2023.\nII. AUTORIZO a emissão da Nota de Empenho correspondente, com o consequente pagamento e liquidação da despesa.\nIII. PUBLIQUE-SE.\nIV. Após, à SMT/DAF/DF para as providências ulteriores.\nCELSO JORGE CALDEIRA\nSecretário Municipal de Mobilidade Urbana e Transporte\nSMT-GAB",
+  "tipo": "ato",
+  "titulo": "Ratificação do Despacho de Reconhecimento de Dívida - Despesas de Exercícios Anteriores - DEA - Contrato nº 26/SMT/2023 - Lote 9 - Período: 18/12/2023 a 31/12/2023 - Valor R$ 1.165.414,60",
+  "unidade": "Divisão de Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xZRvQU7sMbhJWFXqd-iu4e0TOSxUE-RyyXtWML-4wKdmkcgLsZuIrBzjDBaez3D99p6z4xROp8Ry4G6uQ4QI8WpaHxYcUJzZgqatznVBFtoIV-eFqnFXnORcoliQRoiE",
+  "url_pdf": null,
+  "valor": null
+}

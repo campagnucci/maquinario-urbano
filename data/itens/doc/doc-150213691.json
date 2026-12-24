@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Trata de compra pública de dispositivo de saúde com componente digital, mas sem coleta de dados em larga escala, vigilância ou inteligência artificial, o que limita o alcance.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde abriu um pregão para registrar preços de sensores e transmissores de monitoramento de glicose (marca Guardian), usados para atender decisões judiciais. É uma compra pequena e pontual de equipamento médico conectado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:41-03:00",
+  "data": "2026-01-30",
+  "documento": "150213691",
+  "edicao": "Ano 71 / 25 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150213691",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "São Paulo, 29 de janeiro de 2026.\nTERMO DE JULGAMENTO\nPROCESSO Nº: 6018.2025/0100032-5\nPREGÃO ELETRÔNICO: 90021/2026\nOBJETO: REGISTRO DE PREÇOS PARA O FORNECIMENTO DE ACAO JUDICIAL - TRANSMISSOR GUARDIAN 4 MMT 7840 W8 e SENSOR GUARDIAN 4 MMT 7040C8\nInformamos que a TERMO DE JULGAMENTO da sessão do pregão eletrônico referido, se encontra juntado em seu processo sob SEI nº 150210730\nTERMO DE HOMOLOGAÇÃO\nPROCESSO Nº: 6018.2025/0100032-5\nPREGÃO ELETRÔNICO: 90021/2026\nOBJETO: REGISTRO DE PREÇOS PARA O FORNECIMENTO DE ACAO JUDICIAL - TRANSMISSOR GUARDIAN 4 MMT 7840 W8 e SENSOR GUARDIAN 4 MMT 7040C8\nInformamos que o TERMO DE HOMOLOGAÇÃO do procedimento licitatório do Pregão Eletrônico referido, se encontra juntado em seu processo sob SEI nº 150210737",
+    "titulo": "REGISTRO DE PREÇOS PARA O FORNECIMENTO DE ACAO JUDICIAL - TRANSMISSOR GUARDIAN 4 MMT 7840 W8 e SENSOR GUARDIAN 4 MMT 7040C8"
+  },
+  "referencia": "Termo · doc. 150213691 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Termo",
+  "texto": "São Paulo, 29 de janeiro de 2026.\nTERMO DE JULGAMENTO\nPROCESSO Nº: 6018.2025/0100032-5\nPREGÃO ELETRÔNICO: 90021/2026\nOBJETO: REGISTRO DE PREÇOS PARA O FORNECIMENTO DE ACAO JUDICIAL - TRANSMISSOR GUARDIAN 4 MMT 7840 W8 e SENSOR GUARDIAN 4 MMT 7040C8\nInformamos que a TERMO DE JULGAMENTO da sessão do pregão eletrônico referido, se encontra juntado em seu processo sob SEI nº 150210730\nTERMO DE HOMOLOGAÇÃO\nPROCESSO Nº: 6018.2025/0100032-5\nPREGÃO ELETRÔNICO: 90021/2026\nOBJETO: REGISTRO DE PREÇOS PARA O FORNECIMENTO DE ACAO JUDICIAL - TRANSMISSOR GUARDIAN 4 MMT 7840 W8 e SENSOR GUARDIAN 4 MMT 7040C8\nInformamos que o TERMO DE HOMOLOGAÇÃO do procedimento licitatório do Pregão Eletrônico referido, se encontra juntado em seu processo sob SEI nº 150210737",
+  "tipo": "ato",
+  "titulo": "Registro de preços para o fornecimento de acao judicial - transmissor guardian 4 mmt 7840 w8 e sensor guardian 4 mmt 7040c8",
+  "unidade": "Comissão Permanente de Licitação-17",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?c0fzgD-Pj9RiuhtPk22ZxG-gFepBL6f2_rQfp1fTNBc9Hm_ntvMlya2SUX_Zqggs32KOAZvT8xnUjMTAYbL1FTsMsDIRNn4iJ5m91apdKTsJIajehYE3vNOS0Z53cz2p",
+  "url_pdf": null,
+  "valor": null
+}

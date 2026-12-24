@@ -1,0 +1,51 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Regula como os dados pessoais são tratados e divulgados dentro de processos do Sistema SEI, numa adequação à LGPD pedida pela secretaria de tecnologia, mas com alcance limitado a uma subprefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Subprefeitura do Ipiranga passa a classificar como restritos os processos administrativos que tenham dados pessoais, e a disponibilizar versões públicas com esses dados tarjados. Os atendentes também devem explicar ao cidadão como seus dados serão usados.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:26:59-03:00",
+  "data": "2026-01-16",
+  "documento": "149354052",
+  "edicao": "Ano 71 / 13 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "inovacao",
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD",
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149354052",
+  "orgao_autor": "Subprefeitura do Ipiranga",
+  "original": {
+    "texto": "ORDEM INTERNA Nº 001/SUB-IP/GAB/2026\nEstabelece normas e procedimentos à todos os servidores da Subprefeitura Ipiranga para autuação, instrução e tramitação dos processos administrativos\nLUIS FELIPE MIYABARA, Subprefeito do Ipiranga, no uso das atribuições que lhe são conferidas pela Lei Municipal n° 13.399/02 e pela Portaria Intersecretarial nº 6/2002 - SMSP/SGM/SGP,\nCONSIDERANDO a necessidade de regular e otimizar os procedimentos de autuação, instrução e tramitação dos processos no Sistema SEI desta Subprefeitura;\nCONSIDERANDO solicitação da Coordenadoria de Atendimento ao Cidadão e Modernização em Serviços Públicos da Secretaria Municipal de Inovação e Tecnologia, no Processo SEI número 6023.2024/0000479-9, para adequações ao atendimento à Lei Geral de Proteção de Dados - LGPD, número 13.709, de 14/08/2018;\nCONSIDERANDO a Lei 12.527/2011, regulamentada pelo Decreto 53.623/2012, que garante o direito fundamental do acesso à informação;\nRESOLVE:\nArtigo 1º: Estabelecer normas e procedimentos para a autuação, instrução e tramitação de processos administrativos na Subprefeitura Ipiranga, de forma a padronizar o tratamento em todas as Unidades desta Pasta, melhorando continuamente a eficácia no atendimento ao cidadão e garantindo assim o cumprimento legal a proteção de dados pessoais.\nArtigo 2º: Neste documento utilizam-se as definições e princípios contidos nos artigos 5 e 6 da Lei Federal nº. 13.709/2018, bem como ainda no Decreto Municipal nº. 59.767/20, destacando o seguinte:\na) Dado Pessoal: informação relacionada a pessoa natural identificada ou identificável;\nb) Dado Pessoal Sensível: dados pessoais relacionados a origem racial ou étnica, convicção religiosa, opinião política, filiações de qualquer natureza, dados relacionados a saúde, vida sexual, dado genético ou biométrico, quando estes vinculados a pessoa natural;\nc) Anonimização: utilização de meios técnicos disponíveis no momento do tratamento, onde aquele dado perde a possibilidade de associação direta ou indireta a pessoa natural;\nd) Tratamento: Operação realizada com os dados pessoais, como coleta, produção, recepção, armazenamento, classificação, utilização, acesso, reprodução, distribuição, transmissão, arquivamento, processamento, eliminação, controle, comunicação, modificação, transparência;\ne) Finalidade: o tratamento de dados pessoais será realizado para propósitos legítimos e/ou específicos, sem possibilidade de tratamento posterior de forma incompatível com a LGPD;\nf) Necessidade: limitação do tratamento ao mínimo necessário para a realização de suas finalidades, abrangendo os dados pertinentes sem excessos em relação as suas finalidades;\ng) Transparência: garantia de acesso aos titulares dos dados (pessoa natural) à consulta facilitada e gratuita sobre a forma e duração do tratamento de seus dados;\nh) Agente Público: aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura, mandato, cargo, emprego ou função na Subprefeitura do Ipiranga, incluindo conveniados e terceirizados;\ni) Parceiros: Toda e qualquer equipe afiliada a terceiros que mantenham relação com a Subprefeitura do Ipiranga.\nArtigo 3º: Os processos autuados na Praça de Atendimento e demais Unidades da Subprefeitura deverão ser autuados em regra como “PÚBLICOS”, exceto os casos previstos em lei, entretanto, deverão ser observados os documentos a serem encartados, e sempre que houver dado pessoal ou dado pessoal sensível, deverão ser classificados como documento “RESTRITO”.\nArtigo 4º: Nas hipóteses de documentos que houverem dados pessoais e/ou dados sensíveis e que precisem ser disponibilizados para atender a transparência e publicidade dos atos administrativos, deve ser disponibilizada uma versão pública, tendo os dados pessoais e/ou sensíveis tarjados.\nArtigo 5º: Em todos os casos, porém mais precisamente na Praça de Atendimento, deverá ser explicado de maneira clara e objetiva, para o possuidor dos dados, a maneira como aqueles dados serão administrados junto a esta Subprefeitura.\nArtigo 6º: Esta Ordem Interna entrará em vigor na data de sua publicação.\nLUIS FELIPE MIYABARA\nSubprefeito Ipiranga",
+    "titulo": "ORDEM INTERNA Nº 001/SUB-IP/GAB/2026"
+  },
+  "referencia": "Ordem Interna · doc. 149354052 · Subprefeitura do Ipiranga",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Ordem Interna",
+  "texto": "ORDEM INTERNA Nº 001/SUB-IP/GAB/2026\nEstabelece normas e procedimentos à todos os servidores da Subprefeitura Ipiranga para autuação, instrução e tramitação dos processos administrativos\nLUIS FELIPE MIYABARA, Subprefeito do Ipiranga, no uso das atribuições que lhe são conferidas pela Lei Municipal n° 13.399/02 e pela Portaria Intersecretarial nº 6/2002 - SMSP/SGM/SGP,\nCONSIDERANDO a necessidade de regular e otimizar os procedimentos de autuação, instrução e tramitação dos processos no Sistema SEI desta Subprefeitura;\nCONSIDERANDO solicitação da Coordenadoria de Atendimento ao Cidadão e Modernização em Serviços Públicos da Secretaria Municipal de Inovação e Tecnologia, no Processo SEI número 6023.2024/0000479-9, para adequações ao atendimento à Lei Geral de Proteção de Dados - LGPD, número 13.709, de 14/08/2018;\nCONSIDERANDO a Lei 12.527/2011, regulamentada pelo Decreto 53.623/2012, que garante o direito fundamental do acesso à informação;\nRESOLVE:\nArtigo 1º: Estabelecer normas e procedimentos para a autuação, instrução e tramitação de processos administrativos na Subprefeitura Ipiranga, de forma a padronizar o tratamento em todas as Unidades desta Pasta, melhorando continuamente a eficácia no atendimento ao cidadão e garantindo assim o cumprimento legal a proteção de dados pessoais.\nArtigo 2º: Neste documento utilizam-se as definições e princípios contidos nos artigos 5 e 6 da Lei Federal nº. 13.709/2018, bem como ainda no Decreto Municipal nº. 59.767/20, destacando o seguinte:\na) Dado Pessoal: informação relacionada a pessoa natural identificada ou identificável;\nb) Dado Pessoal Sensível: dados pessoais relacionados a origem racial ou étnica, convicção religiosa, opinião política, filiações de qualquer natureza, dados relacionados a saúde, vida sexual, dado genético ou biométrico, quando estes vinculados a pessoa natural;\nc) Anonimização: utilização de meios técnicos disponíveis no momento do tratamento, onde aquele dado perde a possibilidade de associação direta ou indireta a pessoa natural;\nd) Tratamento: Operação realizada com os dados pessoais, como coleta, produção, recepção, armazenamento, classificação, utilização, acesso, reprodução, distribuição, transmissão, arquivamento, processamento, eliminação, controle, comunicação, modificação, transparência;\ne) Finalidade: o tratamento de dados pessoais será realizado para propósitos legítimos e/ou específicos, sem possibilidade de tratamento posterior de forma incompatível com a LGPD;\nf) Necessidade: limitação do tratamento ao mínimo necessário para a realização de suas finalidades, abrangendo os dados pertinentes sem excessos em relação as suas finalidades;\ng) Transparência: garantia de acesso aos titulares dos dados (pessoa natural) à consulta facilitada e gratuita sobre a forma e duração do tratamento de seus dados;\nh) Agente Público: aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura, mandato, cargo, emprego ou função na Subprefeitura do Ipiranga, incluindo conveniados e terceirizados;\ni) Parceiros: Toda e qualquer equipe afiliada a terceiros que mantenham relação com a Subprefeitura do Ipiranga.\nArtigo 3º: Os processos autuados na Praça de Atendimento e demais Unidades da Subprefeitura deverão ser autuados em regra como “PÚBLICOS”, exceto os casos previstos em lei, entretanto, deverão ser observados os documentos a serem encartados, e sempre que houver dado pessoal ou dado pessoal sensível, deverão ser classificados como documento “RESTRITO”.\nArtigo 4º: Nas hipóteses de documentos que houverem dados pessoais e/ou dados sensíveis e que precisem ser disponibilizados para atender a transparência e publicidade dos atos administrativos, deve ser disponibilizada uma versão pública, tendo os dados pessoais e/ou sensíveis tarjados.\nArtigo 5º: Em todos os casos, porém mais precisamente na Praça de Atendimento, deverá ser explicado de maneira clara e objetiva, para o possuidor dos dados, a maneira como aqueles dados serão administrados junto a esta Subprefeitura.\nArtigo 6º: Esta Ordem Interna entrará em vigor na data de sua publicação.\nLUIS FELIPE MIYABARA\nSubprefeito Ipiranga",
+  "tipo": "ato",
+  "titulo": "Ordem interna nº 001/sub-ip/gab/2026",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?YhxN5-x6_tvS9P_irG7jOaSW8ZyLbMHFEgJajMGWYshj2CZEMTYzXYc6YPXakoSjF7OW_KpmYPEF5IkVI0fuRzfqt4LUZYzZR-mUWb_hC04E1GhoRjZdXbKQoWghaTHj",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "É apenas a locação de um espaço físico, sem componente tecnológico na contratação, mas define onde moradores da região acessam serviços digitais da prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura autorizou o pagamento de R$ 45.600,72 para alugar um imóvel onde vai funcionar a unidade Pirituba/Jaraguá do programa Descomplica SP. O programa oferece atendimento para resolver serviços municipais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:41-03:00",
+  "data": "2026-01-30",
+  "documento": "150012540",
+  "edicao": "Ano 71 / 25 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "inovacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150012540",
+  "orgao_autor": "Secretaria Municipal de Inovação e Tecnologia",
+  "referencia": "Despacho Autorizatório · doc. 150012540 · Secretaria Municipal de Inovação e Tecnologia",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I - À vista dos elementos constantes nos autos, notadamente as manifestações de SMIT/CAF, no uso da competência delegada pela Portaria nº 67 de 28 de agosto de 2018, AUTORIZO a emissão de Nota de Reserva e Nota de Empenho, em favor da empresa Eletropaulo Metropolitana Eletricidade de São Paulo S.A, inscrita no CNPJ Nº 61.695.227/0001-93, para cobertura das despesas de Locação de imóvel destinado à instalação da unidade Pirituba/Jaraguá do Programa Descomplica SP da Secretaria Municipal de Inovação e Tecnologia - SMIT da Prefeitura do Município de São Paulo, para o exercício de 2026, no valor de R$ 45.600,72 (Quarenta e cinco mil e seiscentos reais e setenta e dois centavos), onerando a dotação nº 23.10.04.126.3011.2.403.33903900.00.1.500.9006.0.\nII - PUBLIQUE-SE\nIII - Após, a SMIT/CAF/SEOF para emissão de respectiva Nota de Empenho e demais providências que julgar necessárias.\nSão Paulo, 26 de Janeiro de 2026.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos constantes nos autos, notadamente as manifestações de SMIT/CAF, no uso da competência delegada pela Portaria nº 67 de 28 de agosto de 2018, AUTORIZO a emissão de Nota de Reserva e Nota de Empenho, em favor da empresa Eletropaulo Metropolitana Eletricidade de São Paulo S.A, ",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?70HNh3aFUl_zmP2JY1Jwf6Moo3wawoo1LX62RIqpbleRmgrlL6ThshYplRBCkUUX3TyjMtaDWuB-xT1tCAYt7pfW0FEU-ZuhsH_zK1zL__QnGPUnVyuIr0VsFQYSV3QN",
+  "url_pdf": null,
+  "valor": null
+}

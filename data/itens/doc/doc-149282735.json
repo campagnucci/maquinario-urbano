@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Está no radar porque envolve a contratação de um serviço de mensagens para celulares de cidadãos, com uso de dados pessoais, embora em escala pequena.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Companhia Metropolitana de Habitação autorizou um pagamento de R$ 3 mil à empresa Pontal para enviar mensagens SMS a celulares. O envio usa números de telefone de pessoas, o que toca em dados pessoais, mas o valor é pequeno.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:26:59-03:00",
+  "data": "2026-01-16",
+  "documento": "149282735",
+  "edicao": "Ano 71 / 13 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149282735",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorizatório · doc. 149282735 · Companhia Metropolitana de Habitação",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "À vista das informações constantes no Processo SEI 7610.2023/0004418-0, e em especial as manifestações de fls. nº 149093893, que acolho, AUTORIZO, o empenho a favor de PONTAL SERVIÇOS EM COMUNICAÇÃO DIGITAL LTDA, inscrita no CNPJ sob o nº 23.106.216/0001-31, para pagamento da prestação de serviços de envio de mensagens curtas de texto SMS (Short Message System) para usuários de telefonia móvel (serviço móvel pessoal e empresarial), com fundamentação legal na Portaria nº 002/25-COHAB-SP, de 09 de Janeiro de 2025 (117529216), nas Leis Federais 13.303/16, 4.320/64 e suas alterações e na Legislação Municipal vigente.\nEm decorrência, emita-se nota de empenho no valor de R$ 3.000,00 (três mil reais), demais empenhamentos e/ou cancelamentos e suplementações que vierem a ocorrer durante o exercício de 2026, que deverá onerar a dotação 83.10.16.126.4001.2.171.3.3.90.40.00.09.1.501.9001.0.\nA nota de empenho será processada a partir da abertura do sistema SOF no exercício de 2026.\nPROVIDÊNCIAS POSTERIORES:\nÀ GPCFI para para emissão da respectiva Nota de Empenho e demais providências que julgar necessárias.",
+  "tipo": "ato",
+  "titulo": "À vista das informações constantes no Processo SEI 7610.2023/0004418-0, e em especial as manifestações de fls. nº 149093893, que acolho, AUTORIZO, o empenho a favor de PONTAL SERVIÇOS EM COMUNICAÇÃO DIGITAL LTDA, inscrita no CNPJ sob o nº 23.106.216/0001-31, para pagamento da prestação de serviços d",
+  "unidade": "DIFIN/Gerência de Planejamento e Controle Financeiro",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?IkCi3cY4pZhFXhxvmU_FV7sDA0OaRF34VriJ1n7zLD8cS2lE3E63fSDZC8wjFZAytKqdMavOYGdUxdPJyFAvwKj6NBKNXNy4is7ypaJSSPOujnHqvls2G-hCznkknaCK",
+  "url_pdf": null,
+  "valor": null
+}

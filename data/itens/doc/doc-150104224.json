@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de contratação de TI, mas é pagamento por serviço já prestado de sustentação genérica, sem mudança de regras, vigilância ou dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Controladoria Geral do Município confirmou o recebimento final de um serviço de suporte e manutenção de sistemas de tecnologia, prestado pela Prodam. O valor executado foi de cerca de R$ 4,7 milhões, e o restante do contrato foi cancelado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:36-03:00",
+  "data": "2026-01-29",
+  "documento": "150104224",
+  "edicao": "Ano 71 / 23 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "TIC",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150104224",
+  "orgao_autor": "Controladoria Geral do Município",
+  "referencia": "Extrato · doc. 150104224 · Controladoria Geral do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "EXTRATO DO TERMO DE RECEBIMENTO DEFINITIVO UNILATERAL\nPROCESSO ADMINISTRATIVO n.º 6067.2023/0017693-8\nCONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO / CONTROLADORIA GERAL DO MUNICÍPIO\nCONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A, inscrita no CNPJ nº 43.076.702/0001-61\nOBJETO DO CONTRATO: Prestação de Serviços Técnicos Especializados de Tecnologia da Informação, consistente na SUSTENTAÇÃO E MELHORIAS DE TIC, visando atender às necessidades Tecnologia da Informação e Comunicação para o suporte dos negócios da Controladoria Geral do Município - CGM, compatíveis com a sua finalidade e relacionados na Proposta Comercial PC-CGM-230726-82 - V. 3.3 (Doc. SEI 086153745).\nVALOR ESTIMADO DO CONTRATO: R$ 4.874.940,85 (quatro milhões, oitocentos e setenta e quatro mil novecentos e quarenta reais e oitenta e cinco centavos)\nVALOR EXECUTADO DO CONTRATO: R$ 4.692.205,11 (quatro milhões, seiscentos e noventa e dois mil duzentos e cinco reais e onze centavos)\nVALOR ANULADO: R$ 182.735,74 (cento e oitenta e dois mil setecentos e trinta e cinco reais e setenta e quatro centavos)\nVIGÊNCIA CONTRATUAL: 15/10/2023 a 14/10/2024\nDATA DE ASSINATURA: 27 de janeiro de 2026\na) WELLINGTON MAURICIO RETEK, designado pela Portaria Nº 57/CGM-G/2025 de 27 de novembro de 2025.",
+  "tipo": "ato",
+  "titulo": "Prestação de Serviços Técnicos Especializados de Tecnologia da Informação, consistente na SUSTENTAÇÃO E MELHORIAS DE TIC, visando atender às necessidades Tecnologia da Informação e Comunicação para o suporte dos negócios da Controladoria Geral do Município - CGM, compatíveis com a sua finalidade e r",
+  "unidade": "Divisão de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?EWhXwxgMXKDfRGiqyvzWxaIdt5gmOyDWbZGhxBJatT-CsKD5inlpR1i_ANkrIQlzvNYAWh_TkyNyE8E7U_ztRuWCkDpsznqWXT0iAAdRRfUDZtMefG2Y81EE2Pur2bnS",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Reconhecimento facial e biometria contratados pelo poder público entram no radar, mesmo em um contrato pequeno e de alcance limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Mobilidade e Transporte autorizou o pagamento de R$ 36.825,00 em 2026 para alugar uma catraca eletrônica que usa reconhecimento facial para liberar a entrada. O valor é pequeno e o alcance parece restrito ao acesso ao local, sem indicação de uso amplo na cidade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:11-03:00",
+  "data": "2026-01-22",
+  "documento": "149674000",
+  "edicao": "Ano 71 / 17 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "suporte tecnico",
+      "reconhecimento facial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149674000",
+  "orgao_autor": "Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "referencia": "Despacho · doc. 149674000 · Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista dos elementos constantes do presente, em especial da manifestação da SMT/DAF (149674037), AUTORIZO a emissão de Nota de Empenho em nome da empresa Pires Tecnologia e Serviços Ltda. ME, CNPJ nº 46.946.173/0001-06, adjudicatária do Pregão Eletrônico nº 90004/SMT/2025, para fazer frente às despesas contratuais relativas ao exercício de 2026, decorrentes da contratação, em regime de locação, de solução completa de controle de acesso por meio de catraca eletrônica com abertura automática, integrada ao sistema com reconhecimento facial, incluindo fornecimento, instalação, configuração, software, suporte técnico, manutenção preventiva e corretiva.\nII. O empenho deverá onerar a dotação orçamentária 20.10.26.122.4001.2.100.3.3.90.39.00.00.1.500.9001.0, observado o princípio da anualidade orçamentária, no valor total estimado de R$ 36.825,00 (trinta e seis mil, oitocentos e vinte e cinco reais), conforme a Nota de Reserva nº 4.050/26 (149675939), assim discriminado:\nParcela única referente à instalação completa da solução e treinamento aos usuários: R$ 3.000,00;\nValor mensal: R$ 3.075,00;\nCobertura das despesas mensais no período de fevereiro a dezembro de 2026: R$ 33.825,00.\nIII. PUBLIQUE-SE. A seguir, à SMT-DAF/DF, para emissão da Nota de Empenho, e, na sequência, à SMT.AJ, para lavratura do respectivo termo de contrato.\nCELSO JORGE CALDEIRA\nSecretário Municipal de Mobilidade Urbana e Transporte\nSMT",
+  "tipo": "ato",
+  "titulo": "I. À vista dos elementos constantes do presente, em especial da manifestação da SMT/DAF (149674037), AUTORIZO a emissão de Nota de Empenho em nome da empresa Pires Tecnologia e Serviços Ltda. ME, CNPJ nº 46.946.173/0001-06, adjudicatária do Pregão Eletrônico nº 90004/SMT/2025, para fazer frente às d",
+  "unidade": "Divisão de Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?I_HiUljbcaSeat4GAzdC57iZVwYbUXzIn_xukMWj2Kjxz5UgR4n-PpKUpEQqCYhSs4qDu_N9kLbjT1bkIjLTRUdQxOswWtxTA9E_2hPMQdFcN8Y2kPM1Uau-3DjUC4fV",
+  "url_pdf": null,
+  "valor": null
+}

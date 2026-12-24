@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra de serviços de TI pela prefeitura, mas se trata de um reajuste de manutenção rotineira, sem mudança de regras ou de uso de dados pessoais, por isso a relevância é baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda aumentou em R$ 7,55 milhões o valor de um contrato com a empresa Indra para cuidar da infraestrutura de TI do órgão, como redes, suporte aos usuários e datacenter. O ajuste é um reajuste de preço previsto no contrato original, sem mudança no tipo de serviço.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:05-03:00",
+  "data": "2026-01-20",
+  "documento": "149606437",
+  "edicao": "Ano 71 / 15 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "tecnologia da informacao",
+      "datacenter"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149606437",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 149606437 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nTermo de Apostilamento 05 ao Contrato SF n.º 37/2023\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE APOSTILAMENTO 05 AO CONTRATO SF 37/2023 PROCESSO: 6017.2023/0033124-8 OBJETO: Contratação de empresa especializada para a prestação dos serviços de gerência de serviços de TI, suporte ao usuário, redes e sustentação, manutenção e suporte de datacenter e ambiente de Tecnologia da Informação (TI) da Secretaria da Fazenda da Prefeitura de São Paulo, a serem executados com dedicação exclusiva de mão de obra, conforme condições e exigências estabelecidas no Termo de Referência - Anexo II. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: INDRA BRASIL SOLUÇÕES E SERVIÇOS TECNOLÓGICOS LTDA, CNPJ n° 01.645.738/0001-79 OBJETO DO APOSTILAMENTO: Reajuste contratual VALOR: R$ 7.550.583,30 (sete milhões, quinhentos e cinquenta mil, quinhentos e oitenta e três reais e trinta centavos). DATA DA ASSINATURA: 19/01/2026 Termo de Apostilamento assinado (149438447).\nAnexo I (Número do Documento SEI)\n149438768\nData de Publicação\n20/01/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE APOSTILAMENTO 05 AO CONTRATO SF 37/2023 PROCESSO: 6017.2023/0033124-8 OBJETO: Contratação de empresa especializada para a prestação dos serviços de gerência de serviços de TI, suporte ao usuário, redes e sustentação, manutenção e suporte de datacenter e ambiente de Tecnologia da ",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3oaF08SkEXQhG0G-oFU3QjmB-N-uIZuRacy2rO0yNuk3IxmwSeyZUlwflbvRqib8c-BT75x8_hPJFll_BJwfMe0jHw40w3IP5zhp5TH7h4-7PttnbLOXuEEYzoQ7PNRk",
+  "url_pdf": null,
+  "valor": null
+}

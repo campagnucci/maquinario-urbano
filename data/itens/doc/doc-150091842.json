@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de compra de sistema de TI que lidaria com dados de financiamentos habitacionais de moradores, embora o certame tenha fracassado e não haja efeito direto imediato.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Companhia Metropolitana de Habitação declarou fracassada uma licitação para contratar uma empresa que processaria dados e forneceria sistemas para gerenciar contratos de financiamento habitacional. A empresa que recorreu foi desclassificada porque seu sistema não passou na prova de conceito.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:36-03:00",
+  "data": "2026-01-29",
+  "documento": "150091842",
+  "edicao": "Ano 71 / 23 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150091842",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho · doc. 150091842 · Companhia Metropolitana de Habitação",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "LICITAÇÃO Nº 001/25 - MODO DE DISPUTA FECHADO - PROCESSO SEI Nº 7610.2025/0000930-3 - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE PROCESSAMENTO DE DADOS, FORNECIMENTO DE RECURSOS TECNOLÓGICOS E CONSULTORIA PARA GESTÃO DE CONTRATOS DE FINANCIAMENTO, NOS TERMOS DAS ESPECIFICAÇÕES QUE INTEGRAM O EDITAL E SEUS ANEXOS.\nASSUNTO: Decisão de Recurso e Declaração de Certame Fracassado.\nDESPACHO:\nI. DECISÃO SOBRE O RECURSO ADMINISTRATIVO\nRECORRENTE: ELÓGICA PROCESSAMENTO DE DADOS LTDA. (CNPJ nº 11.376.753/0001-12).\n1. RECEBO/CONHEÇO, com fundamento no artigo 83 do Regulamento Interno de Licitações e Contratos da COHAB-SP, o recurso administrativo interposto pela licitante ELÓGICA PROCESSAMENTO DE DADOS LTDA., porquanto presentes os pressupostos de admissibilidade.\n2. No mérito, acolho integralmente as razões e fundamentos consignados pela COPEL (Doc. Sei. 150086594) e pela Comissão Especial de Avaliação (Doc sei. 150014833), que adoto como razões de decidir, para:\n2.1. NÃO DAR PROVIMENTO ao recurso administrativo, mantendo-se integralmente a decisão que declarou inapto o sistema ofertado pela Recorrente na Etapa I da Prova de Conceito, com a consequente desclassificação para a Etapa II, nos termos do Edital, em especial do subitem 13.8.1.2.2.\n3. Registre-se que a Ata de Julgamento da Etapa I - Prova de Conceito (Doc Sei.148469150 ) declarou o sistema da Recorrente como inapto, com fundamento, dentre outros, na ausência de evidência essencial (DSE 09/2025) na sessão de refazimento, o que inviabilizou a aferição da conformidade exigida.\nII. DECLARAÇÃO DE FRACASSO DO CERTAME\n1. Considerando o resultado do julgamento acima, e diante da inexistência de licitante aprovada na Prova de Conceito, DECLARO FRACASSADA a Licitação nº 001/25, por não remanescer proposta apta ao prosseguimento do certame.\n2. Encaminhe-se à Presidência da COPEL para as demais providências necessárias.\n3. PUBLIQUE-SE.",
+  "tipo": "ato",
+  "titulo": "Decisão de Recurso e Declaração de Certame Fracassado.",
+  "unidade": "SUJUR/Copel",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?TO3slCw0iAKzDpEKiKPNWRrQDHuNRJXn9wm7l1Kt5fpJhdWHyM0eltaS-nHJMCowLq0blMt1O1BF8xXJM1qeAMdrXvBaZuLeGhR02birKecHEafTc63y2_gMQnJOyahg",
+  "url_pdf": null,
+  "valor": null
+}

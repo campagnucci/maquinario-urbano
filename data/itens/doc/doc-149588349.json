@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Está no radar porque o contrato inclui cadastro de animais em um sistema público de dados, o que envolve informações de tutores, mas o efeito tecnológico é limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura contratou uma clínica veterinária para castrar cães e gatos de graça e colocar microchip neles. Cada animal é cadastrado no sistema municipal de controle de animais (SICAD).",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:05-03:00",
+  "data": "2026-01-20",
+  "documento": "149588349",
+  "edicao": "Ano 71 / 15 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistema de informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149588349",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato · doc. 149588349 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo nº 6018.2025/0142201-7 - Extrato do Termo de Contrato nº 023/2026/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde / Coordenadoria de Saúde e Proteção ao Animal Doméstico (COSAP) / Coordenadoria de Vigilância em Saúde - COVISA. Data de Assinatura: 19/01/2026. Contratada: CENTRO VETERINARIO BROOKLIN LTDA. e CNPJ: 08.266.534/0001-76. Vigência: 19/01/2026 a 19/01/2027. Objeto: Promover gratuitamente à população de todas as regiões do Município de São Paulo ações de esterilização cirúrgica de cães e gatos encaminhados pela Prefeitura, no próprio estabelecimento, e a identificação por microchip com o devido cadastro no Sistema de Identificação e Controle de Animais Domésticos (SICAD), ou sistema de informação similar que venha a ser implantado pela Prefeitura, em todos os animais atendidos (excetuando os já identificados) e orientação quanto à guarda responsável e zoonoses de importância em saúde pública, sem caráter de exclusividade, de acordo com as diretrizes definidas pela Coordenadoria de Saúde e Proteção ao Animal Doméstico (COSAP), em parceria com a Divisão de Vigilância de Zoonoses (DVZ) da Coordenadoria de Vigilância em Saúde (COVISA) E Unidades de Vigilância em Saúde (UVIS). Modalidade de Licitação: Inexigibilidade nº 109/2025. Fundamento Legal: nos termos do art. 74, inciso IV da Lei Federal 14.133/21 e alterações posteriores. Dotação Orçamentária: 84.22.10.304.3003.2522.3.3.90.39.00.00.1.500.9001.0. Valor Total: R$ 96.000,00 (noventa e seis mil reais). Número da Nota de Empenho: 143.443/2025 no valor de R$ 8.000,00 (oito mil reais).",
+  "tipo": "ato",
+  "titulo": "Processo nº 6018.2025/0142201-7 - Extrato do Termo de Contrato nº 023/2026/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde / Coordenadoria de Saúde e Proteção ao Animal Doméstico (COSAP) / Coordenadoria de Vigilância em Saúde - COVISA. Data de Assinatura: 19/01/2026. Contratada: CENTRO V",
+  "unidade": "Núcleo de Celebração e Acompanhamento de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?vGSpd8WjDny9QI3NhvNsCvIRqlm0l0tJvupgcBRF00VqnW2aHrpaKf69ZqZ8R0F6SmJX5kLexlzoFXCwBlq2ai1erg3HFfzlER-mEmH60oTSaHccSUK3hscXdJeoU8hE",
+  "url_pdf": null,
+  "valor": null
+}

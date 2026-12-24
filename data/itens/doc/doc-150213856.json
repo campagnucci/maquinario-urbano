@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Trata de manutenção de câmeras de vigilância pagas pela prefeitura, o que entra no radar mesmo sendo um ato de baixo impacto e apenas orçamentário.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Subprefeitura Penha mantém um contrato para instalar e consertar o sistema de câmeras de segurança (CFTV) da região, com materiais e mão de obra da empresa Zorg Telecom. Este despacho apenas troca a dotação orçamentária que paga esse serviço.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:41-03:00",
+  "data": "2026-01-30",
+  "documento": "150213856",
+  "edicao": "Ano 71 / 25 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150213856",
+  "orgao_autor": "Subprefeitura Penha",
+  "referencia": "Despacho · doc. 150213856 · Subprefeitura Penha",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "INTERESSADO: Subprefeitura Penha\nASSUNTO: SEI 6048.2025/0001687-6 - Cotação Eletrônica de nº 0011/2025\nOBJETO: Prestação de Serviços de Instalação e Manutenção Preventiva e Corretiva, de Sistema CFTV (Circuito Fechado de Televisão), com fornecimento de materiais, equipamentos e mão de obra para a Subprefeitura Penha.\nI - DESPACHO:\n1. No exercício da competência a mim atribuída pela Lei nº 13.399/02, e considerando os elementos constantes dos autos, especialmente as informações prestadas por SUB-PE/CAF/SF sob SEI 150144301, e com base no Art. 136, da Lei Federal 14.133/2021, AUTORIZO o apostilamento do contrato, firmado com a empresa Zorg Telecom Comércio e Serviços de Telecomunicações Ltda, inscrita no CNPJ/MF sob nº 09.601.195/0001-08, cujo objeto é a Prestação de Serviços de Instalação e Manutenção Preventiva e Corretiva, de Sistema CFTV (Circuito Fechado de Televisão), com fornecimento de materiais, equipamentos e mão de obra para a Subprefeitura Penha, para fazer constar que as despesas passaram a onerar a dotação orçamentária nº 61.10.15.122.4001.2100.33903900.00.1.500.9001.0.\n2. PUBLIQUE-SE",
+  "tipo": "ato",
+  "titulo": "Prestação de Serviços de Instalação e Manutenção Preventiva e Corretiva, de Sistema CFTV (Circuito Fechado de Televisão), com fornecimento de materiais, equipamentos e mão de obra para a Subprefeitura Penha.",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?SziB8EgjiigTzn9fYKGE8MVE7otIBudHue7MpVQrpx7ItqBgiRXU_oCXPR2V7Kb4DNLN_QgTBjzUQz6aIiuq8FYmr6gzAt1Hu3ya6TDap1t7ChKSaI9UUpX0ExK7Ylsy",
+  "url_pdf": null,
+  "valor": null
+}

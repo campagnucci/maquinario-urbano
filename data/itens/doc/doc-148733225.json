@@ -1,0 +1,49 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de equipamento de informática de rotina, sem vigilância, dados pessoais ou sistemas novos, então tem pouco impacto para quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Companhia de Engenharia de Tráfego contratará, por 60 meses, uma empresa para alugar, instalar, trocar e dar suporte a computadores e notebooks. O esclarecimento ajusta regras do edital, como aceitar documentos em inglês e considerar processadores mais novos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:26:28-03:00",
+  "data": "2026-01-02",
+  "documento": "148733225",
+  "edicao": "Ano 71 / 1 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "computador*",
+      "suporte tecnico",
+      "base de dados",
+      "notebook*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-148733225",
+  "orgao_autor": "Companhia de Engenharia de Tráfego",
+  "original": {
+    "texto": "Principal\nEspecificação de Outras\nResposta Esclarecimento 02 PGE 12/2025\nSíntese (Texto do Despacho)\nEXPEDIENTE Nº 086/25 MODALIDADE: PREGÃO ELETRÔNICO Nº 012/2025 CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE OUTSOURCING DE COMPUTADORES E NOTEBOOKS, ABRANGENDO O FORNECIMENTO, INSTALAÇÃO, SUBSTITUIÇÃO, MANUTENÇÃO E SUPORTE TÉCNICO DOS EQUIPAMENTOS, PELO PERÍODO DE 60 (SESSENTA) MESES. ESCLARECIMENTO Nº 02 QUESTIONAMENTOS: SOBRE AS CONDIÇÕES EDITALÍCIAS 1. No Edital, item 11.7, foi informado: ?? 11.7. Todo e qualquer documento apresentado em língua estrangeira deverá estar acompanhado da respectiva tradução para o idioma pátrio, feita por tradutor público juramentado. ?? Levando em consideração de que os principais fabricantes de computadores, notebooks e monitores são globais, e de que suas documentações oficiais (certificados, manuais e documentos de comprovações), são originais da língua inglesa, entendemos que para os casos em que não haja documentação em português, serão aceitos os documentos que estiverem em inglês. Está correto o nosso entendimento? SOBRE AS ESPECIFICAÇÕES TÉCNICAS 2. Referente ao 1.1 Desktop tipo I com um monitor; Considerando a evolução tecnológica dos processadores Intel, destacamos que os novos modelos Intel Ultra de 2ª geração apresentam arquitetura significativamente superior à 14ª geração, com melhorias em eficiência energética, integração de NPU para cargas de IA e desempenho geral em benchmarks corporativos. Ressaltamos ainda, que, embora esses processadores adotem um novo padrão com 14 núcleos e 14 threads, essa configuração reflete uma mudança estratégica da Intel, priorizando núcleos de alto desempenho e recursos avançados em detrimento da contagem tradicional de threads. Diante do exposto, entendemos que a exigência de \"mínimo de 20 threads\" deve ser interpretada com base no desempenho efetivo, e não apenas na quantidade de threads, visto que os novos processadores entregam resultados superiores em testes como SPECint, PCMark e cargas corporativas reais. Entendemos que ao considerar que processadores com 14 núcleos e 14 threads, pertencentes à nova linha Intel Ultra de segunda geração (a última lançada), atende de forma superior os requisitos de desempenho originalmente especificados (20 threads). Nosso entendimento está correto? RESPOSTAS: Senhores, Em atenção ao e-mail da empresa interessada em participar do Pregão Eletrônico em referência, consultamos a área técnica e temos a informar o que segue: 1 - O item 11.7 deverá ser atendimento conforme solicitado. 2 - Devido a velocidade que ocorre no desenvolvimento dos processadores, as novas gerações de 14 threads apresentam similar ou superior performance aos de 20 threads, podendo ser fornecido o proposto desde que obtenham um desempenho, igual ou superior a 23.000 (vinte e três mil) pontos (sem overclock) tendo como referência a base de dados Passmark CPU Mark. GSP, 30/12/2025.Gerente de Suprimentos\nData de Publicação\n02/01/2026",
+    "titulo": "EXPEDIENTE Nº 086/25 MODALIDADE: PREGÃO ELETRÔNICO Nº 012/2025 CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE OUTSOURCING DE COMPUTADORES E NOTEBOOKS, ABRANGENDO O FORNECIMENTO, INSTALAÇÃO, SUBSTITUIÇÃO, MANUTENÇÃO E SUPORTE TÉCNICO DOS EQUIPAMENTOS, PELO PERÍODO DE 60 (SESSENTA) M"
+  },
+  "referencia": "Outras (NP) · doc. 148733225 · Companhia de Engenharia de Tráfego",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nResposta Esclarecimento 02 PGE 12/2025\nSíntese (Texto do Despacho)\nEXPEDIENTE Nº 086/25 MODALIDADE: PREGÃO ELETRÔNICO Nº 012/2025 CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE OUTSOURCING DE COMPUTADORES E NOTEBOOKS, ABRANGENDO O FORNECIMENTO, INSTALAÇÃO, SUBSTITUIÇÃO, MANUTENÇÃO E SUPORTE TÉCNICO DOS EQUIPAMENTOS, PELO PERÍODO DE 60 (SESSENTA) MESES. ESCLARECIMENTO Nº 02 QUESTIONAMENTOS: SOBRE AS CONDIÇÕES EDITALÍCIAS 1. No Edital, item 11.7, foi informado: ?? 11.7. Todo e qualquer documento apresentado em língua estrangeira deverá estar acompanhado da respectiva tradução para o idioma pátrio, feita por tradutor público juramentado. ?? Levando em consideração de que os principais fabricantes de computadores, notebooks e monitores são globais, e de que suas documentações oficiais (certificados, manuais e documentos de comprovações), são originais da língua inglesa, entendemos que para os casos em que não haja documentação em português, serão aceitos os documentos que estiverem em inglês. Está correto o nosso entendimento? SOBRE AS ESPECIFICAÇÕES TÉCNICAS 2. Referente ao 1.1 Desktop tipo I com um monitor; Considerando a evolução tecnológica dos processadores Intel, destacamos que os novos modelos Intel Ultra de 2ª geração apresentam arquitetura significativamente superior à 14ª geração, com melhorias em eficiência energética, integração de NPU para cargas de IA e desempenho geral em benchmarks corporativos. Ressaltamos ainda, que, embora esses processadores adotem um novo padrão com 14 núcleos e 14 threads, essa configuração reflete uma mudança estratégica da Intel, priorizando núcleos de alto desempenho e recursos avançados em detrimento da contagem tradicional de threads. Diante do exposto, entendemos que a exigência de \"mínimo de 20 threads\" deve ser interpretada com base no desempenho efetivo, e não apenas na quantidade de threads, visto que os novos processadores entregam resultados superiores em testes como SPECint, PCMark e cargas corporativas reais. Entendemos que ao considerar que processadores com 14 núcleos e 14 threads, pertencentes à nova linha Intel Ultra de segunda geração (a última lançada), atende de forma superior os requisitos de desempenho originalmente especificados (20 threads). Nosso entendimento está correto? RESPOSTAS: Senhores, Em atenção ao e-mail da empresa interessada em participar do Pregão Eletrônico em referência, consultamos a área técnica e temos a informar o que segue: 1 - O item 11.7 deverá ser atendimento conforme solicitado. 2 - Devido a velocidade que ocorre no desenvolvimento dos processadores, as novas gerações de 14 threads apresentam similar ou superior performance aos de 20 threads, podendo ser fornecido o proposto desde que obtenham um desempenho, igual ou superior a 23.000 (vinte e três mil) pontos (sem overclock) tendo como referência a base de dados Passmark CPU Mark. GSP, 30/12/2025.Gerente de Suprimentos\nData de Publicação\n02/01/2026",
+  "tipo": "ato",
+  "titulo": "Expediente nº 086/25 modalidade: pregão eletrônico nº 012/2025 contratação de empresa especializada na prestação de serviços de outsourcing de computadores e notebooks, abrangendo o fornecimento, instalação, substituição, manutenção e suporte técnico dos equipamentos, pelo período de 60 (sessenta) m",
+  "unidade": "Departamento de Aquisição de Bens e Serviços Especializados",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?NMrOqdJsaTcwAWWct-m9DTGC5KepoVuW-GJKJoWdN6wj3rvW2qnMf8kSv37oYUxdhdVMNho-Kg9jCUTfSdRPF5BF_GZHa8lCk6RVTe2N1dRqy898JXeTDhd6DfUnjG-s",
+  "url_pdf": null,
+  "valor": null
+}

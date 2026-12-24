@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Há uso de automação por robôs na rotina interna de processos fiscais, mas o efeito é limitado e restrito à tramitação interna, sem dados pessoais da população nem mudança de serviço.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda designou uma servidora para criar e manter robôs que automatizam a inserção de documentos em processos eletrônicos (SEI) de operações fiscais. A medida vale de janeiro a fevereiro de 2026 e não altera direitos de quem vive na cidade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:31-03:00",
+  "data": "2026-01-28",
+  "documento": "150092906",
+  "edicao": "Ano 71 / 22 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "automatizad*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150092906",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Portaria · doc. 150092906 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Departamento de Fiscalização de Imunidades, Isenções e Serviços\nPORTARIA SF/DEFIS nº 05, de 27 de janeiro de 2026\nDesigna Assistente Administrativa de Gestão (AAG) para a execução de atividade enquadrada no subitem 4.26 da tabela constante do Anexo Único da Portaria SF nº 298, de 26 de outubro de 2018.\nO DIRETOR DO DEPARTAMENTO DE FISCALIZAÇÃO DE IMUNIDADES, ISENÇÕES E SERVIÇOS, no uso de suas atribuições legais,\nRESOLVE:\nArt. 1º Designar a Assistente Administrativa de Gestão - AAG Rosana Ressa Aguiar Ambrosio (RF nº 922.087-9), lotada no Gabinete do Departamento de Fiscalização de Imunidades, Isenções e Serviços, sem prejuízo quanto ao cumprimento da jornada de trabalho em regime de teletrabalho, para realizar as seguintes atividades:\n·Inserção automatizada de documentos para instrução dos processos SEI referente às operações fiscais em andamento em DEFIS-G;\n·Automação de tarefas (robôs): desenvolvimento, implementação e manutenção;\n·Execução de outras atividades correlatas às mencionadas.\nArt. 2º As atividades descritas no artigo 1º possuem um grau de complexidade para sua execução notadamente desproporcional à pontuação estabelecida nos itens previstos na tabela constante do Anexo Único da Portaria SF nº. 298, de 26 de outubro de 2018, enquadrando-se, por conseguinte, no item 4.26 da referida tabela;\nArt. 3º Para fins de avaliação da produtividade da servidora no Regime de Teletrabalho, conforme previsto no artigo 3º, § 2º da Portaria SF n º 184, de 23 de setembro de 2020, a produtividade da servidora designada nos termos do artigo 1º será calculada pela pontuação prevista no subitem 4.26.1 da tabela constante do Anexo Único da Portaria SF nº. 298, de 26 de outubro de 2018;\nArt. 4º Esta Portaria entrará em vigor na data da sua publicação, produzindo efeitos no período de 01 de janeiro de 2026 a 28 de fevereiro de 2026.",
+  "tipo": "ato",
+  "titulo": "Departamento de Fiscalização de Imunidades, Isenções e Serviços",
+  "unidade": "Departamento de Fiscalização de Imunidades, Isenções e Serviços",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?FRJTIYLncPTn_b0MhD2L4XNiRoOC0QhFbVE8PTKu9UdHWDC6RXJRSxKyKiSmGTSWcLJ1V3vSU-D5Ro03u_iSvT_S8amgAqonA9FVJiHdBTd1i7Yatl5GSME9G8BA_xUV",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de conectividade de rotina pelo poder público, de valor modesto (R$ 142,4 mil) e sem efeito direto sobre dados ou serviços da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou a Algar Telecom por 36 meses para dar internet rápida e reserva de conexão ao próprio órgão. O serviço é de infraestrutura interna e não muda o atendimento a quem vive na cidade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:22-03:00",
+  "data": "2026-01-26",
+  "documento": "149925313",
+  "edicao": "Ano 71 / 19 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "banda larga"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149925313",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Outras (NP) · doc. 149925313 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO DE TERMO DE CONTRATO\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO - CONTRATO Nº 04/2026 - CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO - CONTRATADA: ALGAR TELECOM S/A - CNPJ: 71.208.516/0001-74 - OBJETO DO CONTRATO: Contratação de Link IP Dedicado, com dupla abordagem de acesso, de uso ilimitado para serviço de acesso IP à Internet, com taxa de transmissão efetiva simétrica de 1Gbps (um Gigabit por segundo), redundância de acesso, fornecimento imediato de 06 (seis) endereços válidos contíguos (IPv4/29), fornecimento de 01 (um) bloco IPv6/60, serviço de proteção contra ataques de negação de serviço (AntiDDoS) e Link de Internet Banda Larga ADSL de 500Mbps. - VALOR CONTRATUAL: R$ 142.400,00 - DOTAÇÃO: 10.10.01.126.4002.2818.3390.4000 - PROCESSO TC/011436/2025 - PRAZO DE VIGÊNCIA: 36 (trinta e seis) meses - DATA DA ASSINATURA: 21/01/2026\nData de Publicação\n26/01/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO - CONTRATO Nº 04/2026 - CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO - CONTRATADA: ALGAR TELECOM S/A - CNPJ: 71.208.516/0001-74 - OBJETO DO CONTRATO: Contratação de Link IP Dedicado, com dupla abordagem de acesso, de uso ilimitado para serviço de acesso IP à",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5dzscLqDyIjpC855_1gpNnRTmB_ttj0BYgwbTTJ1PPKBzgpW5K-Lq1OdbYCTDy5dEtDu3rSupP69B7YaAnwlLR7yfuj-tvLZxDNiawfg5sZ540eC2GoGb0T3dXQtPucG",
+  "url_pdf": null,
+  "valor": null
+}

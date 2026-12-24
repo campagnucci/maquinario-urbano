@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Tem componente tecnológico (plataforma digital contratada pela prefeitura para compras internas), mas não muda direitos nem dados dos cidadãos, por isso a relevância é baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Gestão abriu uma licitação para contratar uma empresa que operará um almoxarifado virtual: a prefeitura pede materiais de consumo por uma plataforma digital e a empresa entrega nos órgãos. Também foi criada uma comissão para avaliar uma prova de conceito dessa plataforma.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:28-03:00",
+  "data": "2026-01-27",
+  "documento": "149967047",
+  "edicao": "Ano 71 / 20 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149967047",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho Autorizatório de Abertura de Licitação · doc. 149967047 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório de Abertura de Licitação",
+  "texto": "Processo: 6013.2025/0002354-5\nINTERESSADOS: Secretaria Municipal Gestão - SEGES e Unidades participantes.\nASSUNTO: Registro de Preços para formalização de Ata de Registro de Preços para a prestação de serviços de Almoxarifado Virtual Municipal (AVM).\nDESPACHO\nI - À vista dos elementos contidos no presente processo, tendo em vista a manifestação da assessoria jurídica desta Pasta em doc. SEI 148058275 , com fundamento na Lei Federal nº 14.133/2021, nos Decreto Municipal nº 62.100/2022 e Decreto nº 62.208/2023, no exercício da competência a mim delegada, pelo artigo 4º, Inciso I alínea \"b\" da Portaria SEGES nº 110/2024, APROVO o Edital e seus anexos em doc. SEI 149839136, bem como, AUTORIZO a abertura de licitação, na modalidade PREGÃO, por meio eletrônico, para registro de preços visando a contratação de serviços continuados de outsourcing para operação de almoxarifado virtual visando ao fornecimento de materiais de consumo para uso imediato, por intermédio de plataforma tecnológica disponibilizada pela CONTRATADA, sob demanda, e com entrega porta a porta nos endereços dos órgão/unidades usuários dos serviços, localizadas no Município de São Paulo.\nII - Para o processamento do certame, face a delegação prevista no artigo 4º, inciso I, alínea \"c\", da Portaria nº Portaria SEGES nº 110/2024, DESIGNO o servidor, senhor YURI HENRIQUE SILVA - R.F. 940.305-1, a qual irá exercer a função de pregoeiro e indicar posteriormente sua equipe de apoio, e DESIGNO os servidores abaixo, para fazerem parte da Comissão de Avaliação da Prova de Conceito - PoC:\na) Davi Giugno - RF: 838.389-8;\nb) Gabriel Torturete Greco - RF: 849.017.1;\nc) Ícaro da Silva Prates - RF: 770.854.8;\nd) Marcus Vinicius Ferreira da Cunha Casaco - RF: 854.996-6;\ne) Rafael da Matta - RF: 812.108.7.\nIII - Publiquem os itens I e II.\nIV - Após, remetam-se os autos à SEGES/COBES/DPAC/DL para prosseguimento.",
+  "tipo": "ato",
+  "titulo": "Registro de Preços para formalização de Ata de Registro de Preços para a prestação de serviços de Almoxarifado Virtual Municipal (AVM).",
+  "unidade": "Coordenadoria de Gestão de Bens e Serviços",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?DW3oCGOyGqAVrfYzM__E7-L6BHOdXCwTKt7iTypT8OwI8034q95lZdqMs9adYH-TWae6wLPSSL38kr1V2DanelttGjdgywRFDR97a6YzkF90SNvbuX2Rtg2i9XTOhGAQ",
+  "url_pdf": null,
+  "valor": null
+}

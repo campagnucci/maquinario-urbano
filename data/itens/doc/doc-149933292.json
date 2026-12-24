@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata da rescisão de um contrato de tecnologia de segurança de dados da prefeitura, com devolução de valor alto e impacto na proteção de informações.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A PRODAM, empresa de tecnologia da prefeitura, anulou partes de um contrato de criptografia de bancos de dados e encerrou o contrato por culpa da empresa contratada. A empresa terá de devolver quase R$ 9 milhões e pagar multa.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:31-03:00",
+  "data": "2026-01-28",
+  "documento": "149933292",
+  "edicao": "Ano 71 / 22 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "suporte tecnico",
+      "Prodam",
+      "base de dados"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149933292",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "referencia": "Despacho · doc. 149933292 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Processo SEI 7010.2025/0011847-0: A EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A, por intermédio de sua Diretoria colegiada, acolhendo como fundamentação o Parecer Jurídico GPJ nº 005/2026, no uso das atribuições conferidas pelo Estatuto Social, torna pública a decisão unânime de não acolhimento da Defesa prévia apresentada pela empresa ARS TECNOLOGIA SERVIÇOS E CONSULTORIA LTDA, inscrita no CNPJ sob nº 04.189.909/0001-90, com as consequentes determinações a seguir diante das ilegalidades verificadas na execução do Contrato Administrativo CO-07.10/2022:\na) Com fundamento nas Súmulas 346 e 473 do STF (poder de autotutela da Administração Pública) e art. 48-B Lei Municipal n. 14.141/16, tornar nulos todos os aceites nos quais constatados vícios, porque nulos de pleno direito, no tocante aos itens do Termo de Referência apontados pela área técnica:\nItem 3 do Termo de Referência - Criptografia de Registos em Bancos de Dados via Aplicações Web;\nItem 4 do Termo de Referência - Criptografia para Compartilhamento Seguro de Base de Dados;\nItem 8 do Termo de Referência - Manutenção, Suporte Técnico e Garantia para Criptografia de Registos em Bancos de Dados via Aplicações Web;\nItem 9 do Termo de Referência - Manutenção, Suporte Técnico e Garantia para Criptografia de Compartilhamento Seguro de Base de Dados;\nb) RESCISÃO do Contrato Administrativo CO-07.10/2022 por culpa da contratada consoante a Cláusula 11.1 do Contrato, no tocante aos itens em utilização atualmente pela PRODAM, a saber: as licenças de Console de Gerenciamento de Chaves Criptográfica, Criptografia para Sistemas de Arquivos de Servidores e Serviço de Operação Assistida (referentes aos itens 1,2 e 12 do Termo de Referência) com aplicação consequente da MULTA previsa na Cláusula 10.1, “c” do referido instrumento;\nc) Devolução do montante de R$ 8.999.456,67 (oito milhões novecentos e noventa e novel mil quatrocentos e cinquenta e seis reais e sessenta e sete centavos) em 10 (dez) dias úteis, a título de reparação civil, sob pena de cobrança judicial.\nAs demais penalidades mencionadas na Notificação Extrajudicial NE n.16/25 serão decididas oportunamente.\nTudo com fulcro no Regulamento Interno de Licitações e Contratos da PRODAM bem como na Lei Federal n. 13.303/16, valendo esclarecer que fica assegurado à empresa apenada o direito de exercer a ampla defesa e o contraditório, por meio de recurso administrativo ao Conselho de Administração no prazo de 15 (quinze) dias úteis, nos termos do art. 48-B, inciso VI, da Lei Municipal n. 14.141/2006.\nFRANCISCO FORBES\nDiretor-Presidente\nTHIAGO HENRIQUE SCARABELLO BIROCCHI\nDiretor de Infraestrutura e Tecnologia\nLUCIANO FELIPE DE PAULA CAPATO\nDiretor de Administração e Finanças\nTIAGO MIGUEL DA SILVA LUZ\nDiretor de Relacionamento e Inteligência de Mercado\nSIDNEY TOBIAS DE SOUZA\nDiretor de Participação",
+  "tipo": "ato",
+  "titulo": "a) Com fundamento nas Súmulas 346 e 473 do STF (poder de autotutela da Administração Pública) e art. 48-B Lei Municipal n. 14.141/16, tornar nulos todos os aceites nos quais constatados vícios, porque nulos de pleno direito, no tocante aos itens do Termo de Referência apontados pela área técnica:",
+  "unidade": "Gerência de Governança Corporativa",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Vlv_M4qfjgg-G1XIsp5JHYqi_MAMF3cQ1OoZPaxxIgSwLRalAXaG4ajUjBKJjF0VtH6kJ7klybGA_73Uex2avVZnNI4hY5oDNLZQYOqWC0NjuRdJotkGVjyGqAjNT7xf",
+  "url_pdf": null,
+  "valor": null
+}

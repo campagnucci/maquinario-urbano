@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de um contrato de software de gestão de saúde que atende o público, e a suspensão pode afetar o funcionamento desse sistema por três meses.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde autorizou uma pausa de três meses no contrato de suporte do WINHOSP, sistema de gestão usado em unidades de saúde administradas por Organizações Sociais. Durante a suspensão, a empresa contratada não presta o suporte a esse software.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:26:59-03:00",
+  "data": "2026-01-16",
+  "documento": "146783909",
+  "edicao": "Ano 71 / 13 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-146783909",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho Autorizatório · doc. 146783909 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I. À vista dos elementos constantes do Processo SEI n° 6018.2024/0098084-7, em especial da manifestação do Setor de Contratos e da Assessoria Jurídica desta Pasta, as quais acolho como razão de decidir, no uso das atribuições que me são conferidas por Lei, com fundamento nos termos do art. 137, §2° da Lei nº 14.133/21, AUTORIZO o Aditamento Nº 01/2025 ao Termo de Contrato nº 012/2025/SMS-1/CONTRATOS (SEI 119092181), firmado com a empresa INPUT CENTER INFORMÁTICA LTDA, cujo objeto é a Contratação de serviços de terceiros objetivando sustentação e suporte de informática em software de gestão de saúde - WINHOSP nas dependências das Unidades de Saúde Municipal Administradas pelas Organizações de Sociais - OS, para fins de consignar a suspensão consensual da execução dos serviços pelo período de 3 (três) meses, a partir de 06/11/2025.\nIII. PUBLIQUE-SE.\nIV. Após, à SMS-1/CONTRATOS e à SMS/CTIC, para as providências necessárias e observância das recomendações contidas no Parecer SMS/AJ Nº 146783711.",
+  "tipo": "ato",
+  "titulo": "I. À vista dos elementos constantes do Processo SEI n° 6018.2024/0098084-7, em especial da manifestação do Setor de Contratos e da Assessoria Jurídica desta Pasta, as quais acolho como razão de decidir, no uso das atribuições que me são conferidas por Lei, com fundamento nos termos do art. 137, §2° ",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?C2K4VzwGBMTXyrWbYTLIcc8ZflVsPfWV0P-Gmcq6o4LGbd_dQgozW8-D5uLtUW3PkQajDU-7MV_5Xcb8ZmYL1lzd548DHpNBmRyvmIs5Xk5XrdDYCH8XhWDC9Bv6MSch",
+  "url_pdf": null,
+  "valor": null
+}

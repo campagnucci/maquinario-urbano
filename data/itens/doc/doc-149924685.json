@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É compra pública de conectividade, tema do observatório, mas trata de internet de escritório sem efeito sobre dados, vigilância ou serviços ao cidadão.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou a Telefônica por 36 meses para dar acesso à internet ao órgão, com link de 1 Gbps e conexão extra de reserva. O valor total é de R$ 122 mil, um gasto de rotina com infraestrutura de rede.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:22-03:00",
+  "data": "2026-01-26",
+  "documento": "149924685",
+  "edicao": "Ano 71 / 19 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "banda larga"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149924685",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Outras (NP) · doc. 149924685 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO DE TERMO DE CONTRATO\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO - CONTRATO Nº 03/2026 - CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO - CONTRATADA: TELEFONICA BRASIL S.A - CNPJ: 02.558.157/0001-62 - OBJETO DO CONTRATO: Contratação de Link IP Dedicado, com dupla abordagem de acesso, de uso ilimitado para serviço de acesso IP à Internet, com taxa de transmissão efetiva simétrica de 1Gbps (um Gigabit por segundo), redundância de acesso, fornecimento imediato de 06 (seis) endereços válidos contíguos (IPv4/29), fornecimento de 01 (um) bloco IPv6/60, serviço de proteção contra ataques de negação de serviço (AntiDDoS) e Link de Internet Banda Larga ADSL de 500Mbps. - VALOR CONTRATUAL: R$ 122.466,24 - DOTAÇÃO: 10.10.01.126.4002.2818.3390.4000 - PROCESSO TC/011436/2025 - PRAZO DE VIGÊNCIA: 36 (trinta e seis) meses - DATA DA ASSINATURA: 23/01/2026.\nData de Publicação\n26/01/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO - CONTRATO Nº 03/2026 - CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO - CONTRATADA: TELEFONICA BRASIL S.A - CNPJ: 02.558.157/0001-62 - OBJETO DO CONTRATO: Contratação de Link IP Dedicado, com dupla abordagem de acesso, de uso ilimitado para serviço de acesso ",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?PtQj7FK2RvvW1yhA7t4zc5H6zomnS1HOxk840BQXLu_6XwB_oZPYLdc9I3F-_gMgzE-7ciHAaZm3Ks7v6xMbMdNUTH7agehFE9Lhl1wfIHgRgRVyZq0ez5ByytTvSpPf",
+  "url_pdf": null,
+  "valor": null
+}

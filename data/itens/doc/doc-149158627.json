@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software pela prefeitura que muda como um órgão de saúde gerencia e presta contas de recursos, embora sem impacto direto sobre dados pessoais ou serviços ao público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde vai testar, em 16/01/2026, um sistema de nuvem para controlar os financiamentos internacionais do órgão. A empresa que vencer a licitação precisa comprovar antes que o programa funciona.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:26:44-03:00",
+  "data": "2026-01-12",
+  "documento": "149158627",
+  "edicao": "Ano 71 / 9 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149158627",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "COMUNICADO AGENDAMENTO DE PROVA DE CONCEITO\nPROCESSO Nº 6018.2024/0116317-6\nPREGÃO ELETRÔNICO: 91220/2025/SMS.G\nOBJETO: CONTRATAÇÃO DE EMPRESA PARA DISPONIBILIZAÇÃO DE SISTEMA PARA GESTÃO DE FINANCIAMENTOS INTERNACIONAIS NO MODELO DE SOFTWARE COMO SERVIÇO - SAAS.\nI. Comunicamos aos interessados no certame supramencionado, que está AGENDADA para 16/01/2026 às 10h00min, a Prova de Conceito nos termos do item 12 e do item 10.4 do Anexo II - Especificações técnicas e condições de execução, conforme informação da área técnica em documento SEI 149005113.",
+    "titulo": "CONTRATAÇÃO DE EMPRESA PARA DISPONIBILIZAÇÃO DE SISTEMA PARA GESTÃO DE FINANCIAMENTOS INTERNACIONAIS NO MODELO DE SOFTWARE COMO SERVIÇO - SAAS."
+  },
+  "referencia": "Comunicado · doc. 149158627 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "COMUNICADO AGENDAMENTO DE PROVA DE CONCEITO\nPROCESSO Nº 6018.2024/0116317-6\nPREGÃO ELETRÔNICO: 91220/2025/SMS.G\nOBJETO: CONTRATAÇÃO DE EMPRESA PARA DISPONIBILIZAÇÃO DE SISTEMA PARA GESTÃO DE FINANCIAMENTOS INTERNACIONAIS NO MODELO DE SOFTWARE COMO SERVIÇO - SAAS.\nI. Comunicamos aos interessados no certame supramencionado, que está AGENDADA para 16/01/2026 às 10h00min, a Prova de Conceito nos termos do item 12 e do item 10.4 do Anexo II - Especificações técnicas e condições de execução, conforme informação da área técnica em documento SEI 149005113.",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa para disponibilização de sistema para gestão de financiamentos internacionais no modelo de software como serviço - SAAS.",
+  "unidade": "Comissão Permanente de Licitação-5",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?QID_1TVrTkKVyJC31j1-egvt0qcXv43wEVfjb5iRTyV5C1OdABiqJw5Y7e4DyPe0N4rNEJOlDjmKuo7cZcBOLV_1gH_TbNoQk56PK6OdCZUF7btf6AuniXOhP8-c8OOl",
+  "url_pdf": null,
+  "valor": null
+}

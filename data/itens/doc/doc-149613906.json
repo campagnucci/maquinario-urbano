@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T18:30:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra de TI da prefeitura, mas se trata de manutenção de infraestrutura de rotina e de um apostilamento que só altera a dotação orçamentária, sem efeito direto sobre direitos ou dados das pessoas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda ajustou o contrato de manutenção de um datacenter (sala-cofre) contratado da empresa Green4T. O ajuste trata apenas da dotação orçamentária, sem mudança de serviço.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T18:27:05-03:00",
+  "data": "2026-01-20",
+  "documento": "149613906",
+  "edicao": "Ano 71 / 15 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "datacenter"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-149613906",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 149613906 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nTERMO DE APOSTILAMENTO\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE APOSTILAMENTO 04 AO CONTRATO SF 14/2021 PROCESSO: 6017.2020/0033249-4 OBJETO: Serviço de Manutenção preventiva e corretiva de um datacenter do tipo Sala Cofre certificado por Organismo Certificador Independente acreditado pelo INMETRO conforme norma ABNT NBR 15.247 e NBR 60.529, incluindo toda a infraestrutura auxiliar necessária para sua operação segura e contínua por 36 meses. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: GREEN4T SOLUÇÕES TI LTDA - CNPJ n° 03.698.620/0005-68 OBJETO DO APOSTILAMENTO: Dotação orçamentária DATA DA ASSINATURA: 19/01/2026 Termo de Apostilamento assinado (149516159).\nAnexo I (Número do Documento SEI)\n149516159\nData de Publicação\n20/01/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE APOSTILAMENTO 04 AO CONTRATO SF 14/2021 PROCESSO: 6017.2020/0033249-4 OBJETO: Serviço de Manutenção preventiva e corretiva de um datacenter do tipo Sala Cofre certificado por Organismo Certificador Independente acreditado pelo INMETRO conforme norma ABNT NBR 15.247 e NBR 60.529, ",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?7ajlppSeVo9icszTQWRmpkbBBJfbT1CZHHNHQgGXsEHL7pGFAYNBYLChM9bJuGSsVzvXNGRTXUr1TPxO-IuPyjCCQL83d74iN-dUdn-bqk1muAmRDZqhh-XpuVMylre4",
+  "url_pdf": null,
+  "valor": null
+}
