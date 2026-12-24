@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de compra e manutenção de software de gestão usado pelo poder público para planejar e fiscalizar obras, mas o efeito é limitado e o texto não detalha o uso de dados ou imagens.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura ajustou um contrato de empresa de tecnologia para fornecer e manter um sistema que monitora as pontes e viadutos da cidade. O ajuste deixa mais claras as tarefas de análise técnica e inspeção dessas obras, sem mudar o escopo.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:38-03:00",
+  "data": "2026-05-07",
+  "documento": "154796107",
+  "edicao": "Ano 71 / 111 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-154796107",
+  "orgao_autor": "Secretaria Municipal de Infraestrutura Urbana",
+  "referencia": "Despacho Autorizatório · doc. 154796107 · Secretaria Municipal de Infraestrutura Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Processo SEI nº 6022.2023/0001999-3\nInteressado: ARC COMÉRCIO CONSTRUÇÃO E ADMINISTRAÇÃO DE SERVIÇOS LTDA.\nAssunto: Reti-Ratificação para esclarecimento - Contrato n° 238/SIURB/23 - contratação de empresa de engenharia especializada em tecnologia da informação e integração de sistemas, para fornecimento, instalação e manutenção de solução de gestão e visão situacional das Obras de Arte Especiais (OAES) para a Secretaria Municipal de Infraestrutura Urbana e Obras da Prefeitura de São Paulo - SIURB.\nD E S P A C H O\nI - À vista dos elementos inseridos no presente processo, em especial as informações de SIURB/ATAJ no doc. SEI nº 154781421 e SIURB/OBRAS/NUCLEO-SP no doc. SEI nº 154700233, que adoto como complemento ao Termo de Referência, e considerando a necessidade de conferir maior clareza e detalhamento em relação ao objeto contratual, sem alteração de seu escopo, AUTORIZO a retificação do objeto do Contrato nº 238/SIURB/2023, para contemplar os ajustes indicados por SIURB/OBRAS/NUCLEO-SP, especialmente no que se refere a atividades de análise técnica especializada e inspeções visuais das Obras de Arte Especiais (OAEs), conforme detalhamento apresentado, ratificando os demais termos.\nII - Publique-se.\nIII - Encaminhe-se a SIURB/DAF/DL/NCON para as providências cabíveis quanto à formalização dos ajustes necessários.",
+  "tipo": "ato",
+  "titulo": "Reti-Ratificação para esclarecimento - Contrato n° 238/SIURB/23 - contratação de empresa de engenharia especializada em tecnologia da informação e integração de sistemas, para fornecimento, instalação e manutenção de solução de gestão e visão situacional das Obras de Arte Especiais (OAES) para a Sec",
+  "unidade": "Assessoria Técnica e Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?hQlA5MYphbS3bBbPZPZyiErDk5XAlgvLlOr_mkgmgeOf7xLUudOEsQffN9wATM4RxF-8tK4jila68_LQLKrWYjX7_WGHxiX6315-xTrtKKE-p241dDA9yU-G9qiVUvBE",
+  "url_pdf": null,
+  "valor": null
+}

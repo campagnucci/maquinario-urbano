@@ -1,0 +1,49 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É um relatório de pagamentos rotineiros, mas inclui contratos de TI da prefeitura (sistemas, suporte, licenças e datacenter) que vale acompanhar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda pagou em abril de 2026 contratos de tecnologia, como desenvolvimento e manutenção de sistemas, licenças Microsoft 365 e manutenção de um datacenter. Também há anulações de empenhos antigos do mesmo tipo.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:24-03:00",
+  "data": "2026-05-05",
+  "documento": "156701473",
+  "edicao": "Ano 71 / 109 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "software*",
+      "informatica",
+      "tecnologia da informacao",
+      "datacenter",
+      "data center",
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156701473",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Relatório · doc. 156701473 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Relatório",
+  "texto": "DEMONSTRATIVO DE EMPENHAMENTOS PROCESSADOS PELA ADMINISTRAÇÃO DO GABINETE DA SECRETARIA MUNICIPAL DA FAZENDA EM ABRIL DE 2026, DE ACORDO COM O ARTIGO 116 DA LEI ORGÂNICA DO MUNICÍPIO DE SÃO PAULO\nRelação de notas de empenho emitidas\nNOTA DE EMPENHO\nCREDOR\nOBJETO\nVALOR\n38227\nEDUARDO DE LIMA SOUZA\nAdiantamento inscrição \"Conference on Human Factors in Computing Systems\", de 13 a 17/04/2026, em Barcelona/Espanha\n9.845,67\n38557\nROSE CUSTODIO NOGUEIRA TULLY\nAdiantamento Pequenos Vultos referente a Abril de 2026.\n2.000,00\n38617\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP SA\nTC 41/2024 - Serviços de informação voltados para desenvolvimento, manutenção e sustentação\n2.667.617,62\n38636\nBASIS TECNOLOGIA DA INFORMACAO SA\nTC 15/2021 - Projeto e manutenção de softwares\n1.066.806,05\n38723\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP SA\nTC 51/2024 - Fase II - AII Serviços de desenvolvimento de software\n572.919,34\n38748\nEDUARDO DE LIMA SOUZA\nAdiantamento complementar inscrição \"Conference on Human Factors in Computing Systems\" de 13 a 17/04/2026 em Barcelona/Espanha\n12.397,48\n39526\nSANTISTA CONSERVACAO DE ELEVADORES LTDA\nServiços de manutenção preventiva e corretiva em plataforma elevatória\n5.340,00\n39842\nVSTP EDUCACAO SA\nAdiantamento inscrição \"13° Congresso Internacional de Compliance\", de 05 a 07/05/2026 em São Paulo\n28.800,00\n40574\nJONATHAN BARROS VITA\nJetons de conselheiros do CMT - Turma 2024/2026\n2.971,80\n40583\nSEMIRAMIS DE OLIVEIRA DURO\nJetons de conselheiros do CMT - Turma 2024/2026\n1.981,20\n40591\nMARINA VIEIRA DE FIGUEIREDO\nJetons de conselheiros do CMT - Turma 2024/2026\n1.981,20\n40600\nFABIO LEMOS CURY\nJetons de conselheiros do CMT - Turma 2024/2026\n2.971,80\n40609\nSARINA SASAKI MANATA\nJetons de conselheiros do CMT - Turma 2024/2026\n2.971,80\n40620\nMARCIO CESAR COSTA\nJetons de conselheiros do CMT - Turma 2024/2026\n2.971,80\n40628\nFATIMA PACHECO HAIDAR\nJetons de conselheiros do CMT - Turma 2024/2026\n2.971,80\n40634\nMICHELL PRZEPIORKA VIEIRA\nJetons de conselheiros do CMT - Turma 2024/2026\n1.981,20\n40637\nSILVIO LUIS DE CAMARGO SAIKI\nJetons de conselheiros do CMT - Turma 2024/2026\n2.971,80\n40643\nRAQUEL HARUMI IWASE\nJetons de conselheiros do CMT - Turma 2024/2026\n2.971,80\n40646\nEDUARDO DE PAIVA GOMES\nJetons de conselheiros do CMT - Turma 2024/2026\n1.981,20\n40694\nRUTI KAZUMI NAKAGAKI\nJetons de conselheiros do CMT - Turma 2024/2026\n990,60\n40703\nJAQUELINE DE PAULA LEITE ZANETONI\nJetons de conselheiros do CMT - Turma 2024/2026\n990,60\n40704\nVANESSA KAEDA BULARA DE ANDRADE\nJetons de conselheiros do CMT - Turma 2024/2026\n1.981,20\n41392\nINDRA BRASIL SOLUCOES E SERVICOS TECNOLOGICOS LTDA\nTC nº 37/2023 - suporte ao usuário\n6.433.075,44\n41401\nTHIAGO RUBIO SALVIONI\nAdiantamento inscrição curso \"Conselho Fiscal na Prática\", dias 12, 14, 19, 21 e 26/05/2026\n4.170,00\n41411\nBRASOFTWARE INFORMATICA LTDA\nTC 23/2024 - Até 31/12/2026 - Licença: Softwares Microsoft 365\n2.946.375,41\n41702\nDANILO COSTA NUNES ANDRADE LEITE\nAdiantamento inscrição curso \"Conselho Fiscal na Prática\", dias 12, 14, 19, 21 e 26/05/2026\n8.340,00\n41750\nTRANSQUERQUI LTDA\nTC 05/2025 - Locação de veículo de representação com motorista\n97.078,80\n41759\nTRANSQUERQUI LTDA\nTC 05/2025 - Locação de veículo com motorista - valores para pedágios/estacionamentos\n595,00\n42379\nGREEN4T SOLUCOES TI LTDA\nServiço de manutenção preventiva e corretiva de um datacenter tipo Sala Cofre\n489.029,17\n43291\nSUCESSO TECNOLOGIA E INFORMACAO LTDA\nCurso de inteligência aumentada com RAG, Graph RAG e Agentic RAG\n2.960,00\n44245\nANA CAROLINA PONTES\nAdiantamento inscrição \"Conferência Data & Analytics Summit\", dias 28 e 29/04/2026 em São Paulo\n11.975,00\n44635\nGREEN4T SOLUCOES TI LTDA\nTC 14/2021 - Manutenção preventiva e corretiva do Data Center\n174.816,69\n44934\nSUCESSO TECNOLOGIA E INFORMACAO LTDA\nCurso de Análise e Previsão de Séries Temporais com Inteligência Artificial\n1.129,00\n45219\nBASIS TECNOLOGIA DA INFORMACAO SA\nTC nº 15/2021 - Projeto e manutenção de softwares\n1.135.000,00\n45227\nBASIS TECNOLOGIA DA INFORMACAO SA\nTC nº 15/2021 - Projeto e manutenção de softwares\n1.445.000,00\n46140\nNATALIA STOCKLER TUFANINI E SILVA\nAdiantamento incrição curso \"Custo de Obras na Prática - Planilha Múltipla CAIXA 2025 + Medições e pagamentos no TransfereGov.br\", de 29 a 30/04/2026\n8.040,00\n46141\nBIANCA SUMIHARA AZUMA\nAdiantamento inscrição \"WebSummit Rio 2026\" de 08 a 11/06/2026\n3.135,00\n49032\nSOCIEDADE MINEIRA DE CULTURA\nCurso de Pós-graduação em Comunicação Pública e Governamental\n11.205,00\n49441\nELMA DE JESUS SILVA JUSTINO\nAdiantamento inscrição \"CONCARH 2026\" dias 9 e 10/07/2026 em Florianópolis/SC\n5.670,00\n49593\nANSELMO ZILET ABREU\nAdiantamento inscrição \"Congresso Brasileiro de Direito Tributário\" de 27 a 29/05/2026 em São Paulo\n4.400,00\nValor total das notas de empenho emitidas em abril de 2026\n17.180.410,47\nRelação de notas de empenho anuladas\nNOTA DE EMPENHO\nCREDOR\nOBJETO\nVALOR\n38053\nVALDECIR GOMES DE MAGALHAES\nAdiantamento evento \"E-Social e EFD-Reinf com foco na DCTF Web para Órgãos Públicos: Obrigações fiscais e trabalhistas simplificadas, de 06 a 08/05/2026, em São Paulo\n3.990,00\n16727\nBASIS TECNOLOGIA DA INFORMACAO SA\nTC 15/2021 - Projeto e manutenção de softwares\n1.066.806,05\n16806\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP SA\nTC 41/2024 - Serviços de informação voltados para desenvolvimento, manutenção e sustentação de sistemas\n2.667.617,62\n16781\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP SA\nTC 51/2024 - Serviços de desenvolvimento de software\n570.643,16\n28667\nROSE CUSTODIO NOGUEIRA TULLY\nAdiantamento Pequenos Vultos referente a março de 2026.\n2.000,00\n2437\nBRASOFTWARE INFORMATICA LTDA\nTC 23/2024 - Licença: Softwares Microsoft 365\n2.846.447,12\n8226\nINDRA BRASIL SOLUCOES E SERVICOS TECNOLOGICOS LTDA\nTC 37/2023 - Suporte ao usuário\n6.020.379,70\n10767\nEMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS\nTC 9912552557/2021 - Pacote de serviços dos Correios\n2.700.000,00\nValor total das notas de empenho anuladas em abril de 2026\n15.877.883,65",
+  "tipo": "ato",
+  "titulo": "VALOR",
+  "unidade": "Divisão de Execução Orçamentária e Financeira",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?zChKm_0plq9p_mPA07V5oa7E48IvUX_p8HrPVMCMVCCnpo_9Leyd4t6A9JtWY_onJXzMBkyZBLjfiAQs7jxzl1dpVgkJBs5lHuU_q7mX4__-kPxLNLjFLeiZyvv4RrhB",
+  "url_pdf": null,
+  "valor": null
+}

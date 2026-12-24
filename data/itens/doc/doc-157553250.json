@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "dados e privacidade"
+    ],
+    "justificativa": "Envolve dados biométricos e rastreamento individual de pacientes na dispensação de medicamentos, um uso de tecnologia na saúde com efeito real, mas em contrato pequeno e emergencial.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde contratou por seis meses, por R$ 581 mil, dispensários eletrônicos que liberam medicamentos de PrEP e PEP com leitor biométrico e QR code. O sistema registra cada retirada ligada ao paciente e à prescrição.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:30-03:00",
+  "data": "2026-05-18",
+  "documento": "157553250",
+  "edicao": "Ano 71 / 120 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "computador*",
+      "automatizad*",
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157553250",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 157553250 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n050/2026\nContratado(a)\nHOSPLOG LOGÍSTICA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n32.240.883/0001-01\nData da Assinatura\n05/05/2026\nPrazo do Contrato\n6\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nExtratoExtrato - Processo nº 6018.2026/0019991-0 - Termo de Contrato nº 050/2026/SMS-1/CONTRATOS - EMERGENCIAL. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 05/05/2026. Contratada: HOSPLOG LOGÍSTICA LTDA., CNPJ nº 32.240.883/0001-01. Vigência: 05/05/2026 a 05/11/2026. Objeto: contratação de empresa especializada para locação sob demanda de 05 dispensários eletrônicos com nichos personalizados para armazenamento e dispensação controlada de medicamentos, computador embarcado com monitor touch, leitor biométrico e leitor de qrcode, acionamento por prescrição via qrcode e biometria, integração nativa e simultânea com os sistemas de gestão de estoque e prescrição da contratante, controle automatizado de níveis mínimos de estoque, rastreabilidade completa dos itens vinculada à prescrição e ao paciente, geração automática de relatórios detalhados e requisições, operação remota, sistema de backup e recuperação de desastres, além de certificações para distribuição automatizada de medicamentos prep e pep prescritos eletronicamente pela Coordenadoria de IST/AIDS no Município de São Paulo. Modalidade de Licitação: Dispensa de licitação nº 14/2026. Fundamento Legal: artigo 153 do Decreto Municipal nº 62.100/2022 e no inciso VIII do artigo 75 da Lei Federal nº 14.133/2021 e alterações posteriores. Valor Total: R$ 581.961,30 (quinhentos e oitenta e um mil novecentos e sessenta e um reais e trinta centavos). Nota de empenho nº: 47807/2026 no valor de R$ 581.961,30. Dotação orçamentária: 84.10.10.304.4015.2.523.3.3.90.39.00.00.1.500.9001.0.\nData de Publicação\n18/05/2026\nÍntegra do Contrato (Número do Documento SEI)\n155557656",
+  "tipo": "ato",
+  "titulo": "ExtratoExtrato - Processo nº 6018.2026/0019991-0 - Termo de Contrato nº 050/2026/SMS-1/CONTRATOS - EMERGENCIAL. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 05/05/2026. Contratada: HOSPLOG LOGÍSTICA LTDA., CNPJ nº 32.240.883/0001-01. Vigência: 05/05/2026 a",
+  "unidade": "Setor de Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?jSx43HRlxNankGlc93bpgfGXQkSEC_b8E0VO25VAkkClQSYIbps30G0uVzTQc966Y38yHAjHVHroVjIMfz1u3y_rNyEEy6AyoEcydvf8gF-KuJB-zNCb1MjoX5EJ486V",
+  "url_pdf": null,
+  "valor": null
+}

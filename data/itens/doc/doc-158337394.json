@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI com componente tecnológico, mas telefonia corporativa de rotina, e o ajuste só renuncia a um reajuste de preço, sem mudar serviços ou dados de moradores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde aditou um contrato de telefonia em nuvem com a empresa 3CORP, que vai até abril de 2027. Pelo ajuste, a prefeitura abre mão do reajuste anual de preços.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:25:33-03:00",
+  "data": "2026-05-29",
+  "documento": "158337394",
+  "edicao": "Ano 71 / 129 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "aplicativo*",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158337394",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Outras (NP) · doc. 158337394 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nExtrato do Termo de Apostilamento\nSíntese (Texto do Despacho)\nExtratoProcesso nº 6018.2023/0086811-5 - Extrato do Termo de Apostilamento nº 02/2026 ao Termo de Contrato nº 042/2024/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 25/05/2026. Contratada: 3CORP TECHNOLOGY INFRAESTRUTURA DE TELECOM LTDA., CNPJ nº 04.238.297/0001-89. Vigência: 30/04/2026 a 30/04/2027. Objeto do contrato: Contratação de serviço corporativo de telefonia em nuvem, abrangendo instalação de componentes na premissa do contratante, manutenção preventiva e corretiva do sistema, tráfego telefônico através de entroncamento VOIP (SIP), software de gestão, aparelhos telefônicos IP, clientes e aplicativos de comunicação multimídia e módulos de sobrevivência telefônica para atender as necessidades de comunicação e mobilidade corporativa das dependências da contratada e suas respectivas unidades, conforme especificações e condições constantes no Termo de Referência. Objeto do Apostilamento: Renúncia a aplicação do Reajuste Definitivo de Preços Anual.\nAnexo I (Número do Documento SEI)\n158065904\nData de Publicação\n29/05/2026",
+  "tipo": "ato",
+  "titulo": "ExtratoProcesso nº 6018.2023/0086811-5 - Extrato do Termo de Apostilamento nº 02/2026 ao Termo de Contrato nº 042/2024/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 25/05/2026. Contratada: 3CORP TECHNOLOGY INFRAESTRUTURA DE TELECOM LTDA., C",
+  "unidade": "Setor de Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?suoTOwjRzOKCUdkXrDEk40iYipzQW1CBNelussguF7_DJyIPDH2t-G2GLBuhMBtQfnd1G574SNAIU8da98J4JxkAbkzWy78qPwUKSgcdJEzmYwVJuFh2QiP_1H5qdK6Y",
+  "url_pdf": null,
+  "valor": null
+}

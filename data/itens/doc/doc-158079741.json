@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "educação"
+    ],
+    "justificativa": "É uma compra de software e serviços de TI pelo poder público, mas de valor pequeno e voltada à capacitação interna, sem efeito direto sobre o público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou uma empresa para hospedar, migrar e ajustar a plataforma Moodle, usada para cursos online. O contrato custa R$ 50 mil e dura 36 meses.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:25:12-03:00",
+  "data": "2026-05-26",
+  "documento": "158079741",
+  "edicao": "Ano 71 / 126 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158079741",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 158079741 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n212026\nContratado(a)\nSPARKGROUP TREINAMENTO E CAPACITAÇÃO EM TECNOLOGIA LTDA.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n15.102.804/0001-79\nData da Assinatura\n25/05/2026\nPrazo do Contrato\n36\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO - CONTRATO Nº 21/2026 - CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO - CONTRATADA: SPARKGROUP TREINAMENTO E CAPACITAÇÃO EM TECNOLOGIA LTDA. - CNPJ: 15.102.804/0001-79 - OBJETO DO CONTRATO: Contratação de serviço especializado em hospedagem gerenciada para a plataforma Moodle, incluindo migração, implantação e customização, além de serviços contínuos de manutenção e suporte técnico, conforme especificações constantes do Termo de Referência. - VALOR CONTRATUAL: R$ 50.000,00 - DOTAÇÃO: 77.10.01.126.4002.2.818.3390.40 - PROCESSO TC/012013/2025 - PRAZO DE VIGÊNCIA: 36 (trinta e seis) meses - DATA DA ASSINATURA: 25/05/2026\nData de Publicação\n26/05/2026\nÍntegra do Contrato (Número do Documento SEI)\n158079023",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO - CONTRATO Nº 21/2026 - CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO - CONTRATADA: SPARKGROUP TREINAMENTO E CAPACITAÇÃO EM TECNOLOGIA LTDA. - CNPJ: 15.102.804/0001-79 - OBJETO DO CONTRATO: Contratação de serviço especializado em hospedagem gerenciada para a ",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?nbJaaTXXe1kgliKWyJ7sJqSUoxA9gGYx73MAInGlNf0DGVCvcSUDJlFAVQj1_hG8ntTYRNP4V9WlTncdzHgBe2aDYzvDWkAOmvY3FLCNl6CDU8aeNcTk7P-36UhEX_3s",
+  "url_pdf": null,
+  "valor": null
+}

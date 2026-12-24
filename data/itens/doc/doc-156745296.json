@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata do uso de um sistema eletrônico de processos pelo poder público, mas é uma nomeação administrativa de rotina, sem mudança de regra, dados ou serviço para a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo nomeou dois funcionários como administradores locais do Sistema Eletrônico de Informação (SEI), usado para tramitar processos e ofícios entre órgãos da prefeitura. É um ato de rotina que organiza o acesso interno a esse sistema.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:32-03:00",
+  "data": "2026-05-06",
+  "documento": "156745296",
+  "edicao": "Ano 71 / 110 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "inovacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156745296",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Atos Normativos e Despachos · doc. 156745296 · São Paulo Turismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Atos Normativos e Despachos",
+  "texto": "ATO DPR Nº 007/2026\nO Diretor Presidente da SÃO PAULO TURISMO S/A, no uso das atribuições que lhe são conferidas pelo Estatuto Social,\nRESOLVE:\n1. Considerando a orientação da Secretaria Municipal de Inovação e Tecnologia para que, a partir de 06/02/2018, a autuação e tramitação de ofícios para órgãos e entidades da Administração Pública Municipal ocorra exclusivamente por meio do Sistema Eletrônico de Informação (“SEI”).\n2. Considerando, ainda, a necessidade de que seja nomeado um administrador local para que a São Paulo Turismo S.A. (“SPTURIS”) possa ter acesso completo ao referido sistema.\n3. Nomear, como administradores locais da SPTURIS, para condução interna dos acessos ao SEI, os funcionários:\nDaniela de Proença Mião - RF 7393\nRoberto Kazuo Afuso - RF 6914\n4. Revogar o Ato DPR nº 024/2022.\n5. Este Ato entra em vigor na data de sua assinatura.\n6. Registre-se, publique-se e cumpra-se.\nSão Paulo, 05 de maio de 2026.\n(assinado eletronicamente)\nMARCELO VIEIRA SALLES\nDiretor Presidente",
+  "tipo": "ato",
+  "titulo": "O Diretor Presidente da SÃO PAULO TURISMO S/A, no uso das atribuições que lhe são conferidas pelo Estatuto Social,",
+  "unidade": "Secretaria de Governança Corporativa",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?EMJczz14zDuljb3rM3Dt8xGu0QU-LUzzaw3cGbBf68oxMHS8TLYfAFGgiCl8bg-7UOP484h3HVwS00QZfXk-C__cnCxfmL_mNMn7JmdweIWs0Y_jpDEi9YWu7P_C0YXD",
+  "url_pdf": null,
+  "valor": null
+}

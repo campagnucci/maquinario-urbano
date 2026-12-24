@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de software do poder público, mas de ferramenta interna de rotina, sem vigilância, dados pessoais em larga escala ou efeito direto sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Infraestrutura Urbana vai comprar duas licenças de um programa usado para manter e desenvolver sistemas internos, por 12 meses. A compra é pequena e não muda serviços nem dados dos moradores.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:52-03:00",
+  "data": "2026-05-11",
+  "documento": "157055611",
+  "edicao": "Ano 71 / 115 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "desenvolvimento de sistema*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157055611",
+  "orgao_autor": "Secretaria Municipal de Infraestrutura Urbana",
+  "referencia": "Despacho Autorizatório de Abertura de Licitação · doc. 157055611 · Secretaria Municipal de Infraestrutura Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório de Abertura de Licitação",
+  "texto": "AUTORIZAÇÃO DA DISPENSA ELETRÔNICA COM DISPUTA\nDISPENSA ELETRÔNICA: UASG: 925058 Nº 51/SIURB/2026\nPROCESSO SEI N° 6022.2026/0002459-3\nTIPO: MENOR PREÇO\nOBJETO: Aquisição de 02 (duas) licenças do software Scriptcase, ferramenta essencial para a sustentação e o desenvolvimento de sistemas internos da Secretaria Municipal de Infraestrutura Urbana e Obras (SIURB), pelo período de 12 meses.\nI - Em conformidade com o disposto na Lei Federal nº 14.133/2021, no Decreto Municipal nº 62.100/2022 e demais normas pertinentes, AUTORIZO a realização da Dispensa de Licitação Eletrônica com Disputa UASG: 925058 Nº 51/SIURB/2026, nos termos do artigo 75, inciso II, da Lei Federal nº 14.133/2021, de acordo com a justificativa e quantidades no Termo de Referência SEI nº 155689156.\nFUNDAMENTAÇÃO LEGAL: ARTIGO 75, INCISO II DA LEI FEDERAL Nº 14.133/2021.\nDa Dispensa de Licitação\nArt. 75. É dispensável a licitação: II - para contratação que envolva valores inferiores a R$ 65.492,11 (sessenta e cinco mil, quatrocentos e noventa e dois reais e onze centavos), no caso de outros serviços e compras; (Decreto nº 12.807/2025).\nSão Paulo, 08 de maio de 2026.",
+  "tipo": "ato",
+  "titulo": "Aquisição de 02 (duas) licenças do software Scriptcase, ferramenta essencial para a sustentação e o desenvolvimento de sistemas internos da Secretaria Municipal de Infraestrutura Urbana e Obras (SIURB), pelo período de 12 meses.",
+  "unidade": "Divisão Administrativa",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?QXGx9cviLZOcX9sg2wdS7BHj5-PIkt7CcUSlUTXVjFFVazmKCxPQn1bLn0KJ_Nt2uht6g22InLmNdL8X7O5jMdh-FgTcO8wnQBXEpU3SJA2GzbCIOjE5sdBNO3ak0wBj",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "O despacho amplia a rede de câmeras de vigilância da cidade ao integrar imagens de entidades privadas ao sistema público, o que pode alcançar a circulação de pessoas em larga escala.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Prefeitura aprovou o cadastro de um banco e de empresas de segurança no Smart Sampa, programa que reúne câmeras da cidade. Com isso, as imagens dessas empresas passam a ser integradas ao sistema municipal de monitoramento.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:25:12-03:00",
+  "data": "2026-05-26",
+  "documento": "157951051",
+  "edicao": "Ano 71 / 126 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "manutencao de sistema*",
+      "Smart Sampa"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157951051",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Despacho · doc. 157951051 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Interessado: Secretaria Municipal de Segurança Urbana (SMSU).\nAssunto: Processamento das Propostas - Cadastramento no Programa SMART SAMPA\nI. À vista de todos os elementos de instrução constantes do presente processo administrativo, em especial a aprofundada análise, a fundamentação técnica e o parecer conclusivo exarado pela Assessoria Jurídica desta Pasta, e atuando no exercício regular da competência que me foi delegada nos termos da portaria nº 80/SMSU/2025, DEFIRO com fundamento expresso no item 6.1, alínea \"d\", do Edital de Chamamento Público nº 01/SMSU-GAB/2024, do pedido de cadastramento das seguintes empresas e entidades para participação ativa e gratuita no Programa SMART SAMPA:\nBANCO SANTANDER (BRASIL) S.A. (CNPJ: 90.400.888/0001-42);\nJS RODRIGUES INSTALACAO E MANUTENCAO DE SISTEMAS ELETRONICOS LTDA (CNPJ: 05.639.145/0001-50);\nG4 SISTEMA DE SEGURANCA LTDA (CNPJ: 06.209.418/0001-90);\n45.763.725 VINICIUS ALVES MARTIMIANO SIQUEIRA (CNPJ: 45.763.725/0001-70);\nCLICK E VEJA SISTEMAS DE SEGURANCA ELETRONICA E TECNOLOGIA LTDA (CNPJ: 28.936.671/0001-88);\nALBATROZ SEGURANÇA E VIGILÂNCIA LTDA (CNPJ: 66.700.295/0001-17);\nII. PUBLIQUE-SE;\nIII. Encaminhamento dos autos, logo após a publicação referida no item anterior, à Coordenadoria de Tecnologia, Integração e Segurança (CTIS) para a adoção das providências operacionais subsequentes, notadamente a efetiva inserção dos dados das entidades ora homologadas e habilitadas no site oficial e nos sistemas do Programa SMART SAMPA, bem como para a realização das demais comunicações pertinentes e necessárias à plena consecução da integração das imagens.",
+  "tipo": "ato",
+  "titulo": "Processamento das Propostas - Cadastramento no Programa SMART SAMPA",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?KkzODzUnA2TwmBJETqTVxZkNRWMY6btLNPNhW8OGK24HpAuENMrbkOYIWiqPeMSDEZ627uRyqCcvj03KelOOwqiBkFAQQy3sk2yFLeZBLCOkRYGKr6D9seSIFs6gtvMT",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra comum de telefonia e internet móvel pelo poder público, sem vigilância, dados pessoais ou IA envolvidos, por isso entra no radar como baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Cidade Ademar contratou a TIM por 12 meses para linhas de celular com internet móvel 5G e aparelhos emprestados. O valor é de cerca de R$ 20 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:36-03:00",
+  "data": "2026-05-19",
+  "documento": "157642334",
+  "edicao": "Ano 71 / 121 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "banda larga",
+      "5G"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157642334",
+  "orgao_autor": "Subprefeitura da Cidade Ademar",
+  "referencia": "Extrato de Compras (NP) · doc. 157642334 · Subprefeitura da Cidade Ademar",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Compras (NP)",
+  "texto": "Principal\nNúmero do Contrato\n007\nContratado(a)\nTIM S/A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n02.421.421/0001-11\nData da Assinatura\n15/05/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE CONTRATO Nº 007/SUB-AD/2026 PROCESSO: 6034.2026/0000665-5 PREGÃO ELETRÔNICO: 90001/2026-COBES CONTRATANTE: SUBPREFEITURA CIDADE ADEMAR CONTRATADA: TIM S/A CNPJ: 02.421.421/0001-11 OBJETO: Prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda larga móvel sem fio e encaminhamento de ligações de longa distância (STFC-LD), de acordo com as normas e regulamentos expedidos pela ANATEL, com a disponibilização de MICRO SIM CARDS ou NANO SIM CARDS GSM, com serviço móvel de tecnologia 5G ou superior e de terminais móveis em regime de comodato, com serviço móvel de tecnologia 5G ou superior, conforme condições e exigências estabelecidas no Anexo I - Termo de Referência. PRAZO DE EXECUÇÃO: 12 (doze) meses, contados a partir da Ordem de Início de Serviços VALOR: 20.201,52 (vinte mil e duzentos e um reais e cinquenta e dois centavos) DOTAÇÃO: 56.10.15.122.4001.2.100.3.3.90.39.00.00.1.500.9006.0 NOTA DE EMPENHO : 52.188/2026 DATA DA ASSINATURA: 15/05/2026\nData de Publicação\n19/05/2026\nÍntegra do Contrato (Número do Documento SEI)\n157641773",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE CONTRATO Nº 007/SUB-AD/2026 PROCESSO: 6034.2026/0000665-5 PREGÃO ELETRÔNICO: 90001/2026-COBES CONTRATANTE: SUBPREFEITURA CIDADE ADEMAR CONTRATADA: TIM S/A CNPJ: 02.421.421/0001-11 OBJETO: Prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda lar",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?M4dHrg6KeqXtr_Z0ZxUfhQfKI593QRwmwEAoYAY0hjM_zabKo2Ku5fW4PtIoShsZWwHmBaXKSOVITJfMxLO0m8fXdYvpfNhuqrGTLO6y2969LLPljKR4bH7dwxNeX5rL",
+  "url_pdf": null,
+  "valor": null
+}

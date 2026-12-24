@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de contratação de conectividade pelo poder público, mas é uma rescisão de rotina, com baixo valor e sem efeito direto sobre os moradores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Penha encerrou de comum acordo um contrato de internet dedicada, firmado em 2020 com a empresa Brasil Tecpar. O valor do contrato era de R$ 26.800,00, sem detalhes sobre o motivo da rescisão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:22-03:00",
+  "data": "2026-05-15",
+  "documento": "157417682",
+  "edicao": "Ano 71 / 119 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "computador*",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157417682",
+  "orgao_autor": "Subprefeitura Penha",
+  "referencia": "Outras (NP) · doc. 157417682 · Subprefeitura Penha",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nRescisão\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE RESCISÃOProcesso SEI nº 6048.2019/0004910-2 CONTRATO Nº 002/SUB-PE/2020OBJETO: Contratação de serviço de acesso IP permanente, dedicado e exclusivo, entre a Subprefeitura Penha e a rede mundial de computadores - InternetOBJETO DO TERMO: rescisão bilateral do Contrato nº 002/SUB-PE/2020CONTRATANTE: Subprefeitura PenhaCONTRATADA: Brasil Tecpar Serviços de Telecomunicações S/ACNPJ: 07.756.651/0001-55Vigência: 08 mesesValor do contrato: R$ 26.800,00DATA DE ASSINATURA: 17/04/2026\nAnexo I (Número do Documento SEI)\n157329222\nData de Publicação\n15/05/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE RESCISÃOProcesso SEI nº 6048.2019/0004910-2 CONTRATO Nº 002/SUB-PE/2020OBJETO: Contratação de serviço de acesso IP permanente, dedicado e exclusivo, entre a Subprefeitura Penha e a rede mundial de computadores - InternetOBJETO DO TERMO: rescisão bilateral do Contrato nº 002/SUB-P",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Vq_6LX7ANZ1ksiPThMjaueufdVfA3_liTmV9DjKXFCRbhWRclQ6ty2-EUa3I32701ePGz81ASu6zG5J8FYEb2SKsHb2529Bb85C3ZYeOHj9lCXpKI7LTzwt15TTitPen",
+  "url_pdf": null,
+  "valor": null
+}

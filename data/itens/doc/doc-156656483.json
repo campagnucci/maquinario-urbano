@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É um remanejamento pequeno dentro de uma linha orçamentária de TI, sem mudança de regra, vigilância ou dados pessoais, por isso fica no radar apenas como compra de TI de baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria das Subprefeituras remaneja R$ 30 mil dentro do próprio orçamento, tirando de material de consumo e colocando em serviços de tecnologia da informação. Não cria nem amplia nenhum sistema ou serviço para a população.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:32-03:00",
+  "data": "2026-05-06",
+  "documento": "156656483",
+  "edicao": "Ano 71 / 110 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156656483",
+  "orgao_autor": "Secretaria Municipal das Subprefeituras",
+  "original": {
+    "texto": "PORTARIA SECRETARIA MUNCIPAL DAS SUBPREFEITURAS Nº 34 DE 27 DE ABRIL DE 2026.\nAbre Crédito Adicional de R$ 30.000,00 (Trinta Mil Reais) de acordo com a Lei nº 18.377/2025.\nCARLA MONTANHERI DE ANDRADE LIMA, Chefe de Gabinete da Secretaria Municipal das Subprefeituras em exercício, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64904, de 15 de janeiro de 2026, também pelas Portarias de Delegação de Competência nº 014/SMSUB/2019 e nº 047/SMSUB/2023, visando possibilitar despesas inerentes às atividades da Secretaria Municipal das Subprefeituras,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 30.000,00 (Trinta Mil Reais), à seguinte dotação do orçamento vigente:\nCÓDIGO NOME VALOR\n42.10.04.126.4002.2818 Aquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n33904000.00.1.500.9001.1 Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica - Valor de R$ 30.000,00\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO NOME VALOR\n42.10.04.126.4002.2818 Aquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n33903000.00.1.500.9001.0 Material de Consumo - Valor de R$ 30.000,00\nArtigo 3º Esta portaria entrará em vigor na data de sua publicação.\nCARLA MONTANHERI DE ANDRADE LIMA,\nChefe de Gabinete da Secretaria Municipal das Subprefeituras em exercício.",
+    "titulo": "PORTARIA SECRETARIA MUNCIPAL DAS SUBPREFEITURAS Nº 34 DE 27 DE ABRIL DE 2026."
+  },
+  "referencia": "Portaria · doc. 156656483 · Secretaria Municipal das Subprefeituras",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA SECRETARIA MUNCIPAL DAS SUBPREFEITURAS Nº 34 DE 27 DE ABRIL DE 2026.\nAbre Crédito Adicional de R$ 30.000,00 (Trinta Mil Reais) de acordo com a Lei nº 18.377/2025.\nCARLA MONTANHERI DE ANDRADE LIMA, Chefe de Gabinete da Secretaria Municipal das Subprefeituras em exercício, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64904, de 15 de janeiro de 2026, também pelas Portarias de Delegação de Competência nº 014/SMSUB/2019 e nº 047/SMSUB/2023, visando possibilitar despesas inerentes às atividades da Secretaria Municipal das Subprefeituras,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 30.000,00 (Trinta Mil Reais), à seguinte dotação do orçamento vigente:\nCÓDIGO NOME VALOR\n42.10.04.126.4002.2818 Aquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n33904000.00.1.500.9001.1 Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica - Valor de R$ 30.000,00\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO NOME VALOR\n42.10.04.126.4002.2818 Aquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n33903000.00.1.500.9001.0 Material de Consumo - Valor de R$ 30.000,00\nArtigo 3º Esta portaria entrará em vigor na data de sua publicação.\nCARLA MONTANHERI DE ANDRADE LIMA,\nChefe de Gabinete da Secretaria Municipal das Subprefeituras em exercício.",
+  "tipo": "ato",
+  "titulo": "Portaria secretaria muncipal das subprefeituras nº 34 de 27 de abril de 2026.",
+  "unidade": "Departamento de Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?16qEJRoxiKy0VStdUOR6flUt_Ym_R8jzPelBVaVPfDML4Vo1tdp8upxlcZeQK-KkUNlZlwkltOLWIVHMWSPxL_uvtRO_hd7_GwdvqBtQqytSfdFiLVWmA08cqAACDJpR",
+  "url_pdf": null,
+  "valor": null
+}

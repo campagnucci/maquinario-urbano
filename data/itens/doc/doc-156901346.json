@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata da contratação de um software em modelo de nuvem que muda como a Secretaria controla e presta contas de seus contratos, mas o efeito é limitado e o valor é baixo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde prorrogou por seis meses um contrato com a empresa EKAN para usar um sistema online que organiza os contratos administrativos da pasta. O custo previsto para 2026 é de cerca de R$ 278 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:38-03:00",
+  "data": "2026-05-07",
+  "documento": "156901346",
+  "edicao": "Ano 71 / 111 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156901346",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Outras (NP) · doc. 156901346 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho\nSíntese (Texto do Despacho)\nDespachoI. À vista do constante do Processo SEI nº 6018.2021/0092979-0, em especial da manifestação do Setor de Contratos e da Assessoria Jurídica desta pasta, fundamentado pelo artigo 57, inciso II da Lei Federal nº 8.666/93 e do artigo 46 do Decreto Municipal nº 44.279/03, AUTORIZO o aditamento nº 04/2026 ao Termo de Contrato nº 104/2022/SMS-1/CONTRATOS (SEI 066609823), firmado junto a empresa EKAN SOLUCOES E SISTEMAS INTEGRADOS LTDA, inscrita no CNPJ/MF sob nº 23.993.897/0001-05, cujo objeto é a contratação de serviço de disponibilização de \"Sistema de Gerenciamento de Contratos Administrativos\" firmados na Secretaria Municipal de Saúde, no modelo de Software como Serviço (SaaS), no âmbito do Projeto Avança Saúde - São Paulo, para fins de consignar a prorrogação do prazo de vigência, pelo período de 06 (seis) meses, a partir de 07/05/2026, com inclusão de clausula resolutiva, com valor mensal de R$ 46.352,53 (quarenta e seis mil trezentos e cinquenta e dois reais e cinquenta e três centavos), perfazendo um valor total para o Exercício de 2026 de R$ 278.115,18 (duzentos e setenta e oito mil cento e quinze reais e dezoito centavos), onerando a dotação orçamentária nº 84.10.10.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0., indicada na Nota de Reserva nº 37.642/2026 (SEI 156651752).II. Publique-se.III.No ato da formalização do aditivo deverá ser exigida da contratada, caso necessário, a apresentação atualizada dos documentos elencados no artigo 37 do Decreto Municipal nº 44.279/03.IV. À SMS/CFO/RES. E EMP./RESERVA e, na sequência, à SMS/SMS-1/CONTRATOS para prosseguimento.\nAnexo I (Número do Documento SEI)\n156847607\nData de Publicação\n07/05/2026",
+  "tipo": "ato",
+  "titulo": "DespachoI. À vista do constante do Processo SEI nº 6018.2021/0092979-0, em especial da manifestação do Setor de Contratos e da Assessoria Jurídica desta pasta, fundamentado pelo artigo 57, inciso II da Lei Federal nº 8.666/93 e do artigo 46 do Decreto Municipal nº 44.279/03, AUTORIZO o aditamento nº",
+  "unidade": "Setor de Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Uh7dro31vM1q2dpHgiFaGlH5NUA4YSuM9WGuG70o5Z4oP6h8Vm3JhHmTNIV4-ieO65cSHwl6Fs788KcNaW1Og0BxN3cMceSQaa3TvPWeU_fOmKEmR7YBk2_NTWAq-6Rj",
+  "url_pdf": null,
+  "valor": null
+}

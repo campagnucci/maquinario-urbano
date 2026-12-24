@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma prorrogação de serviço de arquivo digital de rotina, com valor baixo e sem mudança em regras, dados pessoais ou serviços ao público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura estendeu por mais 90 dias um contrato com a empresa ENUVE para gestão de arquivos digitais da São Paulo Obras. O custo do período adicional é de R$ 12.480,00.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:22-03:00",
+  "data": "2026-05-15",
+  "documento": "157397688",
+  "edicao": "Ano 71 / 119 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digitais"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157397688",
+  "orgao_autor": "São Paulo Obras",
+  "referencia": "Extrato · doc. 157397688 · São Paulo Obras",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "PROCESSO SEI Nº 7910.2025/0000515-5\nEXTRATO DO ADITAMENTO 01\nCONTRATO Nº 024/SPOBRAS/2025\nContratada: ENUVE GESTÃO DE ARQUIVOS DIGITAIS S.A\nCNPJ: Nº 23.715.366/0001-42\nObjeto: Prorrogação por mais 90 (noventa) dias, em atendimento a cláusula 4.2. do Contrato. Fica o valor de R$12.480,00 (doze mil, quatrocentos e oitenta reais) pelo período de 90 dias, para cobertura do período prorrogado.\nData:11/05/2026",
+  "tipo": "ato",
+  "titulo": "Prorrogação por mais 90 (noventa) dias, em atendimento a cláusula 4.2. do Contrato. Fica o valor de R$12.480,00 (doze mil, quatrocentos e oitenta reais) pelo período de 90 dias, para cobertura do período prorrogado.",
+  "unidade": "Gerência de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BKSW9JTzJIaUclh6RARnu86y7oxKI486arJXupfaajYLyAFkPYsq_5DgPA578X0RoYD3kVxogUwAyKfwd7WUXgDvEofPS_sGVbNYQ8hPc4mOxOl3J3xYectKJ0N7nYlg",
+  "url_pdf": null,
+  "valor": null
+}

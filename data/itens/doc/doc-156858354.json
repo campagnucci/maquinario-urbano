@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:51-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI de rotina (aluguel e manutenção de computadores da secretaria), sem mudança de regras, vigilância ou uso de dados pessoais, por isso entra como relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde autorizou o pagamento de R$ 253 mil à empresa EMC Tecnologia por serviços de aluguel de computadores e equipamentos de informática em fevereiro de 2026. Trata-se de pagamento de rotina por serviço já prestado, com a ressalva de que a empresa atualize seus documentos fiscais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:42-03:00",
+  "data": "2026-05-20",
+  "documento": "156858354",
+  "edicao": "Ano 71 / 122 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156858354",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 156858354 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2026/0032182-0, em especial manifestação do Setor de Coordenadoria de Tecnologia da Informação e Comunicação e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em favor de EMC Tecnologia LTDA., inscrita no CNPJ nº 22.261.093/0001-40, no valor de R$ 253.130,00 (duzentos e cinquenta e três mil cento e trinta reais) - remanescente da Fatura nº 55.100 (doc.152798229), em razão da prestação de serviços de outsourcing de equipamentos de tecnologia da informação e comunicação, incluindo acessórios e periféricos, serviços técnicos de instalação, migração de dados, manutenção, conservação e reparos; reposição e substituição de peças e equipamentos com defeitos ou com baixa performance, visando atender as necessidades da secretaria municipal de saúde, conforme TERMO DE CONTRATO n° 129/2022/SMS-1/CONTRATOS, no período de 1 a 28 de fevereiro de 2026.\nII. O presente pagamento onerará a Dotação Orçamentária nº 84.10.10.126.4001.2.171.33904000.00.1.500.9001.0, conforme Nota de Reserva nº 37.570/2026.\nIII. Publique-se;\nIV. Condiciona-se o pagamento à atualização de toda a documentação jurídico-fiscal da entidade, caso necessário.\nV. À CFO para as providências de processamento de Indenização.\nVI. Ao Setor de Contratos, para ciência da recomendação contida no Parecer 156833074; e, após à chefia da Unidade Responsável para providênciar a autuação do Relatório de Ocorrência, nos termos do artigo 7º da Portaria 66/2023/SMS, para apuração de eventual responsabilidade funcional de quem deu causa ao pagamento de Indenização.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2026/0032182-0, em especial manifestação do Setor de Coordenadoria de Tecnologia da Informação e Comunicação e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamen",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?G87-dMtSMUMlSn228M3Y2u7ZG4KMJwjbdBFebeEFnpg2gomIa6NTR158SMxEz39KBvBo5iyFp9Ht8mAeRNS8VJsSObNf-lvJTjLMfGw1rcczeuXRLSgXAtmDle0Bn72G",
+  "url_pdf": null,
+  "valor": null
+}

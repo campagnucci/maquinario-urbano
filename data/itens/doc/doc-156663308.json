@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É um remanejamento orçamentário com destino principal a serviços de TI, mas sem detalhes sobre o que será comprado, então o efeito sobre a cidade é limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Urbanismo remanejou R$ 460 mil de outra verba para contratar serviços de tecnologia da informação, retirando o dinheiro de estudos e projetos de políticas urbanas. O texto não diz quais sistemas ou serviços serão contratados.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:24-03:00",
+  "data": "2026-05-05",
+  "documento": "156663308",
+  "edicao": "Ano 71 / 109 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156663308",
+  "orgao_autor": "São Paulo Urbanismo",
+  "original": {
+    "texto": "RESOLUÇÃO SÃO PAULO URBANISMO Nº. 02 DE 04 DE MAIO DE 2026.\nAbre Crédito Adicional de R$ 500.000,00 (Quinhentos Mil Reais) de acordo com a Lei nº 18.377/2025.\nPresidente da São Paulo Urbanismo, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 9° da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 28 do Decreto 64904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da(o) São Paulo Urbanismo,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 500.000,00(Quinhentos Mil Reais), às seguintes dotações do orçamento vigente:\nCÓDIGO NOME VALOR\n05.10.15.122.4001.2100 Administração da Unidade\n33909100.09.1.501.9001.1 Sentenças Judiciais 40.000,00\n05.10.15.126.4002.2818 Aquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n33904000.09.1.501.9001.1 Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica 460.000,00\n500.000,00\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO NOME VALOR\n05.10.15.451.4020.1241 Desenvolvimento de Estudos, Projetos e Instrumentos de Políticas Urbanas\n33903900.09.1.501.9001.0 Outros Serviços de Terceiros - Pessoa Jurídica 500.000,00\n500.000,00\nArtigo 3º Este(a) resolução entrará em vigor na data de sua publicação.\nPEDRO MARTIN FERNANDES",
+    "titulo": "RESOLUÇÃO SÃO PAULO URBANISMO Nº. 02 DE 04 DE MAIO DE 2026."
+  },
+  "referencia": "Resolução · doc. 156663308 · São Paulo Urbanismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Resolução",
+  "texto": "RESOLUÇÃO SÃO PAULO URBANISMO Nº. 02 DE 04 DE MAIO DE 2026.\nAbre Crédito Adicional de R$ 500.000,00 (Quinhentos Mil Reais) de acordo com a Lei nº 18.377/2025.\nPresidente da São Paulo Urbanismo, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 9° da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 28 do Decreto 64904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da(o) São Paulo Urbanismo,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 500.000,00(Quinhentos Mil Reais), às seguintes dotações do orçamento vigente:\nCÓDIGO NOME VALOR\n05.10.15.122.4001.2100 Administração da Unidade\n33909100.09.1.501.9001.1 Sentenças Judiciais 40.000,00\n05.10.15.126.4002.2818 Aquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n33904000.09.1.501.9001.1 Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica 460.000,00\n500.000,00\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO NOME VALOR\n05.10.15.451.4020.1241 Desenvolvimento de Estudos, Projetos e Instrumentos de Políticas Urbanas\n33903900.09.1.501.9001.0 Outros Serviços de Terceiros - Pessoa Jurídica 500.000,00\n500.000,00\nArtigo 3º Este(a) resolução entrará em vigor na data de sua publicação.\nPEDRO MARTIN FERNANDES",
+  "tipo": "ato",
+  "titulo": "Resolução são paulo urbanismo nº. 02 de 04 de maio de 2026.",
+  "unidade": "Núcleo Financeiro - Execução Orçamentária",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?52Udc7WBnKnLLqJUj6ax5PQF0GEskoarAesSkJNvmQB7N3FLowZQbHE8PPBDt25zmiAygHUsT9FRkHPP1_nUI5BJWEfq2t2Hif9HNOWW9LdZ5kgJJC5we3cgCxIsIUhY",
+  "url_pdf": null,
+  "valor": null
+}

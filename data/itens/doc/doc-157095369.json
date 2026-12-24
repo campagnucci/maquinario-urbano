@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de câmeras de monitoramento usadas pelo poder público sobre a população durante um evento, o que caracteriza vigilância por imagens, ainda que com alcance limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo vai contratar uma empresa para instalar e operar um sistema de câmeras para monitorar o público durante a Virada Cultural 2026. É um uso temporário, ligado a um evento específico.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:52-03:00",
+  "data": "2026-05-11",
+  "documento": "157095369",
+  "edicao": "Ano 71 / 115 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "camera*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157095369",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Despacho Autorizatório de Abertura de Licitação · doc. 157095369 · São Paulo Turismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório de Abertura de Licitação",
+  "texto": "INTERESSADO: GET/GPE\nASSUNTO: Contratação de empresa especializada para prestação de serviços de fornecimento, instalação e operação de Sistema Básico de Monitoramento por Câmeras (CFTV), em atendimento ao evento: Virada Cultural 2026\nI - À vista dos elementos contidos no presente Processo Sei 7210.2026/0002779-1, manifestação da Gerência de Licitações e Contratos (doc. 157095143), no uso das atribuições conferidas pelo Ato DPR nº 10/2022, AUTORIZO a abertura da Dispensa Eletrônica, por meio do sistema eletrônico \" Licitações-e\" sob o número 1092939, visando a contratação de empresa especializada para prestação de serviços de fornecimento, instalação e operação de Sistema Básico de Monitoramento por Câmeras (CFTV), em atendimento ao evento: Virada Cultural 2026, com base na Comissão de Contratação, promovida pelo Ato DPR nº 014/25, DESIGNO a Sra. Elisa Yayoi Utimura e equipe de apoio, para conduzir a sessão pública agendada para o dia 13/05/2025 a partir das 13h45m.\nII - PUBLIQUE -SE\n(assinado eletronicamente)\nRODRIGO KLUSKA\nDiretor de Gestão e de Relação com Investidores\nSP-TURIS/DGE",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada para prestação de serviços de fornecimento, instalação e operação de Sistema Básico de Monitoramento por Câmeras (CFTV), em atendimento ao evento: Virada Cultural 2026",
+  "unidade": "Coordenadoria de Licitações e Contratos - Dispensa",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?KZP8151KFkSbHCJSC9XoUHsekfM6WP7OUaCGYOlTXh0YPLq2FUnt3k7bdaUennim2B7gofNuIinyBF70cMZe8YSUEfKI9QGg79MR20Chi4r5u7jY0bFpA_RtXSKIO1Wi",
+  "url_pdf": null,
+  "valor": null
+}

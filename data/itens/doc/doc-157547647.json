@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de um sistema de monitoramento de eventos da cidade e de uma decisão do TCM que questiona a execução de um contrato de tecnologia, o que se enquadra como média relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município vai julgar recursos sobre um contrato de R$ de sistema para a central de monitoramento da cidade, a Plataforma SMGI. O caso verifica se a compra e a execução do contrato seguem as regras.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:30-03:00",
+  "data": "2026-05-18",
+  "documento": "157547647",
+  "edicao": "Ano 71 / 120 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "sistema informatizado",
+      "tecnologia da informacao",
+      "licencas de uso",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157547647",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "[TCM] Pauta · doc. 157547647 · Tribunal de Contas do Município",
+  "secao": "Atos do TCM-SP",
+  "status": "Publicado",
+  "subtipo": "[TCM] Pauta",
+  "texto": "Republicação da Pauta 3.407a S.O., de 20/5/2026.\nRepublica-se a Pauta de julgamento dos processos de relatoria do Conselheiro Vice-Presidente Ricardo Torres, para excluir o ítem 1 (Processo TC/010899/2019), mantendo-se o item remanescente, que passa a figurar como item 1, bem como os demais processos constantes da publicação de 15/5/2026, que permanecem inalterados:\nI - RELATOR CONSELHEIRO VICE-PRESIDENTE RICARDO TORRES\nREVISORA CONSELHEIRA SUBSTITUTA DANIELA FARIAS\n1)TC/012984/2019 - Recursos da Procuradoria da Fazenda Municipal, da Almaviva Solutions S.A. (atual Magna Sistemas Consultoria S.A.) e da Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - Prodam SP S.A. interpostos em face do Acórdão de 23/6/2021 - Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - Prodam-SP S.A. - Magna Sistemas Consultoria S.A. - Acompanhamento - Execução Contratual - Verificar se o Contrato CO-08.02/2019, cujo objeto é a aquisição de sistema informatizado para sustentação e expansão da atual central de monitoramento de atividades e eventos diversos (Plataforma SMGI), compreendendo aquisição de software e licenças de direito de uso, renovação de licenças de uso de softwares, serviços de mão de obra especializada, treinamento, transferência de conhecimento e serviços de suporte e manutenção, está sendo executado de acordo com as normas legais pertinentes e em conformidade com as cláusulas estabelecidas no ajuste (FCCF)\n(Advogado de Zake Sabbag Neto e André Machado Galvão: Luiz Felipe Lago Alves OAB/SP 281.160 - peça 68 e 70)\n(Advogados da Magna Sistemas Consultoria S.A.: Antônio Cecílio Moreira Pires OAB/SP 107.285, Eduardo Stevanato Pereira de Souza OAB/SP 209.047 e outros - peças 102 e 78)",
+  "tipo": "ato",
+  "titulo": "Republicação da Pauta 3.407a S.O., de 20/5/2026.",
+  "unidade": "Unidade Técnica de Pauta e Juízo Singular",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Ge5inu_-fFmardldc7iy8POdYrz7wZ3W1V0H7y9zsrsxmxX1YUzHKb3gsltSvz5LR8lGFzIk0sHh1JvuqbCgm1fOqK-xVZY4tmuclGlH-XTjEahtExKxOWDf7bf3DRPQ",
+  "url_pdf": null,
+  "valor": null
+}

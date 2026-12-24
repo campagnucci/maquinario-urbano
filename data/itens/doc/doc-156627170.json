@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI da prefeitura, mas se limita a licenças de escritório, armazenamento e manutenção de rotina, sem mudar serviços nem dados dos cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Procuradoria Geral do Município ajustou um contrato com a Prodam para incluir licenças de programas como Microsoft 365 e Power BI, além de armazenamento e acesso à internet. O valor do ajuste é praticamente zero (R$ -0,12).",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:17-03:00",
+  "data": "2026-05-04",
+  "documento": "156627170",
+  "edicao": "Ano 71 / 108 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "TIC",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156627170",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "referencia": "Extrato de Aditamento (NP) · doc. 156627170 · Procuradoria Geral do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n15\nContratado(a)\nEMPRESA DE TECNOLOGIA DE INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO / PRODAM\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n43076702000161\nData da Assinatura\n30/04/2026\nPrazo do Contrato\n08\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nPROCESSO Nº 6021.2024/0070335-1 SEI PRODAM: Nº 7010.2024/0009720-9 OBJETO CONTRATUAL: Prestação de Serviços de Sustentação e Melhorias de TIC. OBJETO DO ADITAMENTO: Alterações contratuais, mediante o acréscimo de: Sistemas de Informação, de Microsoft 365, de NAS, de Adicional de Volumetria,redução de Internet, Inclusão de:Power BI Premium e Gerenciamento de Tecnologias(LICENÇA POWER BI PREMIUM USL SUB PER USER) VALOR DO ADITIVO:-R$ 0,12 (doze centavos negativos). CONTRATANTE: O MUNICÍPIO DE SÃO PAULO, por intermédio da PROCURADORIA GERAL DO MUNICÍPIO DE SÃO PAULO- PGM, inscrita no CNPJ sob nº 46.392.072/0001-22, com sede nesta Capital, na Rua Maria Paula, nº 270 - 8º andar, Bela Vista - CEP 01319-19, neste ato representada peloSr. Procurador Coordenador Geral de Gestão e Modernização, Dr. FABIO VICENTE VETRITTI FILHO, OAB/SP nº****, consoante atribuições conferidas pelo Decreto nº 57.263/2016 e pela Portaria PGM.G 24/2017, com a redação que lhe atribuiu a Portaria PGM.G 55/2023. CONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICIPIO DE SÃO PAULO - PRODAM-SP S/A, inscrita no CNPJ sob nº 43.076.702/0001-61,com sede na Rua Líbero Badaró, nº 425 - Centro - São Paulo/SP - CEP 01009-000, neste ato representada por seus Diretores, Srs. LUCIANO FELIPE DE PAULA CAPATO, portador da Cédula de Identidade RG nº 26.***.***-2-**** e inscrito no CPF sob nº ***.401.***-** e, TIAGO MIGUEL DA SILVA LUZ, portador da Cédula de Identidade RG nº ***** e inscrito no CPF sob nº ***.192.***-**. As partes acima qualificadas resolveram, de comum acordo, com fundamento nos artigos 107 e 124, I, alínea \"a\", ambos dispositivos da Lei Federal nº 14.133/2021, ADITAR o Termo de Contrato nº15/PGM/2024, decorrente da PC-PGM-240715-100 - Versão 07., objetivando a alteração contratual mediante Acréscimo, Redução e Inclusão de serviço, ao contrato original, conforme Propostade Aditivo - PA-PGM- 260304-715, (doc. 153244753), parte integrante deste instrumento\nData de Publicação\n04/05/2026\nÍntegra do Contrato (Número do Documento SEI)\n156627082",
+  "tipo": "ato",
+  "titulo": "PROCESSO Nº 6021.2024/0070335-1 SEI PRODAM: Nº 7010.2024/0009720-9 OBJETO CONTRATUAL: Prestação de Serviços de Sustentação e Melhorias de TIC. OBJETO DO ADITAMENTO: Alterações contratuais, mediante o acréscimo de: Sistemas de Informação, de Microsoft 365, de NAS, de Adicional de Volumetria,redução d",
+  "unidade": "PGM/CGGM/SAF/Divisão de Compras e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?fh93pxt4Y2vvVEatDiWGLPEUA5wjePD9CNQJ9GsSUgPVbreCsuSjbAckJ_xTXuYl5cferkfJqFz8lqRZbeUoOZ1zBMGFblIP5IQ7eS6sI1wMf936SozGlegRmF5DrTYR",
+  "url_pdf": null,
+  "valor": null
+}

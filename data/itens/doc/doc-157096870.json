@@ -1,0 +1,49 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Trata do desenvolvimento de software que muda como o órgão fiscalizador planeja e presta contas, o que tem efeito real, mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município criou um grupo de servidores para estudar e desenvolver uma nova solução tecnológica para os sistemas internos que usa para fiscalizar a prefeitura. A portaria não traz valor nem prazo, só a formação do grupo.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:52-03:00",
+  "data": "2026-05-11",
+  "documento": "157096870",
+  "edicao": "Ano 71 / 115 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "tecnologia da informacao",
+      "radar*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157096870",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "original": {
+    "texto": "PORTARIA DO SECRETÁRIO-GERAL - TCMSP\nPORTARIA Nº 215/2026\nELIO ESTEVES JUNIOR, SECRETÁRIO-GERAL DO TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO, no uso de suas atribuições legais e de acordo com o decidido no e-TCM 005036/2026,\nRESOLVE:\nCONSTITUIR Grupo de Estudos que terá por objetivo o desenvolvimento de solução tecnológica moderna para os sistemas de informações Átomo-Radar, Átomo-Ábaco e Átomo-Corporativo, composto pelos seguintes servidores:\nUnidade de Informações Estratégicas:\n- Luciana da Cunha de Castro Guerra, RF 20231 - Coordenadora;\n- Mônica Aparecida Correia, RF 715;\n- Péricles dos Santos Brito, RF 20122.\nNúcleo de Tecnologia da Informação:\n- Adriano Barbosa dos Santos, RF 20285;\n- Gabriel Rezende Lourenço de Azevedo, RF 20282.\nSecretaria de Controle Externo:\n- Ivan Juncioni de Arauz, RF 20270;\n- Nilson Neves Nascimento, RF 1550.\nSecretaria Geral:\n- Karen Peterle Freire, RF 20130.\na) ELIO ESTEVES JUNIOR - Secretário-Geral",
+    "titulo": "PORTARIA DO SECRETÁRIO-GERAL - TCMSP"
+  },
+  "referencia": "[TCM] Portaria · doc. 157096870 · Tribunal de Contas do Município",
+  "secao": "Atos do TCM-SP",
+  "status": "Publicado",
+  "subtipo": "[TCM] Portaria",
+  "texto": "PORTARIA DO SECRETÁRIO-GERAL - TCMSP\nPORTARIA Nº 215/2026\nELIO ESTEVES JUNIOR, SECRETÁRIO-GERAL DO TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO, no uso de suas atribuições legais e de acordo com o decidido no e-TCM 005036/2026,\nRESOLVE:\nCONSTITUIR Grupo de Estudos que terá por objetivo o desenvolvimento de solução tecnológica moderna para os sistemas de informações Átomo-Radar, Átomo-Ábaco e Átomo-Corporativo, composto pelos seguintes servidores:\nUnidade de Informações Estratégicas:\n- Luciana da Cunha de Castro Guerra, RF 20231 - Coordenadora;\n- Mônica Aparecida Correia, RF 715;\n- Péricles dos Santos Brito, RF 20122.\nNúcleo de Tecnologia da Informação:\n- Adriano Barbosa dos Santos, RF 20285;\n- Gabriel Rezende Lourenço de Azevedo, RF 20282.\nSecretaria de Controle Externo:\n- Ivan Juncioni de Arauz, RF 20270;\n- Nilson Neves Nascimento, RF 1550.\nSecretaria Geral:\n- Karen Peterle Freire, RF 20130.\na) ELIO ESTEVES JUNIOR - Secretário-Geral",
+  "tipo": "ato",
+  "titulo": "Portaria do secretário-geral - TCMSP",
+  "unidade": "Coordenadoria de Recursos Humanos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?guTC6V8vjxTtXr2NR0ViOVVH9BQb4zsTNLsSHC-VrkhtIvEvLN1VdtNHmkLKy_qlUcjEC6UsV_klkIHD4JFe2lZ33vaRx92e-FJFxpj9dvGnaa8dYNBuHibBUDeqM9er",
+  "url_pdf": null,
+  "valor": null
+}

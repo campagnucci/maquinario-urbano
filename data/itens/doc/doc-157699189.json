@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de tecnologia pelo poder público, mas se trata de renovação de telefonia corporativa, uma infraestrutura de rotina, por isso a relevância é baixa apesar do valor alto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde prorrogou por 12 meses um contrato de telefonia em nuvem com a empresa 3CORP, no valor total de R$ 36,3 milhões. O serviço inclui aparelhos IP, aplicativos de comunicação e manutenção do sistema.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:42-03:00",
+  "data": "2026-05-20",
+  "documento": "157699189",
+  "edicao": "Ano 71 / 122 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "aplicativo*",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157699189",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato de Aditamento (NP) · doc. 157699189 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n042/2024\nContratado(a)\n3CORP TECHNOLOGY INFRAESTRUTURA DE TELECOM LTDA.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n04.238.297/0001-89\nData da Assinatura\n07/05/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nExtratoProcesso nº 6018.2023/0086811-5 - Extrato do Termo Aditivo nº 02/2026 ao Termo de Contrato nº 042/2024/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 07/05/2026. Contratada: 3CORP TECHNOLOGY INFRAESTRUTURA DE TELECOM LTDA., CNPJ nº 04.238.297/0001-89. Vigência: 30/04/2026 a 30/04/2027. Objeto do contrato: Contratação de serviço corporativo de telefonia em nuvem, abrangendo instalação de componentes na premissa do contratante, manutenção preventiva e corretiva do sistema, tráfego telefônico através de entroncamento VOIP (SIP), software de gestão, aparelhos telefônicos IP, clientes e aplicativos de comunicação multimídia e módulos de sobrevivência telefônica para atender as necessidades de comunicação e mobilidade corporativa das dependências da contratada e suas respectivas unidades, conforme especificações e condições constantes no Termo de Referência. Objeto do aditamento: I - Alteração de endereço da sede da Contratada, sem impacto financeiro ao ajuste; II - Prorrogação do ajuste pelo período de 12 (doze) meses, a partir do dia 30/04/2026;. Valor total: R$ 36.333.063,00 (trinta e seis milhões trezentos e trinta e três mil sessenta e três reais). Nota de empenho nº: 49.063/2026 no valor de R$ 24.222.042,00 (vinte e quatro milhões, duzentos e vinte e dois mil quarenta e dois reais). Dotação orçamentária: nº 84.10.10.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0.\nData de Publicação\n20/05/2026\nÍntegra do Contrato (Número do Documento SEI)\n156989712",
+  "tipo": "ato",
+  "titulo": "ExtratoProcesso nº 6018.2023/0086811-5 - Extrato do Termo Aditivo nº 02/2026 ao Termo de Contrato nº 042/2024/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 07/05/2026. Contratada: 3CORP TECHNOLOGY INFRAESTRUTURA DE TELECOM LTDA., CNPJ nº 04",
+  "unidade": "Setor de Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?cjRWZ-N6aun-mclMAF1Ci-49ruml1WtoiD4F26sUxZOCJGMzR8sp1LAeDIWgnA82BtL_oRHthEFNiFqduu_vZl6guMfY6yBMIWvgU2cAhv_rIBp7ToJGWa5AMRJAa-Fm",
+  "url_pdf": null,
+  "valor": null
+}

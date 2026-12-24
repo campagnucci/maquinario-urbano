@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "governo digital e serviços",
+      "compras de ti"
+    ],
+    "justificativa": "Item relevante porque mantém sistemas com dados pessoais de quem vive na cidade e o login único de serviços, mas o efeito é limitado pois se trata de pagamento de despesa de exercício anterior.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura autorizou o pagamento de R$ 5,1 milhões à Prodam pelo funcionamento, ao longo de 2024, de sistemas que guardam cadastros de pessoas e empresas e o acesso único (login) a serviços públicos. Como a despesa é referente a serviço já prestado, o efeito é de controle de gastos, mas os sistemas tratam dados de moradores.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:22-03:00",
+  "data": "2026-05-15",
+  "documento": "157409954",
+  "edicao": "Ano 71 / 119 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157409954",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Outras (NP) · doc. 157409954 · Secretaria de Governo Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatorio\nSíntese (Texto do Despacho)\nPROCESSO: 6011.2023/0002782-1NTERESSADO: SGM/Coordenadoria de Administração e FinançasASSUNTO: Despesa de Exercícios Anteriores. Despesa de Exercícios Anteriores. Contratação de serviços de tecnologia da informação para sustentação do ambiente do IDSAMPA (Cadastro Base de Pessoas físicas e jurídicas, dos Cadastros de Uso Geral e do Login Único Contrato nº 54/2023- SGM. 1 - À vista dos elementos contidos no presente processo, as informações acostadas nos documentos: 126929500, 126931147, 126977326 e em especial o parecer da Assessoria Jurídica sob documento 126666958, observadas as formalidades legais e cautelas de estilo, AUTORIZO com base na delegação de competência promovida pela Portaria n.º 219/2018-SGM, nos termos do Decreto Municipal nº 57.630/2017, a título de despesa do exercício anterior, a emissão de Nota de Empenho e Liquidação em favor da EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNÍCIPIO DE SÃO PAULO - PRODAM SP S/A, inscrita no CNPJ: 43.076.702/0001-61, para pagamento referente as faturas de janeiro/2024 a dezembro/2024, no valor de R$ 5.100.573,94 (cinco milhões, cem mil quinhentos e setenta e três reais e noventa e quatro centavos), onerando a dotação orçamentária 11.20.04.126.4002.1.220.3.3.90.92.00.00.1.500.9001.1.\nAnexo I (Número do Documento SEI)\n157372008\nData de Publicação\n15/05/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO: 6011.2023/0002782-1NTERESSADO: SGM/Coordenadoria de Administração e FinançasASSUNTO: Despesa de Exercícios Anteriores. Despesa de Exercícios Anteriores. Contratação de serviços de tecnologia da informação para sustentação do ambiente do IDSAMPA (Cadastro Base de Pessoas físicas e jurídicas",
+  "unidade": "Departamento de Compras, Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZnMW9i4vVyEAFUBuqcRX7LRb0Rq2eeG_sv6ZvCSr-AJeMJ5VlOKWrP94rCMlrbTEaJzFkspQu9K4znKsO2GAlao07b4KU8ziDUPlyrIDN9QOmihZ9Sw6D_OyR-ZWhjMf",
+  "url_pdf": null,
+  "valor": null
+}

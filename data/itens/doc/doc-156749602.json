@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra nova de ferramenta de inteligência artificial pelo poder público, com efeito real, mas limitado a rotinas internas da companhia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Companhia Metropolitana de Habitação (COHAB-SP) contratou por 12 meses a plataforma de inteligência artificial jAI, que gera minutas de textos jurídicos e administrativos. O contrato custa R$ 126 mil e é assinado com a empresa Justice AI Ltda.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:32-03:00",
+  "data": "2026-05-06",
+  "documento": "156749602",
+  "edicao": "Ano 71 / 110 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "software*",
+      "digital",
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156749602",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 156749602 · Companhia Metropolitana de Habitação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n066/2026\nContratado(a)\nJUSTICE AI LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n57.027.539/0001-51\nData da Assinatura\n28/04/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE CONTRATO Nº 066/2026 - SEI 7610.2025/0004094-4. JUSTICE AI LTDA. - CNPJ 57.027.539/0001-51. Contratação de pessoa jurídica especializada para licenciamento de uso da plataforma tecnológica de Inteligência Artificial denominada \"Ecossistema jAI\", composta pelos módulos MinutaIA e MinutaIA Conecta, na modalidade Software como Serviço (SaaS), com acesso remoto e digital, destinada à otimização das atividades jurídicas e administrativas da COHAB-SP. Prazo: 12 (doze) meses. Art. 30, Inciso I, da Lei Federal nº 13.303/2016 e no Art. 108, Inciso I, do Regulamento Interno de Licitações e Contratos - RILC da COHAB-SP. R$ 126.000,00. Data de assinatura: 28/04/2026.\nData de Publicação\n06/05/2026\nÍntegra do Contrato (Número do Documento SEI)\n155526264",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE CONTRATO Nº 066/2026 - SEI 7610.2025/0004094-4. JUSTICE AI LTDA. - CNPJ 57.027.539/0001-51. Contratação de pessoa jurídica especializada para licenciamento de uso da plataforma tecnológica de Inteligência Artificial denominada \"Ecossistema jAI\", composta pelos módulos MinutaIA e MinutaIA ",
+  "unidade": "Superintendência Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?SXZYTge6SDRWTifmbi2lZjirf6xbLz01PKLT2UKVtFBu4wxJW7ZqBmlfChKD6EuO3Ldxywm5sg2OlFFUPiYrnMNX22B7oQRVrSWjtNGHZLp_Prjwba_II1-OGEECqV1t",
+  "url_pdf": null,
+  "valor": null
+}

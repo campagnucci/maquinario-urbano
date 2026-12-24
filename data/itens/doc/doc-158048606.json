@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É uma contratação nova de software público que organiza como a prefeitura controla e fiscaliza o manejo de fauna, mas com valor e alcance limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria do Verde contratou por R$ 820 mil uma empresa para criar um sistema de controle de animais silvestres do CEMACAS, com prazo de 24 meses. O contrato inclui manutenção, treinamento e disponibilização do código-fonte.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:25:12-03:00",
+  "data": "2026-05-26",
+  "documento": "158048606",
+  "edicao": "Ano 71 / 126 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "informatica",
+      "desenvolvimento de sistema*",
+      "fabrica de software"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158048606",
+  "orgao_autor": "Secretaria Municipal do Verde e do Meio Ambiente",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 158048606 · Secretaria Municipal do Verde e do Meio Ambiente",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n012/SVMA/2026\nContratado(a)\nJOIN TECNOLOGIA DA INFORMÁTICA LTDA.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n11.914.229/0001-58\nData da Assinatura\n25/05/2026\nPrazo do Contrato\n24 (vinte e quatro)\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO Nº 012/SVMA/2026PROCESSO ADMINISTRATIVO SEI Nº: 6027.2024/0028226-0MODALIDADE DA LICITAÇÃO: PREGÃO ELETRÔNICO Nº 034/SVMA/2025COMPRASGOV Nº 90034/2025OBJETO: Contratação de fábrica de software para desenvolvimento de um sistema para controle de Fauna Silvestre do Centro de Manejo e Conservação de Animais Silvestres (CEMACAS), pertencente à Divisão de Fauna Silvestre (DFS) da Secretaria Municipal do Verde e do Meio Ambiente (SVMA). Além do desenvolvimento de sistema, consta no escopo da contratação: levantamento de requisitos, aquisição de licenças de software necessárias para a correta execução do sistema, testes e validações do sistema; implantação e treinamento; manutenção e suporte (com fornecimento de material, mão de obra e equipamentos), bem como a disponibilidade do código fonte de aplicação, em conformidade com os padrões técnicos estabelecidos neste projeto, nos termos, condições e exigências estabelecidas no Termo de Referência, ANEXO II do Edital.CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - SECRETARIA MUNICIPAL DO VERDE E DO MEIO AMBIENTE - SVMA - CNPJ Nº 74.118.514/0001-82.CONTRATADA: JOIN TECNOLOGIA DA INFORMÁTICA LTDA., CNPJ 11.914.229/0001-58.VALOR DO CONTRATO: R$ 820.000,00 (oitocentos e vinte mil reais)DOTAÇÃO A SER ONERADA: 27.10.18.126.4002.1.220.4.4.90.40.00.00.1.500.9001.1 NOTA DE EMPENHO: 55.297/2026PRAZO DE VIGÊNCIA: 24 (vinte e quatro) meses, a contar da data expedida na Ordem de Início.DATA DA ASSINATURA: 25/05/2026\nData de Publicação\n26/05/2026\nÍntegra do Contrato (Número do Documento SEI)\n157924968",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO Nº 012/SVMA/2026PROCESSO ADMINISTRATIVO SEI Nº: 6027.2024/0028226-0MODALIDADE DA LICITAÇÃO: PREGÃO ELETRÔNICO Nº 034/SVMA/2025COMPRASGOV Nº 90034/2025OBJETO: Contratação de fábrica de software para desenvolvimento de um sistema para controle de Fauna Silvestre do Centro ",
+  "unidade": "Unidade de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?RYLZ5Po18KBq2R3kA0ytKM-oz0U9VJKpFdRTDqYmQ6lQBeYyNFksdPpt6m6dcCygl1CCZ34plB0mk83PFh5bc-Pxv3NBcpszRSBAfdDEgQ1RcY_QgkiGD8IfKJNYSxzy",
+  "url_pdf": null,
+  "valor": null
+}

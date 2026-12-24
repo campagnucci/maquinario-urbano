@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de serviço de TI de rotina, de valor pequeno e sem uso de dados pessoais em larga escala, por isso entra no radar só como registro de baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Capela do Socorro contratou por 24 meses uma empresa para fornecer, manter e gerenciar as impressoras e os suprimentos do órgão. O contrato também inclui um sistema que controla e monitora o uso dessas impressoras.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:14-03:00",
+  "data": "2026-05-14",
+  "documento": "157315584",
+  "edicao": "Ano 71 / 118 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157315584",
+  "orgao_autor": "Subprefeitura da Capela do Socorro",
+  "referencia": "Extrato de Compras (NP) · doc. 157315584 · Subprefeitura da Capela do Socorro",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Compras (NP)",
+  "texto": "Principal\nNúmero do Contrato\n020/SUBCS/2026\nContratado(a)\nSUPERDATTA TECNOLOGIA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n14.457.456/0001-90\nData da Assinatura\n12/05/2026\nPrazo do Contrato\n24\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE CONTRATO Nº 020/SUBCS/2026PROCESSO SEI: 6057.2026/0001305-3PREGÃO ELETRÔNICO Nº 12/2025ATA DE REGISTRO DE PREÇOS N.º 07/2025CONTRATADO: SUPERDATTA TECNOLOGIA LTDACNPJ: 14.457.456/0001-90OBJETO: Contratação da solução integrada de outsourcing de impressão, compreendendo o fornecimento, instalação, manutenção e gestão de equipamentos e insumos, além da implantação e gestão de sistema de bilhetagem para controle e monitoramento do parque de impressão, visando atender às demandas operacionais e administrativas da Subprefeitura Capela do Socorro, pelo período de 24 (vinte quatro) meses a partir da data constante na Ordem de InicioVALOR GLOBAL ESTIMADO DO CONTRATO: R$ 248.376,00 (Duzentos e quarenta e oito trezentos e setenta e seis reais).DOTAÇÃO A SER ONERADA NO EXERCICIO: 59.10.04.126.4002.2.818.33.90.40.00NOTA DE EMPENHO PARA O EXERCICIO CORRENTE: _52.434/2026. - VALOR R$ 66.923,53 (sessenta e seis mil novecentos e vinte e três reais e cinquenta e três centavos)PRAZO: O prazo de execução do contrato Será de 24 (vinte quatro) meses conforme data constante na Ordem de Início.ASSINATURA: 12/05/2026 SIGNATÁRIOS: ANTÔNIO APARECIDO CARDOSO Subprefeitura Capela do Socorro e Sr. Fernando Rodrigues Sousa P/ SUPERDATTA TECNOLOGIA LTDA\nData de Publicação\n14/05/2026\nÍntegra do Contrato (Número do Documento SEI)\n157141181",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE CONTRATO Nº 020/SUBCS/2026PROCESSO SEI: 6057.2026/0001305-3PREGÃO ELETRÔNICO Nº 12/2025ATA DE REGISTRO DE PREÇOS N.º 07/2025CONTRATADO: SUPERDATTA TECNOLOGIA LTDACNPJ: 14.457.456/0001-90OBJETO: Contratação da solução integrada de outsourcing de impressão, compreendendo o fornecim",
+  "unidade": "Supervisão de Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?gjc8GSO5T1wxEpXGPMumSoeap9jxTV2gw1jwcnRpKwjGQQDF62XS1MyaOdQVqqI6gF3p3CyJlnsciIFXqYs5CZeEHCjDaexjyP7iQTlG_WuoAjaGpg6YfbvOOiYyjnTR",
+  "url_pdf": null,
+  "valor": null
+}

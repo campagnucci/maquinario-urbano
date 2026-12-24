@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "educação"
+    ],
+    "justificativa": "É uma contratação de software de ensino a distância pelo poder público, com efeito real, mas limitado, por isso entra no radar como média.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou uma empresa para hospedar, instalar e dar suporte por 36 meses à plataforma Moodle, usada para cursos online. O contrato custa R$ 50 mil e inclui a migração e a personalização do sistema.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:14-03:00",
+  "data": "2026-05-14",
+  "documento": "157367383",
+  "edicao": "Ano 71 / 118 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157367383",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Outras (NP) · doc. 157367383 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDESPACHO DO PRESIDENTE\nSíntese (Texto do Despacho)\nDESPACHO DO PRESIDENTE - TC/012013/2025 - Interessados: TCMSP / SPARKGROUP TREINAMENTO E CAPACITAÇÃO EM TECNOLOGIA LTDA. - Objeto: Adjudicação e Homologação - DESPACHO: À vista dos elementos constantes dos autos, notadamente das manifestações da Unidade Técnica de Licitações, da Secretaria Administrativa e da Secretaria Geral, que acolho como razões de decidir, AUTORIZO, com fundamento no art. 2º, §2º, inciso I, do Decreto Municipal nº 62.100/20221; no art. 71, inciso IV, da Lei Federal nº 14.133/2021 e no subitem 11.1 do Edital do Pregão Eletrônico nº 90.004/2026, a adoção das seguintes medidas administrativas: I - ADJUDICAÇÃO DO OBJETO à empresa SPARKGROUP TREINAMENTO E CAPACITAÇÃO EM TECNOLOGIA LTDA., CNPJ nº 15.102.804/0001-79, pelo valor de R$ 50.000,00 (cinquenta mil reais); II - HOMOLOGAÇÃO DO PREGÃO ELETRÔNICO nº 90.004/2026 - Ampla Concorrência (menor preço global), destinado a contratação de serviço especializado em hospedagem gerenciada para a plataforma Moodle, incluindo migração, implantação e customização, além de serviços contínuos de manutenção e suporte técnico pelo período de 36 (trinta e seis) meses; III - LAVRATURA DO TERMO DE CONTRATO, conforme minuta juntada a partir da página 29 da peça 62.\nAnexo I (Número do Documento SEI)\n157366764\nData de Publicação\n14/05/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO DO PRESIDENTE - TC/012013/2025 - Interessados: TCMSP / SPARKGROUP TREINAMENTO E CAPACITAÇÃO EM TECNOLOGIA LTDA. - Objeto: Adjudicação e Homologação - DESPACHO: À vista dos elementos constantes dos autos, notadamente das manifestações da Unidade Técnica de Licitações, da Secretaria Administr",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-0UcK6hf5KKo4wKXloAicTUwc0gDJcPZwODdozM5ClYxII5Mx3r6_mpY2DElL5sAK8HglQIrbPK04OhS5XoED9V9J2-xLJxK-6tTeZJc_BgWJU0HBQ82mAGzaGOW23cn",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Está no radar por ser uma despesa de infraestrutura de TI ligada ao atendimento do Descomplica SP, mas o impacto para o público é pequeno e restrito a um reajuste de contrato.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Inovação e Tecnologia autorizou um reajuste de preço no contrato de manutenção dos no-breaks (baterias que seguram a energia quando falta luz) das unidades do programa Descomplica SP. É um ajuste de valor de um serviço de rotina, sem mudança nas regras de uso dos dados ou dos serviços.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:44-03:00",
+  "data": "2026-05-08",
+  "documento": "156927423",
+  "edicao": "Ano 71 / 112 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "inovacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156927423",
+  "orgao_autor": "Secretaria Municipal de Inovação e Tecnologia",
+  "referencia": "Outras (NP) · doc. 156927423 · Secretaria Municipal de Inovação e Tecnologia",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAutorização para apostilamento\nSíntese (Texto do Despacho)\nDESPACHOI - À vista dos elementos contidos no presente, com fundamento no art. 135 e 136 da Lei Federal nº 14.133/2021, Art. 128º do Decreto Municipal nº 62.100/2022, AUTORIZO o apostilamento ao Contrato nº 32/SMIT/2024, firmado com a empresa POS-DADOS COMÉRCIO E SERVICOS DE ASSISTÊNCIA TÉCNICA LTDA | 57.334.195/0001- 23, cujo objeto é a contratação de empresa especializada na prestação de serviços de outsourcing com locação, instalação, fornecimento de peças, baterias e manutenção preventiva e corretiva de no-breaks para atendimento das Unidades do programa Descomplica SP, da Secretaria Municipal de Inovação e Tecnologia, objetivando a alteração do valor contratual mediante a aplicação de índice de reajuste IPC / FIPE previsto em contrato.II - PUBLIQUE-SEIII - Após, a SMIT/CAF/SGC, para providências posteriores (documento assinado em doc. 156748104)\nData de Publicação\n08/05/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHOI - À vista dos elementos contidos no presente, com fundamento no art. 135 e 136 da Lei Federal nº 14.133/2021, Art. 128º do Decreto Municipal nº 62.100/2022, AUTORIZO o apostilamento ao Contrato nº 32/SMIT/2024, firmado com a empresa POS-DADOS COMÉRCIO E SERVICOS DE ASSISTÊNCIA TÉCNICA LTDA",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?s9CTUY8neJS9wTVGNDdeTUZYoPOnwVmqYalGJCUZLNaSsle_MTYYYKGnjxG4CwSPlHmlstlbW5aVkmvtllA1cVvyJeRt2EPX7Q6K_F2xUEQqJkMJEwJjwlS_twoiOJcR",
+  "url_pdf": null,
+  "valor": null
+}

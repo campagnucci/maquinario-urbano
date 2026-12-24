@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software de escritório por um órgão municipal, com impacto pequeno e sem uso de dados pessoais da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura da Mooca pagou uma licença de software de design (Canva Pro e Capcut Pro) por 12 meses, no valor de R$ 832,39. O restante do demonstrativo trata de móveis, crachás, madeira, concreto e folha de pagamento.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:42-03:00",
+  "data": "2026-05-20",
+  "documento": "157547395",
+  "edicao": "Ano 71 / 122 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157547395",
+  "orgao_autor": "Subprefeitura da Mooca",
+  "referencia": "Demonstrativo de Compras · doc. 157547395 · Subprefeitura da Mooca",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Demonstrativo de Compras",
+  "texto": "São Paulo, 15 de maio de 2026.\nDEMONSTRATIVO DE COMPRAS E SERVIÇOS CONTRATADOS PELA SUBPREFEITURA MOOCA\nPeríodo de: 01/04/2026 à 30/04/2026 DE ACORDO COM O ARTIGO 116 DA LOMSP\nEmpenho\nCNPJ/CPF\nRazão Social\nValor do Empenho\nDescrição\n40906\n60.656.774/0001-05\nALBERFLEX INDUSTRIA DE MOVEIS LTDA\n35.015,40\nAquisição de Estação de trabalho individual, Modelo/versão: M4GTR2 e Modelo/versão ML4GTFD2\n48231\n17.791.755/0001-54\nIDPROMO COMERCIAL LTDA\n192,00\nAquisição de 300 (trezentas) unidades de porta crachás\n49614\n64.479.283/0001-89\n64479283 GUILHERME MENEZES AMENDOEIRA\n404,00\nAquisição de escorredor para louças e caldeirão de alumínio\n50224\n46.014.745/0001-00\nCSR COMERCIO DE MATERIAIS PARA CONSTRUCAO LTDA\n14.827,41\nAquisição de madeiras em geral\n50293\n46.014.745/0001-00\nCSR COMERCIO DE MATERIAIS PARA CONSTRUCAO LTDA\n14.827,41\nAquisição de madeiras em geral\n38153\n61.841.915/0001-14\n61841915 EDUARDA PEREIRA DOS SANTOS\n832,39\nLicença para uso de software - CANVA PRO e CAPCUR PRO 12 (doze) meses\n45601\n45.817.467/0001-67\nGUARANI INDUSTRIA COMERCIO E SERVICOS LTDA\n140.220,13\nServiços de Concreto Usinado, brita 1 e 2, slump 5 +ou-1, FCK 20,25,30,35 e 40 Mpa\n48302\n17.791.755/0001-54\nIDPROMO COMERCIAL LTDA\n585,00\nPrestação dos serviços de confecção de 300 (trezentas) unidades de cordões para crachá personalizados\n49766\n00.000.000/9999-62\nFOLHA DE PAGAMENTO\n16.925,38\nFolha de Pagamento\n49786\n00.000.000/9999-62\nFOLHA DE PAGAMENTO\n16.749,26\nFolha de Pagamento\n49831\n00.000.000/9999-62\nFOLHA DE PAGAMENTO\n55.121,28\nFolha de Pagamento\n49995\n00.000.000/9999-62\nFOLHA DE PAGAMENTO\n50.897,13\nFolha de Pagamento\n50135\n00.000.000/9999-62\nFOLHA DE PAGAMENTO\n653,98\nFolha de Pagamento\n50176\n00.000.000/9999-62\nFOLHA DE PAGAMENTO\n2.302,26\nFolha de Pagamento",
+  "tipo": "ato",
+  "titulo": "São Paulo, 15 de maio de 2026.",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?8_8lJerQnO4Yy09h529XX6HohEjwsJL2m4h1iAeHODZqXjRG0M2PYl6ezNoNnMCROYtGbq-wLiGsJQXRdVczoEEPZLx78JFjDh6RZYJpSgOtLquxwYb0Qe9LKO5cqbdt",
+  "url_pdf": null,
+  "valor": null
+}

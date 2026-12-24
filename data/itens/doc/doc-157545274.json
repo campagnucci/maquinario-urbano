@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar apenas por ter uma pequena linha de serviços de TI e manutenção de sistemas, de baixo impacto, já que a maior parte do crédito não é de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A prefeitura abriu um crédito extra de cerca de R$ 22,9 milhões no orçamento. Só uma pequena parte, cerca de R$ 1,6 milhão, vai para serviços de tecnologia e manutenção de sistemas de informação; o restante é para estudos e projetos de políticas urbanas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:36-03:00",
+  "data": "2026-05-19",
+  "documento": "157545274",
+  "edicao": "Ano 71 / 121 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157545274",
+  "orgao_autor": "Gabinete do Prefeito",
+  "referencia": "Decreto · doc. 157545274 · Gabinete do Prefeito",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decreto",
+  "texto": "Decreto nº 65.189, de 18 de maio de 2026\nAbre Crédito Adicional Suplementar de R$ 22.859.720,65 de acordo com a Lei nº 18.377, de 29 de dezembro de 2025.\nRICARDO NUNES, Prefeito do Município de São Paulo, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida na Lei nº 18.377, de 29 de dezembro de 2025, e visando possibilitar despesas inerentes às atividades das unidades,\nD E C R E T A :\nArtigo 1º - Fica aberto crédito adicional de R$ 22.859.720,65 (vinte e dois milhões e oitocentos e cinquenta e nove mil e setecentos e vinte reais e sessenta e cinco centavos), suplementar às seguintes dotações do orçamento vigente:\nCODIGO\nNOME\nVALOR\n11.20.04.126.4001.2171\nManutenção e Operação de Sistemas de Informação e Comunicação\n33904000.00.1.500.9001.1\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n1.622.809,95\n29.50.15.451.4020.1241\nDesenvolvimento de Estudos, Projetos e Instrumentos de Políticas Urbanas\n44903900.08.2.799.0708.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n12.389.446,86\n44903900.08.2.799.0717.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n305.793,98\n44913900.08.2.799.0708.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n8.541.669,86\n22.859.720,65\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes:\nI - da seguinte dotação:\nCODIGO\nNOME\nVALOR\n11.10.04.122.4001.2100\nAdministração da Unidade\n33903900.00.1.500.9001.0\nOutros Serviços de Terceiros - Pessoa Jurídica\n1.622.809,95\n1.622.809,95\nII - do superávit financeiro apurado em balanço patrimonial do exercício anterior\n21.236.910,70\n22.859.720,65\nArtigo 3º - Este decreto entrará em vigor na data de sua publicação.\nPREFEITURA DO MUNICÍPIO DE SÃO PAULO, aos 18 de maio de 2026, 473º da fundação de São Paulo.\nRICARDO NUNES\nPREFEITO\nCLODOALDO PELIZZONI\nSecretário Municipal de Planejamento e Eficiência\nLUIS FELIPE VIDAL ARELLANO\nSecretário Municipal da Fazenda\nPublicado na Secretaria do Governo Municipal, em 18 de maio de 2026.\nDocumento original assinado nº 157420869",
+  "tipo": "ato",
+  "titulo": "Decreto nº 65.189, de 18 de maio de 2026",
+  "unidade": "DECRETOS",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wBbF3_y6g5kc0XR2gMzsQEjtRT-J8a-X-DWcIvM-eS3r_vXmEPAM5bpD0MmJkOKWjmREDTkXeF8V428agEJcgquzyjWQELkBID4bqMWG9A6rH3YJoWluqHevKCYSQwG7",
+  "url_pdf": null,
+  "valor": null
+}

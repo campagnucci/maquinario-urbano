@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de sistema e equipamentos de TI que muda como a prefeitura controla e presta contas do seu patrimônio, mas o efeito sobre a população é limitado e o valor é pequeno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Governo Municipal contratou, por dispensa de licitação, uma empresa para fornecer coletores RFID, um aplicativo e um sistema web para controlar os bens da prefeitura. O contrato custa R$ 57 mil por ano e dura 12 meses, prorrogáveis.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:38-03:00",
+  "data": "2026-05-07",
+  "documento": "156906217",
+  "edicao": "Ano 71 / 111 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "app",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156906217",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Despacho autorizatório (NP) · doc. 156906217 · Secretaria de Governo Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Despacho autorizatório (NP)",
+  "texto": "Dados da Licitação\nNúmero\n154/2026\nCotação Eletrônica\nNão\nNatureza\nServiços comuns\nDescrição da natureza\nTAG\nObjeto da licitação\nContratação de empresa especializada no fornecimento de Coletor de dados com tecnologia RFID Patrimonial, Software (App Android e Web), serviço de atualização e suporte técnico\nProcesso\n6011.2026/0000550-5\nLocal de execução\nSão Paulo - SP\nData da Publicação\n07/05/2026\nTexto do despacho\nPROCESSO: 6011.2026/0000550-5 INTERESSADO: SGM/CAF/DAP/DGSA ASSUNTO: Contratação de empresa especializada no fornecimento de Coletor de dados com tecnologia RFID Patrimonial, Software (App Android e Web), serviço de atualização e suporte técnico. I - À vista dos elementos contidos no presente, nos termos da Lei Federal 14.133/2021, art. 75, inciso II, conforme Relatório de Adjudicação/Homologação doc. nº (155194482), HOMOLOGO, com base na delegação de competência promovida pela Portaria Nº 219/2018-SGM, observadas as formalidades legais e cautelas de estilo, a Dispensa Eletrônica Nº 154/2026-SGM que visa a contratação de empresa especializada no fornecimento de Coletor de dados com tecnologia RFID Patrimonial, Software (App Android e Web), serviço de atualização e suporte técnico pelo período de 12 (doze) meses prorrogáveis, conforme Requisição de Material (151361517) e o Termo de Referência (151461529), pelo valor total anual para o item de R$ 57.000,00 (cinquenta e sete mil reais), sendo o valor mensal de R$ 4.750,00 (quatro mil setecentos e cinquenta reais), ficando adjudicado e homologado o seu objeto à empresa ALINE MULLER SERVICOS ADMINISTRATIVOS - EPP, inscrita no CNPJ: 30.253.974/0001-48.II - Designo como gestor do ajuste o servidor Osmar Barros do Carmo - RF: 883.106-8, o controle de execução será exercido pelas servidoras Regiane de Sousa Ribeiro - RF: 919.070-8, na qualidade de fiscal e Elizabete Andrea Monteiro - RF: 750.003-5, como suplente.III - AUTORIZO, consequentemente, a emissão de Nota de Empenho em favor da empresa ALINE MULLER SERVICOS ADMINISTRATIVOS - EPP, inscrita no CNPJ: 30.253.974/0001-48, no valor total de R$ 57.000,00 (cinquenta e sete mil reais), sendo o valor de R$ 36.416,67 (trinta e seis mil quatrocentos e dezesseis reais e sessenta e sete centavos) para o exercício de 2026, onerando a dotação orçamentária 11.20.04.126.4002.2.818.4.4.90.40.00.00.1.500.9001.0 e o restante onerará a dotação orçamentária do exercício subsequente, em obediência ao princípio da anualidade.\nArquivo (Número do documento SEI)\n156867036",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada no fornecimento de Coletor de dados com tecnologia RFID Patrimonial, Software (App Android e Web), serviço de atualização e suporte técnico",
+  "unidade": "Departamento de Compras, Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?O6NWUdxiH813xh7UCxiKY_BagB-dFnpu4YCyS53zzTc8HvDgH4jwfKuqqtEgoE2TjW_wZH6eqIk-qwgddgN5hyccNfbxvAMubd3d1uFPgM9BTHbb4YUqO83xyxr2-GTs",
+  "url_pdf": null,
+  "valor": null
+}

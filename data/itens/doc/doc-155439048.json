@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar por ser uma compra de TI da Cohab-SP, mas tem efeito limitado: é armazenamento em nuvem de rotina, de valor baixo e sem componente de vigilância ou decisão sobre pessoas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Cohab-SP contratou sem licitação a empresa ATILE Serviços Digitais por R$ 28,8 mil para guardar e compartilhar arquivos em nuvem, com três contas administrativas e até 10 TB, pelo prazo de 12 meses. É uma compra de rotina de infraestrutura de escritório, sem vigilância nem uso de dados pessoais em larga escala.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:17-03:00",
+  "data": "2026-05-04",
+  "documento": "155439048",
+  "edicao": "Ano 71 / 108 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digitais",
+      "nuvem",
+      "servicos digitais"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155439048",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorizatório · doc. 155439048 · Companhia Metropolitana de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "DESPACHO AUTORIZATÓRIO\n1. À vista das informações constantes do Processo SEI nº 7610.2026/0000913-5, e considerando os elementos apresentados pela Diretoria Administrativa, e o parecer jurídico que acolho, AUTORIZO, com fundamento no Art. 29, Inciso II, da Lei Federal nº 13.303/2016 e no Art. 107, Inciso II, do Regulamento Interno de Licitações e Contratos - RILC da COHAB-SP, a contratação direta, por Dispensa de Licitação, da empresa ATILE SERVIÇOS DIGITAIS LTDA., inscrita no CNPJ sob o nº 10.729.059/0001-79, tendo por objeto a contratação de solução corporativa de armazenamento, gestão, organização e compartilhamento de arquivos em nuvem, em ambiente seguro, equivalente a plano de nível corporativo, contemplando 03 (três) assinaturas administrativas e capacidade de armazenamento de até 10 TB (dez terabytes), com prazo de vigência de 12 (doze) meses, ao valor global total de R$ 28.800,00 (vinte e oito mil e oitocentos reais). Em decorrência, observando-se o Princípio da Anualidade, emita-se Nota de Empenho onerando a dotação orçamentária nº 83.00 83.10 16.126.4002.2.818 4.4.90.40.00 09.1.501.9001 0.\n2. À GJADM para publicação deste despacho;\n3. À GPCFI para emissão da competente Nota de Empenho; e\n4. À GJADM para formalização do Contrato.",
+  "tipo": "ato",
+  "titulo": "1. À vista das informações constantes do Processo SEI nº 7610.2026/0000913-5, e considerando os elementos apresentados pela Diretoria Administrativa, e o parecer jurídico que acolho, AUTORIZO, com fundamento no Art. 29, Inciso II, da Lei Federal nº 13.303/2016 e no Art. 107, Inciso II, do Regulament",
+  "unidade": "SUJUR/Gerência Jurídica Administrativa/PROCURADOR D",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?egaitAqtSPDNYKBCnmzZZSK9WWGHLTHg-8_0BcCgNU0kQHv34s0i9qJkfJtlD4EN7--MYrxuFJf6sFcpQ76_tqDOJLghDQwfDU0w7t1fjBTYr37GAcRVrMmxcgek_elu",
+  "url_pdf": null,
+  "valor": null
+}

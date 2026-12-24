@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra de TI pela prefeitura, mas se limita à manutenção de rotina de sistemas, redes e data center, sem vigilância, dados pessoais em larga escala ou IA.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Cultura contrata sem licitação a empresa municipal Prodam para manter os sistemas, redes e servidores de informática do órgão. O valor estimado é de R$ 2,55 milhões, para o período de novembro a dezembro de 2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:42-03:00",
+  "data": "2026-05-20",
+  "documento": "157688301",
+  "edicao": "Ano 71 / 122 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "TIC",
+      "tecnologia da informacao",
+      "data center",
+      "Prodam",
+      "conectividade"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157688301",
+  "orgao_autor": "Secretaria Municipal de Cultura e Economia Criativa",
+  "referencia": "Outras (NP) · doc. 157688301 · Secretaria Municipal de Cultura e Economia Criativa",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nContratação direta\nSíntese (Texto do Despacho)\nI - Em vista dos elementos constantes do presente, em especial o documento de formalização de demanda SEI 150964489, proposta SEI 155245049, a pesquisa de preço SEI 154892508, 154892638, 156781535 e 154892556 e escolha da fornecedora indicada no SEI 150964499 e 150964502 e Parecer Jurídico 156658815, bem como diante da competência a mim delegada pela Portaria nº 4/SMC-G/2026, AUTORIZO, com fundamento no art. 75, IX, da Lei Federal nº 14.133/21, e Decreto Municipal nº 62.100/22, a contratação direta da EMPRESA DE TECNOLOGIA DA INFORMACAO E COMUNICACAO DO MUNICIPIO DE SAO PAULO - PRODAM-SP S/A, inscrita no CNPJ sob nº 43.076.702/0001-61, para contratação de serviços especializados de sustentação e operação de Tecnologia da Informação e Comunicação (TIC), abrangendo os domínios de Sistemas de Informação, Redes e Conectividade, Serviços de Data Center, Armazenamento de Dados e Soluções Colaborativas, conforme especiﬁcações contidas no Termo de Referência (150964502), pelo valor mensal estimado de R$ 212.596,75 (duzentos e doze mil quinhentos e noventa e seis reais e setenta e cinco centavos) total estimado de R$ 2.553.247,72 (dois milhões, quinhentos e cinquenta e três mil duzentos e quarenta e sete reais e setenta e dois centavos), onerando a presente dotação orçamentária nº. 25.10.13.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0, consubstanciada na Nota de Reserva de nº 35.743/2026 (155400766), para cobrir a despesa no período de 15/11/2026 a 31/12/2026, devendo no próximo exercício onerar dotação própria. II - Considero justificadas a contratação pretendida, a escolha do fornecedor e a modalidade de contratação, bem como a pesquisa de preços realizada nos autos e a manutenção do escopo e dos valores do contrato, frente o disposto no art. 4º do Decreto nº 60.041/20. III - Nos termos do art. 121 do Decreto Municipal nº 62.100/22, ficam designados como fiscais desta contratação os seguintes servidores:- Fiscal Titular: Victor Hugo Albernaz Lemos, RF: 821.019.5- Fiscal Suplente: Larissa Lopes Buenos Ayres Rodrigues, RF: 734.987.4 IV - Autorizo a emissão da nota de empenho em favor da contratada e seu anexo representativo do contrato, de acordo com a legislação orçamentária vigente.\nAnexo I (Número do Documento SEI)\n156841171\nData de Publicação\n20/05/2026",
+  "tipo": "ato",
+  "titulo": "I - Em vista dos elementos constantes do presente, em especial o documento de formalização de demanda SEI 150964489, proposta SEI 155245049, a pesquisa de preço SEI 154892508, 154892638, 156781535 e 154892556 e escolha da fornecedora indicada no SEI 150964499 e 150964502 e Parecer Jurídico 156658815",
+  "unidade": "Núcleo de Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xIwxghbcrgcpGX8FDdejEig9i17omyrm5LKNu6NvHMcXJakmhZ9QjdZ2nWJOWEMpIpn3GAS6jGE9blgM-OZ3Vt9w6-_d8CyJaGFQoyGMNfBFoZw2jOyMB05koZPhj1Br",
+  "url_pdf": null,
+  "valor": null
+}

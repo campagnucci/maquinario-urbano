@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de como a prefeitura compra serviços de TI, mas é uma tabela de preços de referência, sem nova tecnologia, dados pessoais ou vigilância envolvidos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A PRODAM publicou uma tabela com preços de referência para contratar serviços de tecnologia da informação na prefeitura. Ela passa a valer a partir da publicação e serve de base para novas compras.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:42-03:00",
+  "data": "2026-05-20",
+  "documento": "157657492",
+  "edicao": "Ano 71 / 122 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157657492",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "referencia": "Extrato · doc. 157657492 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "A Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo PRODAM-SP S/A, publica a Tabela de Preços de Serviços de 2026 v2.0 157657443, que deverá ser utilizada como referência para contratações de serviços de Tecnologia da Informação e Comunicação, a partir de sua publicação.",
+  "tipo": "ato",
+  "titulo": "A Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo PRODAM-SP S/A, publica a Tabela de Preços de Serviços de 2026 v2.0 157657443, que deverá ser utilizada como referência para contratações de serviços de Tecnologia da Informação e Comunicação, a partir de sua publicação.",
+  "unidade": "Núcleo de Administração de Vendas",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?zYnG3NChkKo17-KCrzJAry8Ecg-dXPAxwp6AKMIssYMhUlR89AqaK-2nGjygo9ciBmo_GEqcMw2g_ARpYvWBlVkEfxifd-uP_G8hgxlK1zn2quVtQ4m9rCTTGUilk965",
+  "url_pdf": null,
+  "valor": null
+}

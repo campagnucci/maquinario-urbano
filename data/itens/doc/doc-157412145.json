@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de gasto da prefeitura com serviços de TI, mas é só um remanejamento de orçamento que cita tecnologia entre outras despesas, sem detalhar sistemas ou uso de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Cultura remaneja R$ 1,6 milhão do orçamento, tirando dinheiro de fomento a linguagens artísticas. Cerca de R$ 700 mil vão para contratar serviços de tecnologia da informação e comunicação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:22-03:00",
+  "data": "2026-05-15",
+  "documento": "157412145",
+  "edicao": "Ano 71 / 119 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157412145",
+  "orgao_autor": "Secretaria Municipal de Cultura e Economia Criativa",
+  "original": {
+    "texto": "PORTARIA SECRETARIA MUNICIPAL DE CULTURA E ECONOMIA CRIATIVA Nº 76 DE 14 DE MAIO DE 2026.\nAbre Crédito Adicional de R$ 1.619.971,20 (Um Milhão e Seiscentos e Dezenove Mil e Novecentos e Setenta e Um Reais e Vinte Centavos) de acordo com a Lei nº 18.377/2025.\nSecretário José Antônio Silva Parente da Secretaria Municipal de Cultura e Economia Criativa, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da Secretaria Municipal de Cultura e Economia Criativa,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 1.619.971,20(Um Milhão e Seiscentos e Dezenove Mil e Novecentos e Setenta e Um Reais e Vinte Centavos), às seguintes dotações do orçamento vigente:\nCÓDIGO NOME VALOR\n25.10.13.126.4002.2818 Aquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n33904000.02.1.719.1975.1 Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica 700.000,00\n25.10.13.392.4032.6353 Políticas de Promoção Cultural\n33903500.02.1.719.1975.1 Serviços de Consultoria 919.971,20\n1.619.971,20\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO NOME VALOR\n25.10.13.392.4032.6359 Fomento às Linguagens Artísticas\n33903900.02.1.719.1975.1 Outros Serviços de Terceiros - Pessoa Jurídica 1.619.971,20\n1.619.971,20\nArtigo 3º Este(a) portaria entrará em vigor na data de sua publicação.\nJOSE ANTONIO SILVA PARENTE",
+    "titulo": "PORTARIA SECRETARIA MUNICIPAL DE CULTURA E ECONOMIA CRIATIVA Nº 76 DE 14 DE MAIO DE 2026."
+  },
+  "referencia": "Portaria · doc. 157412145 · Secretaria Municipal de Cultura e Economia Criativa",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA SECRETARIA MUNICIPAL DE CULTURA E ECONOMIA CRIATIVA Nº 76 DE 14 DE MAIO DE 2026.\nAbre Crédito Adicional de R$ 1.619.971,20 (Um Milhão e Seiscentos e Dezenove Mil e Novecentos e Setenta e Um Reais e Vinte Centavos) de acordo com a Lei nº 18.377/2025.\nSecretário José Antônio Silva Parente da Secretaria Municipal de Cultura e Economia Criativa, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da Secretaria Municipal de Cultura e Economia Criativa,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 1.619.971,20(Um Milhão e Seiscentos e Dezenove Mil e Novecentos e Setenta e Um Reais e Vinte Centavos), às seguintes dotações do orçamento vigente:\nCÓDIGO NOME VALOR\n25.10.13.126.4002.2818 Aquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n33904000.02.1.719.1975.1 Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica 700.000,00\n25.10.13.392.4032.6353 Políticas de Promoção Cultural\n33903500.02.1.719.1975.1 Serviços de Consultoria 919.971,20\n1.619.971,20\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO NOME VALOR\n25.10.13.392.4032.6359 Fomento às Linguagens Artísticas\n33903900.02.1.719.1975.1 Outros Serviços de Terceiros - Pessoa Jurídica 1.619.971,20\n1.619.971,20\nArtigo 3º Este(a) portaria entrará em vigor na data de sua publicação.\nJOSE ANTONIO SILVA PARENTE",
+  "tipo": "ato",
+  "titulo": "Portaria secretaria municipal de cultura e economia criativa nº 76 de 14 de maio de 2026.",
+  "unidade": "Supervisão de Controle Orçamentário",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?A4Kthp8zXEarI5BBjwgbqJ-xJNKdxVaF0X7ZMZpCskldmy-5mavyVCA1PTpeg3xHAFzeVTMsxER0IPLXkyx1QBruiEiZRfLFaA98ZsIwHX-1qqdbSTQM7Eplsn8phKLv",
+  "url_pdf": null,
+  "valor": null
+}

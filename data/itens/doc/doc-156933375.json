@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software do poder público que trata dados de funcionários, mas tem valor pequeno e uso interno, então o impacto para o público é baixo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Urbanismo renovou por 24 meses a manutenção de dois sistemas internos da empresa, um de gestão de pessoal e outro de ponto eletrônico dos funcionários. O valor total previsto é de R$ 58 mil, com R$ 18 mil empenhados neste ano.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:52-03:00",
+  "data": "2026-05-11",
+  "documento": "156933375",
+  "edicao": "Ano 71 / 115 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156933375",
+  "orgao_autor": "São Paulo Urbanismo",
+  "referencia": "Despacho Autorizatório · doc. 156933375 · São Paulo Urbanismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I - Em vista dos elementos contidos nos autos do processo SEI n.º 7810.2023/0000277-9, em especial as manifestações técnicas (doc. SEI 152588664, 153371036 e 153392214) e jurídica (doc. SEI 154862354), em observância aos termos da decisão da Diretoria Executiva formalizada na RD DGC 15/2026 (doc SEI 157097105), com fundamento nos artigos 71 e 72 da Lei n.º 13.303/16, no Regulamento Interno de Licitações e Contratos da São Paulo Urbanismo - NP - 58.04, e na cláusula segunda do Contrato, AUTORIZO a celebração do aditamento nº 03 ao Contrato nº 06/SP-URB/2023, firmado com a empresa DATAMACE INFORMÁTICA LTDA., inscrita no CNPJ/MF sob o nº 57.195.497/0001-68, cujo o objeto é a prestação de serviços de manutenção dos softwares GIP - gestão integrada de pessoal e GRH - ponto eletrônico, visando a prorrogação do prazo de vigência por um período de 24 (vinte e quatro) meses, a partir de 17/05/2026, estabelecendo para o período aditato o valor total de R$ 58.008,00 (cinquenta e oito mil e oito reais);\nII - Em consequência, AUTORIZO a emissão de nota de empenho no valor de R$ 18.046,93 (dezoito mil, quarenta e seis reais e noventa e três centavos), em favor da contratada, para atendimento das despesas deste exercício, onerando a dotação 05.10.15.126.4002.2.818.3.3.90.40.00.09.1.501.9001.0, conforme Nota de Reserva SOF n° 104/2026 (doc. SEI 154175391), devendo o valor remanescente onerar dotação própria do exercício vindouro, em observância ao Princípio da Anualidade Orçamentária, de acordo com o Cronograma de Desembolso (doc. SEI 153679587);\nIII - Mantenho inalterada a fiscalização do ajuste;\nIV - PUBLIQUE-SE;\nV - Após a publicação, determino a restituição do processo à DGC/GFI e DGC/GCL, para que adotem as providências necessárias para o cumprimento do quanto aqui disposto.",
+  "tipo": "ato",
+  "titulo": "I - Em vista dos elementos contidos nos autos do processo SEI n.º 7810.2023/0000277-9, em especial as manifestações técnicas (doc. SEI 152588664, 153371036 e 153392214) e jurídica (doc. SEI 154862354), em observância aos termos da decisão da Diretoria Executiva formalizada na RD DGC 15/2026 (doc SEI",
+  "unidade": "Presidência",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LvBo-cYYpRkT2f7uwgj1jZ3DgXRebOKQ6prcQMU-FeLiC16AqiRVPt4eaTwkXiaVxZDw09Kv0KshVLG2W1Z59UiQDSKjutY8fbBFfZ38c9iNbxY0plKGHKI9Hzqlo11Y",
+  "url_pdf": null,
+  "valor": null
+}

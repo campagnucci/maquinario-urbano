@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de software de escritório pelo poder público municipal, por isso entra no radar de compras de TI, mas sem efeito grande sobre direitos ou serviços dos moradores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Agência São Paulo de Desenvolvimento abriu uma disputa de preços para contratar licenças do Google Workspace, um pacote de e-mail, documentos e trabalho em nuvem, com suporte, por 24 meses. Trata-se de ferramenta de escritório comum, sem uso de vigilância ou de dados pessoais em larga escala.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:44-03:00",
+  "data": "2026-05-08",
+  "documento": "157004218",
+  "edicao": "Ano 71 / 112 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "licenca de uso",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157004218",
+  "orgao_autor": "Agência São Paulo de Desenvolvimento",
+  "original": {
+    "texto": "AGÊNCIA SÃO PAULO DE DESENVOLVIMENTO - ADE SAMPA\nPROCESSO SEI Nº 8710.2026/0000324-9\nEXTRATO DO EDITAL DE COLETA DE PREÇOS Nº 002/2026\nA Agência São Paulo de Desenvolvimento - ADE SAMPA, Serviço Social Autônomo, torna público, para conhecimento dos interessados, a realização de certame na modalidade Coleta de Preços nº 002/2026, com modo de disputa fechado e critério de julgamento menor preço global, cujo objeto consiste na contratação de empresa para o fornecimento de licença de uso de suíte de plataforma de colaboração em nuvem, associada aos serviços de suporte e sustentação da plataforma Google Workspace Enterprise Standard, conforme condições, quantidades e exigências previstas no edital e em seus anexos.\nA vigência contratual será de 24 meses, contados a partir da assinatura do contrato, podendo ser prorrogada nos termos do Regulamento Interno de Compras, Contratações, Alienações e Parcerias da ADE SAMPA - RICCAP.\nA sessão pública para recebimento e abertura dos envelopes ocorrerá em 13/05/2026, às 10h, na Rua Líbero Badaró, 425, 11º andar, Centro, São Paulo/SP, CEP 01009-905.\nO edital e seus anexos estarão disponíveis no sítio eletrônico da ADE SAMPA, em https://adesampa.com.br/adeeditais/",
+    "titulo": "AGÊNCIA SÃO PAULO DE DESENVOLVIMENTO - ADE SAMPA"
+  },
+  "referencia": "Extrato · doc. 157004218 · Agência São Paulo de Desenvolvimento",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "AGÊNCIA SÃO PAULO DE DESENVOLVIMENTO - ADE SAMPA\nPROCESSO SEI Nº 8710.2026/0000324-9\nEXTRATO DO EDITAL DE COLETA DE PREÇOS Nº 002/2026\nA Agência São Paulo de Desenvolvimento - ADE SAMPA, Serviço Social Autônomo, torna público, para conhecimento dos interessados, a realização de certame na modalidade Coleta de Preços nº 002/2026, com modo de disputa fechado e critério de julgamento menor preço global, cujo objeto consiste na contratação de empresa para o fornecimento de licença de uso de suíte de plataforma de colaboração em nuvem, associada aos serviços de suporte e sustentação da plataforma Google Workspace Enterprise Standard, conforme condições, quantidades e exigências previstas no edital e em seus anexos.\nA vigência contratual será de 24 meses, contados a partir da assinatura do contrato, podendo ser prorrogada nos termos do Regulamento Interno de Compras, Contratações, Alienações e Parcerias da ADE SAMPA - RICCAP.\nA sessão pública para recebimento e abertura dos envelopes ocorrerá em 13/05/2026, às 10h, na Rua Líbero Badaró, 425, 11º andar, Centro, São Paulo/SP, CEP 01009-905.\nO edital e seus anexos estarão disponíveis no sítio eletrônico da ADE SAMPA, em https://adesampa.com.br/adeeditais/",
+  "tipo": "ato",
+  "titulo": "Agência são paulo de desenvolvimento - ade sampa",
+  "unidade": "Gerência Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?IVys7Ir3e6c6iYNglAzw8L9QyDsWnDOc3Eqal-jUIeTlXUap6mDAVTcTvGErvUwibHMhEX6RJ0sM4JLX2iMbMW8phoJrf9duA5XgkWZHeySkQCWI1YZvqok9rLWjrDCF",
+  "url_pdf": null,
+  "valor": null
+}

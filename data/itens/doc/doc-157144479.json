@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Traz compras de TI da prefeitura, como manutenção de softwares, monitores e pacote de dados móveis, mas são itens de rotina sem novidade no uso de dados ou no atendimento à população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria do Verde pagou em abril de 2026 cerca de R$ 1,5 milhão por manutenção de softwares, além de monitores e telefonia móvel. São compras rotineiras de informática, sem detalhes sobre o que os sistemas fazem.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:59-03:00",
+  "data": "2026-05-12",
+  "documento": "157144479",
+  "edicao": "Ano 71 / 116 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157144479",
+  "orgao_autor": "Secretaria Municipal do Verde e do Meio Ambiente",
+  "referencia": "Demonstrativo de Compras · doc. 157144479 · Secretaria Municipal do Verde e do Meio Ambiente",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Demonstrativo de Compras",
+  "texto": "São Paulo, 11 de maio de 2026.\nDEMONSTRATIVO DE COMPRAS EFETUADAS E DOS SERVIÇOS CONTRATADOS POR SVMA, RELATIVOS AO MÊS DE ABRIL DE 2026, DE ACORDO COM O ARTIGO 116 - L.O.M.S.P.\nÓrgão: 27.10 - Secretaria Municipal do Verde e do Meio Ambiente\nEmpenho\nTipo\nCPF/CNPJ\nNome/Razão Social\nItem de Despesa\nValor\n38320\nG\n44.802.825/0002-86\nPROPARK PAISAGISMO E AMBIENTE LTDA\nManutenção de Softwares\n1.522.739,00\n38762\nO\n165.455.278-00\nPRISCILLA MARTINS CERQUEIRA URAS\nAdiantamento - Inscrição em Cursos/Congressos - Art. 2º Lei 10.513/88\n250,00\n39819\nG\n01.721.355/0001-32\nURUTU SISTEMA DE SEGURANCA E VIGILANCIA EIRELI\nGuarda, Vigilância e Segurança em Geral\n5.573.812,37\n39868\nO\n03.619.767/0005-15\nTORINO INFORMATICA LTDA\nMonitores\n197.400,00\n39933\nG\n05.457.677/0001-77\nESSENCIAL SISTEMA DE SEGURANCA LTDA\nGuarda, Vigilância e Segurança em Geral\n12.488.842,37\n40850\nG\n05.633.207/0001-17\nSPALLA ENGENHARIA LTDA\nOutras Instalações\n109.730,20\n40855\nG\n54.561.071/0001-92\nR&A COMERCIO DE EQUIPAMENTOS TELEFONICOS LTDA\nIndenizações - Pessoa Jurídica\n774,25\n41187\nG\n05.540.111/0001-04\nFUNDACAO AGENCIA DA BACIA HIDROGRAFICA DO ALTO TIETE FABHAT\nOutros Serviços de Terceiros - Pessoa Jurídica - Tributável\n1.483,14\n41436\nG\n13.219.331/0001-69\nSEG LIFE GESTAO EM SEGURANCA PRIVADA LTDA\nGuarda, Vigilância e Segurança em Geral\n13.470.239,31\n44211\nO\n15.631.315/0001-04\nLUTAR DISTRIBUIDORA DE PRODUTOS DE LIMPEZA LTDA\nMedicamentos Diversos\n2.268,00\n44300\nG\n62.779.145/0001-90\nIRMANDADE DA SANTA CASA DE MISERICORDIA DE SAO PAULO\nDespesas com Reembolso\n350.000,00\n44427\nO\n388.113.808-04\nTAMIRES CARLA DE OLIVEIRA\nViagens Temporárias de Serv. no Interesse da Adm.-Art 2º Lei 10.513/88\n9.002,62\n44507\nO\n54.562.345/0001-68\nARQUITETURA LINDGREN LTDA\nOutras Premiações Culturais\n18.000,00\n44510\nO\n54.115.216/0001-21\nMANOEL BELISARIO ARQUITETURA LTDA\nOutras Premiações Culturais\n18.000,00\n44513\nO\n48.401.621/0001-03\nDEMOCRATIC ARCHITECTS LTDA\nOutras Premiações Culturais\n18.000,00\n44516\nO\n50.017.798/0001-52\nFIGUEROA ARQUITETOS ASSOCIADOS LTDA\nOutras Premiações Culturais\n18.000,00\n44519\nO\n05.656.197/0001-35\nEMBYA PAISAGISMO URBANISMO E ARQUITETURA LTDA\nOutras Premiações Culturais\n18.000,00\n44542\nO\n07.118.264/0001-93\nQUALITY MEDICAL COMERCIO E DISTRIBUIDORA DE MEDICAMENTOS LTDA\nDiversos Materiais Hospitalares\n37.000,00\n45492\nG\n05.633.207/0001-17\nSPALLA ENGENHARIA LTDA\nOutras Instalações\n588.701,65\n45500\nG\n05.633.207/0001-17\nSPALLA ENGENHARIA LTDA\nOutras Instalações\n22.380,53\n46866\nG\n02.421.421/0001-11\nTIM S A\nTelefonia Móvel c/ Pacote de Comunicação de Dados\n82.649,96\n47493\nO\n96.403.977/0001-29\nANILHAS PARA PASSARO E AVES CAPRI INDÚSTRIA E COMÉRCIO LTDA EPP\nColeira ou Etiquetas para Animais\n57.820,00\n47536\nO\n67.729.178/0004-91\nCOMERCIAL CIRURGICA RIOCLARENSE LTDA\nMedicamentos Diversos\n624,00\n47596\nG\n15.489.139/0001-18\nENSIVA X BRASIL SERVICOS EIRELI\nConservação Manual de Áreas Urbanizadas, Ajardinadas e Praguejadas\n2.162.215,53\n48387\nG\n15.489.139/0001-18\nENSIVA X BRASIL SERVICOS EIRELI\nLimpeza de Ambientes\n204.404,34\n49174\nG\n54.561.071/0001-92\nR&A COMERCIO DE EQUIPAMENTOS TELEFONICOS LTDA\nIndenizações - Pessoa Jurídica\n774,25\n49469\nG\n10.713.839/0001-20\nAZTEK SOLUCOES INTEGRADAS EM PREVENCAO FLORESTAL LTDA\nOutras Máquinas e Equipamentos\n895.903,16\n49519\nO\n33.523.456/0001-95\nALEXANDRE VELOSO ZAIDEN LTDA\nMedicamentos Diversos\n324,00\n50621\nG\n43.295.239/0001-49\nGRAND TECH ELEVADORES LTDA\nElevadores\n213,89\nTotal\n37.869.552,57\nCancelamento - Órgão: 27.10 - Secretaria Municipal do Verde e do Meio Ambiente\nEmpenho\nTipo\nCPF/CNPJ\nNome/Razão Social\nItem de Despesa\nValor\n6473\nG\n44.802.825/0001-03\nPROPARK PAISAGISMO E AMBIENTE LTDA\n07.01 - Manutenção de Softwares\n48.762,94\n198\nG\n05.637.139/0001-64\nMARCELO DOS SANTOS BARBOSA - EPP\n06.99 - Diversos Alimentos para Animais\n500,00\nTotal\n49.262,94\nÓrgão: 94.10 - Fundo Especial do Meio Ambiente e Desenvolvimento Sustentável\nEmpenho\nTipo\nCPF/CNPJ\nNome/Razão Social\nItem de Despesa\nValor\n45576\nG\n26.752.597/0001-14\nFEDERACAO NACIONAL DAS ENTIDADES DO TERCEIRO SETOR\nEventos Esportivos, Culturais e Turísticos\n3.000.000,00\n45591\nG\n11.848.522/0001-64\nASSOCIACAO DESPORTIVA RECREATIVA CULTURAL MUNDO MELHOR\nEventos Esportivos, Culturais e Turísticos\n4.346.909,16\n46838\nG\n01.651.154/0001-06\nSERVIR SERVICOS DE HOTELARIA E EVENTOS LTDA\nConvênios - FEMA\n10.117,75\nTotal\n7.357.026,91\nCancelamento - Órgão: 94.10 - Fundo Especial do Meio Ambiente e Desenvolvimento Sustentável\nEmpenho\nTipo\nCPF/CNPJ\nNome/Razão Social\nItem de Despesa\nValor\nTotal\n-",
+  "tipo": "ato",
+  "titulo": "São Paulo, 11 de maio de 2026.",
+  "unidade": "Unidade de Obrigações Acessórias",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?FNbuhL1ZH987KX28X-HslJMO0tuZy_W96jNzstvqjE_Al9SLAqTSexEVk6hSz60KxrnYOBiSBrVo6JDnAjoJ5aeOhP3RrLdxqzLSalZc1jwLQNyn57ARuM9sbukV_YzJ",
+  "url_pdf": null,
+  "valor": null
+}

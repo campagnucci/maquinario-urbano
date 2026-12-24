@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de equipamento de TI pelo poder público, mas de rotina, de baixo valor e sem vigilância nem tratamento de dados de moradores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Companhia Metropolitana de Habitação autorizou a compra de dois leitores de código de barras por R$ 499,80, para funcionários lerem boletos de contas como água, luz e gás. É um equipamento simples de escritório, sem efeito sobre a população.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:42-03:00",
+  "data": "2026-05-20",
+  "documento": "157417672",
+  "edicao": "Ano 71 / 122 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157417672",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorização · doc. 157417672 · Companhia Metropolitana de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "DESPACHO\nÀ vista do constante no Processo SEI nº 7610.2026/0001587-9, AUTORIZO, a aquisição de 02 (dois) leitores de código de barras, conforme quadro demonstrativo e proposta (157331698),que serão utilizados pelos funcionários da GAFIN na leitura de boletos de concessionárias, tais como, SABESP, ENEL e COMGÁS, nos termos do inciso II, artigo 29 da Lei nº 13.303/2016. Em decorrência, emita-se a Nota de Empenho no valor de R$ 499,80 (quatrocentos e noventa e nove reais e oitenta centavos) em favor da empresa SISTÉCNICA INFORMÁTICA E ESERVIÇOS LTDA, inscrita no CNPJ 53.249.470/0001-50, onerando a dotação orçamentária nº 83.10.16.122.4001.2.100.3.3.90.30.00.09.1.501.9001.0.\nQuantidade\nDescrição\nValor Unitário\n02 unidade\nLeitor de Código de Barras\nR$ 249,90",
+  "tipo": "ato",
+  "titulo": "À vista do constante no Processo SEI nº 7610.2026/0001587-9, AUTORIZO, a aquisição de 02 (dois) leitores de código de barras, conforme quadro demonstrativo e proposta (157331698),que serão utilizados pelos funcionários da GAFIN na leitura de boletos de concessionárias, tais como, SABESP, ENEL e COMG",
+  "unidade": "Gerência de Serviço Administrativo",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?U38WCEDHoarMwce7SEM_zVcI4hNxH4feC8BzWMOfiunYhWTkqGQ-kD8jkO--g9zkJRgg3cmHy_Ao7way-_3Vn3GGwgciJowZc6nZ4AKwbJvKqa6BUBmucBlz5NK2WbNw",
+  "url_pdf": null,
+  "valor": null
+}

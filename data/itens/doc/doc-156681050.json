@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de software que organiza o acesso da população a atendimentos de saúde e de um pagamento de tecnologia pelo poder público, com efeito real, mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde autorizou o pagamento de R$ 902 mil a uma empresa por um sistema informatizado que classifica o risco e organiza as filas nas unidades de saúde da rede municipal. O valor se refere ao serviço prestado em março de 2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:30-03:00",
+  "data": "2026-05-18",
+  "documento": "156681050",
+  "edicao": "Ano 71 / 120 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistema informatizado"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156681050",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 156681050 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2026/0048412-6, em especial manifestação do Setor de Contratos e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em favor de TOLIFE TECNOLOGIA PARA A SAÚDE S.A. , inscrita no CNPJ nº 11.267.250/0001-09 no valor de R$ 902.769,09 (novecentos e dois mil setecentos e sessenta e nove reais e nove centavos) - Nota Fiscal nº 2026/140, em razão da em razão da prestação de serviços de disponibilização, manutenção e suporte de sistema informatizado de classificação de risco e controle de filas, baseado no Protocolo de Manchester, utilizado nas unidades de da rede municipal, período de 1 a 31 de março de 2026.\nII. O presente pagamento onerará a Dotação Orçamentária nº 84.10.10.126.4001.2.171.33904000.00.1.500.9001.0, conforme Nota de Reserva nº 37.383/2026.\nIII. Publique-se;\nIV. Condiciona-se o pagamento à atualização de toda a documentação jurídico-fiscal da entidade, caso necessário.\nV. À CFO para as providências de processamento de Indenização.\nVI. Ao Setor de Contratos, para ciência da recomendação contida no Parecer 156657852; e, após à chefia da Unidade Responsável para providênciar a autuação do Relatório de Ocorrência, nos termos do artigo 7º da Portaria 66/2023/SMS, para apuração de eventual responsabilidade funcional de quem deu causa ao pagamento de Indenização.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2026/0048412-6, em especial manifestação do Setor de Contratos e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em favor de TOLIFE TECNOLOGIA PARA A SAÚDE",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?tMvkZC6ZP-trScIBzEcSkvDRaCtdbdqdQLSk91SrE2ZLeGNtORxWHGBErNC36hk0hSnuo7rVIeNVe2b1vRreDzwIH13sdr4YjiwI-e6kBi58rUXio1r6nh0ytTMNdziX",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Licitação para instalar reconhecimento facial e biometria em controle de acesso, com armazenamento de dados pessoais, o que cria vigilância sobre quem circula pelos prédios públicos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Secretaria de Infraestrutura Urbana vai contratar empresa para instalar catracas e sistema de controle de acesso com reconhecimento facial nos seus prédios. O sistema guarda dados biométricos e de cadastro das pessoas que entram.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:07-03:00",
+  "data": "2026-05-13",
+  "documento": "157213701",
+  "edicao": "Ano 71 / 117 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "reconhecimento facial",
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157213701",
+  "orgao_autor": "Secretaria Municipal de Infraestrutura Urbana",
+  "referencia": "Aviso de Licitação · doc. 157213701 · Secretaria Municipal de Infraestrutura Urbana",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Aviso de Licitação",
+  "texto": "PROCESSO SEI Nº 6022.2026/0002737-1\nPREGÃO ELETRÔNICO Nº 90003/26/SIURB\nOBJETO: Contratação de empresa especializada para fornecimento, instalação, configuração, locação, manutenção preventiva e corretiva de solução integrada de controle de acesso, composta por catracas eletrônicas, terminais biométricos de reconhecimento facial, portinhola, fechadura eletromagnética, leitores de cartão de proximidade, estações de cadastro de usuários, software de gerenciamento de acessos e servidor dedicado para armazenamento e processamento das informações.\nAVISO DE LICITAÇÃO\nA PREFEITURA DO MUNICÍPIO DE SÃO PAULO por meio da SECRETARIA MUNICIPAL DE INFRAESTRUTURA URBANA E OBRAS - SIURB, torna público que realizará a ABERTURA do PREGÃO Nº 90003/26/SIURB, na forma ELETRÔNICA, do tipo MENOR PREÇO.\nO procedimento licitatório e os atos dele decorrentes observarão as disposições a serem processadas e julgadas em conformidade com a Lei Federal nº 14.133/2021, Decreto Municipal nº 62.100/2022, Decreto Municipal nº 56.475/2015 e das demais normas complementares aplicáveis e disposições do Edital.\nDATA DA ABERTURA DA SESSÃO: 29/05/2026, ou no primeiro dia útil subsequente, na hipótese de não haver expediente nesta data.\nHORÁRIO DA SESSÃO PÚBLICA: 11h (onze horas) - horário de Brasília-DF\nLOCAL DA SESSÃO PÚBLICA: www.compras.gov.\nEDITAL E ANEXOS SEI: 157213514.\nO Edital e os anexos poderão ser visualizados através dos sites do Diário Oficial da Cidade de São Paulo, no Portal Nacional de Contratações Pública - PNCP, a partir de 13/05/2026 e no site www.compras.gov.",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada para fornecimento, instalação, configuração, locação, manutenção preventiva e corretiva de solução integrada de controle de acesso, composta por catracas eletrônicas, terminais biométricos de reconhecimento facial, portinhola, fechadura eletromagnética, leitores ",
+  "unidade": "Divisão de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ins2pux4XHlSZYYH0G1IhaOOTv4561rROtvt9XwpARA3DrEA1b2rvWWxS9PogiNfN6WrpoIyiuCmqcqPQ088zBpLYWfCIW2dK8O_5VaXtMX7sw_xLjzXZHgPVXvHBB6H",
+  "url_pdf": null,
+  "valor": null
+}

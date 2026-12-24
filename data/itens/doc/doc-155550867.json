@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "dados e privacidade"
+    ],
+    "justificativa": "O aditivo padroniza o registro clínico de pacientes em escala municipal, o que trata dados pessoais de saúde de muita gente e muda como essas informações são organizadas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Saúde exige que a empresa contratada use um modelo padrão para registrar atendimentos clínicos e resumos de alta hospitalar da rede municipal. O texto também proíbe cobrar do paciente por essa conta.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:17-03:00",
+  "data": "2026-05-04",
+  "documento": "155550867",
+  "edicao": "Ano 71 / 108 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155550867",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato · doc. 155550867 · Secretaria Municipal de Saúde",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "EXTRATO TERMO DE APOSTILAMENTO 04/2026 AO CONTRATO Nº 22/SMS/2023\nPROCESSO SEI: 6018.2023/0087033-0\nCONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO por meio de sua SECRETARIA MUNICIPAL DA SAÚDE/FUNDO MUNICIPAL DA SAÚDE\nCONTRATADA: INSTITUTO DE MEDICINA DIGITAL DIMEDI LTDA\nCNPJ: 54.537.337/0001-61\nOBJETO DO TERMO DE APOSTILAMENTO: Alteração do parágrafo vigésimo da Cláusula Sexta - Das Obrigações da Contratada:\nParágrafo vigésimo: A CONTRATADA obriga-se à utilização do Modelo Informacional do Conjunto de Dados Expandido Municipal - CMD e Registro de Atendimento Clínico - RAC nos Termos da Portaria SMS nº 117, de 24/02/2026, bem como o Registro e Fornecimento do Sumário de Alta Hospitalar (RISAH) de acordo com o estabelecido na Portaria SMS nº 118, de 24/02/2026, ou outras que venham a substituí-las\nNo cabeçalho do Sumário de Alta Hospitalar deverá constar o seguinte esclarecimento:\n“Esta conta deverá ser paga com recursos públicos provenientes de seus impostos e contribuições sociais, sendo expressamente vedada a cobrança, diretamente do usuário, de qualquer valor, a qualquer título”.\nDATA: 29/04/2026",
+  "tipo": "ato",
+  "titulo": "Alteração do parágrafo vigésimo da Cláusula Sexta - Das Obrigações da Contratada:",
+  "unidade": "Núcleo de Celebração e Acompanhamento de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?OU6yc8AJYDzAzengqMxzcqwUJV9EQeayoJs9ePxTacud8SHOPLrIPGOkP1SxZ1BLsTLV0CN7vI4ZEvqnT8TxMtzJEfob7DoZGYL-ahL3YM9PHbmkHTRWlB0s3U4wqUwJ",
+  "url_pdf": null,
+  "valor": null
+}

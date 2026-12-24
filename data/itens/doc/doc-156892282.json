@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "É um contrato novo de software que guarda dados pessoais sensíveis de servidores, como informações de medicina ocupacional, mas o valor e o alcance são limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Cohab-SP contratou por 60 meses a empresa Datamace para manter e dar consultoria nos sistemas que cuidam da vida funcional dos servidores, como ponto, folha, cargos e saúde ocupacional. O valor é de R$ 202 mil, e o contrato trata de dados pessoais de funcionários.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:38-03:00",
+  "data": "2026-05-07",
+  "documento": "156892282",
+  "edicao": "Ano 71 / 111 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156892282",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 156892282 · Companhia Metropolitana de Habitação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n070/2026\nContratado(a)\nDATAMACE INFORMÁTICA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n57.195.497/0001-68\nData da Assinatura\n30/04/2026\nPrazo do Contrato\n60\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE CONTRATO Nº 070/2026 - SEI 7610.2026/0001224-1. DATAMACE INFORMÁTICA LTDA - CNPJ 57.195.497/0001-68. Prestação de serviços de manutenção e consultoria mensal dos softwares de gestão de pessoal, compreendendo os sistemas: GRH-CF (Controle de Frequência), GIP (Gestão Integrada de Pessoal), GRH-NET (Portal do Colaborador) e GRH-GER (Recursos Humanos Gerencial), contendo os módulos de Desempenho e Carreira, Cargos e Salários, Competências, Recrutamento e Seleção, Segurança do Trabalho, Medicina Ocupacional e Contencioso Trabalhista. Prazo:60 (sessenta) meses . Artigo 30, inciso I, da Lei Federal nº 13.303/16 c.c. o artigo 108, inciso I, do Regulamento Interno de Licitações e Contratos da COHAB-SP. R$ 202.200,00. Data de assinatura: 30/04/2026.\nData de Publicação\n07/05/2026\nÍntegra do Contrato (Número do Documento SEI)\n155685627",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE CONTRATO Nº 070/2026 - SEI 7610.2026/0001224-1. DATAMACE INFORMÁTICA LTDA - CNPJ 57.195.497/0001-68. Prestação de serviços de manutenção e consultoria mensal dos softwares de gestão de pessoal, compreendendo os sistemas: GRH-CF (Controle de Frequência), GIP (Gestão Integrada de Pessoal), ",
+  "unidade": "Superintendência Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?CuVOQltXBE2aR4ClOSEAizbY25FrrmbsVHxayIP2wcjZTwZn5PdMydtp6PwodOGFYZpwLuaNXOqAhAdRNFwx9XaH7Y85oIcrcH16580GbRuBqnvUugWOBS326QV4yKki",
+  "url_pdf": null,
+  "valor": null
+}

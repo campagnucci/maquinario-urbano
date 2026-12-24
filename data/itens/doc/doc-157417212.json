@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma renovação de contrato de TI com a Prodam de valor alto, mas o extrato não descreve o sistema nem traz dados pessoais, IA ou vigilância, então o efeito direto para a população é limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Obras prorrogou por 12 meses, com valor de cerca de R$ 2,2 milhões, o contrato com a Prodam, empresa municipal de tecnologia. O texto não detalha que serviço de tecnologia é prestado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:22-03:00",
+  "data": "2026-05-15",
+  "documento": "157417212",
+  "edicao": "Ano 71 / 119 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157417212",
+  "orgao_autor": "São Paulo Obras",
+  "referencia": "Extrato · doc. 157417212 · São Paulo Obras",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "ADITAMENTO Nº 03 AO CONTRATO Nº 111/SPOBRAS/2023\nPROCESSO SEI nº 7910.2023/0000711-1\nCONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A.\nCNPJ: 43.076.702/0001-61\nOBJETO DO CONTRATO: Prorrogação da vigência por mais 12 meses, novo cronograma físico e financeiro. Fica autorização para subcontratação condicionado a análise e autorização da SPObras..\nPRAZO: 12 meses\nVALOR: R$2.213.601,26\nDATA DA ASSINATURA: 08/05/2026",
+  "tipo": "ato",
+  "titulo": "Prorrogação da vigência por mais 12 meses, novo cronograma físico e financeiro. Fica autorização para subcontratação condicionado a análise e autorização da SPObras..",
+  "unidade": "Gerência de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?r42lZelzLc0Me_-koxN4MoEctbjc3gh28q4v1sVXHTI-eKi9SmSu3ImHaArCZci_moA-HY8IHcKnzQnFtCfS1jk7_LslJIB08op28p4C15mWFOWnEfTRhiHge9mpwd37",
+  "url_pdf": null,
+  "valor": null
+}

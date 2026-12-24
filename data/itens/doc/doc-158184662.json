@@ -1,0 +1,49 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de segurança digital da rede da prefeitura e de quem pode acessá-la, mas é a manutenção de uma solução já existente, com efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prodam contratou por R$ 342 mil, por 12 meses, a manutenção e o suporte de equipamentos que controlam quem entra na rede e acessam a rede interna do governo por VPN. A empresa vencedora foi a Telesul Telecomunicações.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:25:19-03:00",
+  "data": "2026-05-27",
+  "documento": "158184662",
+  "edicao": "Ano 71 / 127 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158184662",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "original": {
+    "texto": "Principal\nSíntese (Texto do Despacho)\nPREGÃO ELETRÔNICO Nº 04.001/2026 (COMPRAS.GOV 94001/2026) - SEI Nº 7010.2026/0002383-7 - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE MANUTENÇÃO, SUPORTE E GARANTIA DA SOLUÇÃO ARUBA EXISTENTE DE NETWORK ACCESS CONTROL (NAC) E VIRTUAL PRIVATE NETWORK (VPN), INCLUINDO MANUTENÇÃO E SUPORTE DOS LICENCIAMENTOS PERPÉTUOS EXISTENTES, PARA TODA A SOLUÇÃO ATUALMENTE EM PRODUÇÃO, PELO PERÍODO DE 12 MESES. A EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A. inscrita no CNPJ sob Nº 43.076.702/0001-61 e no CCM (ISS) sob Nº 1.209.807-8, neste ato representada pela Autoridade Superior, em conformidade com o Parecer Jurídico nº 185/2026 encartado no processo licitatório, bem como pela deliberação na 2413ª Reunião de Diretoria, realizada em 22/05/2026, comunica que a empresa TELESUL TELECOMUNICACOES LTDA., vencedora do certame supramencionado, cumpriu todas as exigências do Edital, bem como todas as etapas do processo licitatório, portanto, decide ADJUDICAR o objeto e HOMOLOGAR a licitação, para que produza os efeitos legais pelo valor total R$ 342.021,00 (trezentos e quarenta e dois mil e vinte e um reais), pelo período de 12 (doze) meses.\nAnexo I (Número do Documento SEI)\n158165541\nData de Publicação\n27/05/2026",
+    "titulo": "PREGÃO ELETRÔNICO Nº 04.001/2026 (COMPRAS.GOV 94001/2026) - SEI Nº 7010.2026/0002383-7 - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE MANUTENÇÃO, SUPORTE E GARANTIA DA SOLUÇÃO ARUBA EXISTENTE DE NETWORK ACCESS CONTROL (NAC) E VIRTUAL PRIVATE NETWORK (VPN), INCLUINDO MANUTENÇÃO E SUPORTE"
+  },
+  "referencia": "Homologação (NP) · doc. 158184662 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Homologação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nPREGÃO ELETRÔNICO Nº 04.001/2026 (COMPRAS.GOV 94001/2026) - SEI Nº 7010.2026/0002383-7 - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE MANUTENÇÃO, SUPORTE E GARANTIA DA SOLUÇÃO ARUBA EXISTENTE DE NETWORK ACCESS CONTROL (NAC) E VIRTUAL PRIVATE NETWORK (VPN), INCLUINDO MANUTENÇÃO E SUPORTE DOS LICENCIAMENTOS PERPÉTUOS EXISTENTES, PARA TODA A SOLUÇÃO ATUALMENTE EM PRODUÇÃO, PELO PERÍODO DE 12 MESES. A EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A. inscrita no CNPJ sob Nº 43.076.702/0001-61 e no CCM (ISS) sob Nº 1.209.807-8, neste ato representada pela Autoridade Superior, em conformidade com o Parecer Jurídico nº 185/2026 encartado no processo licitatório, bem como pela deliberação na 2413ª Reunião de Diretoria, realizada em 22/05/2026, comunica que a empresa TELESUL TELECOMUNICACOES LTDA., vencedora do certame supramencionado, cumpriu todas as exigências do Edital, bem como todas as etapas do processo licitatório, portanto, decide ADJUDICAR o objeto e HOMOLOGAR a licitação, para que produza os efeitos legais pelo valor total R$ 342.021,00 (trezentos e quarenta e dois mil e vinte e um reais), pelo período de 12 (doze) meses.\nAnexo I (Número do Documento SEI)\n158165541\nData de Publicação\n27/05/2026",
+  "tipo": "ato",
+  "titulo": "Pregão eletrônico nº 04.001/2026 (compras.gov 94001/2026) - sei nº 7010.2026/0002383-7 - contratação de empresa especializada para fornecimento de manutenção, suporte e garantia da solução aruba existente de network access control (nac) e virtual private network (vpn), incluindo manutenção e suporte",
+  "unidade": "Núcleo de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Hnp63_3Bm5JrH2GaUCTpFvQBbFdNOQYTIhyBOgQA7giIoYghwc6I1EutNWlx1G_ta4tKi4vwGScWTAHlcF-MJRxIJugNlpLkISo5KNBV4X1b-ldkZIGcGw_vBW9ZgtHQ",
+  "url_pdf": null,
+  "valor": null
+}

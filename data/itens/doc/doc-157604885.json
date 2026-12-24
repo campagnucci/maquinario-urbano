@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "educação"
+    ],
+    "justificativa": "Trata-se de compra de um sistema de software usado pelo poder público para fiscalizar fornecedores de um programa de educação, com efeito real mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Educação abriu consulta para contratar um sistema de software que vai acompanhar documentos e fazer visitas técnicas nas lojas credenciadas a fornecer uniformes e material escolar. O objetivo é fiscalizar esses estabelecimentos no programa de auxílio aos estudantes da rede municipal.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:36-03:00",
+  "data": "2026-05-19",
+  "documento": "157604885",
+  "edicao": "Ano 71 / 121 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157604885",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Ata da Consulta (NP) · doc. 157604885 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Ata da Consulta (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nCONSULTA PÚBLICA Nº 90001/SME/2026 - PROCESSO ELETRÔNICO: 6016.2026/0009839-0- OBJETO: Contratação de empresa especializada para a prestação de serviços de fornecimento de solução tecnológica, composta por sistema de apoio operacional e administrativo, destinada ao acompanhamento documental e à realização de visitas técnicas nos estabelecimentos comerciais credenciados junto à SME, responsáveis pelo fornecimento de uniformes e materiais escolares aos estudantes matriculados na Rede Municipal de Ensino, por meio dos Programas Auxílio Uniforme e Material Escolar. - Em resposta a sugestão II da empresa HOUER, informamos que os esclarecimentos prestados se encontram em documento SEI nº 157604611, anexo a este comunicado.\nArquivo (Número do Documento SEI)\n157604611",
+  "tipo": "ato",
+  "titulo": "CONSULTA PÚBLICA Nº 90001/SME/2026 - PROCESSO ELETRÔNICO: 6016.2026/0009839-0- OBJETO: Contratação de empresa especializada para a prestação de serviços de fornecimento de solução tecnológica, composta por sistema de apoio operacional e administrativo, destinada ao acompanhamento documental e à real",
+  "unidade": "Núcleo de Licitação e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2J4569L-slps_LFV6MZGHCd4kl6iVU6mPh1w23msECzK7PuGgMhOb5h3T6zd9H9UsnEpmV6nFbTSDklpUxpp2UsPSoJx531_-f2LF1y7FS1trAoAW0GM489_c4gnsQ_d",
+  "url_pdf": null,
+  "valor": null
+}

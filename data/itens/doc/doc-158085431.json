@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de serviços de TI pelo poder público, mas se trata de prorrogação e inclusão de anexo sem detalhes sobre o que os sistemas fazem ou sobre dados de cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município prorrogou por mais 12 meses o contrato com a empresa CAST Informática para desenvolvimento de sistemas internos. O extrato não informa valor nem quais sistemas serão desenvolvidos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:25:12-03:00",
+  "data": "2026-05-26",
+  "documento": "158085431",
+  "edicao": "Ano 71 / 126 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica",
+      "tecnologia da informacao",
+      "desenvolvimento de sistema*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158085431",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Aditamento (NP) · doc. 158085431 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n062022\nContratado(a)\nCAST INFORMÁTICA S/A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n03.143.181/0001-01\nData da Assinatura\n25/05/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE ADITAMENTO 6º TERMO DE ADITAMENTO AO TERMO DE CONTRATO Nº 06/2022 OBJETO DO ADITAMENTO: Prorrogação de prazo contratual e inclusão de anexo CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: CAST INFORMÁTICA S/A CNPJ: 03.143.181/0001-01 OBJETO DO CONTRATO: Contratação de Empresa Especializada visando à Prestação de Serviços de Tecnologia da Informação sob a forma de Unidade de Serviço Técnico (UST), com foco no Desenvolvimento de Sistemas. PROCESSO TC/004041/2022 DATA DA ASSINATURA: 25/05/2026\nData de Publicação\n26/05/2026\nÍntegra do Contrato (Número do Documento SEI)\n158084961",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE ADITAMENTO 6º TERMO DE ADITAMENTO AO TERMO DE CONTRATO Nº 06/2022 OBJETO DO ADITAMENTO: Prorrogação de prazo contratual e inclusão de anexo CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: CAST INFORMÁTICA S/A CNPJ: 03.143.181/0001-01 OBJETO DO CONTRATO: Cont",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?4aTtVBzwNycp3cjDx_m6I9Jhiklwdm3HxEnERvw0vcKjYRqwaNqx4Ut7mQelnWeu9b9hEy_Qd65q-YrO3tl6_zGJ8kuR0nsnLGBcOZ-EyxFuW1UUVt_53v4fqrtXDRpW",
+  "url_pdf": null,
+  "valor": null
+}

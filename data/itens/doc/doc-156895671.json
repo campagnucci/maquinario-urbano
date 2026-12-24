@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de TI pelo poder público municipal, mas se limita a licenças de programas de escritório e armazenamento básico, sem vigilância ou tratamento de dados da população em larga escala.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A companhia SPDA contratou a Prodam para ativar licenças de Office 365 e Power BI, além de acesso à rede e um pequeno espaço de armazenamento. É infraestrutura de escritório de rotina, com efeito limitado sobre a população.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:38-03:00",
+  "data": "2026-05-07",
+  "documento": "156895671",
+  "edicao": "Ano 71 / 111 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156895671",
+  "orgao_autor": "Companhia São Paulo de Desenvolvimento e Mobilização de Ativos",
+  "original": {
+    "texto": "Principal\nEspecificação de Outras\nOrdem de Serviço SPDA nº 01/2026\nSíntese (Texto do Despacho)\nEXTRATO DA ORDEM DE SERVIÇO Nº 01/2026. Processo SEI nº 7110.2025/0000261-0. Contratante: COMPANHIA SÃO PAULO DE DESENVOLVIMENTO E MOBILIZAÇÃO DE ATIVOS - SPDA - CNPJ sob o nº 11.697.171/0001-38. Contratada: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A - CNPJ sob o nº 43.076.702/0001-61. Objeto: ativação de licenças Office 365 E3 - 17; PERFIL POWER BI PRO - 7; ACESSO A REDE PRODAM PARA USUÁRIOS DA PMSP - 17; Armazenamento de dados - Baixa Plataforma - NAS - 50gb. Data: 05/01/2026\nAnexo I (Número do Documento SEI)\n148884483\nData de Publicação\n07/05/2026",
+    "titulo": "EXTRATO DA ORDEM DE SERVIÇO Nº 01/2026. Processo SEI nº 7110.2025/0000261-0. Contratante: COMPANHIA SÃO PAULO DE DESENVOLVIMENTO E MOBILIZAÇÃO DE ATIVOS - SPDA - CNPJ sob o nº 11.697.171/0001-38. Contratada: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A "
+  },
+  "referencia": "Outras (NP) · doc. 156895671 · Companhia São Paulo de Desenvolvimento e Mobilização de Ativos",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nOrdem de Serviço SPDA nº 01/2026\nSíntese (Texto do Despacho)\nEXTRATO DA ORDEM DE SERVIÇO Nº 01/2026. Processo SEI nº 7110.2025/0000261-0. Contratante: COMPANHIA SÃO PAULO DE DESENVOLVIMENTO E MOBILIZAÇÃO DE ATIVOS - SPDA - CNPJ sob o nº 11.697.171/0001-38. Contratada: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A - CNPJ sob o nº 43.076.702/0001-61. Objeto: ativação de licenças Office 365 E3 - 17; PERFIL POWER BI PRO - 7; ACESSO A REDE PRODAM PARA USUÁRIOS DA PMSP - 17; Armazenamento de dados - Baixa Plataforma - NAS - 50gb. Data: 05/01/2026\nAnexo I (Número do Documento SEI)\n148884483\nData de Publicação\n07/05/2026",
+  "tipo": "ato",
+  "titulo": "Extrato da ordem de serviço nº 01/2026. Processo sei nº 7110.2025/0000261-0. Contratante: companhia são paulo de desenvolvimento e mobilização de ativos - spda - CNPJ sob o nº 11.697.171/0001-38. Contratada: empresa de tecnologia da informação e comunicação do município de são paulo - prodam-sp s/a ",
+  "unidade": "Diretoria Administrativa Financeira",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ww2C8NOTuRHp2RSpL9Ony8qdH_ZFcB_COsgarIFTc9tHNvOFOCa7YiYnehKdHI6ld6yuX50GNEA4C5ui5ls_nCnuZlP9n8-SfbC5NOshFQNu75G_aL1dw0TGasEwIo6I",
+  "url_pdf": null,
+  "valor": null
+}

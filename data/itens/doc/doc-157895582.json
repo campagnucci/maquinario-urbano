@@ -1,0 +1,49 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de sistema de software e hospedagem de dados do poder público que atende o público por meio do acervo das bibliotecas, mas em escala pequena e sem vigilância ou uso de IA.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura, por meio do Tribunal de Contas do Município, autorizou contratar sem licitação a empresa PRIMASOFT para manter o sistema de bibliotecas SophiA e hospedá-lo em nuvem privada por 12 meses. O valor é de R$ 64.617,84.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:58-03:00",
+  "data": "2026-05-22",
+  "documento": "157895582",
+  "edicao": "Ano 71 / 124 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "software*",
+      "aplicativo*",
+      "informatica",
+      "digitais",
+      "tecnologia da informacao",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157895582",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Despacho autorizatório (NP) · doc. 157895582 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Despacho autorizatório (NP)",
+  "texto": "Dados da Licitação\nNúmero\nInexigibilidade\nNatureza\nServiços comuns\nDescrição da natureza\nSoftware gerenciador de bibliotecas\nObjeto da licitação\nContratação de manutenção do software gerenciador debibliotecas e horas técnicas - SophiA; Prestação de serviço dehospedagem em nuvem privada, abrangendo a infraestruturatecnológica necessária para o pleno funcionamento do softwarede gerenciamento de bibliotecas Sophia, incluindo a instalação,armazenamento, manutenção, integridade, segurança edisponibilidade do banco de dados (obrigatoriamente em SQLServer), de área de armanzenamento de arquivos digitais(storage) e dos módulos contratados; Instalação do aplicativo emdata-center; treinamento para o módulo Acervo (catalogaçãoweb.) para o período de 12 meses.\nProcesso\nTC/001699/2026\nLocal de execução\nSão Paulo - SP\nData da Publicação\n22/05/2026\nTexto do despacho\nDESPACHO DO SECRETÁRIO ADMINISTRATIVO - Processo TC/001699/2026 - Interessado: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO / PRIMASOFT INFORMÁTICA LTDA. - Objeto: Despacho de Autorização - DESPACHO: À vista dos elementos de instrução constantes nos autos, notadamente as manifestações da Assessoria Jurídica, que adoto como razões de decidir, AUTORIZO, com fundamento no art. art. 74, inciso I, da Lei Federal nº 14.133/2021, a adoção das seguintes providências: I- Contratação direta, por inexigibilidade de licitação, da empresa PRIMASOFT INFORMÁTICA LTDA., para manutenção do software gerenciador de bibliotecas e horas técnicas- SophiA; Prestação de serviço de hospedagem em nuvem privada, abrangendo a infraestrutura tecnológica necessária para o pleno funcionamento do software de gerenciamento de bibliotecas Sophia, incluindo a instalação, armazenamento, manutenção, integridade, segurança e disponibilidade do banco de dados (obrigatoriamente em SQL Server), de área de armazenamento de arquivos digitais (storage) e dos módulos contratados; Instalação do aplicativo em data-center; treinamento para o módulo Acervo (catalogação web.), para o período de 12 meses; II- Emissão de Notas de Empenho, Pagamentos e Cancelamentos do saldo, se houver, em nome da referida empresa, inscrita no CNPJ sob nº 69.112.514/0001-35, no valor total de R$ 64.617,84 (sessenta e quatro mil, seiscentos e dezessete reais e oitenta e quatro centavos), para atender às despesas da contratação, onerando as dotações orçamentárias 10.10.01.126.4001.2171.3390.40 - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica (Manutenção), 10.10.01.126.4002.2818.3390.40 - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica (Hospedagem, Treinamento e Instalação) e 10.10.01.126.4002.2818.3390.40 - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica (Hospedagem, Treinamento e Instalação); III- Lavratura do Termo de Contrato, conforme minuta de peça 38;\nArquivo (Número do documento SEI)\n157894245",
+  "tipo": "ato",
+  "titulo": "Contratação de manutenção do software gerenciador debibliotecas e horas técnicas - SophiA; Prestação de serviço dehospedagem em nuvem privada, abrangendo a infraestruturatecnológica necessária para o pleno funcionamento do softwarede gerenciamento de bibliotecas Sophia, incluindo a instalação,armaze",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?bhUKopfx6JzrcgjwmjLAhvslEoPQkCdPu-sXMvBSCeYzJImgMp7Osi5zD9-fn1aJEHIf2j9djsbbTevT4h7okuIdZvhPzZBg_9lTSkyIc_0mCbVP49zmHCiEiEcDQWTM",
+  "url_pdf": null,
+  "valor": null
+}

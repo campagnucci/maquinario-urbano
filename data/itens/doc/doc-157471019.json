@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra pública de conectividade, mas de valor baixo, temporária e sem uso de dados pessoais ou de sistemas que mudem serviços.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo autorizou a contratação de uma empresa por cerca de R$ 12 mil para fornecer internet e montar e desmontar a estrutura do evento Sampa nos Bairros. É uma compra pequena e temporária, sem efeito direto sobre dados ou direitos dos moradores.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:22-03:00",
+  "data": "2026-05-15",
+  "documento": "157471019",
+  "edicao": "Ano 71 / 119 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157471019",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Despacho Autorizatório · doc. 157471019 · São Paulo Turismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "ASSUNTO: Contratação de empresa especializada para a prestação de serviço de internet, compreendendo respectivos serviço de transporte, montagem e desmontagem em atendimento ao evento: INCLUI SAMPA NOS BAIRROS - 10ª EDIÇÃO\nI - À vista dos elementos que instruem o presente Processo SEI 7210.2026/0002859-3, manifestação da Gerência de Licitações e Contratos, (doc. 157470817) e em especial a Ata da Sessão Pública (doc. 157470726), com base na delegação de competência promovida pelo Ato DPR 010/2022, HOMOLOGO a Dispensa de Licitação Eletrônica nº 1093023 e AUTORIZO a contratação da empresa TECHCONCERT CONSULTORIA EM TECNOLOGIA DA INFORMACAO LTDA, pelo valor total de R$ 12.342,50 (doze mil trezentos e quarenta e dois reais e cinquenta centavos), cujo objeto é contratação de empresa especializada para a prestação de serviço de internet, compreendendo respectivos serviço de transporte, montagem e desmontagem em atendimento ao evento: INCLUI SAMPA NOS BAIRROS - 10ª EDIÇÃO\nII - O Controle de execução sera exercido pelo colaborador Miguel Jodas - RF 8877, na qualidade de fiscal, e pelo colaborador Rubens Dias de Souza - RF 5298, como suplente.\nIII - Outrossim, informo que será emitida a AS (Autorização de Serviço) que será encaminhada devidamente assinada pela Gerência de Licitações e Contratos - GLC\nIV - PUBLIQUE-SE.\n(assinado eletronicamente)\nFERNANDO CESAR LORENCINI\nDiretor de Gestão e de Relação com Investidores\nSP-TURIS/DGE",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada para a prestação de serviço de internet, compreendendo respectivos serviço de transporte, montagem e desmontagem em atendimento ao evento: INCLUI SAMPA NOS BAIRROS - 10ª EDIÇÃO",
+  "unidade": "Coordenadoria de Licitações e Contratos - Dispensa",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?E0aoxjfTKLFNXslJKa0EHo2cdrJZcUh_KN5TaCKel8z7Y0LUngJesNd75B1zMEBZX_cGKM62EE818jtj1v-ZHHJtcrVajeWELKS0-Yn9uZ1d5WQMlZSRDW1jom6SxPHH",
+  "url_pdf": null,
+  "valor": null
+}

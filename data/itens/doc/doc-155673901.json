@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de um sistema público de dados geográficos que atende o público e tem custo recorrente com empresa de tecnologia da prefeitura, então tem efeito real, ainda que limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura reajustou em 3,51% o contrato com a Prodam para manter o GEOSAMPA, o mapa digital da cidade usado por moradores e órgãos públicos. O reajuste soma R$ 24.093,44 e vale de março de 2026 a março de 2027.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:17-03:00",
+  "data": "2026-05-04",
+  "documento": "155673901",
+  "edicao": "Ano 71 / 108 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "tecnologia da informacao",
+      "hardware",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-155673901",
+  "orgao_autor": "Secretaria Municipal de Urbanismo e Licenciamento",
+  "referencia": "Extrato · doc. 155673901 · Secretaria Municipal de Urbanismo e Licenciamento",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "EXTRATO DO TERMO DE APOSTILAMENTO Nº 05/2026/SMUL (155673552)\nAO CONTRATO N° 09/2023/SMUL (084377281)\nPROCESSO SEI : 6068.2023/0001142-0\nCONTRATANTE : Prefeitura do Município de São Paulo, por intermédio da Secretaria Municipal de Urbanismo e Licenciamento - SMUL.\nCNPJ : 33.840.043/0001-34\nCONTRATADA : EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A.\nCNPJ : 43.076.702/0001-61\nOBJETO DO CONTRATO: Contratação de Prestação de Serviços para Atualização do parque tecnológico do GEOSAMPA, visando melhor navegação e desempenho das aplicações, melhor integração e/ou interoperabilidade com dados de outros sistemas, disponibilização eficaz de camadas e dados, compatibilidade da solução frente às atualizações de sistemas operacionais/hardware e o crescente aumento da quantidade de dados geoespaciais produzidos pela Prefeitura de São Paulo, relacionados na Proposta Comercial PC-SMUL-230213-17 - Versão 1.1. (082204112), parte integrante deste instrumento.\nOBJETO DO APOSTILAMENTO: Aplicação do 3º reajuste definitivo de 3,51% sobre o valor contratual, para o período de 03/03/2026 a 02/03/2027, com base no índice IPC-FIPE, em conformidade com a Cláusula Sétima do Contrato nº 09/2023/SMUL e apuração realizada pela Divisão de Orçamento e Finanças - DOF (doc. 154770810).\nVALORES: O valor total do reajuste é de R$ 24.093,44 (vinte e quatro mil noventa e três reais e quarenta e quatro centavos).\nDOTAÇÃO ORÇAMENTÁRIA: 29.10.15.126.3011.1220.44904000.00.1.500.9001.1.\nDATA DA LAVRATURA: 29/04/2026.",
+  "tipo": "ato",
+  "titulo": "Contratação de Prestação de Serviços para Atualização do parque tecnológico do GEOSAMPA, visando melhor navegação e desempenho das aplicações, melhor integração e/ou interoperabilidade com dados de outros sistemas, disponibilização eficaz de camadas e dados, compatibilidade da solução frente às atua",
+  "unidade": "Divisão de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?FzTl8U95YJ3IQcdK2VjHxtBOpS0N-djR0A9eqjCqy0g04BCbPaZNSzP6MwGXx4i3kI0RN8zoTlquSqQ2uhCl8fwdjD1r3OsVY6gsPpFj86KjtUc4K_zYfPQVuV4-hhE3",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra pública de serviço de internet, tema de conectividade, mas com valor baixo e uso restrito a um evento, sem efeito duradouro sobre dados ou serviços da cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo vai pagar R$ 11 mil a uma empresa para fornecer internet, com transporte, montagem e desmontagem, no evento Contrata SP para pessoas com deficiência. É uma contratação pequena e temporária, ligada a um evento específico.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:25:05-03:00",
+  "data": "2026-05-25",
+  "documento": "157989100",
+  "edicao": "Ano 71 / 125 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157989100",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Despacho Autorizatório · doc. 157989100 · São Paulo Turismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "ASSUNTO: Contratação de empresa especializada para a prestação de serviço de internet, compreendendo respectivos serviço de transporte, montagem e desmontagem em atendimento ao evento: “CONTRATA SP - PESSOA COM DEFICIENCIA 2026”\nI - À vista dos elementos que instruem o presente Processo SEI 7210.2026/0002954-9, manifestação da Gerência de Licitação e Contratos, sob doc. (157988337) e em especial a Ata da Sessão Pública, gerada sob doc. (157988151) , com base na delegação de competência promovida pelo Ato DPR 010/2022, HOMOLOGO a Dispensa de Licitação Eletrônica nº 1093709 e AUTORIZO a contratação da empresa TECHCONCERT CONSULTORIA EM TECNOLOGIA DA INFORMAÇÃO LTDA, pelo valor total de R$ 11.000,00 (onze mil reais), cujo objeto é contratação de empresa especializada para a prestação de serviço de internet, compreendendo respectivos serviço de transporte, montagem e desmontagem em atendimento ao evento: “CONTRATA SP - PESSOA COM DEFICIENCIA 2026”.\nII - O Controle de execução sera exercido pelo colaborador Miguel Jodas - RF 8877, na qualidade de fiscal, e o colaborador Rubens Dias de Souza - RF 5298, como suplente.\nIII - Outrossim, informo que será emitida a AS (Autorização de Serviço) que será encaminhada devidamente assinada pela Gerência de Licitações e Contratos - GLC\nIV - PUBLIQUE-SE,\n(assinado eletronicamente)\nFERNANDO CESAR LORENCINI\nDiretor de Gestão e de Relação com Investidores\nSP-TURIS/DGE",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada para a prestação de serviço de internet, compreendendo respectivos serviço de transporte, montagem e desmontagem em atendimento ao evento: “CONTRATA SP - PESSOA COM DEFICIENCIA 2026”",
+  "unidade": "Coordenadoria de Licitações e Contratos - Dispensa",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?NnyfEJvb6rQkVwzBDeOFxNoGk07DgT7Yut6hv6NLyLFnlXASutPjF7ohk3rTUze909Yxp1FExZUmCRge-LwF2SyEoB0xkQ0DuucwM5wA16cuA8oHSAi215_LETp68CZ0",
+  "url_pdf": null,
+  "valor": null
+}

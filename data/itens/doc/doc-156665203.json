@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "O despacho habilita entidades privadas a enviar imagens de câmeras para a integração com o sistema municipal de segurança, o que afeta a vigilância sobre a cidade, ainda que em escala limitada.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Segurança Urbana aceitou três entidades para participar do Programa SMART SAMPA, que integra imagens de câmeras ao sistema da prefeitura. Duas empresas foram recusadas e a publicação anterior sobre o tema foi anulada.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:32-03:00",
+  "data": "2026-05-06",
+  "documento": "156665203",
+  "edicao": "Ano 71 / 110 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "Smart Sampa",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156665203",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Despacho · doc. 156665203 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Interessado: Secretaria Municipal de Segurança Urbana (SMSU).\nAssunto: Processamento das Propostas - Cadastramento no Programa SMART SAMPA.\nI. À vista de todos os elementos de instrução constantes do presente processo administrativo, em especial a aprofundada análise, a fundamentação técnica e o parecer conclusivo exarado pela Assessoria Jurídica desta Pasta, que acolho integralmente como razão de decidir, e atuando no exercício regular da competência que me foi delegada pela Portaria nº 80/SMSU/2025:\na) DECLARO A NULIDADE do Despacho 155142261, bem como de sua publicação no Diário Oficial da Cidade de 27/04/2026 (doc. 155273605), por vício de objeto, uma vez que analisou proponentes diversas daquelas efetivamente encaminhadas para apreciação.\nb) Com fundamento no item 6.1, alínea \"d\", do Edital de Chamamento Público nº 01/SMSU-GAB/2024, e com base na nova análise jurídica, DEFIRO o pedido de cadastramento das seguintes empresas e entidades para participação ativa e gratuita no Programa SMART SAMPA, por terem cumprido os requisitos de habilitação:\nALDEP SISTEMAS DE SEGURANÇA LTDA (CNPJ: 02.479.240/0001-46);\nPROGRESSO SERVICOS DE APOIO ADMINISTRATIVO LTDA (CNPJ: 23.098.779/0001-25);\nSOCIEDADE AMIGOS DO CITY RECANTO ANASTACIO (CNPJ: 57.122.343/0001-46).\nc) Pelos mesmos fundamentos expostos no parecer jurídico que precede este ato, INDEFIRO o pedido de cadastramento das empresas OBERONN VENDA E INSTALAÇÃO DE EQUIPAMENTOS PARA SEGURANÇA E TELECOMUNICAÇÃO LTDA (CNPJ: 58.573.619/0001-75) e SENTINELX TECNOLOGIA LTDA (CNPJ: 52.086.655/0001-28), por não atenderem aos requisitos de habilitação previstos no instrumento convocatório.\nII. PUBLIQUE-SE;\nIII. Encaminhamento dos autos, logo após a publicação referida no item anterior, à Coordenadoria de Tecnologia, Integração e Segurança (CTIS) para a adoção das providências operacionais subsequentes, notadamente a efetiva inserção dos dados das entidades ora homologadas e habilitadas no site oficial e nos sistemas do Programa SMART SAMPA, bem como para a realização das demais comunicações pertinentes e necessárias à plena consecução da integração das imagens.",
+  "tipo": "ato",
+  "titulo": "Processamento das Propostas - Cadastramento no Programa SMART SAMPA.",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ctF-mNybpoGU6W0vsaqpcVA41W0tpGZTDS9JZNXdKT6fRfWKryVrGZ_L9M5zfXkmhpGf5aT9C1f0ZDmxSEA66oeKBpvoF4ie2l8KfOq12xIgjIl_cjg4hN-Xw83TNSx2",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software de escritório pela prefeitura, por isso entra no radar de compras de TI, mas sem efeito relevante sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Mobilidade e Transporte contratou por R$ 15.953,40 licenças de um programa de escritório para planejamento de projetos, para nove usuários durante 12 meses. É uma compra comum de software, sem uso de dados pessoais ou de vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:25:27-03:00",
+  "data": "2026-05-28",
+  "documento": "158259989",
+  "edicao": "Ano 71 / 128 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158259989",
+  "orgao_autor": "Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 158259989 · Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n14/SMT.GAB/2026\nContratado(a)\nWERNETECH INFORMÁTICA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n33.479.392/0001-72\nData da Assinatura\n26/05/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DO CONTRATO Nº 14/SMT.GAB/2026PROCESSO SEI nº 6020.2026/0026408-9AVISO DE DISPENSA ELETRÔNICA nº 86/2026 (SEI 6020.2025/0058851-6)OBJETO: Aquisição de licenças para uso do software MS Project Plan 3 2024 (09unidades), pelo período de 12 (doze) meses, conforme especificações constantes no Anexo II do Aviso de Licitação.CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - SECRETARIAMUNICIPAL DE MOBILIDADE URBANA E TRANSPORTECONTRATADA: WERNETECH INFORMÁTICA LTDAVALOR DO CONTRATO: R$ 15.953,40 (quinze mil, novecentos e cinquenta e trêsreais e quarenta centavos)PRAZO: 12 (doze) meses, que será contado a partir da data fixada na Ordem de Início.\nData de Publicação\n28/05/2026\nÍntegra do Contrato (Número do Documento SEI)\n158241031",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO CONTRATO Nº 14/SMT.GAB/2026PROCESSO SEI nº 6020.2026/0026408-9AVISO DE DISPENSA ELETRÔNICA nº 86/2026 (SEI 6020.2025/0058851-6)OBJETO: Aquisição de licenças para uso do software MS Project Plan 3 2024 (09unidades), pelo período de 12 (doze) meses, conforme especificações constantes no Ane",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?J7YTcQSa5N1zJ1kL8d6taclgzfzAQDlqcTScDPuFgacHMvAONF6d94P8zQEhjEKvW9OITlA7KJbhf97E-bN-lRxAtB83Rx65Zo0axxzMMI2XXjk1Swy8FBHZbCExlzxE",
+  "url_pdf": null,
+  "valor": null
+}

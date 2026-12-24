@@ -1,0 +1,55 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "transparência e dados abertos",
+      "dados e privacidade"
+    ],
+    "justificativa": "A resolução muda as regras sobre o uso de inteligência artificial por um órgão municipal de controle, com efeito sobre como a prefeitura é fiscalizada em tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município cria regras para o uso de inteligência artificial dentro do próprio órgão, incluindo governança, auditoria e transparência. Também exige um inventário de todos os sistemas de IA, classificados por nível de impacto.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:14-03:00",
+  "data": "2026-05-14",
+  "documento": "157379796",
+  "edicao": "Ano 71 / 118 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "digital",
+      "inovacao",
+      "tecnologia da informacao",
+      "nuvem",
+      "seguranca da informacao",
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD",
+      "inteligencia artificial",
+      "aprendizado de maquina",
+      "governo digital"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157379796",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "[TCM] Ata · doc. 157379796 · Tribunal de Contas do Município",
+  "secao": "Atos do TCM-SP",
+  "status": "Publicado",
+  "subtipo": "[TCM] Ata",
+  "texto": "RESOLUÇÃO Nº 08/2026\nDispõe sobre a governança, a gestão de riscos, a auditoria, a transparência e o uso responsável de soluções de inteligência artificial no âmbito do Tribunal de Contas do Município de São Paulo - TCMSP e dá outras providências.\nO TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO, no uso de suas atribuições legais, com fundamento no artigo 190, alínea “a”, do Regimento Interno do TCMSP, e\nCONSIDERANDO a missão constitucional e legal do Tribunal de Contas do Município de São Paulo (TCMSP) de exercer o controle externo sobre a gestão dos recursos públicos, garantindo a legalidade, a economicidade, a eficiência, a transparência, a probidade administrativa e a tutela dos direitos fundamentais;\nCONSIDERANDO a importância de promover a inovação no âmbito do TCMSP, estimulando práticas que viabilizem o desenvolvimento tecnológico ético, responsável e seguro;\nCONSIDERANDO a necessidade de regulamentar o uso responsável de soluções de Inteligência Artificial (IA) no âmbito do TCMSP;\nCONSIDERANDO que a utilização de IA deverá observar, de forma objetiva e mensurável, critérios de proporcionalidade, necessidade e adequação ao risco, em conformidade com os princípios constitucionais e a legislação vigente;\nCONSIDERANDO os princípios e as normas constitucionais aplicáveis à Administração Pública e à proteção de direitos fundamentais; a Lei nº 12.527/2011 (Lei de Acesso à Informação - LAI); a Lei nº 12.965/2014 (Marco Civil da Internet); a Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD); e a Lei nº 14.129/2021 (Lei do Governo Digital);\nCONSIDERANDO as diretrizes estabelecidas por instrumentos regulatórios e referenciais técnicos de reconhecida relevância nacional e internacional — entre eles a Resolução nº 615/2025 do Conselho Nacional de Justiça (CNJ), que institui princípios, diretrizes e mecanismos de governança, ética, transparência e segurança para o uso de inteligência artificial no âmbito do Poder Judiciário; e a ABNT NBR ISO/IEC 42001:2024, que incorpora a ISO/IEC 42001:2023 como referência de boas práticas para a implementação de Sistemas de Gestão de IA (AIMS),\nRESOLVE:\nCAPÍTULO I\nDISPOSIÇÕES GERAIS\nArt. 1º Esta Resolução estabelece as normas para o desenvolvimento, a governança, a gestão de riscos, a auditoria, o monitoramento, a transparência e o uso responsável de soluções que adotem técnicas e ferramentas de Inteligência Artificial - IA no âmbito do TCMSP.\n§ 1º As disposições desta Resolução aplicam-se aos membros, servidores, estagiários e colaboradores do TCMSP - denominados usuários para os fins deste normativo, bem como a todas as unidades do Tribunal, inclusive quando da contratação de soluções de terceiros, uso de serviços em nuvem, ferramentas de IA e integração com sistemas dos órgãos e entidades sob jurisdição do TCMSP ou de parceiros públicos, quando houver interoperabilidade com sistemas do Tribunal.\n§ 2º Esta Resolução abrange soluções de IA de natureza preditiva, prescritiva e generativa, bem como sistemas sociotécnicos que incorporem aprendizado de máquina ou regras heurísticas avançadas com impacto em processos finalísticos ou administrativos do TCMSP.\n§ 3º As disposições desta Resolução prevalecem sobre normas internas ou contratuais em caso de conflito quanto à governança, segurança, ética e responsabilidade no uso de IA, respeitada a hierarquia normativa e a legislação aplicável.\nArt. 2º São fundamentos desta Resolução:\nI- respeito aos direitos fundamentais, à legalidade, à impessoalidade, à moralidade, à publicidade e à eficiência;\nII- centralidade da pessoa humana;\nIII- promoção da equidade, inclusão e não discriminação;\nIV- segurança da informação;\nV- transparência, contestabilidade, explicabilidade, rastreabilidade e auditabilidade;\nVI- prestação de contas (accountability) e melhoria contínua;\nVII- supervisão humana efetiva em todo o ciclo de vida da solução;\nVIII- gestão baseada em risco, proporcional ao impacto.\nCAPÍTULO II\nDA ESTRUTURA DE GOVERNANÇA, COMPOSIÇÕES E COMPETÊNCIAS\nArt. 3º Fica instituído o Sistema de Gestão de IA do TCMSP, que contará com um Comitê de Governança de IA (CG-IA), órgão colegiado instituído por ato interno da Secretaria Geral, sob coordenação do Núcleo de Tecnologia da Informação - NTI, responsável pela definição de diretrizes, pela priorização, avaliação e aprovação de usos de alto impacto, bem como pela gestão de exceções e supervisão estratégica.\nParágrafo único. Todo o resultado dos trabalhos, deliberações e recomendações emanados do CG-IA será submetido à apreciação e decisão do Colegiado do Tribunal.\nArt. 4º O Comitê de Governança de IA (CG-IA) será composto por:\nI - 01 (um) representante do Gabinete da Presidência;\nII - 01 (um) representante da Secretaria Geral;\nIII - 01 (um) representante da Assessoria Jurídica;\nIV - 01 (um) representante da Secretaria de Controle Externo;\nV - 01 (um) representante da Secretaria Administrativa;\nVI - 01 (um) representante do Núcleo de Tecnologia da Informação;\nVII - 01 (um) representante do Núcleo de Governança e Gestão;\nVIII - 01 (um) representante da Unidade de Informações Estratégicas;\nIX - 01 (um) representante de cada Gabinete dos Senhores Conselheiros.\n§ 1º Os membros do CG-IA e seus respectivos suplentes serão indicados à Secretaria Geral pelas unidades mencionadas nos incisos deste artigo.\n§ 2º Caberá ao representante do Núcleo de Tecnologia da Informação a função de coordenar os trabalhos.\nArt. 5º Compete ao Comitê de Governança de IA (CG-IA):\nI - propor políticas e padrões técnicos para o uso da IA;\nII - avaliar sobre usos de alto impacto;\nIII - avaliar e propor encaminhamento para exceções e planos de mitigação;\nIV - avaliar relatórios de monitoramento e sugerir eventuais auditorias;\nV - elaborar e propor atualizações nas matrizes de risco, metodologias, formulários, protocolos operacionais, fluxos decisórios e demais instrumentos técnicos necessários à implementação e à execução desta Resolução;\nVI - propor atualização desta Resolução sempre que entender conveniente, ou quando houver alteração significativa em normas federais, internacionais ou técnicas sobre IA.\nArt. 6º Compete ao NTI, com apoio do CG-IA:\nI - monitorar tendências tecnológicas, normativas e de risco em IA;\nII - acompanhar indicadores de ética, equidade, transparência e accountability dos sistemas do Inventário;\nIII - sempre que necessário, avaliar riscos emergentes e propor recomendações técnicas e notas de orientação ao CG-IA e às unidades;\nIV - manter repositório de incidentes de IA e lições aprendidas;\nV - sugerir conteúdos de capacitação e pautas para melhoria contínua do Sistema de Gestão de IA;\nVI - propor e acompanhar projetos-piloto e estudos interinstitucionais sobre riscos emergentes, vieses, explicabilidade, robustez e segurança de modelos, reportando recomendações ao CG-IA.\nCAPÍTULO III\nDO INVENTÁRIO, CLASSIFICAÇÃO E AVALIAÇÕES DE IMPACTO\nArt. 7º Fica instituído o Inventário de Sistemas de Inteligência Artificial do Tribunal, de manutenção obrigatória e contínua por cada unidade.\n§ 1º O Inventário deverá ser elaborado em até 120 dias após a aprovação desta Resolução, contendo informações sobre a identificação e finalidade do sistema, área responsável, tecnologias e métodos empregados, fontes e categorias de dados utilizadas, estágios de desenvolvimento e operação, responsáveis técnicos e gestores, avaliação de impacto e risco, medidas de mitigação adotadas, mecanismos de supervisão humana e de transparência, bem como registros de validação, homologação e atualização realizados pelo Comitê de Governança de IA (CG-IA).\n§ 2º As soluções serão classificadas por impacto (baixo, moderado, alto), considerando riscos a direitos, a recursos públicos e a missão institucional.\n§ 3º O Inventário incluirá matriz de impacto, com classificação baseada em parâmetros objetivos (escala, gravidade, reversibilidade, abrangência e sensibilidade dos dados).\n§ 4º A elaboração do Inventário pelas unidades do TCMSP deverá seguir instruções, diretrizes e prazo",
+  "tipo": "ato",
+  "titulo": "Dispõe sobre a governança, a gestão de riscos, a auditoria, a transparência e o uso responsável de soluções de inteligência artificial no âmbito do Tribunal de Contas do Município de São Paulo - TCMSP e dá outras providências.",
+  "unidade": "Unidade Técnica de Redação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?E9wTFj1w4RrmS2DX1c3E5ciEiL31xX4CLluXRlLD3jQSDC2_5mbDeOsl2Buu2XOZdiQfBsATsr6vugVHQolhKnWkr6PZqz7Ny1XRuhGAkyx95s2GboDiWUy5nMnChN20",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI da prefeitura, mas se trata de manutenção comum de infraestrutura, sem vigilância, dados pessoais novos ou IA envolvidos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde homologou a compra de peças para manutenção dos servidores de computador HP, como discos, memórias e fontes, por cerca de R$ 852 mil. É uma reposição de equipamentos de rotina, sem mudança direta para quem usa os serviços.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:30-03:00",
+  "data": "2026-05-18",
+  "documento": "157404553",
+  "edicao": "Ano 71 / 120 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "digitais",
+      "servicos digitais"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157404553",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "DESPACHO DE HOMOLOGAÇÃO DE LICITAÇÃO\nI. À vista dos elementos constantes no presente processo administrativo 6018.2026/0002616-0, os quais adoto como razão de decidir, com fundamento no art. 71, IV da Lei Federal nº 14.133 /21 e do art. 2º, I do Decreto Municipal 62.100/2022, e ainda em face da competência delegada pela Portaria nº 890/2013- SMS-G, e considerando o resultado do certame licitatório realizado por meio do Pregão Eletrônico n°. 90311/2026-SMS.G, cujo objeto é a AQUISIÇÃO DE COMPONENTES PARA MANUTENÇÃO DOS SERVIDORES HP PROLIANT DL380 GEN 10 E HP PROLIANT ML350 GEN 9, processado pela Pregoeira Vanesca Cristina da Silva, Presidente da 6ª Comissão Permanente de Licitações, instituída através da Portaria n°. 614/2025-SMS.G, que julgou sob o critério menor preço global mensal, DECIDO:\nII. ADJUDICAR e HOMOLOGAR, à empresa WS INFORTEC COMERCIO LTDA, inscrita no CNPJ n°. 36.924.105/0001-84, o ITEM 01 (HPE 2.4TB SAS 12G ENTERPRISE 10K SFF (2.5-INCH) SC 3-YEAR WARRANTY 512E DIGITALLY SIGNED (DS) FIRMWARE HDD - Option Part Number: 881457-B21 - ampla concorrência), o quantitativo de 120 unidades, ao valor unitário de R$ 2.824,00, perfazendo um total de R$ 338.880,00, o ITEM 02 (HP 96W SMART STORAGE BATTERY WITH 145 MM CABLE FOR DL/ML/SL SERVERS - Option Part Number: 727258-B21 - exclusivo ME/EPP/Coop), o quantitativo de 20 unidades, ao valor unitário de R$ 710,00, perfazendo um total de R$ 14.200,00; o ITEM 05 (HPE ETHERNET 10GB 2-PORT 530SFP ADAPTEOption Part Number: 652503-B21 - exclusivo ME/EPP/Coop), o quantitativo de 05 unidades, ao valor unitário de R$ 682,00, perfazendo um total de R$ 3.410,00; o ITEM 07 (HPE MSA 1.92TB SAS 12G READ INTENSIVE SFF (2.5IN) M2 3YR WTY SSD - Option Part Number: R0Q47A - ampla concorrência), o quantitativo de 588 unidades, ao valor unitário de R$ 7.910,00, perfazendo um total de R$ 79.100,00; à empresa MAQ COMERCIO E SERVICOS DIGITAIS LTDA, inscrita no CNPJ n°. 43.653.399/0001-12, o ITEM 03 (HPE 32GB MEMORY DDR4 2933 MHz - ampla concorrência), o quantitativo de 110 unidades, ao valor unitário de R$ 2.565,00, perfazendo um total de R$ 282.150,00; o ITEM 08 (MSA POWER SUPPLY ONESTOR 580 W AC - Option e Spare Part Number: P12954-001 - R0Q38A - exclusivo ME/EPP/Coop), o quantitativo de 04 unidades, ao valor unitário de R$ 8.770,00, perfazendo um total de R$ 35.080,00; à empresa SOS INFORMATICA LTDA, inscrita no CNPJ n°. 31.979.529/0001-22, o ITEM 04 (HPE SMART ARRAY P824I-P MR GEN10 (24 INTERNAL LANES/4GB CACHE/CACHECADE) 12G SAS PCIE CONTROLLER - Option Part Number: 870658-B21 - exclusivo ME/EPP/Coop), o quantitativo de 05 unidades, ao valor unitário de R$ 6.899,99, perfazendo um total de R$ 34.499,95; à empresa AFOX COMERCIO E LOCACAO LTDA, inscrita no CNPJ n°. 37.307.516/0002-74, o o ITEM 06 (HPE MSA 16TB SAS 12G MIDLINE 7.2K LFF (3.5 IN) M2 1YR WTY HDD - Option Part Number: R3U72A - exclusivo ME/EPP/Coop), o quantitativo de 10 unidades, ao valor unitário de R$ 6.541,48, perfazendo um total de R$ 65.414,80, por apresentarem os menores preços, possuírem parecer técnico favorável e por atenderem aos demais requisitos do Edital.\nIII. Prazo de Entrega: Até até 15 (quinze) dias a contar da retirada da Ordem de Fornecimento (Nota de Empenho).\nIV. Fiscais do Contrato e Responsáveis pelo Recebimento: Suzana Carvalho do Nascimento - RF 878.310-1 E-mail: suzanacnascimento@prefeitura.sp.gov.br; Telefone para contato: (11) 5465-9820.\nV. A contratação onerará a dotação orçamentária nº 84.00.84.10.10.126.4002.2.818.3.3.90.30.00.00.1.500.9001.1, Nota de Reserva 24.245/2026, onerando o total geral de R$ 852.734,75 (oitocentos e cinquenta e dois mil setecentos e trinta e quatro reais e setenta e cinco centavos).\nVII. PUBLIQUE-SE.\nVIII. A seguir, a SMS/CFO/RES. E EMP./RESERVA para adoção das providências cabíveis.",
+    "titulo": "DESPACHO DE HOMOLOGAÇÃO DE LICITAÇÃO"
+  },
+  "referencia": "Despacho · doc. 157404553 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "DESPACHO DE HOMOLOGAÇÃO DE LICITAÇÃO\nI. À vista dos elementos constantes no presente processo administrativo 6018.2026/0002616-0, os quais adoto como razão de decidir, com fundamento no art. 71, IV da Lei Federal nº 14.133 /21 e do art. 2º, I do Decreto Municipal 62.100/2022, e ainda em face da competência delegada pela Portaria nº 890/2013- SMS-G, e considerando o resultado do certame licitatório realizado por meio do Pregão Eletrônico n°. 90311/2026-SMS.G, cujo objeto é a AQUISIÇÃO DE COMPONENTES PARA MANUTENÇÃO DOS SERVIDORES HP PROLIANT DL380 GEN 10 E HP PROLIANT ML350 GEN 9, processado pela Pregoeira Vanesca Cristina da Silva, Presidente da 6ª Comissão Permanente de Licitações, instituída através da Portaria n°. 614/2025-SMS.G, que julgou sob o critério menor preço global mensal, DECIDO:\nII. ADJUDICAR e HOMOLOGAR, à empresa WS INFORTEC COMERCIO LTDA, inscrita no CNPJ n°. 36.924.105/0001-84, o ITEM 01 (HPE 2.4TB SAS 12G ENTERPRISE 10K SFF (2.5-INCH) SC 3-YEAR WARRANTY 512E DIGITALLY SIGNED (DS) FIRMWARE HDD - Option Part Number: 881457-B21 - ampla concorrência), o quantitativo de 120 unidades, ao valor unitário de R$ 2.824,00, perfazendo um total de R$ 338.880,00, o ITEM 02 (HP 96W SMART STORAGE BATTERY WITH 145 MM CABLE FOR DL/ML/SL SERVERS - Option Part Number: 727258-B21 - exclusivo ME/EPP/Coop), o quantitativo de 20 unidades, ao valor unitário de R$ 710,00, perfazendo um total de R$ 14.200,00; o ITEM 05 (HPE ETHERNET 10GB 2-PORT 530SFP ADAPTEOption Part Number: 652503-B21 - exclusivo ME/EPP/Coop), o quantitativo de 05 unidades, ao valor unitário de R$ 682,00, perfazendo um total de R$ 3.410,00; o ITEM 07 (HPE MSA 1.92TB SAS 12G READ INTENSIVE SFF (2.5IN) M2 3YR WTY SSD - Option Part Number: R0Q47A - ampla concorrência), o quantitativo de 588 unidades, ao valor unitário de R$ 7.910,00, perfazendo um total de R$ 79.100,00; à empresa MAQ COMERCIO E SERVICOS DIGITAIS LTDA, inscrita no CNPJ n°. 43.653.399/0001-12, o ITEM 03 (HPE 32GB MEMORY DDR4 2933 MHz - ampla concorrência), o quantitativo de 110 unidades, ao valor unitário de R$ 2.565,00, perfazendo um total de R$ 282.150,00; o ITEM 08 (MSA POWER SUPPLY ONESTOR 580 W AC - Option e Spare Part Number: P12954-001 - R0Q38A - exclusivo ME/EPP/Coop), o quantitativo de 04 unidades, ao valor unitário de R$ 8.770,00, perfazendo um total de R$ 35.080,00; à empresa SOS INFORMATICA LTDA, inscrita no CNPJ n°. 31.979.529/0001-22, o ITEM 04 (HPE SMART ARRAY P824I-P MR GEN10 (24 INTERNAL LANES/4GB CACHE/CACHECADE) 12G SAS PCIE CONTROLLER - Option Part Number: 870658-B21 - exclusivo ME/EPP/Coop), o quantitativo de 05 unidades, ao valor unitário de R$ 6.899,99, perfazendo um total de R$ 34.499,95; à empresa AFOX COMERCIO E LOCACAO LTDA, inscrita no CNPJ n°. 37.307.516/0002-74, o o ITEM 06 (HPE MSA 16TB SAS 12G MIDLINE 7.2K LFF (3.5 IN) M2 1YR WTY HDD - Option Part Number: R3U72A - exclusivo ME/EPP/Coop), o quantitativo de 10 unidades, ao valor unitário de R$ 6.541,48, perfazendo um total de R$ 65.414,80, por apresentarem os menores preços, possuírem parecer técnico favorável e por atenderem aos demais requisitos do Edital.\nIII. Prazo de Entrega: Até até 15 (quinze) dias a contar da retirada da Ordem de Fornecimento (Nota de Empenho).\nIV. Fiscais do Contrato e Responsáveis pelo Recebimento: Suzana Carvalho do Nascimento - RF 878.310-1 E-mail: suzanacnascimento@prefeitura.sp.gov.br; Telefone para contato: (11) 5465-9820.\nV. A contratação onerará a dotação orçamentária nº 84.00.84.10.10.126.4002.2.818.3.3.90.30.00.00.1.500.9001.1, Nota de Reserva 24.245/2026, onerando o total geral de R$ 852.734,75 (oitocentos e cinquenta e dois mil setecentos e trinta e quatro reais e setenta e cinco centavos).\nVII. PUBLIQUE-SE.\nVIII. A seguir, a SMS/CFO/RES. E EMP./RESERVA para adoção das providências cabíveis.",
+  "tipo": "ato",
+  "titulo": "Despacho de homologação de licitação",
+  "unidade": "Comissão Permanente de Licitação-6",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JwiFhSBOoslqfXt92IYxrhI-jX6idoBZfLKgKPqy8T8wPMEtw1FGpgDttiYPsGOuBcXvSzwOKL3XbI9PjCjAjxuslHtm5EndbtKYh1dHJsIn2kONOsNAVOtC7tmZ0tei",
+  "url_pdf": null,
+  "valor": null
+}

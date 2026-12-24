@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI do poder público, mas se trata de hardware de rotina, sem impacto direto sobre dados ou serviços da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Fundação Paulistana autorizou a compra direta, sem licitação aberta, de 65 unidades de SSD (discos de armazenamento para computadores). É uma compra de equipamento comum de informática, sem uso de dados pessoais ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:59-03:00",
+  "data": "2026-05-12",
+  "documento": "157095073",
+  "edicao": "Ano 71 / 116 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157095073",
+  "orgao_autor": "Fundação Paulistana de Educação e Tecnologia",
+  "referencia": "Despacho Autorizatório · doc. 157095073 · Fundação Paulistana de Educação e Tecnologia",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "SEI: 8110.2025/0001369-0\nINTERESSADO: FUNDAÇÃO PAULISTANA DE EDUCAÇÃO, TECNOLOGIA E CULTURA.\nASSUNTO: Contratação direta mediante dispensa de licitação, nos termos do art. 75, inciso II, da Lei 14.133/21 e art. 56 do Decreto Municipal 62.100/2022. Autorização.\nI - No uso das atribuições que me são conferidas pela Lei Municipal nº 16.115/2015 e pelo Decreto Municipal nº 56.507/2015, e à vista dos elementos constantes dos auto, em conformidade com a Lei Federal nº 14.133/2021, regulamentada pelo Decreto Municipal nº 62.100/2022, e demais normas complementares, bem como os elementos anexados ao presente, em especial a o Parecer da Assessoria Técnico-Jurídica FUNDATEC/AJ 157043841, AUTORIZO a abertura de Dispensa Eletrônica, objetivando a aquisição 65 unidades de SSD, visando atender as necessidades da Fundação Paulistana de Educação, Tecnologia e Cultura - FPETC\nII -Para a condução do certame, fica designado a servidora Ana Paula Fugiyama Silva RF: 853.410.1-1 como Agente de Contratação.\nIII- PUBLIQUE-SE\nIV- Após, à Coordenadoria de Administração e Finanças (FPETC/CAF/ADM) para prosseguimento.\nSão Paulo, 11 de maio de 2026.",
+  "tipo": "ato",
+  "titulo": "Contratação direta mediante dispensa de licitação, nos termos do art. 75, inciso II, da Lei 14.133/21 e art. 56 do Decreto Municipal 62.100/2022. Autorização.",
+  "unidade": "Gabinete",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kVZtex39wZKVTLVisl38EM6NEjKyuEXt4jIYgeg79LaAL0uZnNgB_y3Gb1_26ClrazNzlOWQ3jdOckBveynOaSHUhSky1cNVSFhhCbJ45YnD8h22wL-lW8gLBGRkDbZ3",
+  "url_pdf": null,
+  "valor": null
+}

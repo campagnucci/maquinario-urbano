@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Regula o acesso de outro órgão municipal a um sistema digital que guarda processos judiciais, o que envolve compartilhamento de dados pessoais entre órgãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Procuradoria Geral do Município e a CET assinaram um acordo que define quem pode acessar o sistema digital de ações judiciais da prefeitura. Ele regula o acesso da CET a processos que podem conter dados pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:38-03:00",
+  "data": "2026-05-07",
+  "documento": "156807238",
+  "edicao": "Ano 71 / 111 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156807238",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "referencia": "Extrato de Convênio (NP) · doc. 156807238 · Procuradoria Geral do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Convênio (NP)",
+  "texto": "Principal\nNúmero do Contrato\n000\nContratado(a)\nCOMPANHIA DE ENGENHARIA DE TRÁFEGO / CET\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n47902648000117\nData da Assinatura\n04/05/2026\nPrazo do Contrato\n000\nTipo do Prazo\nAno\nSíntese (Texto do Despacho)\nACORDO DE COOPERAÇÃO TÉCNICA E REGRAS DE PERMISSÃO DE ACESSO AO SISTEMA INTEGRADO DE AÇÕES JUDICIAIS DIGITAL - SIAJD A PROCURADORIA GERAL DO MUNICÍPIO, com sede no Viaduto do Chá, 15 - 10º andar - Centro - São Paulo - SP - CEP 01002-020, inscrita no CNPJ sob o nº 46.395.000/0001-39, doravante denominada PGM, neste ato representada por sua Procuradora Geral, LUCIANA SANT'ANA NARDI, e a COMPANHIA DE ENGENHARIA DE TRÁFEGO, doravante designado CET, com sede na Rua Barão de Itapetininga, 18, 13° andar, CEP 01042-000 - Centro, inscrita no CNPJ sob o nº. 47.902.648/0001-17, neste ato representada por seu Presidente, MILTON ROBERTO PERSOLI, e por seu Diretor Administrativo Financeiro, PAULO EDUARDO SOARES JUNIOR, RESOLVEM celebrar o presente ACORDO DE COOPERAÇÃO TÉCNICA, doravante denominado ACT,\nData de Publicação\n06/05/2026\nÍntegra do Contrato (Número do Documento SEI)\n156738162",
+  "tipo": "ato",
+  "titulo": "ACORDO DE COOPERAÇÃO TÉCNICA E REGRAS DE PERMISSÃO DE ACESSO AO SISTEMA INTEGRADO DE AÇÕES JUDICIAIS DIGITAL - SIAJD A PROCURADORIA GERAL DO MUNICÍPIO, com sede no Viaduto do Chá, 15 - 10º andar - Centro - São Paulo - SP - CEP 01002-020, inscrita no CNPJ sob o nº 46.395.000/0001-39, doravante denomi",
+  "unidade": "PGM/CGGM/SAF/Divisão de Compras e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?EFTj6Es0KOJ4x3V41LWpJTEybOm1992tAH_z03144JW7zvvzfoixuK73I_jUvGXQ7WADcycbi75PUVZeJU1s536nEs_s9DPDmyqPfn3isVqy4WtA2ExQ95ELY8ZIpU48",
+  "url_pdf": null,
+  "valor": null
+}

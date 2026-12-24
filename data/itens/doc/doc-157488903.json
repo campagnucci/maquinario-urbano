@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI da prefeitura, mas se trata apenas de reajuste de preço da manutenção de infraestrutura já existente, sem efeito direto sobre direitos ou dados dos cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda reajustou em R$ 180 mil o contrato de manutenção de um datacenter, uma sala com equipamentos que guardam dados e sistemas da prefeitura. É um reajuste de preço de um serviço de rotina, sem mudança nas regras de uso.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:30-03:00",
+  "data": "2026-05-18",
+  "documento": "157488903",
+  "edicao": "Ano 71 / 120 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "datacenter"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157488903",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 157488903 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO DO TERMO DE APOSTILAMENTO\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE APOSTILAMENTO 05 AO CONTRATO SF 14/2021 PROCESSO: 6017.2020/0033249-4 OBJETO: Serviço de Manutenção preventiva e corretiva de um datacenter do tipo Sala Cofre certificado por Organismo Certificador Independente acreditado pelo INMETRO conforme norma ABNT NBR 15.247 e NBR 60.529, incluindo toda a infraestrutura auxiliar necessária para sua operação segura e contínua por 36 meses. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: GREEN4T SOLUÇÕES TI LTDA - CNPJ n° 03.698.620/0005-68 OBJETO DO APOSTILAMENTO: Reajuste contratual VALOR: R$ 180.952,77 (cento e oitenta mil novecentos e cinquenta e dois reais e setenta e sete centavos). DATA DA ASSINATURA: 12/05/2026 Termo de Apostilamento (157311815).\nAnexo I (Número do Documento SEI)\n157311815\nData de Publicação\n18/05/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE APOSTILAMENTO 05 AO CONTRATO SF 14/2021 PROCESSO: 6017.2020/0033249-4 OBJETO: Serviço de Manutenção preventiva e corretiva de um datacenter do tipo Sala Cofre certificado por Organismo Certificador Independente acreditado pelo INMETRO conforme norma ABNT NBR 15.247 e NBR 60.529, ",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?dBK3NPM4eRWFNUYPzrXdJxrFHv2SVs7MgMCzbT76rqfWFXQJImwa1uqXwXIJnMzL4mffb5nsEWa5AYGTHA_Migx3ULaDXRnc3KpfHsG90gwCF1EkdNq12IryNlIBXTqk",
+  "url_pdf": null,
+  "valor": null
+}

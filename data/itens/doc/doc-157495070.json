@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de câmeras de vigilância contratadas por um órgão público, com efeito real, embora limitado a um prédio e de valor pequeno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo aumentou um contrato de câmeras de monitoramento com a empresa Maxitech, passando a incluir mais 4 câmeras no 16º andar. O valor mensal subiu de R$ 3.703,38 para R$ 4.269,80.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:30-03:00",
+  "data": "2026-05-18",
+  "documento": "157495070",
+  "edicao": "Ano 71 / 120 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "sistema informatizado",
+      "camera*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157495070",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Extrato de Aditamento (NP) · doc. 157495070 · São Paulo Turismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n019\nContratado(a)\nMaxitech Sistemas e Tecnologias Ltda\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n61.262.382/0001-16\nData da Assinatura\n31/03/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE ADITAMENTO. Processo de compras SEI 7210.2021/0004804-8. Contrato GLC/CLC 019/22. Termo de Aditamento GLC/CLC 052/26. Contratante: São Paulo Turismo S/A. Contratada: Maxitech Sistemas e Tecnologias Ltda. CNPJ: 61.262.382/0001-16. Objeto do Contrato: Prestação de serviços deinstalação, configuração, manutenção preventiva e corretiva com a locação e a instalação de equipamentos e software (sistema informatizado) necessários e suficientes para o funcionamento de um circuito fechado de televisão (CFTV) IP FULL HD para monitoramento. Objeto do aditamento: Retificar o valor total estimado do contrato que constou no termo aditivo GLC/CLC 215/25, para R$ 88.881,12 (oitenta e oito mil oitocentos e oitenta e um reais e doze centavos) e acrescer 04 (quatro) câmeras no sistema do circuito fechado de televisão (CFTV), que serão instaladas no 16º andar. Diante do acréscimo de R$ 1.078,03 (mil e setenta e oito reais e três centavos), referente aos meses de março, abril e maio, o valor mensal passa de R$ 3.703,38 (três mil, setecentos e três reais e trinta e oito centavos) para R$ 4.269,80 (quatro mil, duzentos e sessenta e nove reais e oitenta centavos), e a inclusão da cláusula resolutiva que o presente contrato poderá ser rescindido antecipadamente, de pleno direito, sem indenização entre as partes, mediante aviso prévio da Contratante e consentimento da Contratada, no prazo mínimo de 30 (dias) dias, na hipótese de necessidade devidamente justificada da Contratante. Data da assinatura: 31/03/2026.\nData de Publicação\n18/05/2026\nÍntegra do Contrato (Número do Documento SEI)\n157331375",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE ADITAMENTO. Processo de compras SEI 7210.2021/0004804-8. Contrato GLC/CLC 019/22. Termo de Aditamento GLC/CLC 052/26. Contratante: São Paulo Turismo S/A. Contratada: Maxitech Sistemas e Tecnologias Ltda. CNPJ: 61.262.382/0001-16. Objeto do Contrato: Prestação de serviços deinstalação, con",
+  "unidade": "Coordenadoria de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Rd10uEapzgeLmQwKTuU5rx1tOUzbv1nm8q0theIHY8erEBZjwtUZ8pg-vRQa5QGhFUfVYJ7llJN5vlP84yRdHYaqXq_6cP9AZCm9xT8st3u1_TwDHn3hZwaJuKAElWi9",
+  "url_pdf": null,
+  "valor": null
+}

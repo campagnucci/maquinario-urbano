@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de infraestrutura de nuvem pelo poder público, mas trata-se apenas de reajuste de preço de um contrato existente, sem novo escopo ou nova coleta de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura reajustou o contrato com a Prodam para compra de créditos de nuvem pública da Amazon Web Services, no valor de R$ 7,15 milhões. É uma atualização de preço de infraestrutura de TI, sem mudança do que é contratado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:25:05-03:00",
+  "data": "2026-05-25",
+  "documento": "157937349",
+  "edicao": "Ano 71 / 125 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "nuvem",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157937349",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 157937349 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO DO TERMO DE APOSTILAMENTO\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE APOSTILAMENTO 03 AO CONTRATO SF 13/2024 PROCESSO: 6017.2023/0054955-3 OBJETO: Fornecimento de créditos para utilização em nuvem pública Amazon Web Services (AWS), cujas características e detalhamento técnico encontramse na Proposta Técnica Comercial - PC-SF-230830-115 versão 1.2, no documento SEI n.º 094294046, que fica fazendo parte integrante deste instrumento. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A - CNPJ 43.076.702/0001- 61 OBJETO DO APOSTILAMENTO: Reajuste contratual VALOR: R$ 7.154.535,51 (sete milhões cento e cinquenta e quatro mil quinhentos e trinta e cinco reais e cinquenta e um centavos) DATA DA ASSINATURA: 19/05/2026 Termo de Apostilamento (157660488)\nAnexo I (Número do Documento SEI)\n157660488\nData de Publicação\n25/05/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE APOSTILAMENTO 03 AO CONTRATO SF 13/2024 PROCESSO: 6017.2023/0054955-3 OBJETO: Fornecimento de créditos para utilização em nuvem pública Amazon Web Services (AWS), cujas características e detalhamento técnico encontramse na Proposta Técnica Comercial - PC-SF-230830-115 versão 1.2,",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?rqC8qPR6bQmr6K-DbRkJQnxF0ImLndAWDqFw9h0QRD5MuzT7ORcDif35wrVezpGpHtx5oQ0GHODHTFzzscRdqt5_RSu9GVW3KnMK4FnGA-sOuN25oHEkLSbxkVphpmGC",
+  "url_pdf": null,
+  "valor": null
+}

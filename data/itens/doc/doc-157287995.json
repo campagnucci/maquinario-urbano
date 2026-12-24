@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de tecnologia pelo poder público, mas se limita a telefonia e celulares de escritório, com efeito pequeno sobre quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou a TIM por cinco anos para fornecer telefones celulares com internet 4G/5G a seus servidores, com valor de R$ 71.808,00. É uma compra de rotina, sem uso de dados pessoais da população.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:07-03:00",
+  "data": "2026-05-13",
+  "documento": "157287995",
+  "edicao": "Ano 71 / 117 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "5G"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157287995",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Compras (NP) · doc. 157287995 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Compras (NP)",
+  "texto": "Principal\nNúmero do Contrato\n162026\nContratado(a)\nTIM S A.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n02.421.421/0001-11,\nData da Assinatura\n12/05/2026\nPrazo do Contrato\n5\nTipo do Prazo\nAno\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO CONTRATO Nº 16/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: TIM S.A. CNPJ: 02.421.421/0001-11 OBJETO DO CONTRATO: Contratação de serviço comum de empresa especializada em prestação de serviço de telefonia móvel pessoal (SMP), na modalidade PÓS-PAGO, com acesso à internet na velocidade 4G/5G ou superior nas modalidades local, bem como fornecimento de 34 (trinta e quatro) aparelhos celulares do tipo Smartphone. VALOR CONTRATUAL: R$ 71.808,00 DOTAÇÃO: 10.10.01.126.4002.28180.3390.40 PROCESSO TC/016430/2025 PRAZO DE VIGÊNCIA: 5 anos DATA DA ASSINATURA: 12/05/2026\nData de Publicação\n13/05/2026\nÍntegra do Contrato (Número do Documento SEI)\n157287425",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO CONTRATO Nº 16/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: TIM S.A. CNPJ: 02.421.421/0001-11 OBJETO DO CONTRATO: Contratação de serviço comum de empresa especializada em prestação de serviço de telefonia móvel pessoal (SMP), na modalidade P",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?v1F2L2PhKRTj_nKEJ272VIehcSgdWSJrrUcOkwmHt2gJCy7mrO9gpkrOq3o6Dje6fvqg0jRQSlyPxHnLpz12vyuNHVvwMgJNFHEfNURs50k48OkDAZuSKZ-r9WnjT-C1",
+  "url_pdf": null,
+  "valor": null
+}

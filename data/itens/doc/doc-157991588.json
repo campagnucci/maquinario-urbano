@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "saúde digital"
+    ],
+    "justificativa": "É pagamento de parcela de acordo de tecnologia da saúde com a PRODAM, mas o despacho não detalha o serviço, e pagamento por serviço já prestado conta como relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Saúde autorizou o pagamento de R$ 12,7 milhões à PRODAM, a empresa de tecnologia da prefeitura, referente à sexta parcela de um acordo. O texto não diz qual sistema ou serviço de tecnologia está sendo pago.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:25:05-03:00",
+  "data": "2026-05-25",
+  "documento": "157991588",
+  "edicao": "Ano 71 / 125 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157991588",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 157991588 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante no Processo SEI nº 7010.2025/0013621-4, em especial do Instrumento de Acordo firmado entre a Secretaria Municipal da Saúde e a PRODAM/SP S.A., da manifestação técnica e jurídica acostada aos autos, bem como do encaminhamento SMS/SEGA nº 157745877, AUTORIZO o pagamento da 6º parcela do acordo celebrado com a EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM/SP S.A., inscrita no CNPJ nº 43.076.702/0001-61, no valor de R$ 12.744.132,35 (doze milhões, setecentos e quarenta e quatro mil cento e trinta e dois reais e trinta e cinco centavos).\nII. A despesa onerará dotação orçamentária 84.10.10.126.4001.2171.33.90.40.00.00.1.500.9001, observada a legislação orçamentária e financeira vigente.\nIII. Condiciona-se o pagamento à regularidade e validade da documentação jurídico-fiscal da empresa, se necessária.\nIV. À CFO, para adoção das providências necessárias à emissão da nota de empenho e ao processamento do pagamento.\nV. Publique-se.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante no Processo SEI nº 7010.2025/0013621-4, em especial do Instrumento de Acordo firmado entre a Secretaria Municipal da Saúde e a PRODAM/SP S.A., da manifestação técnica e jurídica acostada aos autos, bem como do encaminhamento SMS/SEGA nº 157745877, AUTORIZO o pagamento da 6º p",
+  "unidade": "Núcleo de elaboração de encaminhamentos de processos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?yKVak2Atk_0S59DYjzDkZc8LOz1GxZnEsw64pdTpnDmm1g6JhQmKwKubrXBulxpmbfsHqBnnaFlDSiMiBBoiNG1a7jKkeeeFQPm0g4n-UVjudOw0MElrVUn9sP1Y3RPl",
+  "url_pdf": null,
+  "valor": null
+}

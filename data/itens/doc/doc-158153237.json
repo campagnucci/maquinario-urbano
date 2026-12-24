@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de conectividade de rotina pelo poder público, com efeito pequeno sobre serviços e dados das pessoas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A SPTrans, empresa municipal de transporte, mudou um contrato de internet e telefonia com a Telefônica: retirou 12 linhas de dados e acrescentou 8 links de internet. A alteração quase não muda o valor, que é de cerca de R$ 11 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:25:19-03:00",
+  "data": "2026-05-27",
+  "documento": "158153237",
+  "edicao": "Ano 71 / 127 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158153237",
+  "orgao_autor": "São Paulo Transporte S/A",
+  "referencia": "Extrato de Aditamento (NP) · doc. 158153237 · São Paulo Transporte S/A",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n2023/0417-01-01\nContratado(a)\nTELEFÔNICA BRASIL S/A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n02.558.157/0001-62\nData da Assinatura\n13/05/2026\nPrazo do Contrato\n0\nTipo do Prazo\nDia\nSíntese (Texto do Despacho)\nRESUMO DE TERMO ADITIVO REGISTRADO NA GERÊNCIA DE CONTRATAÇÕES ADMINISTRATIVAS - DA/SAM/GCA DA SÃO PAULO TRANSPORTE S/A CONTRATADA: TELEFÔNICA BRASIL S/A Execução de serviços de comunicação de dados, voz e imagem, serviços que englobam a conservação na rede, baseada na tecnologia MPLS (Multi Protocol Label Switching) em uma rede de IP multiserviços que suporta um conjunto de aplicações e sistemas corporativos da contratante (SPTrans), através da interligação da sede (Rua Boa Vista 136, Centro) com todas as unidades (filiais da SPTrans), terminais, órgãos governamentais e privados no município de São Paulo; e prestação de serviços de comunicação de dados, por meio de uma rede ipObjeto do termo aditivo: supressão de 12 links MPLS, referente aos itens 01 a 12 do Grupo 01 e acréscimo qualitativo de 8 links de Internet (7 para VoiP e 1 para a unidade STR). VALOR: R$ 11.172,28 (supressão) - base setembro/2025REGISTRO: 2023/0417-01-01\nData de Publicação\n27/05/2026\nÍntegra do Contrato (Número do Documento SEI)\n158151977",
+  "tipo": "ato",
+  "titulo": "RESUMO DE TERMO ADITIVO REGISTRADO NA GERÊNCIA DE CONTRATAÇÕES ADMINISTRATIVAS - DA/SAM/GCA DA SÃO PAULO TRANSPORTE S/A CONTRATADA: TELEFÔNICA BRASIL S/A Execução de serviços de comunicação de dados, voz e imagem, serviços que englobam a conservação na rede, baseada na tecnologia MPLS (Multi Protoco",
+  "unidade": "Gerência de Contratações Administrativas",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?H_G5y_14WfmDAS_qmEarRprtsUedl9RMShyrzBUAggQJwQdtFdUpshS_RNlC2yGvzWhFC0XyHMXu1ECsHSv9ZsnsmPDdK37KuelrIKONzlKKwAe7eh8J7iNV4A3y2Zs_",
+  "url_pdf": null,
+  "valor": null
+}

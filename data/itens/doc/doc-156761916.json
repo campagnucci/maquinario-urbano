@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É uma compra de TI da prefeitura, mas de baixo impacto: um serviço de assinatura eletrônica de valor pequeno, usado internamente pela SPCINE.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A SPCINE, empresa de cinema e audiovisual da prefeitura, autorizou gasto de R$ 2.638,80 por 12 meses com a empresa D4S para um serviço de assinatura eletrônica de documentos. É uma contratação pequena de ferramenta de escritório, sem vigilância nem uso de dados pessoais em larga escala.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:38-03:00",
+  "data": "2026-05-07",
+  "documento": "156761916",
+  "edicao": "Ano 71 / 111 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156761916",
+  "orgao_autor": "Empresa de Cinema e Audiovisual de São Paulo",
+  "referencia": "Despacho · doc. 156761916 · Empresa de Cinema e Audiovisual de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I -À vista dos elementos contidos no presente processo, em especial as informações em docs 155089577, 155090793, 155430456, 155601907, 155601913 e 155685599, que adoto como razão de decidir observadas as formalidades legais e cautelas de estilo com fundamento na Lei Federal nº 4.320/64 e Decreto n.º 64.904/2026 , bem como no artigo 2º, I e II, da Lei Municipal nº 15.929/2013, em especial, a manifestação da Assessoria Jurídica desta Pasta, doc.: 156755500, para cobertura das despesas AUTORIZO a emissão de Nota de Empenho Ordinário no valor total de R$ 2.638,80 (dois mil seiscentos e trinta e oito reais e oitenta centavos), em favor da empresa D4S SERVIÇOS EM TECNOLOGIA LTDA, inscrita no CNPJ sob nº 65.485.339/0001-70, para o período de 12 (doze) meses, cujo objeto é a prestação de serviços de assinatura eletrônica, conforme termo aditivo sob doc.SEI 155430456 e cronograma físico-financeiro, onerando a dotação orçamentária (155601913), e demais empenhamentos e cancelamentos que vierem a ocorrer, respeitando-se o princípio da anualidade.\nII. O controle da execução será pelos servidores Pedro Ignácio Melchert Giudice - RF x445728 -, como fiscal titular e Isabella Roa Favieri - RF x034898 - como suplente.\nIII - PUBLIQUE-SE; encaminhando-se, a seguir, à SPCINE/AJE, para adoção das providências subsequentes cabíveis e após à SPCINE/CONT.\nLuan Felipe da Silva / Emiliano Zapata\nDiretor Executivo / Diretor Executivo",
+  "tipo": "ato",
+  "titulo": "I -À vista dos elementos contidos no presente processo, em especial as informações em docs 155089577, 155090793, 155430456, 155601907, 155601913 e 155685599, que adoto como razão de decidir observadas as formalidades legais e cautelas de estilo com fundamento na Lei Federal nº 4.320/64 e Decreto n.º",
+  "unidade": "Assessoria Jurídica Executiva",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?IQkAxn423GLmqnPuIrljKeLdLh6JJ-9Py4k5u3THWl5AwatDSkehr6MF_w3UClIQAeg9e3KjUcvE6x2p92xuyxk8t3c-i_cGZ3l6e0_yIM3eGQmumMRgkvYxGLns-XmW",
+  "url_pdf": null,
+  "valor": null
+}

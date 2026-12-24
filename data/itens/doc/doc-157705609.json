@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "A contratação usa drones e varredura a laser para criar um cadastro de imóveis em favelas, o que envolve imagens da cidade e dados de moradores, mas o alcance e o valor do contrato não aparecem na ata.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura abriu uma licitação para contratar empresas que vão mapear favelas e ocupações irregulares com drones e scanners a laser, além de registrar dados dos imóveis e avaliar as benfeitorias. O resultado vai gerar uma base de dados detalhada sobre moradias de famílias de baixa renda.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:42-03:00",
+  "data": "2026-05-20",
+  "documento": "157705609",
+  "edicao": "Ano 71 / 122 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital",
+      "digitais",
+      "drone*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157705609",
+  "orgao_autor": "Secretaria Municipal de Habitação",
+  "original": {
+    "texto": "Principal\nSíntese (Texto do Despacho)\nSão Paulo, 19 de maio de 2026. ATA DE ABERTURA DA CONCORRÊNCIA Nº 02/SEHAB/2026 - PROCESSO ADMINISTRATIVO (SEI) N° 6014.2026/0000517-0 - TIPO: TÉCNICA E PREÇO - OBJETO: CONTRATAÇÃO DE SERVIÇOS TÉCNICOS PROFISSIONAIS ESPECIALIZADOS PARA A EXECUÇÃO DE LEVANTAMENTOS CADASTRAIS, POR MEIO DE CAPTURA DA REALIDADE COM LASER SCANNER TERRESTRE (LIDAR/TLS/SLAM) E AEROFOTOGRAMETRIA POR AERONAVE REMOTAMENTE PILOTADA - RPA (DRONE), REGISTRO DE DADOS DOS IMÓVEIS E AVALIAÇÃO DE VALOR DAS BENFEITORIAS, DESTINADOS A APOIAR AS AÇÕES DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL EM ÁREAS DE FAVELAS E OCUPAÇÕES IRREGULARES. - DATA: 19/05/2025 - HORÁRIO: 10:00 HORAS - Ao décimo nono dia do mês de maio do ano de dois mil e vinte e seis, às 10h00, reuniram-se no Auditório do 11º andar - Edifício Martinelli, localizado Rua São Bento, 405, 11º andar, Sala 114-A, o Agente de Contratação Sr. Álvaro Mendes Martins RF 727.344.4 e os membros da Comissão de Licitações da SEHAB nomeados pela Portaria n.º 34/SEHAB.G/2026 - I - No horário estabelecido no preâmbulo da CONCORRÊNCIA N° 02/SEHAB/2026 protocolaram os envelopes nº 01, 02 e 03 as licitantes Consórcio XYZ composto pelas empresas GEOJÁ MAPAS DIGITAIS E AEROLEVANTAMENTO LTDA - CNPJ 04.307.683/0001-85 e HOLLU SERVIÇOS TÉCNICOS ESPECIALIZADOS LTDA - CNPJ 06.267.018/0001-30 e Consórcio GEOTECH SP composto pelas empresas SONDOTÉCNICA ENGENHARIA DE SOLOS S.A. - CNPJ 33.386.210/0001-19, INTEGRA CONSULTORIA TÉCNICA LTDA - CNPJ 60.071.074/0001-40, LBR ENGENHARIA E CONSULTORIA LTDA - CNPJ 01.573.246/0001-15, BONIN ENGENHARIA E CONSULTORIA SOCIOAMBIENTAL LTDA - CNPJ 05.604.322/0001-63 e R18 OBRAS E SERVIÇOS LTDA - CNPJ 02.887.746/0001-94. II - Se credenciaram para participarem desta Seção de Abertura os representantes Consórcio XYZ - Priscila Greice Gonçalves Minguci e Eduardo Almeida Gonçalves Minguci e Consórcio GEOTECH SP - Daniel Watanabe Marote e Daniel Rafael; III - A seguir, após procedermos à verificação da regularidade externa dos envelopes, e constatado a ausência de irregularidades, o Agente de Contratação realizou a abertura dos Envelopes 01 - Propostas Técnicas. Após a abertura dos envelopes, os documentos foram submetidos para as rubricas dos representantes credenciados. IV - Após o término das rúbricas, em ato contínuo, não havendo objeções dos demais participantes o Agente de Contratação juntamente com os demais Membros da Comissão encerraram a sessão comunicando que conforme cláusula 13.3 do Edital, as Propostas Técnicas serão submetidas para a Banca Técnica da Comissão para análise e julgamento e o resultado será comunicado a todos os licitantes através do Diário Oficial da Cidade de São Paulo e na mesma data será informada a data de realização da sessão de abertura das propostas de preço. - Nada mais havendo a tratar foi lavrada a presente Ata, a qual lida e achada conforme, segue assinada pelo Agente de Contratação, pelos membros presentes da Comissão de forma digital.\nAnexo I (Número do Documento SEI)\n157647028\nData de Publicação\n20/05/2026",
+    "titulo": "São Paulo, 19 de maio de 2026. ATA DE ABERTURA DA CONCORRÊNCIA Nº 02/SEHAB/2026 - PROCESSO ADMINISTRATIVO (SEI) N° 6014.2026/0000517-0 - TIPO: TÉCNICA E PREÇO - OBJETO: CONTRATAÇÃO DE SERVIÇOS TÉCNICOS PROFISSIONAIS ESPECIALIZADOS PARA A EXECUÇÃO DE LEVANTAMENTOS CADASTRAIS, POR MEIO DE CAPTURA DA R"
+  },
+  "referencia": "Ata da Licitação (NP) · doc. 157705609 · Secretaria Municipal de Habitação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Ata da Licitação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nSão Paulo, 19 de maio de 2026. ATA DE ABERTURA DA CONCORRÊNCIA Nº 02/SEHAB/2026 - PROCESSO ADMINISTRATIVO (SEI) N° 6014.2026/0000517-0 - TIPO: TÉCNICA E PREÇO - OBJETO: CONTRATAÇÃO DE SERVIÇOS TÉCNICOS PROFISSIONAIS ESPECIALIZADOS PARA A EXECUÇÃO DE LEVANTAMENTOS CADASTRAIS, POR MEIO DE CAPTURA DA REALIDADE COM LASER SCANNER TERRESTRE (LIDAR/TLS/SLAM) E AEROFOTOGRAMETRIA POR AERONAVE REMOTAMENTE PILOTADA - RPA (DRONE), REGISTRO DE DADOS DOS IMÓVEIS E AVALIAÇÃO DE VALOR DAS BENFEITORIAS, DESTINADOS A APOIAR AS AÇÕES DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL EM ÁREAS DE FAVELAS E OCUPAÇÕES IRREGULARES. - DATA: 19/05/2025 - HORÁRIO: 10:00 HORAS - Ao décimo nono dia do mês de maio do ano de dois mil e vinte e seis, às 10h00, reuniram-se no Auditório do 11º andar - Edifício Martinelli, localizado Rua São Bento, 405, 11º andar, Sala 114-A, o Agente de Contratação Sr. Álvaro Mendes Martins RF 727.344.4 e os membros da Comissão de Licitações da SEHAB nomeados pela Portaria n.º 34/SEHAB.G/2026 - I - No horário estabelecido no preâmbulo da CONCORRÊNCIA N° 02/SEHAB/2026 protocolaram os envelopes nº 01, 02 e 03 as licitantes Consórcio XYZ composto pelas empresas GEOJÁ MAPAS DIGITAIS E AEROLEVANTAMENTO LTDA - CNPJ 04.307.683/0001-85 e HOLLU SERVIÇOS TÉCNICOS ESPECIALIZADOS LTDA - CNPJ 06.267.018/0001-30 e Consórcio GEOTECH SP composto pelas empresas SONDOTÉCNICA ENGENHARIA DE SOLOS S.A. - CNPJ 33.386.210/0001-19, INTEGRA CONSULTORIA TÉCNICA LTDA - CNPJ 60.071.074/0001-40, LBR ENGENHARIA E CONSULTORIA LTDA - CNPJ 01.573.246/0001-15, BONIN ENGENHARIA E CONSULTORIA SOCIOAMBIENTAL LTDA - CNPJ 05.604.322/0001-63 e R18 OBRAS E SERVIÇOS LTDA - CNPJ 02.887.746/0001-94. II - Se credenciaram para participarem desta Seção de Abertura os representantes Consórcio XYZ - Priscila Greice Gonçalves Minguci e Eduardo Almeida Gonçalves Minguci e Consórcio GEOTECH SP - Daniel Watanabe Marote e Daniel Rafael; III - A seguir, após procedermos à verificação da regularidade externa dos envelopes, e constatado a ausência de irregularidades, o Agente de Contratação realizou a abertura dos Envelopes 01 - Propostas Técnicas. Após a abertura dos envelopes, os documentos foram submetidos para as rubricas dos representantes credenciados. IV - Após o término das rúbricas, em ato contínuo, não havendo objeções dos demais participantes o Agente de Contratação juntamente com os demais Membros da Comissão encerraram a sessão comunicando que conforme cláusula 13.3 do Edital, as Propostas Técnicas serão submetidas para a Banca Técnica da Comissão para análise e julgamento e o resultado será comunicado a todos os licitantes através do Diário Oficial da Cidade de São Paulo e na mesma data será informada a data de realização da sessão de abertura das propostas de preço. - Nada mais havendo a tratar foi lavrada a presente Ata, a qual lida e achada conforme, segue assinada pelo Agente de Contratação, pelos membros presentes da Comissão de forma digital.\nAnexo I (Número do Documento SEI)\n157647028\nData de Publicação\n20/05/2026",
+  "tipo": "ato",
+  "titulo": "São paulo, 19 de maio de 2026. Ata de abertura da concorrência nº 02/sehab/2026 - processo administrativo (sei) n° 6014.2026/0000517-0 - tipo: técnica e preço - objeto: contratação de serviços técnicos profissionais especializados para a execução de levantamentos cadastrais, por meio de captura da r",
+  "unidade": "Divisão de Gestão de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xlx6SB66eXG6UDM2-auBrlFRK2V6MgRHFSgk9ceRdNi6hpWXEn3srafGmWaGVst2W6GqWv2Fr8RQsNVnNQJ9aR5H-xPSGpcwCLk9zp16TuemDLZht3PzWCDYq_Xv-Eph",
+  "url_pdf": null,
+  "valor": null
+}

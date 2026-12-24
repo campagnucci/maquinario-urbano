@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma rescisão de contrato de desenvolvimento de software sem detalhes sobre o que foi interrompido, então o impacto para a cidade é baixo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A empresa municipal de tecnologia PRODAM encerrou um acordo de cooperação com a empresa QWC, que desenvolve programas de computador. O documento não diz qual sistema era desenvolvido nem o motivo da rescisão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:22-03:00",
+  "data": "2026-05-15",
+  "documento": "157366144",
+  "edicao": "Ano 71 / 119 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "computador*",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157366144",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "original": {
+    "texto": "RESCISÃO DO ACORDO OPERACIONAL Nº AC-08.11/2023\nPROCESSO SEI Nº 7010.2023/0010719-9\nPARTICIPANTES: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A X QWC DESENVOLVIMENTO DE PROGRAMAS DE COMPUTADOR LTDA.\nÀ vista dos elementos constantes nos autos do Processo Administrativo nº 7010.2023/0010719-9, em especial a disposição contida na cláusula 4.2. do acordo citado, que assegura a possibilidade de rescisão por quaisquer das partes, por qualquer motivo, em qualquer momento e sem qualquer ônus as partes, e ainda, considerando a notificação constante nos autos (doc. 154534192), TORNA PÚBLICO A DECISÃO DE RESCISÃO do Acordo Operacional AC-08.11/2023 ocorrido em 10/05/2026.",
+    "titulo": "RESCISÃO DO ACORDO OPERACIONAL Nº AC-08.11/2023"
+  },
+  "referencia": "Extrato · doc. 157366144 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "RESCISÃO DO ACORDO OPERACIONAL Nº AC-08.11/2023\nPROCESSO SEI Nº 7010.2023/0010719-9\nPARTICIPANTES: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP S/A X QWC DESENVOLVIMENTO DE PROGRAMAS DE COMPUTADOR LTDA.\nÀ vista dos elementos constantes nos autos do Processo Administrativo nº 7010.2023/0010719-9, em especial a disposição contida na cláusula 4.2. do acordo citado, que assegura a possibilidade de rescisão por quaisquer das partes, por qualquer motivo, em qualquer momento e sem qualquer ônus as partes, e ainda, considerando a notificação constante nos autos (doc. 154534192), TORNA PÚBLICO A DECISÃO DE RESCISÃO do Acordo Operacional AC-08.11/2023 ocorrido em 10/05/2026.",
+  "tipo": "ato",
+  "titulo": "Rescisão do acordo operacional nº ac-08.11/2023",
+  "unidade": "Gerência Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JRBYpW3unNVVd_CZ4z0d8_MxMOClYxm1G65bqhhFZSAXdKBzGgP_e92FLERLVVQTspSdQFz_r6JVJuh4nD1IBa4xV4WxX8K-8kIlgVlqLSijgj86XYWDfwJ-jBtLz7ES",
+  "url_pdf": null,
+  "valor": null
+}

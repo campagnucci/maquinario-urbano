@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra de conectividade pelo poder público, mas se trata de infraestrutura de rede de rotina, sem vigilância, dados pessoais em larga escala ou IA.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Instituto de Previdência Municipal aceitou de forma definitiva um serviço de fibra óptica dedicada. A conexão liga o centro de dados do instituto à rede corporativa da PRODAM no mesmo prédio.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:24-03:00",
+  "data": "2026-05-05",
+  "documento": "150529095",
+  "edicao": "Ano 71 / 109 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150529095",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "referencia": "Despacho Autorizatório · doc. 150529095 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Processo: 6310.2025/0004913-1\nAssunto: Termo de Recebimento Definitivo ao Termo de Contrato nº 16/IPREM/2025, firmado entre o INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE SÃO PAULO - IPREM, e a empresa CONNECT PREMIER SOLUÇÕES INTEGRADAS LTDA, inscrita no CNPJ sob o nº 56.344.627/0001-14.\nI - À vista do contido nos autos, em especial as manifestações do IPREM/CAF/DTI (150463630), IPREM/CAF/DOF/CE (149901504) e IPREM/CAF/DC (150098084), às quais acolho como razão de decidir, e no uso das competências que me foram delegadas pela Portaria IPREM n.º 43/2024, AUTORIZO, com fulcro na Alínea \"b\" do inciso I do art. 140 da Lei nº 14.133/2021 e à alínea \"b\" do inciso I do art. 141 do Decreto nº 62.100/2022, a emissão do TERMO DE RECEBIMENTO DEFINITIVO ao Termo de Contrato nº 16/IPREM/2025, cujo objeto contempla a contratação de empresa especializada para fornecimento de materiais, serviços de instalação e certificação de enlace óptico dedicado, interligando o Centro de Processamento de Dados (CPD) do Instituto de Previdência Municipal - IPREM, localizado na Rua Líbero Badaró, 425 - 30º andar, à rede corporativa mantida pela PRODAM, no mesmo edifício, conforme especificações técnicas, quantitativos e condições estabelecidas no Termo de Referência (TR), firmado entre o INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE SÃO PAULO - IPREM e a empresa CONNECT PREMIER SOLUÇÕES INTEGRADAS LTDA, inscrita no CNPJ sob o nº 56.344.627/0001-14.\nII - APROVO a Minuta de Termo de Recebimento Definitivo anexada em doc. (149890441).\nIII - Ratifico o presente ato, nos termos do artigo 1º, caput, da Portaria IPREM n.º 43, de 14 de junho de 2024.\nIV - PUBLIQUE-SE\nV - Após, à CAF/DGA para providências de prosseguimento.",
+  "tipo": "ato",
+  "titulo": "Termo de Recebimento Definitivo ao Termo de Contrato nº 16/IPREM/2025, firmado entre o INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE SÃO PAULO - IPREM, e a empresa CONNECT PREMIER SOLUÇÕES INTEGRADAS LTDA, inscrita no CNPJ sob o nº 56.344.627/0001-14.",
+  "unidade": "Divisão de Gestão Administrativa",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?aMWK6z1EUYLdA4TiZmu2sgONRWHkTmgwScpd3YocXCrvKUCCW3nsebwAQVrlXnlWTtDr1vyK7JL0BCIFpx5iAFQODq2w8ZrFau8ZoDiVLuA8k31_uMCT8h1aNWX5xVU4",
+  "url_pdf": null,
+  "valor": null
+}

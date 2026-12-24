@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de serviços de TI pelo poder público, mas trata-se de renovação de consultoria genérica, sem vigilância, dados pessoais ou IA descritos no extrato.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Instituto de Previdência Municipal de São Paulo (IPREM) prorrogou por mais 12 meses um contrato com a empresa Stefanini para gerenciar projetos que ajudam a implantar soluções tecnológicas. O valor do aditivo é de cerca de R$ 1,58 milhão, com redução de 13,81% no valor anual.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:25:33-03:00",
+  "data": "2026-05-29",
+  "documento": "158345710",
+  "edicao": "Ano 71 / 129 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158345710",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "referencia": "Extrato de Aditamento · doc. 158345710 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento",
+  "texto": "EXTRATO DE TERMO ADITIVO Nº 03\nPROCESSO SEI Nº 6310.2023/0001428-8\nCONTRATANTE: Instituto de Previdência Municipal de São Paulo - IPREM\nCNPJ DA CONTRATANTE: 47.109.087/0001-01\nCONTRATADA: Stefanini Consultoria e Assessoria em Informática S/A\nCNPJ/MF Nº 58.069.360/0001-20\nOBJETO DO CONTRATO: Prestação de Serviços de gerenciamento e coordenação de projetos para assessorar na implantação de soluções tecnológicas, para o Instituto de Previdência Municipal de São Paulo - IPREM.\nOBJETO DO ADITAMENTO Nº 03: Prorrogação do prazo de vigência do Termo de Contrato nº 007/IPREM/2023 (doc. SEI nº 084091777), por mais 12 (doze) meses, a partir de 30/05/2026 a 29/05/2027, com redução de 13,81% (treze inteiros e oitenta e um centésimos por cento) em relação ao valor anual do contrato.\nVALOR DO ADITAMENTO: R$ 1.579.405,32 (um milhão, quinhentos e setenta e nove mil quatrocentos e cinco reais e trinta e dois centavos)\nDATA DA ASSINATURA: 28/05/2026",
+  "tipo": "ato",
+  "titulo": "Prestação de Serviços de gerenciamento e coordenação de projetos para assessorar na implantação de soluções tecnológicas, para o Instituto de Previdência Municipal de São Paulo - IPREM.",
+  "unidade": "Divisão de Gestão Administrativa",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wM24shXy4kfPk1FnwAK92yDLo-Q9efZn693HdXwbPZOqK8OQcAIdOYXC3QKkBi_eQllO2-dy9K0MV5Ya9gnBr_zop_d4fIUgoxXaJxAqj2aMwmeiR5wNf1WIhL96_84y",
+  "url_pdf": null,
+  "valor": null
+}

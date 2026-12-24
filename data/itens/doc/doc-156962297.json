@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Contrato de compra de TI, mas de rede de comunicação comum, com valor e alcance limitados e sem efeito direto sobre direitos ou dados dos cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Esportes e Lazer contratou a PRODAM, empresa de tecnologia da prefeitura, para fornecer internet de dados entre suas unidades por 12 meses, ao custo de cerca de R$ 1,17 milhão. É uma contratação de infraestrutura de rede de rotina, sem uso de dados pessoais ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:52-03:00",
+  "data": "2026-05-11",
+  "documento": "156962297",
+  "edicao": "Ano 71 / 115 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156962297",
+  "orgao_autor": "Secretaria Municipal de Esportes e Lazer",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 156962297 · Secretaria Municipal de Esportes e Lazer",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n029.SEME.2026\nContratado(a)\nEmpresa Tecnologia da Informação e Comunicação do Município de São Paulo (PRODAM)\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n43.076.702/0001-61\nData da Assinatura\n06.05.2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nExtrato do Termo de Contrato nº 029.SEME.2026 (sei 155286254) Processo Administrativo: 6019.2026/0000830-3Contratante: Secretaria Municipal de Esportes e Lazer - SEME Contratada: Empresa Tecnologia da Informação e Comunicação do Município de São Paulo (PRODAM) CNPJ nº 43.076.702/0001-61 Objeto: Prestação de Serviços Técnicos Especializados de Tecnologia da Informação, consistente no fornecimento de Serviços de Comunicação de Dados - SD-WAN, compatíveis com a sua finalidade e relacionados na Proposta Comercial PC-SEME-260219-026 / Q-00697-1 Valor Total: R$ 1.172.635,62 (um milhão e cento e setenta e dois mil e seiscentos e trinta e cinco reais e sessenta e dois centavos) Dotação: 19.00.19.10.27.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0 Nota de Empenho: 46.713/2026 (sei 155252068) Vigência: 12 (doze) meses Data da Assinatura: 06.05.2026\nData de Publicação\n08/05/2026\nÍntegra do Contrato (Número do Documento SEI)\n155286254",
+  "tipo": "ato",
+  "titulo": "Extrato do Termo de Contrato nº 029.SEME.2026 (sei 155286254) Processo Administrativo: 6019.2026/0000830-3Contratante: Secretaria Municipal de Esportes e Lazer - SEME Contratada: Empresa Tecnologia da Informação e Comunicação do Município de São Paulo (PRODAM) CNPJ nº 43.076.702/0001-61 Objeto: Pres",
+  "unidade": "Núcleo de Gestão de Publicações no Diário Oficial",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?r1QOB707REszy3JjoPalLhqp1rYrLePohpUsxrZBROMf50ESLXFNXolN-XHwh3Qryip78qaQnlaXcdst2oglIb1x05cjmGjL-DYXodr5ncx41ubV6gnGlIv9MOMQOR_z",
+  "url_pdf": null,
+  "valor": null
+}

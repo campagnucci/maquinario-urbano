@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Cria um sistema de controle de acesso com biometria e reconhecimento facial que coleta e armazena dados pessoais, o que se enquadra como vigilância e tratamento de dados em compra de TI.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A prefeitura vai contratar uma empresa para instalar catracas com reconhecimento facial e um sistema que guarda as informações de quem entra e sai dos prédios da Secretaria de Infraestrutura Urbana. Isso significa que dados biométricos de servidores e visitantes passarão a ser armazenados e processados pelo poder público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:24:58-03:00",
+  "data": "2026-05-22",
+  "documento": "157850887",
+  "edicao": "Ano 71 / 124 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "reconhecimento facial",
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157850887",
+  "orgao_autor": "Secretaria Municipal de Infraestrutura Urbana",
+  "referencia": "Comunicado · doc. 157850887 · Secretaria Municipal de Infraestrutura Urbana",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "PROCESSO SEI Nº 6022.2026/0002737-1\nPREGÃO ELETRÔNICO Nº 90003/26/SIURB\nOBJETO: Contratação de empresa especializada para fornecimento, instalação, configuração, locação, manutenção preventiva e corretiva de solução integrada de controle de acesso, composta por catracas eletrônicas, terminais biométricos de reconhecimento facial, portinhola, fechadura eletromagnética, leitores de cartão de proximidade, estações de cadastro de usuários, software de gerenciamento de acessos e servidor dedicado para armazenamento e processamento das informações.\nCOMUNICADO\nA SECRETARIA MUNICIPAL DE INFRAESTRUTURA URBANA - SIURB, por meio da COMISSÃO DE CONTRATAÇÃO, instituída pelo instrumento legal Portaria nº 043/SIURB-G/2025, faz saber aos interessados, que o Edital, Termo de Referência (Anexo I) e Estudo Técnico Preliminar da licitação em referência podem ser encontrados, também, no link: https://encurtador.com.br/rXkG.",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada para fornecimento, instalação, configuração, locação, manutenção preventiva e corretiva de solução integrada de controle de acesso, composta por catracas eletrônicas, terminais biométricos de reconhecimento facial, portinhola, fechadura eletromagnética, leitores ",
+  "unidade": "Divisão de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LLqV1AXf5xA1gNqWZeLR96QamCHuU8Fgx2Duc0I7QP1d-ApTCO3JFVQjfcgA4h-c-5scwRBugVt4bLXj3a5InJkgn8XafBO5nvC32wei6hSQyX1f2qKsdN4dJOk4UwcK",
+  "url_pdf": null,
+  "valor": null
+}

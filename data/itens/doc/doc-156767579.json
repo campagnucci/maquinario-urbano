@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:27:50-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Embora seja uma simples troca de fiscais, o contrato que ele fiscaliza compartilha bases de dados pessoais entre a Receita Federal e a prefeitura, o que justifica o acompanhamento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Procuradoria Geral do Município trocou os servidores responsáveis por fiscalizar um contrato com o Serpro, que dá acesso às bases de CPF, CNPJ e dívida ativa da Receita Federal. O ato em si é de rotina, mas mostra quem vai acompanhar o compartilhamento de dados pessoais entre órgãos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:23:32-03:00",
+  "data": "2026-05-06",
+  "documento": "156767579",
+  "edicao": "Ano 71 / 110 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "inovacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-156767579",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "referencia": "Outras (NP) · doc. 156767579 · Procuradoria Geral do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDESPACHO ALTERAÇÃO DE FISCAIS\nSíntese (Texto do Despacho)\nPROCESSO SEI Nº 6021.2024/0078147-6 Interessada: PROCURADORIA GERAL DO MUNICÍPIO.Assunto: CONTRATO Nº 11/PGM/2025- Prestação de serviços de disponibilização do \"b-cadastro\" da Receita Federal do Brasil (RFB), onde serão compartilhadas as bases de dados referentes ao Cadastro de Pessoa Física (CPF), Cadastro Nacional de Pessoa Jurídica (CNPJ), Cadastro de Atividade Econômica da Pessoa Física (CAEPF), Dívida Ativa da União (DAU) e Simples Nacional (SN), para a Procuradoria Geral do Município - PGM.CONTRATADA: SERVIÇO FEDERAL DE PROCESSAMENTO DE DADOS - SERPRO - CNPJ N° 33.683.111/0001-07ASSUNTO: Alteração de designação de fiscais DESPACHO Nº 667/2026 - CGGM I - À vista da solicitação da Coordenadoria de Inovação Tecnológica da Procuradoria Geral do Município no doc. 153578180 e no uso da competência que me foi atribuída pelo artigo 19, incisos V e VI, do Decreto 57.263/16 e pela Portaria PGM.G 24/17, com a redação que lhe atribuiu a de nº 71/23, e, nos termos do art. 119 do Decreto Municipal nº 62.100/2022, ALTERO, as designações, contidas no despacho exarado no doc. 127065479, referente ao Contrato nº 11/PGM/2025, firmado com a empresa \"SERVIÇO FEDERAL DE PROCESSAMENTO DE DADOS - SERPRO - CNPJ N° 33.683.111/0001-07\", cujo objeto é a disponibilização do \"b-cadastro\" da Receita Federal do Brasil (RFB), onde serão compartilhadas as bases de dados referentes ao Cadastro de Pessoa Física (CPF), Cadastro Nacional de Pessoa Jurídica (CNPJ), Cadastro de Atividade Econômica da Pessoa Física (CAEPF), Dívida Ativa da União (DAU) e Simples Nacional (SN), para a Procuradoria Geral do Município - PGM, para constar como fiscal e fiscal substituto os servidores indicados no doc. 153578180, abaixo mencionados, por preencherem os requisitos estabelecidos no citado Decreto, conforme documento anexado sob o doc. 153580727.PGM/CITFISCAL: Odilon Alves Cândido - R.F. N° 941200-0FISCAL SUBSTITUTO: Audryn Marco Antonio de Oliveira - R.F. N° 889747-6II - Publique-se. A SAF/DCC para as demais providências cabíveis e a CGGM-SAF para conhecimento.\nAnexo I (Número do Documento SEI)\n156701654\nData de Publicação\n06/05/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO SEI Nº 6021.2024/0078147-6 Interessada: PROCURADORIA GERAL DO MUNICÍPIO.Assunto: CONTRATO Nº 11/PGM/2025- Prestação de serviços de disponibilização do \"b-cadastro\" da Receita Federal do Brasil (RFB), onde serão compartilhadas as bases de dados referentes ao Cadastro de Pessoa Física (CPF), ",
+  "unidade": "PGM/CGGM/SAF/Divisão de Compras e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3rmj9iGopUQhOXa2tWlPPR68XVwOT8Q5PvVkSKyE23wFpBk09S-Qp5IDvaw-9hF3Z2QCvJ86Zt0x4QjN5uHJvhHUL-kujJpUOIUwC1qCO9qHW7VC_kvndVDSEWQgWxDO",
+  "url_pdf": null,
+  "valor": null
+}
