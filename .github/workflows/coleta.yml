@@ -21,7 +21,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ["site/**", "config/**", "data/**", ".github/workflows/coleta.yml"]
+    paths: ["site/**", "config/**", "data/**", "analises/**", ".github/workflows/coleta.yml"]
 
 permissions:
   contents: write

@@ -14,7 +14,7 @@ Cada arquivo começa com um cabeçalho entre linhas '---':
 
 No texto, [[id-do-item]] sozinho num parágrafo vira o cartão da ficha do Radar;
 dentro de uma frase vira um link com o número do item (ex.: PL 422/2026).
-Todo item citado assim também entra na lista de itens da análise.
+Todo item citado assim fica ligado à análise; os que não viraram cartão aparecem numa lista no fim do texto.
 """
 
 from __future__ import annotations
@@ -30,6 +30,7 @@ import markdown
 RAIZ = Path(__file__).resolve().parent.parent
 PASTA = Path(os.environ.get("ANALISES_DIR") or RAIZ / "analises")
 REF = re.compile(r"\[\[([a-z0-9][a-z0-9._-]*)\]\]")
+CARTAO = re.compile(r"(?m)^[ \t]*\[\[([a-z0-9][a-z0-9._-]*)\]\][ \t]*$")  # referência sozinha num parágrafo
 SIM = {"sim", "true", "1", "yes"}
 
 
@@ -108,7 +109,7 @@ def html(a: Analise, cartao, link) -> str:
         r = link(m.group(1))
         return f"[{r[0]}]({r[1]})" if r else m.group(1)
 
-    texto = re.sub(r"(?m)^[ \t]*\[\[([a-z0-9][a-z0-9._-]*)\]\][ \t]*$", bloco, a.texto_md)
+    texto = CARTAO.sub(bloco, a.texto_md)
     texto = REF.sub(inline, texto)
     saida = markdown.markdown(texto, extensions=["extra", "sane_lists", "smarty"], output_format="html")
     return re.sub(r"<p>CARTAO(\d+)FIM</p>", lambda m: blocos[int(m.group(1))], saida)

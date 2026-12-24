@@ -6,15 +6,16 @@ série histórica. Cada marca tem <title> para a dica ao passar o mouse, e cada 
 
 from __future__ import annotations
 
+import re
 from html import escape
 from pathlib import Path
 from typing import Callable
 
-AZUL = "#2B5BFF"
-AZUL_MEDIO = "#8FA6FF"
-TRILHO = "#DDE1EE"
-LARANJA = "#FF6B1A"
-TINTA_2 = "#44474F"
+AZUL = "#0a2fe0"
+AZUL_MEDIO = "#8f9ff0"
+TRILHO = "#e4e1dc"
+LARANJA = "#ff5a00"
+TINTA_2 = "#5b5856"
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
 
 RECORTES = {
@@ -200,6 +201,77 @@ def construir(pagina: Callable[..., str], dados_dir: Path, saida: Path, itens: l
     return True
 
 
+_ACENTOS = {"Servicos": "Serviços", "Comercio": "Comércio", "Solucoes": "Soluções", "Consorcio": "Consórcio", "Locacao": "Locação",
+            "Informacao": "Informação", "Comunicacao": "Comunicação", "Informatica": "Informática", "Telecomunicacoes": "Telecomunicações"}
+
+
+def nome_credor(nome: str) -> str:
+    """Razão social legível para listas curtas: sem caixa alta, sem LTDA ou SA, e a Prodam pelo nome conhecido."""
+    if "PRODAM" in nome.upper():
+        return "Prodam"
+    palavras = re.sub(r"\s+(LTDA|S\.?/?A\.?|ME|EPP|EIRELI)\.?$", "", nome.strip(), flags=re.I).split()
+    saida = [p.lower() if p.lower() in {"de", "da", "do", "das", "dos", "e", "em"} else p.upper() if len(p) <= 3 else p.capitalize() for p in palavras]
+    return " ".join(_ACENTOS.get(p, p) for p in saida)
+
+
+def nome_orgao(nome: str) -> str:
+    """'Secretaria Municipal da Fazenda' vira 'Fazenda'."""
+    return re.sub(r"^(Secretaria|Fundo) Municipal d[aeo]s? ", "", nome)
+
+
+def painel_inicio(dados_dir: Path, n: int = 5) -> str:
+    """Orçamento na página inicial: o total do ano, os maiores orçamentos, os maiores credores e a série histórica."""
+    import json
+
+    anos = sorted(dados_dir.glob("[0-9][0-9][0-9][0-9].json"), key=lambda p: p.stem)
+    if not anos:
+        return ""
+    d = json.loads(anos[-1].read_text(encoding="utf-8"))
+    ti = (d.get("totais") or {}).get("ti") or {}
+    total = ti.get("orcado_atualizado")
+    if not total:
+        return ""
+    emp, liq = pct(ti.get("empenhado") or 0, total), pct(ti.get("liquidado") or 0, total)
+
+    def lista(linhas: list[tuple[str, float, str]]) -> str:
+        maior = linhas[0][1]
+        return "<ol>" + "".join(
+            f'<li>{f"<a href={chr(34)}{href}{chr(34)}>{e(nome)}</a>" if href else f"<span>{e(nome)}</span>"}<span>{mi(v)}</span>'
+            f'<i style="width:{100 * v / maior:.1f}%"></i></li>' for nome, v, href in linhas) + "</ol>"
+
+    orgaos = sorted(((nome_orgao(x["nome"]), x["ti"]["orcado_atualizado"], "") for x in d.get("por_orgao") or []
+                     if (x.get("ti") or {}).get("orcado_atualizado")), key=lambda x: -x[1])[:n]
+    credores = [(nome_credor(c["nome"]), c["empenhado"],
+                 f'credor/{c["documento"]}.html' if (dados_dir / "credores" / f'{c.get("documento")}.json').exists() else "")
+                for c in (d.get("credores") or []) if c.get("empenhado")][:n]
+    blocos = ""
+    if orgaos:
+        blocos += f'<div><h3>Maiores orçamentos</h3><p>Áreas com mais dinheiro reservado para tecnologia</p>{lista(orgaos)}</div>'
+    if credores:
+        blocos += f'<div><h3>Maiores fornecedores</h3><p>Empresas com os maiores valores contratados no ano, incluindo serviços fora do total acima</p>{lista(credores)}</div>'
+
+    hist_p = dados_dir / "historico.json"
+    hist = json.loads(hist_p.read_text(encoding="utf-8")) if hist_p.exists() else {}
+    defl = hist.get("deflator") or {}
+    base = defl.get("_base")
+    serie = [(a, v["ti"]["orcado_atualizado"] * (defl.get(a, 1.0) if base else 1.0)) for a, v in sorted((hist.get("anos") or {}).items())
+             if isinstance(v, dict) and (v.get("ti") or {}).get("orcado_atualizado")]
+    if len(serie) > 1:
+        maior = max(v for _, v in serie)
+        colunas = "".join(f'<i style="height:{100 * v / maior:.1f}%" title="{a}: {mi(v)}"></i>' for a, v in serie)
+        nota = f"Valor reservado por ano, corrigido pela inflação até {base}" if base else "Valor reservado, sem correção pela inflação"
+        blocos += (f'<div><h3>Ano a ano</h3><p>{nota}</p><div class="anos" role="img" aria-label="{e("; ".join(f"{a}: {mi(v)}" for a, v in serie))}">{colunas}</div>'
+                   f'<div class="anos-eixo" aria-hidden="true"><span>{serie[0][0]}<br>{mi(serie[0][1])}</span><span>{serie[-1][0]}<br>{mi(serie[-1][1])}</span></div></div>')
+
+    return f"""<section class="faixa-cor sec-orcamento inicio-orc" aria-labelledby="orc">
+<div class="titulo-secao"><h2 id="orc">Orçamento de tecnologia</h2><a href="orcamento.html">Ver o orçamento completo</a></div>
+<div class="inicio-orc-topo"><b class="numerao">{mi(total)}</b>
+<div><p>é quanto a Prefeitura reservou para tecnologia em {d["ano"]}. Do total, {emp} já foram comprometidos com fornecedores e {liq} correspondem a bens e serviços entregues.</p>
+<span class="barra-orc" aria-hidden="true"><i style="width:{emp}"></i><i style="width:{liq}"></i></span>
+<span class="barra-legenda" aria-hidden="true"><span>entregue</span><span>comprometido</span><span>reservado</span></span></div></div>
+<div class="inicio-orc-blocos">{blocos}</div></section>"""
+
+
 def bloco_credores(lista: list[dict], fichas: dict[str, list[dict]], ano: int, n: int = 20, com_ficha: set[str] | None = None) -> str:
     """Ranking dos maiores credores: barra = empenhado (azul médio) com o pago por dentro (azul)."""
     lista = [c for c in lista if c.get("empenhado")][:n]
@@ -228,7 +300,7 @@ def bloco_credores(lista: list[dict], fichas: dict[str, list[dict]], ano: int, n
     return f"""<section class="bloco" aria-labelledby="credores">
 <div class="bloco-cab"><h2 id="credores">Maiores credores de tecnologia em {ano}</h2></div>
 <p class="muted">Quem recebeu os empenhos de tecnologia da Prefeitura: subfunção Tecnologia da Informação e serviços de TI contratados, somados sem contar duas vezes. A barra mostra o empenhado, e a parte escura o que já foi pago. Clique no nome para ver a ficha do credor, atualizada uma vez por semana, às segundas-feiras. Quando o processo do empenho é o mesmo de uma contratação no radar, aparece o link para a ficha.</p>
-<div class="orc-legenda" aria-hidden="true" style="margin-top:0"><span><i style="background:{AZUL}"></i>pago</span><span><i style="background:{AZUL_MEDIO}"></i>empenhado</span></div>
+<div class="orc-legenda" aria-hidden="true"><span><i style="background:{AZUL}"></i>pago</span><span><i style="background:{AZUL_MEDIO}"></i>empenhado</span></div>
 <div class="creds">{"".join(linhas)}</div>
 </section>"""
 
@@ -245,6 +317,8 @@ def pagina_orcamento(pagina: Callable[..., str], d: dict, hist: dict, fichas: di
     else:
         periodo = f"execução até {MESES[mes - 1]} · extraído em {extraido_fmt}"
 
+    from build import ICONES
+    icone = ICONES["Orçamento"]
     cartoes = []
     for chave in ("ti", "smit", "servicos_ti", "prodam"):
         if tot.get(chave) is None:
@@ -293,9 +367,10 @@ def pagina_orcamento(pagina: Callable[..., str], d: dict, hist: dict, fichas: di
 </section>"""
 
     corpo = f"""
+<section class="topo-cor"><div><h1 id="orc">Orçamento de tecnologia</h1>
+<p>Quanto a Prefeitura de São Paulo reservou para tecnologia e quanto disso já virou gasto. Orçado atualizado é o valor autorizado depois de remanejamentos; empenhado é o que já foi comprometido com fornecedores; liquidado é o serviço ou bem entregue e atestado.</p>
+<p class="nota">{ano} · {periodo}</p></div>{icone}</section>
 <section class="col-principal orc" aria-labelledby="orc">
-<div class="titulo-secao"><h1 class="titulo-pagina" id="orc">Orçamento de tecnologia</h1><span>{ano} · {periodo}</span></div>
-<p class="muted" style="margin:0;max-width:760px">Quanto a Prefeitura de São Paulo reservou para tecnologia e quanto disso já virou gasto. Orçado atualizado é o valor autorizado depois de remanejamentos; empenhado é o que já foi comprometido com fornecedores; liquidado é o serviço ou bem entregue e atestado.</p>
 <div class="orc-cartoes">{"".join(cartoes)}</div>
 {legenda_exec()}
 
@@ -328,9 +403,9 @@ def pagina_orcamento(pagina: Callable[..., str], d: dict, hist: dict, fichas: di
 
 <section class="bloco" aria-labelledby="metodo">
 <h2 id="metodo">De onde vêm os números</h2>
-<p>Fonte: {e(d.get("fonte") or "API-SOF")}. A coleta usa a <a href="https://prefeitura.sp.gov.br/web/fazenda/contaspublicas/apisof/" style="color:var(--azul)">API-SOF</a> da Secretaria da Fazenda ou, quando ela não responde, a <a href="https://prefeitura.sp.gov.br/web/planejamento/w/execucao_orcamentaria" style="color:var(--azul)">base de execução orçamentária</a> da Secretaria de Planejamento. Valores acumulados no ano até o mês indicado. A correção pela inflação usa o IPCA do Banco Central.</p>
+<p>Fonte: {e(d.get("fonte") or "API-SOF")}. A coleta usa a <a href="https://prefeitura.sp.gov.br/web/fazenda/contaspublicas/apisof/">API-SOF</a> da Secretaria da Fazenda ou, quando ela não responde, a <a href="https://prefeitura.sp.gov.br/web/planejamento/w/execucao_orcamentaria">base de execução orçamentária</a> da Secretaria de Planejamento. Valores acumulados no ano até o mês indicado. A correção pela inflação usa o IPCA do Banco Central.</p>
 <p>Valores por credor vêm dos empenhos (empenhado líquido de anulações, liquidado e pago no exercício). CPFs de pessoas físicas não são mostrados.</p>
-<p>Os recortes se sobrepõem: um contrato de TI da SMIT entra nos três primeiros. Não some os cartões. Os códigos usados estão em <span class="mono">config/orcamento.json</span>, e os dados completos em <a href="dados/orcamento/{ano}.json" style="color:var(--azul)">dados/orcamento/{ano}.json</a>.</p>
+<p>Os recortes se sobrepõem: um contrato de TI da SMIT entra nos três primeiros. Não some os cartões. Os códigos usados estão em <span class="mono">config/orcamento.json</span>, e os dados completos em <a href="dados/orcamento/{ano}.json">dados/orcamento/{ano}.json</a>.</p>
 </section>
 </section>
 """
@@ -424,21 +499,21 @@ def pagina_credor(pagina: Callable[..., str], c: dict, hist: dict, fichas: dict[
 
     dl = [("Razão social", c.get("nome")), ("CNPJ", fmt_cnpj(c["cnpj"])), ("Primeiro empenho em " + str(ano), dmy(c.get("primeiro_empenho"))),
           ("Contratos com empenho no ano", str(len(c.get("contratos") or []))), ("Atualizado em", dmy((c.get("atualizado_em") or "")[:10]))]
-    cadastro = f'<section class="bloco ficha-tecnica"><h2 style="font-size:18px">Ficha técnica</h2><dl>{"".join(f"<dt>{e(k)}</dt><dd>{e(v)}</dd>" for k, v in dl if v)}</dl></section>'
+    cadastro = f'<section class="bloco ficha-tecnica"><h2>Ficha técnica</h2><dl>{"".join(f"<dt>{e(k)}</dt><dd>{e(v)}</dd>" for k, v in dl if v)}</dl></section>'
 
     nome = c.get("nome")
     corpo = f"""
-<nav class="trilha" aria-label="Trilha"><a href="../orcamento.html">orçamento</a><span>/</span><a href="../orcamento.html#credores">maiores credores</a><span>/</span><span>{e(fmt_cnpj(c["cnpj"]))}</span></nav>
-<div class="ficha-topo"><div class="tags"><span class="tag tag-noite">credor</span></div><span class="mono">{e(fmt_cnpj(c["cnpj"]))}</span><h1>{e(c.get("nome"))}</h1><p class="ficha-atualiz">Ficha atualizada em {dmy((c.get("atualizado_em") or "")[:10])}. As fichas são atualizadas uma vez por semana, às segundas-feiras; o restante da área de orçamento, todo dia. Os valores desta página são os da data da ficha.</p></div>
+<header class="cab"><nav class="trilha" aria-label="Trilha"><a href="../orcamento.html">Orçamento</a><span>/</span><a href="../orcamento.html#credores">Maiores credores</a></nav>
+<h1 class="longo">{e(c.get("nome"))}</h1><p class="aviso">Ficha atualizada em {dmy((c.get("atualizado_em") or "")[:10])}. As fichas são atualizadas uma vez por semana, às segundas-feiras; o restante da área de orçamento, todo dia. Os valores desta página são os da data da ficha.</p></header>
 <div class="colunas">
-<div class="col-principal" style="gap:24px">
+<div class="col-principal">
 {cartoes}
 {f'<section class="bloco"><h2>Quanto recebeu por ano</h2><p class="muted">Pago no ano, incluindo restos a pagar de anos anteriores, em todas as despesas da Prefeitura. {"Valores em reais de " + str(base) + ", corrigidos pelo IPCA." if base else "Valores nominais."}</p>{svg}{tab}</section>' if svg else ''}
 {bloco_obj}{bloco_ct}{bloco_org}{bloco_acao}{bloco_fonte}
 </div>
-<aside class="col-lateral" style="gap:20px">{cadastro}
-<section class="erro-box"><b style="font-size:16px">De onde vêm os dados</b><span>Empenhos, contratos e pagamentos: API-SOF da Secretaria Municipal da Fazenda, atualizada todo dia; esta ficha, às segundas-feiras.</span>
-<a class="btn btn-contorno" href="../dados/orcamento/credores/{e(c["cnpj"])}.json" style="align-self:flex-start;background:#fff">baixar os dados</a></section>
+<aside class="col-lateral">{cadastro}
+<section class="bloco"><h2>De onde vêm os dados</h2><p>Empenhos, contratos e pagamentos: API-SOF da Secretaria Municipal da Fazenda, atualizada todo dia; esta ficha, às segundas-feiras.</p>
+<a class="btn btn-contorno" href="../dados/orcamento/credores/{e(c["cnpj"])}.json">baixar os dados</a></section>
 </aside>
 </div>"""
     return pagina(nome or "credor", corpo, nivel=n, atual="orcamento", descricao=f"O que a Prefeitura de São Paulo paga a {nome}.")

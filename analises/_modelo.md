@@ -19,8 +19,8 @@ Para citar um item do Radar, use o id da ficha entre colchetes duplos. Dentro de
 
 [[cmsp-pl-2026-422]]
 
-Todo item citado assim entra na lista "Itens do Radar nesta análise", e a ficha dele ganha o bloco
-"Nossa leitura" com o link para a análise. O campo opcional `itens:` no cabeçalho (ids separados por
+A ficha de todo item citado ganha o bloco "Nossa leitura", com o link para a análise. Os que não viraram
+cartão no texto aparecem no fim, em "Itens do Radar nesta análise". O campo opcional `itens:` no cabeçalho (ids separados por
 vírgula) liga itens à análise sem citá-los no texto.
 
 Para ver rascunhos no computador: MOSTRAR_RASCUNHOS=1 python site/build.py
