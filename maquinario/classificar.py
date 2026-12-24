@@ -140,8 +140,10 @@ def classificar(item: dict) -> dict | None:
     if resp.stop_reason == "refusal" or resp.parsed_output is None:
         log.warning("modelo não classificou %s (stop_reason=%s)", item["id"], resp.stop_reason)
         return None
+    return _registro(resp.parsed_output)
 
-    c = resp.parsed_output
+
+def _registro(c: Classificacao) -> dict:
     etiquetas = [e for e in c.etiquetas if e in ETIQUETAS][:3]
     return {
         "relevante": c.relevante,
@@ -153,6 +155,42 @@ def classificar(item: dict) -> dict | None:
         "em": agora_sp().isoformat(timespec="seconds"),
         "revisado": False,
     }
+
+
+# ---------- lote (metade do preço, resposta em até 24 horas) ----------
+
+def enviar_lote(itens: list[dict]) -> str:
+    """Manda os itens de uma vez, com o mesmo prompt e o mesmo formato da classificação diária. Devolve o id do lote."""
+    from anthropic import transform_schema
+
+    formato = {"format": {"type": "json_schema", "schema": transform_schema(Classificacao)}}
+    pedidos = [{"custom_id": it["id"], "params": {
+        "model": MODELO, "max_tokens": 2000, "system": SISTEMA, "output_config": formato,
+        "messages": [{"role": "user", "content": _descrever(it)}]}} for it in itens]
+    return _client().messages.batches.create(requests=pedidos).id
+
+
+def lote_pronto(id_lote: str) -> bool:
+    lote = _client().messages.batches.retrieve(id_lote)
+    log.info("lote %s: %s, %s", id_lote, lote.processing_status, lote.request_counts)
+    return lote.processing_status == "ended"
+
+
+def ler_lote(id_lote: str) -> dict[str, dict]:
+    """{id do item: classificação}. O que falhou ou expirou fica de fora, com aviso."""
+    saida = {}
+    for r in _client().messages.batches.results(id_lote):
+        if r.result.type != "succeeded":
+            log.warning("lote: %s não foi classificado (%s)", r.custom_id, r.result.type)
+            continue
+        resp = r.result.message
+        _somar_uso(resp)
+        texto = next((b.text for b in reversed(resp.content) if b.type == "text"), "")
+        try:
+            saida[r.custom_id] = _registro(Classificacao.model_validate_json(texto))
+        except ValueError:
+            log.warning("lote: resposta inválida para %s (stop_reason=%s)", r.custom_id, resp.stop_reason)
+    return saida
 
 
 # ---------- caixa alta ----------

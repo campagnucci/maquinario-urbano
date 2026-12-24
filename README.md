@@ -27,6 +27,8 @@ GitHub Actions (todo dia, 7h)
 | `config/palavras-chave.txt` | lista de termos da peneira (edite à vontade) |
 | `maquinario/vereadores.py` | mandatos e partidos dos vereadores, em `data/vereadores.json` (atualizado na rotina diária) |
 | `maquinario/historico.py` | traz projetos de lei de anos anteriores (simula por padrão; `--gravar` escreve em `data/`) |
+| `maquinario/acervo_doc.py` | traz um mês antigo do Diário Oficial, classificado em lote pela metade do preço (simula por padrão) |
+| `maquinario/triagem.py` | filtro estatístico local que descarta parte do acervo do Diário antes do modelo |
 | `maquinario/doc.py` | no topo, `TIPOS_IGNORADOS` e `TERMOS_IGNORADOS`: tipos de publicação e termos que o Diário Oficial descarta antes da classificação |
 | `config/taxonomia.json` | etiquetas de tema permitidas |
 | `config/site.json` | nome, domínio, link da newsletter, janela do radar |
@@ -63,6 +65,17 @@ Variáveis: `ANTHROPIC_API_KEY` (classificação), `MODELO_LLM` (padrão `claude
 Não há API pública do DOC-SP. O coletor baixa a "edição online" de cada dia (`md_epubli_controlador.php?acao=edicao_consultar&dta=DD/MM/AAAA`), uma página única com todas as publicações (cerca de 3 mil num dia útil, ~60 MB), e lê cada `<article class="publicacao">` com seção, órgão, unidade, tipo, número do documento SEI, link permanente e texto. Edições extras do mesmo dia também são lidas. O Querido Diário cobre a capital só até março de 2025, quando a Prefeitura trocou de sistema.
 
 Cerca de 40% das publicações são de tipos rotineiros (férias, licenças, edificações, tributos, doações a escolas etc.) e são descartadas antes da peneira; do restante, uns 70 a 100 itens por dia útil passam nas palavras-chave e vão para a classificação.
+
+### Meses anteriores à coleta diária
+
+Em Actions › "acervo do Diário Oficial" › *Run workflow*, informe o mês (`AAAA-MM`). Por padrão é uma simulação, que só mostra quantos itens há e quanto custariam. Sem a simulação, a rotina:
+
+1. coleta o mês e aplica a mesma peneira de palavras-chave da coleta diária;
+2. passa os itens pela triagem local, que aprende com os itens do Diário já classificados e com as correções manuais (`python -m maquinario.triagem` mede o acerto);
+3. manda o resto ao modelo em um lote só, com um teto de custo, junto com 40 descartados sorteados para medir o que a triagem perde;
+4. grava os relevantes em `data/itens/doc/` e, em `data/acervo/doc-AAAA-MM.json`, os números, o custo e a lista do que ficou de fora.
+
+Se o lote demorar mais que a espera, rode de novo com o mesmo mês: ele retoma o lote já pago.
 
 ## Orçamento de tecnologia
 
