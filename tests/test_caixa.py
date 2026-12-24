@@ -42,10 +42,9 @@ class TestCaixa(unittest.TestCase):
 
     def test_api_fora_adia_a_correcao(self):
         import anthropic
-        import httpx
 
         cliente = mock.Mock()
-        cliente.messages.parse.side_effect = anthropic.APIConnectionError(request=httpx.Request("POST", "https://exemplo.org"))
+        cliente.messages.parse.side_effect = anthropic.APIConnectionError(request=mock.Mock())
         item = {"id": "cmsp-pl-1", "fonte": "camara", "titulo": "INSTALA CÂMERAS EM SÃO PAULO", "texto": ""}
         antes = dict(item)
         with mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "x"}), mock.patch.object(classificar, "_client", return_value=cliente), \
