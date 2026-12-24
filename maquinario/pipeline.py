@@ -118,7 +118,8 @@ def classificar_pendentes() -> list[str]:
         log.info("sem ANTHROPIC_API_KEY: classificação por IA pulada")
         return []
     pendentes = [it for it in carregar_itens() if not it.get("classificacao")]
-    pendentes.sort(key=lambda it: it.get("data") or "", reverse=True)
+    # O acervo histórico (maquinario/historico.py) espera: só ocupa a cota que sobrar dos itens da coleta diária.
+    pendentes.sort(key=lambda it: (not it.get("historico"), it.get("data") or ""), reverse=True)
     altas = []
     feitos = 0
     for it in pendentes[:MAX_CLASSIFICAR]:
@@ -128,9 +129,10 @@ def classificar_pendentes() -> list[str]:
         feitos += 1
         it["classificacao"] = c
         gravar_json(caminho_item(it["id"], it["fonte"]), it)
-        if c["relevante"] and c["relevancia"] in ("alta", "média"):
+        if c["relevante"] and c["relevancia"] in ("alta", "média") and not it.get("historico"):
             altas.append(it["id"])
     log.info("classificados %d de %d pendentes", feitos, len(pendentes))
+    log.info("tokens nesta execução (com a correção de caixa): %(entrada)d de entrada, %(saida)d de saída, em %(chamadas)d chamadas", classificar.USO)
     if pendentes and not feitos:
         print("::error title=classificação::nenhum item classificado; veja os avisos da API acima")
     return altas

@@ -16,6 +16,7 @@ COMISSOES = {
     "SAUDE": "Saúde",
 }
 PROTOCOLO, APROVADO, ENCERRADO = "Aguardando comissões", "Aprovado em plenário", "Tramitação encerrada"
+NORMA, SEM_DESFECHO = "Virou norma", "Sem desfecho registrado"  # só no acervo histórico, que não traz a tramitação
 
 # Trecho do evento -> frase para quem não conhece o rito da Câmara. Vale a primeira que casar.
 FRASES = [
@@ -60,6 +61,11 @@ def andamento(it: dict) -> dict:
     eventos = [(ev.get("data") or "", _texto(ev)) for ev in it.get("eventos") or []]
     eventos = [(d, t) for d, t in eventos if t]
     fase = it.get("fase") or 1
+    if not eventos and it.get("historico"):
+        fim = it.get("desfecho") or {}
+        local = {"norma": NORMA, "encerrado": ENCERRADO}.get(fim.get("situacao"), SEM_DESFECHO)
+        return {"fase": 5 if local == NORMA else fase, "local": local, "na_comissao": False,
+                "ultimo": fim.get("texto") or "Projeto apresentado", "data": (fim.get("data") or it.get("data") or "")[:10]}
     if not eventos:
         return {"fase": fase, "local": PROTOCOLO, "na_comissao": False, "ultimo": "Projeto apresentado", "data": (it.get("data") or "")[:10]}
 
@@ -81,6 +87,6 @@ def andamento(it: dict) -> dict:
 
 def rotulo_local(a: dict) -> str:
     """'Comissão de Saúde' se está nela; 'Última comissão: Saúde' se já saiu."""
-    if a["local"] in (PROTOCOLO, APROVADO, ENCERRADO):
+    if a["local"] in (PROTOCOLO, APROVADO, ENCERRADO, NORMA, SEM_DESFECHO):
         return a["local"]
     return f"Comissão de {a['local']}" if a["na_comissao"] else f"Última comissão: {a['local']}"

@@ -286,8 +286,8 @@ def semaforo(contagem: Counter, abrir_com: tuple = ("alta", "média")) -> str:
 # ---------- páginas ----------
 
 def visiveis(itens: list[dict]) -> list[dict]:
-    """Itens que vão ao ar: classificados como relevantes ou ainda não classificados."""
-    vis = [it for it in itens if (it.get("classificacao") or {}).get("relevante", True)]
+    """Itens que vão ao ar: classificados como relevantes ou ainda não classificados (menos os do acervo histórico)."""
+    vis = [it for it in itens if (it.get("classificacao") or {}).get("relevante", not it.get("historico"))]
     return sorted(vis, key=lambda it: (atividade(it), it["id"]), reverse=True)
 
 

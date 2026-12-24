@@ -25,6 +25,7 @@ GitHub Actions (todo dia, 7h)
 |---|---|
 | `maquinario/` | coletores, peneira, classificação e a rotina diária |
 | `config/palavras-chave.txt` | lista de termos da peneira (edite à vontade) |
+| `maquinario/historico.py` | traz projetos de lei de anos anteriores (simula por padrão; `--gravar` escreve em `data/`) |
 | `maquinario/doc.py` | no topo, `TIPOS_IGNORADOS` e `TERMOS_IGNORADOS`: tipos de publicação e termos que o Diário Oficial descarta antes da classificação |
 | `config/taxonomia.json` | etiquetas de tema permitidas |
 | `config/site.json` | nome, domínio, link da newsletter, janela do radar |
