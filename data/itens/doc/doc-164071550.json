@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "dados e privacidade"
+    ],
+    "justificativa": "O foco é serviço veterinário, mas o cadastro de tutores e animais no SICAD com microchip é um sistema público que trata dados pessoais, por isso entra no radar em nível médio.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A prefeitura renova por 12 meses um contrato com uma ONG para mutirões gratuitos de castração de cães e gatos, com R$ 242 mil previstos. Cada animal atendido recebe microchip e cadastro no sistema municipal de animais, o que coloca dados de tutores em um registro público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:08-03:00",
+  "data": "2026-09-01",
+  "documento": "164071550",
+  "edicao": "Ano 71 / 220 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistema de informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-164071550",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato · doc. 164071550 · Secretaria Municipal de Saúde",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo nº 6018.2024/0091591-3 - Extrato do Termo Aditivo 003/2026 ao Termo de Contrato nº 116/2024/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde / Fundo Municipal de Saúde. Data de Assinatura: 28/08/2026. Contratada: ORGANIZAÇÃO NÃO GOVERNAMENTAL REINO DAS PATAS. e CNPJ: 11.135.435/0001-60. Vigência: 08/10/2026 a 08/10/2027. Objeto: Promover gratuitamente à população de todas as regiões do município de são paulo, de acordo com as diretrizes, locais e calendário definidos pela Coordenadoria de Saúde e Proteção ao Animal Doméstico (COSAP) e Coordenadoria de Vigilância em Saúde (COVISA), ações de esterilização cirúrgica de cães e gatos, com realização de inscrição prévia dos interessados, emissão do Registro Geral do Animal (RGA), identificação por microchip com o devido cadastro no Sistema de Identificação e Controle de Animais Domésticos (SICAD), ou sistema de informação similar que venha a ser implantado pela Prefeitura, em todos os animais atendidos, excetuando os já identificados, e orientação quanto à guarda responsável e zoonoses de relevância em saúde pública por meio de mutirões, sem caráter de exclusividade. Modalidade de Licitação: Inexigibilidade nº 59/2024. Objeto do aditamento: I - Prorrogação do ajuste pelo período de 12 (doze) meses a partir de 08/10/2026. Fundamento Legal: nos termos do art. 107 da Lei nº 14.133/21 e no artigo 116 do Decreto Municipal n º 62.100/2022. Dotação Orçamentária: 84.10.10.304.4017.2501.3.3.50.39.00.00.1.500.9001.1. Valor Total:R$ 242.068,32 (duzentos e quarenta e dois mil sessenta e oito reais e trinta e dois centavos). Número da Nota de Empenho: 90.086/2026 no valor de R$ 55.137,78 (cinquenta e cinco mil cento e trinta e sete reais e setenta e oito centavos).",
+  "tipo": "ato",
+  "titulo": "Processo nº 6018.2024/0091591-3 - Extrato do Termo Aditivo 003/2026 ao Termo de Contrato nº 116/2024/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde / Fundo Municipal de Saúde. Data de Assinatura: 28/08/2026. Contratada: ORGANIZAÇÃO NÃO GOVERNAMENTAL REINO DAS PATAS. e CNPJ: 11.135.435/0",
+  "unidade": "Setor de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LfaqPsOCGNeOx8W4JlMDGgEeSNuRRxtUKYT-hjPpLiDXfPh4dy_iK8GWrTBaBkTOdWgXV3CM0xQ9Ivx7pSzN3nCtrCNRwMsspCVcHvjv49aCkLGPvISDJexOfLUvK0rt",
+  "url_pdf": null,
+  "valor": null
+}

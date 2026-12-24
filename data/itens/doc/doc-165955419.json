@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Biometria em compra pequena da prefeitura entra no radar como relevância média, porque trata de dados pessoais, mesmo sendo um ato de correção de valor.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Subprefeitura de Pinheiros corrigiu o valor de uma compra de fechaduras eletrônicas com leitor biométrico, que passa de R$ 2.900 para R$ 2.290. As fechaduras usam dados biométricos, como a digital, para controlar a entrada em um prédio público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:57-03:00",
+  "data": "2026-09-29",
+  "documento": "165955419",
+  "edicao": "Ano 71 / 247 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165955419",
+  "orgao_autor": "Subprefeitura de Pinheiros",
+  "referencia": "Outras (NP) · doc. 165955419 · Subprefeitura de Pinheiros",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAquisição de fechaduras eletrônicas com sistema biométrico\nSíntese (Texto do Despacho)\nProcesso SEI 6050.2026/0015525-9 DESPACHO Nº 165485312/2026 À vista dos elementos que instruem o presente e, em conformidade com disposições do inciso IV do art. 71 da Lei Federal n° 14.133/21 e do Decreto Municipal n° 62.100/22, e no uso das atribuições que me são conferidas pela Lei Municipal 13.999/02, a constar que:1 - RETIFICO o valor constante no Item 1, onde constou R$ 2.900,00 leia-se R$ 2.290,00 (dois mil, duzentos e noventa reais), publicado no Diário Oficial em 24/09/2026, à página 430;2 - Ratifico as demais informações; e,3 - Publique-se.\nAnexo I (Número do Documento SEI)\n165929980\nData de Publicação\n29/09/2026",
+  "tipo": "ato",
+  "titulo": "Processo SEI 6050.2026/0015525-9 DESPACHO Nº 165485312/2026 À vista dos elementos que instruem o presente e, em conformidade com disposições do inciso IV do art. 71 da Lei Federal n° 14.133/21 e do Decreto Municipal n° 62.100/22, e no uso das atribuições que me são conferidas pela Lei Municipal 13.9",
+  "unidade": "Gabinete do Subprefeito",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?We1XP2ShLAig26NwngXHzuE3SwJLN_LlGQ9YtllhwKY8SQHCGelD4gSWWAszlLExJnfl5MlT21HP7A5boJ0-rTgMssCDsHZjE_h83yIZrOdhT73-pAjPG4vtD9lH0IPh",
+  "url_pdf": null,
+  "valor": null
+}

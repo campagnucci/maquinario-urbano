@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de software que atende o público no site da prefeitura, com efeito real mas limitado, por isso entra no radar em nível médio.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Pessoa com Deficiência aceitou abrir prazo para receber a doação de uma licença de software para melhorar a acessibilidade do site da própria secretaria. O valor estimado é de R$ 103 mil, com vigência de 12 meses.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:44-03:00",
+  "data": "2026-09-25",
+  "documento": "165778669",
+  "edicao": "Ano 71 / 245 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "digital",
+      "digitais",
+      "licenca de uso"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165778669",
+  "orgao_autor": "Secretaria Municipal da Pessoa com Deficiência",
+  "referencia": "Despacho · doc. 165778669 · Secretaria Municipal da Pessoa com Deficiência",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Despacho\nI - Considerando os elementos constantes do Processo Eletrônico nº 6065.2026/0000732-4, abro o prazo de 5 (cinco) dias úteis, com fundamento no artigo 23 do Decreto Municipal nº 58.102/2018, para eventuais manifestações de outros interessados em doar direitos e serviços similares, doar ou oferecer em comodato bens congêneres ou, ainda, para eventual impugnação à proposta apresentada pela empresa EQUALWEB BRASIL SOLUÇÕES DIGITAIS LTDA., inscrita no CNPJ/MF sob o nº 41.332.728/0001-06, para doação ao Município de São Paulo do objeto abaixo descrito:\nI.1 - Será objeto da doação a licença de uso do software EQUALWEB, com 50 (cinquenta) recursos, destinada à promoção da acessibilidade digital no domínio/website da Secretaria Municipal da Pessoa com Deficiência - SMPED.\nI.2 - O termo de doação terá vigência de 12 (doze) meses, contados do aceite definitivo do objeto.\nI.3 - O valor estimado do objeto da doação é de R$ 103.237,00 (cento e três mil, duzentos e trinta e sete reais).\nII - As manifestações e eventuais impugnações deverão ser encaminhadas à Secretaria Municipal da Pessoa com Deficiência, situada na Rua Líbero Badaró, 425, 32º andar, Bairro Centro, São Paulo/SP, CEP 01009-905, ou ao e-mail caiosouza@prefeitura.sp.gov.br, dentro do prazo fixado no item I.\nIII - Não serão conhecidas as impugnações que não apresentarem os motivos de fato ou de direito que obstem o recebimento do objeto em doação.\nIV - Da decisão sobre a impugnação caberá a interposição de um único recurso, no prazo de até 5 (cinco) dias úteis, contado da data de sua publicação no Diário Oficial da Cidade, dirigido à Secretária Municipal da Pessoa com Deficiência.\nV - PUBLIQUE-SE. Após, AGUARDE-SE o decurso do prazo correspondente para a adoção das medidas previstas nos artigos 24 e 25 do Decreto Municipal nº 58.102/2018.\nSão Paulo, 24 de setembro de 2026.",
+  "tipo": "ato",
+  "titulo": "I - Considerando os elementos constantes do Processo Eletrônico nº 6065.2026/0000732-4, abro o prazo de 5 (cinco) dias úteis, com fundamento no artigo 23 do Decreto Municipal nº 58.102/2018, para eventuais manifestações de outros interessados em doar direitos e serviços similares, doar ou oferecer e",
+  "unidade": "Coordenação de Relações Institucionais",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZVpiVITwRn87Q0Uih42gScwOMdfaPRD3ALYYRTGpB5f7Vf2tnKV9GaQ7g5c6xLqQlChyzKr8SgY32hPnc6utqXHobfPjOe8qT5r-e3W6xIkI_G-v0CNG7bRSUkoe4x84",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI do poder público, mas se trata apenas da renovação da sustentação de sistemas já existentes, sem ampliação de vigilância ou de tratamento de dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda renovou por 12 meses, até setembro de 2027, o contrato com a Prodam para manter e dar suporte a sistemas da prefeitura. O valor do aditivo é de cerca de R$ 27,7 milhões.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:44-03:00",
+  "data": "2026-09-25",
+  "documento": "165771234",
+  "edicao": "Ano 71 / 245 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165771234",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Extrato de Aditamento (NP) · doc. 165771234 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n41/2024\nContratado(a)\nEMPRESA DE TECNOLOGIA DA INFORMACAO E COMUNICACAO DO MUNICIPIO DE SAO PAULO - PRODAM?SP S/A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n43.076.702/0001-61\nData da Assinatura\n22/09/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO ADITIVO 03 AO CONTRATO SF 41/2024 PROCESSO: 6017.2024/0028323-7 OBJETO: Prestação de serviços de informação voltados para desenvolvimento, manutenção e sustentação de sistemas, bem como, serviços tecnicos especificos, cujas caracteristicas e detalhamento tecnico encontram-se na Proposta Comercial- PC-SF240710-98, no documento SEI nº 106878943. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMACAO E COMUNICACAO DO MUNICIPIO DE SAO PAULO - PRODAM?SP S/A - CNPJ 43.076.702/0001-61 OBJETO DO ADITAMENTO: Prorrogação Contratual NOTA DE EMPENHO: 99.992/2026, 99.995/2026 e 100.001/2026 DOTAÇÃO A SER ONERADA: 17.20.04.126.4001.2171.3.3.90.40.00.08.1.759.1383, 17.10.04.126.4002.1220.44.90.40.00.01.2.754.1061 e 17.20.04.126.4002.1220.44.90.40.00.08.1.759.1383. VALOR DO ADITAMENTO: R$ 27.689.251,49 (vinte e sete milhões seiscentos e oitenta e nove mil duzentos e cinquenta e um reais e quarenta e nove centavos). DATA DA ASSINATURA: 22/09/2026 INÍCIO VIGÊNCIA: 24/09/2026 TÉRMINO VIGÊNCIA: 23/09/2027 Termo Aditivo assinado (165640017).\nData de Publicação\n25/09/2026\nÍntegra do Contrato (Número do Documento SEI)\n165640017",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO ADITIVO 03 AO CONTRATO SF 41/2024 PROCESSO: 6017.2024/0028323-7 OBJETO: Prestação de serviços de informação voltados para desenvolvimento, manutenção e sustentação de sistemas, bem como, serviços tecnicos especificos, cujas caracteristicas e detalhamento tecnico encontram-se na Prop",
+  "unidade": "Equipe",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LkLsnDUhin_bBrQ1A6kt53SO3mC-2RnR1SHklMFCQOI0_BUe-f9mWOCQZkeyPC5UdcrC4ow_a_Ba70tNIibFMjMSpsLVrQOFbdkdBZK-s_KOmDMVga6-C9OC1lcP6IBA",
+  "url_pdf": null,
+  "valor": null
+}

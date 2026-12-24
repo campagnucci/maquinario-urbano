@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Está no radar por envolver a migração e o tratamento de dados pessoais de servidores em sistemas da prefeitura, embora seja uma designação de rotina sem efeito direto sobre quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Gestão trocou o fiscal de um contrato com a empresa DATAMACE para migrar dados de sistemas de gestão de pessoal. O ato só nomeia quem acompanha o serviço e não muda regras para a população.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:44-03:00",
+  "data": "2026-09-25",
+  "documento": "165650980",
+  "edicao": "Ano 71 / 245 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165650980",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho · doc. 165650980 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "INTERESSADA: Secretaria Municipal de Gestão- SEGES / DATAMACE INFORMATICA LTDA, CNPJ nº 57.195.497/0001-68.\nASSUNTO: Contrato nº 05/SFMSP/2023 (SEI nº 080632316), que tem por objeto a prestação de serviços de migração de dados entre sistemas de gestão de pessoal, com a realização das atividades de exportação, construção de mecanismos de exportação, tratamento e extração de dados do sistema DATAMACE mediante layouts entregues pela Contratante, bem como a disponibilização de acesso a funcionalidade de consulta, relatórios e atualização dos sistemas DATAMACE. Designação fiscal.\nd e s p a c h o\nI - À vista dos elementos contidos no Processo nº 6410.2022/0002837-0, em especial no documento SEI nº 165651217, e com fundamento no art. 117 da Lei Federal nº 14.133/2023 e no art. 121 do Decreto nº 62.100/2022, combinada com a delegação de competência prevista no artigo 3º, inciso II, alínea “d”, da Portaria nº 110/SEGES/2024, revogo a indicação do fiscal titular do Despacho publicado no dia 17/07/2025 (SEI nº 129235943), e em substituição, DESIGNO o novo fiscal titular do Termo de Contrato nº 05/SFMSP/2023 (SEI nº 080632316), que tem por objeto a prestação de serviços de migração de dados entre sistemas de gestão de pessoal, com a realização das atividades de exportação, construção de mecanismos de exportação, tratamento e extração de dados do sistema DATAMACE mediante layouts entregues pela Contratante, bem como a disponibilização de acesso a funcionalidade de consulta, relatórios e atualização dos sistemas DATAMACE, conforme segue:\nFiscal Titular: Luiz Fernando da Silva Junior, RF 7949545.\nII - Permanece inalterada as demais designações fiscais do Contrato nº 05/SFMSP/2023 conforme consta o despacho SEI nº 123217539, deste processo:\nFiscal Suplente: Pedro Henrique Alves Clemente, RF: 921.435-6.\nII - PUBLIQUE-SE.",
+  "tipo": "ato",
+  "titulo": "Contrato nº 05/SFMSP/2023 (SEI nº 080632316), que tem por objeto a prestação de serviços de migração de dados entre sistemas de gestão de pessoal, com a realização das atividades de exportação, construção de mecanismos de exportação, tratamento e extração de dados do sistema DATAMACE mediante layout",
+  "unidade": "Núcleo de Gestão de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-njUAX1zKUAtWkG1lbGijaeE6_Snaz7BZKYD4ZnlG0GZxKMs3uM09Tt6r5GYu_7kpAU8ZXsaS1sTqebgomXo9VeNGLXFVLD6zxcsfdhS0SfMiQa4z9vQmrcOT3CxD7bl",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "A tabela orienta todas as contratações de serviços de tecnologia da prefeitura, então afeta como o dinheiro público é gasto em TI, mesmo sem valor de contrato informado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A empresa municipal de tecnologia PRODAM publicou uma nova tabela de preços de serviços de TI, que os órgãos da prefeitura devem usar como referência ao contratar esses serviços. Ela define quanto a cidade considera justo pagar por eles.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:22-03:00",
+  "data": "2026-09-21",
+  "documento": "165341151",
+  "edicao": "Ano 71 / 240 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165341151",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "referencia": "Extrato · doc. 165341151 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "A Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo PRODAM-SP S/A, publica a Tabela de Preços de Serviços de 2026 v3.0 em 165341362, que deverá ser utilizada como referência para contratações de serviços de Tecnologia da Informação e Comunicação, a partir de sua publicação.",
+  "tipo": "ato",
+  "titulo": "A Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo PRODAM-SP S/A, publica a Tabela de Preços de Serviços de 2026 v3.0 em 165341362, que deverá ser utilizada como referência para contratações de serviços de Tecnologia da Informação e Comunicação, a partir de sua publicação.",
+  "unidade": "Núcleo de Administração de Vendas",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?orw9ucnPRrYk1NkdiI5rO-CJSNnYjhaV_M4_EPUgw57hKM3yKj4Mad2EIwhpZJ1fh1mO3fhl0I5nRJ9f8uTtyMG9JiskuNOS3ovyK2XxSVaQIasTm242jvg_6l0SrzsG",
+  "url_pdf": null,
+  "valor": null
+}

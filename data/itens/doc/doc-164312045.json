@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Software que muda a forma como um órgão público planeja projetos é tema do radar, embora o valor e o alcance sejam limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Parcerias contratou, por R$ 32.300 e sem licitação, uma empresa para implantar o programa de desenho de obras BIM com o software Archicad. Inclui diagnóstico, plano de implantação, modelo personalizado e treinamento da equipe.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:18-03:00",
+  "data": "2026-09-03",
+  "documento": "164312045",
+  "edicao": "Ano 71 / 223 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-164312045",
+  "orgao_autor": "São Paulo Parcerias S/A",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 164312045 · São Paulo Parcerias S/A",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n027/SPP/2026\nContratado(a)\nEIXO XYZ ESCOLA ONLINE LTDA.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n35.014.061/0001-92\nData da Assinatura\n01/09/2026\nPrazo do Contrato\n6\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DA CONTRATAÇÃO. PROCESSO Nº: 7310.2026/0000180-0. MODALIDADE: INEXIGIBILIDADE DE LICITAÇÃO - Art. 30, caput, e inciso II, alínea \"f\", da Lei Federal nº 13.303/2016. CONTRATANTE: SÃO PAULO PARCERIAS S/A. CONTRATADA: EIXO XYZ ESCOLA ONLINE LTDA. OBJETO: Prestação de serviço técnico especializado de implementação da metodologia BIM (Building Information Modeling) por meio do software Archicad, compreendendo o diagnóstico dos processos de projeto e documentação, a elaboração de Plano de Implementação BIM, o desenvolvimento de template personalizado, o treinamento da equipe técnica e o acompanhamento técnico. VALOR TOTAL: R$ 32.300,00. INÍCIO DA VIGÊNCIA: 01/09/2026.\nData de Publicação\n03/09/2026\nÍntegra do Contrato (Número do Documento SEI)\n164308452",
+  "tipo": "ato",
+  "titulo": "EXTRATO DA CONTRATAÇÃO. PROCESSO Nº: 7310.2026/0000180-0. MODALIDADE: INEXIGIBILIDADE DE LICITAÇÃO - Art. 30, caput, e inciso II, alínea \"f\", da Lei Federal nº 13.303/2016. CONTRATANTE: SÃO PAULO PARCERIAS S/A. CONTRATADA: EIXO XYZ ESCOLA ONLINE LTDA. OBJETO: Prestação de serviço técnico especializa",
+  "unidade": "Núcleo de Aquisições de Bens e Serviços",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?tfWzouDFMnj0DZGwVid9vvBI-2OU3eDsuqNE-cyOtcPM46n52DCt-HxHiel9ezY5yHzZ1dSE_Vom4EMRxmlXZjzMZzKszTvHSy1suknf6MUyEvQGuFJVoXwZw_WJ25rs",
+  "url_pdf": null,
+  "valor": null
+}

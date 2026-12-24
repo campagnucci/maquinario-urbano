@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "saúde digital"
+    ],
+    "justificativa": "É uma compra de TI da prefeitura para a área da saúde, mas se trata de renovação de infraestrutura de rotina, sem uso de dados pessoais, vigilância ou IA descritos no extrato.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde prorrogou por dois meses um contrato com a empresa NOXTEC para serviços de nuvem e suporte de infraestrutura de computadores. O valor do aditivo é de R$ 4,8 milhões.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:44-03:00",
+  "data": "2026-09-25",
+  "documento": "165705806",
+  "edicao": "Ano 71 / 245 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "suporte tecnico",
+      "nuvem",
+      "computacao em nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165705806",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "EXTRATO DE TERMO ADITIVO\nProcesso 6018.2021/0074415-3 - Extrato do Termo Aditivo nº 06/2026 ao Termo de Contrato nº 84/2022/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 14/09/2026. Contratada: NOXTEC SERVIÇOS LTDA, CNPJ nº 21.388.231/0001-94. Vigência: 07/09/2026 a 07/11/2026. Objeto do contrato: Contratação de serviços especializados no fornecimento de computação em nuvem pública, suporte técnico especializado de infraestrutura em regime de empreitada por preço unitário. Objeto do aditamento: Prorrogação do prazo de vigência pelo período de 02 (dois) meses, a partir de 07/09/2026. Valor total: R$ 4.813.811,80 (quatro milhões oitocentos e treze mil oitocentos e onze reais e oitenta centavos). Nota de empenho n.º 93.520/2026 no valor de R$ 4.813.811,80 (quatro milhões oitocentos e treze mil oitocentos e onze reais e oitenta centavos). Dotação orçamentária: 84.10.10.126.4001.2171.3.3.90.40.00.00.1.500.9001.1",
+    "titulo": "EXTRATO DE TERMO ADITIVO"
+  },
+  "referencia": "Extrato · doc. 165705806 · Secretaria Municipal de Saúde",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "EXTRATO DE TERMO ADITIVO\nProcesso 6018.2021/0074415-3 - Extrato do Termo Aditivo nº 06/2026 ao Termo de Contrato nº 84/2022/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 14/09/2026. Contratada: NOXTEC SERVIÇOS LTDA, CNPJ nº 21.388.231/0001-94. Vigência: 07/09/2026 a 07/11/2026. Objeto do contrato: Contratação de serviços especializados no fornecimento de computação em nuvem pública, suporte técnico especializado de infraestrutura em regime de empreitada por preço unitário. Objeto do aditamento: Prorrogação do prazo de vigência pelo período de 02 (dois) meses, a partir de 07/09/2026. Valor total: R$ 4.813.811,80 (quatro milhões oitocentos e treze mil oitocentos e onze reais e oitenta centavos). Nota de empenho n.º 93.520/2026 no valor de R$ 4.813.811,80 (quatro milhões oitocentos e treze mil oitocentos e onze reais e oitenta centavos). Dotação orçamentária: 84.10.10.126.4001.2171.3.3.90.40.00.00.1.500.9001.1",
+  "tipo": "ato",
+  "titulo": "Extrato de termo aditivo",
+  "unidade": "Setor de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?sq-PJBV00LcGiyP3FnAXxN7teKlj_G0qybnYoT349fAI8mCA0rl9dknTY6BEj_5FLp1vY6OJMmUVJckhqKkI8AGzaqz8yTBgvwO36T0IplGkW0qMv6WpWlt6a2fLF3o7",
+  "url_pdf": null,
+  "valor": null
+}

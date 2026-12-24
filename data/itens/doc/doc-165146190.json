@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de contratação de sistema de vigilância por imagens com reconhecimento facial pela prefeitura, e o TCM já encontrou problemas no processo que podem afetar a seleção.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município apontou falhas em um chamamento da Prodam para explorar monitoramento e análise avançada de imagens na segurança pública, incluindo reconhecimento facial. O órgão pediu que a Prodam e a comissão se manifestem em cinco dias sobre a prova de conceito do processo.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:05-03:00",
+  "data": "2026-09-16",
+  "documento": "165146190",
+  "edicao": "Ano 71 / 235 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam",
+      "reconhecimento facial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165146190",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "[TCM] Despacho de Conselheiro · doc. 165146190 · Tribunal de Contas do Município",
+  "secao": "Atos do TCM-SP",
+  "status": "Publicado",
+  "subtipo": "[TCM] Despacho de Conselheiro",
+  "texto": "DESPACHO DO CONSELHEIRO RELATOR ROBERTO BRAGUIM\nProcesso TC/012816/2026\nInteressado(s): Empresa Tecnologia da Informormação e Comunicação do Município de São Paulo - PRODAM-SP S/A. e Jean Carlos de Oliveira Farias\nAssunto: Representação em face do Edital de Chamamento Público 1/2026 - Prodam, cujo objeto é a seleção de pessoa jurídica de direito privado (empresas) que, em parceria com a PRODAM-SP S/A, possa explorar a oportunidade de negócio especificada no Anexo I - Monitoramento e Análise Avançada de Imagens para a Segurança Pública Municipal.\nNotificado(s): Diretor Presidente da PRODAM - Francisco de Padovan Forbes, Maurício Gonçalves Pimentel - Presidente da Comissão referente ao Chamamento Público da PRODAM e Jean Carlos de Oliveira Farias.\nAdvogado(s): s/n\nObservações: Pede-se o uso das referências relevantes acima.\nTrata-se de Representação, com pedido liminar de suspensão do Certame, formulada por Jean Carlos de Oliveira Farias em face do Chamamento Público nº 001/2026, promovido pela Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP S/A, no âmbito do Processo SEI nº 7010.2025/0013423-8, destinado à seleção de pessoa jurídica de direito privado para exploração, em parceria com a estatal, da oportunidade de negócio denominada “Monitoramento e Análise Avançada de Imagens para a Segurança Pública Municipal”, com fundamento na Lei Federal nº 13.303/2016.\nO Representante insurge-se contra atos supervenientes praticados após a impugnações administrativas, notadamente a decisão que conheceu e a acolheu parcialmente; a Terceira Retificação do Edital, publicada em 4 de setembro de 2026; a decisão de não recontar o prazo para recebimento das propostas; e a publicação do ato retificatório com redações alternativas e campo não preenchido em matérias técnicas relacionadas à Prova de Conceito.\nSustenta que a retificação modificou o Edital e cinco de seus anexos, alcançando a metodologia de classificação, a qualificação técnico-profissional, as regras da Prova de Conceito (POC) e o regime de exclusividade da futura parceria. Questiona, em particular, a ausência de reabertura do prazo final de 10 de setembro de 2026, sob o fundamento genérico de que as alterações não afetariam a formulação das propostas, apesar de terem sido promovidas a poucos dias da Sessão Pública.\nObservo que a referida Representação, quase em sua integralidade, reproduz os argumentos examinados na Representação autuada sob o e-TCM nº 12810/2026, com as mesmas conclusões, apresentando, no entanto, outros três argumentos: quanto a ausência de protocolo prévio, uniforme e vinculante da Prova de Conceito (POC); ausência de parâmetros econômico-financeiros mínimos e comuns e indefinição entre exigências de habilitação, classificação e respectivas consequências jurídicas.\nInstada a se manifestar em caráter preliminar, a Auditoria considerou improcedentes os questionamentos sobre a explicitação da fórmula de classificação, as alterações nas regras da Prova de Conceito e o regime de exclusividade, nos moldes já apreciados no e-TCM nº 12810/2026, e improcedentes os argumentos novos quanto à ausência de parâmetros econômicofinanceiros mínimos e comuns e indefinição entre exigências de habilitação, classificação e respectivas consequências jurídicas.\nTodavia, reconheceu a procedência de dois pontos diretamente relacionados ao pedido cautelar: a alteração da qualificação técnicoprofissional, que simplificou os requisitos e meios de comprovação da experiência e poderia afetar a participação de interessadas, circunstância que deveria ter ensejado reabertura do prazo; e a publicação da Terceira Retificação com campos em aberto e alternativas não definidas.\nQuanto à qualificação técnico-profissional, a Auditoria verificou que o texto anterior exigia currículo resumido, com atestado ou declaração de experiência mínima de “X anos” na área, e “Y anos” em projeto crítico análogo, ao passo que a versão retificada passou a exigir apenas currículo acompanhado de atestado ou declaração de experiência em projeto crítico análogo. Concluiu, preliminarmente, que a supressão de uma das experiências e do tempo mínimo, embora simplificadora, constitui mudança apta a repercutir na documentação e na participação de potenciais interessadas, tornando necessária a reabertura do prazo prevista no item 10.11 do Edital.\nA Área Técnica também confirmou que a Terceira Retificação foi publicada com a própria “Nota de laboração”, segundo a qual os trechos entre colchetes dependiam de deliberação da Comissão e deveriam ser fechados antes da publicação. No requisito “Reconhecimento facial”, foram divulgadas duas redações alternativas — uma com limiar objetivo de confiança de 85% e outra com limiar declarado pela interessada —, enquanto o edital consolidado adotou parâmetro diverso, de 80%, gerando coexistência de critérios distintos para requisito obrigatório da Prova de Conceito. Verificou, ainda, que a Nota 1 do Anexo II anunciou padrões gerais de integração previamente divulgados, mas deixou de especificar protocolo, formato de payload, método de autenticação e demais parâmetros necessários ao preparo técnico.\nPortanto, em termos de irregularidade adicional efetivamente acolhida, em comparação ao e-TCM nº 12810/2026, acrescenta essencialmente, a par de parcialmente derivada e ampliada a partir da irregularidade sobre padrões de integração já apreciada no mencionado e-TCM, a necessidade de divulgação prévia de um protocolo e dos parâmetros técnicos necessários à realização da Prova de Conceito (POC).\nEm juízo de cognição sumária, os achados da Auditoria corroboram a plausibilidade das alegações nos pontos considerados procedentes. A modificação dos requisitos de qualificação técnico-profissional, sem reabertura do prazo, pode ter afetado a decisão de participar e a preparação documental das interessadas. De igual modo, a ausência de regra única sobre o limiar de confiança do reconhecimento facial e de definição concreta dos padrões de integração compromete o conhecimento prévio e uniforme das condições técnicas da Prova de Conceito, etapa de efeito eliminatório, contrariando a publicidade, a transparência, a segurança jurídica, a vinculação ao instrumento convocatório, a isonomia e o julgamento objetivo.\nNo entanto, não obstante tal conclusão, dou por prejudicado o pedido cautelar, nesta oportunidade, na medida em que já houve a suspensão do Certame, nos autos do e-TCM 12816/2026.\nCom cópia do inteiro teor destes autos, encaminhe-se, com urgência, Ofício à Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP S/A, na pessoa de seu Diretor-Presidente, bem como à Comissão responsável pelo Chamamento Público nº 001/2026, para\nconhecimento e manifestação, no prazo de 05 (cinco) dias, notadamente para adoção de medidas relativas quanto à análise da Auditoria sobre o questionamento da Prova de Conceito, constante da Representação.\nDê-se ciência ao Representante.\nPublique-se",
+  "tipo": "ato",
+  "titulo": "Representação em face do Edital de Chamamento Público 1/2026 - Prodam, cujo objeto é a seleção de pessoa jurídica de direito privado (empresas) que, em parceria com a PRODAM-SP S/A, possa explorar a oportunidade de negócio especificada no Anexo I - Monitoramento e Análise Avançada de Imagens para a ",
+  "unidade": "Unidade Técnica de Ofícios",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?x6oziG_qAI9S4Ji6E5qpgpKkg4G34IuT7LHiKEBge0y1eM0BxPdP6quK0cK4hTPoV3b3O_YmjtK3w8KfrT5B-Oo6YAVumAKFYPL1QnG13GzrjIB0BLr3llYe3qZjsg0u",
+  "url_pdf": null,
+  "valor": null
+}

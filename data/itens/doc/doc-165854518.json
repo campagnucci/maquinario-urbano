@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "É uma compra de software de geolocalização pelo poder público, e a localização por antena e Wi-Fi pode tocar dados pessoais, o que justifica o acompanhamento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde renovou por 12 meses, com custo anual de cerca de R$ 862 mil, o acesso a serviços do Google Maps (mapas, rotas e endereços). O contrato também inclui localização por antena de celular e Wi-Fi, o que envolve dados de localização.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:56-03:00",
+  "data": "2026-09-29",
+  "documento": "165854518",
+  "edicao": "Ano 71 / 247 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "app",
+      "suporte tecnico",
+      "wifi",
+      "antena*",
+      "sensor*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165854518",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 165854518 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I - À vista dos elementos constantes do Processo SEI nº 6018.2022/0066742-8, em especial da manifestação da SMS/CTIC, do Setor de Contratos e da Assessoria Jurídica desta Pasta, as quais acolho como razão de decidir, no uso das atribuições que me são conferidas por Lei, com fundamento no artigo 107 da Lei Federal nº 14.133/2021, AUTORIZO o aditamento 03/2026 ao Termo de Contrato n.º 154/2023/SMS-1/CONTRATOS (SEI 091042370), firmado entre o Município de São Paulo, por meio desta Pasta, e a empresa GEOAMBIENTE SENSORIAMENTO REMOTO LTDA, inscrita no CNPJ sob o nº 00.033.757/0001-81, cujo objeto é prestação de serviços de processamento, armazenamento e visualização de dados georreferenciados na web/app, com acesso à base de imagens de alta resolução e arruamentos com cobertura global, vista de rua, serviços de geolocalização de endereços, geocodificação, roteamento, matriz de distância e de elevação, localização baseada em antena de celular e/ou wifi, localização de pontos de interesse e demais serviços técnicos especializados, incluindo chave de uso, garantia, manutenção e suporte técnico; com disponibilidade de acesso à plataforma google maps nas modalidades API (Application Programming Interface) e SDK (Software Development Kit) da solução de GIS (Sistema de Informações Geográficas) de tecnologia Google e dos serviços da plataforma Google Maps, para fins de prorrogar a vigência do ajuste pelo período de 12 (doze) meses, a partir do dia 29/09/2026, com valor mensal de R$ 71.815,61 (setenta e um mil oitocentos e quinze reais e sessenta e um centavos), e valor anual de R$ 861.787,32 (oitocentos e sessenta e um mil setecentos e oitenta e sete reais e trinta e dois centavos). Fica autorizado, se necessário, nos termos do art. 132 da Lei n. 14.133/2021, a antecipação dos efeitos do termo aditivo com o objetivo de impedir a descontinuidade contratual.\nII - O presente exercício, cuja cobertura está amparada pela Nota de Reserva nº 69.038/2026, onerará a dotação orçamentária nº 84.10.10.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0 (SEI 165451068).\nIII - A assinatura do Termo de Aditamento ficará condicionada à apresentação dos documentos atualizados relativos à regularidade fiscal e jurídica da contratada e às adequações a serem realizadas conforme apontamentos da Assessoria Jurídica.\nIV - PUBLIQUE-SE.\nV - Após, à SMS/CFO e, na sequência, à SMS/CONTRATOS, para demais providências e atendimento das recomendações do Parecer SMS/AJ nº 165854343.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos constantes do Processo SEI nº 6018.2022/0066742-8, em especial da manifestação da SMS/CTIC, do Setor de Contratos e da Assessoria Jurídica desta Pasta, as quais acolho como razão de decidir, no uso das atribuições que me são conferidas por Lei, com fundamento no artigo 107 ",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2TkiZgFUdycF-rFQCXpR9IYLTcnnwHpPzIqmPXuUS_sGydYJcfCdI0Jyf7_5ASaC7_5NJPCWcmBSOx4aMPU5u2IHvnj1LFxuKbK8CZWWTTkZ3QbgKfcS_3P5chbTpIBm",
+  "url_pdf": null,
+  "valor": null
+}

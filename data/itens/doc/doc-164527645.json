@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "saúde digital"
+    ],
+    "justificativa": "Trata de compra de serviços de TI da Secretaria da Saúde, mas é apenas um reajuste de sustentação genérica de sistemas, sem mudança no uso de dados ou no atendimento à população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde ajustou em 3,60% o preço mensal de um contrato de manutenção dos sistemas de informação da pasta, que agora custa R$ 1,73 milhão por mês. É um reajuste de um contrato já existente, não a criação de um sistema novo.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:32-03:00",
+  "data": "2026-09-08",
+  "documento": "164527645",
+  "edicao": "Ano 71 / 227 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-164527645",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato · doc. 164527645 · Secretaria Municipal de Saúde",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo nº 6018.2021/0072347-4 - Extrato do Termo de Apostilamento nº 03/2026 ao Termo de Contrato nº 126/2022/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 01/09/2026. Contratada: G4F SOLUCOES CORPORATIVAS LTDA, inscrita no CNPJ sob o nº 07.094.346/0001-45. Objeto do contrato: Prestação de serviços de informática na área de sustentação de sistemas da informação, a fim de atender as demandas desta Secretaria Municipal de Saúde de São Paulo, bem como a gestão destes. Objeto do Apostilamento: Informa-se o percentual de 3,60% para fins de cálculo de Reajuste Definitivo ao TERMO DE CONTRATO Nº 126/2022/SMS-1/CONTRATOS, aplicado a partir de 07/07/2026, conforme Planilha de Cálculo (163282766) do processo eletrônico nº 6018.2021/0072347-4, perfazendo o valor mensal de R$ 1.730.438,59 (um milhão, setecentos e trinta mil quatrocentos e trinta e oito reais e cinquenta e nove centavos).",
+  "tipo": "ato",
+  "titulo": "Processo nº 6018.2021/0072347-4 - Extrato do Termo de Apostilamento nº 03/2026 ao Termo de Contrato nº 126/2022/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 01/09/2026. Contratada: G4F SOLUCOES CORPORATIVAS LTDA, inscrita no CNPJ sob o nº ",
+  "unidade": "Setor de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JBqijLsfmYJfNyBY9Y_0fFM5bbl3VsQR0lTt9O0PkX0zA9ablATBjiEJyXZ0okXR_HMQx50YC5SbaE0PbkOsvB4pXRiR2TMKi8YR3NNwQ5GoYjALZZhoPw6Cg5Ld2ZyS",
+  "url_pdf": null,
+  "valor": null
+}

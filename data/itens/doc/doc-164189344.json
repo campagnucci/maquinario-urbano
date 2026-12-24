@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de software de segurança digital pelo poder público municipal, com efeito real, mas limitado e sem alcance direto sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município autorizou a compra de 950 licenças de um programa que protege e monitora computadores contra ataques digitais, por cerca de R$ 1,5 milhão. A contratação usa uma ata de registro de preços de outro órgão, a Procuradoria-Geral de Justiça de Tocantins.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:13-03:00",
+  "data": "2026-09-02",
+  "documento": "164189344",
+  "edicao": "Ano 71 / 221 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-164189344",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Despacho autorizatório (NP) · doc. 164189344 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Despacho autorizatório (NP)",
+  "texto": "Dados da Licitação\nNúmero da Ata\n095/2025 da PGJ/MPTO\nNatureza\nServiços comuns\nDescrição da natureza\nLicenças da solução de segurança de endpoint\nObjeto da licitação\nAquisição de 950 licenças da solução de segurança de endpoint(EDR/XDR) Palo Alto Cortex, com garantia e suporte técnico por 60 meses, acrescida de serviço detransferência de conhecimento com carga horária mínima de 40 horas.\nProcesso\n8291/2026\nLocal de execução\nSão Paulo - SP\nData da Publicação\n02/09/2026\nTexto do despacho\nDESPACHO DO PRESIDENTE Processo TC/008291/2026 Interessados: TCMSP / NIVA TECNOLOGIA DA INFORMAÇÃO LTDA Objeto: Despacho de Autorização DESPACHO: Considerando os elementos constantes dos autos, notadamente as manifestações dessa Secretaria, da Assessoria Jurídica e da Secretaria Geral, que adoto como razões de decidir, AUTORIZO, com fundamento no art. 86, §2º e §3º, inciso I, da Lei Federal nº 14.133/2021, no art. 112 do Decreto Municipal nº 62.100/2022, e na subcláusula 5.1 da Ata de Registro de Preços nº 95/2025, da Procuradoria-Geral de Justiça do Estado do Tocantins (PGJ/MPTO), a adoção das seguintes providências: I - Contratação da empresa NIVA TECNOLOGIA DA INFORMACAO LTDA., detentora da Ata de Registro de Preços nº 95/2025, da Procuradoria-Geral de Justiça do Estado do Tocantins (PGJ/MPTO), para o fornecimento de 950 licenças da solução de segurança de endpoint (EDR/XDR) Palo Alto Cortex, com garantia e suporte técnico por 60 meses, acrescida de serviço de transferência de conhecimento com carga horária mínima de 40 horas; II - Emissão das Notas de Empenho, Pagamentos e Cancelamentos do saldo, se houver, em nome da referida empresa, inscrita no CNPJ sob nº 09.053.350/0001-90, no valor total de R$ 1.525.637,06 (um milhão, quinhentos e vinte e cinco mil, seiscentos e trinta e sete reais e seis centavos), para atender às despesas desta contratação, onerando a dotação orçamentária nº 10.10.01.126.4002.2818.3390.40 - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica; III - Lavratura do Termo de Contrato e respectivos Termo de Compromisso e Manutenção de Sigilo e Termo de Ciência, conforme minutas de peças 28, 29 e 41.\nArquivo (Número do documento SEI)\n164188877",
+  "tipo": "ato",
+  "titulo": "Aquisição de 950 licenças da solução de segurança de endpoint(EDR/XDR) Palo Alto Cortex, com garantia e suporte técnico por 60 meses, acrescida de serviço detransferência de conhecimento com carga horária mínima de 40 horas.",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?vxLI7zxVZcTxoqONJPy28fmOL75ThvXCt3gikDmuVyobgZp0JL1hObQ1A5HInFnQuoKgL3MykUvVGKFq6Rgft9AYt1JvNU_xSLo0XRYGUnaJ47po2saYjPjPMIzzfNgb",
+  "url_pdf": null,
+  "valor": null
+}

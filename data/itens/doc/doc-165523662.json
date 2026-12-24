@@ -1,0 +1,51 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade",
+      "saúde digital"
+    ],
+    "justificativa": "O edital envolve um sistema de software da prefeitura integrado a prescrições e dados clínicos de pacientes, com dúvidas sobre LGPD e segurança, o que o torna relevante para acompanhar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde quer contratar uma empresa para gerir a logística de medicamentos e materiais, e a consulta pública trouxe críticas sobre quem cuida do sistema WMS, das integrações e dos dados de pacientes. Empresas pedem mais clareza sobre responsabilidades tecnológicas antes da licitação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:28-03:00",
+  "data": "2026-09-22",
+  "documento": "165523662",
+  "edicao": "Ano 71 / 241 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "software*",
+      "hardware",
+      "suporte tecnico",
+      "cibernetic*",
+      "seguranca da informacao",
+      "protecao de dados",
+      "LGPD",
+      "notebook*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165523662",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Ata da Consulta (NP) · doc. 165523662 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Ata da Consulta (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nCOMUNICADO DE RESULTADO DA CONSULTA PÚBLICA 5ª COMISSÃO PERMANENTE DE LICITAÇÕES/SMSPROCESSO: 6018.2025/0009969-7 A SECRETARIA MUNICIPAL DA SAÚDE da Cidade de São Paulo informa que o período de publicidade de 28/05/2026 a 03/06/2026, da Consulta Pública objetivando colheita de subsídios para finalização do edital do Pregão Eletrônico que visa a Contratação de empresa especializada em gestão e operacionalização de logística integrada e logística reversa de medicamentos, materiais médico hospitalares, produtos para a saúde e demais insumos, incluindo: infraestrutura e equipamentos necessários para manutenção dos processos logísticos na Central de Distribuição de Medicamentos e Correlatos - CDMEC e nas unidades de saúde sob gestão da Secretaria Municipal da Saúde de São Paulo (SMS-SP) conforme condições, quantidades e exigências estabelecidas neste instrumento e seus anexos, houve as seguintes manifestações:Empresa: PRONTO EXPRESS LOGISTICA S/A (159362738):À PREFEITURA DO MUNICÍPIO DE SÃO PAULO SECRETARIA MUNICIPAL DE SAÚDE DE SÃO PAULO 5ª COMISSÃO PERMANETE DE LICITAÇÕES REF.: CONSULTA PÚBLICA nº 002/2026- SMS.G - Processo Administrativo SEI nº 6018.2025/0009969-7 PRONTO EXPRESS LOGISTICA S/A, pessoa jurídica de direito privado com registro no CNPJ/MF sob n. 03.867.580/0001-07, com sede no Município de Salvador, Estado da Bahia, à Estrada Campinas Piraja, 1068, Edifício Centro Logístico MJA Outros Galpão 11, CEP 41.280-117, vem, respeitosamente, perante Vossa Senhoria, apresentar MANIFESTAÇÃO EM CONSULTA PÚBLICA à Minuta de Termo de Referência em epígrafe, pelos fatos e fundamentos a seguir expostos. 1. OBJETIVO A Administração Pública submeteu à consulta pública o Termo de Referência (TR) visando à contratação de empresa especializada em gestão logística integrada e logística reversa de medicamentos e materiais médico-hospitalares. O objeto é de alta materialidade e complexidade. Contudo, a análise técnica da minuta revela patologias contratuais que restringem a competitividade, violam princípios da Lei 14.133/2021 e contrariam precedentes recentes do Tribunal de Contas do Município de São Paulo (TCM-SP), conforme abaixo detalhado. Este material tem como objetivo identificar e evidenciar possíveis desvios ou lacunas no escopo definido no Termo de Referência, que possam impactar o planejamento originalmente proposto. Tais desvios podem resultar em aumento de custos, necessidade de replanejamento e consequente oneração do projeto ao longo de sua execução 2. Integração de Sistemas Prescrição/Dispensação/Estoque) e Dispensários Eletrônicos O Termo de Referência estabelece, nos itens 7.26 e correlatos, que a CONTRATANTE será responsável pelo fornecimento, implantação, manutenção e suporte do sistema WMS (Warehouse Management System), bem como pela coordenação das integrações com sistemas legados, sistemas clínicos e hospitalares, TMS, dispensários eletrônicos, automações e demais soluções tecnológicas. Ao mesmo tempo, o TR atribui à CONTRATADA a responsabilidade pelo fornecimento da infraestrutura operacional, equipamentos, hardware, recursos tecnológicos, mão de obra especializada e execução integral da operação logística. Embora o modelo proposto busque promover integração tecnológica entre os processos logísticos e assistenciais, a forma como as responsabilidades estão distribuídas gera inconsistências operacionais, riscos contratuais e dificuldades significativas para a correta formação dos custos. 3. Governança do WMS e Integrações Sistêmicas Apesar de o TR indicar que o WMS será disponibilizado pela CONTRATANTE, permanecem sem definição aspectos fundamentais para o desenvolvimento da solução logística: • Qual será o sistema mestre da operação; • Como ocorrerão as integrações entre WMS, sistemas clínicos, sistemas hospitalares, TMS, dispensários eletrônicos e sistemas legados; • Como será realizada a migração de dados e a preservação do histórico operacional; • Quais serão os critérios de homologação das interfaces; • Como será conduzida a governança de mudanças, incidentes, indisponibilidades e evoluções sistêmicas; • Se haverá instalação de software da CONTRATANTE em equipamentos da CONTRATADA. A ausência dessas definições impede o correto dimensionamento dos esforços de integração, suporte técnico, contingências operacionais e estrutura de TI necessária para a execução do contrato. 4. Rastreabilidade e Prescrição Eletrônica O TR prevê integração completa entre os estoques centralizados e intra-hospitalares, permitindo: • Baixa de estoque da farmácia central; • Baixa por consumo individualizado do paciente; • Controle de lote e validade até a dispensação final; • Ressuprimento automático dos estoques hospitalares; • Integração com dispensários eletrônicos e sistemas de prescrição. Trata-se de uma arquitetura altamente integrada, na qual o WMS se torna elemento central para o funcionamento de toda a cadeia logística e assistencial. Contudo, não há clareza sobre qual sistema será responsável pela orquestração dessas integrações nem sobre os critérios de responsabilidade em caso de falhas, inconsistências ou perda de rastreabilidade. 5. Ambiguidade de Responsabilidades O modelo proposto cria uma divisão de responsabilidades operacionalmente sensível: CONTRATANTE • Fornecimento do WMS; • Manutenção do sistema; • Integrações com sistemas legados; • Coordenação das interfaces tecnológicas. CONTRATADA • Operação logística; • TMS; • Equipamentos de automação; • Dispensários eletrônicos; • Infraestrutura tecnológica; • Coletores, notebooks e demais recursos operacionais. Na prática, a CONTRATADA será responsável pelos resultados operacionais, mas não possuirá controle sobre o principal sistema que gerencia estoques, movimentações, rastreabilidade e integração dos processos. Essa configuração gera uma matriz de responsabilidades incompleta e potencialmente conflitante. 6. Impactos Operacionais A fragmentação da governança tecnológica pode gerar diversos riscos operacionais: • Atrasos na correção de falhas de integração; • Dependência de terceiros para ajustes sistêmicos; • Dificuldade na gestão de incidentes; • Aumento do tempo de resposta para resolução de problemas; • Comprometimento da rastreabilidade; • Impacto direto na segurança do paciente. Considerando que o WMS opera em tempo real e está diretamente ligado às operações físicas de armazenagem, separação, dispensação e distribuição, qualquer indisponibilidade ou falha pode afetar imediatamente os níveis de serviço exigidos pelo contrato. 6. Riscos Contratuais e Indicadores de Desempenho O Instrumento de Medição de Resultados (IMR) estabelece indicadores rigorosos de desempenho, incluindo: • OTIF (On Time In Full); • Nível de atendimento; • Ruptura de estoque; • Rastreabilidade; • Disponibilidade sistêmica. Entretanto, diversos desses indicadores dependem diretamente do desempenho do WMS. Dessa forma, a CONTRATADA poderá sofrer penalidades financeiras decorrentes de falhas sistêmicas sobre as quais não possui governança nem capacidade de intervenção direta. Tal situação pode representar desalinhamento da matriz de riscos prevista na Lei nº 14.133/2021, uma vez que o risco deve ser atribuído à parte que possui melhores condições de administrá-lo. 7. Segurança da Informação e LGPD O TR também não esclarece adequadamente: • A responsabilidade pelo tratamento dos dados; • O fluxo de compartilhamento de informações entre sistemas; • Os requisitos de segurança cibernética; • As responsabilidades decorrentes da Lei Geral de Proteção de Dados (LGPD). A ausência dessas definições gera riscos jurídicos relevantes, especialmente considerando a manipulação de dados clínicos, prescrições médicas e informações de pacientes. 8. Impactos na Competitividade e na Formação de Custos A falta de informações técnicas sobre: • Arquitetura do WMS; • APIs e protocolos de integração; • Regras de negócio; • Volume histórico de dados; • Requisitos de migração; • Governança tecnológica; imped",
+  "tipo": "ato",
+  "titulo": "COMUNICADO DE RESULTADO DA CONSULTA PÚBLICA 5ª COMISSÃO PERMANENTE DE LICITAÇÕES/SMSPROCESSO: 6018.2025/0009969-7 A SECRETARIA MUNICIPAL DA SAÚDE da Cidade de São Paulo informa que o período de publicidade de 28/05/2026 a 03/06/2026, da Consulta Pública objetivando colheita de subsídios para finaliz",
+  "unidade": "Comissão Permanente de Licitação-5",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZsURrMbQMRGnNGFakHvbVyS7Tj0FM6OguQeHBzWPM4AUvfxaiLu3vi8MMIcz1Lj1xAmuKDmjRsLpH-jiilvJM1ngvYktqrFccgPO9_lJUKHTjSc9WYuOA4Tu8HDrw36Z",
+  "url_pdf": null,
+  "valor": null
+}

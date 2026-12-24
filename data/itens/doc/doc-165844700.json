@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de software de TI feita por órgão público paulistano, mas sem vigilância, dados pessoais ou IA envolvidos, por isso fica no radar com baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município comprou licenças de programas usados por equipes que desenvolvem sistemas, por cerca de R$ 259 mil, com garantia de 12 meses. A compra é de ferramentas de rotina para programação, sem mudança direta nos serviços ao cidadão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:50-03:00",
+  "data": "2026-09-28",
+  "documento": "165844700",
+  "edicao": "Ano 71 / 246 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "sistemas de informacao",
+      "digitais",
+      "tecnologia da informacao",
+      "desenvolvimento de sistema*",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165844700",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Outras (NP) · doc. 165844700 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAdjudicação e Homologação\nSíntese (Texto do Despacho)\nDESPACHO DO CHEFE DE GABINETE DA PRESIDÊNCIA Processo TC/005575/2026 Interessados: TCMSP Objeto: Autorização DESPACHO: Tendo em vista os elementos constantes dos autos, notadamente as manifestações da Secretaria Administrativa e da Secretaria Geral, que acolho como razões de decidir, AUTORIZO, com fundamento no art. 2º, §2º, inciso I, do Decreto Municipal nº 62.100/20221; no art. 71, inciso IV, da Lei Federal nº 14.133/2021 e no subitem 11.1 do Edital do Pregão Eletrônico nº 90.016/2026, a adoção das seguintes medidas administrativas: I - ADJUDICAÇÃO do objeto do Grupo 01 à empresa CYBER WAN TECNOLOGIA LTDA., CNPJ nº 47.247.764/0001-40, pelo valor de R$ 73.892,00 e dos Grupos 02 e 03 à empresa SW10 SOLUÇÕES DIGITAIS LTDA., CNPJ nº 57.423.507/0001-75, pelos valores de R$ 148.990,00 e R$ 36.780,00, respectivamente. II - HOMOLOGAÇÃO do Pregão Eletrônico nº 90.016/2026 - Grupos 01 e 02 - AMPLA CONCORRÊNCIA e Grupo 03 - EXCLUSIVO ME/EPP (menor preço por grupo), objetivando a contratação de e licenças de software para o ciclo de desenvolvimento de sistemas de informação, abrangendo as ferramentas JetBrains All Products Pack, Telerik DevCraft Ultimate, Figma Full Seat, Docker Desktop, Mailtrap Email Sandbox, AjTek WSUS Automated Maintenance (WAM) e Softerra LDAP Administrator, com garantia, atualizações e suporte técnico pelo período de 12 (doze) meses. IV - EMISSÃO DAS NOTAS DE EMPENHO, PAGAMENTOS E CANCELAMENTOS do saldo, se houver, em nome da referida empresa, onerando-se as dotações orçamentárias 77.10.01.126.4002.2818.4490.40 - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica e 77.10.01.126.4002.2818.3390.40 - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica, ambas do Fundo Especial de Despesas do TCMSP, sem prejuízo da realização de ajustes para adequação do saldo empenhado no decorrer dos exercícios, se necessário. V - LAVRATURA DO TERMO DE CONTRATO, conforme minuta juntada a partir da página 34 da peça 87.\nAnexo I (Número do Documento SEI)\n165843680\nData de Publicação\n28/09/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO DO CHEFE DE GABINETE DA PRESIDÊNCIA Processo TC/005575/2026 Interessados: TCMSP Objeto: Autorização DESPACHO: Tendo em vista os elementos constantes dos autos, notadamente as manifestações da Secretaria Administrativa e da Secretaria Geral, que acolho como razões de decidir, AUTORIZO, com f",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?UOQ1CqSfAyrW0bPEjI9ZKNyoYKY672GsChkVYlY9nuGxvZI6x-Sdh0ITOVf7_mPqCNdmlkxAG1xGrcD36i_BwLkW_xgAnHfUrcsLDHabmBE5_kGdRsczfNXlHm1EoRzn",
+  "url_pdf": null,
+  "valor": null
+}

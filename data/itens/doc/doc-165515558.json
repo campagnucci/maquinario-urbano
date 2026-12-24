@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Está no radar por ser uma compra de TI do poder público, mas é uma prorrogação de sustentação de infraestrutura, sem mudança de regras, de dados pessoais ou de serviços ao público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda renovou por mais um ano o contrato com a Prodamsp para manter o data center e as telecomunicações que sustentam os sistemas da secretaria. O valor do aditivo é de cerca de R$ 40,8 milhões, mas trata-se de manutenção de rotina, sem criar novos sistemas ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:28-03:00",
+  "data": "2026-09-22",
+  "documento": "165515558",
+  "edicao": "Ano 71 / 241 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "TIC",
+      "tecnologia da informacao",
+      "data center",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165515558",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Extrato de Aditamento (NP) · doc. 165515558 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n42/2024\nContratado(a)\nEMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICIPIO DE SÃO PAULO - PRODAMSP S/A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n43.076.702/0001-61\nData da Assinatura\n21/09/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO ADITIVO 02 AO CONTRATO SF 42/2024 PROCESSO: 6017.2024/0034488-0 OBJETO: Prestação de serviços de Sustentação de Infraestrutura de Tecnologia da Informação e Comunicação - TIC destinado à operação e manutenção de Data Center e dos Serviços de Telecomunicações que suportam os sistemas e serviços da Secretaria Municipal da Fazenda de São Paulo SF, cujas características e detalhamento técnico encontram-se na Proposta Comercial PC-SF-240710-97 versão 3.0, no documento SEI nº 108966419. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICIPIO DE SÃO PAULO - PRODAMSP S/A - CNPJ 43.076.702/0001-61. OBJETO DO ADITAMENTO: Prorrogação contratual NOTA DE EMPENHO: 96.491/2026 e 96.502/2026. DOTAÇÃO A SER ONERADA: 17.20.04.126.4001.2171.3.3.90.40.00.08.1.759.1383 e 31.10.04.126.4001.2171.3.3.90.40.00.00.1.500.9001. VALOR DO ADITAMENTO: R$ 40.778.857,78 (quarenta milhões, setecentos e setenta e oito mil oitocentos e cinquenta e sete reais e setenta e oito centavos). DATA DA ASSINATURA: 18/09/2026 INÍCIO VIGÊNCIA: 24/09/2026 TÉRMINO VIGÊNCIA: 23/09/2027 Termo Aditivo assinado (165099510).\nData de Publicação\n22/09/2026\nÍntegra do Contrato (Número do Documento SEI)\n165099663",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO ADITIVO 02 AO CONTRATO SF 42/2024 PROCESSO: 6017.2024/0034488-0 OBJETO: Prestação de serviços de Sustentação de Infraestrutura de Tecnologia da Informação e Comunicação - TIC destinado à operação e manutenção de Data Center e dos Serviços de Telecomunicações que suportam os sistemas",
+  "unidade": "Equipe",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5yrJWCtZU88gRhhvBFpdPXppuBtQqG_gC5Av8iZN0inj_Dt38jsddp3zdQRfxfD8r__09w2QySJe2rSAhdvYlOdKk62s8kojADeeU7aPLo0ga9IoOFOatVDP0R7xtzQh",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de conectividade de rotina pelo poder público, sem mudança de regras, dados pessoais ou serviços para o público, por isso fica como relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda prorrogou por até 90 dias um contrato de links de internet que conectam seus sistemas internos de informática. O valor estimado é de cerca de R$ 37 mil, até que uma nova empresa seja contratada por licitação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:46-03:00",
+  "data": "2026-09-11",
+  "documento": "164888270",
+  "edicao": "Ano 71 / 232 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica",
+      "TIC",
+      "tecnologia da informacao",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-164888270",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 164888270 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho de ratificação\nSíntese (Texto do Despacho)\nDESPACHO: 1) Nos termos do disposto no artigo 57, §4º, da Lei Federal 8.666/93, RATIFICO a prorrogação do Contrato SF nº 18/2021 (SEI 043164054 e 077248287), celebrado com a VOGEL SOLUCOES EM TELECOMUNICACOES INFORMATICA S.A., CNPJ nº 05.872.814/0001-3, por até 90 (noventa) dias ou até o início da prestação de serviços por empresa selecionada em procedimento licitatório, o que ocorrer primeiro, a partir de 21 de setembro de 2026, cujo objeto é a \"prestação de Serviço links de comunicação para interligar o ambiente de Tecnologia da Informação e Comunicação (TIC) da Secretaria Municipal da Fazenda de São Paulo\", pelo valor total estimado de R$ 36.998,07 (trinta e seis mil novecentos e noventa e oito reais e sete centavos).\nAnexo I (Número do Documento SEI)\n164718981\nData de Publicação\n11/09/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO: 1) Nos termos do disposto no artigo 57, §4º, da Lei Federal 8.666/93, RATIFICO a prorrogação do Contrato SF nº 18/2021 (SEI 043164054 e 077248287), celebrado com a VOGEL SOLUCOES EM TELECOMUNICACOES INFORMATICA S.A., CNPJ nº 05.872.814/0001-3, por até 90 (noventa) dias ou até o início da p",
+  "unidade": "Coordenadoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?yUJsmIaWXa6vPadKpZ8b7QX4ziYvBRb8z77HrTdHBtHoYe8qsIIJ5caaw8CJsdttHylCSe0_csyhT4a-Su1wldmgSMIKZGsW6OuTsHI3GWOAeQnx3JqyeQAxCh543Ri3",
+  "url_pdf": null,
+  "valor": null
+}

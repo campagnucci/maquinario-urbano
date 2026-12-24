@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de um sistema de software que monitora o fluxo de pessoas num prédio público, mas o alcance é limitado a uma única sede e o ato em si é apenas uma designação de fiscal.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Subprefeitura de Santo Amaro designou fiscais para acompanhar um contrato de controle de acesso ao seu prédio, com catracas, cartões e software. O sistema serve para registrar e monitorar a entrada e a circulação de pessoas.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:50-03:00",
+  "data": "2026-09-28",
+  "documento": "165858796",
+  "edicao": "Ano 71 / 246 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165858796",
+  "orgao_autor": "Subprefeitura de Santo Amaro",
+  "referencia": "Outras (NP) · doc. 165858796 · Subprefeitura de Santo Amaro",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho de Designação de Fiscal\nSíntese (Texto do Despacho)\nTERMO DE CONTRATO Nº 049/SUB-SA/CAF/2024CONTRATADA: FECHADURAS COMBATE - COMERCIO E SERVICOS LTDAPROCESSO Nº 6053.2024/0002928-0OBJETO: Prestação de Serviços de Controle de Acesso, com fornecimento, instalação e manutenção de equipamentos necessários (catracas, cartões, software, estação de trabalho, etc.) e mão de obra adequada, para administrar e monitorar o fluxo de pessoas que acessam as instalações e dependências do prédio sede da Subprefeitura Santo AmaroDESPACHONo exercício das atribuições que me foram conferidas pela Lei Municipal nº 13.399/2002 e pela Portaria Intersecretarial nº 06/2002/SMSP/SGM/SGP, em conformidade com a Lei Federal nº 14.133/2021, o Decreto Municipal nº 62.100/2022 e demais normas aplicáveis,DESIGNO, nos termos do art. 117 da Lei Federal nº 14.133/2021 e do art. 121 do Decreto Municipal nº 62.100/2022, a servidora Angela Maria Silva Lopes - RF nº 637.236.8, da Coordenadoria de Administração e Finanças, para exercer a função de Gestora do Contrato, bem como os servidores Alexandre Pereira dos Santos - RF nº 689.824.6/2 e Alex Sandro Coordeiro da Silva - RF nº 794.386.5/1, ambos da mesma Coordenadoria, para exercerem conjuntamente a fiscalização contratual.Ficam revogadas as designações anteriores relativas à fiscalização do contrato em epígrafe.Publique-se.\nAnexo I (Número do Documento SEI)\n165842648\nData de Publicação\n28/09/2026",
+  "tipo": "ato",
+  "titulo": "TERMO DE CONTRATO Nº 049/SUB-SA/CAF/2024CONTRATADA: FECHADURAS COMBATE - COMERCIO E SERVICOS LTDAPROCESSO Nº 6053.2024/0002928-0OBJETO: Prestação de Serviços de Controle de Acesso, com fornecimento, instalação e manutenção de equipamentos necessários (catracas, cartões, software, estação de trabalho",
+  "unidade": "Supervisão de Administração e Suprimentos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-is0pKh70RYsqdgj9p7GPbrfvn_qChuP1zJrpr3lKjJaB4HOnGD_zJmd_j1iI7q3X87wGPXJvNq5ZrcEoo9VFzPxyc9V7wN2GfnXkDmVFAnw9_QKkDPehaDZjioG9SBb",
+  "url_pdf": null,
+  "valor": null
+}

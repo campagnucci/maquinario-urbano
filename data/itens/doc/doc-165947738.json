@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de contratação de uma plataforma digital pelo poder público, mas o despacho apenas corrige o número do contrato e atinge só funcionários, por isso o impacto é baixo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo corrigiu o número do contrato com a Total Pass, empresa que fornece uma plataforma digital de bem-estar para os 175 funcionários e seus dependentes. O ato só ajusta a numeração e não muda o alcance nem as condições do serviço.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:56-03:00",
+  "data": "2026-09-29",
+  "documento": "165947738",
+  "edicao": "Ano 71 / 247 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "plataforma digital",
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165947738",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Despacho Autorizatório · doc. 165947738 · São Paulo Turismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "ASSUNTO: Apostilamento do Contrato GLC/CLC 047/26 - Contratação de empresa especializada na disponibilização e operação de plataforma digital integrada de qualidade de vida e bem-estar corporativo, sob o regime de empreitada por preço unitário, para o fornecimento de acesso a uma plataforma digital integrada de qualidade de vida e bem-estar, destinada aos 175 funcionários da São Paulo Turismo S.A. e seus respectivos dependentes.\nI- Fica apostilado o número do Contrato assinado digitalmente entre a São Paulo Turismo S/A e a Total Pass Participações Ltda, de forma a constar GLC/CLC 047/2026.\nII- PUBLIQUE-SE, encaminhando para as providências subsequentes necessárias, adotando-se as formalidades legais, com as cautelas de estilo.\n(assinado eletronicamente)\nFERNANDO CÉSAR LORENCINI\nDiretor de Gestão e de Relação com Investidores\nSP-TURIS/DGE",
+  "tipo": "ato",
+  "titulo": "Apostilamento do Contrato GLC/CLC 047/26 - Contratação de empresa especializada na disponibilização e operação de plataforma digital integrada de qualidade de vida e bem-estar corporativo, sob o regime de empreitada por preço unitário, para o fornecimento de acesso a uma plataforma digital integrada",
+  "unidade": "Coordenadoria de Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?EWrFK3dA1QTUrIORI6L8hYc7e2tZ3lsTYWCT7mLRTsaG4VZGi4EYISbv1_5NYteTuKCpSnsOqtue1sY-XEuM9jsbbl_AvTi92k1mlLJxV0JBUKwmxupAy9trtBkdON1f",
+  "url_pdf": null,
+  "valor": null
+}

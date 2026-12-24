@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma compra de serviço de TI pelo poder público, mas trata-se de renovação de manutenção de rede de valor alto, sem mudança de regra nem uso de dados pessoais, por isso fica no radar com relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde prorrogou por 12 meses, a partir de 17/09/2026, um contrato com a empresa Telesul para monitorar à distância os equipamentos de rede da pasta, com custo de cerca de R$ 8 milhões. A renovação mantém a infraestrutura de rotina e não cria vigilância nem uso novo de dados pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:58-03:00",
+  "data": "2026-09-15",
+  "documento": "164674090",
+  "edicao": "Ano 71 / 234 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-164674090",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho Autorizatório · doc. 164674090 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I. À vista do constante no presente administrativo SEI 6018.2023/0106373-0, em especial da manifestação da Assessoria Jurídica desta Pasta, que acolho, fundamentado pelo artigo 107 da Lei Federal nº 14.133/2021 e do artigo 116 do Decreto Municipal nº 62.100/2022, AUTORIZO o aditamento nº 03/2026 ao Termo de Contrato nº 104/2024/SMS-1/CONTRATOS (110708731), firmado junto a pessoa de direito privado TELESUL TELECOMUNICAÇÕES LTDA, inscrita no CNPJ sob o nº 57.229.601/0001-98, cujo objeto é a contratação de empresa especializada na prestação de serviços de monitoramento de ambiente tecnológico, através de NOC (Network Operations Center) para monitoramento de equipamentos de tecnologia da rede da Secretaria Municipal de Saúde do Município de São Paulo, para fins de consignar a prorrogação do ajuste pelo período de 12 (doze) meses, a partir de 17/09/2026, no valor mensal de R$ 672.023,20 (seiscentos e setenta e dois mil vinte e três reais e vinte centavos) e no valor total de R$ 8.064.278,40 (oito milhões, sessenta e quatro mil duzentos e setenta e oito reais e quarenta centavos); bem como para consignar a renúncia à aplicação do reajuste contratual.\nII. Para a cobertura das despesas decorrentes deste aditivo no presente exercício, foi emitida a Nota de Reserva nº 65.173/2026 (164394103), a onerar a Dotação Orçamentária nº 84.10.10.126.4001.2.171.3.3.90.40.00.00.1.500.9001.1.\nIII. PUBLIQUE-SE\nIV. Os documentos de regularidade fiscal da contratada deverão ser atualizados quando da assinatura do termo aditivo.\nV. Após, redirecionar o expediente à SMS/CFO e a SMS/SMS-1/CONTRATOS para demais providências, atentando-se aos apontamentos da COJUR/SMS.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante no presente administrativo SEI 6018.2023/0106373-0, em especial da manifestação da Assessoria Jurídica desta Pasta, que acolho, fundamentado pelo artigo 107 da Lei Federal nº 14.133/2021 e do artigo 116 do Decreto Municipal nº 62.100/2022, AUTORIZO o aditamento nº 03/2026 ao ",
+  "unidade": "Núcleo de elaboração de Liquidação referente Contratos de Prestação de Serviços",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZPttkfNaD0mV8BMDi1dqdwrz17GaJgTcGFfmDM2pXvt2zAQs4-k9Bm7rUiYTAmnTzZF57z2Jj54_wkF9WpyDfR5-ythWSA1-nJjvPODO0RbHFnHxe2TzFlA6T1sv45R1",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de um sistema eletrônico de bilhetagem que atende o público e organiza o acesso dele ao transporte, por isso entra no radar mesmo sendo uma renovação.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A SPTrans prorrogou por 12 meses o contrato de uma rede de pontos credenciados para vender e recarregar o Bilhete Único. Quem usa o ônibus, metrô ou trem continua podendo comprar e carregar créditos nesses pontos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:38-03:00",
+  "data": "2026-09-09",
+  "documento": "164654265",
+  "edicao": "Ano 71 / 229 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "bilhete unico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-164654265",
+  "orgao_autor": "São Paulo Transporte S/A",
+  "referencia": "Comunicado · doc. 164654265 · São Paulo Transporte S/A",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "RESUMO DE TERMO ADITIVO REGISTRADO NA GERÊNCIA DE CONTRATAÇÕES ADMINISTRATIVAS - DA/SAM/GCA DA SÃO PAULO TRANSPORTE S/A\nCREDENCIADA: PERTO S/A PERIFÉRICOS PARA AUTOMAÇÃO\nRede complementar de venda e carregamento de créditos eletrônicos e/ou de cotas de viagens temporais do bilhete único ao público usuário dos serviços do sistema de transporte coletivo urbano de passageiros na cidade de São Paulo.\nObjeto do termo aditivo: prorrogação do prazo de execução e vigência estipulado no Termo de Credenciamento Original.\nPRAZO: 12 (doze) meses, iniciando-se em 06 de setembro de 2026, encerrando-se em 05 de setembro de 2027.\nREGISTRO: 2019/0148-50-02\nDoc. 164654125",
+  "tipo": "ato",
+  "titulo": "prorrogação do prazo de execução e vigência estipulado no Termo de Credenciamento Original.",
+  "unidade": "Gerência de Contratações Administrativas",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?4RpYPXbfX88D_n8HAdR5UaJFX5xhyaT_2FkK7CYhk732neQtwKcXMO8Vf9etgIzlFdmZvcjwXOT5I9TCTyJa078XcxA0B6N2aKEUUT8e97JZqMuldQYQ0-b056qTwXZQ",
+  "url_pdf": null,
+  "valor": null
+}

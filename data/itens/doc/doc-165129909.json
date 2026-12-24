@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de tecnologia comum de escritório pelo poder público, com efeito baixo sobre os direitos e dados de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Desenvolvimento Econômico corrigiu o valor a pagar a uma empresa por aluguel e manutenção de computadores e notebooks, serviço já prestado em exercício anterior. O valor caiu de R$ 76.584,01 para R$ 41.087,69.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:05-03:00",
+  "data": "2026-09-16",
+  "documento": "165129909",
+  "edicao": "Ano 71 / 235 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "computador*",
+      "suporte tecnico",
+      "notebook*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165129909",
+  "orgao_autor": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "referencia": "Despacho de Retificação · doc. 165129909 · Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho de Retificação",
+  "texto": "I - À vista dos elementos constantes dos autos, em especial da orientação de SEPLAN/CGO/DIMES, constante do documento SEI 165120495, e da manifestação de SMDET/DAF/SEOF 165120325, RETIFICO o Despacho de Ratificação 151273615, publicado no Diário Oficial da Cidade em 19/02/2026, exclusivamente quanto ao valor da despesa ratificada a título de Despesa de Exercício Anterior - DEA, referente à Nota Fiscal n. 332877 (149473806), relativa à prestação de serviços de outsourcing de ativos (computadores e notebooks), com monitoramento e controle de demandas de manutenção e suporte técnico, prestados pela empresa SIMPRESS COMÉRCIO LOCAÇÃO E SERVIÇOS LTDA.\nII - Onde se lê:\n“no valor total de R$ 76.584,01 (setenta e seis mil quinhentos e oitenta e quatro reais e um centavo)”, leia-se:\n“no valor de R$ 41.087,69 (quarenta e um mil oitenta e sete reais e sessenta e nove centavos), correspondente à parcela reconhecida como Despesa de Exercício Anterior - DEA.”\nIII - Permanecem inalterados os demais termos do Despacho de Ratificação 151273615.\nIV - PUBLIQUE-SE.\nV - Após, encaminhem-se os autos à SMDET/DAF/SEOF, para prosseguimento das providências pertinentes, inclusive quanto ao expediente SEI 6064.2026/0001135-0.",
+  "tipo": "ato",
+  "titulo": "I - À vista dos elementos constantes dos autos, em especial da orientação de SEPLAN/CGO/DIMES, constante do documento SEI 165120495, e da manifestação de SMDET/DAF/SEOF 165120325, RETIFICO o Despacho de Ratificação 151273615, publicado no Diário Oficial da Cidade em 19/02/2026, exclusivamente quanto",
+  "unidade": "Gabinete do Secretário",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?96QNSHrP1JKMywPZ6QSeyp5Bh4PRu5m9jvLeWFR32dNW-U-DqN2ejBoCR4UXsAdgVGBWd6afbwNqGwgxefi-QMACdvw64xvK80ZYeBmrl-s1cNCWve7QnyiZxLvDKwrn",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Contratação de software e armazenamento de dados municipais em nuvem, o que envolve segurança digital e proteção de dados pessoais, mas em escala limitada.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Obras vai contratar uma empresa para guardar cópias de segurança dos dados do órgão em uma nuvem privada, com licenças, implantação e suporte. O edital não informa o valor, e a sessão pública do pregão está marcada para 13/10/2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:44-03:00",
+  "data": "2026-09-25",
+  "documento": "165709660",
+  "edicao": "Ano 71 / 245 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165709660",
+  "orgao_autor": "São Paulo Obras",
+  "referencia": "Aviso de Licitação · doc. 165709660 · São Paulo Obras",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Aviso de Licitação",
+  "texto": "PREGÃO ELETRÔNICO n.º 04/2026\nPROCESSO SEI n.º 7910.2026/0001380-0\nOBJETO: Contratação de empresa especializada para contratação de solução corporativa de backup em nuvem privada (saas), incluindo armazenamento, licenciamento, implantação, suporte, manutenção e garantia, conforme especificações constantes do Anexo I - Termo de Referência, deste Edital.\nTIPO: MENOR VALOR MENSAL\nMODO DE DISPUTA: ABERTA\nUASG: 926351\nLOCAL DA SESSÃO: Portal Compras Governamentais: http://comprasnet.gov.br\nDATA E HORA DA ABERTURA DA SESSÃO PÚBLICA: 13/10/2026 às 9:30hs\nPREFERÊNCIA ME/EPP/EQUIPARADAS: (NÃO)\nOs trabalhos serão conduzidos por Pregoeiro da SPObras, mediante a inserção e monitoramento de dados gerados ou transferidos para o aplicativo constante da página eletrônica https://www.gov.br/compras\nEncaminhamento das Propostas: deverão ser encaminhadas, exclusivamente, por meio eletrônico para o seguinte endereço: https://www.gov.br/compras\nDivulgação/Disponibilidade: A partir de 25/10/2026 o Edital e seus anexos estarão disponíveis no Processo SEI nº 7910.2026/0001380-0, Doc. Sei nº 165690729, LINK https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=160922527&id_documento=166292688\nEncaminhamento das Propostas: deverão ser encaminhadas, exclusivamente, por meio eletrônico para o seguinte endereço: https://www.gov.br/compras",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada para contratação de solução corporativa de backup em nuvem privada (saas), incluindo armazenamento, licenciamento, implantação, suporte, manutenção e garantia, conforme especificações constantes do Anexo I - Termo de Referência, deste Edital.",
+  "unidade": "Gerência de Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?9-2EDdnf3KdK_Yo7QBWsBrteLI43t6HxxDZFFmhzOa9D1nWJVwkmMhUkQHPgI-e6IOGphHP0dpjk4vMW8OIAQ49Lz0OQcb4dWvcQUVC9p05hwZ8047ySbjP25pXnLf4k",
+  "url_pdf": null,
+  "valor": null
+}

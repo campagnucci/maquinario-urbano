@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI pela prefeitura, mas se trata de equipamento de escritório comum, sem vigilância, dados pessoais ou sistemas novos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Mobilidade e Transporte autorizou a compra de 100 computadores e 200 monitores por cerca de R$ 1,08 milhão, usando uma ata de preços já existente de outro órgão. É compra de equipamento comum de escritório, com garantia de 36 meses.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:44-03:00",
+  "data": "2026-09-25",
+  "documento": "165600572",
+  "edicao": "Ano 71 / 245 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "computador*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165600572",
+  "orgao_autor": "Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "referencia": "Despacho · doc. 165600572 · Secretaria Municipal de Mobilidade Urbana e Transporte",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Interessado: Secretaria Municipal de Mobilidade Urbana e Transporte\nAssunto: Aquisição de conjuntos de equipamentos de informática por meio de Adesão à Ata de Registro de Preços nº 13/2026-DA/CLC/ALESC\nDESPACHO\nI- À vista dos elementos constantes do presente, em especial das manifestações da Divisão de Finanças e da Assessoria Jurídica desta Pasta, que acolho e adoto como razões de decidir, AUTORIZO, com fundamento no art. 86, §§ 2º e 3º, inciso I, da Lei Federal nº 14.133/2021 e no art. 112 do Decreto Municipal nº 62.100/2022, observado o prévio atendimento das ressalvas e recomendações formuladas pela Assessoria Jurídica, a contratação, mediante adesão à Ata de Registro de Preços DA-CLC nº 13/2026 - ALESC, da empresa ATHENAS AUTOMAÇÃO LTDA., inscrita no CNPJ nº 01.425.676/0003-51, para a aquisição de 100 (cem) computadores com mouse, teclado, sistema operacional e garantia on-site de 36 (trinta e seis) meses, bem como de 200 (duzentos) monitores Full HD de 23,8”, igualmente com garantia on-site de 36 (trinta e seis) meses, conforme as especificações e condições constantes do edital, da ata, do Termo de Referência e da proposta da detentora.\nII. AUTORIZO, em consequência, a emissão da respectiva Nota de Empenho no valor de R$ 1.085.533,00 (um milhão, oitenta e cinco mil quinhentos e trinta e três reais), que deverá onerar a dotação nº 20.10.26.126.4002.2.818.4.4.90.52.00.00.1.500.9001-0, do orçamento vigente, conforme Nota de Reserva nº 68.825/2026 (165377713).\nIII. Fica a empresa convocada a prestar garantia contratual no valor de R$ 54.276,65 (cinquenta e quatro mil duzentos e setenta e seis reais e sessenta e cinco centavos), correspondente a 5% (cinco por cento) do valor da contratação, nos termos e prazos estabelecidos no edital e na minuta contratual que integram a Ata de Registro de Preços.\nIV. PUBLIQUE-SE. Após, à SMT/DAF/DF para a emissão da Nota de Empenho, e, demais providências.",
+  "tipo": "ato",
+  "titulo": "Aquisição de conjuntos de equipamentos de informática por meio de Adesão à Ata de Registro de Preços nº 13/2026-DA/CLC/ALESC",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BTalsMCXVpP3ZSwRGUialRaSfYSrovCjtnAQK11OUAkI8zUdvK-UicivP-vAEwRHNoD-Yre9bI9IXaSOhcwDOnBR8d2cyVceie7m2kJCWdlNiA6YoX6biLqf41x1ykND",
+  "url_pdf": null,
+  "valor": null
+}

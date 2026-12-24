@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar por ser uma contratação de consultoria para planejar compras de TI do poder público, mas tem alcance limitado e não cria sistema nem altera dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Spcine, empresa municipal de cinema e audiovisual, contratou por R$ 50 mil, por seis meses, uma consultoria para planejar as próximas compras de tecnologia do órgão. É um gasto pequeno e de planejamento, sem sistema novo nem uso de dados dos cidadãos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:28-03:00",
+  "data": "2026-09-22",
+  "documento": "165404348",
+  "edicao": "Ano 71 / 241 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digital",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165404348",
+  "orgao_autor": "Empresa de Cinema e Audiovisual de São Paulo",
+  "referencia": "Despacho Autorizatório · doc. 165404348 · Empresa de Cinema e Audiovisual de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "INTERESSADO: EMPRESA DE CINEMA E AUDIOVISUAL DE SÃO PAULO S.A. - SPCINE\nASSUNTO: Emissão Nota de Empenho - Contratação ECDLS DIGITAL WORKS LTDA\nD E S P A C H O AUTORIZATÓRIO\nI -À vista dos elementos contidos no presente processo, em especial as informações em docs 163286808, 165106657 e 165112856, que adoto como razão de decidir observadas as formalidades legais e cautelas de estilo com fundamento na Lei Federal nº Lei Federal nº 4.320/64 e Decreto n.º 64.904/2026 , com fundamento no artigo 2º, I e II, da Lei Municipal nº 15.929/2013 em especial, a manifestação da Assessoria Jurídica desta Pasta, doc.: 165316203, para cobertura das despesas AUTORIZO a emissão de Nota de Empenho ORDINÁRIO no valor total de R$ 50.000,00 (cinquenta mil reais), em favor da empresa ECDLS DIGITAL WORKS LTDA, inscrita no CNPJ sob nº 60.003.247/0001-93, para o período de 06 (seis) meses, cujo objeto é prestação de serviços de consultoria técnica especializada, destinada ao diagnóstico das necessidades e ao planejamento das contratações de Tecnologia da Informação da Spcine, conforme proposta 163344096, para o presente exercício, onerando a dotação orçamentária 15.10.13.392.4032.6.702.33903900.05.1.702.8019.1 e cancelamentos que vierem a ocorrer, respeitado o princípio da anualidade.\nII. O controle da execução será pelos servidores Guilherme Antonio Merisio Sebastião - RF 493854, como gestor, Mariane Cassarino de Oliveira - RF 47440 como fiscal titular e Adriana Regina Festa - RF - 424903 como suplente\nIII - PUBLIQUE-SE; encaminhando-se, a seguir, à SPCINE/TII, para adoção das providências subsequentes cabíveis e após à SPCINE/CONT.\nEmiliano Zapata / Luan Felipe da Silva\nDiretor Executivo / Diretor Executivo",
+  "tipo": "ato",
+  "titulo": "Emissão Nota de Empenho - Contratação ECDLS DIGITAL WORKS LTDA",
+  "unidade": "Tecnologia da Informação e Inovação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?J5yNPncx5o00sFNO5Cponh4zJoA9HFax8t_vCS2mL_uTiPclkZujwZ2dKtgZ80w6c5XeklXcVyADGtpBJqFeZXTxLseVgck8Lz7q60XmmC9Z8Kadd8RWlDAiOP9YQ6yn",
+  "url_pdf": null,
+  "valor": null
+}

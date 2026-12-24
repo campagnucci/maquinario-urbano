@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Usa reconhecimento facial e biometria do próprio poder público, em um projeto pequeno, por isso fica no radar como relevância média.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Turismo vai comprar um sistema que reconhece o rosto das pessoas para liberar a entrada por uma porta de vidro. A compra inclui equipamentos, programas e instalação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:18-03:00",
+  "data": "2026-09-03",
+  "documento": "164360204",
+  "edicao": "Ano 71 / 223 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "reconhecimento facial",
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-164360204",
+  "orgao_autor": "Secretaria Municipal de Turismo",
+  "referencia": "Despacho autorizatório (NP) · doc. 164360204 · Secretaria Municipal de Turismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Despacho autorizatório (NP)",
+  "texto": "Dados da Licitação\nNúmero\n9/2026-SMTUR\nCotação Eletrônica\nSim\nNatureza\nMateriais e equipamentos\nDescrição da natureza\nControlador biométrico\nObjeto da licitação\nAquisição de sistema de controle de acesso biométrico por reconhecimento facial, contemplando o fornecimento de equipamentos, licenças de software embarcado, materiais de infraestrutura e serviços de instalação e configuração em porta de vidro pivotante\nProcesso\n6076.2026/0000610-7\nLocal de execução\nSão Paulo - SP\nData da Publicação\n03/09/2026\nTexto do despacho\nPROCESSO: 6076.2026/0000610-7INTERESSADO: Secretaria Municipal de Turismo - SMTURASSUNTO: Aquisição de sistema de controle de acesso biométrico por reconhecimento facial, contemplando o fornecimento de equipamentos, licenças de software embarcado, materiais de infraestrutura e serviços de instalação e configuração em porta de vidro pivotante. I - À vista dos elementos que instruem o presente Processo Administrativo, no uso da competência a mim delegada pela Portaria nº 041/2024-SMTUR, e com fundamento na Lei Federal nº 14.133/2021, no Decreto Municipal nº 62.100/2022 e demais normas pertinentes, AUTORIZO a realização da Dispensa Eletrônica nº 009/2026-SMTUR, bem como APROVO o Aviso de Contratação Direta e seus anexos (SEI 162771982), cujo o objeto é a aquisição de sistema de controle de acesso biométrico por reconhecimento facial, contemplando o fornecimento de equipamentos, licenças de software embarcado, materiais de infraestrutura e serviços de instalação e configuração em porta de vidro pivotante, em conformidade com as especificações, condições, quantitativos e exigências estabelecidos no Termo de Referência. II - Publique-se; III - Após, encaminhe-se os autos à SMTUR/CAF para prosseguimento.\nArquivo (Número do documento SEI)\n164359870",
+  "tipo": "ato",
+  "titulo": "Aquisição de sistema de controle de acesso biométrico por reconhecimento facial, contemplando o fornecimento de equipamentos, licenças de software embarcado, materiais de infraestrutura e serviços de instalação e configuração em porta de vidro pivotante",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BIGT1dLzgyJco3n6OJDJuPZcgjAE3M1oxak_WjXNgluv81VkHm7ANg0KVFmY_XDcf76sunzd1kwTKMlicJiTCAhTHTGaFZgYW7gd0rnw3YFc1UE5fTkY4FaKDN0FwYG2",
+  "url_pdf": null,
+  "valor": null
+}

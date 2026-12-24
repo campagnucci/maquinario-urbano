@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de reconhecimento facial e registro de localização e permanência de pessoas em órgão público, por isso entra no radar, com relevância média por ainda ser apenas um estudo interno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município decidiu estudar a instalação de reconhecimento facial para registrar o ponto dos servidores e controlar a entrada em seus prédios, incluindo visitantes. A medida ainda está na fase de estudos, sem compra ou implantação confirmada.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:57:01-03:00",
+  "data": "2026-09-30",
+  "documento": "166045581",
+  "edicao": "Ano 71 / 248 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "reconhecimento facial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166045581",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "[TCM] Despacho · doc. 166045581 · Tribunal de Contas do Município",
+  "secao": "Atos do TCM-SP",
+  "status": "Publicado",
+  "subtipo": "[TCM] Despacho",
+  "texto": "São Paulo, 29 de setembro de 2026.\nDESPACHO DO PRESIDENTE - TCMSP\ne-TCM: 014181/2026\nMEMORANDO GABINETE PRESIDÊNCIA Nº 043/2026\nObjeto: Implantação do reconhecimento facial no TCMSP.\nDESPACHO:\n1. Considerando que a tecnologia de reconhecimento facial se consolidou como instrumento relevante não apenas para o fortalecimento da segurança pública, mas também para a implementação de mecanismos confiáveis, céleres e eficientes de controle de acesso aos órgãos públicos, sua adoção mostra-se apta a reforçar a segurança institucional, automatizar e conferir maior rastreabilidade ao fluxo de entrada, prevenir o uso indevido de crachás ou documentos de identificação e obstar o ingresso de pessoas não autorizadas nas dependências deste Tribunal.\n2. Considerando, ainda, os benefícios operacionais e institucionais proporcionados por essa solução tecnológica, notadamente a substituição de procedimentos manuais de registro e do uso de crachás físicos, a maior celeridade no ingresso de servidores e visitantes nas dependências deste Tribunal, bem como o controle mediante o registro e a rastreabilidade dos acessos, com a identificação dos usuários, locais acessados e respectivos períodos de permanência,\n3. DETERMINO que sejam realizados os estudos técnicos, administrativos e operacionais necessários à avaliação da viabilidade e à implantação de sistema de reconhecimento facial destinado ao registro de ponto funcional e ao controle de acesso aos espaços físicos deste Tribunal e da Escola Superior de Gestão e Contas Públicas.\n4. A coordenação e a supervisão dos estudos ficarão sob a responsabilidade direta da servidora titular da Coordenadoria de Recursos Humanos.\n5. Publique-se.\na) DOMINGOS DISSEI - Presidente",
+  "tipo": "ato",
+  "titulo": "Implantação do reconhecimento facial no TCMSP.",
+  "unidade": "Coordenadoria de Recursos Humanos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?8Ee_HSuZaspMsaVgTyST35Yi-Lx-a_oRba3PZnKanl7UddAc5QPnaOSjLiL1_AfjptJ-y-qEDGTtEk5g5m_J1WZT98z2_3i_Ym82aAjFGaH0oUAU59WLv0HFdvUcOjkS",
+  "url_pdf": null,
+  "valor": null
+}

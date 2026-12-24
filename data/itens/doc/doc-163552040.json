@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "compras de ti"
+    ],
+    "justificativa": "O item está no radar porque um sistema informatizado de gestão de entregas de um serviço de saúde a pacientes, com valor anual acima de R$ 30 milhões, é contratado e mantido pelo poder público, mas o texto não detalha os dados tratados nem o alcance do sistema.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde prorrogou por 12 meses, a partir de 11/09/2026, o contrato com os Correios para levar fraldas a domicílio a pacientes do SUS. O valor anual é de R$ 31,8 milhões e o serviço inclui um sistema informatizado de controle da entrega.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:41-03:00",
+  "data": "2026-09-10",
+  "documento": "163552040",
+  "edicao": "Ano 71 / 231 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistema informatizado"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-163552040",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 163552040 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2023/0074088-7, em especial da manifestação do Setor de Contratos e da Assessoria Jurídica desta pasta, fundamentado pelo artigo 107 da Lei Federal nº 14.133/21, AUTORIZO o Aditamento nº 03/2026 ao Contrato Mútiplo de Prestação de Serviços nº 9912620889 (SEI Nº 089932508), firmado entre o Município de São Paulo, por meio desta Pasta, e a pessoa jurídica de direito privado EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS, inscrita no CNPJ sob o nº 34.028.316/0031-29, cujo objeto é a prestação de serviços de gerenciamento logístico para distribuição de fraldas em domicílio aos usuários do SUS, com solução logística própria e sistema informatizado que englobe o recebimento das fraldas adquiridas por esta Secretaria Municipal de Saúde, armazenamento e a entrega domiciliar das fraldas para os pacientes beneficiários do Programa, para fins de prorrogar o ajuste, por mais 12 (doze) meses, a partir de 11/09/2026, com o valor mensal de R$ 2.651.895,67 (dois milhões, seiscentos e cinquenta e um mil, oitocentos e noventa e cinco reais e sessenta e sete centavos), e o valor anual de R$ 31.822.748,04 (trinta e um milhões, oitocentos e vinte e dois mil, setecentos e quarenta e oito reais e quatro centavos).\nII. As despesas onerarão a Dotação Orçamentária nº 84.10.10.301.4015.2.520.3.3.90.39.00.00.1.500.9001, conforme Nota de Reserva nº 57.187/2026 (162515175).\nIII. Publique-se.\nIV. No ato da formalização do aditivo, deverá ser exigida da contratada, caso necessário, a apresentação atualizada dos documentos elencados no artigo 68 da Lei Federal nº 14.133/2021.\nV. Após, à SMS/CFO, ato continuo, à SMS/SMS-1/CONTRATOS para alteração da minuta nos termos do informação de SMS/AJ 163551961.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2023/0074088-7, em especial da manifestação do Setor de Contratos e da Assessoria Jurídica desta pasta, fundamentado pelo artigo 107 da Lei Federal nº 14.133/21, AUTORIZO o Aditamento nº 03/2026 ao Contrato Mútiplo de Prestação de Serviços nº 991262088",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?y3S-_9PzfjE1LDoyNQb_frLlfA-zNdwxL5YPCKSwg5H4AfjF8yE726jbiP8KH44DP3jRe9KrZAkxqVsvurVqNDV6Es_cC8YCwiBXjg4glOwqy0GB7YM_14N6U-3MVmvL",
+  "url_pdf": null,
+  "valor": null
+}

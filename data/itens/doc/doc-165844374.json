@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "O contrato cria o cruzamento de dados pessoais entre órgãos públicos (previdência e registro civil), o que afeta a privacidade de quem recebe benefícios municipais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Previdência Municipal contratou a Dataprev para cruzar dados com o Registro Civil, o sistema de certidões de nascimento, casamento e óbito. Na prática, isso confere informações de pessoas que recebem benefícios com registros oficiais, por R$ 437 mil em 24 meses.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:50-03:00",
+  "data": "2026-09-28",
+  "documento": "165844374",
+  "edicao": "Ano 71 / 246 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165844374",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "original": {
+    "texto": "Principal\nNúmero do Contrato\nIPREM N.° 001/2026.S\nContratado(a)\nEMPRESA DE TECNOLOGIA E INFORMAÇÕES DA PREVIDÊNCIA S.A. - DATAPREV\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n42.422.253/0001-01\nData da Assinatura\n25/09/2026\nPrazo do Contrato\n24\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nPROCESSO SEI Nº 6310.2026/0003067-0TERMO DE CONTRATO Nº 001/2026.SCONTRATANTE: INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE SÃO PAULO - IPREM-SPCNPJ/MF Nº 47.109.087/0001-01CONTRATADA: EMPRESA DE TECNOLOGIA E INFORMAÇÕES DA PREVIDÊNCIA S.A. - DATAPREVCNPJ/MF Nº 42.422.253/0001-01OBJETO: Contratação de empresa para prestação de serviços estratégicos de solução de tecnologia da informação (TI) para fornecimento do serviço de Batimento de Dados do Sistema de Informações do Registro Civil - SIRC.VIGÊNCIA: O presente contrato terá vigência pelo prazo de 24 (vinte e quatro) meses, a contar de 28/09/2026.DATA DA ASSINATURA DO CONTRATO: 25/09/2026VALOR: R$ 437.204,06 (quatrocentos e trinta e sete mil duzentos e quatro reais e seis centavos)\nData de Publicação\n28/09/2026\nÍntegra do Contrato (Número do Documento SEI)\n165837039",
+    "titulo": "PROCESSO SEI Nº 6310.2026/0003067-0TERMO DE CONTRATO Nº 001/2026.SCONTRATANTE: INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE SÃO PAULO - IPREM-SPCNPJ/MF Nº 47.109.087/0001-01CONTRATADA: EMPRESA DE TECNOLOGIA E INFORMAÇÕES DA PREVIDÊNCIA S.A. - DATAPREVCNPJ/MF Nº 42.422.253/0001-01OBJETO: Contratação de empr"
+  },
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 165844374 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\nIPREM N.° 001/2026.S\nContratado(a)\nEMPRESA DE TECNOLOGIA E INFORMAÇÕES DA PREVIDÊNCIA S.A. - DATAPREV\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n42.422.253/0001-01\nData da Assinatura\n25/09/2026\nPrazo do Contrato\n24\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nPROCESSO SEI Nº 6310.2026/0003067-0TERMO DE CONTRATO Nº 001/2026.SCONTRATANTE: INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE SÃO PAULO - IPREM-SPCNPJ/MF Nº 47.109.087/0001-01CONTRATADA: EMPRESA DE TECNOLOGIA E INFORMAÇÕES DA PREVIDÊNCIA S.A. - DATAPREVCNPJ/MF Nº 42.422.253/0001-01OBJETO: Contratação de empresa para prestação de serviços estratégicos de solução de tecnologia da informação (TI) para fornecimento do serviço de Batimento de Dados do Sistema de Informações do Registro Civil - SIRC.VIGÊNCIA: O presente contrato terá vigência pelo prazo de 24 (vinte e quatro) meses, a contar de 28/09/2026.DATA DA ASSINATURA DO CONTRATO: 25/09/2026VALOR: R$ 437.204,06 (quatrocentos e trinta e sete mil duzentos e quatro reais e seis centavos)\nData de Publicação\n28/09/2026\nÍntegra do Contrato (Número do Documento SEI)\n165837039",
+  "tipo": "ato",
+  "titulo": "Processo sei nº 6310.2026/0003067-0termo de contrato nº 001/2026.scontratante: instituto de previdência municipal de são paulo - iprem-spcnpj/mf nº 47.109.087/0001-01contratada: empresa de tecnologia e informações da previdência s.a. - dataprevcnpj/mf nº 42.422.253/0001-01objeto: contratação de empr",
+  "unidade": "Divisão de Gestão Administrativa",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?57JvkjfIJpJ5RZgpwzS7M8RJ0dw34_aRpuinYZpquIvkBx9gj7VWOu6KlmfwCmiK6XVc6tT42Rdjdl3qTIxXD_HZw87WeWbERFdswthr5aFaRQ8tSn8svfm2MX-mJTNR",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Entra no radar como compra de TI do poder público, mas é uma renovação de sustentação de infraestrutura, sem novo uso de dados pessoais, vigilância ou IA.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda renovou por mais um ano um contrato de R$ 40,8 milhões com a Prodam para manter o data center e as telecomunicações que sustentam os sistemas do órgão. É uma continuidade de serviço de infraestrutura, sem mudança de regras sobre dados ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:53-03:00",
+  "data": "2026-09-14",
+  "documento": "164955062",
+  "edicao": "Ano 71 / 233 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "TIC",
+      "tecnologia da informacao",
+      "data center",
+      "Prodam",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-164955062",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 164955062 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatório - Prorrogação Contratual\nSíntese (Texto do Despacho)\nDESPACHO: 1. Em face dos elementos constantes do processo, em especial os documentos arrolados na manifestação que subsidia este despacho, com fundamento nos artigos 107 da Lei 14.133/2021, regulamentada pelo Decreto 62.100/2022 e artigo 1º, inciso II, m da Portaria SF n° 78/2019, AUTORIZO a prorrogação do Contrato SF nº 42/2024, celebrado com a EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO S.A (PRODAM S/A), CNPJ nº 43.076.702/0001-61, para prestação de serviços de sustentação de Infraestrutura de Tecnologia da Informação e Comunicação - TIC, destinado à operação e manutenção de data center e dos serviços de telecomunicações que suportam os sistemas e serviços da Secretaria Municipal da Fazenda, conforme proposta de doc. 108570105, de 24 de setembro de 2026 a 23 de setembro de 2027, ou até o início da prestação de serviços por empresa a ser selecionada em procedimento licitatório, o que ocorrer primeiro, pelo valor total estimado de R$ 40.778.857,78 (quarenta milhões, setecentos e setenta e oito mil, oitocentos e cinquenta e sete reais e setenta e oito centavos), perfazendo-se o ajuste conforme minuta de doc. 162638011, que aprovo, desde que efetuadas as correções propostas pela COJUR. 2. Autorizo ainda empenhar o valor necessário para as despesas, onerando as dotações orçamentárias nº 17.20.04.126.4001.2.171.3.3.90.40.00.08.1.759.1383.0 e nº 31.10.04.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0, conforme informação de doc. 164421290.\nAnexo I (Número do Documento SEI)\n164720440\nData de Publicação\n14/09/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO: 1. Em face dos elementos constantes do processo, em especial os documentos arrolados na manifestação que subsidia este despacho, com fundamento nos artigos 107 da Lei 14.133/2021, regulamentada pelo Decreto 62.100/2022 e artigo 1º, inciso II, m da Portaria SF n° 78/2019, AUTORIZO a prorrog",
+  "unidade": "Coordenadoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?fWPKOp205THtXoHSIguQEi-d9xzhvo3L9wzEI2Nxkryec4uzGIoWbsOW-HtOXttXDyVGGOe-BU6h4wGjpVC1_D5vRi5bkg4mzi5Sd4B2ytfn4mOjXwDMbktnBms76kVR",
+  "url_pdf": null,
+  "valor": null
+}

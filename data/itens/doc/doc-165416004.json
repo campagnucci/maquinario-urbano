@@ -1,0 +1,50 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata-se de compra de segurança digital para sistemas que atendem o público, com efeito real mas limitado, sem vigilância da população nem valor que chegue ao patamar de alta relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prodam esclareceu uma dúvida de empresas interessadas em contratar um serviço em nuvem que protege os sites e as interfaces de programação (APIs) da prefeitura contra ataques. O serviço deve funcionar junto com os equipamentos que já distribuem o tráfego, sem exigir gestão integrada entre eles.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:22-03:00",
+  "data": "2026-09-21",
+  "documento": "165416004",
+  "edicao": "Ano 71 / 240 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "suporte tecnico",
+      "nuvem",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165416004",
+  "orgao_autor": "Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "original": {
+    "texto": "Principal\nSíntese (Texto do Despacho)\nATA DA CONSULTA TÉCNICA 003/2026CONTRATAÇÃO DE SOLUÇÃO DE PROTEÇÃO DE APLICAÇÕES WEB E APIS (CLOUD WAF/WAAP), FORNECIDA EXCLUSIVAMENTE COMO SERVIÇO EM NUVEM (CLOUD NATIVE/SAAS), INCLUINDO LICENCIAMENTO POR SUBSCRIÇÃO, IMPLANTAÇÃO, CONFIGURAÇÃO, SUPORTE TÉCNICO, MANUTENÇÃO, TREINAMENTO E SERVIÇOS ESPECIALIZADOS - PROCESSO SEI Nº 7010.2026/0005768-5.(PERGUNTAS E RESPOSTAS)No dia dezoito de setembro de dois mil e vinte e seis, a Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP torna pública a resposta ao questionamento apresentado pela empresa abaixo, no âmbito da Consulta Técnica referenciada:Empresa: \"NETSAFE CORP\"Questionamento: 1 - Com relação ao item 5.1.1 e subitens:O item 5.1.1 estabelece que a solução ofertada deverá ser compatível e interoperável com o ambiente atual da CONTRATANTE, composto por balanceadores F5 BIG-IP, devendo preservar as funcionalidades existentes de balanceamento, roteamento, alta disponibilidade, terminação SSL/TLS e demais mecanismos de encaminhamento de tráfego. Entretanto, o Termo de Referência não especifica qual o nível de integração esperado entre a solução WAF/WAAP e o ambiente BIG-IP atualmente em operação.Considerando que soluções Cloud WAF/WAAP nativas em modelo SaaS podem operar como camada de proteção em nuvem, integrada ao ambiente existente por meio do encaminhamento do tráfego para os balanceadores já instalados, preservando sua utilização para balanceamento de carga, alta disponibilidade e distribuição do tráfego às aplicações, sem a necessidade de integração administrativa, compartilhamento de políticas ou gerenciamento unificado com os equipamentos BIG-IP, pergunta-se:Será considerada plenamente atendida a exigência do item 5.1.1 por soluções que operem dessa forma, preservando integralmente a infraestrutura BIG-IP existente e sua função na arquitetura, ainda que a integração ocorra exclusivamente no fluxo de tráfego e não por meio de mecanismos proprietários ou de gerenciamento integrado entre as plataformas?Caso negativo, solicita-se que a CONTRATANTE detalhe objetivamente quais funcionalidades de integração são consideradas obrigatórias para atendimento ao item 5.1.1, a fim de assegurar interpretação uniforme do requisito por todos os licitantes.Resposta: Sim, a integração exigida é exclusivamente relacionada ao fluxo de tráfego e não por meio de mecanismos proprietários ou de gerenciamento integrado entre as plataformas.\nArquivo (Número do Documento SEI)\n165411885",
+    "titulo": "ATA DA CONSULTA TÉCNICA 003/2026CONTRATAÇÃO DE SOLUÇÃO DE PROTEÇÃO DE APLICAÇÕES WEB E APIS (CLOUD WAF/WAAP), FORNECIDA EXCLUSIVAMENTE COMO SERVIÇO EM NUVEM (CLOUD NATIVE/SAAS), INCLUINDO LICENCIAMENTO POR SUBSCRIÇÃO, IMPLANTAÇÃO, CONFIGURAÇÃO, SUPORTE TÉCNICO, MANUTENÇÃO, TREINAMENTO E SERVIÇOS ESP"
+  },
+  "referencia": "Ata da Consulta (NP) · doc. 165416004 · Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Ata da Consulta (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nATA DA CONSULTA TÉCNICA 003/2026CONTRATAÇÃO DE SOLUÇÃO DE PROTEÇÃO DE APLICAÇÕES WEB E APIS (CLOUD WAF/WAAP), FORNECIDA EXCLUSIVAMENTE COMO SERVIÇO EM NUVEM (CLOUD NATIVE/SAAS), INCLUINDO LICENCIAMENTO POR SUBSCRIÇÃO, IMPLANTAÇÃO, CONFIGURAÇÃO, SUPORTE TÉCNICO, MANUTENÇÃO, TREINAMENTO E SERVIÇOS ESPECIALIZADOS - PROCESSO SEI Nº 7010.2026/0005768-5.(PERGUNTAS E RESPOSTAS)No dia dezoito de setembro de dois mil e vinte e seis, a Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP torna pública a resposta ao questionamento apresentado pela empresa abaixo, no âmbito da Consulta Técnica referenciada:Empresa: \"NETSAFE CORP\"Questionamento: 1 - Com relação ao item 5.1.1 e subitens:O item 5.1.1 estabelece que a solução ofertada deverá ser compatível e interoperável com o ambiente atual da CONTRATANTE, composto por balanceadores F5 BIG-IP, devendo preservar as funcionalidades existentes de balanceamento, roteamento, alta disponibilidade, terminação SSL/TLS e demais mecanismos de encaminhamento de tráfego. Entretanto, o Termo de Referência não especifica qual o nível de integração esperado entre a solução WAF/WAAP e o ambiente BIG-IP atualmente em operação.Considerando que soluções Cloud WAF/WAAP nativas em modelo SaaS podem operar como camada de proteção em nuvem, integrada ao ambiente existente por meio do encaminhamento do tráfego para os balanceadores já instalados, preservando sua utilização para balanceamento de carga, alta disponibilidade e distribuição do tráfego às aplicações, sem a necessidade de integração administrativa, compartilhamento de políticas ou gerenciamento unificado com os equipamentos BIG-IP, pergunta-se:Será considerada plenamente atendida a exigência do item 5.1.1 por soluções que operem dessa forma, preservando integralmente a infraestrutura BIG-IP existente e sua função na arquitetura, ainda que a integração ocorra exclusivamente no fluxo de tráfego e não por meio de mecanismos proprietários ou de gerenciamento integrado entre as plataformas?Caso negativo, solicita-se que a CONTRATANTE detalhe objetivamente quais funcionalidades de integração são consideradas obrigatórias para atendimento ao item 5.1.1, a fim de assegurar interpretação uniforme do requisito por todos os licitantes.Resposta: Sim, a integração exigida é exclusivamente relacionada ao fluxo de tráfego e não por meio de mecanismos proprietários ou de gerenciamento integrado entre as plataformas.\nArquivo (Número do Documento SEI)\n165411885",
+  "tipo": "ato",
+  "titulo": "Ata da consulta técnica 003/2026contratação de solução de proteção de aplicações web e apis (cloud waf/waap), fornecida exclusivamente como serviço em nuvem (cloud native/SAAS), incluindo licenciamento por subscrição, implantação, configuração, suporte técnico, manutenção, treinamento e serviços esp",
+  "unidade": "Núcleo de Licitações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?NQS48XYDx-MVppJW6-cvFI88nE0fN7uAY1o7RqwvgPAUX31b2A4FcPwFfrzcHjVbgBoM45xjvVC0u12svfNYXBqtXrTl5F1qOpbCN3pGySwEzWxNw77XCGMABilhpIdv",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra de serviço de consultoria em TI com valor relevante, que orienta como a prefeitura decide e gasta com tecnologia, embora não envolva sistema, dado pessoal ou vigilância diretamente.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda autorizou a contratação de uma empresa de consultoria para orientar a prefeitura em decisões de tecnologia da informação, por R$ 4 milhões em 24 meses. O contrato não cria um sistema novo, mas influencia como a cidade escolhe e gasta com tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:50-03:00",
+  "data": "2026-09-28",
+  "documento": "165808383",
+  "edicao": "Ano 71 / 246 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165808383",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 165808383 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatório - Contratação\nSíntese (Texto do Despacho)\nDESPACHO: 1. Em face dos elementos constantes do processo, em especial os sumariados na manifestação jurídica que subsidia este despacho; nos termos do inciso I do artigo 74 da Lei Federal n° 14.133/2021, AUTORIZO a contratação da empresa GARTNER DO BRASIL SERVIÇOS DE PESQUISAS LTDA., inscrita no CNPJ nº 02.593.165/0001-40, para prestação de SERVIÇOS TÉCNICOS ESPECIALIZADOS DE PESQUISA E ACONSELHAMENTO IMPARCIAL EM TECNOLOGIA DA INFORMAÇÃO, conforme Termo de Referência de doc. 163615455, pelo período de 24 meses, com valor total estimado de R$ 4.047.181,00 (quatro milhões, quarenta e sete mil, cento e oitenta e um reais), perfazendo-se o ajuste conforme minuta de doc. 163989201, que aprovo. 2. Autorizo ainda empenhar o respectivo valor, onerando a dotação orçamentaria 17.10.04.126.4002.2.818.3.3.90.40.00.01.2.754.1911, para as despesas do corrente ano. 3. Indico como fiscal titular o servidor Fabio Fukayama (RF 818.843.2) e o servidor Felipe Toledo Bittar (RF 816.837.7), como suplente. 4. Indico como gestor o servidor Marcelo Tadeu Ribeiro - RF 928.231-9 como titular, e Anderson Costa Bandeira - RF 789.434-1, como suplente.\nAnexo I (Número do Documento SEI)\n165730642\nData de Publicação\n28/09/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO: 1. Em face dos elementos constantes do processo, em especial os sumariados na manifestação jurídica que subsidia este despacho; nos termos do inciso I do artigo 74 da Lei Federal n° 14.133/2021, AUTORIZO a contratação da empresa GARTNER DO BRASIL SERVIÇOS DE PESQUISAS LTDA., inscrita no CN",
+  "unidade": "Coordenadoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?aKapWzhO9HKx2VCtj4yEGVsGIBZkVi-Pe4JfViHXeGMiCoJrBDFtcSyscON5TQJLmGFaTBGLlCmM-zl6AY0EigTxTFAUiAB3jEMW6iNCfwwyUZqB6yH49sg306E8ccVx",
+  "url_pdf": null,
+  "valor": null
+}

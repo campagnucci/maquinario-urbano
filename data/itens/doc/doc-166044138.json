@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de segurança digital e de compra de tecnologia pelo poder público, com efeito real, mas limitado, e valor abaixo de R$ 10 milhões.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou a empresa Niva por R$ 1,5 milhão para comprar equipamentos e programas que protegem seus sistemas contra ataques digitais. O pacote inclui instalação, configuração, treinamento e suporte por 60 meses.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:57:01-03:00",
+  "data": "2026-09-30",
+  "documento": "166044138",
+  "edicao": "Ano 71 / 248 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao",
+      "suporte tecnico",
+      "cibernetic*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166044138",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Compras (NP) · doc. 166044138 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Compras (NP)",
+  "texto": "Principal\nNúmero do Contrato\n362026\nContratado(a)\nNIVA TECNOLOGIA DA INFORMAÇÃO LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n09.053.350/0001-90\nData da Assinatura\n29/09/2026\nPrazo do Contrato\n63\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO CONTRATO Nº 36/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: NIVA TECNOLOGIA DA INFORMAÇÃO LTDA CNPJ: 09.053.350/0001-90 OBJETO DO CONTRATO: Aquisição de dispositivos de segurança cibernética e licenças de software, com garantia e suporte técnico por 60 (sessenta) meses, incluindo instalação, configuração e treinamentos. VALOR CONTRATUAL: R$ 1.525.637,06 DOTAÇÃO: 10.10.01.126.4002.2818.3390.40 PROCESSO TC/008291/2026 PRAZO DE VIGÊNCIA: 63 (sessenta e três) meses DATA DA ASSINATURA: 29/09/2026\nData de Publicação\n30/09/2026\nÍntegra do Contrato (Número do Documento SEI)\n166044002",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO CONTRATO Nº 36/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: NIVA TECNOLOGIA DA INFORMAÇÃO LTDA CNPJ: 09.053.350/0001-90 OBJETO DO CONTRATO: Aquisição de dispositivos de segurança cibernética e licenças de software, com garantia e suporte téc",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?sTDeb9Rq3MfniWGE1fOvnRaOyDd5M1_eflUi8FcQw99A9dYOZcVMSL_VVxEsTg65wtZNXjw9fuJJfzrq16iirt5kMAt4r-nZ_hKis7wHTKRd47x-FYXItjUXHFptCUPW",
+  "url_pdf": null,
+  "valor": null
+}

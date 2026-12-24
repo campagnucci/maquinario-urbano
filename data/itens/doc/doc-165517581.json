@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de software de TI pelo poder público, mas é apenas um reajuste de preço de licença já existente, sem mudança de escopo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda reajustou o valor da licença de um software de mapas e dados geográficos, contratado em 2025. O reajuste soma cerca de R$ 181 mil e não amplia o que o sistema faz.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:28-03:00",
+  "data": "2026-09-22",
+  "documento": "165517581",
+  "edicao": "Ano 71 / 241 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licenca de uso"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165517581",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 165517581 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO APOSTILAMENTO\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE APOSTILAMENTO 02 AO CONTRATO SF 09/2025PROCESSO: 6017.2025/0016471-0OBJETO: Contratação de 1 (uma) licença de uso de software ARCGIS, conforme condições e exigências estabelecidas no Termo de Referência.CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18CONTRATADA: IMAGEM GEOSISTEMAS E COMÉRCIO LTDA, CNPJ 67.393.181/0001-34OBJETO DO APOSTILAMENTO: Reajuste ContratualVALOR: R$ 181.606,44 (cento e oitenta e um mil seiscentos e seis reais e quarenta e quatro centavos).DATA DA ASSINATURA: 17/09/2026Termo de Apostilamento assinado 165372024.\nAnexo I (Número do Documento SEI)\n165375367\nData de Publicação\n22/09/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE APOSTILAMENTO 02 AO CONTRATO SF 09/2025PROCESSO: 6017.2025/0016471-0OBJETO: Contratação de 1 (uma) licença de uso de software ARCGIS, conforme condições e exigências estabelecidas no Termo de Referência.CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da F",
+  "unidade": "Equipe",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6f-Fqyv1CkY_xwKC-hGiuea3NqQFLzvFsPpzhuGWJl1DJvFDNey2sZPbOYIe0mVnPYbNG6ZmfrgFQOFbcPr3KSvx_q_4VpGUEDerL0cT-ZKs7pFJDpZEx3yZymnlkyfd",
+  "url_pdf": null,
+  "valor": null
+}

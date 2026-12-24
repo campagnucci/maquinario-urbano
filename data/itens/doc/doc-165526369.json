@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "mobilidade e apps"
+    ],
+    "justificativa": "É uma compra de tecnologia de terceiros com dados de localização e imagens de ruas, usada pelo poder público em sistemas e apps, o que caracteriza efeito real mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Educação está contratando uma licença para usar a API do Google Maps, com imagens de rua, geolocalização, roteamento e cálculo de distâncias. Esse serviço pode ser usado em sites e aplicativos da prefeitura.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:28-03:00",
+  "data": "2026-09-22",
+  "documento": "165526369",
+  "edicao": "Ano 71 / 241 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*",
+      "apps"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165526369",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Comunicado (NP) · doc. 165526369 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Comunicado (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nCOMUNICADO LICITAÇÃO - A Secretaria Municipal de Educação de São Paulo, através de sua Coordenadoria de Compras - Núcleo de Licitação e Contratos, comunica o que segue: EDITAL Nº 90012/SME/2026 - PREGÃO ELETRÔNICO N.º: 158/2026 - PROCESSO ELETRÔNICO nº 6016.2026/0067971-6- Contratação de empresa para prestação de serviços de licenciamento de interface de Programação de aplicativos (API) da Plataforma Google Maps, com acesso à base de imagens de alta resolução e arruamentos com cobertura global, vista da rua, serviços de geolocalização de endereços, geocodificação, roteamento, matriz de distância e de elevação, localização de pontos de interesse e funcionalidade para complementação automática de endereços e/ou pontos de interesse, tanto para ambiente web quanto para aplicações móveis (apps), com compatibilidade com as plataformas Android e IOS, por meio das respectivas linguagens e frameworks suportados. COMUNICADO Em análise ao questionamento I tempestivo apresentado pela empresa TELEFÔNICA BRASIL S.A., o Núcleo Técnico, SME/COTIC, se manifesta conforme integra do documento SEI nº 165526253.\nAnexo I (Número do Documento SEI)\n165526253\nData de Publicação\n22/09/2026",
+  "tipo": "ato",
+  "titulo": "COMUNICADO LICITAÇÃO - A Secretaria Municipal de Educação de São Paulo, através de sua Coordenadoria de Compras - Núcleo de Licitação e Contratos, comunica o que segue: EDITAL Nº 90012/SME/2026 - PREGÃO ELETRÔNICO N.º: 158/2026 - PROCESSO ELETRÔNICO nº 6016.2026/0067971-6- Contratação de empresa par",
+  "unidade": "Núcleo de Licitação e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?IKH2UtFhtkPM8usYEjbyVfKWmyQgSR9MGOlbewmbtkSaTiJcybXs1NN5r45u8obqwzJnxhH0NsipjMXB4U5pviIVLPT1iDET-Sg4qL3p5-07GzYzHbXW3JDomJa6w5Cq",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de software de TI pelo poder público, mas de uso interno e rotineiro, sem efeito direto sobre dados ou serviços dos cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Cohab-SP (Companhia Metropolitana de Habitação) autorizou a compra de duas licenças de um programa de acesso remoto para computadores com Windows, por R$ 6.409,16. É uma compra rotineira de ferramenta de TI usada pela equipe interna.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:56-03:00",
+  "data": "2026-09-29",
+  "documento": "165341487",
+  "edicao": "Ano 71 / 247 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "digitais"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165341487",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorização · doc. 165341487 · Companhia Metropolitana de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "São Paulo, 17 de setembro de 2026.\nDESPACHO\nÀ vista do constante no Processo SEI nº 7610.2026/0002192-5, AUTORIZO a Aquisição de 2 (duas) licenças do software de acesso remoto Pointdev IDEAL Administration para utilização em plataforma Windows, conforme quadro demonstrativo e proposta (165280379), que serão utilizadas pela GINFO nos termos do inciso II, artigo 29 da Lei nº 13.303/2016. Em decorrência, emita-se a Nota de Empenho no valor de R$ 6.409,16 (seis mil, quatrocentos e nove reais e dezesseis centavos) em favor da empresa SW10 SOLUÇÕES DIGITAIS LTDA, inscrita no CNPJ 57.423.507/0001-75, onerando a dotação orçamentária nº 83.10.16.126.4002.2.818.44904000.09.1.501.9001.0.\nQuantidade\nDescrição\nValor Unitário\n02\nAquisição de 2 (duas) licenças do software de acesso remoto Pointdev IDEAL Administration para utilização em plataforma Windows\nR$ 3.204,58",
+  "tipo": "ato",
+  "titulo": "São Paulo, 17 de setembro de 2026.",
+  "unidade": "Gerência de Serviço Administrativo",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?SfKaj2704GLNul2lzZpud2a__BeiwkWXsCYCLKc8NPLibxG3C8KBS354XJ6QaqGsYtk0rqvJdOFNRPRlWqmAZEVfNLIhuarr6__hOVhEaMVD2AIio7uHBdt1IFbwNDGT",
+  "url_pdf": null,
+  "valor": null
+}

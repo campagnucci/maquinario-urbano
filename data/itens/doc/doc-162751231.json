@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de tecnologia comum de escritório e infraestrutura de rotina, pago por serviço já prestado, sem vigilância, dados pessoais ou IA envolvidos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde autorizou o pagamento de R$ 1,26 milhão à empresa EMC Tecnologia por aluguel e manutenção de computadores e notebooks usados em junho de 2026. O despacho também manda apurar se algum servidor é responsável pelo pagamento.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:18-03:00",
+  "data": "2026-09-03",
+  "documento": "162751231",
+  "edicao": "Ano 71 / 223 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica",
+      "tecnologia da informacao",
+      "suporte tecnico",
+      "notebook*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-162751231",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 162751231 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante no presente processo administrativo SEI nº 6018.2026/0082120-3, em especial a manifestação do Setor de Contratos e da Coordenadoria Jurídica desta Pasta, com fundamento no artigo 1º do Decreto Municipal nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em favor da EMC TECNOLOGIA LTDA., inscrita no CNPJ nº 22.261.093/0001-40, no valor de R$ 1.265.650,00 (um milhão, duzentos e sessenta e cinco mil, seiscentos e cinquenta reais), referente à Fatura nº 57.710 (doc. 160480259), em razão da prestação de serviços de outsourcing de equipamentos de tecnologia da informação e comunicação (microcomputadores, notebooks, workstations e periféricos de informática), incluindo instalação, migração de dados, manutenção, suporte técnico, conservação e reposição de peças e equipamentos, prestados no mês de junho de 2026.\nII. O presente pagamento onerará a dotação orçamentária nº 84.10.10.126.4001.2.171.33904000.00.1.500.9001.0, conforme Nota de Reserva nº 57.640/2026 (doc. 162653026).\nIII. Condiciona-se o pagamento à atualização e validade de toda a documentação jurídico-fiscal da empresa, caso necessário.\nIV. À CFO para as providências de processamento de Indenização.\nV. Após, à SMS-1 - Contratos, para ciência da recomendação contida no Parecer 162751171; e, após, à chefia da Unidade Responsável para providenciar a autuação do Relatório de Ocorrência, nos termos do artigo 7º da Portaria 66/2023-SMS.G, para apuração de eventual responsabilidade funcional de quem deu causa ao pagamento de Indenização.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante no presente processo administrativo SEI nº 6018.2026/0082120-3, em especial a manifestação do Setor de Contratos e da Coordenadoria Jurídica desta Pasta, com fundamento no artigo 1º do Decreto Municipal nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o paga",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?S_DOBSTa447Sgslqde6G9dx-gChBki7u6jiwCiHufXje44CXk4amLgvcUhaUgQdzJbKjpvmh0P5y4ZOBLUBvTGunk8EtpRHqzvrOu7DTcz3_iq_XZ0OFK4IoTD9TguGj",
+  "url_pdf": null,
+  "valor": null
+}

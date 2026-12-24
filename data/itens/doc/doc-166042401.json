@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "É uma contratação nova e de valor acima de R$ 10 milhões para hospedar sistemas e dados da Fazenda em nuvem, o que afeta diretamente os dados pessoais e fiscais da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda vai contratar por R$ 14,4 milhões, por 12 meses, o SERPRO para usar serviços de nuvem, onde ficam guardados sistemas e dados da prefeitura. Como o contrato é novo e de valor alto, ele mexe no lugar e na forma como os dados fiscais da cidade são armazenados.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:57:01-03:00",
+  "data": "2026-09-30",
+  "documento": "166042401",
+  "edicao": "Ano 71 / 248 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "nuvem",
+      "computacao em nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-166042401",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 166042401 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDESPACHO AUTORIZATORIO\nSíntese (Texto do Despacho)\nProcesso nº 6017.2026/0028673-6 - Secretaria Municipal da Fazenda - Contratação da SERPRO. 1. Em face dos elementos constantes do processo, em especial os sumariados no Parecer de doc. 165755776, com fundamento no artigo 75, inciso IX da Lei 14.133/2021, AUTORIZO a contratação do SERVIÇO FEDERAL DE PROCESSAMENTO DE DADOS (SERPRO), CNPJ nº 33.683.111/0001-07, para o fornecimento do serviço SERPRO Multicloud, solução de computação em nuvem sob o modelo de Cloud Broker (Integrador de Serviços), pelo prazo de 12 (doze) meses, pelo valor total de R$14.400.139,80 (quatorze milhões, quatrocentos mil, cento e trinta e nove reais e oitenta centavos), perfazendo o ajuste conforme minuta de doc. 164849589, que aprovo. 2. Autorizo ainda empenhar o valor necessário para a despesa, no presente exercício, onerando a dotação orçamentária 17.20.04.126.4002.2.818.3.3.90.40.00.08.1.759.1383.0. 3. Indico como fiscais os servidores Marcelo de Campos Ferraz Filho - RF: 756.003-6, como titular, e Gustavo Grecchi Sarapo - RF: 818.846-7, como suplente. 4. Indico como gestores os servidores Lincoln de Freitas Almeida - RF: 923.744-5, como titular, e Gesner Batista Ferreira - RF: 633.042-8, como suplente.\nAnexo I (Número do Documento SEI)\n165756250\nData de Publicação\n30/09/2026",
+  "tipo": "ato",
+  "titulo": "Processo nº 6017.2026/0028673-6 - Secretaria Municipal da Fazenda - Contratação da SERPRO. 1. Em face dos elementos constantes do processo, em especial os sumariados no Parecer de doc. 165755776, com fundamento no artigo 75, inciso IX da Lei 14.133/2021, AUTORIZO a contratação do SERVIÇO FEDERAL DE ",
+  "unidade": "Coordenadoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?DOw7iTNRH8AYcOyb8Nu-f588aQfnIowxv_R58aiXs3IQOc-W71YaZjWozy5lDxwJxBtOXiteVRGP3K-nNuAq03khaFPuTH2V4OQiBq-Bw8pEA0lfZgScD7ocrMPEeD0s",
+  "url_pdf": null,
+  "valor": null
+}

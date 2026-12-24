@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "saúde digital"
+    ],
+    "justificativa": "É contratação de tecnologia na saúde pública, mas de valor pequeno, em renovação e sem detalhes sobre a função do sistema.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Coordenadoria Regional de Saúde Norte renovou por 12 meses, a partir de novembro de 2026, um contrato com a empresa Maxitech Sistemas e Tecnologia. O valor empenhado é de cerca de R$ 26,8 mil e o documento não detalha o que o sistema faz.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:46-03:00",
+  "data": "2026-09-11",
+  "documento": "164838181",
+  "edicao": "Ano 71 / 232 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-164838181",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "EXTRATO DO TERMO ADITIVO Nº 01/2026 AO TERMO DE CONTRATO N.º 010/2025/SMS/CRS-NORTE\nCONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO / PMSP - SECRETARIA MUNICIPAL DA SAÚDE / SMS - COORDENADORIA REGIONAL DE SAÚDE NORTE / CRS-NORTE - CNPJ: 46.392.148/0031-35.\nCONTRATADA: MAXITECH SISTEMAS E TECNOLOGIA LTDA- CNPJ 61.262.382/0001-16\nOBJETO DO ADITAMENTO: PRORROGAR O TERMO DE CONTRATO 010/2025/SMS/CRS - NORTE, A PARTIR DE 01/11/2026 PELO PERÍODO DE 12 (DOZE) MESES.\nNOTAS DE EMPENHO: N° 92.572/2026 NO VALOR R$ 24.400,00(VINTE E QUATRO MIL E QUATROCENTOS REAIS) E N°92.575 NO VALOR R$ 2.440,00 (DOIS MIL E QUATROCENTOS E QUARENTA REAIS) PARA O EXERCÍCIO 2026\nDOTAÇÃO 84.23.10.301.4015.2520.3.3.90.39.00.00.1.500.9001",
+    "titulo": "PRORROGAR O TERMO DE CONTRATO 010/2025/SMS/CRS - NORTE, A PARTIR DE 01/11/2026 PELO PERÍODO DE 12 (DOZE) MESES."
+  },
+  "referencia": "Despacho · doc. 164838181 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Extrato do termo aditivo nº 01/2026 ao termo de contrato n.º 010/2025/SMS/crs-norte\ncontratante: prefeitura do município de são paulo / PMSP - secretaria municipal da saúde / SMS - coordenadoria regional de saúde norte / crs-norte - CNPJ: 46.392.148/0031-35.\nContratada: maxitech sistemas e tecnologia ltda- CNPJ 61.262.382/0001-16\nobjeto do aditamento: prorrogar o termo de contrato 010/2025/SMS/crs - norte, a partir de 01/11/2026 pelo período de 12 (doze) meses.\nNotas de empenho: n° 92.572/2026 no valor r$ 24.400,00(vinte e quatro mil e quatrocentos reais) e n°92.575 no valor r$ 2.440,00 (dois mil e quatrocentos e quarenta reais) para o exercício 2026\ndotação 84.23.10.301.4015.2520.3.3.90.39.00.00.1.500.9001",
+  "tipo": "ato",
+  "titulo": "Prorrogar o termo de contrato 010/2025/SMS/crs - norte, a partir de 01/11/2026 pelo período de 12 (doze) meses.",
+  "unidade": "Assistência Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?GLkmsUOqSmDuGb4kJyJKZ4lOt7S3YkXTo1W59gWFVfmWzurgZra7s47upsFaDETI31pVDEGc-8WnPzhr1jWkAXMlQbaeKzokUXWOOOF34XUaHc_vZ4gOpWPtRUMSvkT9",
+  "url_pdf": null,
+  "valor": null
+}

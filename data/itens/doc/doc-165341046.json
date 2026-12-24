@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI feita pelo poder público municipal, mas de infraestrutura rotineira, sem efeito direto sobre os direitos ou os dados dos moradores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Companhia Metropolitana de Habitação comprou três licenças de gerenciamento remoto para servidores Dell, por R$ 6.475,35. É uma compra rotineira de infraestrutura de TI, sem uso de dados pessoais ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:56-03:00",
+  "data": "2026-09-29",
+  "documento": "165341046",
+  "edicao": "Ano 71 / 247 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digitais"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165341046",
+  "orgao_autor": "Companhia Metropolitana de Habitação",
+  "referencia": "Despacho Autorização · doc. 165341046 · Companhia Metropolitana de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "São Paulo, 17 de setembro de 2026.\nDESPACHO\nÀ vista do constante no Processo SEI nº 7610.2026/0000683-7, AUTORIZO a Aquisição de 03(três) Licenças IDRAC Enterprise IDRAC9 compatível com servidores DELL PowerEdge R260, conforme quadro demonstrativo e proposta (165283507), que serão utilizadas pela GINFO nos termos do inciso II, artigo 29 da Lei nº 13.303/2016. Em decorrência, emita-se a Nota de Empenho no valor de R$ 6.475,35 (seis mil, quatrocentos e setenta e cinco reais e trinta e cinco centavos) em favor da empresa SW10 SOLUÇÕES DIGITAIS LTDA, inscrita no CNPJ 57.423.507/0001-75, onerando a dotação orçamentária nº 83.10.16.126.4002.2.818.44904000.09.1.501.9001.0.\nQuantidade\nDescrição\nValor Unitário\n03\nAquisição de 03(três) Licenças IDRAC Enterprise IDRAC9 compatível com servidores DELL PowerEdge R260\nR$ 2.158,35",
+  "tipo": "ato",
+  "titulo": "São Paulo, 17 de setembro de 2026.",
+  "unidade": "Gerência de Serviço Administrativo",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?fHHLZTkbYMewrY3LX3RSRqgK7iqNpRfRfCgS16is-1LNVt5-IYDAbHCg_0DrKNU_vHdcZ4h6-fUeFqj-ge1EGvzoADWfXqZbMQ0PCDdtIDm4uVqYEHur6xjmp9aHEeeP",
+  "url_pdf": null,
+  "valor": null
+}

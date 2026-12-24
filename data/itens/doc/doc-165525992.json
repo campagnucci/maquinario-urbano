@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar como compra de TI, mas é telefonia de rotina com valor pequeno e sem componente de vigilância ou tratamento de dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Vila Mariana contratou a TIM por 12 meses, por R$ 34,2 mil, para celulares, chips e acesso à internet móvel 5G, com aparelhos emprestados. É uma compra de telefonia comum, sem uso de dados pessoais ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:28-03:00",
+  "data": "2026-09-22",
+  "documento": "165525992",
+  "edicao": "Ano 71 / 241 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "5G"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165525992",
+  "orgao_autor": "Subprefeitura Vila Mariana",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 165525992 · Subprefeitura Vila Mariana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n072026\nContratado(a)\nTIM S/A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n02421421000111\nData da Assinatura\n18/09/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nPROCESSO: 6059.2026/0002242-8 PREGÃO ELETRÔNICO: 90001/2026-COBES OBJETO: Prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda largamóvel sem fio e encaminhamento de ligações de longa distância (STFC-LD), de acordo com as normas eregulamentos expedidos pela ANATEL, com a disponibilização de MICRO SIM CARDS ou NANO SIM CARDS GSM,com serviço móvel de tecnologia 5G ou superior e de terminais móveis em regime de comodato, com serviçomóvel de tecnologia 5G ou superior, conforme condições e exigências estabelecidas no Anexo I - Termo deReferência. CONTRATANTE: SUBPREFEITURA VILA MARIANA CONTRATADA: TIM S/A VALOR MENSAL DO CONTRATO R$ R$ 2.853,05, VALOR TOTAL DO CONTRATO: R$ 34.236,60. DOTAÇÃO A SER ONERADA: 52.10.15.122.4001.2.100.3.3.90.39.00.00.1.500.9006.0 NOTA DE EMPENHO: 87.658/2026. PRAZO CONTRATUAL: 12(DOZE) MESES.\nData de Publicação\n22/09/2026\nÍntegra do Contrato (Número do Documento SEI)\n163635404",
+  "tipo": "ato",
+  "titulo": "PROCESSO: 6059.2026/0002242-8 PREGÃO ELETRÔNICO: 90001/2026-COBES OBJETO: Prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda largamóvel sem fio e encaminhamento de ligações de longa distância (STFC-LD), de acordo com as normas eregulamentos expedidos pela ANATEL",
+  "unidade": "Supervisão de Administração e Suprimentos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?he4r1_wmJtduInvbb_Sgmv2dZeYqrlq5fWbRrXzNeiwog46cY0rdx2k9lIkV_edvsYEuRJ4OwzBnEgr6CKfUpp9NhPxhAi93x5ymORTtJkbmFqe6EU-ZC3vsp0Y7PHBN",
+  "url_pdf": null,
+  "valor": null
+}

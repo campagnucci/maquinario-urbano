@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "ia e algoritmos"
+    ],
+    "justificativa": "Trata de regra da própria prefeitura sobre uso de inteligência artificial, mas com alcance limitado a residentes e monografias da PGM.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Procuradoria Geral do Município publicou o anexo de uma resolução que obriga residentes a declarar se usaram inteligência artificial em suas monografias. Quem usar IA precisa informar a ferramenta, para que serve e como conferiu o resultado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:32-03:00",
+  "data": "2026-09-08",
+  "documento": "164541592",
+  "edicao": "Ano 71 / 227 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital",
+      "LGPD",
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-164541592",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "original": {
+    "texto": "RESOLUÇÃO PROCURADORIA GERAL DO MUNICÍPIO - PGM/CEJUR Nº 2/2026\nRETIFICAÇÃO\nEm virtude de incorreções na veiculação da RESOLUÇÃO PROCURADORIA GERAL DO MUNICÍPIO - PGM/CEJUR Nº 2/2026, publicada DOC de 04 de setembro de 2026, páginas 114-115, com a ausência do Anexo Único citado, publica-se, na íntegra, o Anexo Único:\nANEXO ÚNICO - RESOLUÇÃO PROCURADORIA GERAL DO MUNICÍPIO - PGM/CEJUR Nº 2/2026\nDECLARAÇÃO DE USO DE INTELIGÊNCIA ARTIFICIAL\nEste anexo deve ser preenchido pelo(a) residente(a), com ciência do(a) orientador(a), e apresentado juntamente com a versão final da Monografia, nos termos dos arts. 8º e 15 destas Diretrizes.\n1. Identificação\nTítulo da Monografia: __________________________________________________________________________________________________________________________________________________\nResidente(a): _______________________________________________________________\nE-mail: _______________________________________________________________\nOrientador(a): _____________________________________________________________\n2. Declaração\n( ) Declaro que NÃO utilizei Inteligência Artificial (IA) na pesquisa, redação, tradução, análise ou em qualquer outra etapa de elaboração do trabalho.\n( ) Declaro que utilizei Inteligência Artificial (IA) e que: (i) o uso ocorreu sob minha supervisão e responsabilidade, de forma complementar e não substitutiva ao meu próprio raciocínio jurídico; (ii) revisei criticamente, editei e verifiquei a exatidão, a completude e a adequação de todo o conteúdo produzido ou assistido por IA, inclusive quanto a referências legislativas, jurisprudenciais e doutrinárias; (iii) nenhuma informação sigilosa, dado pessoal ou elemento capaz de expor o Município foi inserido em ferramenta de IA, observada a Lei Federal nº 13.709/2018 (LGPD); e (iv) assumo integral responsabilidade autoral e técnica pelo conteúdo final submetido.\n3. Detalhamento do uso (preencher apenas se marcada a segunda opção)\nFerramenta/serviço\nVersão/data\nFinalidade\nPartes afetadas (capítulos/seções)\nComo foi verificado/validado\n4. Ciência do(a) orientador(a)\nO(A) orientador(a) abaixo firmado declara ciência do conteúdo desta Declaração, nos termos do art. 12 destas Diretrizes, tendo avaliado a compatibilidade do uso declarado com o grau de originalidade e de esforço intelectual exigido para a aprovação do trabalho.\nO uso de IA pelo orientador como apoio à revisão da Monografia deverá ser por ele indicado no campo de ciência abaixo, com breve descrição da ferramenta empregada e da finalidade do uso, nos termos do art. 13, parágrafo único, destas Diretrizes.\n( ) Declaro que NÃO utilizei Inteligência Artificial (IA) como apoio à revisão do trabalho.\n( ) Declaro que utilizei Inteligência Artificial (IA) como apoio à revisão do trabalho.\nFerramenta/serviço\nData\nFinalidade\n5. Local, data e assinaturas\nLocal e data: _______________________________________, ____/____/______\n_________________________________________\nAssinatura digital do(a) residente(a)\n_________________________________________\nAssinatura digital do(a) orientador(a)",
+    "titulo": "RESOLUÇÃO PROCURADORIA GERAL DO MUNICÍPIO - PGM/CEJUR Nº 2/2026"
+  },
+  "referencia": "Resolução · doc. 164541592 · Procuradoria Geral do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Resolução",
+  "texto": "RESOLUÇÃO PROCURADORIA GERAL DO MUNICÍPIO - PGM/CEJUR Nº 2/2026\nRETIFICAÇÃO\nEm virtude de incorreções na veiculação da RESOLUÇÃO PROCURADORIA GERAL DO MUNICÍPIO - PGM/CEJUR Nº 2/2026, publicada DOC de 04 de setembro de 2026, páginas 114-115, com a ausência do Anexo Único citado, publica-se, na íntegra, o Anexo Único:\nANEXO ÚNICO - RESOLUÇÃO PROCURADORIA GERAL DO MUNICÍPIO - PGM/CEJUR Nº 2/2026\nDECLARAÇÃO DE USO DE INTELIGÊNCIA ARTIFICIAL\nEste anexo deve ser preenchido pelo(a) residente(a), com ciência do(a) orientador(a), e apresentado juntamente com a versão final da Monografia, nos termos dos arts. 8º e 15 destas Diretrizes.\n1. Identificação\nTítulo da Monografia: __________________________________________________________________________________________________________________________________________________\nResidente(a): _______________________________________________________________\nE-mail: _______________________________________________________________\nOrientador(a): _____________________________________________________________\n2. Declaração\n( ) Declaro que NÃO utilizei Inteligência Artificial (IA) na pesquisa, redação, tradução, análise ou em qualquer outra etapa de elaboração do trabalho.\n( ) Declaro que utilizei Inteligência Artificial (IA) e que: (i) o uso ocorreu sob minha supervisão e responsabilidade, de forma complementar e não substitutiva ao meu próprio raciocínio jurídico; (ii) revisei criticamente, editei e verifiquei a exatidão, a completude e a adequação de todo o conteúdo produzido ou assistido por IA, inclusive quanto a referências legislativas, jurisprudenciais e doutrinárias; (iii) nenhuma informação sigilosa, dado pessoal ou elemento capaz de expor o Município foi inserido em ferramenta de IA, observada a Lei Federal nº 13.709/2018 (LGPD); e (iv) assumo integral responsabilidade autoral e técnica pelo conteúdo final submetido.\n3. Detalhamento do uso (preencher apenas se marcada a segunda opção)\nFerramenta/serviço\nVersão/data\nFinalidade\nPartes afetadas (capítulos/seções)\nComo foi verificado/validado\n4. Ciência do(a) orientador(a)\nO(A) orientador(a) abaixo firmado declara ciência do conteúdo desta Declaração, nos termos do art. 12 destas Diretrizes, tendo avaliado a compatibilidade do uso declarado com o grau de originalidade e de esforço intelectual exigido para a aprovação do trabalho.\nO uso de IA pelo orientador como apoio à revisão da Monografia deverá ser por ele indicado no campo de ciência abaixo, com breve descrição da ferramenta empregada e da finalidade do uso, nos termos do art. 13, parágrafo único, destas Diretrizes.\n( ) Declaro que NÃO utilizei Inteligência Artificial (IA) como apoio à revisão do trabalho.\n( ) Declaro que utilizei Inteligência Artificial (IA) como apoio à revisão do trabalho.\nFerramenta/serviço\nData\nFinalidade\n5. Local, data e assinaturas\nLocal e data: _______________________________________, ____/____/______\n_________________________________________\nAssinatura digital do(a) residente(a)\n_________________________________________\nAssinatura digital do(a) orientador(a)",
+  "tipo": "ato",
+  "titulo": "Resolução procuradoria geral do município - pgm/cejur nº 2/2026",
+  "unidade": "Comissão Organizadora do Programa de Residente Jurídico",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Y7aXW8U-dZ4OiEOnIbhCvtVBGxxL37A-cpHI-w-pfbVZJgCHc7e194357sNiQJ76vV6DBYIG8tRoiWygA3-fqtK5JMVkao4sqHNjHgVUwvmYQMQVFJYE3GwRKZ2nkQFl",
+  "url_pdf": null,
+  "valor": null
+}

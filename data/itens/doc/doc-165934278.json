@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É aluguel de equipamento de comunicação de rotina para a SME, com alteração apenas orçamentária, por isso fica no radar com relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Educação ajustou o orçamento de um contrato de aluguel de cinco equipamentos de rádio. O ajuste troca apenas o código da verba usada e não muda o serviço.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:56-03:00",
+  "data": "2026-09-29",
+  "documento": "165934278",
+  "edicao": "Ano 71 / 247 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165934278",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Outras (NP) · doc. 165934278 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAPOSTILAMENTO DO TERMO DE CONTRATO Nº 476/SME/2025\nSíntese (Texto do Despacho)\nSão Paulo, 29 de setembro 2026.TERMO DE CONTRATO Nº 476/SME/2025. PROCESSO ELETRÔNICO Nº 6016.2025/0116702-4. EDITAL DE DISPENSA ELETR?NICA Nº 90013/SME/2025. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO, através da Secretaria Municipal de Educação. CONTRATADA: FLEX TELECOMUNICACAO E SEGURANCA LTDA - CNPJ Nº 59.460.866/0001-28. OBJETO: Contratação para prestação de serviço de aluguel de 5 (cinco) equipamentos de radiocomunicação, licenciado pela Agência Nacional de Telecomunicações ANATEL, nos termos e condições e exigências estabelecidas. APOSTILAMENTO.I- Considerando o Termo de Contrato Nº 476/SME/2025, constante em documento SEI 148075103, com extrato em SEI 150524328, publicado em DOC de 04/02/2026, faz necessário seu apostilamento para fazer constar a Alteração da dotação orçamentária, de acordo com o solicitado em SEI 165772822 em encaminhamento da SME/ASCOM.- Para que onde se lê: - 16.10.12.122.3024.2.100.33903900.00.1.500.9001.0 - Leia-se: - 16.10.12.122.4001.2.100.33903900.00.1.500.9001.0 II- Os demais itens deste termo permanecem inalterados.\nAnexo I (Número do Documento SEI)\n165933949\nData de Publicação\n29/09/2026",
+  "tipo": "ato",
+  "titulo": "São Paulo, 29 de setembro 2026.TERMO DE CONTRATO Nº 476/SME/2025. PROCESSO ELETRÔNICO Nº 6016.2025/0116702-4. EDITAL DE DISPENSA ELETR?NICA Nº 90013/SME/2025. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO, através da Secretaria Municipal de Educação. CONTRATADA: FLEX TELECOMUNICACAO E SEGURANCA ",
+  "unidade": "Núcleo de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xrtKejYtedkiP_TMIu2TNbJjcDJQ44-4etv35N5HCri7L8Z3w_dZ2mIbldPnbZaMVkgoIeHFsDSTT31xgp8qtf1wSlZ4ZS_cGQcDHMTVgNj0rgBMyQeDzhy4H4IB3S59",
+  "url_pdf": null,
+  "valor": null
+}

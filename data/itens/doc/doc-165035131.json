@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI da prefeitura, mas se trata de infraestrutura de rotina, sem vigilância, inteligência artificial ou dados pessoais de cidadãos envolvidos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria do Verde e do Meio Ambiente vai contratar computadores servidores, que guardam e processam dados internos do órgão, com instalação e garantia de atendimento no local. O processo é um pregão eletrônico com sessão marcada para 29 de setembro de 2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:58-03:00",
+  "data": "2026-09-15",
+  "documento": "165035131",
+  "edicao": "Ano 71 / 234 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165035131",
+  "orgao_autor": "Secretaria Municipal do Verde e do Meio Ambiente",
+  "referencia": "Abertura (NP) · doc. 165035131 · Secretaria Municipal do Verde e do Meio Ambiente",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Abertura (NP)",
+  "texto": "Dados da Licitação\nNúmero\n011/SVMA/2026\nRegistro de preço\nNão\nTipo\nMenor preço\nNatureza\nMateriais e equipamentos\nDescrição da natureza\nINFORMÁTICA\nObjeto da licitação\nAquisição de servidores de rack, incluindo fornecimento, instalação, configuração e garantia com atendimento on-site, destinados ao processamento de dados e suporte às atividades de Tecnologia da Informação da Secretaria Municipal do Verde e do Meio Ambiente SVMA, conforme condições e exigências estabelecidas no Termo de Referência (Anexo II deste Edital).\nProcesso\n6027.2026/0004642-0\nLocal de execução\nSão Paulo - SP\nData da sessão\n29/09/2026\nHora do sessão\n10:00\nData da Publicação\n15/06/2026\nTexto do despacho\nA COMISSÃO PERMANENTE DE LICITAÇÃO, torna público no Diário Oficial da Cidade de São Paulo e divulgada no endereço eletrônico https://diariooficial.prefeitura.sp.gov.br/, a SESSÃO DE ABERTURA DO PREGÃO ELETRÔNICO Nº 011/SVMA/2026 (Comprasgov 412/2026), marcada para o dia 29 de Setembro de 2026, às 10:00 horas. DOCUMENTAÇÃO Os documentos referentes às propostas comerciais e anexos, das empresas interessadas, deverão ser encaminhados a partir da disponibilização do sistema, www.comprasnet.gov.br, até a data de abertura, conforme especificado no edital. RETIRADA DO EDITAL O edital acima poderá ser consultado e/ou obtido nos endereços:https://diariooficial.prefeitura.sp.gov.br/ ou www.comprasnet.gov.br, ou por meio de agendamento via svmalicitacao@prefeitura.sp.gov.br na Divisão de Licitações e Contratos - DLC da Secretaria Municipal do Verde e do Meio Ambiente, na Rua do Paraíso, 387 - 9º andar - Paraíso - São Paulo/SP - CEP 04103-000, mediante a entrega de 01 (um) pen-drive.\nArquivo (Número do documento SEI)\n165011869",
+  "tipo": "ato",
+  "titulo": "Aquisição de servidores de rack, incluindo fornecimento, instalação, configuração e garantia com atendimento on-site, destinados ao processamento de dados e suporte às atividades de Tecnologia da Informação da Secretaria Municipal do Verde e do Meio Ambiente SVMA, conforme condições e exigências est",
+  "unidade": "Comissão Permanente de Licitação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?VvpKP0aCxptzi3NB1sVG50NZKSsmkDKDtZGwvcaS2krZAiyrf5bM0XH_Onh1gEMpS-j0wtoEjyPbumwo7FMiB0vH0Dn_g3-T_hrjFqavsaUpzmdzB7qavmJl7YO96WcN",
+  "url_pdf": null,
+  "valor": null
+}

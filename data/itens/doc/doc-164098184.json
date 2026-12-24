@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI da prefeitura, mas se trata de infraestrutura elétrica de rotina, com impacto baixo sobre os direitos e serviços de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda vai comprar duas no-breaks grandes, de 60 kVA, para manter equipamentos de informática funcionando quando a energia falhar. É uma compra de infraestrutura de rotina, sem uso de dados pessoais ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:08-03:00",
+  "data": "2026-09-01",
+  "documento": "164098184",
+  "edicao": "Ano 71 / 220 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-164098184",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Abertura (NP) · doc. 164098184 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Abertura (NP)",
+  "texto": "Dados da Licitação\nNúmero\n47/2026\nRegistro de preço\nNão\nTipo\nMenor preço\nNatureza\nMateriais e equipamentos\nDescrição da natureza\nInformática\nObjeto da licitação\nAquisição de duas unidades UPS com potência mínima de 60 kVA (quilovolt-ampère), fator de potência maior ou igual a 0,92 (Eficiência; FP ≥ 0,92), modularidade N+X \"Hot-Swappable\", escaláveis, redundância nativa, com bypass de manutenção integrado, conforme as condições estabelecidas no Termo de Referência.\nProcesso\n6017.2025/0044190-0\nLocal de execução\nSão Paulo - SP\nData da sessão\n16/09/2026\nHora do sessão\n10:00\nData da Publicação\n01/09/2026\nTexto do despacho\nSECRETARIA MUNICIPAL DA FAZENDA - COMISSÃO PERMANENTE DE CONTRATAÇÃO - COMUNICADO DE ABERTURA DE LICITAÇÃO Nº 14/2026 - PREGÃO ELETRÔNICO nº 47/2026 - PROCESSO SEI Nº 6017.2025/0044190-0OBJETO: Aquisição de duas unidades UPS com potência mínima de 60 kVA (quilovolt-ampère), fator de potência maior ou igual a 0,92 (Eficiência; FP ≥ 0,92), modularidade N+X \"Hot-Swappable\", escaláveis, redundância nativa, com bypass de manutenção integrado, conforme as condições estabelecidas no Termo de Referência.ENDEREÇO ELETRÔNICO: https://www.gov.br/compras/pt-br/UASG: 925011DATA E HORA DA ABERTURA DA SESSÃO PÚBLICA: 16/09/2026 às 10h00MODO DE DISPUTA: Aberto e FechadoCRITÉRIO DE JULGAMENTO: MENOR PREÇO GLOBALEDITAL: O Edital consta no documento SEI 163888507, e poderá ser consultado também gratuitamente no site: https://www.gov.br/compras/pt-br/.\nArquivo (Número do documento SEI)\n164097114",
+  "tipo": "ato",
+  "titulo": "Aquisição de duas unidades UPS com potência mínima de 60 kVA (quilovolt-ampère), fator de potência maior ou igual a 0,92 (Eficiência; FP ≥ 0,92), modularidade N+X \"Hot-Swappable\", escaláveis, redundância nativa, com bypass de manutenção integrado, conforme as condições estabelecidas no Termo de Refe",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ntRRiV0u-Kt5fyq2cBYGrxOuSFNW4T6ZDOPsWjlpGlxwvW5YSoi8iXH3qycln4_Uqln0xTMzi84AidgmF8uNUdJakhsM5zW6l9_LupGUQQODyWcih4NBk_FvtV8NhQ1Y",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de inteligência artificial usada pelo poder público, com efeito real mas limitado, porque o texto não mostra que a ferramenta vigia ou decide sobre pessoas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura acrescentou 40 licenças de uma ferramenta de inteligência artificial para a Secretaria da Fazenda, usada internamente. O aditivo também registra a mudança de nome e de endereço da empresa contratada.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:53-03:00",
+  "data": "2026-09-14",
+  "documento": "164960145",
+  "edicao": "Ano 71 / 233 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-164960145",
+  "orgao_autor": "Procuradoria Geral do Município",
+  "referencia": "Extrato de Aditamento (NP) · doc. 164960145 · Procuradoria Geral do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n20\nContratado(a)\nCAIO PERONA TECNOLOGIA LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n57027539000151\nData da Assinatura\n11/10/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nPROCESSO ADMINISTRATIVO Nº: 6021.2025/0049134-8 FUNDAMENTO LEGAL: Artigos 124, inciso I, alínea \"b\", combinado com o artigo 125, e artigo 136, inciso III, todos daLei Federal n° 14.133/2021, regulamentada no âmbito deste Município pelo Decreto Municipal n° 62.100/2022.OBJETO: Contratação de solução de inteligência artificial Minuta IA, da empresa jAI, na modalidade plano Enterprise 400+ (denominada AthenaIA no âmbito da Secretaria Municipal da Fazenda, por se tratar de plataforma desenvolvida sobre a mesma base tecnológica).CONTRATANTE: PROCURADORIA GERAL DO MUNICÍPIO.CONTRATADA: \"CAIO PERONA TECNOLOGIA LTDA.\", atual denominação \"JUSTICE AI LTDA.\" -- CNPJ n° 57.027.539/0001-51.OBJETO DESTE ADITAMENTO: Acréscimo de 40 licenças para a Secretaria Municipal da Fazenda e registro, no mesmo instrumento, da alteração da razão social e do endereço da sede da contratada.DOTAÇÃO ONERADA: 17.20.04.126.4001.1.2.171.3.3.90.40.00.08.1.759.1383.0.06.01NOTA DE EMPENHO N° 94.172/2026\nData de Publicação\n14/09/2026\nÍntegra do Contrato (Número do Documento SEI)\n164959159",
+  "tipo": "ato",
+  "titulo": "PROCESSO ADMINISTRATIVO Nº: 6021.2025/0049134-8 FUNDAMENTO LEGAL: Artigos 124, inciso I, alínea \"b\", combinado com o artigo 125, e artigo 136, inciso III, todos daLei Federal n° 14.133/2021, regulamentada no âmbito deste Município pelo Decreto Municipal n° 62.100/2022.OBJETO: Contratação de solução ",
+  "unidade": "PGM/CGGM/SAF/Divisão de Compras e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?glwc-EKZRLv4xy5FvSKOb_VI_kf2yGkVjA0HivD7BPJ_GKEIsDnif2xxn_2FRrTwKBJLZBqhmn_dn9eAWuTnOZqPVbGZQbpgIqgwV8-hSjhkdUrTGfaGhxVjTuvxe3zY",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Trata de compra de tecnologia pelo poder público, mas é só uma rescisão sem detalhes, então tem efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda encerrou o contrato com a empresa Ribeiro Tecnologia, que prestava serviço de transporte por aplicativo. O extrato não traz motivos nem valores da rescisão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:41-03:00",
+  "data": "2026-09-10",
+  "documento": "164725448",
+  "edicao": "Ano 71 / 231 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "aplicativo*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-164725448",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 164725448 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO DO TERMO DE RESCISÃO\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE RESCISÃO AO TERMO CONTRATUAL 19/2025 PROCESSO: 6017.2025/0043550-0 OBJETO: Contratação de Pessoa Jurídica especializada na intermediação e agenciamento de serviços de transporte individual remunerado de passageiros via aplicativo web e mobile com apoio operacional e tratamento de dados, provedores de serviços de aplicação e serviços de hospedagem da internet, provedores de conteúdo e outros serviços de informação na internet. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: RIBEIRO TECNOLOGIA LTDA, CNPJ 48.779.248/0001-29 DATA DA ASSINATURA: 04/09/2026 Termo de Rescisão (164654532).\nAnexo I (Número do Documento SEI)\n164654532\nData de Publicação\n10/09/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE RESCISÃO AO TERMO CONTRATUAL 19/2025 PROCESSO: 6017.2025/0043550-0 OBJETO: Contratação de Pessoa Jurídica especializada na intermediação e agenciamento de serviços de transporte individual remunerado de passageiros via aplicativo web e mobile com apoio operacional e tratamento de",
+  "unidade": "Equipe",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?T-VABD-EKdfqiP3ZDJiq_BP-cC-BZZ_m8hSzBNcSLiuNjHa8ZFA_slsJoQx8A5_Juxqw8ucns8u7Z3lLgOufX-n01ptBoDDrdIP6v0bvfqqkG4JjeIxW1QPp-jWkwjxu",
+  "url_pdf": null,
+  "valor": null
+}

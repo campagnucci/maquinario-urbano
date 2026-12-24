@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É um pagamento de compra de TI pela prefeitura, mas o texto não descreve o serviço nem muda regras, dados ou serviços para a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura reconheceu uma dívida de R$ 2,5 milhões com a Prodamsp, empresa municipal de tecnologia, por serviços de um contrato de 2024 já executados. O despacho é um pagamento de serviço prestado e não diz qual tecnologia foi contratada.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:09-03:00",
+  "data": "2026-09-17",
+  "documento": "165095105",
+  "edicao": "Ano 71 / 237 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165095105",
+  "orgao_autor": "Secretaria Municipal de Inovação e Tecnologia",
+  "referencia": "Despacho · doc. 165095105 · Secretaria Municipal de Inovação e Tecnologia",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. Despacho\nÀ vista dos elementos constantes no presente processo, notadamente das manifestações de SMIT/CAP/INOVA, SMIT/CAF e SMIT/AJ, que acolho e adoto como razões de decidir, com fundamento na Lei Federal n° 4.320/64 no Decreto nº 57.630/17 e DECRETO Nº 64.904 de 15 de Janeiro de 2026, pela competência delegada pela Portaria SMIT n° 67 de 28 de agosto de 2018 RECONHEÇO a Despesa de Exercício Anterior - DEA, devida à EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICIPIO DE SÃO PAULO PRODAMSP SA, inscrita no CNPJ 43.076.702/0001.61 relativa à execução do Contrato nº 25/SMIT/2024, no valor de R$ 2.508.977,33 (dois milhões, quinhentos e oito mil novecentos e setenta e sete reais e trinta e três centavos). Conforme justificativa doc (155133179).\nCorrespondente à soma dos valores constantes nos documentos fiscais vinculados aos processos relacionados.\n6023.2025/0000215-1\nR$ 1.292.349,80\n6023.2026/0000060-6\nR$ 712.470,95\n6023.2025/0002364-7\nR$ 504.156,58\nTOTAL\nR$ 2.508.977,33\nII. Providências Posteriores\nPublique-se no Diário Oficial da Cidade de São Paulo - DOC, Lei Municipal nº 5.075/1956.\nÀ SMIT/CAF, para prosseguimento.",
+  "tipo": "ato",
+  "titulo": "À vista dos elementos constantes no presente processo, notadamente das manifestações de SMIT/CAP/INOVA, SMIT/CAF e SMIT/AJ, que acolho e adoto como razões de decidir, com fundamento na Lei Federal n° 4.320/64 no Decreto nº 57.630/17 e DECRETO Nº 64.904 de 15 de Janeiro de 2026, pela competência dele",
+  "unidade": "Supervisão de Execução Orçamentaria e Financeira",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?r4-LFPj6k_0iF3VrkROBGFuNedaCGeOsP3E8B1dOBde9UOe6YwwXV9FBUmyTNfB4t0QTAcMH8Kp-su5timD0hK1f1oWfzFZpL3z8uDaoKl65kROWNoLo-6f1TOUrmJc2",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "saúde digital"
+    ],
+    "justificativa": "Trata de contratação de TI da saúde, mas é apenas uma prorrogação de contrato já existente, o que a torna de baixa relevância, embora o item seja pertinente ao radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde prorrogou por mais dois meses um contrato com a empresa Liberty para manter e gerir sistemas de informação da pasta. O valor estimado é de cerca de R$ 15 milhões.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:32-03:00",
+  "data": "2026-09-08",
+  "documento": "164553767",
+  "edicao": "Ano 71 / 227 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "TIC",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-164553767",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Outras (NP) · doc. 164553767 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho\nSíntese (Texto do Despacho)\nDespachoI. À vista do constante do Processo SEI nº 6018.2023/0091438-9, em especial da manifestação do Setor de Contratos e da Assessoria Jurídica desta pasta, fundamentado pelo artigo 107, da Lei Federal nº 14.133/21, AUTORIZO o Aditamento nº 03/2026 ao Termo de Contrato nº 058/2024/SMS-1/CONTRATOS (104517115), firmado junto a empresa LIBERTY COMÉRCIO E SERVIÇOS LTDA, inscrita no CNPJ sob o nº 03.590.952/0001-09, para a prestação de serviços de Tecnologia da Informação e Comunicação (TIC), para o atendimento das necessidades da Secretaria Municipal de Saúde de São Paulo, para implantação, sustentação, gestão de sistemas da informação, incluindo atividades de planejamento, criação de painéis de indicadores, documentação, configuração, treinamento, garantia, segurança e gestão dos sistemas de informação, conforme condições, quantidades e exigências estabelecidas no Termo de Referência, para fins de prorrogar o ajuste, por mais 2 (dois) meses, a partir de 05/09/2026, com valor total estimado de R$ 15.060.414,00 (quinze milhões, sessenta mil quatrocentos e quatorze reais).II. As despesas onerarão a Dotação Orçamentária nº 84.10.10.126.4001.2.171.33904000.00.1.500.9001, conforme Nota de Reserva n° 63.841/2026 (164137796).III. Publique-se.IV. No ato da formalização do aditivo, deverá ser exigida da contratada, caso necessário, a apresentação atualizada dos documentos elencados no artigo 68 da Lei Federal nº 14.133/2021.V. Após, à SMS/CFO.VI. Na sequência, à SMS/CTIC e SMS/SMS-1/CONTRATOS, para conhecimento e adoção das providências indicadas pelo Parecer SMS/AJ 164204456, em especial no que diz respeito às diligências já indicadas no Parecer SEI 150955766.\nAnexo I (Número do Documento SEI)\n164204573\nData de Publicação\n08/09/2026",
+  "tipo": "ato",
+  "titulo": "DespachoI. À vista do constante do Processo SEI nº 6018.2023/0091438-9, em especial da manifestação do Setor de Contratos e da Assessoria Jurídica desta pasta, fundamentado pelo artigo 107, da Lei Federal nº 14.133/21, AUTORIZO o Aditamento nº 03/2026 ao Termo de Contrato nº 058/2024/SMS-1/CONTRATOS",
+  "unidade": "Setor de Publicação - Suprimentos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?nGFTzh69PwiZ5pVVXDx3idEKj1CZqKK52ugBXlqHh6uArCCKIyCb_Yt8Br3myInBcck1SF73hrI7gIMunY4WeoG-O-HudMEDUOPAoV6AsQKW3d_cVD0_1X8C2GFE9P1S",
+  "url_pdf": null,
+  "valor": null
+}

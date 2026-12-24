@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata-se da revogação de uma compra de sistemas e dados da prefeitura, que inclui recuperação 'inteligente' de informações, e isso muda o rumo de um gasto com tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura cancelou uma licitação para contratar uma solução de tecnologia que digitalizaria papéis antigos e organizaria grandes volumes de dados. O motivo oficial foi conveniência administrativa, então a compra não avança por enquanto.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:13-03:00",
+  "data": "2026-09-02",
+  "documento": "164240459",
+  "edicao": "Ano 71 / 221 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digitais",
+      "inovacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-164240459",
+  "orgao_autor": "Secretaria Municipal de Inovação e Tecnologia",
+  "referencia": "Revogação (NP) · doc. 164240459 · Secretaria Municipal de Inovação e Tecnologia",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Revogação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nCOMUNICADO DE REVOGAÇÃO A SECRETARIA MUNICIPAL DE INOVAÇÃO E TECNOLOGIA DA PREFEITURA DO MUNICÍPIO DE SÃO PAULO, sediada na Rua Libero Badaró, 425, 27º andar - Centro - São Paulo -SP - CEP 01009-000, comunica a REVOGAÇÃO do cadastramento sistemático da licitação na modalidade PREGÃO ELETRÔNICO: 90001/2026 - Processo Eletrônico: 6023.2025/0000482-0, promovido para Registro de Preços para futura e eventual contratação de solução integrada para processamento, otimização de dados não estruturados, transformação de registros analógicos em bases digitais e preservação de ativos informacionais, com migração assistida de suportes físicos para ambientes estruturados e recuperação inteligente, a serem executados com regime sem dedicação exclusiva de mão de obra, para a Prefeitura Municipal de São Paulo, conforme especificações constantes no Termo de Referência do Edital, com fundamento no art. 71, Inc. II, da Lei nº 14.133/21, por motivos de conveniência administrativa.\nAnexo I (Número do Documento SEI)\n164205102\nData de Publicação\n02/09/2026",
+  "tipo": "ato",
+  "titulo": "COMUNICADO DE REVOGAÇÃO A SECRETARIA MUNICIPAL DE INOVAÇÃO E TECNOLOGIA DA PREFEITURA DO MUNICÍPIO DE SÃO PAULO, sediada na Rua Libero Badaró, 425, 27º andar - Centro - São Paulo -SP - CEP 01009-000, comunica a REVOGAÇÃO do cadastramento sistemático da licitação na modalidade PREGÃO ELETRÔNICO: 9000",
+  "unidade": "Supervisão de Licitações e Compras",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?8G5nDG8dtQ9hkxtdOPct-b_7q3QX57Byuq2Rdx1mS7D2uU8WQOslBXoZVTE9fMGwxQTdSGCVXHiRIsFDGZq2FXjYc9Qjs9-2lQeauxMgiSANvBhRgEksqPm-MsCWv1oQ",
+  "url_pdf": null,
+  "valor": null
+}

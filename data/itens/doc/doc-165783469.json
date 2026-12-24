@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de software pelo poder público, mas trata de uma ferramenta de trabalho comum, sem vigilância, dados pessoais ou efeito direto sobre os cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura decidiu manter as regras de um pregão para renovar licenças do AutoCAD, programa de desenho usado pela equipe de arquitetura. Um pedido para trocar por outro programa foi negado, para evitar custos de treinamento e migração.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:44-03:00",
+  "data": "2026-09-25",
+  "documento": "165783469",
+  "edicao": "Ano 71 / 245 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165783469",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Impugnação (NP) · doc. 165783469 · Secretaria de Governo Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Impugnação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nRESPOSTA À IMPUGNAÇÃO AO EDITAL Pregão Eletrônico nº 925056-210/2026-SGMProcesso SEI nº 6011.2026/0002285-0Impugnante: LICITAPRO CONSULTORIA LTDAAssunto: Impugnação aos Itens 5 e 6 - AutoCAD e AutoCAD LTEm atenção à impugnação apresentada pela empresa LICITAPRO CONSULTORIA LTDA, em 21 de setembro de 2026, referente às especificações dos Itens 5 e 6 do edital em epígrafe, informamos que a manifestação foi apresentada tempestivamente, nos termos do item 6 do Edital e do artigo 164 da Lei Federal nº 14.133/2021, razão pela qual dela se conhece.Quanto ao mérito, após análise dos argumentos apresentados e considerando as manifestações técnicas do Departamento de Administração Predial (SGM/CAF/DAP) e do Departamento de Tecnologia da Informação (DTI), não se acolhe o pedido de alteração das especificações editalícias.A área requisitante esclareceu que o AutoCAD constitui a ferramenta atualmente utilizada pelos profissionais responsáveis pelas atividades de arquitetura, os quais possuem experiência consolidada em seus comandos, funcionalidades e ambiente de trabalho.Em avaliação técnica complementar, foram realizados testes práticos com o software BricsCAD, nos quais se constatou a possibilidade de abertura e utilização dos arquivos empregados pela área. Entretanto, foram identificadas diferenças na execução de comandos utilizados rotineiramente, especialmente Trim e Group, bem como a necessidade de adaptação e treinamento para a utilização adequada da ferramenta.Ressalta-se que a presente contratação tem por finalidade assegurar a continuidade do licenciamento das ferramentas já utilizadas pela Administração, não contemplando serviços de treinamento, capacitação ou migração para uma nova plataforma. A eventual substituição demandaria providências adicionais não previstas no planejamento da contratação, com possíveis impactos na produtividade e na continuidade das atividades desenvolvidas pela unidade requisitante.Dessa forma, considerando as necessidades apresentadas pela área técnica e os resultados da avaliação realizada, permanecem mantidas as especificações constantes do Termo de Referência para os Itens 5 e 6, visando assegurar a continuidade dos serviços, preservar a produtividade dos profissionais e evitar custos adicionais com treinamento e migração de plataforma, em benefício da eficiência administrativa e da adequada utilização dos recursos públicos.Diante do exposto, CONHECE-SE da impugnação, por tempestiva, e, no mérito, NEGA-SE-LHE PROVIMENTO, mantendo-se inalteradas as disposições editalícias impugnadas.\nAnexo I (Número do Documento SEI)\n165783371\nData de Publicação\n25/09/2026",
+  "tipo": "ato",
+  "titulo": "RESPOSTA À IMPUGNAÇÃO AO EDITAL Pregão Eletrônico nº 925056-210/2026-SGMProcesso SEI nº 6011.2026/0002285-0Impugnante: LICITAPRO CONSULTORIA LTDAAssunto: Impugnação aos Itens 5 e 6 - AutoCAD e AutoCAD LTEm atenção à impugnação apresentada pela empresa LICITAPRO CONSULTORIA LTDA, em 21 de setembro de",
+  "unidade": "Departamento de Compras, Licitações e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Y-tj_qPNdZBvMYdJQCSVqN7D2N9L9AqPWT-ImWENCvEufiOwhGEblP6HxPefBubO7XQ-mCSBb49Gi4Y9R-6LGsKnT1AlO1hb0EEzcJmLLcsvFgYk3L6SLSIYfRix4L12",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata da fiscalização de um contrato milionário de câmeras de vigilância da cidade, com efeito real sobre o funcionamento desse sistema, mas sem ampliação nem mudança de regras.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura abriu processo para multar em R$ 14,5 mil a empresa que opera as câmeras integradas da cidade, porque elas ficaram fora do ar por mais de três milhões de minutos em agosto de 2026. A empresa poderá apresentar defesa em cinco dias úteis.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:56:05-03:00",
+  "data": "2026-09-16",
+  "documento": "165137980",
+  "edicao": "Ano 71 / 235 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "camera*",
+      "smart city"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-165137980",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Outras (NP) · doc. 165137980 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nProposta de Aplicação de Penalidade\nSíntese (Texto do Despacho)\nDespacho I - À vista dos elementos constantes do presente processo administrativo SEI nº 6029.2026/0018180-8, em especial o Ateste da fiscalização (SEI 164938444), os relatórios técnicos de indisponibilidade de equipamentos (SEI 164746232 e 164745263), o cálculo da penalidade deduzido pela Divisão de Orçamento e Finanças na Informação SMSU/CAF/DOF Nº 164924374, e acolhendo os fundamentos jurídicos exarados na Manifestação da Assessoria Jurídica desta Pasta (SMSU/AJ), DETERMINO A INSTAURAÇÃO DE PROCEDIMENTO PARA APURAÇÃO DE INFRAÇÃO CONTRATUAL E APLICAÇÃO DE PENALIDADE em face da Contratada, CONSÓRCIO SMART CITY SP, inscrita no CNPJ sob o nº 51.604.560/0001-96. II - A proposta punitiva decorre da constatação de que as câmeras integradas totalizaram 3.089.258 (três milhões, oitenta e nove mil, duzentos e cinquenta e oito) minutos off-line durante a execução dos serviços no mês de referência de agosto de 2026, caracterizando inexecução parcial do ajuste no importe de R$ 72.613,29 (diferença entre o valor mensal contratual de R$ 11.242.595,15 e o montante faturado/medido a contento de R$ 11.169.981,86), o que enseja a incidência da penalidade de multa prevista na cláusula 10.2.2 do Termo de Contrato nº 032/SMSU/2023 (20% sobre a parcela não executada), calculada provisoriamente em R$ 14.522,66 (quatorze mil, quinhentos e vinte e dois reais e sessenta e seis centavos). III - Fica intimada a empresa acerca da respectiva penalidade, para apresentação de defesa, se assim entender, no prazo de 5 (cinco) dias úteis, a contar da publicação deste despacho no Diário Oficial da Cidade de São Paulo ou do recebimento do e-mail a ser encaminhado à empresa, iniciando-se a contagem do prazo para manifestação da empresa a partir do que ocorrer por último., a contar da publicação desta decisão.\nAnexo I (Número do Documento SEI)\n165113482\nData de Publicação\n16/09/2026",
+  "tipo": "ato",
+  "titulo": "Despacho I - À vista dos elementos constantes do presente processo administrativo SEI nº 6029.2026/0018180-8, em especial o Ateste da fiscalização (SEI 164938444), os relatórios técnicos de indisponibilidade de equipamentos (SEI 164746232 e 164745263), o cálculo da penalidade deduzido pela Divisão d",
+  "unidade": "Setor de Publicação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Ba5mAokKAFgwZ3Pfzd6bsffj6AbTgrQBLSDEW-gwKFNZ6_Twnj9tbtraFPV7U-K6drhgCJh6gBI9hGMljoMAo7MmKQRJtGT40UjZaHl4ntAtUEPQ1bwANA2Ju0GEi8gQ",
+  "url_pdf": null,
+  "valor": null
+}

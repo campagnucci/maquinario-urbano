@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:00:15-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de um projeto de vigilância por câmeras e reconhecimento facial da prefeitura, e a decisão do TCM o suspende por falhas no edital.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município suspendeu a seleção de empresas para explorar, em parceria com a Prodam, um sistema de monitoramento e análise de imagens para a segurança pública. A suspensão vale até que o edital seja corrigido, porque havia regras técnicas diferentes entre si, incluindo o reconhecimento facial.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T15:55:41-03:00",
+  "data": "2026-09-10",
+  "documento": "164775159",
+  "edicao": "Ano 71 / 231 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam",
+      "reconhecimento facial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-164775159",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "[TCM] Despacho de Conselheiro · doc. 164775159 · Tribunal de Contas do Município",
+  "secao": "Atos do TCM-SP",
+  "status": "Publicado",
+  "subtipo": "[TCM] Despacho de Conselheiro",
+  "texto": "DESPACHO DO CONSELHEIRO RELATOR ROBERTO BRAGUIM\nProcesso TC/012810/2026\nInteressado(s): Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP S/A e Serget Mobilidade Viária Ltda.\nAssunto: Representação em face do Edital de Chamamento Público 1/2026 - Prodam-SP, cujo objeto é a seleção de pessoa jurídica de direito privado (empresas) que, em parceria com a PRODAM-SP S/A, possa explorar a oportunidade de negócio especificada no Anexo I - Monitoramento e Análise Avançada de Imagens para a Segurança Pública Municipal.\nNotificado(s): Diretor Presidente da PRODAM-SP - Francisco de Padovan Forbes, Comissão Especial para Seleção de Parceiro Privado da PRODAM-SP e SERGET MOBILIDADE VIÁRIA LTDA.\nAdvogado(s): Maria Esther Miwa Neves - OAB/SP 179.668\nObservações: Pede-se o uso das referências relevantes acima.\nTrata-se de Representação, com pedido liminar de suspensão do Certame, formulada por Serget Mobilidade Viária Ltda. em face do Chamamento Público nº 001/2026, promovido pela Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP S/A, no âmbito do Processo SEI nº 7010.2025/0013423-8, destinado à seleção de pessoa jurídica de direito privado para exploração, em parceria com a estatal, da oportunidade de negócio denominada “Monitoramento e Análise Avançada de Imagens para a Segurança Pública Municipal”, com fundamento na Lei Federal nº 13.303/2016.\nA Representante insurge-se contra atos supervenientes praticados após a impugnação administrativa apresentada em 1º de setembro de 2026, notadamente a decisão que conheceu e a acolheu parcialmente; a Terceira Retificação, publicada em 4 de setembro de 2026; a decisão de não recontar o prazo para recebimento das propostas; e a publicação do ato retificatório com redações alternativas e campo não preenchido em matérias técnicas relacionadas à Prova de Conceito.\nSustenta que a retificação modificou o Edital e cinco de seus anexos, alcançando a metodologia de classificação, a qualificação técnico-profissional, as regras da Prova de Conceito e o regime de exclusividade da futura parceria. Questiona, em particular, a ausência de reabertura do prazo final de 10 de setembro de 2026, sob o fundamento genérico de que as alterações não afetariam a formulação das propostas, apesar de terem sido promovidas a poucos dias da Sessão Pública.\nInstada a se manifestar em caráter preliminar, a Auditoria considerou improcedentes os questionamentos sobre a explicitação da fórmula de classificação, as alterações nas regras da Prova de Conceito e o regime de exclusividade. Todavia, reconheceu a procedência de dois pontos diretamente relacionados ao pedido cautelar: a alteração da qualificação técnico-profissional, que simplificou os requisitos e meios de comprovação da experiência e poderia afetar a participação de interessadas, circunstância que deveria ter ensejado reabertura do prazo; e a publicação da Terceira Retificação com campos em aberto e alternativas não definidas.\nQuanto à qualificação técnico-profissional, a Auditoria verificou que o texto anterior exigia currículo resumido com atestado ou declaração de experiência mínima de “X anos” na área e “Y anos” em projeto crítico análogo, ao passo que a versão retificada passou a exigir apenas currículo acompanhado de atestado ou declaração de experiência em projeto crítico análogo. Concluiu, preliminarmente, que a supressão de uma das experiências e do tempo mínimo, embora simplificadora, constitui mudança apta a repercutir na documentação e na participação de potenciais interessadas, tornando necessária a reabertura do prazo prevista no item 10.11 do Edital.\nA Área Técnica também confirmou que a Terceira Retificação foi publicada com a própria “Nota de elaboração”, segundo a qual os trechos entre colchetes dependiam de deliberação da Comissão e deveriam ser fechados antes da publicação. No requisito “Reconhecimento facial”, foram divulgadas duas redações alternativas — uma com limiar objetivo de confiança de 85% e outra com limiar declarado pela interessada —, enquanto o edital consolidado adotou parâmetro diverso, de 80%, gerando coexistência de critérios distintos para requisito obrigatório da Prova de Conceito. Verificou, ainda, que a Nota 1 do Anexo II anunciou padrões gerais de integração previamente divulgados, mas deixou de especificar protocolo, formato de payload, método de autenticação e demais parâmetros necessários ao preparo técnico.\nEm juízo de cognição sumária, os achados da Auditoria corroboram a plausibilidade das alegações nos pontos considerados procedentes. A modificação dos requisitos de qualificação técnico-profissional sem reabertura do prazo pode ter afetado a decisão de participar e a preparação documental das interessadas. De igual modo, a ausência de regra única sobre o limiar de confiança do reconhecimento facial e de definição concreta dos padrões de integração compromete o conhecimento prévio e uniforme das condições técnicas da Prova de Conceito, etapa de efeito eliminatório, contrariando a publicidade, a transparência, a segurança jurídica, a vinculação ao instrumento convocatório, a isonomia e o julgamento objetivo.\nDiante do exposto, na esteira da manifestação técnica, considerando a procedência preliminar dos apontamentos relativos à qualificação técnico-profissional e à publicação de ato retificatório inacabado, a relevância das regras afetadas e a necessidade de resguardar a competitividade, a isonomia entre os interessados e o interesse público, resta configurado o fumus boni iuris. O periculum in mora decorre da sessão pública designada para 10 de setembro de 2026 e do risco de recebimento, abertura ou avaliação de propostas elaboradas sob regras técnicas não uniformes ou após alteração capaz de repercutir na participação, razão pela qual vejo-me compelido, nesse momento, a DETERMINAR a suspensão “Ad Cautelam” da abertura do Chamamento Público nº 001/2026 - PRODAM-SP S/A, e no momento em que se encontra, com fundamento no artigo 196 do Regimento Interno deste Tribunal, de modo a evitar riscos e prejuízos ao Erário e a eventuais interessados.\nCom cópia do inteiro teor destes autos, encaminhe-se, com urgência, Ofício à Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP S/A, na pessoa de seu Diretor-Presidente, bem como à Comissão responsável pelo Chamamento Público nº 001/2026, para ciência e adoção imediata das medidas necessárias à suspensão do Certame, bem como para que, no prazo de 05 (cinco) dias, sejam prestados esclarecimentos e justificativas.\nDê-se ciência à Representante Serget Mobilidade Viária Ltda.\nPublique-se.",
+  "tipo": "ato",
+  "titulo": "Representação em face do Edital de Chamamento Público 1/2026 - Prodam-SP, cujo objeto é a seleção de pessoa jurídica de direito privado (empresas) que, em parceria com a PRODAM-SP S/A, possa explorar a oportunidade de negócio especificada no Anexo I - Monitoramento e Análise Avançada de Imagens para",
+  "unidade": "Unidade Técnica de Ofícios",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?CWxdSe1ORSPbJoaT12NvduhFlsVz7k0xGU_hPzvln-prIKmP2_X95NReWRVv6WBKruAIlRZH6GmQo4HgRdNYpRvhNEjunpMQSS0CUeW5XNE-Rx3HppuK_IEzZDWV7pSh",
+  "url_pdf": null,
+  "valor": null
+}
