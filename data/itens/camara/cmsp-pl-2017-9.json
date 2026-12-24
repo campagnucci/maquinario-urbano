@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "TONINHO PAIVA",
+    "MARIO COVAS NETO"
+  ],
+  "chave_splegis": "317920",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:49-03:00",
+  "data": "2017-01-10",
+  "desfecho": {
+    "data": "2025-05-29",
+    "situacao": "encerrado",
+    "texto": "Vetado"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "banco de dados"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2017-9",
+  "orgao_autor": "Toninho Paiva, Mario Covas Neto",
+  "referencia": "PL 9/2017",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A CRIAÇÃO DE BANCO DE DADOS DE ARMAZENAMENTO DE PERFIL GENÉTICO DE PESSOAS EM SITUAÇÃO DE RUA SEM DOCUMENTO DE IDENTIFICAÇÃO E FALECIDAS EM CONDIÇÃO DE INDIGENTE, NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A CRIAÇÃO DE BANCO DE DADOS DE ARMAZENAMENTO DE PERFIL GENÉTICO DE PESSOAS EM SITUAÇÃO DE RUA SEM DOCUMENTO DE IDENTIFICAÇÃO E FALECIDAS EM CONDIÇÃO DE INDIGENTE, NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0009-2017.pdf",
+  "valor": null
+}

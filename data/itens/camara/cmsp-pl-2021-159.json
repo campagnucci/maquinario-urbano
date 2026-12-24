@@ -1,0 +1,31 @@
+{
+  "autores": [
+    "FERNANDO HOLIDAY",
+    "MARLON LUZ"
+  ],
+  "chave_splegis": "390253",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:58-03:00",
+  "data": "2021-03-15",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2021-159",
+  "orgao_autor": "Fernando Holiday, Marlon Luz",
+  "referencia": "PL 159/2021",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispensa os motoristas cadastrados junto às Operadoras de Tecnologia de Transporte Credenciadas – OTTCs do pagamento da tarifa do estacionamento rotativo pago ZONA AZUL, pelo período de 30 (trinta) minutos por dia.",
+  "tipo": "pl",
+  "titulo": "Dispensa os motoristas cadastrados junto às Operadoras de Tecnologia de Transporte Credenciadas – OTTCs do pagamento da tarifa do estacionamento rotativo pago ZONA AZUL, pelo período de 30 (trinta) minutos por dia.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0159-2021.pdf",
+  "valor": null
+}

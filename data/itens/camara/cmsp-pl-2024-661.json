@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "MARLON LUZ"
+  ],
+  "chave_splegis": "482624",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:46-03:00",
+  "data": "2024-09-05",
+  "desfecho": {
+    "data": "2025-01-17",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "plataformas digitais",
+      "digitais"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2024-661",
+  "orgao_autor": "Marlon Luz",
+  "referencia": "PL 661/2024",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui Campanha Permanente de Combate a “Perfis Falsos e Contas Fakes” em plataformas digitais voltadas ao transporte remunerado individual de passageiros e, dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Institui Campanha Permanente de Combate a “Perfis Falsos e Contas Fakes” em plataformas digitais voltadas ao transporte remunerado individual de passageiros e, dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0661-2024.pdf",
+  "valor": null
+}

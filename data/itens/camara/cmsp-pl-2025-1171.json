@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "PROFESSOR TONINHO VESPOLI"
+  ],
+  "chave_splegis": "529472",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:35-03:00",
+  "data": "2025-10-01",
+  "desfecho": {
+    "data": "2026-09-22",
+    "situacao": "encerrado",
+    "texto": "Passou a tramitar junto com outro projeto (apensado)"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "digitais"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2025-1171",
+  "orgao_autor": "Professor Toninho Vespoli",
+  "referencia": "PL 1171/2025",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui o Marco Municipal de Proteção de Crianças e Adolescentes em Ambientes Digitais no Município de São Paulo e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Institui o Marco Municipal de Proteção de Crianças e Adolescentes em Ambientes Digitais no Município de São Paulo e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL1171-2025.pdf",
+  "valor": null
+}

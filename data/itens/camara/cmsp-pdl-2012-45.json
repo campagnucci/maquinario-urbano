@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "ADILSON AMADEU"
+  ],
+  "chave_splegis": "296831",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:44-03:00",
+  "data": "2012-05-16",
+  "desfecho": {
+    "data": "2012-08-15",
+    "situacao": "norma",
+    "texto": "Virou o Decreto Legislativo nº 62/2012"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pdl-2012-45",
+  "orgao_autor": "Adilson Amadeu",
+  "referencia": "PDL 45/2012",
+  "status": "aprovado",
+  "subtipo": "Projeto de Decreto Legislativo",
+  "texto": "CONCEDE SALVA DE PRATA AO SINDICATO DOS TRABALHADORES EM PROCESSAMENTOS DE DADOS E TECNOLOGIA DA INFORMAÇÃO DO ESTADO DE SÃO PAULO - SINDPD. *** SESSÃO SOLENE DE ENTREGA REALIZADA EM 21/08/2012 ÀS 18h NA AVENIDA ANGÉLICA, 35 NO BAIRRO DE SANTA CECÍLIA***",
+  "tipo": "pl",
+  "titulo": "CONCEDE SALVA DE PRATA AO SINDICATO DOS TRABALHADORES EM PROCESSAMENTOS DE DADOS E TECNOLOGIA DA INFORMAÇÃO DO ESTADO DE SÃO PAULO - SINDPD. *** SESSÃO SOLENE DE ENTREGA REALIZADA EM 21/08/2012 ÀS 18h NA AVENIDA ANGÉLICA, 35 NO BAIRRO DE SANTA CECÍLIA***",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PDL0045-2012.pdf",
+  "valor": null
+}

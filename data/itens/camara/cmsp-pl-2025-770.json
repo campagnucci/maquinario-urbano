@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "RICARDO TEIXEIRA",
+    "SIMONE GANEM"
+  ],
+  "chave_splegis": "520652",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:35-03:00",
+  "data": "2025-07-04",
+  "desfecho": {
+    "data": "2026-07-17",
+    "situacao": "encerrado",
+    "texto": "Passou a tramitar junto com outro projeto (apensado)"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2025-770",
+  "orgao_autor": "Ricardo Teixeira, Simone Ganem",
+  "referencia": "PL 770/2025",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui a \"Sala Azul\" no âmbito do Município de São Paulo, como espaço sensorial de acolhimento, descompressão e acessibilidade para pessoas com Transtorno do Espectro Autista (TEA) e outras neurodivergências, em equipamentos públicos e privados com relevante circulação, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Institui a \"Sala Azul\" no âmbito do Município de São Paulo, como espaço sensorial de acolhimento, descompressão e acessibilidade para pessoas com Transtorno do Espectro Autista (TEA) e outras neurodivergências, em equipamentos públicos e privados com relevante circulação, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0770-2025.pdf",
+  "valor": null
+}

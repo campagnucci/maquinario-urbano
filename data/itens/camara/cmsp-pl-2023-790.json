@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "JORGE WILSON FILHO"
+  ],
+  "chave_splegis": "465173",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:52-03:00",
+  "data": "2023-12-21",
+  "desfecho": {
+    "data": "2024-05-23",
+    "situacao": "encerrado",
+    "texto": "Passou a tramitar junto com outro projeto (apensado)"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2023-790",
+  "orgao_autor": "Jorge Wilson Filho",
+  "referencia": "PL 790/2023",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a obrigatoriedade de instalação de sensor de presença nos veículos utilizados para o transporte escolar de alunos, com até 12 (doze) anos, no Município de São Paulo, e dá outras providências",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a obrigatoriedade de instalação de sensor de presença nos veículos utilizados para o transporte escolar de alunos, com até 12 (doze) anos, no Município de São Paulo, e dá outras providências",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0790-2023.pdf",
+  "valor": null
+}

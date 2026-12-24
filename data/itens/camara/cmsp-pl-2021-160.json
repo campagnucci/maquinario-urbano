@@ -1,0 +1,32 @@
+{
+  "autores": [
+    "BRUNO COVAS"
+  ],
+  "chave_splegis": "390269",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:58-03:00",
+  "data": "2021-03-15",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2021-160",
+  "orgao_autor": "Bruno Covas",
+  "referencia": "PL 160/2021",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a concessão administrativa de uso à PRODAM - Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo de área municipal localizada na Rua Pedro de Toledo, nº 983, Distrito de Vila Mariana.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a concessão administrativa de uso à PRODAM - Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo de área municipal localizada na Rua Pedro de Toledo, nº 983, Distrito de Vila Mariana.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0160-2021.pdf",
+  "valor": null
+}

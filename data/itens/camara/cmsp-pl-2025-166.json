@@ -1,0 +1,32 @@
+{
+  "autores": [
+    "KENJI ITO"
+  ],
+  "chave_splegis": "500434",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:35-03:00",
+  "data": "2025-02-17",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "camera*",
+      "Smart Sampa",
+      "vigilancia"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2025-166",
+  "orgao_autor": "Kenji Ito",
+  "referencia": "PL 166/2025",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre critérios para a instalação de câmeras de vigilância em logradouros públicos no âmbito do Programa Smart Sampa.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre critérios para a instalação de câmeras de vigilância em logradouros públicos no âmbito do Programa Smart Sampa.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0166-2025.pdf",
+  "valor": null
+}

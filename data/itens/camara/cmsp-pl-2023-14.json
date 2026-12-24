@@ -1,0 +1,36 @@
+{
+  "autores": [
+    "JANAÍNA LIMA",
+    "THAMMY MIRANDA"
+  ],
+  "chave_splegis": "437722",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:51-03:00",
+  "data": "2023-01-27",
+  "desfecho": {
+    "data": "2025-01-17",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "internet",
+      "tablet*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2023-14",
+  "orgao_autor": "Janaína Lima, Thammy Miranda",
+  "referencia": "PL 14/2023",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Autoriza o Poder Executivo a doar “tablets” e respectivos “chips” de “internet” aos alunos da rede pública municipal de ensino do Município de São Paulo, como parte do material didático.",
+  "tipo": "pl",
+  "titulo": "Autoriza o Poder Executivo a doar “tablets” e respectivos “chips” de “internet” aos alunos da rede pública municipal de ensino do Município de São Paulo, como parte do material didático.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0014-2023.pdf",
+  "valor": null
+}

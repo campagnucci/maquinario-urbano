@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "LUCAS PAVANATO"
+  ],
+  "chave_splegis": "498684",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:35-03:00",
+  "data": "2025-02-04",
+  "desfecho": {
+    "data": "2025-12-17",
+    "situacao": "encerrado",
+    "texto": "Passou a tramitar junto com outro projeto (apensado)"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2025-73",
+  "orgao_autor": "Lucas Pavanato",
+  "referencia": "PL 73/2025",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre o sistema de voucher para pacientes com diabetes tipo 1, destinado à aquisição de sensor de monitoramento contínuo de glicose.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre o sistema de voucher para pacientes com diabetes tipo 1, destinado à aquisição de sensor de monitoramento contínuo de glicose.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0073-2025.pdf",
+  "valor": null
+}

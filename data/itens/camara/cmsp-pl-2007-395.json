@@ -1,0 +1,36 @@
+{
+  "autores": [
+    "MARA GABRILLI",
+    "RICARDO TEIXEIRA"
+  ],
+  "chave_splegis": "229313",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:27-03:00",
+  "data": "2007-05-29",
+  "desfecho": {
+    "data": "2025-03-13",
+    "situacao": "encerrado",
+    "texto": "Vetado"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "computador*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2007-395",
+  "orgao_autor": "Mara Gabrilli, Ricardo Teixeira",
+  "referencia": "PL 395/2007",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "TORNA OBRIGATÓRIO NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO A ADAPTAÇÃO DE COMPUTADOR PARA UTILIZAÇÃO DE PESSOA COM DEFICIÊNCIA VISUAL EM LAN HOUSES, CYBER CAFÉS E ESTABELECIMENTOS SIMILARES, OU AINDA QUAISQUER ESTABELECIMENTOS QUE DISPONIBILIZEM UM NÚMERO SUPERIOR A QUATRO COMPUTADORES, MESMO QUE SUA ATIVIDADE FIM NÃO SEJA RELACIONADA A OBTENÇÃO DE LUCRO POR MEIO DA INFORMÁTICA.",
+  "tipo": "pl",
+  "titulo": "TORNA OBRIGATÓRIO NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO A ADAPTAÇÃO DE COMPUTADOR PARA UTILIZAÇÃO DE PESSOA COM DEFICIÊNCIA VISUAL EM LAN HOUSES, CYBER CAFÉS E ESTABELECIMENTOS SIMILARES, OU AINDA QUAISQUER ESTABELECIMENTOS QUE DISPONIBILIZEM UM NÚMERO SUPERIOR A QUATRO COMPUTADORES, MESMO QUE SUA ATIVIDADE FIM NÃO SEJA RELACIONADA A OBTENÇÃO DE LUCRO POR MEIO DA INFORMÁTICA.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0395-2007.pdf",
+  "valor": null
+}

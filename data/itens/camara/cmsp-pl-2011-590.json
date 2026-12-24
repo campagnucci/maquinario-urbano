@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "AURÉLIO MIGUEL"
+  ],
+  "chave_splegis": "287317",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:55-03:00",
+  "data": "2011-12-08",
+  "desfecho": {
+    "data": "2017-01-19",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "camera*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2011-590",
+  "orgao_autor": "Aurélio Miguel",
+  "referencia": "PL 590/2011",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "VISA REGULAR NO MUNICÍPIO DE SÃO PAULO A COLOCAÇÃO, EXPLORAÇÃO E FUNCIONAMENTO DE CÂMERAS DE SEGURANÇA NAS RUAS, AVENIDAS E DEMAIS LOGRADOUROS PÚBLICOS, ACRESCENTANDO PARÁGRAFOS TERCEIRO, QUARTO E QUINTO AO ARTIGO 7º, DA LEI 15.465, DE 18 DE OUTUBRO DE 2011.",
+  "tipo": "pl",
+  "titulo": "VISA REGULAR NO MUNICÍPIO DE SÃO PAULO A COLOCAÇÃO, EXPLORAÇÃO E FUNCIONAMENTO DE CÂMERAS DE SEGURANÇA NAS RUAS, AVENIDAS E DEMAIS LOGRADOUROS PÚBLICOS, ACRESCENTANDO PARÁGRAFOS TERCEIRO, QUARTO E QUINTO AO ARTIGO 7º, DA LEI 15.465, DE 18 DE OUTUBRO DE 2011.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0590-2011.pdf",
+  "valor": null
+}

@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "RICARDO NUNES"
+  ],
+  "chave_splegis": "395775",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:58-03:00",
+  "data": "2021-06-01",
+  "desfecho": {
+    "data": "2022-01-11",
+    "situacao": "norma",
+    "texto": "Virou a Lei nº 17.733/2022"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "telecomunica*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2021-347",
+  "orgao_autor": "Ricardo Nunes",
+  "referencia": "PL 347/2021",
+  "status": "aprovado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre o licenciamento de estação rádio-base, estação rádio-base móvel e estação rádio-base de pequeno porte destinados à operação de serviços de telecomunicações no Município de São Paulo.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre o licenciamento de estação rádio-base, estação rádio-base móvel e estação rádio-base de pequeno porte destinados à operação de serviços de telecomunicações no Município de São Paulo.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0347-2021.pdf",
+  "valor": null
+}

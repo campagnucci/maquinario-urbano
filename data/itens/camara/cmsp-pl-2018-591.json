@@ -1,0 +1,31 @@
+{
+  "autores": [
+    "AURÉLIO NOMURA",
+    "JAIR TATTO"
+  ],
+  "chave_splegis": "348981",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:45-03:00",
+  "data": "2018-11-05",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2018-591",
+  "orgao_autor": "Aurélio Nomura, Jair Tatto",
+  "referencia": "PL 591/2018",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A INSTALAÇÃO DE SENSORES NOS SEMÁFOROS DO MUNICÍPIO DE SÃO PAULO, PARA AUMENTAR O TEMPO DE TRAVESSIA DOS IDOSOS, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A INSTALAÇÃO DE SENSORES NOS SEMÁFOROS DO MUNICÍPIO DE SÃO PAULO, PARA AUMENTAR O TEMPO DE TRAVESSIA DOS IDOSOS, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0591-2018.pdf",
+  "valor": null
+}

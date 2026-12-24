@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "JAIR TATTO"
+  ],
+  "chave_splegis": "354261",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:39-03:00",
+  "data": "2019-10-09",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "computador*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2019-677",
+  "orgao_autor": "Jair Tatto",
+  "referencia": "PL 677/2019",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "TORNA OBRIGATÓRIA A PUBLICAÇÃO NO SITE DA SECRETARIA MUNICIPAL DA SEGURANÇA URBANA DA PREFEITURA DA CIDADE DE SÃO PAULO, NA REDE MUNDIAL DE COMPUTADORES, AS ESTATÍSTICAS DAS OCORRÊNCIAS REALIZADAS PELA GUARDA CIVIL MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "TORNA OBRIGATÓRIA A PUBLICAÇÃO NO SITE DA SECRETARIA MUNICIPAL DA SEGURANÇA URBANA DA PREFEITURA DA CIDADE DE SÃO PAULO, NA REDE MUNDIAL DE COMPUTADORES, AS ESTATÍSTICAS DAS OCORRÊNCIAS REALIZADAS PELA GUARDA CIVIL MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0677-2019.pdf",
+  "valor": null
+}

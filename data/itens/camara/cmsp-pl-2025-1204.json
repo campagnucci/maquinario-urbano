@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "CELSO GIANNAZI"
+  ],
+  "chave_splegis": "530103",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:35-03:00",
+  "data": "2025-10-07",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "internet"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2025-1204",
+  "orgao_autor": "Celso Giannazi",
+  "referencia": "PL 1204/2025",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Trata da disponibilização, pelo Poder Executivo, no projeto de lei com proposta de atualização da Planta Genérica de Valores – PGV, em sítio de internet, de simulador dos valores propostos para cada número do cadastro de contribuinte imobiliário.",
+  "tipo": "pl",
+  "titulo": "Trata da disponibilização, pelo Poder Executivo, no projeto de lei com proposta de atualização da Planta Genérica de Valores – PGV, em sítio de internet, de simulador dos valores propostos para cada número do cadastro de contribuinte imobiliário.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL1204-2025.pdf",
+  "valor": null
+}

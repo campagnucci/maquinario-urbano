@@ -1,0 +1,31 @@
+{
+  "autores": [
+    "PROFESSOR TONINHO VESPOLI",
+    "KEIT LIMA"
+  ],
+  "chave_splegis": "444480",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:51-03:00",
+  "data": "2023-04-10",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2023-169",
+  "orgao_autor": "Professor Toninho Vespoli, Keit Lima",
+  "referencia": "PL 169/2023",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Cria a Política Municipal de monitoramento da qualidade do ar por meio de sensores de baixo custo e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Cria a Política Municipal de monitoramento da qualidade do ar por meio de sensores de baixo custo e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0169-2023.pdf",
+  "valor": null
+}

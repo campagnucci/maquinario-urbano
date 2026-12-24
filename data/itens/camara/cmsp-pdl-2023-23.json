@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "CAMILO CRISTÓFARO"
+  ],
+  "chave_splegis": "444237",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:51-03:00",
+  "data": "2023-04-06",
+  "desfecho": {
+    "data": "2023-06-27",
+    "situacao": "norma",
+    "texto": "Virou o Decreto Legislativo nº 29/2023"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pdl-2023-23",
+  "orgao_autor": "Camilo Cristófaro",
+  "referencia": "PDL 23/2023",
+  "status": "aprovado",
+  "subtipo": "Projeto de Decreto Legislativo",
+  "texto": "Dispõe sobre outorga de Salva de Prata em homenagem a AMABR Associação dos Motofretistas de Aplicativos e Autônomos do Brasil LTDA.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre outorga de Salva de Prata em homenagem a AMABR Associação dos Motofretistas de Aplicativos e Autônomos do Brasil LTDA.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PDL0023-2023.pdf",
+  "valor": null
+}

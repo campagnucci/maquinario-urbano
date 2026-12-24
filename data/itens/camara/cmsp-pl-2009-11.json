@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "ALFREDINHO"
+  ],
+  "chave_splegis": "255625",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:05-03:00",
+  "data": "2009-01-28",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "bilhete unico"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2009-11",
+  "orgao_autor": "Alfredinho",
+  "referencia": "PL 11/2009",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "CONCEDE O DIREITO DE PAGAMENTO DE MEIA TARIFA AOS PROFESSORES NOS SERVIÇOS DE TRANSPORTE COLETIVO MUNICIPAL DE PASSAGEIROS POR ÔNIBUS DO MUNICÍPIO DE SÃO PAULO, ATRAVÉS DA CRIAÇÃO DO \"BILHETE ÚNICO PROFESSOR\".",
+  "tipo": "pl",
+  "titulo": "CONCEDE O DIREITO DE PAGAMENTO DE MEIA TARIFA AOS PROFESSORES NOS SERVIÇOS DE TRANSPORTE COLETIVO MUNICIPAL DE PASSAGEIROS POR ÔNIBUS DO MUNICÍPIO DE SÃO PAULO, ATRAVÉS DA CRIAÇÃO DO \"BILHETE ÚNICO PROFESSOR\".",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0011-2009.pdf",
+  "valor": null
+}

@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "DALTON SILVANO"
+  ],
+  "chave_splegis": "309823",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:04-03:00",
+  "data": "2014-07-07",
+  "desfecho": {
+    "data": "2025-05-22",
+    "situacao": "encerrado",
+    "texto": "Vetado"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "camera*",
+      "internet"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2014-343",
+  "orgao_autor": "Dalton Silvano",
+  "referencia": "PL 343/2014",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DOS HOTÉIS E TODOS OS ESTABELECIMENTOS E LOCAIS SIMILARES QUE OFERECEM OS SERVIÇOS DE HOSPEDAGEM PARA CÃES E GATOS INSTALADOS NA CIDADE DE SÃO PAULO, A INSTALAREM SISTEMAS DE GRAVAÇÃO POR CÂMERAS DE VÍDEO E DISPONIBILIZAR OS SERVIÇOS CONECTADAS A INTERNET ONLINE, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DOS HOTÉIS E TODOS OS ESTABELECIMENTOS E LOCAIS SIMILARES QUE OFERECEM OS SERVIÇOS DE HOSPEDAGEM PARA CÃES E GATOS INSTALADOS NA CIDADE DE SÃO PAULO, A INSTALAREM SISTEMAS DE GRAVAÇÃO POR CÂMERAS DE VÍDEO E DISPONIBILIZAR OS SERVIÇOS CONECTADAS A INTERNET ONLINE, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0343-2014.pdf",
+  "valor": null
+}

@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "MARLON LUZ"
+  ],
+  "chave_splegis": "401730",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:58-03:00",
+  "data": "2021-08-20",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2021-547",
+  "orgao_autor": "Marlon Luz",
+  "referencia": "PL 547/2021",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "\"Determina a obrigatoriedade de cadastro para utilização dos serviços de transporte por aplicativo nas OTTC's, regulamenta o respectivo cadastro de usuários de plataformas e dá outras providências.\"",
+  "tipo": "pl",
+  "titulo": "\"Determina a obrigatoriedade de cadastro para utilização dos serviços de transporte por aplicativo nas OTTC's, regulamenta o respectivo cadastro de usuários de plataformas e dá outras providências.\"",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0547-2021.pdf",
+  "valor": null
+}

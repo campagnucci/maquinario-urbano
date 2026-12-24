@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "MARLON LUZ"
+  ],
+  "chave_splegis": "482623",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:46-03:00",
+  "data": "2024-09-05",
+  "desfecho": {
+    "data": "2025-01-23",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "aplicativo*",
+      "entregador*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2024-660",
+  "orgao_autor": "Marlon Luz",
+  "referencia": "PL 660/2024",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Autoriza o Executivo Municipal a instalar rastreadores veiculares em veículos utilizados por motoristas de aplicativos e entregadores que prestam serviços cadastrados junto a OTTC’s e, dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Autoriza o Executivo Municipal a instalar rastreadores veiculares em veículos utilizados por motoristas de aplicativos e entregadores que prestam serviços cadastrados junto a OTTC’s e, dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0660-2024.pdf",
+  "valor": null
+}

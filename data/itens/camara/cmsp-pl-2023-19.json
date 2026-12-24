@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "CAMILO CRISTÓFARO",
+    "JANAÍNA LIMA"
+  ],
+  "chave_splegis": "437759",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:51-03:00",
+  "data": "2023-02-01",
+  "desfecho": {
+    "data": "2023-04-14",
+    "situacao": "encerrado",
+    "texto": "Retirado pelo autor"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "camera*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2023-19",
+  "orgao_autor": "Camilo Cristófaro, Janaína Lima",
+  "referencia": "PL 19/2023",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a política de monitoramento de segurança por câmeras nos centros de educação infantil, da rede pública direta e parceira, do Município de São Paulo.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a política de monitoramento de segurança por câmeras nos centros de educação infantil, da rede pública direta e parceira, do Município de São Paulo.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0019-2023.pdf",
+  "valor": null
+}

@@ -26,6 +26,7 @@ from .common import ErroColeta, agora_sp, caminho_item, data_iso, gravar_json, h
 MOTIVOS = [
     ("LEGISLATURA", "Arquivado no fim da legislatura"),
     ("ILEGALIDADE", "Arquivado por ilegalidade"),
+    ("CONTRARIO NO MERITO", "Arquivado por pareceres contrários das comissões"),
     ("RETIRADO", "Retirado pelo autor"),
     ("VETO TOTAL", "Vetado"),
     ("REJEITADO", "Rejeitado"),

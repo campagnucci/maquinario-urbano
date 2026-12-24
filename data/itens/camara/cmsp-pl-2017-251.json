@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "RICARDO TEIXEIRA"
+  ],
+  "chave_splegis": "331186",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:50-03:00",
+  "data": "2017-04-18",
+  "desfecho": {
+    "data": "2017-09-19",
+    "situacao": "encerrado",
+    "texto": "Retirado pelo autor"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2017-251",
+  "orgao_autor": "Ricardo Teixeira",
+  "referencia": "PL 251/2017",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A AUTORIZAÇÃO DA SUSPENSÃO DE RODÍZIO DOS VEÍCULOS CADASTRADOS NOS APLICATIVOS DE TRANSPORTE INDIVIDUAL DE PASSAGEIROS NOS DIAS DE PARALISAÇÃO DO SISTEMA DE TRANSPORTE PÚBLICO, EM SITUAÇÕES DE GREVE E DURANTE O RODÍZIO MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A AUTORIZAÇÃO DA SUSPENSÃO DE RODÍZIO DOS VEÍCULOS CADASTRADOS NOS APLICATIVOS DE TRANSPORTE INDIVIDUAL DE PASSAGEIROS NOS DIAS DE PARALISAÇÃO DO SISTEMA DE TRANSPORTE PÚBLICO, EM SITUAÇÕES DE GREVE E DURANTE O RODÍZIO MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0251-2017.pdf",
+  "valor": null
+}

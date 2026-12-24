@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "SALOMÃO PEREIRA",
+    "RODOLFO DESPACHANTE"
+  ],
+  "chave_splegis": "311735",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:59-03:00",
+  "data": "2015-03-30",
+  "desfecho": {
+    "data": "2017-01-03",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "camera*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2015-128",
+  "orgao_autor": "Salomão Pereira, Rodolfo Despachante",
+  "referencia": "PL 128/2015",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A REGULAMENTAÇÃO DE CÂMERAS DE SEGURANÇA NO SERVIÇO DE TRANSPORTE INDIVIDUAL DE PASSAGEIROS (TÁXI) NO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A REGULAMENTAÇÃO DE CÂMERAS DE SEGURANÇA NO SERVIÇO DE TRANSPORTE INDIVIDUAL DE PASSAGEIROS (TÁXI) NO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0128-2015.pdf",
+  "valor": null
+}

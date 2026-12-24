@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "ANDRÉ SOUZA"
+  ],
+  "chave_splegis": "522248",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:35-03:00",
+  "data": "2025-08-11",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2025-899",
+  "orgao_autor": "André Souza",
+  "referencia": "PL 899/2025",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui o Programa “Tecnologia de Quebrada” no Município de São Paulo, voltado à formação de jovens em tecnologias sociais aplicadas à realidade urbana, com foco em inclusão, geração de renda e desenvolvimento local.",
+  "tipo": "pl",
+  "titulo": "Institui o Programa “Tecnologia de Quebrada” no Município de São Paulo, voltado à formação de jovens em tecnologias sociais aplicadas à realidade urbana, com foco em inclusão, geração de renda e desenvolvimento local.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0899-2025.pdf",
+  "valor": null
+}

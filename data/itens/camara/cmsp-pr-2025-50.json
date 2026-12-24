@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "JOÃO JORGE",
+    "JANAINA PASCHOAL"
+  ],
+  "chave_splegis": "510860",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:35-03:00",
+  "data": "2025-04-22",
+  "desfecho": {
+    "data": "2026-04-01",
+    "situacao": "norma",
+    "texto": "Virou a Resolução nº 4/2026"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pr-2025-50",
+  "orgao_autor": "João Jorge, Janaina Paschoal",
+  "referencia": "PR 50/2025",
+  "status": "aprovado",
+  "subtipo": "Projeto de Resolução",
+  "texto": "Dispõe sobre a criação, no âmbito da Câmara Municipal de São Paulo, da Frente Parlamentar para análise dos impactos da Inteligência Artificial (I.A.) e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a criação, no âmbito da Câmara Municipal de São Paulo, da Frente Parlamentar para análise dos impactos da Inteligência Artificial (I.A.) e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PR0050-2025.pdf",
+  "valor": null
+}

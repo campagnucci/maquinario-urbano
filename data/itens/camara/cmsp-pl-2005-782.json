@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "ATTILA RUSSOMANNO"
+  ],
+  "chave_splegis": "215243",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:36-03:00",
+  "data": "2005-12-01",
+  "desfecho": {
+    "data": "2011-07-11",
+    "situacao": "norma",
+    "texto": "Virou a Lei nº 15.407/2011"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "vigilancia"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2005-782",
+  "orgao_autor": "Attila Russomanno",
+  "referencia": "PL 782/2005",
+  "status": "aprovado",
+  "subtipo": "Projeto de Lei",
+  "texto": "CRIA O PROGRAMA MUNICIPAL DE VIGILANCIA NUTRICIONAL E ORIENTAÇÃO ALIMENTAR; ESTABELECE A NOTIFICAÇÃO COMPULSÓRIA DA DESNUTRIÇÃO - PROTEICA - DEP, PRIMÁRIA E DÁ OUTRAS PROVIDÊNCIAS",
+  "tipo": "pl",
+  "titulo": "CRIA O PROGRAMA MUNICIPAL DE VIGILANCIA NUTRICIONAL E ORIENTAÇÃO ALIMENTAR; ESTABELECE A NOTIFICAÇÃO COMPULSÓRIA DA DESNUTRIÇÃO - PROTEICA - DEP, PRIMÁRIA E DÁ OUTRAS PROVIDÊNCIAS",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0782-2005.pdf",
+  "valor": null
+}

@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "MARTA COSTA",
+    "MARA GABRILLI"
+  ],
+  "chave_splegis": "263250",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:05-03:00",
+  "data": "2009-11-05",
+  "desfecho": {
+    "data": "2017-01-19",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "manutencao de sistema*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2009-707",
+  "orgao_autor": "Marta Costa, Mara Gabrilli",
+  "referencia": "PL 707/2009",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DETERMINA OBSERVÂNCIA DOS PARÂMETROS DE SEGURANÇA ESTABELECI DOS PARA A CONSTRUÇÃO E MANUTENÇÃO DE SISTEMAS DE CIRCULAÇÃO E TRATAMENTO DE ÁGUA DE PISCINAS.",
+  "tipo": "pl",
+  "titulo": "DETERMINA OBSERVÂNCIA DOS PARÂMETROS DE SEGURANÇA ESTABELECI DOS PARA A CONSTRUÇÃO E MANUTENÇÃO DE SISTEMAS DE CIRCULAÇÃO E TRATAMENTO DE ÁGUA DE PISCINAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0707-2009.pdf",
+  "valor": null
+}

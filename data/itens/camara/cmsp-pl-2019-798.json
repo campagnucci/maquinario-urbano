@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "QUITO FORMIGA"
+  ],
+  "chave_splegis": "354869",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:39-03:00",
+  "data": "2019-11-26",
+  "desfecho": {
+    "data": "2021-01-30",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "bilhete unico"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2019-798",
+  "orgao_autor": "Quito Formiga",
+  "referencia": "PL 798/2019",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "INSTITUI DISPONIBILIZAÇÃO DE PONTOS DE RECARGA E VALIDAÇÃO DE CRÉDITOS DO BILHETE ÚNICO EM CENTROS UNIVERSITÁRIOS",
+  "tipo": "pl",
+  "titulo": "INSTITUI DISPONIBILIZAÇÃO DE PONTOS DE RECARGA E VALIDAÇÃO DE CRÉDITOS DO BILHETE ÚNICO EM CENTROS UNIVERSITÁRIOS",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0798-2019.pdf",
+  "valor": null
+}

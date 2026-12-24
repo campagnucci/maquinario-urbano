@@ -1,0 +1,49 @@
+{
+  "autores": [
+    "CARLOS BEZERRA JR.",
+    "FABIO RIVA",
+    "GILBERTO NASCIMENTO",
+    "ISAC FÉLIX",
+    "JOÃO JORGE",
+    "ELY TERUEL",
+    "SANSÃO PEREIRA",
+    "THAMMY MIRANDA",
+    "MARCELO MESSIAS",
+    "CRIS MONTEIRO",
+    "ADRILLES JORGE",
+    "PASTORA SANDRA ALVES",
+    "ANA CAROLINA OLIVEIRA",
+    "GABRIEL ABREU",
+    "SILVINHO LEITE",
+    "ANDRÉ SOUZA"
+  ],
+  "chave_splegis": "507255",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:35-03:00",
+  "data": "2025-03-31",
+  "desfecho": {
+    "data": "2025-09-29",
+    "situacao": "norma",
+    "texto": "Virou a Lei nº 18.306/2025"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2025-369",
+  "orgao_autor": "Carlos Bezerra Jr., Fabio Riva, Gilberto Nascimento, Isac Félix, João Jorge, Ely Teruel, Sansão Pereira, Thammy Miranda, Marcelo Messias, Cris Monteiro, Adrilles Jorge, Pastora Sandra Alves, Ana Carolina Oliveira, Gabriel Abreu, Silvinho Leite, André Souza",
+  "referencia": "PL 369/2025",
+  "status": "aprovado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a distribuição, pelo Sistema Único de Saúde, de sensor medidor contínuo de glicose para crianças entre 4 e 12 anos portadores de diabetes matriculadas na Rede Pública de Ensino do Município de São Paulo.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a distribuição, pelo Sistema Único de Saúde, de sensor medidor contínuo de glicose para crianças entre 4 e 12 anos portadores de diabetes matriculadas na Rede Pública de Ensino do Município de São Paulo.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0369-2025.pdf",
+  "valor": null
+}

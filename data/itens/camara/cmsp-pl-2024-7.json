@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "RICARDO TEIXEIRA"
+  ],
+  "chave_splegis": "465583",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:46-03:00",
+  "data": "2024-01-15",
+  "desfecho": {
+    "data": "2025-01-23",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "reconhecimento facial",
+      "biometri*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2024-7",
+  "orgao_autor": "Ricardo Teixeira",
+  "referencia": "PL 7/2024",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui, no Munícipio de São Paulo, a necessidade da criação de uma Lei que prevê a instalação de catracas em todas as escolas da rede municipal, que façam o reconhecimento facial e biometria dos alunos matriculados desde a educação infantil, até o 9º ano do ensino fundamental.",
+  "tipo": "pl",
+  "titulo": "Institui, no Munícipio de São Paulo, a necessidade da criação de uma Lei que prevê a instalação de catracas em todas as escolas da rede municipal, que façam o reconhecimento facial e biometria dos alunos matriculados desde a educação infantil, até o 9º ano do ensino fundamental.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0007-2024.pdf",
+  "valor": null
+}

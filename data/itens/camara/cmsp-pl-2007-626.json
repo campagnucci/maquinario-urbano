@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "POLICE"
+  ],
+  "chave_splegis": "234025",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:27-03:00",
+  "data": "2007-09-17",
+  "desfecho": {
+    "data": "2008-01-14",
+    "situacao": "norma",
+    "texto": "Virou a Lei nº 14.668/2008"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2007-626",
+  "orgao_autor": "Police",
+  "referencia": "PL 626/2007",
+  "status": "aprovado",
+  "subtipo": "Projeto de Lei",
+  "texto": "INSTITUI A POLÍTICA E O SISTEMA MUNICIPAL DE INCLUSÃO DIGITAL E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "INSTITUI A POLÍTICA E O SISTEMA MUNICIPAL DE INCLUSÃO DIGITAL E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0626-2007.pdf",
+  "valor": null
+}

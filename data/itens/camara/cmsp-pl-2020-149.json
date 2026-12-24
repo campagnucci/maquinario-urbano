@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "AURÉLIO NOMURA",
+    "GILBERTO NATALINI"
+  ],
+  "chave_splegis": "356174",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:03-03:00",
+  "data": "2020-03-17",
+  "desfecho": {
+    "data": "2025-01-21",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2020-149",
+  "orgao_autor": "Aurélio Nomura, Gilberto Natalini",
+  "referencia": "PL 149/2020",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A CRIAÇÃO DO APLICATIVO PRONTUÁRIO SP CONTENDO INFORMAÇÕES PARA USO DE MÉDICO E PACIENTE QUE UTILIZAM A REDE DE SAÚDE NO MUNICÍPIO DE SÃO PAULO.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A CRIAÇÃO DO APLICATIVO PRONTUÁRIO SP CONTENDO INFORMAÇÕES PARA USO DE MÉDICO E PACIENTE QUE UTILIZAM A REDE DE SAÚDE NO MUNICÍPIO DE SÃO PAULO.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0149-2020.pdf",
+  "valor": null
+}

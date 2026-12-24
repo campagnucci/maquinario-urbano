@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "ANTONIO DONATO"
+  ],
+  "chave_splegis": "235366",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:27-03:00",
+  "data": "2007-10-25",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "camera*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2007-742",
+  "orgao_autor": "Antonio Donato",
+  "referencia": "PL 742/2007",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DETERMINA O MONITORAMENTO POR CÂMERAS EM EVENTOS GERADORES DE PÚBLICO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DETERMINA O MONITORAMENTO POR CÂMERAS EM EVENTOS GERADORES DE PÚBLICO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0742-2007.pdf",
+  "valor": null
+}

@@ -1,0 +1,36 @@
+{
+  "autores": [
+    "TRIBUNAL DE CONTAS DO MUNICIPIO",
+    "FLORIANO PESARO",
+    "MESA DA CAMARA MUNICIPAL DE SAO PAULO"
+  ],
+  "chave_splegis": "279176",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:54-03:00",
+  "data": "2011-06-20",
+  "desfecho": {
+    "data": "2020-11-04",
+    "situacao": "norma",
+    "texto": "Aprovado, com veto parcial"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "dados abertos"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2011-301",
+  "orgao_autor": "Tribunal De Contas Do Municipio, Floriano Pesaro, Mesa Da Camara Municipal De Sao Paulo",
+  "referencia": "PL 301/2011",
+  "status": "aprovado",
+  "subtipo": "Projeto de Lei",
+  "texto": "INSTITUI A POLÍTICA MUNICIPAL DE DADOS ABERTOS E ACESSO À INFORMAÇÃO NA ADMINISTRAÇÃO PÚBLICA DIRETA E INDIRETA, NO TRIBUNAL DE CONTAS, E NA CÂMARA MUNICIPAL DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS. (REQUERIMENTO DE COAUTORIA RDS 848/2011 - APROVADO.)",
+  "tipo": "pl",
+  "titulo": "INSTITUI A POLÍTICA MUNICIPAL DE DADOS ABERTOS E ACESSO À INFORMAÇÃO NA ADMINISTRAÇÃO PÚBLICA DIRETA E INDIRETA, NO TRIBUNAL DE CONTAS, E NA CÂMARA MUNICIPAL DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS. (REQUERIMENTO DE COAUTORIA RDS 848/2011 - APROVADO.)",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0301-2011.pdf",
+  "valor": null
+}

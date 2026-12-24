@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "SANDRA SANTANA"
+  ],
+  "chave_splegis": "469900",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:46-03:00",
+  "data": "2024-03-26",
+  "desfecho": {
+    "data": "2025-11-11",
+    "situacao": "encerrado",
+    "texto": "Retirado pelo autor"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2024-194",
+  "orgao_autor": "Sandra Santana",
+  "referencia": "PL 194/2024",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre aplicativo de celular que será disponibilizado e mantido pelo Poder Executivo para auxiliar os passageiros no uso do transporte público coletivo no município de São Paulo.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre aplicativo de celular que será disponibilizado e mantido pelo Poder Executivo para auxiliar os passageiros no uso do transporte público coletivo no município de São Paulo.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0194-2024.pdf",
+  "valor": null
+}

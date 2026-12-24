@@ -1,0 +1,31 @@
+{
+  "autores": [
+    "JOÃO JORGE",
+    "GABRIEL ABREU"
+  ],
+  "chave_splegis": "501422",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:35-03:00",
+  "data": "2025-02-20",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "entregador*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2025-196",
+  "orgao_autor": "João Jorge, Gabriel Abreu",
+  "referencia": "PL 196/2025",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a identificação de entregadores e veículos de entrega por meio de QR Code vinculado ao sistema SmartSampa, visando o aumento da segurança pública.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a identificação de entregadores e veículos de entrega por meio de QR Code vinculado ao sistema SmartSampa, visando o aumento da segurança pública.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0196-2025.pdf",
+  "valor": null
+}

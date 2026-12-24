@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "ARSELINO TATTO"
+  ],
+  "chave_splegis": "317100",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:55-03:00",
+  "data": "2016-08-24",
+  "desfecho": {
+    "data": "2025-01-13",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "camera*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2016-463",
+  "orgao_autor": "Arselino Tatto",
+  "referencia": "PL 463/2016",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕES SOBRE A INSTALAÇÃO DE CÂMERAS DE SEGURANÇA EM TODOS OS VEÍCULOS UTILIZADOS PARA O TRANSPORTE COLETIVO DE PASSAGEIROS NA CIDADE DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕES SOBRE A INSTALAÇÃO DE CÂMERAS DE SEGURANÇA EM TODOS OS VEÍCULOS UTILIZADOS PARA O TRANSPORTE COLETIVO DE PASSAGEIROS NA CIDADE DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0463-2016.pdf",
+  "valor": null
+}

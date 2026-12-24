@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "RICARDO TEIXEIRA",
+    "FABIO RIVA"
+  ],
+  "chave_splegis": "364754",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:03-03:00",
+  "data": "2020-08-20",
+  "desfecho": {
+    "data": "2025-07-30",
+    "situacao": "encerrado",
+    "texto": "Retirado pelo autor"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "internet"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2020-531",
+  "orgao_autor": "Ricardo Teixeira, Fabio Riva",
+  "referencia": "PL 531/2020",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO SOBRE A MUDANÇA DE VALE TRANSPORTE PARA VALE INTERNET EM SERVIÇOS HOME OFFICE OU TRABALHO REMOTO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO SOBRE A MUDANÇA DE VALE TRANSPORTE PARA VALE INTERNET EM SERVIÇOS HOME OFFICE OU TRABALHO REMOTO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0531-2020.pdf",
+  "valor": null
+}

@@ -1,0 +1,31 @@
+{
+  "autores": [
+    "EDIR SALES"
+  ],
+  "chave_splegis": "260740",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:05-03:00",
+  "data": "2009-09-01",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2009-557",
+  "orgao_autor": "Edir Sales",
+  "referencia": "PL 557/2009",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "TORNA OBRIGATÓRIA A ADAPTAÇÃO DO SISTEMA DE TELECOMUNICAÇÕES E DE INFORMÁTICA PARA SEREM OPERADOS POR PESSOAS PORTADORAS DE NECESSIDADES ESPECIAIS, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "TORNA OBRIGATÓRIA A ADAPTAÇÃO DO SISTEMA DE TELECOMUNICAÇÕES E DE INFORMÁTICA PARA SEREM OPERADOS POR PESSOAS PORTADORAS DE NECESSIDADES ESPECIAIS, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0557-2009.pdf",
+  "valor": null
+}

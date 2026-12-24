@@ -1,0 +1,31 @@
+{
+  "autores": [
+    "ANDRÉ SOUZA"
+  ],
+  "chave_splegis": "524206",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:35-03:00",
+  "data": "2025-08-26",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "inovacao"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2025-987",
+  "orgao_autor": "André Souza",
+  "referencia": "PL 987/2025",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui o Programa Municipal Jovem Cientista, destinado a fomentar talentos em ciência, tecnologia e inovação no âmbito do Município, com prioridade para estudantes da rede pública em situação de vulnerabilidade social, e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Institui o Programa Municipal Jovem Cientista, destinado a fomentar talentos em ciência, tecnologia e inovação no âmbito do Município, com prioridade para estudantes da rede pública em situação de vulnerabilidade social, e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0987-2025.pdf",
+  "valor": null
+}

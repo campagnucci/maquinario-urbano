@@ -1,0 +1,31 @@
+{
+  "autores": [
+    "ATTILA RUSSOMANNO"
+  ],
+  "chave_splegis": "214359",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:36-03:00",
+  "data": "2005-11-03",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "camera*",
+      "vigilancia"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2005-726",
+  "orgao_autor": "Attila Russomanno",
+  "referencia": "PL 726/2005",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A INSTALAÇÃO DE CÂMERAS PARA MONITORAMENTO E VIGILÂNCIA NOS ACESSOS E DEMAIS DEPENDÊNCIAS DOS CEMITÉRIOS MUNICIPAIS E DÁ OUTRAS PROVIDÊNCIAS",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A INSTALAÇÃO DE CÂMERAS PARA MONITORAMENTO E VIGILÂNCIA NOS ACESSOS E DEMAIS DEPENDÊNCIAS DOS CEMITÉRIOS MUNICIPAIS E DÁ OUTRAS PROVIDÊNCIAS",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0726-2005.pdf",
+  "valor": null
+}

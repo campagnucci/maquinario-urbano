@@ -1,0 +1,36 @@
+{
+  "autores": [
+    "OTA"
+  ],
+  "chave_splegis": "371099",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:03-03:00",
+  "data": "2020-11-12",
+  "desfecho": {
+    "data": "2021-01-21",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "digital",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2020-724",
+  "orgao_autor": "Ota",
+  "referencia": "PL 724/2020",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Autoriza a instituição do “Programa de Inclusão Digital para Terceira idade” através de cursos de Tecnologia da Informação do Conhecimento-TICs e treinamento a “Jovens Aprendizes” que disseminarão o conhecimento a idosos”, e dá outras providencias.",
+  "tipo": "pl",
+  "titulo": "Autoriza a instituição do “Programa de Inclusão Digital para Terceira idade” através de cursos de Tecnologia da Informação do Conhecimento-TICs e treinamento a “Jovens Aprendizes” que disseminarão o conhecimento a idosos”, e dá outras providencias.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0724-2020.pdf",
+  "valor": null
+}

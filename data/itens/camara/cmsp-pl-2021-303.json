@@ -1,0 +1,32 @@
+{
+  "autores": [
+    "ADILSON AMADEU",
+    "MARLON LUZ"
+  ],
+  "chave_splegis": "394779",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:58-03:00",
+  "data": "2021-05-17",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "camera*",
+      "videomonitoramento"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2021-303",
+  "orgao_autor": "Adilson Amadeu, Marlon Luz",
+  "referencia": "PL 303/2021",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Autoriza o cadastro de câmeras de videomonitoramento público e privado com gravação junto ao sistema de prevenção e investigação criminal do Estado de São Paulo - Detecta.",
+  "tipo": "pl",
+  "titulo": "Autoriza o cadastro de câmeras de videomonitoramento público e privado com gravação junto ao sistema de prevenção e investigação criminal do Estado de São Paulo - Detecta.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0303-2021.pdf",
+  "valor": null
+}

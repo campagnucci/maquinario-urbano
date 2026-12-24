@@ -1,0 +1,37 @@
+{
+  "autores": [
+    "ALFREDINHO",
+    "REIS",
+    "VAVÁ",
+    "GEORGE HATO"
+  ],
+  "chave_splegis": "300140",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:14-03:00",
+  "data": "2013-02-07",
+  "desfecho": {
+    "data": "2019-10-30",
+    "situacao": "encerrado",
+    "texto": "Vetado"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "bilhete unico"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2013-22",
+  "orgao_autor": "Alfredinho, Reis, Vavá, George Hato",
+  "referencia": "PL 22/2013",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "INSTITUI O BILHETE ÚNICO DOS POLICIAIS CIVIS E MILITARES, NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "INSTITUI O BILHETE ÚNICO DOS POLICIAIS CIVIS E MILITARES, NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0022-2013.pdf",
+  "valor": null
+}

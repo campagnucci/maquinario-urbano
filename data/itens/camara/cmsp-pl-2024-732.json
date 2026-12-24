@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "JANAÍNA LIMA"
+  ],
+  "chave_splegis": "484103",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:46-03:00",
+  "data": "2024-10-01",
+  "desfecho": {
+    "data": "2025-01-23",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "conectividade"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2024-732",
+  "orgao_autor": "Janaína Lima",
+  "referencia": "PL 732/2024",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui o Modelo de Acompanhamento Intergeracional – MAI – no Município de São Paulo, que incentiva a convivência entre jovens e idosos, a conectividade entre as gerações, proporcionando moradia gratuita em troca de cuidados, acompanhamento social e a criação do dia da conexão",
+  "tipo": "pl",
+  "titulo": "Institui o Modelo de Acompanhamento Intergeracional – MAI – no Município de São Paulo, que incentiva a convivência entre jovens e idosos, a conectividade entre as gerações, proporcionando moradia gratuita em troca de cuidados, acompanhamento social e a criação do dia da conexão",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0732-2024.pdf",
+  "valor": null
+}

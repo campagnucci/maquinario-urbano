@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "PAULO FRANGE"
+  ],
+  "chave_splegis": "255642",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:05-03:00",
+  "data": "2009-02-03",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "internet"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2009-25",
+  "orgao_autor": "Paulo Frange",
+  "referencia": "PL 25/2009",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "OBRIGA A PREFEITURA DO MUNICÍPIO DE SÃO PAULO A DISPONIBILIZAR, EM SEU SITE OFICIAL, ATRAVÉS DA INTERNET, INFORMAÇÕES SOBRE A LIBERAÇÃO DE CRÉDITOS DE NATUREZA ALIMENTÍCIA.",
+  "tipo": "pl",
+  "titulo": "OBRIGA A PREFEITURA DO MUNICÍPIO DE SÃO PAULO A DISPONIBILIZAR, EM SEU SITE OFICIAL, ATRAVÉS DA INTERNET, INFORMAÇÕES SOBRE A LIBERAÇÃO DE CRÉDITOS DE NATUREZA ALIMENTÍCIA.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0025-2009.pdf",
+  "valor": null
+}

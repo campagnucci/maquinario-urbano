@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "RICARDO TEIXEIRA"
+  ],
+  "chave_splegis": "464357",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:52-03:00",
+  "data": "2023-12-14",
+  "desfecho": {
+    "data": "2025-01-20",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "vigilancia"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2023-767",
+  "orgao_autor": "Ricardo Teixeira",
+  "referencia": "PL 767/2023",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui, no Munícipio de São Paulo, a necessidade de instalação de uma Divisão de Vigilância de Zoonoses - DVZ, para atender a região da Zona Leste.",
+  "tipo": "pl",
+  "titulo": "Institui, no Munícipio de São Paulo, a necessidade de instalação de uma Divisão de Vigilância de Zoonoses - DVZ, para atender a região da Zona Leste.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0767-2023.pdf",
+  "valor": null
+}

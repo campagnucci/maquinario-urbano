@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "PROFESSORA SILVIA FERRARO"
+  ],
+  "chave_splegis": "383748",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:58-03:00",
+  "data": "2021-02-04",
+  "desfecho": {
+    "data": "2025-01-14",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "banda larga",
+      "tablet*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2021-61",
+  "orgao_autor": "Professora Silvia Ferraro",
+  "referencia": "PL 61/2021",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Prevê a distribuição gratuita de tablets e dispositivos de banda larga móvel em formato chip a todos os alunos matriculados da rede municipal de ensino, em caráter de excepcionalidade, enquanto perdurar a pandemia de COVID-19.",
+  "tipo": "pl",
+  "titulo": "Prevê a distribuição gratuita de tablets e dispositivos de banda larga móvel em formato chip a todos os alunos matriculados da rede municipal de ensino, em caráter de excepcionalidade, enquanto perdurar a pandemia de COVID-19.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0061-2021.pdf",
+  "valor": null
+}

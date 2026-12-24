@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "DRA. SANDRA TADEU"
+  ],
+  "chave_splegis": "351552",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:39-03:00",
+  "data": "2019-05-15",
+  "desfecho": {
+    "data": "2025-02-18",
+    "situacao": "encerrado",
+    "texto": "Passou a tramitar junto com outro projeto (apensado)"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "patinete*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2019-340",
+  "orgao_autor": "Dra. Sandra Tadeu",
+  "referencia": "PL 340/2019",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "INSTITUI A OBRIGATORIEDADE DO USO DE CAPACETE E FAIXA REFLETIVA QUANDO DO USO DE PATINETES.",
+  "tipo": "pl",
+  "titulo": "INSTITUI A OBRIGATORIEDADE DO USO DE CAPACETE E FAIXA REFLETIVA QUANDO DO USO DE PATINETES.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0340-2019.pdf",
+  "valor": null
+}

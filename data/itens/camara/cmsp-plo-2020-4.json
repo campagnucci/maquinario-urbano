@@ -1,0 +1,31 @@
+{
+  "autores": [
+    "BRUNO COVAS"
+  ],
+  "chave_splegis": "369467",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:03-03:00",
+  "data": "2020-10-16",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "internet"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-plo-2020-4",
+  "orgao_autor": "Bruno Covas",
+  "referencia": "PLO 4/2020",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Emenda à Lei Orgânica",
+  "texto": "Acrescenta incisos ao artigo 7º e ao artigo 148 da Lei Orgânica do Município de São Paulo. (a universalização do acesso à internet, por meio da manutenção e do aperfeiçoamento da infraestrutura de redes de transmissão de dados e da incorporação de novas tecnologias da informação no Município)",
+  "tipo": "pl",
+  "titulo": "Acrescenta incisos ao artigo 7º e ao artigo 148 da Lei Orgânica do Município de São Paulo. (a universalização do acesso à internet, por meio da manutenção e do aperfeiçoamento da infraestrutura de redes de transmissão de dados e da incorporação de novas tecnologias da informação no Município)",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PLO0004-2020.pdf",
+  "valor": null
+}

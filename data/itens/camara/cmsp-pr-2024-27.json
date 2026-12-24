@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "MARLON LUZ"
+  ],
+  "chave_splegis": "482565",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:46-03:00",
+  "data": "2024-09-03",
+  "desfecho": {
+    "data": "2025-01-21",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "aplicativo*",
+      "entregador*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pr-2024-27",
+  "orgao_autor": "Marlon Luz",
+  "referencia": "PR 27/2024",
+  "status": "encerrado",
+  "subtipo": "Projeto de Resolução",
+  "texto": "Institui Frente Parlamentar com o objetivo de estimular o debate e identificar ações de Apoio e Defesa dos Direitos dos Motoristas de Aplicativos e entregadores por aplicativos com acompanhamento da regulamentação municipal e federal da categoria no âmbito da Câmara Municipal de São Paulo.",
+  "tipo": "pl",
+  "titulo": "Institui Frente Parlamentar com o objetivo de estimular o debate e identificar ações de Apoio e Defesa dos Direitos dos Motoristas de Aplicativos e entregadores por aplicativos com acompanhamento da regulamentação municipal e federal da categoria no âmbito da Câmara Municipal de São Paulo.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PR0027-2024.pdf",
+  "valor": null
+}

@@ -1,0 +1,33 @@
+{
+  "autores": [
+    "PAULO FRANGE",
+    "RICARDO TEIXEIRA",
+    "PROFESSOR TONINHO VESPOLI",
+    "RENATA FALZONI"
+  ],
+  "chave_splegis": "463103",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:52-03:00",
+  "data": "2023-11-27",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "bilhete unico"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2023-693",
+  "orgao_autor": "Paulo Frange, Ricardo Teixeira, Professor Toninho Vespoli, Renata Falzoni",
+  "referencia": "PL 693/2023",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Institui, no Munícipio de São Paulo, a necessidade de majoração do período de utilização do bilhete único para pagamento de tarifas no Serviço de Transporte Coletivo Público de Passageiros na Cidade de São Paulo, já existente nos dias úteis, bem como alterar aos domingos e feriados, passando estes a serem períodos de gratuidade, dando outras providências.",
+  "tipo": "pl",
+  "titulo": "Institui, no Munícipio de São Paulo, a necessidade de majoração do período de utilização do bilhete único para pagamento de tarifas no Serviço de Transporte Coletivo Público de Passageiros na Cidade de São Paulo, já existente nos dias úteis, bem como alterar aos domingos e feriados, passando estes a serem períodos de gratuidade, dando outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0693-2023.pdf",
+  "valor": null
+}

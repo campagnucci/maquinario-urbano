@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "CARLOS NEDER"
+  ],
+  "chave_splegis": "227506",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:27-03:00",
+  "data": "2007-04-18",
+  "desfecho": {
+    "data": "2017-01-17",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "inovacao"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2007-238",
+  "orgao_autor": "Carlos Neder",
+  "referencia": "PL 238/2007",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE O CONSELHO MUNICIPAL DE CIÊNCIA, TECNOLOGIA, INOVAÇÃO E DESENVOLVIMENTO.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE O CONSELHO MUNICIPAL DE CIÊNCIA, TECNOLOGIA, INOVAÇÃO E DESENVOLVIMENTO.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0238-2007.pdf",
+  "valor": null
+}

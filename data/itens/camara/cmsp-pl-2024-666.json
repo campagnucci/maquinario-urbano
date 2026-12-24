@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "MARLON LUZ"
+  ],
+  "chave_splegis": "482737",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:46-03:00",
+  "data": "2024-09-05",
+  "desfecho": {
+    "data": "2025-01-23",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2024-666",
+  "orgao_autor": "Marlon Luz",
+  "referencia": "PL 666/2024",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Determina a criação de espaços de apoio destinados ao motorista de transporte remunerado privado individual de passageiros, detentor da inscrição no Cadastro Municipal de Condutores – CONDUAPP, a serem implantados e mantidos pelas Operadoras de Tecnologia de Transporte Credenciadas – OTTCs, no Município de São Paulo.",
+  "tipo": "pl",
+  "titulo": "Determina a criação de espaços de apoio destinados ao motorista de transporte remunerado privado individual de passageiros, detentor da inscrição no Cadastro Municipal de Condutores – CONDUAPP, a serem implantados e mantidos pelas Operadoras de Tecnologia de Transporte Credenciadas – OTTCs, no Município de São Paulo.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0666-2024.pdf",
+  "valor": null
+}

@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "CALVO"
+  ],
+  "chave_splegis": "316385",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:54-03:00",
+  "data": "2016-05-31",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "radar*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2016-275",
+  "orgao_autor": "Calvo",
+  "referencia": "PL 275/2016",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A PROIBIÇÃO DA INSTALAÇÃO DE RADARES, FISCALIZADORES ELETRÔNICOS E/OU AFERIDORES DE VELOCIDADES A MENOS DE 200 METROS DO INÍCIO DA FAIXA DE MUDANÇA DE VELOCIDADE.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A PROIBIÇÃO DA INSTALAÇÃO DE RADARES, FISCALIZADORES ELETRÔNICOS E/OU AFERIDORES DE VELOCIDADES A MENOS DE 200 METROS DO INÍCIO DA FAIXA DE MUDANÇA DE VELOCIDADE.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0275-2016.pdf",
+  "valor": null
+}

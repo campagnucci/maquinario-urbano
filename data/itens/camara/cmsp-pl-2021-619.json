@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "ANDRÉ SANTOS"
+  ],
+  "chave_splegis": "403437",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:58-03:00",
+  "data": "2021-09-14",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "patinete*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2021-619",
+  "orgao_autor": "André Santos",
+  "referencia": "PL 619/2021",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Autoriza o Poder Executivo a instalar totens para recarregamento de bicicletas e patinetes movidos a energia elétrica em vias públicas do Município de São Paulo.",
+  "tipo": "pl",
+  "titulo": "Autoriza o Poder Executivo a instalar totens para recarregamento de bicicletas e patinetes movidos a energia elétrica em vias públicas do Município de São Paulo.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0619-2021.pdf",
+  "valor": null
+}

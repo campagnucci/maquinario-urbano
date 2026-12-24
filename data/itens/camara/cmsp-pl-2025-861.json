@@ -1,0 +1,31 @@
+{
+  "autores": [
+    "RUTE COSTA"
+  ],
+  "chave_splegis": "521591",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:35-03:00",
+  "data": "2025-08-04",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2025-861",
+  "orgao_autor": "Rute Costa",
+  "referencia": "PL 861/2025",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a proibição da comercialização, no Município de São Paulo, de brinquedos infantis com tecnologias de inteligência artificial que permitam interação contínua com crianças e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a proibição da comercialização, no Município de São Paulo, de brinquedos infantis com tecnologias de inteligência artificial que permitam interação contínua com crianças e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0861-2025.pdf",
+  "valor": null
+}

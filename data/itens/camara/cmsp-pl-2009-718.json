@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "DALTON SILVANO"
+  ],
+  "chave_splegis": "263582",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:05-03:00",
+  "data": "2009-11-17",
+  "desfecho": {
+    "data": "2020-09-30",
+    "situacao": "norma",
+    "texto": "Virou a Lei nº 17.480/2020"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "camera*",
+      "vigilancia"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2009-718",
+  "orgao_autor": "Dalton Silvano",
+  "referencia": "PL 718/2009",
+  "status": "aprovado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE NORMAS PARA A INSTALAÇÃO DE CÂMERAS DE VIGILÂNCIA EM PONTOS DE DESCARTE IRREGULAR DE LIXO, ENTULHOS E DEMAIS MATERIAIS E OBJETOS INSERVÍVEIS, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE NORMAS PARA A INSTALAÇÃO DE CÂMERAS DE VIGILÂNCIA EM PONTOS DE DESCARTE IRREGULAR DE LIXO, ENTULHOS E DEMAIS MATERIAIS E OBJETOS INSERVÍVEIS, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0718-2009.pdf",
+  "valor": null
+}

@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "MARCOS BELIZÁRIO"
+  ],
+  "chave_splegis": "312178",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:59-03:00",
+  "data": "2015-05-12",
+  "desfecho": {
+    "data": "2017-01-04",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "sensor*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2015-216",
+  "orgao_autor": "Marcos Belizário",
+  "referencia": "PL 216/2015",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "ACRESCE SEÇÃO 14.3 AO CAPÍTULO 14 DO ANEXO I, INTEGRANTE À LEI Nº 11.228, DE 25 DE JUNHO DE 1992, E DÁ OUTRAS PROVIDÊNCIAS. (REF. A INSTALAÇÕES SANITÁRIAS EM RESTAURANTES - DEVERÃO POSSUIR PORTA DE ABERTURA AUTOMÁTICA COM SENSOR DE PRESENÇA).",
+  "tipo": "pl",
+  "titulo": "ACRESCE SEÇÃO 14.3 AO CAPÍTULO 14 DO ANEXO I, INTEGRANTE À LEI Nº 11.228, DE 25 DE JUNHO DE 1992, E DÁ OUTRAS PROVIDÊNCIAS. (REF. A INSTALAÇÕES SANITÁRIAS EM RESTAURANTES - DEVERÃO POSSUIR PORTA DE ABERTURA AUTOMÁTICA COM SENSOR DE PRESENÇA).",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0216-2015.pdf",
+  "valor": null
+}

@@ -1,0 +1,30 @@
+{
+  "autores": [
+    "CARLOS GIANNAZI"
+  ],
+  "chave_splegis": "209496",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:35-03:00",
+  "data": "2005-03-21",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "software*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2005-146",
+  "orgao_autor": "Carlos Giannazi",
+  "referencia": "PL 146/2005",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "CRIA O PROGRAMA DE INCENTIVO AO USO DO SOFTWARES LIVRES NO MUNICÍPIO DE SÃO PAULO",
+  "tipo": "pl",
+  "titulo": "CRIA O PROGRAMA DE INCENTIVO AO USO DO SOFTWARES LIVRES NO MUNICÍPIO DE SÃO PAULO",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0146-2005.pdf",
+  "valor": null
+}

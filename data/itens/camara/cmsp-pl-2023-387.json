@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "MANOEL DEL RIO"
+  ],
+  "chave_splegis": "453134",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:51-03:00",
+  "data": "2023-07-04",
+  "desfecho": {
+    "data": "2024-05-23",
+    "situacao": "encerrado",
+    "texto": "Passou a tramitar junto com outro projeto (apensado)"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2023-387",
+  "orgao_autor": "Manoel Del Rio",
+  "referencia": "PL 387/2023",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "Dispõe sobre a publicidade das filas de espera por atendimento no sistema de saúde do município de São Paulo, garantindo transparência, controle social e previsibilidade aos usuários, e estabelece prazos máximos de atendimento para pacientes em geral e pacientes com neoplasia maligna, em conformidade com a Lei Geral de Proteção de Dados (LGPD), e dá outras providências.",
+  "tipo": "pl",
+  "titulo": "Dispõe sobre a publicidade das filas de espera por atendimento no sistema de saúde do município de São Paulo, garantindo transparência, controle social e previsibilidade aos usuários, e estabelece prazos máximos de atendimento para pacientes em geral e pacientes com neoplasia maligna, em conformidade com a Lei Geral de Proteção de Dados (LGPD), e dá outras providências.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0387-2023.pdf",
+  "valor": null
+}

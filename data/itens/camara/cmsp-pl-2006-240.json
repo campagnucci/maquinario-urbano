@@ -1,0 +1,31 @@
+{
+  "autores": [
+    "FARHAT"
+  ],
+  "chave_splegis": "217111",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:31-03:00",
+  "data": "2006-04-10",
+  "desfecho": null,
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "radar*",
+      "internet"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2006-240",
+  "orgao_autor": "Farhat",
+  "referencia": "PL 240/2006",
+  "status": "sem desfecho registrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A PUBLICIDADE DA LOCALIZAÇÃO DOS RADARES DE CONTROLE DE VELOCIDADE DE VEÍCULOS, FIXOS OU MÓVEIS, NA IMPRENSA OFICIAL DO MUNICÍPIO E NA INTERNET E DÁ OUTRAS PROVIDÊNCIAS",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A PUBLICIDADE DA LOCALIZAÇÃO DOS RADARES DE CONTROLE DE VELOCIDADE DE VEÍCULOS, FIXOS OU MÓVEIS, NA IMPRENSA OFICIAL DO MUNICÍPIO E NA INTERNET E DÁ OUTRAS PROVIDÊNCIAS",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0240-2006.pdf",
+  "valor": null
+}

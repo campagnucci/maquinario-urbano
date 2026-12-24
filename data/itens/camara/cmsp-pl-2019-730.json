@@ -1,0 +1,35 @@
+{
+  "autores": [
+    "EDUARDO TUMA",
+    "RINALDI DIGILIO"
+  ],
+  "chave_splegis": "354567",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:39-03:00",
+  "data": "2019-11-01",
+  "desfecho": {
+    "data": "2025-01-13",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "camera*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2019-730",
+  "orgao_autor": "Eduardo Tuma, Rinaldi Digilio",
+  "referencia": "PL 730/2019",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DAS CASAS DE REPOUSO E OUTRAS INSTITUIÇÕES PRIVADAS DESTINADAS À PERMANÊNCIA DE IDOSOS INSTALAREM EM SUAS DEPENDÊNCIAS INTERNAS E ÁREAS COMUNS SISTEMA DE MONITORAMENTO POR CÂMERAS DE VÍDEO E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DAS CASAS DE REPOUSO E OUTRAS INSTITUIÇÕES PRIVADAS DESTINADAS À PERMANÊNCIA DE IDOSOS INSTALAREM EM SUAS DEPENDÊNCIAS INTERNAS E ÁREAS COMUNS SISTEMA DE MONITORAMENTO POR CÂMERAS DE VÍDEO E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0730-2019.pdf",
+  "valor": null
+}

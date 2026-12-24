@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "JAIR TATTO"
+  ],
+  "chave_splegis": "300440",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:15:14-03:00",
+  "data": "2013-03-07",
+  "desfecho": {
+    "data": "2013-12-16",
+    "situacao": "norma",
+    "texto": "Virou a Lei nº 15.915/2013"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "bilhete unico"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2013-85",
+  "orgao_autor": "Jair Tatto",
+  "referencia": "PL 85/2013",
+  "status": "aprovado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE SOBRE A CRIAÇÃO DO BILHETE ÚNICO MENSAL.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A CRIAÇÃO DO BILHETE ÚNICO MENSAL.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0085-2013.pdf",
+  "valor": null
+}

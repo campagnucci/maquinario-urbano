@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "MESA DA CAMARA MUNICIPAL DE SAO PAULO"
+  ],
+  "chave_splegis": "316433",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:54-03:00",
+  "data": "2016-05-31",
+  "desfecho": {
+    "data": "2017-01-03",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pdl-2016-75",
+  "orgao_autor": "Mesa Da Camara Municipal De Sao Paulo",
+  "referencia": "PDL 75/2016",
+  "status": "encerrado",
+  "subtipo": "Projeto de Decreto Legislativo",
+  "texto": "DISPÕE SOBRE A CONCESSÃO EM 2016, DAS HONRARIAS 'MEDALHA RESPONSABILIDADE SOCIOAMBIENTAL' E 'DIPLOMA DE GRATIDÃO' AO JORNALISTA WASHINGTON LUIZ RODRIGUES NOVAES, À CETESB - COMPANHIA DE TECNOLOGIA DE SANEAMENTO AMBIENTAL E AO PROGRAMA REPÓRTER ECO, DA TV CULTURA, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "tipo": "pl",
+  "titulo": "DISPÕE SOBRE A CONCESSÃO EM 2016, DAS HONRARIAS 'MEDALHA RESPONSABILIDADE SOCIOAMBIENTAL' E 'DIPLOMA DE GRATIDÃO' AO JORNALISTA WASHINGTON LUIZ RODRIGUES NOVAES, À CETESB - COMPANHIA DE TECNOLOGIA DE SANEAMENTO AMBIENTAL E AO PROGRAMA REPÓRTER ECO, DA TV CULTURA, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PDL0075-2016.pdf",
+  "valor": null
+}

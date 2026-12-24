@@ -1,0 +1,34 @@
+{
+  "autores": [
+    "DALTON SILVANO"
+  ],
+  "chave_splegis": "268823",
+  "classificacao": null,
+  "coletado_em": "2026-12-24T14:14:59-03:00",
+  "data": "2010-06-10",
+  "desfecho": {
+    "data": "2021-01-21",
+    "situacao": "encerrado",
+    "texto": "Arquivado no fim da legislatura"
+  },
+  "eventos": [],
+  "fase": 1,
+  "filtro": {
+    "termos": [
+      "camera*"
+    ]
+  },
+  "fonte": "camara",
+  "historico": true,
+  "id": "cmsp-pl-2010-267",
+  "orgao_autor": "Dalton Silvano",
+  "referencia": "PL 267/2010",
+  "status": "encerrado",
+  "subtipo": "Projeto de Lei",
+  "texto": "DISPÕE DA OBRIGATORIEDADE DA PREFEITURA DO MUNICÍPIO DE SÃO PAULO, DE INSTALAR CÂMERAS DE SEGURANÇA EM PONTOS DE TÁXIS COM MAIS DE CINCO VAGAS EM CADA PONTO.",
+  "tipo": "pl",
+  "titulo": "DISPÕE DA OBRIGATORIEDADE DA PREFEITURA DO MUNICÍPIO DE SÃO PAULO, DE INSTALAR CÂMERAS DE SEGURANÇA EM PONTOS DE TÁXIS COM MAIS DE CINCO VAGAS EM CADA PONTO.",
+  "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
+  "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0267-2010.pdf",
+  "valor": null
+}
