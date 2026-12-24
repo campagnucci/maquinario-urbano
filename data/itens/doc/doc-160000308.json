@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI com um sistema de controle de uso, mas se trata de infraestrutura de escritório de rotina, sem efeito direto sobre direitos ou dados dos cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Urbanismo abriu uma licitação para alugar uma impressora de grande formato (plotter) com manutenção e suprimentos. O contrato também inclui um sistema para controlar e acompanhar o uso do equipamento.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:27-03:00",
+  "data": "2026-06-25",
+  "documento": "160000308",
+  "edicao": "Ano 71 / 156 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160000308",
+  "orgao_autor": "São Paulo Urbanismo",
+  "referencia": "Abertura (NP) · doc. 160000308 · São Paulo Urbanismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Abertura (NP)",
+  "texto": "Dados da Licitação\nNúmero\n014/SP-URB/2026\nRegistro de preço\nNão\nTipo\nMenor preço\nNatureza\nMateriais e equipamentos\nDescrição da natureza\nINFORMÁTICA\nObjeto da licitação\nContratação de solução integrada de outsourcing de impressão, compreendendo o fornecimento, instalação, manutenção e gestão de 01 (um) plotter multifuncional e seus respectivos insumos, além da implantação e gestão de sistema de bilhetagem para controle e monitoramento do equipamento, visando atender às demandas operacionais e administrativas da SÃO PAULO URBANISMO-SPUrbanismo\nProcesso\n7810.2026/0000412-2\nLocal de execução\nSão Paulo - SP\nData da sessão\n14/07/2026\nHora do sessão\n10h00\nData da Publicação\n25/06/2025\nTexto do despacho\nAVISO PARA PREGÃO ELETRÔNICO Nº 014/SP-URB/2026 PROCESSO SEI Nº 7810.2025/0000412-2 - OBJETO: Contratação de solução integrada de outsourcing de impressão, compreendendo o fornecimento, instalação, manutenção e gestão de 01 (um) plotter multifuncional e seus respectivos insumos, além da implantação e gestão de sistema de bilhetagem para controle e monitoramento do equipamento, visando atender às demandas operacionais e administrativas da SÃO PAULO URBANISMO-SPUrbanismo - CRITÉRIO DE JULGAMENTO: Menor Preço - DISPONIBILIZAÇÃO DO EDITAL: www.licitacoes-e.com.br - SITE PARA REALIZAÇÃO DO PREGÃO: www.licitacoes-e.com.br - INÍCIO ACOLHIMENTO DE PROPOSTAS: 26/06/2026 - DATA E HORA DA ABERTURA DA SESSÃO PÚBLICA: 14/07/2026 - 10:00 horas\nArquivo (Número do documento SEI)\n159827575",
+  "tipo": "ato",
+  "titulo": "Contratação de solução integrada de outsourcing de impressão, compreendendo o fornecimento, instalação, manutenção e gestão de 01 (um) plotter multifuncional e seus respectivos insumos, além da implantação e gestão de sistema de bilhetagem para controle e monitoramento do equipamento, visando atende",
+  "unidade": "Núcleo de Licitações e Compras",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?SVyoq9-j62M9AaohSxjYSAbkSSC9_RcUoFMpkc6aVTdc--E1fA6NxB6SV3D5YfNw0b7OknWY3WR2LOYPrrZgfeAevArqAvkx8cWlYDILgzSaa-w8kLkCer3WaedM7iOR",
+  "url_pdf": null,
+  "valor": null
+}

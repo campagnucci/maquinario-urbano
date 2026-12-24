@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "saúde digital",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "É uma contratação nova de software acima de R$ 10 milhões que define como a prefeitura acompanha e fiscaliza as contas de entidades de saúde.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde vai contratar, sem licitação, a empresa BR GAAP por cerca de R$ 39,8 milhões em 60 meses. O contrato cobre a manutenção e a evolução do sistema SICAP, que organiza a prestação de contas de entidades da saúde.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:49-03:00",
+  "data": "2026-06-16",
+  "documento": "159362727",
+  "edicao": "Ano 71 / 146 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "tecnologia da informacao",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159362727",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Abertura (NP) · doc. 159362727 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Abertura (NP)",
+  "texto": "Dados da Licitação\nNúmero\n039/2026-SMS\nNatureza\nServiços comuns\nDescrição da natureza\nServiços de tecnologia da informação\nObjeto da licitação\nPrestação de serviços de tecnologia da informação.\nProcesso\n6018.2026/0035836-8\nLocal de execução\nSão Paulo - SP\nData da Publicação\n16/06/2026\nTexto do despacho\nDespachoI. À vista do contido no Processo SEI nº 6018.2026/0035836-8, em especial da manifestação da Coordenadoria de Atenção Básica, do Setor de Contratos e do parecer da Coordenadoria Jurídica desta Pasta, os quais acolho, nos termos do art. 74, inciso I, § 1º da Lei Federal nº 14.133/21, AUTORIZO, pela competência a mim conferida, a contratação direta, via Inexigibilidade n° 39/2026, da pessoa jurídica de direito privado BR GAAP Corporation Tecnologia da Informação Ltda, inscrita no CNPJ nº 16.106.178/0001-51, prestação de serviços de tecnologia da informação, compreendendo, sustentação, suporte técnico e evolução do sistema \"SICAP\", ferramenta tecnológica destinada à consolidação, análise, controle e rastreabilidade das informações relativas à prestação de contas nas dimensões contábil, econômico-financeira e assistencial, de acordo com o Termo de Referência (SEI 157917189), pelo prazo de 60 (sessenta) meses, valor total estimado de R$ 39.860.581,80 (trinta e nove milhões, oitocentos e sessenta mil quinhentos e oitenta e um reais e oitenta centavos).II. O presente ajuste onerará a Dotação Orçamentária nº 84.10.10.126.4001.2.171.33904000.00.1.500.9001.0 - Nota de Reserva nº 39.189/2026 (SEI 157202245).III. Publique-se.IV. Após, à CFO e, posteriormente, à SMS/UCP para prosseguimento, observando-se as recomendações do Parecer SMS/AJ Nº 157617580.\nArquivo (Número do documento SEI)\n157913720",
+  "tipo": "ato",
+  "titulo": "Prestação de serviços de tecnologia da informação.",
+  "unidade": "Setor de Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?mCAOoFcyzk2ItgizqeDEnmADl_M1L9lITreOhdH1i4jadnEL8m8x4ZdVQdZuPSCcMA8UoCyZpawBOCLDulZaZs34wsk9XjflJ3rXhgCS_j21BLlb04bwbTHHAGtHAIEL",
+  "url_pdf": null,
+  "valor": null
+}

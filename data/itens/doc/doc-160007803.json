@@ -1,0 +1,49 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de contratação de tecnologia de saúde com biometria e rastreamento de medicamentos ligados ao paciente, o que envolve dados pessoais sensíveis, mas em escala limitada.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde corrigiu o edital para alugar seis armários eletrônicos que guardam e entregam remédios de IST/Aids, como PrEP e PEP, usando QR Code e leitura biométrica do paciente. A correção remove a permissão para a empresa contratada passar o serviço a terceiros.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:27-03:00",
+  "data": "2026-06-25",
+  "documento": "160007803",
+  "edicao": "Ano 71 / 156 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "computador*",
+      "automatizad*",
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160007803",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "COMUNICADO DE RETIFICAÇÃO\nPREGÃO ELETRÔNICO N°. 91174/2025\nPROCESSO ELETRÔNICO N°. 6018.2025/0103434-3\nOBJETO: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO SOB DEMANDA DE 06 DISPENSÁRIOS ELETRÔNICOS COM NICHOS PERSONALIZADOS PARA ARMAZENAMENTO E DISPENSAÇÃO CONTROLADA DE MEDICAMENTOS, COMPUTADOR EMBARCADO COM MONITOR TOUCH, TECLADO E MOUSE SEM FIO, LEITOR BIOMÉTRICO E LEITOR DE QRCODE, ACIONAMENTO POR PRESCRIÇÃO VIA QRCODE E BIOMETRIA, INTEGRAÇÃO NATIVA E SIMULTÂNEA COM OS SISTEMAS DE GESTÃO DE ESTOQUE E PRESCRIÇÃO DA CONTRATANTE, CONTROLE AUTOMATIZADO DE NÍVEIS MÍNIMOS DE ESTOQUE, RASTREABILIDADE COMPLETA DOS ITENS VINCULADA À PRESCRIÇÃO E AO PACIENTE, GERAÇÃO AUTOMÁTICA DE RELATÓRIOS DETALHADOS E REQUISIÇÕES, OPERAÇÃO REMOTA, SISTEMA DE BACKUP E RECUPERAÇÃO DE DESASTRES, ALÉM DE CERTIFICAÇÕES PARA DISTRIBUIÇÃO AUTOMATIZADA DE MEDICAMENTOS PREP E PEP PRESCRITOS ELETRONICAMENTE PELA COORDENADORIA DE IST/AIDS NO MUNICÍPIO DE SÃO PAULO\nI. Com referência ao Edital do Pregão Eletrônico n°. 91174/2025/SMS, RETIFICO o item 16.5 do Edital, disponibilizado no DOC do dia 12/06/2025, conforme segue:\nOnde se lê:\n16.5 DA SUBCONTRATAÇÃO E GARANTIA PARA CONTRATAR\na) não poderá subcontratar o objeto total do Contrato, sob pena de rescisão;\na.1) A CONTRATADA só poderá ceder, total ou parcialmente, ou subcontratar nos limites previstos dos serviços especificados neste documento, limitada a 40% (quarenta por cento) do valor global do contrato, mediante prévia autorização, por escrito, da CONTRATANTE, o que não a exime de quaisquer de suas responsabilidades contratuais;\na.2) O vínculo jurídico entre CONTRATADA e cessionária ou subcontratada não se estende à CONTRATANTE, permanecendo a primeira integralmente obrigada pelo fiel cumprimento dos serviços contratados, na forma do presente Contrato;\na.3) A CONTRATADA se compromete a fiscalizar o adimplemento, por suas subcontratadas, de obrigações trabalhistas, contribuições previdenciárias e depósitos de FGTS, o que for aplicável, apresentando, sempre que solicitado pela CONTRATANTE, a documentação comprobatória do adimplemento de tais obrigações relativas aos empregados de suas subcontratadas alocadas à prestação de serviços objeto deste Contrato.\nLeia-se:\n16.5 DA SUBCONTRATAÇÃO E GARANTIA PARA CONTRATAR\na) não poderá subcontratar, ceder ou transferir o objeto do contrato, no todo ou em parte, a terceiros, sob pena de rescisão.\nII. Ficam mantidas as demais informações do Edital.",
+    "titulo": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO SOB DEMANDA DE 06 DISPENSÁRIOS ELETRÔNICOS COM NICHOS PERSONALIZADOS PARA ARMAZENAMENTO E DISPENSAÇÃO CONTROLADA DE MEDICAMENTOS, COMPUTADOR EMBARCADO COM MONITOR TOUCH, TECLADO E MOUSE SEM FIO, LEITOR BIOMÉTRICO E LEITOR DE QRCODE, ACIONAMENTO POR P"
+  },
+  "referencia": "Comunicado · doc. 160007803 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "COMUNICADO DE RETIFICAÇÃO\nPREGÃO ELETRÔNICO N°. 91174/2025\nPROCESSO ELETRÔNICO N°. 6018.2025/0103434-3\nOBJETO: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO SOB DEMANDA DE 06 DISPENSÁRIOS ELETRÔNICOS COM NICHOS PERSONALIZADOS PARA ARMAZENAMENTO E DISPENSAÇÃO CONTROLADA DE MEDICAMENTOS, COMPUTADOR EMBARCADO COM MONITOR TOUCH, TECLADO E MOUSE SEM FIO, LEITOR BIOMÉTRICO E LEITOR DE QRCODE, ACIONAMENTO POR PRESCRIÇÃO VIA QRCODE E BIOMETRIA, INTEGRAÇÃO NATIVA E SIMULTÂNEA COM OS SISTEMAS DE GESTÃO DE ESTOQUE E PRESCRIÇÃO DA CONTRATANTE, CONTROLE AUTOMATIZADO DE NÍVEIS MÍNIMOS DE ESTOQUE, RASTREABILIDADE COMPLETA DOS ITENS VINCULADA À PRESCRIÇÃO E AO PACIENTE, GERAÇÃO AUTOMÁTICA DE RELATÓRIOS DETALHADOS E REQUISIÇÕES, OPERAÇÃO REMOTA, SISTEMA DE BACKUP E RECUPERAÇÃO DE DESASTRES, ALÉM DE CERTIFICAÇÕES PARA DISTRIBUIÇÃO AUTOMATIZADA DE MEDICAMENTOS PREP E PEP PRESCRITOS ELETRONICAMENTE PELA COORDENADORIA DE IST/AIDS NO MUNICÍPIO DE SÃO PAULO\nI. Com referência ao Edital do Pregão Eletrônico n°. 91174/2025/SMS, RETIFICO o item 16.5 do Edital, disponibilizado no DOC do dia 12/06/2025, conforme segue:\nOnde se lê:\n16.5 DA SUBCONTRATAÇÃO E GARANTIA PARA CONTRATAR\na) não poderá subcontratar o objeto total do Contrato, sob pena de rescisão;\na.1) A CONTRATADA só poderá ceder, total ou parcialmente, ou subcontratar nos limites previstos dos serviços especificados neste documento, limitada a 40% (quarenta por cento) do valor global do contrato, mediante prévia autorização, por escrito, da CONTRATANTE, o que não a exime de quaisquer de suas responsabilidades contratuais;\na.2) O vínculo jurídico entre CONTRATADA e cessionária ou subcontratada não se estende à CONTRATANTE, permanecendo a primeira integralmente obrigada pelo fiel cumprimento dos serviços contratados, na forma do presente Contrato;\na.3) A CONTRATADA se compromete a fiscalizar o adimplemento, por suas subcontratadas, de obrigações trabalhistas, contribuições previdenciárias e depósitos de FGTS, o que for aplicável, apresentando, sempre que solicitado pela CONTRATANTE, a documentação comprobatória do adimplemento de tais obrigações relativas aos empregados de suas subcontratadas alocadas à prestação de serviços objeto deste Contrato.\nLeia-se:\n16.5 DA SUBCONTRATAÇÃO E GARANTIA PARA CONTRATAR\na) não poderá subcontratar, ceder ou transferir o objeto do contrato, no todo ou em parte, a terceiros, sob pena de rescisão.\nII. Ficam mantidas as demais informações do Edital.",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada para locação sob demanda de 06 dispensários eletrônicos com nichos personalizados para armazenamento e dispensação controlada de medicamentos, computador embarcado com monitor touch, teclado e mouse sem fio, leitor biométrico e leitor de qrcode, acionamento por p",
+  "unidade": "Comissão Permanente de Licitação-10",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JREUpRUEgcW60Z-ALMpwldQQCnta6mTTZkt0moNDacxhokcZ4eJBxegm_yWNAYTvCx0l59XmFGfKj9H2WEhYMw9sG28Hot3DCCMdPC0r-bVsBqPOV3HzB0iCQSOUhEjg",
+  "url_pdf": null,
+  "valor": null
+}

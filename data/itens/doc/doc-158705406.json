@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É compra de serviços de TI pelo poder público, mas trata de infraestrutura de rede de rotina e pagamento por serviço já prestado, sem mudança em dados, vigilância ou serviços ao público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Saúde autorizou pagamento de R$ 3,89 milhões a uma empresa por serviços de redes de computadores nas unidades de saúde em março de 2026. O pagamento é por serviço já prestado, feito sem empenho prévio, e o caso deve gerar apuração de responsabilidade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:30-03:00",
+  "data": "2026-06-12",
+  "documento": "158705406",
+  "edicao": "Ano 71 / 141 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158705406",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 158705406 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº6018.2026/0042230-9, em especial da manifestação da Coordenadoria de Tecnologia da Informação e Comunicação (SMS/CTIC) e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, em favor da empresa L.P.M TELEINFORMÁTICA LTDA., inscrita no CNPJ nº 03.756.801/0001-70, no valor total de R$ 3.890.745,00 (três milhões, oitocentos e noventa mil setecentos e quarenta e cinco reais), conforme Notas Fiscais n.º 6.613 (doc. 154125848) e 37.767 (doc. 154125870)- Termo de Contrato nº 133/2022/SMS-1/CONTRATOS, referente à prestação de serviços de infraestrutura de redes para atender a Secretaria Municipal da Saúde e seus respectivos estabelecimentos de saúde, com manutenção preventiva em racks de pontos de rede, e execução de projetos em rede lógica e elétrica, por demanda nas dependências dos prédios dos estabelecimentos de saúde da Secretaria Municipal da Saúde (SMS), no período de 01/03/2026 até 31/03/2026.\nII. A presente despesa será suportada pela Dotação Orçamentária nº 84.10.10.126.4001.2.171.33904000.00.1.500.9001.0 - Nota de Reserva nº 41.398/2026.\nIII. Publique-se.\nIV. Condiciona-se o pagamento à atualização e validade de toda a documentação jurídico-fiscal da empresa, caso necessário.\nV. À CFO para as providências de processamento da Indenização, atendendo-se aos apontamentos da COJUR/SMS.\nVI. Após, à SMS/CTIC e à SMS/CFO, para providências imediatdas quanto as recomendações da SMS/AJ no Parecer 158705292, bem como para elaboração de Relatório de Ocorrência, nos termos do artigo 7º da Portaria 66/2023-SMS.G, para apuração de eventual responsabilidade funcional de quem deu causa à realização de despesa sem prévio empenho.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº6018.2026/0042230-9, em especial da manifestação da Coordenadoria de Tecnologia da Informação e Comunicação (SMS/CTIC) e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pag",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?oDDN-vyoeXQYJ4slAOQTAEqaa437DdZKtIGFBbfCkhD7tXppqFAtrUzwWuetMP_mCCxij9lkAJ9R5Ginx633SD6AZLtVTYVhdHlYyH2YwYLBjKAPsYHmw7BXOoZkiGZh",
+  "url_pdf": null,
+  "valor": null
+}

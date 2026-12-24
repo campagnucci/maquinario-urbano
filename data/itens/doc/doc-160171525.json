@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Compra de telefonia e internet móvel pela prefeitura, de valor pequeno e sem componente de vigilância ou dados em larga escala, entra no radar apenas como infraestrutura de rotina.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Sé contratou a operadora TIM por R$ 49,5 mil em 12 meses para fornecer chips e internet móvel 5G, além de celulares emprestados aos servidores. É uma compra comum de telefonia, sem sinais de vigilância ou uso de dados pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:38-03:00",
+  "data": "2026-06-29",
+  "documento": "160171525",
+  "edicao": "Ano 71 / 161 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "banda larga",
+      "5G"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160171525",
+  "orgao_autor": "Subprefeitura Sé",
+  "referencia": "Extrato de Compras (NP) · doc. 160171525 · Subprefeitura Sé",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Compras (NP)",
+  "texto": "Principal\nNúmero do Contrato\n16\nContratado(a)\nTIM S/A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n02.421.421/0001-11\nData da Assinatura\n26/06/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nTERMO DE CONTRATO Nº 16/SUB-SÉ/2026 - PROCESSO: 6056.2026/0004729-7 - PREGÃO ELETRÔNICO: 90001/2026-COBES - CONTRATANTE: PREFEITURA DE SÃO PAULO - SUBPREFEITURA SÉ - CNPJ: 05.499.294/0001-61 - CONTRATADA: TIM S/A - CNPJ: 02.421.421/0001-11 - OBJETO: Prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda larga móvel sem fio e encaminhamento de ligações de longa distância (STFC-LD), de acordo com as normas e regulamentos expedidos pela ANATEL, com a disponibilização de MICRO SIM CARDS ou NANO SIM CARDS GSM, com serviço móvel de tecnologia 5G ou superior e de terminais móveis em regime de comodato, com serviço móvel de tecnologia 5G ou superior, conforme condições e exigências estabelecidas no Anexo I - Termo de Referência. - VALOR MENSAL DO CONTRATO: R$ 4.129,16 (quatro mil cento e vinte e nove reais e dezesseis centavos) - VALOR DO CONTRATO: R$ 49.549,92 (quarenta e nove mil quinhentos e quarenta e nove reais e noventa e dois centavos) - DOTAÇÃO A SER ONERADA: 49.10.15.122.4001.2100.3.3.90.39.00.00.1.500.9001.0 - CONTRATAÇÃO: 17795/2026 - NOTA DE EMPENHO: Nº 61319/2026 - DATA DA ASSINATURA: 26/06/2026\nData de Publicação\n29/06/2026\nÍntegra do Contrato (Número do Documento SEI)\n160169975",
+  "tipo": "ato",
+  "titulo": "TERMO DE CONTRATO Nº 16/SUB-SÉ/2026 - PROCESSO: 6056.2026/0004729-7 - PREGÃO ELETRÔNICO: 90001/2026-COBES - CONTRATANTE: PREFEITURA DE SÃO PAULO - SUBPREFEITURA SÉ - CNPJ: 05.499.294/0001-61 - CONTRATADA: TIM S/A - CNPJ: 02.421.421/0001-11 - OBJETO: Prestação de serviço móvel pessoal com dados e men",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?WuFJlbKiJTJGqQJd3ePBmsTi44YPN32vF0jScVbA_IvqMLdxdPEgHQiszRUeK45A0V47xwUl94v_Kj7rvYi8w2PCbG658tyumAHG-TntVH41_vehk6rwdoeX7rZl718a",
+  "url_pdf": null,
+  "valor": null
+}

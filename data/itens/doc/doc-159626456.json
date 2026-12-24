@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "saúde digital",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "É uma contratação nova e de alto valor (acima de R$ 10 milhões) de sistema de tecnologia da informação usado pela prefeitura para controlar dinheiro e informações da saúde.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde contratou a empresa GAAP por cinco anos, com valor estimado de R$ 39,8 milhões, para manter e evoluir o sistema SICAP. O sistema organiza e acompanha a prestação de contas da saúde, nas partes contábil, financeira e assistencial.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:06-03:00",
+  "data": "2026-06-19",
+  "documento": "159626456",
+  "edicao": "Ano 71 / 151 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "tecnologia da informacao",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159626456",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato · doc. 159626456 · Secretaria Municipal de Saúde",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Extrato - Processo nº 6018.2026/0035836-8 - Termo de Contrato nº 81/2026/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 18/06/2026. Contratada: GAAP CORPORATION TECNOLOGIA DA INFORMACAO LTDA, inscrita no CNPJ nº 16.106.178/0001-51. Vigência: 18/06/2026 a 18/06/2031. Objeto: Contratação de empresa especializada para prestação de serviços de tecnologia da informação, compreendendo, sustentação, suporte técnico e evolução do sistema “SICAP”, ferramenta tecnológica destinada à consolidação, análise, controle e rastreabilidade das informações relativas à prestação de contas nas dimensões contábil, econômico-financeira e assistencial. Modalidade de Licitação: Inexigibilidade nº 39/2026. Fundamento Legal: art. 74, inciso I, § 1º da Lei Federal nº 14.133/21 e alterações posteriores. Valor total estimado: R$ 39.860.484,80 (trinta e nove milhões e oitocentos e sessenta mil e quatrocentos e oitenta e quatro reais e oitenta centavos). Nota de empenho nº: 64.858/2026 no valor de R$ 5.054.724,56. Dotação orçamentária: 84.10.10.126.4001.2.171.33.90.40.00.00.1.500.9001.0.",
+  "tipo": "ato",
+  "titulo": "Extrato - Processo nº 6018.2026/0035836-8 - Termo de Contrato nº 81/2026/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 18/06/2026. Contratada: GAAP CORPORATION TECNOLOGIA DA INFORMACAO LTDA, inscrita no CNPJ nº 16.106.178/0001-51. Vigência:",
+  "unidade": "Setor de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?9qPb2f4B32-Cjix5F5MCoXPOKBEBKyJ96fCvAX4ftuQeji0Kgf7qBh7X4JfBEKXuBWJiBKmKm7WRxWBPvc9k5JUpM75rXJELYSbA8bk9plyI8l28C-JDwZtlEQdqeGaD",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de tecnologia feita por órgão municipal para proteger sistemas e dados, mas o valor está abaixo de R$ 10 milhões e o efeito atinge principalmente o próprio órgão.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou a empresa EM2 IT Solutions por R$ 2,015 milhões para reforçar a segurança digital do próprio órgão. A compra inclui equipamentos de proteção de rede, programas e serviços de instalação e manutenção.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:33-03:00",
+  "data": "2026-06-26",
+  "documento": "159982965",
+  "edicao": "Ano 71 / 159 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "software*",
+      "tecnologia da informacao",
+      "hardware",
+      "ciberseguranca",
+      "seguranca da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159982965",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Homologação (NP) · doc. 159982965 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Homologação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nDESPACHO DO PRESIDENTE TC/00001321/2026 Interessados: TCMSP / EM2 IT SOLUTIONS SERVICOS EM TECNOLOGIA DA INFORMACAO LTDA Objeto: Adjudicação e Homologação DESPACHO: À vista dos elementos constantes dos autos, notadamente das manifestações da Unidade Técnica de Licitações, da Secretaria Administrativa e da Secretaria Geral, que acolho como razões de decidir, AUTORIZO, com fundamento no art. 2º, §2º, inciso I, do Decreto Municipal nº 62.100/20221; no art. 71, inciso IV, da Lei Federal nº 14.133/2021 e no subitem 11.1 do Edital do Pregão Eletrônico nº 90.010/2026, a adoção das seguintes medidas administrativas: I - ADJUDICAÇÃO DO OBJETO à empresa EM2 IT SOLUTIONS SERVICOS EM TECNOLOGIA DA INFORMACAO LTDA., CNPJ nº 05.699.150/0001-59, pelo valor de R$ 2.015.000,00 (dois milhões e quinze mil reais); II - HOMOLOGAÇÃO DO PREGÃO ELETRÔNICO nº 90.010/2026 - Ampla Concorrência (menor preço global), destinado a contratação de solução tecnológica de segurança da informação, composta por hardware, software e serviços especializados, para fortalecimento da infraestrutura de cibersegurança do TCMSP, incluindo fornecimento de equipamentos FortiGate 201G ou superior e componentes integrados, serviços de suporte, instalação, configuração, manutenção e banco de horas técnicas; III - LAVRATURA DO TERMO DE CONTRATO, conforme minuta juntada a partir da página 71 da peça 44.\nAnexo I (Número do Documento SEI)\n159982471\nData de Publicação\n26/06/2026",
+  "tipo": "ato",
+  "titulo": "DESPACHO DO PRESIDENTE TC/00001321/2026 Interessados: TCMSP / EM2 IT SOLUTIONS SERVICOS EM TECNOLOGIA DA INFORMACAO LTDA Objeto: Adjudicação e Homologação DESPACHO: À vista dos elementos constantes dos autos, notadamente das manifestações da Unidade Técnica de Licitações, da Secretaria Administrativ",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?EaZU-49XCpnvoy98xwREkd6wfvkae8Cp8puBuZahcBzIP9e3sabKNarh_ZAOAAwTjkOYriWgJ4y_Xg8vPLNxD0dPHI6ftfYGciCUx-QTCh-5kI5HraiFAtKgLWE6JfZk",
+  "url_pdf": null,
+  "valor": null
+}

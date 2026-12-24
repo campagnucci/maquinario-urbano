@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar porque a prefeitura passa a usar ferramentas de inteligência artificial, mesmo que em escala limitada e com licenças contratadas sem licitação.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Fundação Paulistana autorizou a contratação direta, sem licitação aberta, de licenças de programas para editar PDF e de ferramentas de inteligência artificial. A compra serve para uso interno da fundação, sem indicação de atendimento direto ao público.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:13-03:00",
+  "data": "2026-06-22",
+  "documento": "159684328",
+  "edicao": "Ano 71 / 152 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159684328",
+  "orgao_autor": "Fundação Paulistana de Educação e Tecnologia",
+  "referencia": "Despacho Autorizatório · doc. 159684328 · Fundação Paulistana de Educação e Tecnologia",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "PROCESSO SEI nº 8110.2026/0000084-1\nINTERESSADO: FUNDAÇÃO PAULISTANA DE EDUCAÇÃO, TECNOLOGIA E CULTURA.\nASSUNTO: Contratação direta mediante dispensa de licitação, nos termos do art. 75, inciso II, da Lei 14.133/21 e art. 56 do Decreto Municipal 62.100/2022. Autorização.\nDESPACHO\nI - À vista da instrução do presente processo, em conformidade com a Lei Federal nº 14.133/2021, regulamentada pelo Decreto Municipal nº 62.100/2022, e demais normas complementares, bem como os elementos anexados ao presente, em especial as informações sob (docs. SEI nº 154481518, 159286268, 159288260, 157523008 e 159527579), AUTORIZO a abertura de Dispensa Eletrônica, objetivando à contratação de licenças de softwares para edição de arquivos PDF e de ferramentas de inteligência artificial, visando atender as necessidades da Fundação Paulistana De Educação, Tecnologia e Cultura;\nII - Para a condução do certame, fica designado o servidor Pedro Leon Brito Aguilar Peres RF: 853.405-5 como Agente de Contratação;\nIII - PUBLIQUE-SE.\nIV - Após, à Coordenadoria de Administração e Finanças (FPETC/CAF/ADM) para prosseguimento.",
+  "tipo": "ato",
+  "titulo": "Contratação direta mediante dispensa de licitação, nos termos do art. 75, inciso II, da Lei 14.133/21 e art. 56 do Decreto Municipal 62.100/2022. Autorização.",
+  "unidade": "Gabinete",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Keqr8Mn_mhF2w7uoUdoHJzQ8MnEbzd7PbkAFUE-90pl4imItlJjqQqwKHUiL4li26zLCiWDC0ebDNTgXUzN7x86G6WzxgJ2G3fdNjRqfUYxUKaCZRAbZreNnI3STpjF3",
+  "url_pdf": null,
+  "valor": null
+}

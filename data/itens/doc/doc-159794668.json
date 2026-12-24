@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata-se de contratação de software de votação eletrônica pelo poder público que organiza a participação de moradores e trabalhadores e envolve seus dados, embora em valor e escala limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Urbanismo autorizou a contratação, por R$ 56.126,14, da PRODAM para usar uma plataforma online de votação na eleição dos representantes de moradores e trabalhadores da Operação Urbana Água Branca. O sistema será usado para o biênio 2026-2028.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:17-03:00",
+  "data": "2026-06-23",
+  "documento": "159794668",
+  "edicao": "Ano 71 / 153 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159794668",
+  "orgao_autor": "São Paulo Urbanismo",
+  "referencia": "Despacho Autorizatório · doc. 159794668 · São Paulo Urbanismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "I - Em vista dos elementos contidos nos autos do processo SEI n.º 7810.2026/0000601-0, em especial as manifestações técnicas (doc. SEI 158420001, 158420001 e 158431461) e jurídica (doc. SEI 159401169) e em observância ao quanto deliberado pela Diretoria Executiva por meio da RD n.º DOU 009/2026 (doc. SEI 159810056), com fundamento no artigo 28, § 3º , inciso I, da Lei n.º 13.303/16 e no Regulamento Interno de Licitações e Contratos da São Paulo Urbanismo - NP - 58.04, AUTORIZO a contratação da EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A., inscrita no CNPJ sob n° 43.076.702/0001-61, para o fornecimento de solução de software como serviço (SaaS) de plataforma de votação eletrônica, na modalidade EaaS (Eleição como Serviço), para a realização da Eleição dos Representantes de Moradores/Trabalhadores do Perímetro e Perímetro Expandido da Operação Urbana Consorciada Água Branca (OUCAB), referente ao biênio 2026-2028, em conformidade com as condições do Termo de Referência, que passa a fazer parte integrante deste contrato - Anexo I (doc. SEI 158420001), pelo valor total estimado de R$ 56.126,14 (cinquenta e seis mil, cento e vinte e seis reais e quatorze centavos), conforme Proposta Comercial PC-SP URBANISMO-260416-773 (doc. SEI 158601104) e Minuta de Contrato (doc. SEI 158433810, que aprovo;\nII - Em consequência, AUTORIZO a emissão de Nota de Empenho no valor de R$ 56.126,14 (cinquenta e seis mil, cento e vinte e seis reais e quatorze centavos), em favor da EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A., inscrita no CNPJ sob n° 43.076.702/0001-61, conforme Proposta Comercial PC-SP URBANISMO-260416-773 (doc. SEI 158601104, onerando a dotação orçamentária nº 29.20.15.451.4020.1.241.4.4.90.39.00.08.1.799.0963.0, consoante Nota de Reserva com Transferência nº 44.186/2026 (doc. SEI 158732479);\nIII - A fiscalização do contrato será exercida pelo Sr. Ricardo Keiity Takahashi, prontuário n.º 0059382, que atuará como fiscal titular e pela Srª Melissa de Andrade Scardovelli, prontuário n.º 0060941, que atuará como fiscal suplente;\nIV - PUBLIQUE-SE;\nV - Após a publicação, determino a restituição do processo para que a Gerência Financeira e a Gerência de Compras, Licitações e Contratos da Diretoria de Gestão Corporativa adotem as providências necessárias para o cumprimento do quanto aqui disposto.",
+  "tipo": "ato",
+  "titulo": "I - Em vista dos elementos contidos nos autos do processo SEI n.º 7810.2026/0000601-0, em especial as manifestações técnicas (doc. SEI 158420001, 158420001 e 158431461) e jurídica (doc. SEI 159401169) e em observância ao quanto deliberado pela Diretoria Executiva por meio da RD n.º DOU 009/2026 (doc",
+  "unidade": "Presidência",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?cBYbO85kCxkyN3L53_npC8T8xBqABsOwGO-sQ6qtLlrxP8y7vKRB2uVVGMgC-hWaseTj8jaDOyxOXV06EtUff18FCs7RIm9EGpfKGDmZKcmJCpQWiPETHvueA-04-ih6",
+  "url_pdf": null,
+  "valor": null
+}

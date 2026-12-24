@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti"
+    ],
+    "justificativa": "Está no radar porque o objeto inclui monitoramento eletrônico remoto e software para gerar dados e fiscalizar, embora o aviso em si seja só o adiamento de uma sessão de pregão, sem valor nem detalhes técnicos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo (Secretaria de Infraestrutura Urbana) vai contratar empresas de vigilância, incluindo monitoramento eletrônico à distância e um sistema de software e equipamentos para gerar dados e fiscalizar os serviços. Este aviso apenas remarca a data da sessão de licitação para 30/06/2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:38-03:00",
+  "data": "2026-06-29",
+  "documento": "160107448",
+  "edicao": "Ano 71 / 161 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "software*",
+      "hardware"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160107448",
+  "orgao_autor": "Secretaria Municipal de Infraestrutura Urbana",
+  "referencia": "Aviso de Licitação · doc. 160107448 · Secretaria Municipal de Infraestrutura Urbana",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Aviso de Licitação",
+  "texto": "PROCESSO SEI Nº 6022.2026/0000485-1\nINTERESSADO: SECRETARIA MUNICIPAL DE INFRAESTRUTURA URBANA E OBRAS - SIURB\nPREGÃO ELETRÔNICO: N° 90002/2026/SIURB\nOBJETO: Registro de Preço para a contratação de empresa para prestação de serviços de vigilância e segurança patrimonial desarmada e/ou motorizada e, vigilância eletrônica através do monitoramento remoto, com apoio administrativo e suporte tecnológico (software e Hardware) para geração de dados, fiscalização e controle de qualidade dos serviços conforme demanda a serem prestados por razões de interesse público, sob a responsabilidade da Secretaria Municipal de Infraestrutura Urbana e Obras - SIURB\nAVISO DE LICITAÇÃO\nA Secretaria Municipal de Infraestrutura Urbana e Obras - SIURB, através da Divisão de Licitações, COMUNICA a todos os interessados que, em virtude da suspensão do expediente do dia 29/06/2026 a partir das 12h a NOVA DATA para reallização do pegão em referência será conforme segue:\nDATA DA ABERTURA DA SESSÃO: 30/06/2026, ou no primeiro dia útil subsequente, na hipótese de não haver expediente nesta data.\nHORÁRIO DA SESSÃO PÚBLICA: 12h (doze horas) - horário de Brasília-DF\nLOCAL DA SESSÃO PÚBLICA: www.compras.gov.",
+  "tipo": "ato",
+  "titulo": "Registro de Preço para a contratação de empresa para prestação de serviços de vigilância e segurança patrimonial desarmada e/ou motorizada e, vigilância eletrônica através do monitoramento remoto, com apoio administrativo e suporte tecnológico (software e Hardware) para geração de dados, fiscalizaçã",
+  "unidade": "Divisão de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?C03Dfqx1KZkY9BzZq1dDDOJZ0rtjpN32hJcr-_Fg1k1qHroC4X8S5YPDz8k3oG17gnewSu5nVo1zcKWgqBwFHaGxZSdgXSytmwUlWdJOq412YXL2e_0FBDP0CbQ4xgg3",
+  "url_pdf": null,
+  "valor": null
+}

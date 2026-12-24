@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI pelo poder público, mas se trata de infraestrutura de rede comum, abaixo de R$ 10 milhões e sem componente de vigilância ou dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria do Verde e do Meio Ambiente contratou, sem licitação, a Prodam para fornecer a rede de comunicação de dados que liga seus órgãos, por cerca de R$ 5,7 milhões. Trata-se de infraestrutura de rotina, sem uso de dados pessoais ou de vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:24-03:00",
+  "data": "2026-06-11",
+  "documento": "159030442",
+  "edicao": "Ano 71 / 139 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159030442",
+  "orgao_autor": "Secretaria Municipal do Verde e do Meio Ambiente",
+  "referencia": "Outras (NP) · doc. 159030442 · Secretaria Municipal do Verde e do Meio Ambiente",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDESPACHO\nSíntese (Texto do Despacho)\nPROCESSO SEI 6027.2026/0002698-4 Interessado: SVMA/NDTIC Assunto: Contratação Direta. PRODAM. Serviço de comunicação de dados - SD-WAN. DESPACHO I. No exercício das atribuições a mim conferidas, à vista dos elementos que instruem o presente, com fundamento no art. 75, inciso IV, alínea \"d\" e inciso IX, da Lei Federal nº. 14.133/2021, e no art. 2º, do Decreto Municipal nº. 62.100/2022, AUTORIZO a CONTRATAÇÃO DIRETA, por ser dispensável o procedimento licitatório, da pessoa jurídica EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM/SP S.A, CNPJ nº. 43.076.702/0001-61, para a contratação de serviços de comunicação de dados - SD-WAN, visando atender às necessidades da Secretaria do Verde e do Meio Ambiente (SVMA), pelo valor total R$ 5.736.632,28 (cinco milhões, setecentos e trinta e seis mil, seiscentos e trinta e dois reais e vinte e oito centavos), conforme proposta encartada no SEI 157201913; II. A presente contratação fica condicionada à verificação, pela área técnica responsável, da apresentação de todos os documentos jurídico-fiscais das empresas elencados na Instrução nº. 02/2019, aprovada pela Resolução nº. 12/2019, do Tribunal de Contas do Município de São Paulo; III. Satisfeito o item II acima, AUTORIZO a emissão da Nota de Empenho em favor da pessoa jurídica acima mencionada, no valor total do ajuste, onerando a dotação orçamentária nº 27.10.18.126.3024.2171.33904000.00 - Manutenção e Operação de Sistemas de Informação e Comunicação, consoante Nota de Reserva n. 41.834 (25/05/2026) sob SEI 158081092; IV. PUBLIQUE-SE. WANDERLEY DE ABREU SOARES JÚNIOR Secretário Municipal do Verde e do Meio Ambiente. Em 09/06/2026, às 18:00.\nAnexo I (Número do Documento SEI)\n158695056\nData de Publicação\n11/06/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO SEI 6027.2026/0002698-4 Interessado: SVMA/NDTIC Assunto: Contratação Direta. PRODAM. Serviço de comunicação de dados - SD-WAN. DESPACHO I. No exercício das atribuições a mim conferidas, à vista dos elementos que instruem o presente, com fundamento no art. 75, inciso IV, alínea \"d\" e inciso ",
+  "unidade": "Núcleo Assessoria Jurídica - Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?vdCG89z1C_GyOs4ajoJEJmQetGpZ4eBg4vyt5IVm9bcmVsKx2cAzC6jhXx1fWFXCrhrN0XpUAyiZxLCNmhgcUiQFAdkupCWpZpoK3rTTZ16_JjVIpvlz_4DV1cWyQ03y",
+  "url_pdf": null,
+  "valor": null
+}

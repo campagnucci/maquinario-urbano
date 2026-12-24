@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de telefonia e celulares com dados pela prefeitura, mas se trata de renegociação de rotina sem mudança de regras, vigilância ou tratamento de dados pessoais, por isso baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde renegociou o contrato com a operadora Claro para celulares com internet 5G que a prefeitura empresta a servidores. O valor mensal por aparelho cai de R$ 78,55 para R$ 55,66 a partir de julho de 2026.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:13-03:00",
+  "data": "2026-06-22",
+  "documento": "159711131",
+  "edicao": "Ano 71 / 152 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "5G"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159711131",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Outras (NP) · doc. 159711131 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorização\nSíntese (Texto do Despacho)\nI - 6018.2022/0025829-3 - No uso da competência a mim outorgada pelo Decreto Municipal nº 59.685, de 13 de agosto de 2020, Portaria SMS.G nº 727, de 06 de agosto de 2018, e nos termos do Artigo 65, § 2º inciso II da Lei Federal 8.666/1993 e suas atualizações, Decreto Municipal nº 64.904, de 15 de janeiro de 2026, e Artigos 16 e 17 da Lei Complementar Federal no. 101, de 04/05/2000, e, em especial, a manifestação da SMS/CRS-O/AJ (documento SEI nº 159681524), AUTORIZO o Aditamento ao Termo de Contrato nº 012/CRSO/2022 (documento SEI nº 073450965), firmado com a empresa CLARO S/A, inscrita no CNPJ sob o nº 40.432.544/0001-47, de prestação de Serviço Móvel Pessoal (voz e dados) com a disponibilização de terminais móveis em regime de comodato (smartphones e SIM Cards), de RENEGOCIAÇÃO CONTRATUAL para fazer constar a redução do valor mensal unitário, a partir de 01/07/2026, e Acesso 5G - Internet 20GB com aparelhos em comodato do TIPO A. II - O valor mensal unitário por Aparelho é alterado de R$ 78,55 (setenta e oito reais e cinquenta e cinco centavos) para R$ 55,66 (cinquenta e cinco reais e sessenta e seis centavos), ficando o valor mensal contratual em R$ 1.614,14 (um mil seiscentos e quatorze reais e quatorze centavos).III - AUTORIZO, ainda, o cancelamento do saldo da Nota de Empenho nos valores correspondentes à despesa.IV - PUBLIQUE-SE.V - ENCAMINHE-SE a seguir a Contabilidade para o cancelamento do saldo da Nota de Empenho no valor correspondente às despesas elencadas.\nAnexo I (Número do Documento SEI)\n159702917\nData de Publicação\n20/06/2026",
+  "tipo": "ato",
+  "titulo": "I - 6018.2022/0025829-3 - No uso da competência a mim outorgada pelo Decreto Municipal nº 59.685, de 13 de agosto de 2020, Portaria SMS.G nº 727, de 06 de agosto de 2018, e nos termos do Artigo 65, § 2º inciso II da Lei Federal 8.666/1993 e suas atualizações, Decreto Municipal nº 64.904, de 15 de ja",
+  "unidade": "Gestão de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZouvUkDouOXIXMCmcn4bbrND5twA9fHTbMTsb1iO2mxofRP3MR5dOoUO9cCaGsZS1ZBwSOzKpMicfsBNbsQxY0mJuNHBoVG1u0T2FHKQchDo63Uf6TZoXpei7MtuLlZ2",
+  "url_pdf": null,
+  "valor": null
+}

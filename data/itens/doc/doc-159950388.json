@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar como compra de serviço de dados e software para o planejamento de compras da prefeitura, mas é de valor baixo e sem impacto direto sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura da Penha autorizou a contratação direta, sem licitação, da empresa NP Tecnologia e Gestão de Dados por R$ 10.910 para usar um banco de preços por 12 meses. É um serviço pequeno, que ajuda a consultar preços em compras públicas e não envolve dados pessoais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:27-03:00",
+  "data": "2026-06-25",
+  "documento": "159950388",
+  "edicao": "Ano 71 / 156 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159950388",
+  "orgao_autor": "Subprefeitura Penha",
+  "referencia": "Despacho autorizatório (NP) · doc. 159950388 · Subprefeitura Penha",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Despacho autorizatório (NP)",
+  "texto": "Dados da Licitação\nNúmero\n6048.2026/0002691-1\nNatureza\nServiços comuns\nDescrição da natureza\nServiços de banco de preços\nObjeto da licitação\nPrestação de serviços de banco de preços\nProcesso\n6048.2026/0002691-1\nLocal de execução\nSão Paulo - SP\nData da Publicação\n25/06/2026\nTexto do despacho\nINTERESSADO: Subprefeitura da PenhaASSUNTO: Contratação Direta por inexigibilidade - SEI: 6048.2026/0002691-1 I - DESPACHO:1 - À vista dos elementos constantes do presente, em especial a manifestação de SUB-PE/CAF/SAS sob SEI 159391934, diante da competência a mim delegada pela Lei 13.399/02, AUTORIZO a contratação direta por inexigibilidade, com fundamento no art. 74, I, da Lei Federal nº 14.133/2021 e Decreto nº 62.100/2022, da empresa NP TECNOLOGIA E GESTÃO DE DADOS LTDA, inscrita no CNPJ/MF sob nº 07.797.967/0001-95, cujo objeto é prestação de serviços de banco de preços, pelo prazo de 12 meses, contados a partir da implantação, nas condições estipuladas na proposta anexada sob SEI 159391919, pelo valor total de R$ 10.910,00 (dez mil novecentos e dez reais).2 - AUTORIZO, em consequência, a emissão da Nota de Empenho em favor da referida empresa, no valor mencionado acima, onerando a dotação orçamentária n.º 61.10.15.122.4001.2.100.3.3.90.39.00.00.1.500.9001.0, para a cobertura das despesas da contratação, conforme nota de reserva nº 47.079/2026, anexada sob SEI nº 1597158563 - Com fundamento no art. 121, do Decreto Municipal nº 62.100/2022, DESIGNO como fiscal titular o servidor: Marcos Garcia RF- 530.500.4 e como suplente, o servidor: José Ricardo Ciccotti de Souza - RF 794.935.9.II - PROVIDÊNCIAS POSTERIORES:A seguir, encaminhar o processo para SUB-PE/CAF/SF para que sejam adotadas as devidas providências relativas ao empenho, com posterior encaminhamento à SUB-PE/AJ para elaboração do Termo de Contrato.\nArquivo (Número do documento SEI)\n159862645",
+  "tipo": "ato",
+  "titulo": "Prestação de serviços de banco de preços",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?lNvnw0UnYu0x5tnQ9fVmIYzX6lw5ZhI0vb0yRZHg7TSDxiJLr5RCxQyxib9hceoWOeslXK33CRuGvp0eKxATC8u6dnAkemkAeR77hUYBWy6bdscQtXzdKq8XtmOM10du",
+  "url_pdf": null,
+  "valor": null
+}

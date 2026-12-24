@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata da fiscalização de um contrato de tecnologia da prefeitura, com fornecimento de hardware, software e acesso a dados internos, o que a torna média por envolver compra de TI sob controle do Tribunal de Contas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município vai verificar se um contrato de 2012 da São Paulo Turismo, para virtualização de computadores e acesso a dados corporativos, está sendo cumprido corretamente. A pauta marca o início do julgamento desse acompanhamento.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:33-03:00",
+  "data": "2026-06-26",
+  "documento": "160085761",
+  "edicao": "Ano 71 / 159 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "informatica",
+      "hardware",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160085761",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "[TCM] Pauta · doc. 160085761 · Tribunal de Contas do Município",
+  "secao": "Atos do TCM-SP",
+  "status": "Publicado",
+  "subtipo": "[TCM] Pauta",
+  "texto": "PAUTA DA 81ª SESSÃO ORDINÁRIA NÃO PRESENCIAL EM AMBIENTE VIRTUAL DA 2ª CÂMARA DO TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO, nos termos do art. 153-A do Regimento Interno do TCMSP, cuja abertura está designada para o dia 07/7/2026 e o encerramento previsto para 15 dias corridos (22/7/2026). Aplicam-se, no que couber, as disposições da Resolução n.º 24/2025 e da Instrução n.º 01/2025.\n- I -\nO R D E M D O D I A\n- I I -\nJ U L G A M E N T O S\nPROCESSOS DA 2ª CÂMARA\nPRESIDENTE DA 2ª CÂMARA CONSELHEIRO RICARDO TORRES\nI - RELATOR CONSELHEIRO JOÃO ANTONIO\n1)TC/001379/2015 - São Paulo Turismo S.A. - Execução do Julgado da Decisão da 2ª Câmara da 25ª Sessão Ordinária não Presencial, de 21/7/2021 - São Paulo Turismo S.A. e Officer Distribuidora de Produtos de Informática S.A. - Acompanhamento - Execução Contratual - Verificar se o Contrato CCN/GCO 05/2012, cujo objeto é a aquisição de Virtualização de Desktops - VDI e acesso a dados corporativos, compreendendo o fornecimento de todo o hardware e software, instalação, configuração, capacitação, técnica, garantia e suporte técnico especializado ao pleno funcionamento, está sendo executado de acordo com as normas legais pertinentes e em conformidade com as cláusulas estabelecidas no ajuste.\nII - RELATOR CONSELHEIRO EDUARDO TUMA\n(Sem processos para relatar)",
+  "tipo": "ato",
+  "titulo": "PAUTA DA 81ª SESSÃO ORDINÁRIA NÃO PRESENCIAL EM AMBIENTE VIRTUAL DA 2ª CÂMARA DO TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO, nos termos do art. 153-A do Regimento Interno do TCMSP, cuja abertura está designada para o dia 07/7/2026 e o encerramento previsto para 15 dias corridos (22/7/2026). Aplica",
+  "unidade": "Unidade Técnica de Pauta e Juízo Singular",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?oKPrLlO7x047Jo5izjpV3OAvqOBgZHIFGqP5kQUDZOSXsqcyDNE6vHvjDhR8Abm657yo5Yh7iLOIymvgti9g3As7dNqW1HwwMC_hVd5Dv2U7eBujeHp0lQa94mlWVAcE",
+  "url_pdf": null,
+  "valor": null
+}

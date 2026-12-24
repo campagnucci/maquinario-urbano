@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de tecnologia pela prefeitura, mas se trata de infraestrutura de rede e armazenamento de rotina, sem uso direto de dados pessoais, vigilância ou IA descritos no ato.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Educação autorizou a compra, por adesão a uma ata de outro tribunal, de equipamentos de rede para armazenamento de dados, com custo total de R$ 782.712,00. Inclui switches, uma ferramenta de monitoramento e a instalação deles.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:13-03:00",
+  "data": "2026-06-22",
+  "documento": "159731071",
+  "edicao": "Ano 71 / 152 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159731071",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Outras (NP) · doc. 159731071 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nContratação de Solução de Switches SAN (Storage Area Network)\nSíntese (Texto do Despacho)\nInteressado: Secretaria Municipal de Educação (SME) e Coordenadoria de Tecnologia da Informação e Comunicação (COTIC)Assunto: Contratação de Solução de Switches SAN (Storage Area Network)Objeto: Aquisição de solução de Switches SAN, por meio de adesão à Ata de Registro de Preços nº 007/2025, oriunda do Pregão Eletrônico nº 90008/2025, realizado pelo Tribunal de Justiça do Estado do Amapá (TJAP), visando atender à infraestrutura de armazenamento de dados desta Secretaria Municipal de Educação (SME/COTIC).I - À vista dos elementos contidos no presente, notadamente a solicitação e informações complementares da SME/COTIC (documentos SEI nº. 155436460- 157217108), a manifestação da SME/COMPS/NUPEM - Núcleo de Pesquisa de Mercado (documento SEI nº. 156691194), bem como o Parecer da Assessoria Jurídica - SME/AJ a respeito (documento SEI nº. 158815772) que acolho, nos termos da competência delegada pela Portaria nº 3.731/2024, nos termos do artigo 95 da Lei Federal nº 14.133/2021, bem como os art. 99, 118 e 122 do Decreto Municipal nº 62.100/2022, AUTORIZO mediante a apresentação de documentação de regularidade fiscal pertinente com prazo de validade em vigor (159550776 - 159726803), à adesão da Ata de Registros de Preços nº 007/2025 decorrente do Pregão Eletrônico nº 90008/2025 (documento SEI nº 155225186), realizado pelo Tribunal de Justiça do Estado do Amapá (TJAP), tendo por objeto a aquisição de solução de sistema de rede SAN (Storage Area Network), para atendimento às necessidades de infraestrutura de armazenamento de dados da Secretaria Municipal de Educação com a Empresa WiseIT Sistemas e Informática Ltda. - CNPJ 05.795.607/0001-29, com vigência de 12 (doze) meses a contar da data da assinatura do contrato, onerando as Dotações Orçamentárias nº 16.10.12.126.4.002.2.818.4.4.90.52.00.00.1.500.9001.0. referente ITEM 1 - Switch SAN Fibre Channel - (valor unitário R$ 278.856,00) no valor total de R$ 557.712,00 (quinhentos e cinquenta e sete mil setecentos e doze reais), nº 16.10.12.126.4.002.2.818.4.4.90.40.00.00.1.500.9001.0 do ITEM 2 - Ferramenta de monitoramento - (valor unitário R$ 135.000,00) no valor total de R$ 135.000,00 (cento e trinta e cinco mil reais) e nº 16.10.12.126.4.002.2.818.3.3.90.40.00.00.1.500.9001.0 do ITEM 3 - Instalação e configuração da solução - (valor unitário 45.000,00) no valor total de R$ 90.000,00 (noventa mil reais), perfazendo o valor total de 782.712,00 (setecentos e oitenta e dois mil setecentos e doze reais), conforme Notas de Reserva nº. 46.387 - 46.388 - 46.389/2026 (documento SEI nº. 159479484), objetivando a prestação dos serviços retro indicados. II - Desconsiderar o Despacho Autorizatório (159551235). III - PUBLIQUE-SE Atenciosamente,Silvio Ap. Vasconcelos JuniorCoordenador - Coordenadoria de Tecnologia da Informação e Comunicação (COTIC)\nAnexo I (Número do Documento SEI)\n159727537\nData de Publicação\n22/06/2026",
+  "tipo": "ato",
+  "titulo": "Interessado: Secretaria Municipal de Educação (SME) e Coordenadoria de Tecnologia da Informação e Comunicação (COTIC)Assunto: Contratação de Solução de Switches SAN (Storage Area Network)Objeto: Aquisição de solução de Switches SAN, por meio de adesão à Ata de Registro de Preços nº 007/2025, oriunda",
+  "unidade": "Coordenadoria de Tecnologia da Informação e Comunicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LMy2A3beGqKRxwnDoZVAwy5gHwyT3JftiZJ2j-WLPgw19RhJUm54uI1k1ytHqUNBcWgaaYnhDt18USdFtHlCzHl2X1cJiftM7SSKuUQAp4QjJ78-gY4iolUhG8pB6MDF",
+  "url_pdf": null,
+  "valor": null
+}

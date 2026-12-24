@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de contratação de tecnologia (link de dados com firewall, antivírus e VPN) de um órgão público, mas é um ato administrativo de cancelamento de baixo valor, sem mudança de serviço para o público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Instituto de Previdência Municipal cancelou duas notas de empenho de um contrato de internet e segurança digital da rede de dados, já encerrado por rescisão amigável. Os valores somam cerca de R$ 25,7 mil e o pagamento da última nota já havia sido feito.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:55-03:00",
+  "data": "2026-06-17",
+  "documento": "159405545",
+  "edicao": "Ano 71 / 148 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "telecomunica*",
+      "rede de dados"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159405545",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "referencia": "Despacho Autorizatório · doc. 159405545 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Processo SEI nº 6310.2021/0002646-0\nAssunto: Cancelamento das Notas de Empenho nº(s) 98/2026 e 99/2026 (VOGEL SOLUÇÕES EM TELECOMUNICAÇÕES E INFORMÁTICA S/A)\nDESPACHO:\nI - À vista dos elementos contidos no presente, em especial a manifestação do Setor de Custos e Empenhos, em documento SEI nº 159398887, e nos termos da competência delegada pela Portaria IPREM nº 43/2024, AUTORIZO o cancelamento total das Notas de Empenho e respectivas reservas, emitidas em favor da empresa VOGEL SOLUÇÕES EM TELECOMUNICAÇÕES E INFORMÁTICA S/A, inscrita no CNPJ nº 05.872.814/0001-30, referente ao Termo de Contrato nº 015/IPREM/2021, que tem por objeto o fornecimento de Link de 120 Mbps, com serviço de segurança MSS (Managed Security Services) suportado por uma plataforma integrada com equipamento (UTM) Unified Threat Management, possibilitando a execução de múltiplas funções de segurança em um único dispositivo: firewall, prevenção de intrusões de rede, antivírus, VPN, filtragem de conteúdo, balanceamento de carga e geração de relatórios informativos e gerenciais sobre a Rede de Dados, tendo em vista o pagamento da última NF, no bojo do Processo SEI nº 6310.2026/0003020-3, e conforme cláusula 3.2.1 do Termo de Rescisão Amigável (doc. SEI nº 153491863), com os respectivos valores:\nNota de Empenho nº 98/2026 (documento SEI nº 159399626), no valor total de R$ 24.600,16 (vinte e quatro mil e seiscentos reais e dezesseis centavos);\nNota de Empenho nº 99/2026 (documento SEI nº 159399626), no valor total de R$ 1.163,59 (um mil cento e sessenta e três reais e cinquenta e nove centavos).\nII - Ratifico a presente despesa, nos termos do artigo 1º, caput, da Portaria IPREM nº 43, de 14 de junho de 2024.\nIII - Publique-se.\nIV - Após, ao IPREM/CAF/DOF para providências subsequentes.",
+  "tipo": "ato",
+  "titulo": "Cancelamento das Notas de Empenho nº(s) 98/2026 e 99/2026 (VOGEL SOLUÇÕES EM TELECOMUNICAÇÕES E INFORMÁTICA S/A)",
+  "unidade": "Divisão de Gestão Administrativa",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?7yhJO0Pe4n-pX7c3h0EQOcXcrjdYiLpi2if0S2VdR2Zu9to2R3AFHKhJ4-b0WXXy-CHGHOZHhgYvizG0oql2MANU6900M-5exMcmn4QP-8DspZmP3T4j0PGWXftv3-rc",
+  "url_pdf": null,
+  "valor": null
+}

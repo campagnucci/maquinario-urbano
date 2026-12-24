@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata da proteção de dados pessoais dos moradores dentro de uma subprefeitura, mas é uma designação administrativa com efeito limitado, sem nova coleta ou compartilhamento de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Subprefeitura da Lapa escolheu uma pessoa responsável por cuidar dos dados pessoais que o órgão recolhe e usa, com um substituto para os casos de afastamento. Os contatos dessa pessoa devem ser publicados no site da subprefeitura.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:01-03:00",
+  "data": "2026-06-03",
+  "documento": "158574371",
+  "edicao": "Ano 71 / 133 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158574371",
+  "orgao_autor": "Subprefeitura da Lapa",
+  "referencia": "Portaria · doc. 158574371 · Subprefeitura da Lapa",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria nº 09/SUB-LA /2026\nDesigna o Encarregado pelo Tratamento de Dados Pessoais no âmbito da Subprefeitura Lapa.\nO Subprefeito, no uso de suas atribuições legais e regulamentares, CONSIDERANDO o disposto nos Arts. 23, III, e 41 da Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD) e nos Arts. 5º e 10, I, do Decreto Municipal nº 59.767/2020, que estabelecem a obrigatoriedade de indicação de Encarregado pelo Tratamento de Dados Pessoais pelos órgãos e entidades da Administração Pública Municipal,\nRESOLVE:\nArt. 1º Designar Marta Santos Oscar da Costa, RF: 7372973, como Encarregado pelo Tratamento de Dados Pessoais no âmbito desta Subprefeitura Lapa.\nParágrafo único. Nas ausências, impedimentos, vacâncias e demais afastamentos legais do Encarregado, a função será exercida por Filipe Ferreira da Silva, RF: 9179127, como substituto.\nArt. 2º Cabe ao encarregado as competências previstas no art. 6º do Decreto nº 59.767, de 2020.\nArt. 3º A identidade e as informações de contato do Encarregado e de seu substituto deverão ser divulgadas publicamente no sítio eletrônico da Subprefeitura Lapa.\nArt. 4° Esta Portaria entrará em vigor na data de sua publicação.",
+  "tipo": "ato",
+  "titulo": "Portaria nº 09/SUB-LA /2026",
+  "unidade": "Gabinete do Subprefeito",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?nXjEtQPAku-jG-0yp0D9tNDISosJZbiNDwXvz5xwCLXJvMXi5n_6_Bth-BUp7CIQkJpYWf46SIXlJYMAjLiPjGSzcyFNbd2hrorVeC_veMvZ9ap9ACyyEPZxa0cVFtAV",
+  "url_pdf": null,
+  "valor": null
+}

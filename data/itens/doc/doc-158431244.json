@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É compra de software do poder público que muda a ferramenta usada para planejar e acompanhar a manutenção urbana, mas o valor e o alcance para a população não aparecem no texto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura vai contratar empresa para atualizar o sistema que a Secretaria das Subprefeituras usa para gerenciar a manutenção de bens e equipamentos urbanos. A contratação cobre licenças, renovação por 24 meses e migração para uma versão nova do software.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:49-03:00",
+  "data": "2026-06-16",
+  "documento": "158431244",
+  "edicao": "Ano 71 / 146 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158431244",
+  "orgao_autor": "Secretaria Municipal das Subprefeituras",
+  "referencia": "Despacho Autorizatório de Abertura de Licitação · doc. 158431244 · Secretaria Municipal das Subprefeituras",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório de Abertura de Licitação",
+  "texto": "PROCESSO Nº 6012.2025/0021630-5\nINTERESSADO: Secretaria Municipal de Subprefeituras - SMSUB\nASSUNTO: Contratação de empresa especializada em tecnologia da informação para modernização das licenças (trade-up) da plataforma IBM Maximo EAM para IBM Maximo Application Suite e renovação das subscrições, compreendendo serviços especializados de instalação e migração do ambiente atual MAXIMO EAM 7.6 para a mais recente versão do MAS (Maximo Application Suite) pelo período CONTRATUAL DE 24 (VINTE E QUATRO) MESES, conforme especificações constantes do Anexo I do Edital.\nDESPACHO AUTORIZATÓRIO DE ABERTURA DE LICITAÇÃO\nI. Com base nos elementos constantes do processo, em especial à manifestação da Coordenadoria de Licitações (158425261) e do Parecer do Núcleo de Parecer de Licitações (153238338), e em face da competência que me foi delegada pela Portaria nº 14/SMSUB/2019, observadas as formalidades legais e cautelas de estilo, com fundamento na Lei Federal nº 14.133/21, Decreto Municipal nº 62.100/2022 e demais normas regulamentadoras aplicáveis, AUTORIZO a abertura de licitação na modalidade PREGÃO ELETRÔNICO, por MENOR PREÇO GLOBAL, do tipo menor preço, objetivando a contratação de empresa especializada em tecnologia da informação para modernização das licenças (trade-up) da plataforma IBM Maximo EAM para IBM Maximo Application Suite e renovação das subscrições, compreendendo serviços especializados de instalação e migração do ambiente atual MAXIMO EAM 7.6 para a mais recente versão do MAS (Maximo Application Suite) pelo período CONTRATUAL DE 24 (VINTE E QUATRO) MESES, conforme especificações constantes do Anexo I do Edital.\nII. RATIFICO a manifestação em doc. SEI (149030868), a qual veda a participação de empresas constituídas em forma de consórcio.\nIII. Outrossim, APROVO o Estudo Técnico Preliminar e suas complementações, bem como a Minuta do Edital (158430344) encartada aos autos.\nIV. DESIGNO como Pregoeiro o Servidor Fernando Sales Ribeiro - RF: 922.012-7 - Portaria nº 42/SMSUB/2026.\nV. PUBLIQUE-SE e, a seguir, encaminhem-se os autos à COGEL, para prosseguimento.\nCintia Grecov Peres\nChefe de Gabinete\nSecretaria Municipal das Subprefeituras",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada em tecnologia da informação para modernização das licenças (trade-up) da plataforma IBM Maximo EAM para IBM Maximo Application Suite e renovação das subscrições, compreendendo serviços especializados de instalação e migração do ambiente atual MAXIMO EAM 7.6 para ",
+  "unidade": "Divisão de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?dMqdUPHhgV_XTIg6DaTj80Yfl7mVYKtxeJ1CLlQ2VElmtPZ6Kf8MihhCpxVgXcqZrz4SYUefStWZnUhWQG6jaLtuoTSyNm5tf4QKdYgTXWjX-ZqAS_2f5RBiywEWzIl_",
+  "url_pdf": null,
+  "valor": null
+}

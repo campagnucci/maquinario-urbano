@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Há uma contratação de desenvolvimento de software e compras de equipamentos de TI pelo poder público, mas o impacto é limitado e a maioria dos itens não tem componente tecnológico.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria do Verde e do Meio Ambiente pagou em maio de 2026 um contrato de R$ 820 mil para desenvolver software, além de notebooks e serviços de suporte de TI. A maior parte das compras do documento, porém, é de limpeza, jardinagem e medicamentos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:13-03:00",
+  "data": "2026-06-22",
+  "documento": "159393310",
+  "edicao": "Ano 71 / 152 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "informatica",
+      "TIC",
+      "tecnologia da informacao",
+      "hardware",
+      "telecomunica*",
+      "notebook*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159393310",
+  "orgao_autor": "Secretaria Municipal do Verde e do Meio Ambiente",
+  "referencia": "Demonstrativo de Compras · doc. 159393310 · Secretaria Municipal do Verde e do Meio Ambiente",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Demonstrativo de Compras",
+  "texto": "São Paulo, 16 de junho de 2026.\nDEMONSTRATIVO DE COMPRAS EFETUADAS E DOS SERVIÇOS CONTRATADOS POR SVMA, RELATIVOS AO MÊS DE MAIO DE 2026, DE ACORDO COM O ARTIGO 116 - L.O.M.S.P.\nÓrgão: 27.10 - Secretaria Municipal do Verde e do Meio Ambiente\nEmpenho\nTipo\nCPF/CNPJ\nNome/Razão Social\nItem de Despesa\nValor\n51072\nO\n55.625.469/0001-08\n55625469 ARTHUR DAVY FREITAS CARRE\nLocação de Software\n1.545,00\n51183\nO\n73.856.593/0001-66\nPRATI DONADUZZI CIA LTDA\nMedicamentos Diversos\n1.100,00\n51368\nG\n10.813.451/0001-00\nMRH COMERCIAL IMPORTACAO LTDA\nMedicamentos Diversos\n2.890,00\n51601\nG\n40.443.407/0001-08\nTR3 SERVICOS EIRELI\nLimpeza de Ambientes\n3.566.138,77\n51695\nG\n62.002.886/0001-60\nSAO PAULO TURISMO SA\nEventos Esportivos Culturais e Artísticos\n318.862,40\n51770\nG\n62.002.886/0001-60\nSAO PAULO TURISMO SA\nEventos Esportivos Culturais e Artísticos\n318.862,40\n51814\nO\n19.570.720/0007-06\nHIPOLABOR FARMACEUTICA LTDA\nMedicamentos Diversos\n3.408,00\n54714\nG\n16.923.485/0001-25\nMETRO CUBICO ENGENHARIA LTDA\nAvaliação Ambiental\n6.520.800,00\n55127\nG\n15.489.139/0001-18\nENSIVA X BRASIL SERVICOS EIRELI\nVeículos Leves\n1.098.354,00\n55297\nG\n11.914.229/0001-58\nJOIN TECNOLOGIA DA INFORMATICA LTDA\nDesenvolvimento de Software\n820.000,00\n55305\nG\n57.760.126/0001-81\nGAB ENGENHARIA LTDA\nOutros Serviços Técnicos Profissionais - PJ\n37.962,54\n55426\nG\n53.591.103/0001-30\nFLORESTANA CONSTRUCOES E SERVICOS LTDA\nOutros Serviços de Apoio Administrativo, Técnico e Operacional\n131.000,00\n55431\nG\n57.760.126/0001-81\nGAB ENGENHARIA LTDA\nOutros Serviços Técnicos Profissionais - PJ\n37.962,54\n55933\nO\n48.401.621/0001-03\nDEMOCRATIC ARCHITECTS LTDA\nOutras Premiações Culturais\n130.000,00\n55934\nO\n54.562.345/0001-68\nARQUITETURA LINDGREN LTDA\nOutras Premiações Culturais\n60.000,00\n55939\nO\n05.656.197/0001-35\nEMBYA PAISAGISMO URBANISMO E ARQUITETURA LTDA\nOutras Premiações Culturais\n40.000,00\n56172\nG\n15.489.139/0001-18\nENSIVA X BRASIL SERVICOS EIRELI\nConservação Manual de Áreas Urbanizadas, Ajardinadas e Praguejadas\n1.772.194,41\n56345\nO\n12.477.490/0002-81\nLIDER NOTEBOOKS COMERCIO E SERVICOS LTDA\nHardware\n545.863,74\n56349\nO\n12.477.490/0002-81\nLIDER NOTEBOOKS COMERCIO E SERVICOS LTDA\nHardware\n117.914,26\n56376\nG\n57.229.601/0001-98\nTELESUL TELECOMUNICAÇÕES LTDA.\nServiços de Suporte de Infraestrutura de TIC\n324.840,00\n56954\nO\n02.881.877/0004-07\nPOLAR FIX INDUSTRIA E COMERCIO DE PRODUTOS HOSPITALARES LTDA\nMedicamentos Diversos\n432,00\n56963\nO\n56.979.281/0001-20\nRICARDO FERNANDES FEITOSA BENEDICTO\nMedicamentos Diversos\n240,00\n56988\nO\n11.195.057/0001-00\nAVAREMED DISTRIBUIDORA DE MEDICAMENTOS LTDA\nMedicamentos Diversos\n1.330,00\n56994\nO\n48.791.685/0001-68\nCBS MEDICO CIENTIFICA LTDA\nMedicamentos Diversos\n15.360,00\n57256\nO\n01.571.702/0001-98\nHALEX ISTAR INDUSTRIA FARMACEUTICA SA\nMedicamentos Diversos\n259,20\n57485\nO\n07.118.264/0001-93\nQUALITY MEDICAL COMERCIO E DISTRIBUIDORA DE MEDICAMENTOS LTDA\nMedicamentos Diversos\n6.000,00\n57489\nO\n31.556.536/0001-11\nDL DISTRIBUIDORA DE MEDICAMENTOS LTDA\nMedicamentos Diversos\n1.437,48\n57563\nE\n00.119.000/0000-00\nSVMA - DEVOLUÇÃO DA TAXA DE INSPEÇÃO VEICULAR\nRestituições a Pessoas Jurídicas\n655.000,33\n57569\nE\n00.119.000/0000-00\nSVMA - DEVOLUÇÃO DA TAXA DE INSPEÇÃO VEICULAR\nRestituições a Pessoas Fisicas\n4.416.477,72\n57586\nG\n15.489.139/0001-18\nENSIVA X BRASIL SERVICOS EIRELI\nLimpeza de Ambientes\n329.176,44\n57892\nG\n54.561.071/0001-92\nR&A COMERCIO DE EQUIPAMENTOS TELEFONICOS LTDA\nIndenizações - Pessoa Jurídica\n774,25\n58318\nO\n07.707.978/0001-37\nNEWCARE COMERCIO DE MATERIAIS CIRURGICOS E HOSPITALARES LTDA\nDiversos Materiais Hospitalares\n2.118,60\n58333\nO\n12.419.620/0001-49\nVIER PHARMA DISTRIBUIDORA HOSPITALAR REPRESENTACAO E CONSULTORIA LTDA\nMedicamentos Diversos\n148,80\n58340\nO\n61.418.042/0001-31\nCIRÚRGICA FERNANDES- COMERCIO DE MAT.CIRÚRGICOS E HOSP. SOCIEDADE LTDA\nDiversos Materiais Hospitalares\n11.000,00\n58356\nG\n53.591.103/0001-30\nFLORESTANA CONSTRUCOES E SERVICOS LTDA\nJardinagem\n2.865.417,00\n58364\nG\n53.591.103/0001-30\nFLORESTANA CONSTRUCOES E SERVICOS LTDA\nJardinagem\n5.997.056,65\n58568\nO\n35.484.884/0001-81\nLEALFARMA PRODUTOS HOSPITALARES LTDA\nMedicamentos Diversos\n239,00\n58578\nO\n22.244.564/0001-02\nDX COMERCIO E DISTRIBUIDORA LTDA\nDiversos Materiais Hospitalares\n3.000,00\n59304\nG\n45.347.529/0001-14\nENSIVA X VIGILANCIA E SEGURANCA LTDA\nGuarda, Vigilância e Segurança em Geral\n21.000,00\n59358\nG\n50.583.954/0001-42\nATONANNI CONSTRUCOES E SERVICOS LTDA\nConservação Manual de Áreas Urbanizadas, Ajardinadas e Praguejadas\n902.942,54\n59362\nG\n03.802.330/0001-99\nCONSTRUDAHER CONSTRUÇÕES E SERVIÇOS LTDA\nConservação Manual de Áreas Urbanizadas, Ajardinadas e Praguejadas\n1.548.739,02\n59364\nG\n03.802.330/0001-99\nCONSTRUDAHER CONSTRUÇÕES E SERVIÇOS LTDA\nConservação Manual de Áreas Urbanizadas, Ajardinadas e Praguejadas\n1.398.673,59\n59371\nG\n53.591.103/0005-63\nFLORESTANA CONSTRUCOES E SERVICOS LTDA\nOutros Serviços Técnicos Profissionais - PJ\n793.734,26\n59377\nG\n04.743.858/0001-05\nMPE ENGENHARIA E SERVICOS SA\nManutenção e Conservação de Bens Imóveis\n1.424.325,91\n59395\nG\n48.096.044/0001-93\nDEMAX SERVICOS E COMERCIO LTDA\nConservação Manual de Áreas Urbanizadas, Ajardinadas e Praguejadas\n1.205.776,83\n59401\nG\n15.489.139/0001-18\nENSIVA X BRASIL SERVICOS EIRELI\nConservação Manual de Áreas Urbanizadas, Ajardinadas e Praguejadas\n1.389.915,64\n59410\nG\n15.489.139/0001-18\nENSIVA X BRASIL SERVICOS EIRELI\nConservação Manual de Áreas Urbanizadas, Ajardinadas e Praguejadas\n864.789,65\n59417\nG\n53.591.103/0001-30\nFLORESTANA CONSTRUCOES E SERVICOS LTDA\nConservação Manual de Áreas Urbanizadas, Ajardinadas e Praguejadas\n1.418.331,56\n59426\nG\n12.448.019/0001-84\nWA AMBIENTAL SERVICOS DE TERCEIRIZACAO LTDA\nConservação Manual de Áreas Urbanizadas, Ajardinadas e Praguejadas\n520.395,08\nTotal\n41.643.789,61\nCancelamento - Órgão: 27.10 - Secretaria Municipal do Verde e do Meio Ambiente\nEmpenho\nTipo\nCPF/CNPJ\nNome/Razão Social\nItem de Despesa\nValor\n5549\nG\n62.002.886/0001-60\nSAO PAULO TURISMO SA\n22.08 - Eventos Esportivos Culturais e Artísticos\n0,01\n5549\nG\n62.002.886/0001-60\nSAO PAULO TURISMO SA\n22.08 - Eventos Esportivos Culturais e Artísticos\n318.862,40\n51695\nG\n62.002.886/0001-60\nSAO PAULO TURISMO SA\n22.08 - Eventos Esportivos Culturais e Artísticos\n318.862,40\n49519\nO\n#N/D\nALEXANDRE VELOSO ZAIDEN LTDA\n09.01 - Medicamentos Diversos\n324,00\n3164\nG\n15.489.139/0001-18\nENSIVA X BRASIL SERVICOS EIRELI\n84.23 - Conservação Manual de Áreas Urbanizadas, Ajardinadas e Praguejadas\n0,01\n55305\nG\n#N/D\nGAB ENGENHARIA LTDA\n05.99 - Outros Serviços Técnicos Profissionais - PJ\n37.962,54\n141\nG\n43.076.702/0001-61\nEMPRESA DE TECNOLOGIA DA INFORMACAO E COMUNICACAO DO MUNICIPIO DE SAO PAULO PRODAMSP SA\n13.99 - Outros Serviços de Comunicação de Dados\n2.828.799,59\nTotal\n3.504.810,95\nÓrgão: 94.10 - Fundo Especial do Meio Ambiente e Desenvolvimento Sustentável\nEmpenho\nTipo\nCPF/CNPJ\nNome/Razão Social\nItem de Despesa\nValor\nCancelamento - Órgão: 94.10 - Fundo Especial do Meio Ambiente e Desenvolvimento Sustentável\nEmpenho\nTipo\nCPF/CNPJ\nNome/Razão Social\nItem de Despesa\nValor\nTotal\n-",
+  "tipo": "ato",
+  "titulo": "São Paulo, 16 de junho de 2026.",
+  "unidade": "Unidade de Obrigações Acessórias",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?axoMBIDWtFvIP6lxlgWQQwA027kh_MLtsvFbsg6yz8mjPweRNjqtZf78lL5m73TYI7BuFjQFjYmnI8ylZbwgf7P8NrjeIsVm9GRKK5ogjQJ2XQSetgBDi3vdX4nECv9U",
+  "url_pdf": null,
+  "valor": null
+}

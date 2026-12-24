@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de serviços de TI pela prefeitura, mas se trata de contratação de rotina por adesão a ata de registro de preços, sem detalhes de uso de dados ou de novas tecnologias.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Controladoria Geral do Município vai contratar serviços de telefonia e tecnologia da informação por meio de uma ata de preços já existente, firmada com um consórcio de empresas de telecomunicações. O despacho não informa valor nem o que exatamente será instalado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:24-03:00",
+  "data": "2026-06-11",
+  "documento": "158952581",
+  "edicao": "Ano 71 / 139 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158952581",
+  "orgao_autor": "Secretaria Municipal de Gestão",
+  "referencia": "Despacho Autorização · doc. 158952581 · Secretaria Municipal de Gestão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "PROCESSO: 6067.2026/0010645-5\nINTERESSADA: Controladoria Geral do Município (CGM).\nASSUNTO: Autorização para acionamento de Ata de Registro de Preços por órgão participante.\nOBJETO: Contratação de serviços/soluções de telecomunicação ou tecnologia da informação para atendimento das necessidades da [completar com o nome da unidade requisitante], por meio da Ata de Registro de Preços nº 015/SEGES-COBES/2025.\nDESPACHO\nI - À vista dos elementos contidos no presente processo, especialmente as manifestações da Divisão de Gestão de Atas de Registro de Preços (DGARP) apresentadas no documento SEI nº 158836655, e nos termos dos artigos 110 e 111 do Decreto Municipal nº 62.100/2022, no exercício da competência estabelecida pelo artigo 4º, inciso III, da Portaria nº 110/SEGES/2024, AUTORIZO o acionamento por adesão à Ata de Registro de Preços nº 015/SEGES-COBES/2025, na condição de órgão não participante. A referida Ata tem como detentor o Consórcio Algar Telecom e Método 9005/2025, inscrito no CNPJ nº 71.208.516/0001-74, integrado pelas empresas Algar Telecom S.A., líder do consórcio, inscrita no CNPJ nº 71.208.516/0001-74 com matriz em Minas Gerais e filial em Franca/SP sob o CNPJ nº 71.208.516/0119-66, e Método Telecomunicações e Comércio Ltda, inscrita no CNPJ nº 65.295.172/0001-85 com matriz em Minas Gerais e filial em São Paulo/SP sob o CNPJ nº 65.295.172/0006-90. A autorização é concedida à Controladoria Geral do Município (CGM), para contratar os serviços para o seguinte endereço: Rua Líbero Badaró, 293, 19º andar, centro.\nII - Publique-se.\nIII - Após, encaminhe-se à SEGES/COBES/DGAS/DGARP/Atas para prosseguimento.",
+  "tipo": "ato",
+  "titulo": "Contratação de serviços/soluções de telecomunicação ou tecnologia da informação para atendimento das necessidades da [completar com o nome da unidade requisitante], por meio da Ata de Registro de Preços nº 015/SEGES-COBES/2025.",
+  "unidade": "Coordenadoria de Gestão de Bens e Serviços",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ulNzlnYwFVvsssnepT7XCzJzBAAXL86xOOHrsp-2XkrLOxXE66Jsg1-vWTZGF2aSgczoO77uLgDABF2tfeZ2O6QbQqIFxFclhrCSCa5Q3G6IS7NT4ZDmN4DdvIhlcaY4",
+  "url_pdf": null,
+  "valor": null
+}

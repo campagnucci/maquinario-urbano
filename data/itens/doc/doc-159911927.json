@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de software do poder público que organiza como o órgão faz suas contas e controla seu patrimônio, embora o valor seja pequeno e o uso seja interno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou por 12 meses a locação de um sistema de contabilidade pública, módulo de patrimônio, por R$ 15.340. O contrato inclui conversão dos dados antigos, atualizações e suporte técnico.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:21-03:00",
+  "data": "2026-06-24",
+  "documento": "159911927",
+  "edicao": "Ano 71 / 155 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "licenca de uso",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159911927",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 159911927 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n242026\nContratado(a)\nFIORILLI SOFTWARE LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n01.704.233/0001-38\nData da Assinatura\n23/06/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO CONTRATO Nº 24/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: FIORILLI SOFTWARE LTDA CNPJ: 01.704.233/0001-38 OBJETO DO CONTRATO: Locação de licença de uso do Sistema de Contabilidade Pública Integrado (SCPI) - Módulo Patrimônio, bem como de serviços de conversão de bases de dados existentes, adaptações, atualizações, assistência e suporte técnico, pelo período de 12 (doze) meses. VALOR CONTRATUAL: R$ 15.340,00 DOTAÇÃO: 10.10.01.126.4002.2818.3390.40 PROCESSO TC/001461/2026 PRAZO DE VIGÊNCIA: 12 (doze) meses DATA DA ASSINATURA: 23/06/2026\nData de Publicação\n24/06/2026\nÍntegra do Contrato (Número do Documento SEI)\n159911644",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO CONTRATO Nº 24/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: FIORILLI SOFTWARE LTDA CNPJ: 01.704.233/0001-38 OBJETO DO CONTRATO: Locação de licença de uso do Sistema de Contabilidade Pública Integrado (SCPI) - Módulo Patrimônio, bem como de s",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?l8yUtA5dwERjfnEpBEJAyFR5wwPf4WAxpa4DKv9pr6VvxN6k3x6s6CRB7I5pBjFbdtK-bKUF5aQnmLkhE95k0asAan2zMhuYXzgIv8AWWegBPh3d95ArCm3gRJhy2NdH",
+  "url_pdf": null,
+  "valor": null
+}

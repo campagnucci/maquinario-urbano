@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar como compra de tecnologia de telefonia pela prefeitura, mas com efeito limitado sobre os direitos e serviços dos moradores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Itaim Paulista contratou, por 12 meses e R$ 11.131,20, um serviço de telefonia fixa baseado em internet (VoIP) e uma central de voz para as unidades municipais da região. É uma compra de infraestrutura de rotina, sem uso de dados pessoais ou vigilância.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:39-03:00",
+  "data": "2026-06-15",
+  "documento": "159216329",
+  "edicao": "Ano 71 / 144 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159216329",
+  "orgao_autor": "Subprefeitura do Itaim Paulista",
+  "referencia": "Extrato · doc. 159216329 · Subprefeitura do Itaim Paulista",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "6040.2025/0001602-3\nExtrato do Termo de Contrato n°009/SUB-IT/2026.\nPartes: Prefeitura do Município de São Paulo - SUBPREFEITURA ITAIM PAULISTA (Contratante) e Consórcio ALGAR TELECOM S/A - CNPJ: 71.208.516/0001-74 - CNPJ: 71.208.516/0119-66 (Filial) e MÉTODO TELECOMUNICAÇÕES E COMÉRCIO LTDA - CNPJ: 65.295.172/0006-90 (Filial).\nObjeto: Contratação para a prestação de Serviço Telefônico Fixo Comutado (STFC), por meio de entroncamentos SIP e serviços de discagem direta a ramal (DDR), serviços estes destinados ao tráfego de chamadas locais, de longa distância nacional e de longa distância internacional, entre as unidades da Prefeitura do Município de São Paulo (PMSP) e a rede pública de telefonia, com fornecimento de Central de Comunicação de Voz Híbrida, com DDR, em regime de locação, com serviço de instalação, gerenciamento e manutenção, visando atender às unidades da PMSP, em concordância com os normativos publicados pela ANATEL/UIT-T, conforme especificações técnicas do edital relativo ao Termo de Referência do Edital de Pregão Eletrônico nº 90005/2025-COBES, através da ATA RP nº 015/SEGESCOBES/2025.\nValor total: R$ 11.131,20.\nPrazo: 12 (doze) mês.\nInício: A partir da ordem de Início.\nDotação orçamentária: n° 64.10.15.122.4001.2.100. 3.3.90.39.00.00.1.500.9001.0.",
+  "tipo": "ato",
+  "titulo": "Contratação para a prestação de Serviço Telefônico Fixo Comutado (STFC), por meio de entroncamentos SIP e serviços de discagem direta a ramal (DDR), serviços estes destinados ao tráfego de chamadas locais, de longa distância nacional e de longa distância internacional, entre as unidades da Prefeitur",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?MX_Sdscgkby-WP-EyJk1VRVuzSjTuKBKEBChY4ETP924-Y1TGGCbwxnbG6eqWqJ0JEifmOY8znQ-osuySoC_vk1UBp5ho18RbXcpVhO5_aqz2fZ0l9AWG3swKpjIht6S",
+  "url_pdf": null,
+  "valor": null
+}

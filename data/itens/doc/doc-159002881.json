@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "educação"
+    ],
+    "justificativa": "É compra de conteúdo de treinamento em tecnologia pelo poder público, mas sem sistemas, dados pessoais ou efeito direto sobre os moradores, por isso tem baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda prorrogou por cerca de quatro meses, até outubro de 2026, um contrato para fornecer um curso online de ciência de dados. O valor não foi informado no extrato.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:24-03:00",
+  "data": "2026-06-11",
+  "documento": "159002881",
+  "edicao": "Ano 71 / 139 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159002881",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Extrato de Aditamento (NP) · doc. 159002881 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n302024\nContratado(a)\nSUCESSO TECNOLOGIA E INFORMAÇÃO LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n13.183.890/0001-66\nData da Assinatura\n08/06/2026\nPrazo do Contrato\n127\nTipo do Prazo\nDia\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO ADITIVO 02 AO CONTRATO SF 30/2024 PROCESSO: 6017.2024/0016986-8 OBJETO: Contratação de empresa especializada para fornecimento de conteúdo do Curso Online - Formação Cientista de Dados 4.0, conforme especificações estabelecidas no Estudo Técnico Preliminar e Termo de Referência. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: SUCESSO TECNOLOGIA E INFORMAÇÃO LTDA - CNPJ 13.183.890/0001-66 OBJETO DO ADITAMENTO: Prorrogação contratual DATA DA ASSINATURA: 08/06/2026 INÍCIO VIGÊNCIA: 27/06/2026 TÉRMINO VIGÊNCIA: 31/10/2026 Termo Aditivo (158846127).\nData de Publicação\n11/06/2026\nÍntegra do Contrato (Número do Documento SEI)\n158846127",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO ADITIVO 02 AO CONTRATO SF 30/2024 PROCESSO: 6017.2024/0016986-8 OBJETO: Contratação de empresa especializada para fornecimento de conteúdo do Curso Online - Formação Cientista de Dados 4.0, conforme especificações estabelecidas no Estudo Técnico Preliminar e Termo de Referência. CON",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?aAlwaNBjdSAl8hzies6cLSW6WGfAUuZhlR-njflF1COomt3VBG_kjVRYwrATRXmIbrcZvmPQyOX-XLbLsMnnu9ZDM7rEAwQT932rQxVcAt8oFc2qbUxbbt3F2yk-Rskb",
+  "url_pdf": null,
+  "valor": null
+}

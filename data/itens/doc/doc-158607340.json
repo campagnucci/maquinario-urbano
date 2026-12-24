@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI com foco em capacitação em ciência de dados, mas pequena e sem efeito direto sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda contratou direto uma empresa para treinar dois servidores no curso Formação de Cientista de Dados 4.0, por R$ 7.760. O gasto é pequeno e não muda serviços nem dados dos moradores.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:01-03:00",
+  "data": "2026-06-03",
+  "documento": "158607340",
+  "edicao": "Ano 71 / 133 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158607340",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 158607340 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatório\nSíntese (Texto do Despacho)\nSECRETARIA MUNICIPAL DA FAZENDA - COORDENADORIA DE ADMINISTRAÇÃO - ATOS E DESPACHOS DO COORDENADOR - DESPACHO: Em face dos elementos constantes do processo, em especial os sumariados na manifestação jurídica que subsidia este despacho; com fundamento no caput do art. 74 da Lei 14.133 de 2021, com regulamentação dada, no âmbito municipal, pelo Decreto 62.100\\2022, e nos termos do art. 4º, II, \"l\" da Portaria SF nº 78/2019, AUTORIZO a contratação direta da empresa Sucesso Tecnologia e Informação Ltda (CNPJ 13.183.890/0001-66), visando a participação de 02 (dois) servidores desta Secretaria no \"Formação de Cientista de Dados 4.0\", conforme aprovado no Plano de Capacitação de 2026, SEI nº 155576023, bem como especificações estabelecidas no Estudo Técnico Preliminar 17/2026 SEI 155576209 e Termo de Referência SEI 155576344, pelo preço total de R$ 7.760,00 (sete mil setecentos e sessenta reais). 2. Autorizo ainda empenhar o respectivo valor ao fornecedor acima citado, onerando a dotação n.º 17.20.04.128.4002.2.180.3.3.90.39.00.08.1.759.1383. 3. Indico como Fiscal e Suplente, respectivamente, Flávia Fernandes da Silva Prattes, RF 739.472-1, e Tatiana Nascimento Cassiano, RF 784.986-9. Designados gestores os servidores Lincoln de Freitas Almeida RF 923.744-5, como titular, e Gesner Batista Ferreira - RF 633.042-8, como suplente.\nAnexo I (Número do Documento SEI)\n158506658\nData de Publicação\n03/06/2026",
+  "tipo": "ato",
+  "titulo": "SECRETARIA MUNICIPAL DA FAZENDA - COORDENADORIA DE ADMINISTRAÇÃO - ATOS E DESPACHOS DO COORDENADOR - DESPACHO: Em face dos elementos constantes do processo, em especial os sumariados na manifestação jurídica que subsidia este despacho; com fundamento no caput do art. 74 da Lei 14.133 de 2021, com re",
+  "unidade": "Coordenadoria de Administração",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?jRo0i5DAe3g4gphiarNeKUlG2-VbsLdpdr8Tx4IOhUGJ-2NEH19FF71Cn5nSElalU4rA9eZlHrpnR1YGr5Lstbq30C7Dv89wtyVRLOJMqyHuF4R4oiTLX7BWvgtptgwH",
+  "url_pdf": null,
+  "valor": null
+}

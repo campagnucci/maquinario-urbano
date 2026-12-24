@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "compras de ti"
+    ],
+    "justificativa": "Paga um sistema de prontuário eletrônico que atende pacientes da rede municipal, com irregularidade administrativa (despesa sem empenho prévio) que deve ser apurada.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde autorizou o pagamento de R$ 4,9 milhões à empresa Liberty pelo prontuário eletrônico usado nos hospitais municipais, serviço já feito em novembro de 2025. O despacho também manda apurar quem deu causa à despesa feita sem reserva prévia de dinheiro.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:39-03:00",
+  "data": "2026-06-15",
+  "documento": "158543668",
+  "edicao": "Ano 71 / 144 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao",
+      "prontuario eletronico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158543668",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 158543668 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2025/0140400-0, em especial a manifestação da Coordenadoria de Tecnologia da Informação e Comunicação e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 57.630/17, RECONHEÇO e AUTORIZO o pagamento, a título de Despesa de Exercício Anterior - DEA, em favor da LIBERTY COMÉRCIO E SERVIÇOS LTDA, inscrita no CNPJ nº 03.590.952/0001-09, no valor total de R$ 4.919.559,94 (quatro milhões, novecentos e dezenove mil quinhentos e cinquenta e nove reais e noventa e quatro centavos), correspondente à Nota Fiscal nº 179 (147472071), conforme descrição constante do Encaminhamento à SMS/AJ (150064048), bem como no Encaminhamento à SMS/CFO/CONTR. E SERV./LIQ. (147472308), da Coordenadoria de Tecnologia da Informação e Comunicação (SMS/CTIC), em razão da prestação de serviços de implementação de software de gestão hospitalar (prontuário eletrônico), compreendendo as atividades de planejamento, desenvolvimento e manutenção evolutiva, implantação, treinamento, suporte e apoio à gestão de operação, realizados em novembro/2025, de acordo com o pactuado no Termo de Contrato nº 065/2022/SMS-1/CONTRATOS (064248375)\nII. Publique-se.\nIII. Condiciona-se o pagamento à atualização e validade de toda a documentação jurídico-fiscal da empresa, caso necessário.\nIV. Após, à SMS/CFO, para as providências de processamento da DEA.\nV. Após, à SMS/CTIC, para providências imediatdas quanto à análise dos requisitos do art. 147 da Lei Federal nº 14.133/2021, nos termos indicados pela SMS/AJ no Parecer 158538152, bem como para elaboração de Relatório de Ocorrência, nos termos do artigo 7º da Portaria 66/2023-SMS.G, para apuração de eventual responsabilidade funcional de quem deu causa à realização de despesa sem prévio empenho.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2025/0140400-0, em especial a manifestação da Coordenadoria de Tecnologia da Informação e Comunicação e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 57.630/17, RECONHEÇO e AUTORIZO o pagamento, a título de Despesa de Exercício An",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?PpRLx4L8fR7PHDfioE93Zn6v2dGB78BdSR4WKObRqMIgZF3A_4Piz5n9-f3BMsfeUJe6BIUGyp7rdDF9vqxs2pCIeDjdP0LWZsD_0ClyC3AWNGl6h1D6PrtrA-FgJI7B",
+  "url_pdf": null,
+  "valor": null
+}

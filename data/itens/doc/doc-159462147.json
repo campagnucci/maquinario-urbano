@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata do fim de um sistema de reconhecimento facial usado pela prefeitura para controlar acesso, o que envolve dados biométricos, mas o efeito é limitado e o texto traz poucos detalhes.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Governo Municipal encerrou por acordo o contrato de aluguel de catracas eletrônicas com leitores de biometria facial. O documento não diz o motivo nem o que será usado no lugar.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:55-03:00",
+  "data": "2026-06-17",
+  "documento": "159462147",
+  "edicao": "Ano 71 / 148 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159462147",
+  "orgao_autor": "Secretaria de Governo Municipal",
+  "referencia": "Outras (NP) · doc. 159462147 · Secretaria de Governo Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO DO TERMO DE RESCISÃO AMIGÁVEL\nSíntese (Texto do Despacho)\nTERMO DE RESCISÃO AMIGÁVEL do contrato celebrado entre a Secretaria de Governo Municipal - SGM e a empresa IMAGEM SERVIÇOS E COMÉRCIO DE EQUIPAMENTOS DE SEGURANÇA LTDA. Objeto: Contratação de empresa especializada na prestação de serviços de locação de catracas eletrônicas e leitores de biometria facial. a) - TARSILA AMARAL FABRE GODINHO, Chefe de Gabinete - SGM. b) - FRANCISCO DRÁURIO PINHO COSTA, Representante Legal - IMAGEM SERVIÇOS E COMÉRCIO DE EQUIPAMENTOS DE SEGURANÇA LTDA.\nAnexo I (Número do Documento SEI)\n159459922\nData de Publicação\n17/06/2026",
+  "tipo": "ato",
+  "titulo": "TERMO DE RESCISÃO AMIGÁVEL do contrato celebrado entre a Secretaria de Governo Municipal - SGM e a empresa IMAGEM SERVIÇOS E COMÉRCIO DE EQUIPAMENTOS DE SEGURANÇA LTDA. Objeto: Contratação de empresa especializada na prestação de serviços de locação de catracas eletrônicas e leitores de biometria fa",
+  "unidade": "Departamento de Compras, Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?DkmwW8G611hbenjNwx_11mQamk6SCHrtBsfWf_0xeXumehDVoOGrXdCWQqrnWOHGTuVWZmo-lzmlXTed_QVpqBbPiMjKApZ2856Kf5XjmJThPnVznT02DjmfwApHQMV_",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de contratação de serviço de TI pela prefeitura, mas é infraestrutura comum de escritório, por isso entra com relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde autorizou o pagamento de R$ 643 mil à empresa Selbetti por serviço de impressão térmica nas unidades da pasta, referente a dezembro de 2025. O despacho também manda apurar quem causou o pagamento sem empenho prévio.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:08-03:00",
+  "data": "2026-06-08",
+  "documento": "153884939",
+  "edicao": "Ano 71 / 135 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-153884939",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 153884939 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2026/0003600-0, em especial da manifestação da Coordenadoria de Tecnologia da Informação e Comunicação e da Assessoria Jurídica desta Pasta (SMS/AJ), com fundamento no Decreto nº 57.630/17 e Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem como AUTORIZO o pagamento, a título de despesa de exercício anterior, em favor da empresa Selbetti Tecnolgia S/A., inscrita no CNPJ nº 83.483.230/0001-86, do valor de R$ 643.867,75 (seiscentos e quarenta e três mil e oitocentos e sessenta e sete reais e setenta e cinco centavos), conforme Nota Fiscal nº 926.024 (doc. 149202606), referente à prestação de serviço de impressão térmica (sistema outsourcing) para unidades da Secretaria Municipal de Saúde (SMS), no período de dezembro de 2025.\nII. Publique-se.\nIII. Previamente ao efetivo pagamento, as áreas técnicas deverão proceder à atualização e validação de toda a documentação jurídico-fiscal da empresa, caso necessário.\nIV. À CFO, para as providências de processamento da Indenização/DEA, observadas as determinações constantes deste despacho e os apontamentos da SMS/AJ.\nV. Após, à SMS/CTIC, para ciência das recomendações contidas no Parecer 153864741; e, após, à chefia da Unidade Responsável para providenciar a autuação do Relatório de Ocorrência, nos termos do artigo 7º da Portaria 66/2023-SMS.G, para apuração de eventual responsabilidade funcional de quem deu causa ao pagamento de Indenização e à realização de despesa sem prévio empenho.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2026/0003600-0, em especial da manifestação da Coordenadoria de Tecnologia da Informação e Comunicação e da Assessoria Jurídica desta Pasta (SMS/AJ), com fundamento no Decreto nº 57.630/17 e Decreto nº 44.891/04, RECONHEÇO o direito à indenização, bem ",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wVhhOf7LRCsM1iZNHoiArw0W9Gp_2On24S7tc1fzeV97JdPn_51euyjEFlq9ZN0mQwVQdC6TLwrkWRZHwS_cZCsMoTg3mykZMyUUk05JaBYG2eQZ1PtGCbDZMfFDa0Kn",
+  "url_pdf": null,
+  "valor": null
+}

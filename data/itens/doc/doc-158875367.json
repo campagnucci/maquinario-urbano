@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Entra no radar como compra de TI pelo poder público, mas por se tratar de licença de programas de escritório em nuvem, com valor abaixo de R$ 10 milhões, tem relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Agência São Paulo de Desenvolvimento contratou a empresa Telefônica Cloud por cerca de R$ 476 mil para usar o Google Workspace, um pacote de e-mail, documentos e reuniões online, com suporte técnico. É uma compra de software de escritório em nuvem, de valor moderado e com impacto limitado sobre os cidadãos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:15-03:00",
+  "data": "2026-06-09",
+  "documento": "158875367",
+  "edicao": "Ano 71 / 136 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "licenca de uso",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158875367",
+  "orgao_autor": "Agência São Paulo de Desenvolvimento",
+  "referencia": "Homologação · doc. 158875367 · Agência São Paulo de Desenvolvimento",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Homologação",
+  "texto": "Pregão Eletrônico Nº 006/2026\nProcesso SEI! Nº 8710.2026/0000324-9\nObjeto: Contratação de empresa para o fornecimento de licença de uso de suíte de plataforma de colaboração em nuvem, associada aos serviços de suporte e sustentação da plataforma Google Workspace Enterprise Standard\nDESPACHO DE HOMOLOGAÇÃO E ADJUDICAÇÃO\n1. Em conformidade com o Regulamento Interno de Compras, Contratações, Alienações e Parcerias -RICCAP desta Agência, especialmente fundamentado no inciso VIII e IX do artigo 5º, HOMOLOGO e ADJUDICO a licitação na modalidade Pregão Eletrônico nº 006/2026, conforme ata de procedimento e julgamento do certame juntada em SEI! nº 158859474 onde sagrou-se vencedora pelo critério Menor Preço Global, a empresa Telefônica Cloud e Tecnologia Do Brasil S.A, inscrita no CNPJ/MF sob o nº 35.473.014/0001-07, no valor de R$476.592,00 (quatrocentos e setenta e seis mil quinhentos e noventa e dois reais).\n2. Ademais, AUTORIZO a realização da contratação da referida empresa, nos termos do edital que antecedeu a Sessão Pública anexada nos autos do processo.\n3. A seguir remeta-se à Gerência Jurídica para formalização do contrato.\nCordialmente,",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa para o fornecimento de licença de uso de suíte de plataforma de colaboração em nuvem, associada aos serviços de suporte e sustentação da plataforma Google Workspace Enterprise Standard",
+  "unidade": "Gabinete",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?inZXo6MRnSYpg4hnEhbZVhEiKeMR7e_k095MMXoPCVI3wDTtMLDHGZyEH6s04-mvkqVLJaOZduuI8HA4mPSVw5j3OPxdfTeHLipgGpUI1lhiRHfdf6wJgY4Q_FF7Z0Yx",
+  "url_pdf": null,
+  "valor": null
+}

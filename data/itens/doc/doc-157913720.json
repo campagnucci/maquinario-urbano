@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É uma contratação nova e de grande valor (acima de R$ 10 milhões) de um sistema de software do poder público que consolida e controla informações de prestação de contas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde vai contratar, sem licitação, uma empresa privada para cuidar por 5 anos do sistema SICAP, que organiza a prestação de contas de entidades da saúde. O contrato estimado é de quase R$ 40 milhões.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:49-03:00",
+  "data": "2026-06-16",
+  "documento": "157913720",
+  "edicao": "Ano 71 / 146 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "tecnologia da informacao",
+      "suporte tecnico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157913720",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 157913720 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do contido no Processo SEI nº 6018.2026/0035836-8, em especial da manifestação da Coordenadoria de Atenção Básica, do Setor de Contratos e do parecer da Coordenadoria Jurídica desta Pasta, os quais acolho, nos termos do art. 74, inciso I, § 1º da Lei Federal nº 14.133/21, AUTORIZO, pela competência a mim conferida, a contratação direta, via Inexigibilidade n° 39/2026, da pessoa jurídica de direito privado BR GAAP Corporation Tecnologia da Informação Ltda, inscrita no CNPJ nº 16.106.178/0001-51, prestação de serviços de tecnologia da informação, compreendendo, sustentação, suporte técnico e evolução do sistema “SICAP”, ferramenta tecnológica destinada à consolidação, análise, controle e rastreabilidade das informações relativas à prestação de contas nas dimensões contábil, econômico-financeira e assistencial, de acordo com o Termo de Referência (SEI 157917189), pelo prazo de 60 (sessenta) meses, valor total estimado de R$ 39.860.581,80 (trinta e nove milhões, oitocentos e sessenta mil quinhentos e oitenta e um reais e oitenta centavos).\nII. O presente ajuste onerará a Dotação Orçamentária nº 84.10.10.126.4001.2.171.33904000.00.1.500.9001.0 - Nota de Reserva nº 39.189/2026 (SEI 157202245).\nIII. Publique-se.\nIV. Após, à CFO e, posteriormente, à SMS/UCP para prosseguimento, observando-se as recomendações do Parecer SMS/AJ Nº 157617580.",
+  "tipo": "ato",
+  "titulo": "I. À vista do contido no Processo SEI nº 6018.2026/0035836-8, em especial da manifestação da Coordenadoria de Atenção Básica, do Setor de Contratos e do parecer da Coordenadoria Jurídica desta Pasta, os quais acolho, nos termos do art. 74, inciso I, § 1º da Lei Federal nº 14.133/21, AUTORIZO, pela c",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?yDKYYz3lta1-5PhHgFXx6jvWeemzT0Px7EFuwOPoNcXFS1yCHcqTk41ORrn-RZYOpmhVa72wl6n4S7iWG8hacLJSU1iu0HFHlPytP7XCLVgIb-0FCbszL-LapUxhfvG6",
+  "url_pdf": null,
+  "valor": null
+}

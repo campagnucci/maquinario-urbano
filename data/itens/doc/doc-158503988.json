@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É uma renovação de contrato de TI de valor alto, com infraestrutura de rotina da Secretaria de Saúde, por isso fica no radar como baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde prorrogou por três meses um contrato com a empresa NOXTEC para serviços de computação em nuvem e suporte de infraestrutura de TI. O valor mensal é de R$ 2,3 milhões, e o total global citado é de R$ 27,8 milhões.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:20-03:00",
+  "data": "2026-06-10",
+  "documento": "158503988",
+  "edicao": "Ano 71 / 137 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "suporte tecnico",
+      "nuvem",
+      "computacao em nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158503988",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 158503988 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista dos elementos contidos no presente processo administrativo, SEI 6018.2021/0074415-3, em especial as manifestações da Coordenadoria de Tecnologia da Informação e Comunicação, do Setor de Contratos e da Assessoria Jurídica, as quais acolho, com fundamento no artigos 57, inciso II da Lei Federal nº 8.666/93 e e 46 do Decreto Municipal nº 44.279/03, com base na competência disposta no artigo 3º do Decreto Municipal nº 59.685/2020, AUTORIZO o ADITAMENTO Nº 05/2026 ao Termo de Contrato nº 084/2022/SMS-1 (SEI 064910194), celebrado com a empresa NOXTEC SERVIÇOS LTDA, pessoa jurídica de direito privado, inscrita sob CNPJ/ME nº 21.388.231/0001-94, cujo objeto é a contratação de serviços especializados no fornecimento de computação em nuvem pública, suporte técnico especializado de infraestrutura em regime de empreitada por preço unitário, para fins de consignar a: Prorrogação do prazo de vigência pelo período de 3 (três) meses, a partir do dia 07/06/2026, no valor mensal de R$ 2.322.148,47 (dois milhões, trezentos e vinte e dois mil cento e quarenta e oito reais e quarenta e sete centavos), perfazendo o valor global de R$ 27.865.781,64 (vinte e sete milhões, oitocentos e sessenta e cinco mil setecentos e oitenta e um reais e sessenta e quatro centavos) e está amparada pela dotação orçamentária nº 84.10.10.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0, conforme Nota de Reserva nº 41.763/2026 (SEI 158046944).\nII. Publique-se.\nIII. Após, redirecionar o expediente à SMS/CFO e a SMS/SMS-1/CONTRATOS para demais providências, com especial observância as recomendações da Assessoria Jurídica no Parecer 158503895.",
+  "tipo": "ato",
+  "titulo": "I. À vista dos elementos contidos no presente processo administrativo, SEI 6018.2021/0074415-3, em especial as manifestações da Coordenadoria de Tecnologia da Informação e Comunicação, do Setor de Contratos e da Assessoria Jurídica, as quais acolho, com fundamento no artigos 57, inciso II da Lei Fed",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?9URyJPlCRuL00cf8OFH4h9BIebvHcOxKerDY6wUqymGH3taQsfkHYXRzoSs1nyJdAXv66gaz0aO1uLQ0tE8E1LohnjHcyr9ePGA42ETVEebymwezOYLyMShMaaH5FZyd",
+  "url_pdf": null,
+  "valor": null
+}

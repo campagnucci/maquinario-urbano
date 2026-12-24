@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de capacitação em tecnologia pelo poder público, mas tem efeito limitado e não muda serviços nem dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda contratou duas vagas em um curso de ciência de dados para servidores, por R$ 7.760, com vigência de 24 meses. É uma compra pequena de capacitação, sem sistema novo para a população.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:55-03:00",
+  "data": "2026-06-17",
+  "documento": "159388123",
+  "edicao": "Ano 71 / 148 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159388123",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 159388123 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\nNE 61.320/2026\nContratado(a)\nSUCESSO TECNOLOGIA E INFORMACAO LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n13.183.890/0001-66\nData da Assinatura\n11/06/2026\nPrazo do Contrato\n24\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE CONTRATAÇÃO POR NOTA DE EMPENHO 61.320/2026 PROCESSO: 6017.2026/0029999-4 OBJETO: Contratação de duas vagas do curso \"Formação Cientista de Dados 4.0\", conforme condições e exigências estabelecidas no Termo de Referência. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: SUCESSO TECNOLOGIA E INFORMACAO LTDA - CNPJ 13.183.890/0001-66 NOTA DE EMPENHO: 61.320/2026 DOTAÇÃO A SER ONERADA: 17.20.04.128.4002.2180.3.3.90.39.00.08.1759.1383.0 VALOR DA CONTRATAÇÃO: R$ 7.760,00 (sete mil setecentos e sessenta reais). DATA DA ASSINATURA: 11/06/2026 PERIODO VIGÊNCIA CONTRATUAL: 24 (vinte e quatro) meses INÍCIO VIGÊNCIA CONTRATUAL: 11/06/2026 TÉRMINO VIGÊNCIA CONTRATUAL: 11/06/2028 Termo de Recebimento da Nota de Empenho (159178401).\nData de Publicação\n17/06/2026\nÍntegra do Contrato (Número do Documento SEI)\n159178401",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE CONTRATAÇÃO POR NOTA DE EMPENHO 61.320/2026 PROCESSO: 6017.2026/0029999-4 OBJETO: Contratação de duas vagas do curso \"Formação Cientista de Dados 4.0\", conforme condições e exigências estabelecidas no Termo de Referência. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Muni",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?CJdXYuz-wS2KWhTIEx14Z77s-w2HrF1Q5smiy_4wPEnITJG_Xj_GR05BKbm31vFYbmL7vuZRaslgclfFktZTrW9oPZ3bk3aJSUQWDJjM7h_tJwYtn3AaqgaYYKCCkrla",
+  "url_pdf": null,
+  "valor": null
+}

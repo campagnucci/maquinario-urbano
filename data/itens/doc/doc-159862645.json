@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de serviço de dados para a área de compras da prefeitura, mas de valor baixo e uso interno e rotineiro, sem efeito direto sobre os moradores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura da Penha autorizou a contratação direta da empresa NP Tecnologia e Gestão de Dados por R$ 10.910 para usar um banco de preços por 12 meses. A ferramenta serve para pesquisar valores de compras do próprio órgão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:27-03:00",
+  "data": "2026-06-25",
+  "documento": "159862645",
+  "edicao": "Ano 71 / 156 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159862645",
+  "orgao_autor": "Subprefeitura Penha",
+  "referencia": "Despacho · doc. 159862645 · Subprefeitura Penha",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "INTERESSADO: Subprefeitura da Penha\nASSUNTO: Contratação Direta por inexigibilidade - SEI: 6048.2026/0002691-1\nI - DESPACHO:\n1 - À vista dos elementos constantes do presente, em especial a manifestação de SUB-PE/CAF/SAS sob SEI 159391934, diante da competência a mim delegada pela Lei 13.399/02, AUTORIZO a contratação direta por inexigibilidade, com fundamento no art. 74, I, da Lei Federal nº 14.133/2021 e Decreto nº 62.100/2022, da empresa NP TECNOLOGIA E GESTÃO DE DADOS LTDA, inscrita no CNPJ/MF sob nº 07.797.967/0001-95, cujo objeto é prestação de serviços de banco de preços, pelo prazo de 12 meses, contados a partir da implantação, nas condições estipuladas na proposta anexada sob SEI 159391919, pelo valor total de R$ 10.910,00 (dez mil novecentos e dez reais).\n2 - AUTORIZO, em consequência, a emissão da Nota de Empenho em favor da referida empresa, no valor mencionado acima, onerando a dotação orçamentária n.º 61.10.15.122.4001.2.100.3.3.90.39.00.00.1.500.9001.0, para a cobertura das despesas da contratação, conforme nota de reserva nº 47.079/2026, anexada sob SEI nº 159715856\n3 - Com fundamento no art. 121, do Decreto Municipal nº 62.100/2022, DESIGNO como fiscal titular o servidor: Marcos Garcia RF- 530.500.4 e como suplente, o servidor: José Ricardo Ciccotti de Souza - RF 794.935.9.\nII - PROVIDÊNCIAS POSTERIORES:\nA seguir, encaminhar o processo para SUB-PE/CAF/SF para que sejam adotadas as devidas providências relativas ao empenho, com posterior encaminhamento à SUB-PE/AJ para elaboração do Termo de Contrato.",
+  "tipo": "ato",
+  "titulo": "Contratação Direta por inexigibilidade - SEI: 6048.2026/0002691-1",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?EUwSPu7rzv33QGfL-0r5I46jd5z2CLD8Icr6vfL3kbALXByGF5KANTva-iROaitbcD-HOPcN9I-Vu41dbTPkCti1eSkh7Z4c0c6xGSQZ-LeRpXTdYW4VaYg7uJJ4se5d",
+  "url_pdf": null,
+  "valor": null
+}

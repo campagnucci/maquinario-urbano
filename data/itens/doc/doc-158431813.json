@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de compra de software de gestão do poder público que muda como o órgão planeja e fiscaliza a manutenção, mas sem sinal de vigilância ou dados pessoais em larga escala e sem valor informado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria das Subprefeituras abriu licitação para atualizar o software IBM Maximo, usado para gerenciar bens e manutenção da prefeitura, e migrá-lo para uma versão mais nova por 24 meses. O texto não informa o valor do contrato.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:49-03:00",
+  "data": "2026-06-16",
+  "documento": "158431813",
+  "edicao": "Ano 71 / 146 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158431813",
+  "orgao_autor": "Secretaria Municipal das Subprefeituras",
+  "referencia": "Aviso de Licitação · doc. 158431813 · Secretaria Municipal das Subprefeituras",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Aviso de Licitação",
+  "texto": "PROCESSO Nº 6012.2025/0021630-5\nPREGÃO ELETRÔNICO Nº 006/SMSUB/COGEL/2026\nINTERESSADO: Secretaria Municipal de Subprefeituras\nASSUNTO: Contratação de empresa especializada em tecnologia da informação para modernização das licenças (trade-up) da plataforma IBM Maximo EAM para IBM Maximo Application Suite e renovação das subscrições, compreendendo serviços especializados de instalação e migração do ambiente atual MAXIMO EAM 7.6 para a mais recente versão do MAS (Maximo Application Suite) pelo período CONTRATUAL DE 24 (VINTE E QUATRO) MESES, conforme especificações constantes do Anexo I do Edital.\nAVISO DE LICITAÇÃO\nTorna-se público, para conhecimento dos interessados, que a Secretaria Municipal das Subprefeituras - SMSUB, por meio da Coordenadoria Geral de Licitações e Contratos - COGEL, realizará ABERTURA do PREGÃO na forma ELETRÔNICA, do tipo MENOR PREÇO e critério de julgamento o MENOR PREÇO GLOBAL.\nO procedimento licitatório e os atos dele decorrentes observarão as disposições a serem processados e julgados em conformidade com a Lei Federal nº 14.133/2021, do Decreto Municipal nº 62.100/2022, Decreto Municipal nº 56.475/2015 e da Lei Complementar nº 123/2006, alterada pela Lei Complementar nº 147/2014, e das demais normas complementares aplicáveis e disposições do Edital.\nData de abertura da sessão: 01/07/2026\nHorário de Brasília: 11:00 (onze) horas\nLocal: Ambiente eletrônico https://www.gov.br/compras\nA participação no presente pregão dar-se-á através de sistema eletrônico, pelo acesso ao site https://www.gov.br/compras - UASG nº 925004 e nas condições descritas no Edital (158431719).\nO Edital e seus anexos poderão ser obtidos através da internet pelo site https://diariooficial.prefeitura.sp.gov.br, https://www.gov.br/compras e também através do link: https://tinyurl.com/SGZ2026.\nFernando Sales Ribeiro\nPregoeiro\nPortaria 42/SMSUB/2026",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada em tecnologia da informação para modernização das licenças (trade-up) da plataforma IBM Maximo EAM para IBM Maximo Application Suite e renovação das subscrições, compreendendo serviços especializados de instalação e migração do ambiente atual MAXIMO EAM 7.6 para ",
+  "unidade": "Divisão de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?HjZVmw0vGiXAFx7WBsebCurNojIUN4cSShWHLxXZlTbnYaiXvoqJsgJH95G7RwKMDeZUSodG163_2j-nAmCCmVLclU8n8e1PWvQDCpR84QUqQ7J0yTqVeZjJiTBLsZRi",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata da governança interna sobre dados pessoais de moradores em um órgão municipal, o que se enquadra como proteção de dados com efeito real, embora limitado, e a data da reunião (2025) não bate com a data de publicação (2026).",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Subprefeitura de Sapopemba convoca reunião de um grupo interno que cuida da proteção de dados pessoais feitos pelo órgão. Na pauta estão o inventário dos dados que a subprefeitura guarda e a política interna de privacidade.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:01-03:00",
+  "data": "2026-06-03",
+  "documento": "158577640",
+  "edicao": "Ano 71 / 133 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD",
+      "privacidade"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158577640",
+  "orgao_autor": "Subprefeitura de Sapopemba",
+  "referencia": "Convocação · doc. 158577640 · Subprefeitura de Sapopemba",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Convocação",
+  "texto": "Coordenadorias e Unidades Técnicas da Subprefeitura de Sapopemba\n(CPDU, SUGESP, CAF, CPO, CG, Praça de Atendimento, Núcleo de Informática e demais setores)\nCONVOCAÇÃO: para 3ª reunião - Grupo de Trabalho de Privacidade e Proteção de Dados Pessoais (GT/LGPD) da Subprefeitura Sapopemba\nDIA: 11/06/2025 - HORARIO: 14:30 HS\nLOCAL: Sala de reuniões desta Subprefeitura.\nPAUTA: Apresentação do Inventário Geral Consolidado de Dados Pessoais - Fase 1;\nSubmissão da consolidação ao GT/LGPD para apreciação e deliberação;\nDiscussão das não conformidades e oportunidades de melhoria identificadas durante a validação técnica;\nDefinição das ações prioritárias para implementação da Política Interna de Proteção de Dados Pessoais;\nPlanejamento da elaboração do Registro das Operações de Tratamento de Dados Pessoais (ROPA);\nDefinição das medidas relacionadas ao Controle 04 da CGM e ao Plano de Ação de Conformidade;\nAssuntos gerais relacionados à governança de dados pessoais no âmbito da Subprefeitura.\nSão Paulo, 02 de junho de 2026.",
+  "tipo": "ato",
+  "titulo": "Coordenadorias e Unidades Técnicas da Subprefeitura de Sapopemba",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?mCBCztBUvqkpej-9eCWjT9s0ovTg-sP2iBFGPuIiLQNRIaa58amXexnpTKPvpl0XEc0UuGls8PFNPIsmDqGwgSH2ToNwOBZh3hWA8DmwehtDcAvu2wetpegeg5rQYuSA",
+  "url_pdf": null,
+  "valor": null
+}

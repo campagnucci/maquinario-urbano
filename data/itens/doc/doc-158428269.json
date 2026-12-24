@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É uma contratação de software e armazenamento de dados de um órgão municipal, com valor pequeno e sem vigilância, mas que organiza o acesso do público a um serviço de consulta.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município contratou por 12 meses a manutenção e a hospedagem em nuvem de um sistema que gerencia o acervo de bibliotecas, incluindo o armazenamento dos dados. O contrato custa cerca de R$ 64,6 mil.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:16:51-03:00",
+  "data": "2026-06-01",
+  "documento": "158428269",
+  "edicao": "Ano 71 / 130 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "software*",
+      "aplicativo*",
+      "informatica",
+      "digitais",
+      "nuvem"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158428269",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 158428269 · Tribunal de Contas do Município",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n222026\nContratado(a)\nPRIMASOFT INFORMÁTICA LTDA.\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n69.112.514/0001-35\nData da Assinatura\n29/05/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO CONTRATO Nº 22/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: PRIMASOFT INFORMÁTICA LTDA. CNPJ: 69.112.514/0001-35 OBJETO DO CONTRATO: Contratação de manutenção do software gerenciador de bibliotecas e horas técnicas- SophiA; Prestação de serviço de hospedagem em nuvem privada, abrangendo a infraestrutura tecnológica necessária para o pleno funcionamento do softwarede gerenciamento de bibliotecas Sophia, incluindo a instalação, armazenamento, manutenção, integridade, segurança e disponibilidade do banco de dados (obrigatoriamente em SQL Server), de área de armanzenamento de arquivos digitais (storage) e dos módulos contratados; Instalação do aplicativo em data-center; treinamento para o módulo Acervo (catalogação web.) para o período de 12 meses. VALOR CONTRATUAL: R$ 64.617,84 DOTAÇÕES: 10.10.01.126.4001.2171.3390.40 / 10.10.01.126.4002.2818.3390.40 / 10.10.01.126.4002.2818.4490.40 PROCESSO TC/001699/2026 PRAZO DE VIGÊNCIA: 12 (doze) meses DATA DA ASSINATURA: 29/05/2026\nData de Publicação\n01/06/2026\nÍntegra do Contrato (Número do Documento SEI)\n158428128",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO CONTRATO Nº 22/2026 CONTRATANTE: TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO CONTRATADA: PRIMASOFT INFORMÁTICA LTDA. CNPJ: 69.112.514/0001-35 OBJETO DO CONTRATO: Contratação de manutenção do software gerenciador de bibliotecas e horas técnicas- SophiA; Prestação de serv",
+  "unidade": "Unidade Técnica de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?9Yg_5ySGpeZSS5qP9MT0_VZrC_tpfS6CozlU7skMifEinms2dt5N6yKTj6VnRjQvecETjQKVgI0sAmC94dsmhyHC8wYl4f9f_ryrNpJM2UX1t2cJ1fJWus7DmBU4efSR",
+  "url_pdf": null,
+  "valor": null
+}

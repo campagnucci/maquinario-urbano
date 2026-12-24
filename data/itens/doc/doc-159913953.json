@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Trata de equipamento de segurança tecnológico nas unidades de saúde pública e cita o Smart Sampa, por isso entra no radar, mas com efeito limitado porque é apenas um veto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O prefeito vetou por completo um projeto que obrigaria os postos e hospitais públicos de São Paulo a instalar botões de emergência. Ele argumenta que a medida causaria alarmes falsos, não tem custo estimado e deveria ser planejada pelo Executivo, que já usa rondas da GCM, vigilância privada e o Smart Sampa.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:27-03:00",
+  "data": "2026-06-25",
+  "documento": "159913953",
+  "edicao": "Ano 71 / 156 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologic*",
+      "Smart Sampa"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159913953",
+  "orgao_autor": "Gabinete do Prefeito",
+  "referencia": "Razões de veto · doc. 159913953 · Gabinete do Prefeito",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Razões de veto",
+  "texto": "RAZÕES DE VETO\nProjeto de Lei nº 1030/2025\nOfício ATL SEI nº 159911973\nRef.: Ofício SGP-23 nº 648/2026\nSenhor Presidente,\nPor meio do ofício acima referenciado, essa Presidência encaminhou à sanção cópia do Projeto de Lei nº 1030/2025, de autoria dos Vereadores George Hato e Silvinho Leite, aprovado em sessão de 27 de maio de 2026, que dispõe sobre a instalação de botões de emergência nos estabelecimentos de saúde da rede pública do Município de São Paulo.\nEmbora reconhecendo o mérito da iniciativa, o texto aprovado não reúne condições de ser convertido em lei, na conformidade das razões a seguir explicitadas.\nConsoante manifestações das Secretarias Municipais de Saúde e de Segurança Urbana, a imposição indistinta de instalação de botões de emergência em todos os estabelecimentos de saúde da rede pública municipal não se mostra adequada à complexidade operacional da rede assistencial, que abrange unidades com diferentes portes, fluxos, níveis de atenção, perfis de atendimento e protocolos próprios de segurança.\nAs áreas técnicas consultadas apontaram que a medida, nos termos aprovados, poderá ocasionar acionamentos indevidos, falsos alarmes, sobrecarga dos canais de resposta dos órgãos de segurança e interferência na dinâmica assistencial das unidades de saúde, especialmente em ambientes de intensa circulação de usuários e de frequentes situações de vulnerabilidade física e emocional.\nTambém se verificou que a rede municipal já conta com estratégias e fluxos institucionais de segurança em funcionamento, inclusive com rondas preventivas da Guarda Civil Metropolitana, serviços de vigilância privada e recursos tecnológicos vinculados ao Programa Smart Sampa, cuja eventual ampliação ou aperfeiçoamento deve decorrer de planejamento técnico próprio, com avaliação de efetividade, integração operacional e custo-benefício.\nAdemais, a proposta cria obrigação de implantação de equipamentos tecnológicos em toda a rede pública municipal sem prévia estimativa de impacto orçamentário-financeiro, sem indicação suficiente dos custos de aquisição, instalação, manutenção, integração tecnológica e capacitação de pessoal, em desconformidade com as exigências de planejamento e responsabilidade fiscal aplicáveis à criação de novas despesas públicas.\nPor fim, ao impor solução operacional específica aos órgãos municipais de saúde e segurança, a propositura acaba por interferir na organização administrativa e na gestão dos serviços públicos municipais, matéria cuja disciplina pressupõe avaliação técnica e planejamento pelo Poder Executivo, à luz das condições estruturais, orçamentárias e operacionais da Administração.\nNessas condições, explicitados os óbices que impedem a sanção do texto aprovado, vejo-me na contingência de vetá-lo integralmente, o que faço com fundamento no artigo 42, § 1º, da Lei Orgânica do Município de São Paulo, devolvendo o assunto ao reexame dessa Egrégia Câmara Municipal.\nNa oportunidade, renovo a Vossa Excelência protestos de apreço e consideração.\nRICARDO NUNES\nPrefeito\nAo\nExcelentíssimo Senhor\nVEREADOR RICARDO TEIXEIRA\nDigníssimo Presidente da Câmara Municipal de São Paulo\nDocumento original assinado nº 159911973",
+  "tipo": "ato",
+  "titulo": "Projeto de Lei nº 1030/2025",
+  "unidade": "Razões de veto",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?h_2rG-dTqyZW9VIqGAFLLrw0cSvYi2yhcBdTsD4H_Nzy_NFufY2mPWDumGFY7gp15y9qxZ4D-KBCh4wwPYbQ585eohm5T9DRRzYuWfWiXJn1HWf4_6-y4AJRtOiU5Tqh",
+  "url_pdf": null,
+  "valor": null
+}

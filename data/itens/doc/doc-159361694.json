@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Define quem responde pela proteção de dados pessoais dentro de um órgão municipal, mas é um ato de designação administrativa sem efeito direto sobre sistemas ou serviços.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Justiça nomeou um responsável por cuidar do uso de dados pessoais feito pelo órgão, com um substituto para os períodos de ausência. Os dados de contato dele devem ficar disponíveis no site da secretaria.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:17-03:00",
+  "data": "2026-06-23",
+  "documento": "159361694",
+  "edicao": "Ano 71 / 153 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159361694",
+  "orgao_autor": "Secretaria Municipal de Justiça",
+  "referencia": "Portaria · doc. 159361694 · Secretaria Municipal de Justiça",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA SMJ nº 32/2026\nDesigna o Encarregado pelo Tratamento de Dados Pessoais no âmbito da Secretaria Municipal de Justiça.\nO SECRETÁRIO MUNICIPAL DE JUSTIÇA, no uso de suas atribuições legais e regulamentares,\nCONSIDERANDO o disposto nos Arts. 23, III, e 41 da Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD) e nos Arts. 5º e 10, I, do Decreto Municipal nº 59.767/2020, que estabelecem a obrigatoriedade de indicação de Encarregado pelo Tratamento de Dados Pessoais pelos órgãos e entidades da Administração Pública Municipal,\nRESOLVE:\nArt. 1º Designar LUCCAS HERNANDES FORTE, RF: 944.436.0, como Encarregado pelo Tratamento de Dados Pessoais no âmbito deste Secretaria Municipal de Justiça.\nParágrafo único. Nas ausências, impedimentos, vacâncias e demais afastamentos legais do Encarregado, a função será exercida por FELIPE ALVES LEAL, RF: 952.524.6, como substituto.\nArt. 2º Cabe ao encarregado as competências previstas no art. 6º do Decreto nº 59.767, de 2020.\nArt. 3º A identidade e as informações de contato do Encarregado e de seu substituto deverão ser divulgadas publicamente no sítio eletrônico da Secretaria Municipal de Justiça.\nArt. 4° Esta Portaria entrará em vigor na data de sua publicação.",
+  "tipo": "ato",
+  "titulo": "Designa o Encarregado pelo Tratamento de Dados Pessoais no âmbito da Secretaria Municipal de Justiça.",
+  "unidade": "Gabinete do Secretário",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?gJpkcH5CuCdMSnqZyxicTWyAiJpqYQTZeYyitA-LEocymM4WNZhOGnFiZICbjp8aoSL5vUd4prxlXlFpXNvNeQ2ikF0-5LlqJIaIshWOn9QuenMMvgKHodd-K3qx3hwS",
+  "url_pdf": null,
+  "valor": null
+}

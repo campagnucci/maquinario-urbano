@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "ia e algoritmos"
+    ],
+    "justificativa": "Cria uma instância de governança que define regras para o uso de inteligência artificial em um órgão de controle da cidade, o que muda como a IA pode ser usada pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O Tribunal de Contas do Município criou um comitê para definir as regras de uso de inteligência artificial dentro do órgão. Ele também vai avaliar os usos que podem afetar mais as pessoas e sugerir auditorias.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:06-03:00",
+  "data": "2026-06-19",
+  "documento": "159652446",
+  "edicao": "Ano 71 / 151 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159652446",
+  "orgao_autor": "Tribunal de Contas do Município",
+  "original": {
+    "texto": "PORTARIA DO SECRETÁRIO-GERAL - TCMSP\nPORTARIA Nº 321/2026\nELIO ESTEVES JUNIOR, SECRETÁRIO-GERAL DO TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO, no uso de suas atribuições legais e de acordo com o decidido no e-TCM 007173/2026,\nRESOLVE:\nCONSTITUIR Comitê de Governança de IA (CG-IA), órgão colegiado sob coordenação do Núcleo de Tecnologia da Informação - NTI, responsável por propor políticas e padrões técnicos para o uso da IA; avaliar sobre usos de alto impacto; avaliar e propor encaminhamento para exceções e planos de mitigação e avaliar relatórios de monitoramento e sugerir eventuais auditorias, composto pelos seguintes servidores:\nGabinete da Presidência:\n- Titular: Guilherme Estanislau do Amaral, RF 1694;\n- Suplente: Daniel Calil Franco Padis, RF 1544.\nGabinete do Conselheiro Domingos Dissei:\n- Titular: Rogério Aparecido da Silva, RF 1535;\n- Suplente: George Augusto Niaradi, RF 1597.\nGabinete do Conselheiro Ricardo Torres:\n- Titular: Pedro Sberni Rodrigues, RF 1666;\n- Suplente: Vinicius Silva Caruso, RF 1696.\nGabinete do Conselheiro Roberto Braguim:\n- Titular: Eduardo Martins Cersósimo, RF 1584;\n- Suplente: Carlos Avelar Passos de Santana, RF 20184.\nGabinete do Conselheiro João Antonio:\n- Titular: Filipe Santana Silva, RF 1646;\n- Suplente: Marina Pamplona Cavenaghi, RF 1703.\nGabinete do Conselheiro Eduardo Tuma:\n- Titular: Rafael Rodrigues de Oliveira, RF 1705;\n- Suplente: Cintia Regina Béo, RF 1574.\nSecretaria Geral:\n- Titular: Maria Fernanda Pessatti de Toledo Waissman, RF 1592;\n- Suplente: Daniela Shimizu, RF 20110.\nAssessoria Jurídica:\n- Titular: Pedro Paulo Araújo de Aquino, RF 20208;\n- Suplente: Leonardo Toiomoto, RF 20366.\nSecretaria de Controle Externo:\n- Titular: Ivan Juncioni de Arauz, RF 20270;\n- Suplente: Fernando Correia Riserio do Bonfim, RF 20216.\nSecretaria Administrativa:\n- Titular: Glaucio Teixeira Tavares, RF 20146;\n- Suplente: Cláudio Figo dos Santos Júnior, RF 728.\nNúcleo de Tecnologia da Informação:\n- Titular: Edson José Travassos Vidigal, RF 1636 - Coordenador;\n- Suplente: Rogê Arnaldo Rewa Santos, RF 1655.\nNúcleo de Governança e Gestão:\n- Titular: Carolina Rocha Malheiros, RF 1671;\n- Suplente: Daniela Josefa da Silva Freitas, RF 734484.\nUnidade de Informações Estratégicas:\n- Titular: Luciana da Cunha de Castro Guerra, RF 20231;\n- Suplente: Pericles dos Santos Brito, RF 20122.\na) ELIO ESTEVES JUNIOR - Secretário-Geral",
+    "titulo": "PORTARIA DO SECRETÁRIO-GERAL - TCMSP"
+  },
+  "referencia": "[TCM] Portaria · doc. 159652446 · Tribunal de Contas do Município",
+  "secao": "Atos do TCM-SP",
+  "status": "Publicado",
+  "subtipo": "[TCM] Portaria",
+  "texto": "PORTARIA DO SECRETÁRIO-GERAL - TCMSP\nPORTARIA Nº 321/2026\nELIO ESTEVES JUNIOR, SECRETÁRIO-GERAL DO TRIBUNAL DE CONTAS DO MUNICÍPIO DE SÃO PAULO, no uso de suas atribuições legais e de acordo com o decidido no e-TCM 007173/2026,\nRESOLVE:\nCONSTITUIR Comitê de Governança de IA (CG-IA), órgão colegiado sob coordenação do Núcleo de Tecnologia da Informação - NTI, responsável por propor políticas e padrões técnicos para o uso da IA; avaliar sobre usos de alto impacto; avaliar e propor encaminhamento para exceções e planos de mitigação e avaliar relatórios de monitoramento e sugerir eventuais auditorias, composto pelos seguintes servidores:\nGabinete da Presidência:\n- Titular: Guilherme Estanislau do Amaral, RF 1694;\n- Suplente: Daniel Calil Franco Padis, RF 1544.\nGabinete do Conselheiro Domingos Dissei:\n- Titular: Rogério Aparecido da Silva, RF 1535;\n- Suplente: George Augusto Niaradi, RF 1597.\nGabinete do Conselheiro Ricardo Torres:\n- Titular: Pedro Sberni Rodrigues, RF 1666;\n- Suplente: Vinicius Silva Caruso, RF 1696.\nGabinete do Conselheiro Roberto Braguim:\n- Titular: Eduardo Martins Cersósimo, RF 1584;\n- Suplente: Carlos Avelar Passos de Santana, RF 20184.\nGabinete do Conselheiro João Antonio:\n- Titular: Filipe Santana Silva, RF 1646;\n- Suplente: Marina Pamplona Cavenaghi, RF 1703.\nGabinete do Conselheiro Eduardo Tuma:\n- Titular: Rafael Rodrigues de Oliveira, RF 1705;\n- Suplente: Cintia Regina Béo, RF 1574.\nSecretaria Geral:\n- Titular: Maria Fernanda Pessatti de Toledo Waissman, RF 1592;\n- Suplente: Daniela Shimizu, RF 20110.\nAssessoria Jurídica:\n- Titular: Pedro Paulo Araújo de Aquino, RF 20208;\n- Suplente: Leonardo Toiomoto, RF 20366.\nSecretaria de Controle Externo:\n- Titular: Ivan Juncioni de Arauz, RF 20270;\n- Suplente: Fernando Correia Riserio do Bonfim, RF 20216.\nSecretaria Administrativa:\n- Titular: Glaucio Teixeira Tavares, RF 20146;\n- Suplente: Cláudio Figo dos Santos Júnior, RF 728.\nNúcleo de Tecnologia da Informação:\n- Titular: Edson José Travassos Vidigal, RF 1636 - Coordenador;\n- Suplente: Rogê Arnaldo Rewa Santos, RF 1655.\nNúcleo de Governança e Gestão:\n- Titular: Carolina Rocha Malheiros, RF 1671;\n- Suplente: Daniela Josefa da Silva Freitas, RF 734484.\nUnidade de Informações Estratégicas:\n- Titular: Luciana da Cunha de Castro Guerra, RF 20231;\n- Suplente: Pericles dos Santos Brito, RF 20122.\na) ELIO ESTEVES JUNIOR - Secretário-Geral",
+  "tipo": "ato",
+  "titulo": "Portaria do secretário-geral - TCMSP",
+  "unidade": "Coordenadoria de Recursos Humanos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?UUL3Fmtit6r81ylrSXXf_fTcIFoA5_toXMH1T2MhOmJ-r9kMZXrLfJX6WCbvknzH0joHIcJ3ZfoZcPussl1mkyIvhqN7lz9KxuiwdBm-X5ONsw-5nTyGD2-Z8CpOIgMD",
+  "url_pdf": null,
+  "valor": null
+}

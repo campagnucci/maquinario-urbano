@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Define quem responde pelo tratamento de dados pessoais em um órgão municipal, o que faz parte da governança de privacidade prevista na LGPD, embora não mude serviços diretamente.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Subprefeitura de Itaquera nomeou uma servidora responsável por cuidar dos dados pessoais que o órgão recebe e usa, com um substituto para os períodos de ausência. O contato dessa pessoa deve ficar disponível no site da subprefeitura.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:39-03:00",
+  "data": "2026-06-15",
+  "documento": "159231649",
+  "edicao": "Ano 71 / 144 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159231649",
+  "orgao_autor": "Subprefeitura de Itaquera",
+  "referencia": "Portaria · doc. 159231649 · Subprefeitura de Itaquera",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria nº 018/SUB-IQ/GAB/2026 de 12 de junho de 2026\nDesigna o Encarregado pelo Tratamento de Dados Pessoais no âmbito da SUBPREFEITURA ITAQUERA.\nO Subprefeito de Itaquera, no uso de suas atribuições legais e regulamentares,\nCONSIDERANDO o disposto nos Arts. 23, III, e 41 da Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD) e nos Arts. 5º e 10, I, do Decreto Municipal nº 59.767/2020, que estabelecem a obrigatoriedade de indicação de Encarregado pelo Tratamento de Dados Pessoais pelos órgãos e entidades da Administração Pública Municipal,\nRESOLVE:\nArt. 1º Designar a Sra. SANDRA DANIELA MENA DA SILVA, RF: 801.480.9/8, como Encarregada pelo Tratamento de Dados Pessoais no âmbito da Subprefeitura Itaquera.\nParágrafo único. Nas ausências, impedimentos, vacâncias e demais afastamentos legais da Encarregada, a função será exercida pelo Sr. LUCIANO NERI DA SILVA, RF: 909.028.2/2, como substituto.\nArt. 2º Cabe a Encarregada as competências previstas no art. 6º do Decreto nº 59.767, de 2020.\nArt. 3º A identidade e as informações de contato da Encarregada e de seu substituto deverão ser divulgadas publicamente no sítio eletrônico da Subprefeitura Itaquera.\nArt. 4° Esta Portaria entrará em vigor na data de sua publicação.",
+  "tipo": "ato",
+  "titulo": "Portaria nº 018/SUB-IQ/GAB/2026 de 12 de junho de 2026",
+  "unidade": "Controle Interno",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?r3Dgl9E3byyh9zA4jtJ5C7mhREEClPKLY9aVK8gkNjlJWUJ_PFAZnHNFtjVusTcznQnYFvsNMq2Z7CqpIWg2u86Q6WijawRuZ8zdVEJ1w67QAfvnQb5BA7PBCovbGk5E",
+  "url_pdf": null,
+  "valor": null
+}

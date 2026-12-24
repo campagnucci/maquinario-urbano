@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de software de prontuário eletrônico que organiza dados de saúde de pacientes em UBS, UPA e CAPS, e expõe uma compra feita sem empenho prévio, o que justifica acompanhamento, mas se trata de pagamento de serviço já prestado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura reconhece e autoriza o pagamento de R$ 6,9 milhões à empresa Liberty por um sistema de prontuário eletrônico usado nas unidades de saúde, referente a serviços já prestados em setembro de 2025. O despacho também manda apurar responsabilidades por ter pago sem empenho prévio.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:01-03:00",
+  "data": "2026-06-03",
+  "documento": "150953568",
+  "edicao": "Ano 71 / 133 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao",
+      "prontuario eletronico"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-150953568",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 150953568 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2025/0113826-2, em especial a manifestação da Coordenadoria de Tecnologia da Informação e Comunicação e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 57.630/17 e Decreto nº 44.891/04, RECONHEÇO e AUTORIZO o pagamento, a título de Despesa de Exercício Anterior - DEA, em favor da LIBERTY COMÉRCIO E SERVIÇOS LTDA, inscrita no CNPJ nº 03.590.952/0001-09, no valor total de 6.926.329,62 (seis milhões, novecentos e vinte e seis mil trezentos e vinte e nove reais e sessenta e dois centavos) - Nota Fiscal nº 170 (143703201), conforme descrição em doc. 150083225, em razão da prestação de serviços de implementação de software de gestão (prontuário eletrônico), compreendendo planejamento, desenvolvimento, manutenção evolutiva, treinamento, suporte e apoio à gestão de operação nas unidades de saúde (UBS, UPA, CECCO, CAPS, etc.) no período de setembro de 2025, de acordo com o pactuado no Termo de Contrato nº 058/2024/SMS.1/Contratos (104517115).\nII. Publique-se.\nIII. Condiciona-se o pagamento à atualização e validade de toda a documentação jurídico-fiscal da empresa, caso necessário.\nIV. À CFO para as providências de processamento da Indenização/DEA, atendendo-se aos apontamentos da COJUR/SMS.\nV. Após, à SMS/CTIC, para ciência da recomendação contida no Parecer 150947138; e, após, à chefia da Unidade Responsável para providenciar a autuação do Relatório de Ocorrência, nos termos do artigo 7º da Portaria 66/2023-SMS.G, para apuração de eventual responsabilidade funcional de quem deu causa ao pagamento de Indenização e à realização de despesa sem prévio empenho.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2025/0113826-2, em especial a manifestação da Coordenadoria de Tecnologia da Informação e Comunicação e da Coordenadoria Jurídica desta Pasta, com fundamento no Decreto nº 57.630/17 e Decreto nº 44.891/04, RECONHEÇO e AUTORIZO o pagamento, a título de ",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?CIYb8Yk0xfg9ikKJQUcV_fBm4bYGR2P5Fd53gFeQ5HMhJXE6pjAxHGF06adFyoQLSlSjuMi2tBEC_eFuGF8DzEY-KYNTc3jFIn25gOvAwcUrT5gVde_wzBTEfARkEDij",
+  "url_pdf": null,
+  "valor": null
+}

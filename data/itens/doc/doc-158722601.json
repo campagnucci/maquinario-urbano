@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de reajuste de contrato que inclui software de gestão hospitalar, infraestrutura de informática e administração de medicamentos no leito, o que caracteriza compra de sistemas de TI pelo poder público, ainda que o ato seja apenas um apostilamento de valor.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A prefeitura aplicou um reajuste de 4,57% no contrato com a empresa HosPlog, que cuida da logística do Hospital do Servidor Público Municipal. O contrato inclui software de gestão de estoque e compras, infraestrutura de informática e administração de remédios à beira do leito.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:08-03:00",
+  "data": "2026-06-08",
+  "documento": "158722601",
+  "edicao": "Ano 71 / 135 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158722601",
+  "orgao_autor": "Hospital do Servidor Público Municipal",
+  "referencia": "Outras (NP) · doc. 158722601 · Hospital do Servidor Público Municipal",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nApostilamento de reajuste\nSíntese (Texto do Despacho)\nPROCESSO SEI Nº 6210.2024/0001037-0 Apostila do Termo 115/2025 de Contrato firmado com a empresa HOSPLOG LOGÍSTICA LTDA, CNPJ: nº 32.240.883/0001-01, cujo objeto é a Contratação de Serviços Especializados de Gestão, Operação Técnica e Operação Logística de Fluxo de Material Médico-Hospitalar, Escritório, Nutrição, Laboratório, Engenharia/Manutenção e Medicamento, com fornecimento de Infraestrutura de Armazenamento, Infraestrutura de Informática, Infraestrutura de Administração de Medicamento no Leito (beira-leito), Equipamentos de Automação, Mobiliário, Software de Gestão (Módulos de Estoque de Materiais e Medicamentos, Material Consignado e OPME, Compras e Licitações, Contratos e Registro de Preços, Administração de Medicamento no Leito), Interface com Sistemas, Mão de Obra Técnica e Operacional, Insumos, Equipamentos e Veículos para Transporte e Recursos que se façam necessários para a prestação dos serviços no Hospital do Servidor Público Municipal, conforme Processo nº 6210.2024/0001037-0 - HSPM. A Superintendente do Hospital do Servidor Público Municipal no uso de suas atribuições, Autoriza que o Contrato em referência seja apostilado para fazer constar o reajuste de 4,57, conforme informação em SEI 158503928 e parecer da Assessoria Jurídica em SEI 157809005 e, com fundamento no artigo 136 da lei 14.133/21. II - Publique-se.III - Encaminhar à Divisão Contábil Financeira para conhecimento e providências.IV - Após, encaminhar à Divisão de Administração de Contratos para conhecimento e providências pertinentes.\nAnexo I (Número do Documento SEI)\n157809005\nData de Publicação\n08/06/2026",
+  "tipo": "ato",
+  "titulo": "PROCESSO SEI Nº 6210.2024/0001037-0 Apostila do Termo 115/2025 de Contrato firmado com a empresa HOSPLOG LOGÍSTICA LTDA, CNPJ: nº 32.240.883/0001-01, cujo objeto é a Contratação de Serviços Especializados de Gestão, Operação Técnica e Operação Logística de Fluxo de Material Médico-Hospitalar, Escrit",
+  "unidade": "Superintendência",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?pki6bL3_aFCAUZAFDIT57VvWztMGITv6rFi1gip20tltoSWrfNgr6CLXJVNw0lRp6CqM5Tu7OQMuNWA60LaLntruPuBmuCJ2Osmpk1TQ1XjzS6njyeLQ7P5fObL570s_",
+  "url_pdf": null,
+  "valor": null
+}

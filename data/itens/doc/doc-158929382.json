@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É um software de dados usado pelo governo para decidir como comprar, então muda o modo como a prefeitura planeja gastos, mas o alcance é pequeno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde contratou, sem licitação, uma assinatura de 12 meses de uma ferramenta que compara preços pagos pela administração pública. O valor é de R$ 12.750,00.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:20-03:00",
+  "data": "2026-06-10",
+  "documento": "158929382",
+  "edicao": "Ano 71 / 137 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158929382",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho autorizatório (NP) · doc. 158929382 · Secretaria Municipal de Saúde",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Despacho autorizatório (NP)",
+  "texto": "Dados da Licitação\nNúmero\n6018.2026/0056491-0\nNatureza\nMateriais e equipamentos\nDescrição da natureza\nSoftware\nObjeto da licitação\nContratação de empresa especializada no fornecimento de assinatura de ferramenta de pesquisa e comparação de preços praticados pela Administração Pública.\nProcesso\n6018.2026/0056491-0\nLocal de execução\nSão Paulo - SP\nData da Publicação\n10/06/2026\nTexto do despacho\nDespacho Autorizatório I - À vista dos elementos contidos no processo n. 6018.2026/0056491-0, no uso das atribuições legais a mim conferidas pela Portaria Nº 727/2018-SMS.G e com fundamento no artigo 74, I, da Lei Federal n. 14.133/2021, AUTORIZO a contratação, por inexigibilidade de licitação, da empresa NP TECNOLOGIA E GESTAO DE DADOS LTDA (Banco de Preços), inscrita no CNPJ sob o número 07.797.967/0001-95, visando a contratação de empresa especializada no fornecimento de assinatura de ferramenta de pesquisa e comparação de preços praticados pela Administração Pública, pelo período de 12 (doze) meses, no valor total de R$12.750,00 (Doze Mil e Setecentos e Cinquenta Reais), nos termos do doc. SEI 157019953 e requisição em doc. SEI 156997565. II - Em consequência, AUTORIZO a emissão da Nota de Empenho no valor correspondente que onerará a dotação orçamentária n. 84.00.84.24.10.301.4015.2.520.3.3.90.39.00.00.1.500.9001.0 do orçamento vigente.\nArquivo (Número do documento SEI)\n158879932",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada no fornecimento de assinatura de ferramenta de pesquisa e comparação de preços praticados pela Administração Pública.",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?p-eFWOH2YGNzagnRGHCxDsOf02dT6_ivbi9BkT0KvtBBpB_KSHsYnz0DjTgmiXG2_2bzArlZASUQsiW2B6GYYTyurxtTCAeUYj1mEioMXZO7gVFH7oQYf_DL3Gmo8wnm",
+  "url_pdf": null,
+  "valor": null
+}

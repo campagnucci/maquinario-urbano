@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra comum de conectividade para um órgão municipal, sem mudança em serviços ao público nem em dados pessoais, por isso fica no radar como baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A prefeitura, pela Secretaria de Urbanismo, aprovou um reajuste de 3,51% na conta de um link de internet de 1 Gbps. O valor mensal passa de cerca de R$ 1.402 para R$ 1.451,85, e a despesa de 2026 é de R$ 459,48.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:39-03:00",
+  "data": "2026-06-15",
+  "documento": "159213745",
+  "edicao": "Ano 71 / 144 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "banda larga",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159213745",
+  "orgao_autor": "Secretaria Municipal de Urbanismo e Licenciamento",
+  "referencia": "Despacho Autorizatório · doc. 159213745 · Secretaria Municipal de Urbanismo e Licenciamento",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Processo: 6068.2022/0011385-9\nAssunto: Apostilamento do Contrato nº 03/2023/SMUL - Reajuste Definitivo\nI - À vista dos elementos contidos no presente, em especial a manifestação de CAF/DLC em doc. 157830383, nos termos da competência delegada pela Portaria nº 64/2024/SMUL.G e suas alterações, e com fundamento nas disposições da Lei Federal 14.133/2021 e demais alterações e normas complementares, AUTORIZO o Apostilamento do Contrato nº 03/2023/SMUL (081719710), celebrado entre a Secretaria Municipal de Urbanismo e Licenciamento (SMUL) e a empresa TELECOMUNICAÇÕES BRASÍLIA LTDA ME, inscrita no CNPJ nº 18.843.645/0001-51, cujo objeto é a contratação de link de internet banda larga ilimitada de 01 GBPS, visando formalizar o reajuste definitivo de 3,51% para o período de 21/03/2026 a 09/04/2027, conforme cálculo apresentado (154608718), no montante total de R$ 621,94, passando o valor mensal reajustado para R$ 1.451,85 (um mil, quatrocentos e cinquenta e um reais e oitenta e cinco centavos).\nII - Em consequência, AUTORIZO a emissão de nota de empenho no valor de R$ 459,48 (quatrocentos e cinquenta e nove reais e quarenta e oito centavos) para abarcar a despesa de reajuste no exercício de 2026, onerando a dotação 29.10.15.126.4002.2.818.3.3.90.40.00.00.1.500.9001.0, conforme Nota de Reserva n° 40.508/2026 (157609499), devendo no próximo exercício ser onerada dotação própria consignada, em observância ao princípio da anualidade orçamentária.\nII - APROVO a Minuta do Termo de Apostilamento em doc. 157830370.\nIII - PUBLIQUE-SE.\nIV - Após, à CAF/DOF para providências necessárias.",
+  "tipo": "ato",
+  "titulo": "Apostilamento do Contrato nº 03/2023/SMUL - Reajuste Definitivo",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?esBhegsBEh1Mth4WTSiApIZIiptgu5N_Nx4oGG2VSRShMSt2WtT-VNTzLOkrFrCvQfvDyUlWZWjOEsDZkAMg991_kw-nQYGp2aCmRehwDQUu5V1eU-iE7lXHz7Nh1l-x",
+  "url_pdf": null,
+  "valor": null
+}

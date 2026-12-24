@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de TI do poder público, mas se trata de renovação e sustentação de infraestrutura já existente, sem novos usos de dados ou vigilância, por isso relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal da Educação renovou por 24 meses, por cerca de R$ 12 milhões, um contrato com a empresa Spassu para operar e monitorar o datacenter que sustenta os sistemas da pasta. Trata-se de manutenção de infraestrutura de rotina, sem mudança direta nos serviços ou nos dados das famílias.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:06-03:00",
+  "data": "2026-06-19",
+  "documento": "159639018",
+  "edicao": "Ano 71 / 151 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "datacenter"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159639018",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Outras (NP) · doc. 159639018 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nProrrogação Termo de Contrato nº. 218/SME/2024 (N3) - 24 meses\nSíntese (Texto do Despacho)\nProcesso SEI nº. 6016.2024/0074819-6Interessado: CONSÓRCIO SAMPAVIX, liderado pela Empresa Spassu Tecnologia e Serviços S.A.Assunto: Prorrogação do Termo de Contrato nº. 218/SME/2024, referente a prestação de serviços da Empresa Spassu Tecnologia e Serviços S.A., que tem como objeto a contratação de Empresa especializada em prestar serviços técnicos especializados de Operação, SNOC - Centro de Operações e monitoramento de Datacenter (N3), para a Secretaria Municipal de Educação de São Paulo - SME/COTIC, pelo período de 24 (vinte e quatro) meses. I - À vista dos elementos contidos no presente, notadamente a solicitação e informações complementares da SME/COTIC - Coordenadoria da Tecnologia da Informação e Comunicação (documentos SEI nº. 158079180, e nº. 158924224), a manifestação da SME/COMPS/NUPEM - Núcleo de Pesquisa de Mercado (documento SEI nº. 158621480), bem como o Parecer da Assessoria Jurídica da SME a respeito (documento SEI nº. 159035336) que acolho, nos termos da competência delegada pela Portaria nº. 5318/2020, pelo artigo 3º, inciso IV, inciso III do art. 74 da Lei Federal nº 14.133/2021, AUTORIZO a prorrogação contratual com o Consórcio SAMPAVIX liderado pela Empresa SPASSU TECNOLOGIA E SERIVÇOS S.A. - CNPJ 39.273.768/0010-65, por 24 (vinte e quatro) meses a partir do dia 02/07/2026, pelo valor mensal de R$ 501.021,40 (quinhentos e um mil e vinte e um reais e quarenta centavos), perfazendo o valor total de R$ 12.024.513,60 (doze milhões e vinte e quatro mil, quinhentos e treze reais e sessenta centavos) onerando a Dotação Orçamentária nº. 16.10.12.126.4002.2.818.3.3.90.40.00.00.1.500.9001.0, conforme a Nota de Reserva nº. 27.367/2026 (documento SEI nº. 153815366) objetivando a prestação dos serviços retro indicados. II - PUBLIQUE-SE\nData de Publicação\n19/06/2026",
+  "tipo": "ato",
+  "titulo": "Processo SEI nº. 6016.2024/0074819-6Interessado: CONSÓRCIO SAMPAVIX, liderado pela Empresa Spassu Tecnologia e Serviços S.A.Assunto: Prorrogação do Termo de Contrato nº. 218/SME/2024, referente a prestação de serviços da Empresa Spassu Tecnologia e Serviços S.A., que tem como objeto a contratação de",
+  "unidade": "Coordenadoria de Tecnologia da Informação e Comunicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?I5xxoGW8Fv7SauMzTiZye7vOCq_rvNV8h3kpmIWD4R3aYyhJKbgXStGjoWE4DXEEB2d_qJaWiYF4OyA0m392eDsqjz5aGKMUqAkCip01bp51SboywZyef0vEzbI6xh3v",
+  "url_pdf": null,
+  "valor": null
+}

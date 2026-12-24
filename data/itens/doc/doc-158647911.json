@@ -1,0 +1,48 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de equipamentos de TI pela prefeitura, mas é um remanejamento pequeno e de rotina, sem mudança em dados, serviços ou vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria do Verde remanejou R$ 7,6 mil de um item de desenvolvimento de sistemas para a compra de equipamentos de informática. É um ajuste pequeno dentro do orçamento de tecnologia da própria secretaria.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:01-03:00",
+  "data": "2026-06-03",
+  "documento": "158647911",
+  "edicao": "Ano 71 / 133 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao",
+      "desenvolvimento de sistema*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158647911",
+  "orgao_autor": "Secretaria Municipal do Verde e do Meio Ambiente",
+  "original": {
+    "texto": "PORTARIA SECRETARIA MUNICIPAL DO VERDE E DO MEIO AMBIENTE Nº 073/SVMA.G/2026 DE 01 DE JUNHO DE 2026.\nAbre Crédito Adicional de R$ 7.628,74 (Sete Mil e Seiscentos e Vinte e Oito Reais e Setenta e Quatro Centavos) de acordo com a Lei nº 18.377/2025.\nWANDERLEY DE ABREU SOARES JÚNIOR , Secretário da(o) Secretaria Municipal do Verde e do Meio Ambiente, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da(o) Secretaria Municipal do Verde e do Meio Ambiente,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 7.628,74(Sete Mil e Seiscentos e Vinte e Oito Reais e Setenta e Quatro Centavos), à seguinte dotação do orçamento vigente:\nCÓDIGO\nNOME\nNOME\n27.10.18.126.4002.2818\nAquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n44905200.00.1.500.9001.1\nEquipamentos e Material Permanente\n7.628,74\n7.628,74\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO\nNOME\nNOME\n27.10.18.126.4002.1220\nDesenvolvimento de Sistemas de Informação e Comunicação\n44904000.00.1.500.9001.1\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n7.628,74\n7.628,74\nArtigo 3º Esta portaria entrará em vigor na data de sua publicação.\nWANDERLEY DE ABREU SOARES JÚNIOR\nSecretário Municipal do Verde e do Meio Ambiente",
+    "titulo": "PORTARIA SECRETARIA MUNICIPAL DO VERDE E DO MEIO AMBIENTE Nº 073/SVMA.G/2026 DE 01 DE JUNHO DE 2026."
+  },
+  "referencia": "Portaria · doc. 158647911 · Secretaria Municipal do Verde e do Meio Ambiente",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA SECRETARIA MUNICIPAL DO VERDE E DO MEIO AMBIENTE Nº 073/SVMA.G/2026 DE 01 DE JUNHO DE 2026.\nAbre Crédito Adicional de R$ 7.628,74 (Sete Mil e Seiscentos e Vinte e Oito Reais e Setenta e Quatro Centavos) de acordo com a Lei nº 18.377/2025.\nWANDERLEY DE ABREU SOARES JÚNIOR , Secretário da(o) Secretaria Municipal do Verde e do Meio Ambiente, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida no art. 7º,§ 2º da Lei nº 18.377, de 29 de dezembro de 2025, e no art. 26 do Decreto 64904, de 15 de janeiro de 2026, e visando possibilitar despesas inerentes às atividades da(o) Secretaria Municipal do Verde e do Meio Ambiente,\nR E S O L V E:\nArtigo 1º - Fica aberto crédito adicional suplementar no valor de R$ 7.628,74(Sete Mil e Seiscentos e Vinte e Oito Reais e Setenta e Quatro Centavos), à seguinte dotação do orçamento vigente:\nCÓDIGO\nNOME\nNOME\n27.10.18.126.4002.2818\nAquisição de Materiais, Equipamentos e Serviços de Informação e Comunicação\n44905200.00.1.500.9001.1\nEquipamentos e Material Permanente\n7.628,74\n7.628,74\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes da anulação, em igual importância, da seguinte dotação:\nCÓDIGO\nNOME\nNOME\n27.10.18.126.4002.1220\nDesenvolvimento de Sistemas de Informação e Comunicação\n44904000.00.1.500.9001.1\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n7.628,74\n7.628,74\nArtigo 3º Esta portaria entrará em vigor na data de sua publicação.\nWANDERLEY DE ABREU SOARES JÚNIOR\nSecretário Municipal do Verde e do Meio Ambiente",
+  "tipo": "ato",
+  "titulo": "Portaria secretaria municipal do verde e do meio ambiente nº 073/svma.g/2026 de 01 de junho de 2026.",
+  "unidade": "Núcleo Assessoria Jurídica - Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?L70XAVI5BXVl_QHsrm4iCwCaHnghjTKEOD40jjSe4tP3lyW2SM-Owllod1I1b0ZR6yoJBHHUK8ogF2jbg9sV9jSKF51lBxbYFdr3r_ONriOcRzspm4sOYQV_IWqn3GTp",
+  "url_pdf": null,
+  "valor": null
+}

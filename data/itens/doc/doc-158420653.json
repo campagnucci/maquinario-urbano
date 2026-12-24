@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É compra de conectividade e celulares pelo poder público, mas de escala pequena e sem uso de dados pessoais ou de sistemas que atendam o público, por isso fica como relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda autorizou a compra de três acessos de internet móvel 5G, com aparelhos emprestados, pelo período de 12 meses. O valor total é de R$ 2.003,76.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:16:51-03:00",
+  "data": "2026-06-01",
+  "documento": "158420653",
+  "edicao": "Ano 71 / 130 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "5G"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158420653",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 158420653 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatório\nSíntese (Texto do Despacho)\nSECRETARIA MUNICIPAL DA FAZENDA - COORDENADORIA DE ADMINISTRAÇÃO - ATOS E DESPACHOS DO COORDENADOR - DESPACHO: 1. Em face dos elementos constantes do processo, em especial os sumariados na manifestação jurídica que subsidia este despacho; nos termos da Lei Federal nº 14.133/21, Decreto Municipal 62.100/21 e Portaria SF nº 78/2019, AUTORIZO a contratação da empresa TIM S/A, inscrita no CNPJ nº 02.421.421/0001-11,detentora da ATA de RP nº 006/SEGES- COBES/2026, para fornecimento de 3 acessos 5G-Internet 20GB, com aparelhos em comodato do Tipo A, previstos no item 3 da Ata, pelo período de 12 (doze) meses, e valor total de R$ 2.003,76 (dois mil e três reais e setenta e seis centavos), formalizando-se o ajuste conforme minuta de doc. 157997939, que aprovo. 2. Autorizo ainda empenhar o respectivo valor, onerando a dotação orçamentaria 17.20.04.126.4002.2.818.3.3.90.40.00.08.1.759.1383. 3. Indico como fiscal titular o servidor Mauro Cesar Balduino Silva Pretto, RF 740.512.0, e como suplente o servidor Thiago Roberto Fuentes, RF 914.771.3. 4. Indico como gestor de contratos titular o servidor Anderson Costa Bandeira - RF 789.434.1, e Marcelo Tadeu Ribeiro - RF 928.231.9, como suplente.\nAnexo I (Número do Documento SEI)\n158234303\nData de Publicação\n01/06/2026",
+  "tipo": "ato",
+  "titulo": "SECRETARIA MUNICIPAL DA FAZENDA - COORDENADORIA DE ADMINISTRAÇÃO - ATOS E DESPACHOS DO COORDENADOR - DESPACHO: 1. Em face dos elementos constantes do processo, em especial os sumariados na manifestação jurídica que subsidia este despacho; nos termos da Lei Federal nº 14.133/21, Decreto Municipal 62.",
+  "unidade": "Coordenadoria de Administração",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?d8GUI-KJhdAPOPfgRb_Ya09gwSI-gxU_-vy5hf0s6bFNBG3j8Gn3ZG2cqesXzgMI4ZdBTWyCW0vIopc-fBVgxvp184xKYhvDSfQPXQJJGttUZaeW3z5hRr9wmFk3gKEs",
+  "url_pdf": null,
+  "valor": null
+}

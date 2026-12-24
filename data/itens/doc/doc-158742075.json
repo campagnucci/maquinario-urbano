@@ -1,0 +1,49 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "ia e algoritmos"
+    ],
+    "justificativa": "O relatório mostra gastos com contratos de TI que incluem inteligência artificial e dados, além de nuvem pública, embora a maioria dos demais itens seja rotina administrativa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda pagou em maio de 2026 à empresa Basis cerca de 8,6 milhões de reais por serviços de sistemas, dados e inteligência artificial. Também pagou créditos de nuvem pública da Prodam na Amazon, de cerca de 5,6 milhões de reais.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:15-03:00",
+  "data": "2026-06-09",
+  "documento": "158742075",
+  "edicao": "Ano 71 / 136 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica",
+      "TIC",
+      "tecnologia da informacao",
+      "data center",
+      "nuvem",
+      "inteligencia artificial",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158742075",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Relatório · doc. 158742075 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Relatório",
+  "texto": "DEMONSTRATIVO DE EMPENHAMENTOS PROCESSADOS PELA ADMINISTRAÇÃO DO GABINETE DA SECRETARIA MUNICIPAL DA FAZENDA EM MAIO DE 2026, DE ACORDO COM O ARTIGO 116 DA LEI ORGÂNICA DO MUNICÍPIO DE SÃO PAULO\nRelação de notas de empenhos emitidas\nNOTA DE EMPENHO\nCREDOR\nOBJETO\nVALOR\n50869\nANSELMO ZILET ABREU\nAdiantamento para inscrição de dois servidores no evento \"Congresso Brasileiro de Direito Tributário\"\n4.400,00\n51535\nGREEN4T SOLUCOES TI LTDA\nManutenção preventiva e corretiva do Data Center - com reajuste\n180.952,77\n51844\nTRANSQUERQUI LTDA\nLocação de veículo de representação com motorista\n98.220,09\n51928\nFUNDAÇÃO INSTITUTO DE PESQUISAS ECONÔMICAS FIPE\nPesquisa de preço de índice ao consumidor\n282.015,52\n51982\nCLARO SA\nServiço móvel pessoal (voz e dados)\n2.047,20\n52007\nRENASEB EMPRESA DE SEGURANCA E VIGILANCIA LTDA\nSegurança Patrimonial\n596.949,66\n52066\nJULIANA LOPES\nAdiantamento para Inscrições de 3 servidores no curso \"Gestão e Fiscalização de Contratos: Estudo e Resolução de Casos Práticos\" de 13 a 15/07/26 em SP\n11.970,00\n52113\nJONATHAN BARROS VITA\nJetons de conselheiros do CMT - Turma 2024-2026\n3.962,40\n52120\nSEMIRAMIS DE OLIVEIRA DURO\nJetons de conselheiros do CMT - Turma 2024-2026\n3.962,40\n52123\nMARINA VIEIRA DE FIGUEIREDO\nJetons de conselheiros do CMT - Turma 2024-2026\n3.962,40\n52124\nFABIO LEMOS CURY\nJetons de conselheiros do CMT - Turma 2024-2026\n1.981,20\n52129\nSARINA SASAKI MANATA\nJetons de conselheiros do CMT - Turma 2024-2026\n990,60\n52133\nMARCIO CESAR COSTA\nJetons de conselheiros do CMT - Turma 2024-2026\n2.971,80\n52141\nFATIMA PACHECO HAIDAR\nJetons de conselheiros do CMT - Turma 2024-2026\n2.971,80\n52143\nMICHELL PRZEPIORKA VIEIRA\nJetons de conselheiros do CMT - Turma 2024-2026\n2.971,80\n52149\nSILVIO LUIS DE CAMARGO SAIKI\nJetons de conselheiros do CMT - Turma 2024-2026\n2.971,80\n52152\nRAQUEL HARUMI IWASE\nJetons de conselheiros do CMT - Turma 2024-2026\n2.971,80\n52157\nEDUARDO DE PAIVA GOMES\nJetons de conselheiros do CMT - Turma 2024-2026\n1.981,20\n52161\nVANESSA KAEDA BULARA DE ANDRADE\nJetons de conselheiros do CMT - Turma 2024-2026\n1.981,20\n52208\nBASIS TECNOLOGIA DA INFORMACAO SA\nServ. de desenvolvimento, manutenção e apoio a S.I., incluindo atividades de dados, I.A., arquit. de TIC e UX/UI - projetos\n6.600.000,00\n52211\nBASIS TECNOLOGIA DA INFORMACAO SA\nServ. de desenvolvimento, manutenção e apoio a S.I., incluindo atividades de dados, I.A., arquit. de TIC e UX/UI - atividades\n2.000.000,00\n52384\nSUCESSO TECNOLOGIA E INFORMACAO LTDA\nCurso \"FORMAÇÃO ARQUITETO DE DADOS 4.0\" para 01 servidor\n3.490,00\n52420\nROSE CUSTODIO NOGUEIRA TULLY\nAdiantamento Pequenos Vultos referente Maio de 2026\n10.000,00\n52700\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP SA\nCréditos para Utilização em Nuvem Pública Amazon Web Services(AWS)\n5.581.418,79\n52738\nACADEMIA PAULISTA DE ESTUDOS TRIBUTRIOS LTDA APET\nCurso A revolução da Inteligência Artificial no Direito Tributário - para um servidor\n2.900,00\n52783\nUNIAO BRASILEIRA DE EDUCACAO E ASSISTENCIA\nMBA em Liderança, Gestão de Equipes e Produtividade\n5.233,10\n53637\nKPS EXTINTORES E SOLUCOES CONTRA INCENDIO LTDA\nMangueira tipo 2, 15 metros de comprimento com engate 1.1/2\n806,00\n53637\nKPS EXTINTORES E SOLUCOES CONTRA INCENDIO LTDA\nExtintores de pó químico 6kg\n119,40\n53637\nKPS EXTINTORES E SOLUCOES CONTRA INCENDIO LTDA\nExtintores de água 10L\n600,00\n53637\nKPS EXTINTORES E SOLUCOES CONTRA INCENDIO LTDA\nExtintores de CO² 6kg\n382,80\n53637\nKPS EXTINTORES E SOLUCOES CONTRA INCENDIO LTDA\nExtintores de pó químico 4kg\n1.316,00\n54572\nJULIA NOGUEIRA DA SILVA\nAdiantamento para inscrição de 1 (uma) servidora no curso \"Métodos Ágeis\", que será realizado no período de 28/05/2026 a 16/07/2026, na modalidade EAD\n1.097,36\n54578\nANA CAROLINA PONTES\nAdiantamento para Inscrição curso \"Negociação Estratégica e Gestão de Conflitos\" de 18 a 22/05/2026 em São Paulo\n10.963,57\n54708\nRAFAEL BARBOSA DE SOUSA\nAdiantamento para Inscrição de 2 servidores no evento \"FTA Annual Meeting\", de 07 a 10/06/2026 em Nashville, Tennessee/EUA\n11.200,00\n55316\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP SA\nCréditos para Utilização em Nuvem Pública Amazon Web Services (AWS)\n5.581.782,53\n55337\nEVOTUR VIAGENS E TURISMO LTDA\nAgenciamento de Passagens Aéreas Internacionais (suplementação)\n100.000,00\n55526\nAUGUSTO TEIXEIRA MODESTO\nAdiantamento para Inscrições de 2 servidores no curso \"AUDI 2 EOP\" via EAD de 25 a 27/05/2026\n5.275,00\n55633\nRECOZ SERVIÇO E COMÉRCIO DE EQUIPAMENTOS LTDA\nManutenção de geladeiras, fogões elétricos e fornos micro-ondas\n89.359,22\n56120\nFERNANDA GARCIA RODRIGUES DE SOUZA\nAdiantamento para Inscrição de 01 (uma) servidora para o evento \"Masterclass de Planejamento, ETP e Termo de Referência com Inteligência Artificial\"\n5.190,00\n57553\nALEX ESTEVES\nAdiantamento para Inscrição de 2 (dois) servidores para o evento \"15º Congresso Internacional de Contabilidade, Custos e Qualidade do Gasto no Setor Público\"\n1.960,00\n57690\nGABRIEL HERVILHA LIGERO\nAdiantamento - Pequenos Vultos ref. a junho/2026\n2.000,00\n58317\nACADEMIA PAULISTA DE ESTUDOS TRIBUTRIOS LTDA APET\nCurso de Extensão Tributação dos Mercados Financeiro e de Capitais, das Aplicações Financeiras no Exterior e das Offshores - APET\n3.500,00\n58588\nVOGEL SOLUCOES EM TELECOMUNICACOES E INFORMATICA SA\nSolução de link de telecomunicação\n49.330,76\nValor total das notas de empenho emitidas em maio de 2026\n21.278.160,17\nRelação de notas de empenho anuladas\nNOTA DE EMPENHO\nCREDOR\nOBJETO\nVALOR\n41702\nDANILO COSTA NUNES ANDRADE LEITE\nAdiantamento para Inscrição Curso Online - \"Conselho Fiscal na prática\" que ocorrerá entre os dias 12 a 26 de maio de 2026\n834,00\n49593\nANSELMO ZILET ABREU\nAdiantamento para inscrição de dois servidores no evento \"Congresso Brasileiro de Direito Tributário\"\n4.400,00\n38557\nROSE CUSTODIO NOGUEIRA TULLY\nAdiantamento Pequenos Vultos referente a Abril de 2026.\n1.471,56\n44635\nGREEN4T SOLUCOES TI LTDA\nManutenção preventiva e corretiva do Data Center\n174.816,69\n41750\nTRANSQUERQUI LTDA\nLocação de veículo de representação com motorista\n86.382,80\n34924\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP SA\nCréditos para Utilização em Nuvem Pública Amazon Web Services(AWS)\n5.407.075,62\n5012\nEVOTUR VIAGENS E TURISMO LTDA\nAgenciamento de Passagens Aéreas Internacionais\n14.221,16\n52700\nEMPRESA DE TEC.INF.E COM.DO MUN.DE SP - PRODAMSP SA\nCréditos para Utilização em Nuvem Pública Amazon Web Services(AWS)\n5.581.418,79\n54578\nANA CAROLINA PONTES\nAdiantamento para Inscrição curso \"Negociação Estratégica e Gestão de Conflitos\" de 18 a 22/05/2026 em São Paulo\n548,18\n54708\nRAFAEL BARBOSA DE SOUSA\nAdiantamento para Inscrição de 2 servidores no evento \"FTA Annual Meeting\", de 07 a 10/06/2026 em Nashville, Tennessee/EUA\n257,16\nValor total das notas de empenho anuladas em maio de 2026\n11.271.25,96",
+  "tipo": "ato",
+  "titulo": "VALOR",
+  "unidade": "Divisão de Execução Orçamentária e Financeira",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?hemhJPuzD9xu4Vu6-dYSb36FSJPe4UNrgPPT69WPR5oE3a1oCpPLv2xwOme52mjW5qThQy32lvlf5RBJCiX70UDDI_SwjlbVyFsRiEDFf2AExyQsxgAjH6Fs46wg2cX-",
+  "url_pdf": null,
+  "valor": null
+}

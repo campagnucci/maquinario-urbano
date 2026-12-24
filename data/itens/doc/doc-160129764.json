@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de um sistema de comunicação de saúde que atende o público e usa dados de contato de pessoas, mesmo sendo apenas um reajuste de preço.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Saúde reajustou em 3,65% o contrato de envio de SMS para celulares, que passa de R$ 66.763,32 para R$ 69.200,12 por mês. O serviço manda mensagens de saúde para a população, o que envolve números de telefone de cidadãos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:38-03:00",
+  "data": "2026-06-29",
+  "documento": "160129764",
+  "edicao": "Ano 71 / 161 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160129764",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato · doc. 160129764 · Secretaria Municipal de Saúde",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo nº 6018.2022/0071300-4 - Extrato do Termo de Apostilamento nº 03/2026 ao Termo de Contrato nº 157/2022/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 26/06/2026. Contratada: PONTAL SERVIÇOS EM COMUNICAÇÃO DIGITAL LTDA, inscrita no CNPJ sob o nº 23.106.216/0001-31. Objeto do contrato: Contratação de empresa para prestação de envio de mensagens curtas de texto - SMS (Short Message Systems) para usuários de telefonia móvel (serviço móvel pessoal e serviço móvel empresarial). Objeto do Apostilamento: Informa-se o índice IPC-FIPE no percentual de 3,65% para fins de cálculo de Reajuste Definitivo ao Termo de Contrato nº 157/2022/SMS-1/CONTRATOS, a ser aplicado no período de 18/05/2026 a 18/05/2027, conforme memória de cálculo constante em documento SEI nº 159050165 do processo eletrônico nº 6018.2022/0071300-4, passando o valor mensal de R$ 66.763,32 (sessenta e seis mil setecentos e sessenta e três reais e trinta e dois centavos) para R$ 69.200,12 (sessenta e nove mil e duzentos reais e doze centavos).",
+  "tipo": "ato",
+  "titulo": "Processo nº 6018.2022/0071300-4 - Extrato do Termo de Apostilamento nº 03/2026 ao Termo de Contrato nº 157/2022/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/Fundo Municipal de Saúde. Data de Assinatura: 26/06/2026. Contratada: PONTAL SERVIÇOS EM COMUNICAÇÃO DIGITAL LTDA, inscrita no C",
+  "unidade": "Setor de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Hcb_TEYfgP4J54ZfK2gGIaXC8f1TtsS17jpK2Wqe06lDD02iCAILv9vQiTcD6W8xWmngjpWWvPrzv4WdTMm3150UdVwWyoHDeh6nxfv-P-qHlQ1p8HUX60n78ikogm2_",
+  "url_pdf": null,
+  "valor": null
+}

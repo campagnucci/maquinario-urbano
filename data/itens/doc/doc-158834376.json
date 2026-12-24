@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Está no radar porque o contrato de telefonia da CET inclui gravação de comunicações e uma plataforma de gerenciamento, o que envolve dados pessoais, mas o aditivo em si apenas acrescenta uma cláusula de rescisão.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A CET, que cuida do trânsito de São Paulo, ajustou seu contrato de telefonia com a empresa Mundo Telecomunicações. O serviço inclui gravação das ligações e uma plataforma de gerenciamento, e a CET poderá encerrar o contrato sem multa quando trocar os equipamentos telefônicos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:15-03:00",
+  "data": "2026-06-09",
+  "documento": "158834376",
+  "edicao": "Ano 71 / 136 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158834376",
+  "orgao_autor": "Companhia de Engenharia de Tráfego",
+  "referencia": "Outras (NP) · doc. 158834376 · Companhia de Engenharia de Tráfego",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nFORMALIZAÇÃO ADITAMENTO Nº 002/2026 REFERENTE AO CONTRATO Nº 066/2023\nSíntese (Texto do Despacho)\nEXPEDIENTE Nº 920/2022 DESPACHO À vista das informações constantes no expediente, especialmente com base na justificativa da área gestora às fls. 1.131 e 1.165, no Parecer SAJ nº 002/26 às fls. 1.169/1.170 e complementos às fls. 1.176 e 1.180 e com fundamento no disposto no artigo 72 da Lei Federal nº 13.303/16, combinado com o artigo 197 \"caput\" do Regulamento Interno de Licitações, Contratos e Convênios da CET - RILCC, AUTORIZO o Aditamento ao Contrato nº 066/23, referente à prestação de serviços com fornecimento de plataforma de comunicação SIP, incluindo a gravação das comunicações e plataforma de gerenciamento para ser utilizado pela CET - SP, a ser assinado com a empresa MUNDO TELECOMUNICAÇÕES E INFORMÁTICA LTDA., CNPJ sob o nº 07.403.266/0001-24, para inclusão da cláusula resolutiva:I - A CET poderá rescindir o contrato antecipadamente sem ônus para ela, respeitando-se o cumprimento do aviso prévio que deverá ter seu início comunicado pela CET à CONTRATADA, com 30 (trinta) dias de antecedência, quando da ativação dos equipamentos PABX através da assinatura de um novo contrato, de objeto idêntico ao presente, não cabendo qualquer tipo de indenização à CONTRATADA. II - Publique-se. FORMALIZAÇÃO ADITAMENTO Nº 002/2026 REFERENTE AO CONTRATO Nº 066/2023, celebrado entre a CET e a empresa MUNDO TELECOMUNICAÇÕES E INFORMÁTICA LTDA. - CNPJ Nº 07.403.266/0001-24, referente à prestação de serviços para o sistema de comunicação telefônica da CET - SP, com fornecimento de plataforma e materiais, para acrescentar que A CET poderá rescindir o contrato antecipadamente sem ônus para ela, respeitando-se o cumprimento do aviso prévio que deverá ter seu início comunicado pela CET à CONTRATADA, com 30 (trinta) dias de antecedência, quando da ativação dos equipamentos PABX através da assinatura de um novo contrato, de objeto idêntico ao presente, não cabendo qualquer tipo de indenização à CONTRATADA, com fundamento no disposto no artigo 72 da Lei Federal nº 13.303/16, combinado com o artigo 197 \"caput\" do Regulamento Interno de Licitações, Contratos e Convênios da CET - RILCC. Formalizado em 08/06/2026.\nAnexo I (Número do Documento SEI)\n158833783\nData de Publicação\n09/06/2026",
+  "tipo": "ato",
+  "titulo": "EXPEDIENTE Nº 920/2022 DESPACHO À vista das informações constantes no expediente, especialmente com base na justificativa da área gestora às fls. 1.131 e 1.165, no Parecer SAJ nº 002/26 às fls. 1.169/1.170 e complementos às fls. 1.176 e 1.180 e com fundamento no disposto no artigo 72 da Lei Federal ",
+  "unidade": "Departamento de Aquisição de Bens e Serviços Especializados",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?teabb4RA6x4hNK9cCu93DHDniWynZrXjBH0VWOCMy-U8BRobpmWz6MnQ6xAkBiUlGy5L2qlWaOVyxVJPahIgy7UMFsjG1CD9tGblT0TWo4RY0TrXWK_l7Nj4KdZ-itb-",
+  "url_pdf": null,
+  "valor": null
+}

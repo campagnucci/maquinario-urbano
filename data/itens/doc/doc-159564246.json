@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É software de tecnologia contratado pelo poder público para um sistema que organiza benefícios e créditos, com efeito real mas limitado pelo valor pequeno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura aprovou um aditivo de R$ 82,8 mil em um contrato com a Prodam para desenvolver um sistema de benefícios financeiros e de crédito. O valor total do contrato passa a ser de cerca de R$ 1,28 milhão.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:01-03:00",
+  "data": "2026-06-18",
+  "documento": "159564246",
+  "edicao": "Ano 71 / 149 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159564246",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 159564246 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho autorizatorio -Termo Aditivo\nSíntese (Texto do Despacho)\nNo uso das atribuições delegadas por lei e à vista dos elementos que instruem este processo, em especial o Parecer Jurídico exarado pela Coordenadoria Jurídica, AUTORIZO a celebração do 1º Termo Aditivo ao Contrato SF nº 50/2024, firmado com a EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO S.A. (PRODAM-SP S/A), inscrita no CNPJ sob o nº 43.076.702/0001-61, cujo objeto consiste no desenvolvimento do sistema de Benefícios Financeiros e Creditícios, perfazendo-se o ajuste conforme minuta de doc. 159114254, que aprovo, desde que excluída a cláusula terceira. A presente alteração quantitativa e qualitativa importa no redimensionamento de recursos que representa um acréscimo líquido de aproximadamente 6,9043% sobre o valor contratual atualizado, passando o valor total contratual atualizado de R$ 1.199.848,54 (um milhão, cento e vinte e nove mil, oitocentos e quarenta e oito reais e cinquenta e quatro centavos) para R$ 1.282.690,82 (um milhão, duzentos e oitenta e dois mil, seiscentos e noventa reais e oitenta e dois centavos), resultando em um acréscimo financeiro líquido de R$ 82.842,28 (oitenta e dois mil, oitocentos e quarenta e dois reais e vinte e oito centavos).AUTORIZO o empenho no valor de R$ 82.842,28 (oitenta e dois mil, oitocentos e quarenta e dois reais e vinte e oito centavos), onerando a dotação orçamentária nº 17.20.04.126.4002.1.220.4.4.90.40.00.08.1.759.1383.0.\nAnexo I (Número do Documento SEI)\n159538619\nData de Publicação\n18/06/2026",
+  "tipo": "ato",
+  "titulo": "No uso das atribuições delegadas por lei e à vista dos elementos que instruem este processo, em especial o Parecer Jurídico exarado pela Coordenadoria Jurídica, AUTORIZO a celebração do 1º Termo Aditivo ao Contrato SF nº 50/2024, firmado com a EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUN",
+  "unidade": "Coordenadoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?om_6_a3f8xkgTH70AT0MiSlvDUistMjzMvWe5CxD-OQz2HPAlKFsFDPSHSqV5EFF6_hP1iiHG_HFRkalI5HYcSmVdV2X20vATq8L7tp546jKNUEMN_WGUBdT4YXKpuvd",
+  "url_pdf": null,
+  "valor": null
+}

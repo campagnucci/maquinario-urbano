@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Contrata software de votação online usado pelo poder público para organizar a participação de moradores, o que é um sistema que atende o público, embora de valor e alcance limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Urbanismo contratou a Prodam por R$ 56 mil para uma plataforma de votação eletrônica usada na eleição de representantes de moradores e trabalhadores da Operação Urbana Água Branca. O contrato dura 60 dias e foi feito por contratação direta.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:38-03:00",
+  "data": "2026-06-29",
+  "documento": "160081643",
+  "edicao": "Ano 71 / 161 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160081643",
+  "orgao_autor": "São Paulo Urbanismo",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 160081643 · São Paulo Urbanismo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n010/SP-URB/2026\nContratado(a)\nEMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n43.076.702/0001-61\nData da Assinatura\n25/06/2026\nPrazo do Contrato\n60\nTipo do Prazo\nDia\nSíntese (Texto do Despacho)\nEXTRATO DO CONTRATO Nº 010/SP-URB/2026. PROCESSO SEI Nº 7810.2026/0000601-0. CONTRATAÇÃO DIRETA - Artigo 28, § 3º, inciso I, da Lei Federal nº 13.303/2016. Objeto do Contrato: Contratação de empresa especializada para o fornecimento de solução de software como serviço (SaaS) de plataforma de votação eletrônica, na modalidade EaaS (Eleição como Serviço), para a realização da Eleição dos Representantes de Moradores/Trabalhadores do Perímetro e Perímetro Expandido da Operação Urbana Consorciada Água Branca (OUCAB), referente ao biênio 2026-2028. CONTRATADA: EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A. CNPJ: 43.076.702/0001-61. Vigência do Contrato: 60 (sessenta) dias, contados a partir da assinatura do contrato. Valor Total Estimado do Contrato: R$ 56.126,14 (cinquenta e seis mil, cento e vinte e seis reais e quatorze centavos). Dotação Orçamentária nº: 29.20.15.451.4020.1.241.4.4.90.39.00.08.1.799.0963.0. Nota de Empenho: 66.881/2026. Data de assinatura: 25/06/2026.\nData de Publicação\n26/06/2026\nÍntegra do Contrato (Número do Documento SEI)\n159906127",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO CONTRATO Nº 010/SP-URB/2026. PROCESSO SEI Nº 7810.2026/0000601-0. CONTRATAÇÃO DIRETA - Artigo 28, § 3º, inciso I, da Lei Federal nº 13.303/2016. Objeto do Contrato: Contratação de empresa especializada para o fornecimento de solução de software como serviço (SaaS) de plataforma de votação",
+  "unidade": "Núcleo de Gestão de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?iPtYDVcWO8ubSKz_OZ2GT9i19uHbhPUb6HpkfzIrNQZwtxRMGl4EspU7HwtPZRxJ3qRUFLm8H4VyX05MqbJhqSvmUeAJJuLoJSeKifvQEHOTloE7XMgCcm6yyEdUQsb1",
+  "url_pdf": null,
+  "valor": null
+}

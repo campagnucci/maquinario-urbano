@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "saúde digital"
+    ],
+    "justificativa": "Drones que fotografam a cidade para localizar focos do mosquito geram imagens do território e usam tecnologia paga com dinheiro público, o que atinge a média relevância, sem chegar a alta porque é uma renovação com efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde prorrogou por 12 meses, a partir de 27/06/2026, o contrato de drones que sobrevoam a cidade para achar criadouros do mosquito Aedes aegypti. As imagens dos focos são registradas em mídia digital, e o valor total estimado é de R$ 10,4 milhões.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:01-03:00",
+  "data": "2026-06-03",
+  "documento": "158430711",
+  "edicao": "Ano 71 / 133 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digitais",
+      "drone*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158430711",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Extrato · doc. 158430711 · Secretaria Municipal de Saúde",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo nº 6018.2024/0106949-8 - Extrato do Termo Aditivo 001/2026 aoTermo de Contrato 044/2025/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/ Coordenadoria de Vigilância em Saúde. Data de Assinatura: 29/05/2026. Contratada: OCEANO AZUL COMERCIO INTERNACIONAL LTDA. e CNPJ 11.475.489/0001-74. Vigência: 27/06/2026 a 27/06/2027. Objeto da contratação: Contratação de empresa especializada para prestação de serviços de monitoramento e controle complementar de focos larvários de mosquitos, em especial do vetor Aedes Aegypti, com o uso de aeronaves remotamente pilotadas (RPAS, <Drones=) incluindo a identificação e registro de focos larvários em mídias digitais e o tratamento destes e de outros focos com larvicidas (biológicos ou químicos) em solução aquosa ou em formulações a pronto uso (granulado, blocos, pastilhas). Modalidade de Licitação: Pregão eletrônico nº 90.527/2025/SMS.G. Objeto do Aditamento: I - Prorrogação do ajuste pelo período de 12 (doze) meses, a partir de 27/06/2026; II - Renuncia pela contratada da aplicação do reajuste contratual. Fundamento Legal: art. 107 da Lei nº 14.133/21 e alterações posteriores. Dotação Orçamentária: 84.22.10.304.4015.2522.3.3.90.39.00.00.1.500.9001.0. Valor Total estimado: R$ 10.399.200,00 (dez milhões, trezentos e noventa e nove mil e duzentos reais). Número da Nota de Empenho: 57.757/2026 no valor de R$ 5.927.767,00 (cinco milhões, novecentos e vinte e sete mil setecentos e sessenta e sete reais).",
+  "tipo": "ato",
+  "titulo": "Processo nº 6018.2024/0106949-8 - Extrato do Termo Aditivo 001/2026 aoTermo de Contrato 044/2025/SMS-1/CONTRATOS. Contratante: Secretaria Municipal de Saúde/ Coordenadoria de Vigilância em Saúde. Data de Assinatura: 29/05/2026. Contratada: OCEANO AZUL COMERCIO INTERNACIONAL LTDA. e CNPJ 11.475.489/0",
+  "unidade": "Setor de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?7GwiGUwE4dMCP8P8xddFWPzmrZ00NTYqaNpjHeFHy2OxbFSkpMODI6Y4DwsJ3sbxvZDhYsCJsIa1T1HkIsipgXevJhSb3nQmPG-Xj_OgiOqyPzVQmXm1r-rF70wfhh3p",
+  "url_pdf": null,
+  "valor": null
+}

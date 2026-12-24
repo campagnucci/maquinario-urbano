@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É uma contratação de tecnologia acima de R$ 10 milhões para um sistema que atende a população e inclui ciência de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A Prefeitura contratou a empresa Almaviva por R$ 19,5 milhões para desenvolver, manter e analisar dados do sistema que organiza o serviço de zeladoria da cidade, como buracos, iluminação e limpeza. O contrato dura 24 meses.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:16:56-03:00",
+  "data": "2026-06-02",
+  "documento": "158512091",
+  "edicao": "Ano 71 / 131 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158512091",
+  "orgao_autor": "Secretaria Municipal das Subprefeituras",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 158512091 · Secretaria Municipal das Subprefeituras",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n58/2026\nContratado(a)\nALMAVIVA SOLUTIONS S.A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n01.165.671/0001-75\nData da Assinatura\n01/06/2026\nPrazo do Contrato\n24\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nContratação de empresa especializada em tecnologia da informação para a prestação de serviços de desenvolvimento, manutenção evolutiva e adaptativa, ciência de dados e fornecimento da licença anual da conta Apple Developer Program para o Sistema de Gerenciamento de Zeladoria (SGZ), resultado do Pregão Eletrônico nº 005/SMSUB/COGEL/2026 pelo período de 24 (vinte e quatro) meses, no valor de R$ 19.563.669,96 (dezenove milhões, quinhentos e sessenta e três mil, seiscentos e sessenta e nove reais e noventa e seis centavos) onerando a dotação orçamentária nº 12.10.15.126.4001.2.171.3.3.90.40.00.00.1.500.9001.0 e a Nota de Empenho 57.512/2026.\nData de Publicação\n02/06/2026\nÍntegra do Contrato (Número do Documento SEI)\n158502270",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada em tecnologia da informação para a prestação de serviços de desenvolvimento, manutenção evolutiva e adaptativa, ciência de dados e fornecimento da licença anual da conta Apple Developer Program para o Sistema de Gerenciamento de Zeladoria (SGZ), resultado do Preg",
+  "unidade": "Divisão de Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?E_FqoO_7sc1bqCi0u9AO5sP_JpW2ndEXJgzbBHLz-C9c7Q9J7JlnurceeP1awjjK129HDtmNq3GEMMXPPxWqQJCiUvzSInLl3YFAR0is3EA7myrUT0_4NldVyQ1bXoVc",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de contratação de tecnologia (automação RFID com link de internet) que atende o público diretamente, mas com ampliação pequena e sem mudança de regras sobre dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria de Cultura acrescenta etiquetas ao contrato de equipamentos de autoatendimento para empréstimos e devoluções de livros na Biblioteca Mário de Andrade. O aditivo custa R$ 273,8 mil em 12 meses e leva o total do contrato a cerca de R$ 7,96 milhões.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:16:56-03:00",
+  "data": "2026-06-02",
+  "documento": "158497538",
+  "edicao": "Ano 71 / 131 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158497538",
+  "orgao_autor": "Secretaria Municipal de Cultura e Economia Criativa",
+  "referencia": "Extrato de Aditamento (NP) · doc. 158497538 · Secretaria Municipal de Cultura e Economia Criativa",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n034/SMC-G/2023\nContratado(a)\nBIBLIOTHECA SISTEMAS DO BRASIL LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n18.607.653/0001-07\nData da Assinatura\n20/05/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\n1º TERMO DE ADITAMENTO AO CONTRATO N° 034/SMC-G/2023 - PROCESSO Nº: 6025.2023/0004434-0Partes: PMSP/SECRETARIA MUNICIPAL DE CULTURA E ECONOMIA CRIATIVA e BIBLIOTHECA SISTEMAS DO BRASIL LTDA, inscrita no CNPJ nº 18.607.653/0001-07, aditam o termo de contrato supracitado, cujo objeto é a Contratação de empresa especializada em locação de equipamentos de automação para bibliotecas com tecnologias RFID e/ou eletromagnética, com o fornecimento de link de internet exclusivo, (em alguns casos específicos apontados nesse Termo), prestação de serviços de manutenção integral e o fornecimento dos insumos necessários, visando iniciar e/ou dar continuidade nos serviços de auto atendimento especificamente,empréstimos e devoluções deobras da Biblioteca Municipal Mário de Andrade, da Supervisão de Bibliotecas do Centro Cultural São Paulo e da Coordenadoria do Sistema Municipal de Bibliotecas da Secretaria Municipal de Cultura e Economia Criativa(SMC), para fazer constar o acréscimo contratual de etiquetas para a unidade Biblioteca Mário de Andrade.O valor total do acréscimo para 12 (doze) meses, sem a aplicação do reajuste é de R$ 273.880,00 (duzentos e setenta e três mil e oitocentos e oitenta reais), resultando no novo valor total global estimado de R$ 7.960.816,41 (sete milhões, novecentos e sessenta mil, oitocentos e dezesseis reais e quarenta e um centavos), onerando a dotação orçamentária nº 25.10.13.392.4032.2.025.33903000.00.1.500.9001.0Data da assinatura: 20 de maio de 2026.\nData de Publicação\n02/06/2026\nÍntegra do Contrato (Número do Documento SEI)\n157705551",
+  "tipo": "ato",
+  "titulo": "1º TERMO DE ADITAMENTO AO CONTRATO N° 034/SMC-G/2023 - PROCESSO Nº: 6025.2023/0004434-0Partes: PMSP/SECRETARIA MUNICIPAL DE CULTURA E ECONOMIA CRIATIVA e BIBLIOTHECA SISTEMAS DO BRASIL LTDA, inscrita no CNPJ nº 18.607.653/0001-07, aditam o termo de contrato supracitado, cujo objeto é a Contratação d",
+  "unidade": "Núcleo de Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6uMfnSIgmBsxCiP6mYzImjVJXzt-bjYwnIWfnHezhXSqXIs1Hcjn91bt0BmZeRZlc9jm9t82btKexzeZgNXIHMwrz8ig6KWte2eLbZzE7GW5t8sJoGo-rhqTQ-Xg9rzo",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI com contrato de manutenção de rotina de um sistema interno, sem mudança clara nas regras ou nos dados dos cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A São Paulo Obras renovou por 12 meses a manutenção de um sistema de software chamado Radar Empresarial, com a empresa Innersystem. O valor do aditamento é de R$ 107.538,72.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:33-03:00",
+  "data": "2026-06-26",
+  "documento": "160064384",
+  "edicao": "Ano 71 / 159 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "radar*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160064384",
+  "orgao_autor": "São Paulo Obras",
+  "referencia": "Extrato · doc. 160064384 · São Paulo Obras",
+  "secao": "Editais",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "EXTRATO DO ADITAMENTO Nº 02 AO CONTRATO Nº 094/SPOBRAS/2024\nOBJETO: Prestação de serviços para manutenção do Sistema Operacional Radar Empresarial.\nCONTRATADA: INNERSYSTEM - INFORMATICA LTDA - ME\nCNPJ: 10.353.029/0001-00\nPRAZO: 12 MESES\nVALOR: R$107.538,72\nDATA DA ASSINATURA: 25/06/2026",
+  "tipo": "ato",
+  "titulo": "Prestação de serviços para manutenção do Sistema Operacional Radar Empresarial.",
+  "unidade": "Gerência de Licitações e Contratos",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?EHIFHEImajdSJd-wjGoBf_Ji_2LGivqyJeQ_yL3ZlPqgdwSYO2t8MhYpqfLdqFDcJd5S42NTOa8Q5DYLxaUtIScods_61NcfZBreHVJPcrVr1gDnE8Y0iykCh6vUdb3-",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma renovação de contrato de TI do poder público, mas o texto apenas cita manutenção genérica de sistemas, sem indicar vigilância, dados pessoais ou um serviço novo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A agência reguladora de serviços públicos da cidade renovou por 36 meses um contrato com a empresa Senior Sistemas, no valor de R$ 1,64 milhão. O contrato é para manter e operar sistemas internos de informação e comunicação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:24-03:00",
+  "data": "2026-06-11",
+  "documento": "158878437",
+  "edicao": "Ano 71 / 139 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158878437",
+  "orgao_autor": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "referencia": "Extrato de Aditamento (NP) · doc. 158878437 · Agência Reguladora de Serviços Públicos do Município de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n0082023\nContratado(a)\nSENIOR SISTEMAS S.A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n80.680.093/0001-81\nData da Assinatura\n08/06/2026\nPrazo do Contrato\n36\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nTERMO ADITIVO DE PRORROGAÇÃO DO PRAZO CONTRATUAL QUE ENTRE SI CELEBRAM A AGÊNCIA REGULADORA DE SERVIÇOS PÚBLICOS DO MUNICÍPIO DE SÃO PAULO - SP REGULA E SENIOR SISTEMAS S/A.CLÁUSULA 1ª Fica prorrogado o prazo de vigência do TERMO DE CONTRATO Nº008/SP-REGULA/2023, por mais 36 (trinta e seis) meses, no valor total de R$1.640.108,14 (um milhão, seiscentos e quarenta mil, cento e oito reais e quatorze centavos), onerando a dotação orçamentária n°33.10.15.126.4001.2.171.33904000.00.1.500.9001.0 - Manutenção e Operação de Sistemas de Informação e Comunicação - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica.CLÁUSULA 2ª Ficam ratificadas todas as cláusulas e condições do Contrato ora aditado, no que não contraditem o presente Termo de Aditamento.\nData de Publicação\n09/06/2026\nÍntegra do Contrato (Número do Documento SEI)\n158877227",
+  "tipo": "ato",
+  "titulo": "TERMO ADITIVO DE PRORROGAÇÃO DO PRAZO CONTRATUAL QUE ENTRE SI CELEBRAM A AGÊNCIA REGULADORA DE SERVIÇOS PÚBLICOS DO MUNICÍPIO DE SÃO PAULO - SP REGULA E SENIOR SISTEMAS S/A.CLÁUSULA 1ª Fica prorrogado o prazo de vigência do TERMO DE CONTRATO Nº008/SP-REGULA/2023, por mais 36 (trinta e seis) meses, n",
+  "unidade": "Superintendência Administrativa e Financeira",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?nYc71fftyubFhXmTFjcsMX1arcdfSN5ahJsOoAHNPoJGo2hl5R321WgUE3pCXwiWiIEyloVNHbi4QGYo-91JG68pikUPbiI1IPkXNZGur-LpKlLPtzJY12XUsGq32pZK",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI do poder público, mas o ato só corrige um erro material e reajusta o valor de um contrato de manutenção de rotina, sem mudar o que o sistema faz.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda ajustou o contrato de desenvolvimento e manutenção de sistemas com a empresa Basis Tecnologia da Informação. O ajuste corrige um erro no papel e atualiza o valor de R$ 3 milhões por reajuste.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:08-03:00",
+  "data": "2026-06-08",
+  "documento": "158660596",
+  "edicao": "Ano 71 / 135 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao",
+      "desenvolvimento de sistema*",
+      "base de dados"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158660596",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 158660596 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO DO TERMO DE APOSTILAMENTO\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE APOSTILAMENTO 10 AO CONTRATO SF 15/2021 PROCESSO: 6017.2020/0050738-3 OBJETO: Contratação do Serviço de Projeto e Manutenção de Software para desenvolvimento de sistemas, inclusive de projetos data-warehouse e data-mart, melhoria e manutenção de software, para confecção e atualização de relatórios, páginas estáticas, para execução da verificação, correção de ocorrências e acompanhamento de sistemas em produção, para a documentação de sistemas, extrações e carga de base de dados, a serem prestados em conformidade com o processo de software, normas e modelo de operação da CONTRATANTE, mediante Ordens de Execução de Serviço (OS) abertas para PROJETO ou MANUTENÇÃO, sem exceder o quantitativo máximo de postos de trabalho previstos no Termo de Referência CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: BASIS TECNOLOGIA DA INFORMAÇÃO S.A, CNPJ nº 11.777.162/0001-57 OBJETO DO APOSTILAMENTO: Retificação de erro material no Termo Aditivo nº 08 e Reajuste Contratual. VALOR: R$ 3.001.473,06 (três milhões e um mil quatrocentos e setenta e três reais e seis centavos) DATA DA ASSINATURA: 26/05/2026 Termo de Apostilamento assinado (157939457).\nAnexo I (Número do Documento SEI)\n157939457\nData de Publicação\n08/06/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE APOSTILAMENTO 10 AO CONTRATO SF 15/2021 PROCESSO: 6017.2020/0050738-3 OBJETO: Contratação do Serviço de Projeto e Manutenção de Software para desenvolvimento de sistemas, inclusive de projetos data-warehouse e data-mart, melhoria e manutenção de software, para confecção e atualiz",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?mU747pKu7pfh26FTfWP4QObPATsx8UzWSqCawsJ_MXjdasfpgowr6LvwM5LsdTvzuwJROfAj6qLyA2yVEGFkZ9s0B1UvfPF9-QNirF25gn7keWNDJ9zYDGUsJVxJ-H2M",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É compra de serviços de TI pelo poder público, mas o aditivo cobre sustentação geral de sistemas, sem mudar regras, vigilância ou dados pessoais da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda autorizou aumentar em 14,18% um contrato com a PRODAM para desenvolver, manter e dar suporte a sistemas da prefeitura. O acréscimo é de cerca de R$ 3,4 milhões, elevando o valor total para R$ 27,7 milhões.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:01-03:00",
+  "data": "2026-06-18",
+  "documento": "159566277",
+  "edicao": "Ano 71 / 149 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159566277",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 159566277 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho autorizatorio\nSíntese (Texto do Despacho)\nEm face dos elementos constantes do processo, em especial os documentos arrolados na manifestação que subsidia este despacho, com fundamento nos Artigos 124, Inciso I, alínea \"b\", e 125 da Lei Federal nº 14.133/2021., AUTORIZO a alteração do Contrato SF nº 41/2024 (doc. 111110021), celebrado com a EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO S.A (PRODAM S/A), CNPJ nº 43.076.702/0001-61, para prestação de serviços voltados para desenvolvimento, manutenção e sustentação de sistemas, bem como, serviços técnicos específicos, para acrescer em 14,18% o valor original do contrato atualizado, passando o valor estimado do contrato de R$ 24.251.014,80 (vinte e quatro milhões, duzentos e cinquenta e um mil e quatorze reais e oitenta centavos), para R$ 27.689.251,49 (vinte e sete milhões seiscentos e oitenta e nove mil duzentos e cinquenta e um reais e quarenta e nove centavos), perfazendo-se o ajuste conforme minuta de doc.158330547, que aprovo, desde que excluída a cláusula terceira.Autorizo ainda empenhar os valores necessários para a presente alteração, onerando as dotações 17.20.04.126.4001.2171.3.3.90.40.00.08.1.759.1383.0 e 17.20.04.126.4002.1.220.44.90.40.00.08.1.759.1383.0\nAnexo I (Número do Documento SEI)\n159250502\nData de Publicação\n18/06/2026",
+  "tipo": "ato",
+  "titulo": "Em face dos elementos constantes do processo, em especial os documentos arrolados na manifestação que subsidia este despacho, com fundamento nos Artigos 124, Inciso I, alínea \"b\", e 125 da Lei Federal nº 14.133/2021., AUTORIZO a alteração do Contrato SF nº 41/2024 (doc. 111110021), celebrado com a E",
+  "unidade": "Coordenadoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?IUvAL7DC1rW0jnL_foLMtNKg1qhigfKQQHRk5OC83iPaZgmGMe8Henro_zm-3XtvnNAX5wQrIL6gUFMg7FLA6ME8nMW7DcZ5inQBta6YGyjjLecCjc3mrCiDEfLdcFAg",
+  "url_pdf": null,
+  "valor": null
+}

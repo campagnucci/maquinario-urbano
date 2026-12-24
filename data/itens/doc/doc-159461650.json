@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É compra de TI e conectividade pelo poder público, mas de infraestrutura comum, sem vigilância, dados pessoais em larga escala ou IA, por isso fica no radar com relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Fundação Paulistana vai contratar 16 linhas de internet móvel 5G, com celulares emprestados, pela TIM, por cerca de R$ 10,7 mil por ano. É uma compra de rotina de telefonia e conexão para equipe da fundação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:01-03:00",
+  "data": "2026-06-18",
+  "documento": "159461650",
+  "edicao": "Ano 71 / 149 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "5G"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159461650",
+  "orgao_autor": "Fundação Paulistana de Educação e Tecnologia",
+  "referencia": "Despacho Autorizatório · doc. 159461650 · Fundação Paulistana de Educação e Tecnologia",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "INTERESSADO: Fundação Paulistana de Educação, Tecnologia e Cultura\nASSUNTO: Aquisição mediante Ata de Registro de Preço.\nDESPACHO\nI - No exercício das atribuições que me foram conferidas pela Lei Municipal nº 16.115/2015, regulamentada pelo Decreto Municipal nº 56.507/2015, com fundamento na Lei Federal nº 14.133/2021, Decreto n.º 62.100/22, AUTORIZO a aquisição de 16 (dezesseis) Acessos 5G - Internet 20GB com aparelhos em comodato do TIPO A, pelo valor unitário de R$ 55,66 (cinquenta e cinco reais e sessenta e seis centavos), total mensal de R$ 890,56 (oitocentos e noventa reais e cinquenta e seis centavos) e o total anual de R$ 10.686,72 (dez mil seiscentos e oitenta e seis reais e setenta e dois centavos), mediante utilização da Ata de Registro de Preços nº 006/SEGES-COBES/2026, cuja detentora é a empresa TIM S/A, inscrita no CNPJ sob o n° 02.421.421/0001-11, para atender as necessidades da Fundação Paulistana de Educação, Tecnologia e Cultura, consoante especificação da Requisição de Serviços (doc. SEI nº 153243291);\nII - Por consequência, AUTORIZO a emissão da respectiva nota de empenho, consoante Nota de Reserva nº 124/2026, onerando a respectiva dotação orçamentária 80.10.12.122.4001.2.100.33903900.00.1.500.9006.0, do orçamento vigente;\nIII - PUBLIQUE-SE.\nIV - Encaminhe-se, a seguir à CAF para as providências do trâmite obedecendo as normas e diretrizes vigentes.",
+  "tipo": "ato",
+  "titulo": "Aquisição mediante Ata de Registro de Preço.",
+  "unidade": "Gabinete",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?M2y35FaKqhrmRjOqEpPFibwyqbLIjWFhdzVjogavdxvpXGAJv2KZGSh33pZse7oAoQJrP8U55ii6TAMDTrAdnxDFvXxQZgrFKdTRyLDyferIacJcyyHodnBuBMGe0_oK",
+  "url_pdf": null,
+  "valor": null
+}

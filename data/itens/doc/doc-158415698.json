@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É um contrato de TI da prefeitura, mas esta publicação só corrige uma data e não detalha o que a tecnologia faz, então o peso é baixo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O Instituto de Previdência Municipal corrigiu a data de assinatura de um aditivo a um contrato de 12 meses com a empresa de informática Stefanini. O texto não descreve qual serviço de tecnologia está sendo contratado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:16:51-03:00",
+  "data": "2026-06-01",
+  "documento": "158415698",
+  "edicao": "Ano 71 / 130 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158415698",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "referencia": "Extrato de Aditamento (NP) · doc. 158415698 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Aditamento (NP)",
+  "texto": "Principal\nNúmero do Contrato\n032026\nContratado(a)\nStefanini Consultoria e Assessoria em Informática S/A\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\nStefanini Consultoria e Assessoria em Informática S/A\nData da Assinatura\n29/05/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE RETIFICAÇÃO AO EXTRATO DE TERMO ADITIVO Nº 03 Retificação do Extrato do Termo Aditivo nº 03 (doc. SEI nº 158345710), referente ao Processo SEI nº 6310.2023/0001428-8, publicado no Diário Oficial da Cidade em 29/05/2026, página 285, para alteração da data de assinatura, permanecendo inalteradas as demais disposições do referido extrato. Onde se lê:\"Data da assinatura: 28/05/2026\" Leia-se:\"Data da assinatura: 29/05/2026\".\nData de Publicação\n01/06/2026\nÍntegra do Contrato (Número do Documento SEI)\n158378537",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE RETIFICAÇÃO AO EXTRATO DE TERMO ADITIVO Nº 03 Retificação do Extrato do Termo Aditivo nº 03 (doc. SEI nº 158345710), referente ao Processo SEI nº 6310.2023/0001428-8, publicado no Diário Oficial da Cidade em 29/05/2026, página 285, para alteração da data de assinatura, permanecendo inalte",
+  "unidade": "Divisão de Gestão Administrativa",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?SPOHawlj4xBqUN-P0Zqunf5o_n2fs_DZ69ZUkjOIoKksJUHVkHt1REYu7S_NmR2PzJbiEnIpNrwZJDLO2jnOyLaD6zSIAEgYlr_YB83azCyX8Om7mKDnv_UFlPNZbyhs",
+  "url_pdf": null,
+  "valor": null
+}

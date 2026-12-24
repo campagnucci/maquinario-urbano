@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "compras de ti"
+    ],
+    "justificativa": "Contratação de app para organizar o acesso do público a um serviço de transporte, o que a torna relevante, mas com efeito limitado e valor pequeno.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A SPTrans contratou uma cooperativa de taxistas para prestar corridas de táxi por meio de um aplicativo web e mobile, por 12 meses e R$ 411 mil. O app organiza como a população pede e acessa esse serviço público de transporte.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:08-03:00",
+  "data": "2026-06-08",
+  "documento": "158719205",
+  "edicao": "Ano 71 / 135 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "aplicativo*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158719205",
+  "orgao_autor": "São Paulo Transporte S/A",
+  "referencia": "Despacho autorizatório (NP) · doc. 158719205 · São Paulo Transporte S/A",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Despacho autorizatório (NP)",
+  "texto": "Dados da Licitação\nNúmero da Ata\n001/SEGES-COBES/2026\nNatureza\nServiços comuns\nDescrição da natureza\nprestação de serviços de transp individual táxi\nObjeto da licitação\nprestação de serviços de transporte individual remunerado de passageiros por meio de táxis\nProcesso\n2026/0233\nLocal de execução\nSão Paulo - SP\nData da Publicação\n08/06/2026\nTexto do despacho\nA São Paulo Transporte S/A comunica que sua Diretoria Plena, nos termos da Resolução de Diretoria nº 099/2026, de 28/05/2026, autorizou a contratação da Cooperativa União de Serviços dos Taxistas Autônomos de São Paulo - Use Táxi, para a prestação de serviços de transporte individual remunerado de passageiros por meio de táxis (veículos providos de taxímetro), incluindo as Categorias Comum, Comum-Rádio, Especial e Acessível, bem como as demais categorias que porventura vierem a ser criadas, via aplicativo customizável web e mobile, pelo prazo de 12 (doze) meses, no valor de R$ 411.334,80 (quatrocentos e onze mil, trezentos e trinta e quatro reais e oitenta centavos), em conformidade com a Ata de Registro de Preços nº 001/SEGES-COBES/2026 - Secretaria Municipal de Gestão - Pregão Eletrônico nº 90018/2025, com fundamento no artigo 66 da Lei Federal nº 13.303/16 c/c o artigo 244 do RILC da SPTrans.\nArquivo (Número do documento SEI)\n158303441",
+  "tipo": "ato",
+  "titulo": "prestação de serviços de transporte individual remunerado de passageiros por meio de táxis",
+  "unidade": "Gerência de Contratações Administrativas",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?v2XEbG_ht63Ll64gdP4jHozl2HfTGn3dFOgxle3_L8TWaFJK0Deie5EpOad9Edmn13k1p5yjCpemxvf9tBGaqPeRQWQn_30MqWA-pPrhxEi_eZ3AgaBpdjapnpV25ZwM",
+  "url_pdf": null,
+  "valor": null
+}

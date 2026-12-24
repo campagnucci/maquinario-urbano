@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de governança de dados pessoais pelo poder público local, com efeito real mas limitado, por ser uma designação interna da LGPD.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Subprefeitura de São Miguel Paulista nomeou uma servidora, com um substituto, para cuidar do uso de dados pessoais dos moradores dentro do órgão. Os contatos dessa pessoa devem ficar publicados no site da subprefeitura.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:30-03:00",
+  "data": "2026-06-12",
+  "documento": "159118581",
+  "edicao": "Ano 71 / 141 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "dados pessoais",
+      "protecao de dados",
+      "LGPD"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159118581",
+  "orgao_autor": "Subprefeitura de São Miguel Paulista",
+  "referencia": "Portaria · doc. 159118581 · Subprefeitura de São Miguel Paulista",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "Portaria 077/SUB-MP/GB/2026 de 11 de junho de 2026\nDesigna o Encarregado pelo Tratamento de Dados Pessoais no âmbito da Subprefeitura de São Miguel Paulista - SUB/MP\nO Subprefeito da Subprefeitura de São Miguel Paulista - SUB/MP, no uso de suas atribuições legais e regulamentares,\nCONSIDERANDO o disposto nos Arts. 23, III, e 41 da Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD) e nos Arts. 5º e 10, I, do Decreto Municipal nº 59.767/2020, que estabelecem a obrigatoriedade de indicação de Encarregado pelo Tratamento de Dados Pessoais pelos órgãos e entidades da Administração Pública Municipal,\nRESOLVE:\nArt. 1º Designar Denisette Gonçalves Ito Passacantando, RF: 645.396.1/1, como Encarregada pelo Tratamento de Dados Pessoais no âmbito desta SUB-MP;\nParágrafo único. Nas ausências, impedimentos, vacâncias e demais afastamentos legais da Encarregada, a função será exercida por Jhohanson Barreto Ferreira de Almeida, RF: RF:911.183.2/1, como substituto.\nArt. 2º Cabe ao encarregado as competências previstas no art. 6º do Decreto nº 59.767, de 2020.\nArt. 3º A identidade e as informações de contato do Encarregado e de seu substituto deverão ser divulgadas publicamente no sítio eletrônico da Subprefeitura de São Miguel Paulista - SUB/MP.\nArt. 4° Esta Portaria entrará em vigor na data de sua publicação.",
+  "tipo": "ato",
+  "titulo": "Portaria 077/SUB-MP/GB/2026 de 11 de junho de 2026",
+  "unidade": "Chefia de Gabinete",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5bSYboMwBYQe4gRZn78UH2HAN0zPE8mQ8sQ6EKgvdRLSSXlGiQF5q2mrCoy5V0WASE2eP0L9FMQvT93T6RvtW_EAYSA38GUOnypmTj3Na-PKOk7kxfsiZPtQn2taSQGQ",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,46 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "Trata-se de compra de TI e conectividade do poder público, mas é apenas um reajuste de rede interna de valor pequeno, sem efeito direto sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda reajustou em R$ 49 mil o contrato de links de comunicação que conectam os sistemas internos de tecnologia do órgão. É um ajuste de preço de infraestrutura de rotina, sem mudança no uso dos dados dos cidadãos.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:20-03:00",
+  "data": "2026-06-10",
+  "documento": "158983958",
+  "edicao": "Ano 71 / 137 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "informatica",
+      "TIC",
+      "tecnologia da informacao",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158983958",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 158983958 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nEXTRATO APOSTILAMENTO\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE APOSTILAMENTO 03 AO CONTRATO SF 18/2021PROCESSO: 6017.2021/0017747-4OBJETO: Contratação de links de comunicação para interligar o ambiente de Tecnologia da Informação e Comunicação (TIC) da Secretaria Municipal da Fazenda de São Paulo descritos no lote 2 do Termo de Referência.CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18CONTRATADA: VOGEL SOLUCOES EM TELECOMUNICACOES INFORMATICA S.A., CNPJ nº 05.872.814/0001-30OBJETO DO APOSTILAMENTO: Reajuste contratualVALOR: R$ 49.330,76 (quarenta e nove mil trezentos e trinta reais e setenta e seis centavos).DATA DA ASSINATURA: 08/06/2026Termo de Apostilamento assinado (158452924).\nAnexo I (Número do Documento SEI)\n158452946\nData de Publicação\n10/06/2026",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE APOSTILAMENTO 03 AO CONTRATO SF 18/2021PROCESSO: 6017.2021/0017747-4OBJETO: Contratação de links de comunicação para interligar o ambiente de Tecnologia da Informação e Comunicação (TIC) da Secretaria Municipal da Fazenda de São Paulo descritos no lote 2 do Termo de Referência.CO",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BV0ChMOc_Ct5MwZYD5_aE_cK0CaiqLUuGr6liOsJoNdwalUuPPUl9rcuFd0OkJup2ZwkDjiGfWQdsX9K7Rz1wA8ItNNPoRfl89FGps0_N54Z45yJ3DQqSEzzmak76r6W",
+  "url_pdf": null,
+  "valor": null
+}

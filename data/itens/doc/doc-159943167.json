@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É compra de infraestrutura de rede de TI pelo poder público, mas o aditivo é pequeno, troca equipamentos de rotina e não altera serviços ao público nem dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria de Desenvolvimento Econômico e Trabalho ajustou um contrato com a PRODAM para serviços de rede de comunicação de dados (SD-WAN). O ajuste reduz o valor de R$ 237 mil para R$ 232 mil e troca equipamentos de um tipo por outro.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:27-03:00",
+  "data": "2026-06-25",
+  "documento": "159943167",
+  "edicao": "Ano 71 / 156 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159943167",
+  "orgao_autor": "Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "referencia": "Outras (NP) · doc. 159943167 · Secretaria Municipal de Desenvolvimento Econômico e Trabalho",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nAditamento - Contrato 007/2024/SMDET\nSíntese (Texto do Despacho)\n6064.2024/0000870-4 I - No exercício da competência que me foi designada pela Portaria SMDET n. 22, de 07 de abril de 2025, à vista dos elementos de convicção contidos no processo 6064.2024/0000870-4, em especial, as manifestações do Departamento de Administração e Finanças, da Supervisão de Administração, da Supervisão de Tecnologia da Informação e Comunicação e da Supervisão de Execução Orçamentária e Financeira, bem como o parecer da Assessoria Jurídica desta Pasta, que ora acolho e adoto como razão de decidir, AUTORIZO o aditamento ao Contrato 007/2024/SMDET, celebrado com a Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM - CNPJ 43.076.702/0001-61, cujo objeto é a prestação de serviços de Comunicação de Dados - SD-WAN, visando atender as necessidades para a Secretaria Municipal de Desenvolvimento Econômico e Trabalho - SMDET, compatíveis com a sua finalidade e relacionados na Proposta Comercial PC-SMDET-SDWAN-240313-34 - Versão 3.0, para fazer constar: a-) o aumento de Recurso 12.074.00005.00 - disponibilização de equipamento cpe-sd-wan tipo 1 (para locais até 50 usuários e throughput de 150 mbps simultâneo nos serviços de segurança), de 6 para 7; b-) a redução de Recurso 12.074.00006.00 - disponibilização de equipamento cpe-sd-wan tipo 2 (para locais até 150 usuários e throughput de 300 mbps simultâneo nos serviços de segurança), de 3 para 2 - soluções de serviços de comunicação; e c-) o valor do contrato passa de R$ 237.010,29 (duzentos e trinta e sete mil dez reais e vinte e nove centavos), para R$ 232.470,49 (duzentos e trinta e dois mil quatrocentos e setenta reais e quarenta e nove centavos). II - AUTORIZO, em consequência, a anulação de saldo da Nota de Empenho n. 8.290/2026 (152094042), no valor de R$ 4.539,80 (quatro mil e quinhentos e trinta e nove reais e oitenta centavos). III - PUBLIQUE-SE, os itens acima. IV - PROVIDÊNCIAS POSTERIORES: 1. Ao Departamento de Administração e Finanças para providências administrativas, orçamentárias e financeiras subsequentes.\nAnexo I (Número do Documento SEI)\n159671740\nData de Publicação\n25/06/2026",
+  "tipo": "ato",
+  "titulo": "6064.2024/0000870-4 I - No exercício da competência que me foi designada pela Portaria SMDET n. 22, de 07 de abril de 2025, à vista dos elementos de convicção contidos no processo 6064.2024/0000870-4, em especial, as manifestações do Departamento de Administração e Finanças, da Supervisão de Adminis",
+  "unidade": "Núcleo de Publicação",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?R6397xoe1s61Wq5XyVzecNhKX8IIO90Ug1i00i39mAAJfu2Ll4cjfNKCsnl9iDrGf4ve6WOFMX3Ys2InxGnOEh79mMfxGPYpw3hw_Ec8XzcSUDzP3tv7muCerNsHjhHS",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,49 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É uma nova contratação de pessoal de TI, com desenvolvimento de sistemas, BI e segurança da informação, feita por um órgão público da cidade, porém sem valor informado e com efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Câmara Municipal de São Paulo vai contratar uma equipe de profissionais de tecnologia, como desenvolvedores, gerentes de sistemas e especialistas em segurança, por meio de uma ata de preços já existente. O texto não informa o valor do contrato.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:16:56-03:00",
+  "data": "2026-06-02",
+  "documento": "157730563",
+  "edicao": "Ano 71 / 131 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "digital",
+      "seguranca da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-157730563",
+  "orgao_autor": "Secretaria Municipal de Inovação e Tecnologia",
+  "original": {
+    "texto": "ASSUNTO: AUTORIZAÇÃO PARA USO DE ATA DE REGISTRO DE PREÇO N.º 10/SMIT/2024\nDETENTORA: M TECH TECNOLOGIA DIGITAL LTDA\nINTERESSADO: Câmara do Município de São Paulo\nI. Despacho\nEm atendimento à solicitação constante no documento SEI n. 157291454 e 157292085, e nos termos do §5.º do artigo 94 do Decreto Municipal nº 62.100/2022, autorizo a utilização da Ata de Registro de Preços n º 10/SMIT/2024, pela Câmara do Município de São Paulo, na qualidade de órgão não participante, no quantitativo apontado na nota técnica em doc. 157535538, elencado abaixo:\nm\nCargo | Perfil\nQuantitativo pretendido nesta adesão\n2\nGERENTE DE DESENVOLVILMENTO\n1\n3\nGERENTE DE SISTEMAS\n2\n5\nGERENTE DE BI\n2\n6\nGERENTE DE SEGURANÇA DA INFORMAÇÃO\n2\n7\nGERENTE DE INFRAESTRUTURA\n2\n8\nDEV. MOBILE SÊNIOR\n1\n9\nDEV. MOBILE PLENO\n2\n12\nDEV. FRONT-END PLENO\n1\n13\nDEV. FRONT-END JUNIOR\n1\n15\nDEV. FULL-STACK PLENO\n5\n16\nDEV. FULL-STACK JUNIOR\n3\n17\nDEV. BACK-END SÊNIOR\n1\n18\nDEV. BACK-END PLENO\n5\n19\nDEV. BACK-END JUNIOR\n3\n20\nDEV. RPA - SÊNIOR\n1\n21\nDEV. RPA - PLENO\n1\n22\nDEV. RPA - JUNIOR\n1\n24\nGERENTE DE PRODUTO\n3\n25\nSCRUM MASTER\n1\n26\nAGILE COACH\n2\n28\nANAL. DE TESTE PLENO\n1\n29\nANAL. DE TESTE JUNIOR\n2\n30\nCOORDENADOR DE SISTEMAS\n2\n32\nANAL. DE SISTEMAS SÊNIOR\n2\n33\nANAL. DE SISTEMAS PLENO\n2\n34\nANAL. DE SISTEMAS JUNIOR\n1\n35\nARQUITETO DE SOFTWARE\n2\n36\nANAL. DE DEVSECOPS\n2\n37\nANAL. DE DEVOPS\n2\n41\nANAL. DE BI PLENO\n1\n51\nANAL. DE INFRAESTRUTURA PLENO\n1\n53\nANAL. DE SUPORTE SÊNIOR\n2\n54\nANAL. DE SUPORTE PLENO\n1\n55\nANAL. DE SUPORTE JUNIOR\n1\nII. Providências posteriores\n1. Publique-se.\n2. Após, à CMSP/PRESIDÊNCIA, em prosseguimento.",
+    "titulo": "AUTORIZAÇÃO PARA USO DE ATA DE REGISTRO DE PREÇO N.º 10/SMIT/2024"
+  },
+  "referencia": "Despacho Autorizatório · doc. 157730563 · Secretaria Municipal de Inovação e Tecnologia",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "ASSUNTO: AUTORIZAÇÃO PARA USO DE ATA DE REGISTRO DE PREÇO N.º 10/SMIT/2024\nDETENTORA: M TECH TECNOLOGIA DIGITAL LTDA\nINTERESSADO: Câmara do Município de São Paulo\nI. Despacho\nEm atendimento à solicitação constante no documento SEI n. 157291454 e 157292085, e nos termos do §5.º do artigo 94 do Decreto Municipal nº 62.100/2022, autorizo a utilização da Ata de Registro de Preços n º 10/SMIT/2024, pela Câmara do Município de São Paulo, na qualidade de órgão não participante, no quantitativo apontado na nota técnica em doc. 157535538, elencado abaixo:\nm\nCargo | Perfil\nQuantitativo pretendido nesta adesão\n2\nGERENTE DE DESENVOLVILMENTO\n1\n3\nGERENTE DE SISTEMAS\n2\n5\nGERENTE DE BI\n2\n6\nGERENTE DE SEGURANÇA DA INFORMAÇÃO\n2\n7\nGERENTE DE INFRAESTRUTURA\n2\n8\nDEV. MOBILE SÊNIOR\n1\n9\nDEV. MOBILE PLENO\n2\n12\nDEV. FRONT-END PLENO\n1\n13\nDEV. FRONT-END JUNIOR\n1\n15\nDEV. FULL-STACK PLENO\n5\n16\nDEV. FULL-STACK JUNIOR\n3\n17\nDEV. BACK-END SÊNIOR\n1\n18\nDEV. BACK-END PLENO\n5\n19\nDEV. BACK-END JUNIOR\n3\n20\nDEV. RPA - SÊNIOR\n1\n21\nDEV. RPA - PLENO\n1\n22\nDEV. RPA - JUNIOR\n1\n24\nGERENTE DE PRODUTO\n3\n25\nSCRUM MASTER\n1\n26\nAGILE COACH\n2\n28\nANAL. DE TESTE PLENO\n1\n29\nANAL. DE TESTE JUNIOR\n2\n30\nCOORDENADOR DE SISTEMAS\n2\n32\nANAL. DE SISTEMAS SÊNIOR\n2\n33\nANAL. DE SISTEMAS PLENO\n2\n34\nANAL. DE SISTEMAS JUNIOR\n1\n35\nARQUITETO DE SOFTWARE\n2\n36\nANAL. DE DEVSECOPS\n2\n37\nANAL. DE DEVOPS\n2\n41\nANAL. DE BI PLENO\n1\n51\nANAL. DE INFRAESTRUTURA PLENO\n1\n53\nANAL. DE SUPORTE SÊNIOR\n2\n54\nANAL. DE SUPORTE PLENO\n1\n55\nANAL. DE SUPORTE JUNIOR\n1\nII. Providências posteriores\n1. Publique-se.\n2. Após, à CMSP/PRESIDÊNCIA, em prosseguimento.",
+  "tipo": "ato",
+  "titulo": "Autorização para uso de ata de registro de preço n.º 10/SMIT/2024",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?qz_yZqkvaABne-oUj3Sdzl-7YjzmJeDvia57OnVg6UyL2FMhS2ViwhLZn7bwiYWykMSgMStxlEmnzI6ZO_GZ0G3WpTdXU1FN4ykvt_zoq1ZdiQrQBfDa6UeFL8-bRbTJ",
+  "url_pdf": null,
+  "valor": null
+}

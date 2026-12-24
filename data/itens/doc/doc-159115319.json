@@ -1,0 +1,49 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "dados e privacidade",
+      "compras de ti"
+    ],
+    "justificativa": "Envolve biometria e rastreamento de pacientes ligado a dados de prescrição e saúde, mas é um projeto limitado a seis equipamentos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Saúde vai contratar o aluguel de 6 armários eletrônicos que guardam e liberam remédios de PrEP e PEP, com acesso por QR code e biometria do paciente. A abertura da licitação foi adiada para 26/06/26.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:30-03:00",
+  "data": "2026-06-12",
+  "documento": "159115319",
+  "edicao": "Ano 71 / 141 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "computador*",
+      "automatizad*",
+      "biometri*"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-159115319",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "original": {
+    "texto": "COMUNICADO DE ALTERAÇÃO DE EDITAL E REAGENDAMENTO DE PREGÃO\nPROCESSO N°. 6018.2025/0103434-3\nPREGÃO ELETRÔNICO N°. 91174/2025/SMS\nOBJETO: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO SOB DEMANDA DE 06 DISPENSÁRIOS ELETRÔNICOS COM NICHOS PERSONALIZADOS PARA ARMAZENAMENTO E DISPENSAÇÃO CONTROLADA DE MEDICAMENTOS, COMPUTADOR EMBARCADO COM MONITOR TOUCH, TECLADO E MOUSE SEM FIO, LEITOR BIOMÉTRICO E LEITOR DE QRCODE, ACIONAMENTO POR PRESCRIÇÃO VIA QRCODE E BIOMETRIA, INTEGRAÇÃO NATIVA E SIMULTÂNEA COM OS SISTEMAS DE GESTÃO DE ESTOQUE E PRESCRIÇÃO DA CONTRATANTE, CONTROLE AUTOMATIZADO DE NÍVEIS MÍNIMOS DE ESTOQUE, RASTREABILIDADE COMPLETA DOS ITENS VINCULADA À PRESCRIÇÃO E AO PACIENTE, GERAÇÃO AUTOMÁTICA DE RELATÓRIOS DETALHADOS E REQUISIÇÕES, OPERAÇÃO REMOTA, SISTEMA DE BACKUP E RECUPERAÇÃO DE DESASTRES, ALÉM DE CERTIFICAÇÕES PARA DISTRIBUIÇÃO AUTOMATIZADA DE MEDICAMENTOS PREP E PEP PRESCRITOS ELETRONICAMENTE PELA COORDENADORIA DE IST/AIDS NO MUNICÍPIO DE SÃO PAULO\nInformamos aos interessados no pregão em epígrafe, que foram alteradas as exigências do Termo de Referência, conforme SEI n°. 153243553, diante das alterações, a sessão de abertura está REAGENDADA para o dia 26/06/26 às 09h00min e o NOVO EDITAL (SEI n°. 159113887) está disponível nos sítios Painel de Negócios e www.compras.gov.br.",
+    "titulo": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO SOB DEMANDA DE 06 DISPENSÁRIOS ELETRÔNICOS COM NICHOS PERSONALIZADOS PARA ARMAZENAMENTO E DISPENSAÇÃO CONTROLADA DE MEDICAMENTOS, COMPUTADOR EMBARCADO COM MONITOR TOUCH, TECLADO E MOUSE SEM FIO, LEITOR BIOMÉTRICO E LEITOR DE QRCODE, ACIONAMENTO POR P"
+  },
+  "referencia": "Comunicado · doc. 159115319 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Comunicado",
+  "texto": "Comunicado de alteração de edital e reagendamento de pregão\nprocesso n°. 6018.2025/0103434-3\npregão eletrônico n°. 91174/2025/SMS\nobjeto: contratação de empresa especializada para locação sob demanda de 06 dispensários eletrônicos com nichos personalizados para armazenamento e dispensação controlada de medicamentos, computador embarcado com monitor touch, teclado e mouse sem fio, leitor biométrico e leitor de qrcode, acionamento por prescrição via qrcode e biometria, integração nativa e simultânea com os sistemas de gestão de estoque e prescrição da contratante, controle automatizado de níveis mínimos de estoque, rastreabilidade completa dos itens vinculada à prescrição e ao paciente, geração automática de relatórios detalhados e requisições, operação remota, sistema de backup e recuperação de desastres, além de certificações para distribuição automatizada de medicamentos prep e pep prescritos eletronicamente pela coordenadoria de ist/aids no município de são paulo\ninformamos aos interessados no pregão em epígrafe, que foram alteradas as exigências do termo de referência, conforme sei n°. 153243553, diante das alterações, a sessão de abertura está reagendada para o dia 26/06/26 às 09h00min e o novo edital (sei n°. 159113887) está disponível nos sítios painel de negócios e www.compras.gov.br.",
+  "tipo": "ato",
+  "titulo": "Contratação de empresa especializada para locação sob demanda de 06 dispensários eletrônicos com nichos personalizados para armazenamento e dispensação controlada de medicamentos, computador embarcado com monitor touch, teclado e mouse sem fio, leitor biométrico e leitor de qrcode, acionamento por p",
+  "unidade": "Comissão Permanente de Licitação-10",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?_Ixfk6ZTifNIQsJRUOFcNmF91hEUKSBerlvr1AXvM6nKpA8-6cNI9X_K59oZbqvGFrB9V7fUvvNGyqyVA99d1q24yHRcFgC9V2nqJGeK9fu7oDk9TIAGMCAVrsyeTx59",
+  "url_pdf": null,
+  "valor": null
+}

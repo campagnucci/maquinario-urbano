@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É compra de telefonia e internet móvel de rotina para um órgão municipal, de valor baixo e sem tratamento de dados pessoais da população, mas entra no radar por ser contratação de conectividade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura da Lapa contratou a operadora TIM por 12 meses para fornecer celulares, chips e acesso móvel à internet 5G, por R$ 13.358,40. É uma compra comum de telefonia para o próprio órgão, sem uso de vigilância ou dados dos moradores.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:16:51-03:00",
+  "data": "2026-06-01",
+  "documento": "158425153",
+  "edicao": "Ano 71 / 130 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "banda larga",
+      "5G"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158425153",
+  "orgao_autor": "Subprefeitura da Lapa",
+  "referencia": "Extrato de Compras (NP) · doc. 158425153 · Subprefeitura da Lapa",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Compras (NP)",
+  "texto": "Principal\nNúmero do Contrato\n102026\nContratado(a)\nTIM SA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n02421421000111\nData da Assinatura\n28/05/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nTERMO DE CONTRATO Nº 10/SUB-LA/2026 PROCESSO: 6044.2026/0001672-8 PREGÃO ELETRÔNICO: 90001/2026-COBES OBJETO: Prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda larga móvelsem fio e encaminhamento de ligações de longa distância (STFC-LD), de acordo com as normas e regulamentosexpedidos pela ANATEL, com a disponibilização de MICRO SIM CARDS ou NANO SIM CARDS GSM, com serviço móvelde tecnologia 5G ou superior e de terminais móveis em regime de comodato, com serviço móvel de tecnologia 5G ousuperior, conforme condições e exigências estabelecidas no Anexo I - Termo de Referência.CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - SUBPREFEITURA LAPACONTRATADA: TIM S/A CNPJ 02.421.421/0001-11, VALOR DO CONTRATO: R$13.358,40 DATA ASSINATURA 28/05/2026 VIGÊNCIA 12 MESES A PARTIR DA ORDEM DE INÍCIO\nData de Publicação\n01/06/2026\nÍntegra do Contrato (Número do Documento SEI)\n158424210",
+  "tipo": "ato",
+  "titulo": "TERMO DE CONTRATO Nº 10/SUB-LA/2026 PROCESSO: 6044.2026/0001672-8 PREGÃO ELETRÔNICO: 90001/2026-COBES OBJETO: Prestação de serviço móvel pessoal com dados e mensagens, com acesso à internet em banda larga móvelsem fio e encaminhamento de ligações de longa distância (STFC-LD), de acordo com as normas",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xJc6CyYA5bTDHPg3kAaGYcpwD6LlDFvwnY6zBOAj-YrnXvLoOiYudQnqLcHzt8mXdEGmY8nTwwqFSlNoQCZmO5QIraSC0uEFYpP5ik5eB3PLEe_b8w8My4IWRD6XLH2Q",
+  "url_pdf": null,
+  "valor": null
+}

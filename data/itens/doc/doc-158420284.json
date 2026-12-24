@@ -1,0 +1,47 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Define quem governa e decide as mudanças em um sistema de software que gerencia dívidas municipais, o que afeta o serviço prestado a quem deve à prefeitura, mas sem criar vigilância nem nova compra.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda criou um grupo de trabalho para coordenar as mudanças no sistema que controla as dívidas dos contribuintes com a prefeitura, mantido pela PRODAM. O grupo vai avaliar melhorias, decidir sobre homologações e acompanhar as demandas do sistema.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:16:51-03:00",
+  "data": "2026-06-01",
+  "documento": "158420284",
+  "edicao": "Ano 71 / 130 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158420284",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "original": {
+    "texto": "ATOS E DESPACHOS DO GABINETE\nPORTARIA SF Nº 137, DE 29 DE MAIO DE 2026\nConstitui Grupo de Trabalho para governança e coordenação estratégica, no âmbito desta Secretaria, das iniciativas relacionadas ao Sistema de Gestão de Débitos Municipais — GDM, mantido pela Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP.\nO SECRETÁRIO MUNICIPAL DA FAZENDA, no uso de suas atribuições legais,\nRESOLVE:\nArt. 1º Constituir o Grupo de Trabalho responsável pela governança e coordenação estratégica das iniciativas relacionadas ao Sistema de Gestão de Débitos Municipais (GDM), denominado GT-GDM, no âmbito da Secretaria Municipal da Fazenda.\nArt. 2º O grupo de trabalho será integrado pelos servidores a seguir elencados:\nI - Ana Carolina Pontes, RF 805.652-8 (SUREM);\nII - Raphael Augusto Daniel Grilo, RF 805.744-3 (SUTEM);\nIII - Renato Ferreira da Cunha, RF 818.850-5 (SUREM);\nIV - Raphael Vinicius Pinheiro, RF 816.822-9 (SUREM);\nV - Christiano S. Oliveira, RF 690.186-7 (SUREM);\nVI - Fernando Di Ciero de Miranda, RF 816.794-0 (SUTEM);\nVII - Dênnis Ferreira Godoy, RF 939.454-1 (COTEC).\nParágrafo único. O GT-GDM será coordenado pelo servidor Renato Ferreira da Cunha, a quem competirá a organização dos trabalhos.\nArt. 3º Compete ao GT-GDM:\nI - avaliar os projetos de melhoria ou adequação ao sistema GDM e sobre eles opinar, inclusive no que se refere aos impactos à SF;\nII - centralizar, encaminhar e acompanhar as demandas relativas ao GDM enviadas à PRODAM-SP que impactem a SF, bem como avaliar, para fins de atendimento, e monitorar aquelas originadas em outros órgãos, ainda que possam não gerar impactos para a SF;\nIII - organizar os processos de homologação do sistema e deliberar sobre as unidades por ela responsável, em coordenação com os gestores das macroáreas da Secretaria;\nIV - acompanhar a atuação da liderança das demandas que envolvam o GDM;\nV - propor e receber propostas de adequação do escopo do sistema GDM, de forma a melhor atender aos objetivos estratégicos da Secretaria;\nVI - acompanhar as documentações a serem mantidas pela PRODAM-SP, garantindo a adequada governança quanto ao desenvolvimento do sistema GDM.\nArt. 4º O GT-GDM poderá solicitar a participação temporária de servidores de outras unidades da Secretaria Municipal da Fazenda para tratar de assuntos específicos relacionados às suas competências.\nArt. 5º A participação como membro deste GT se dará sem prejuízo das demais funções.\nArt. 6º O grupo de trabalho ora constituído executará suas funções até ulterior deliberação.\nArt. 7º Esta Portaria entrará em vigor na data da sua publicação, revogadas as disposições em contrário.\nPublicação Referente ao Doc. SEI! Nº157723683",
+    "titulo": "ATOS E DESPACHOS DO GABINETE"
+  },
+  "referencia": "Portaria · doc. 158420284 · Secretaria Municipal da Fazenda",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "ATOS E DESPACHOS DO GABINETE\nPORTARIA SF Nº 137, DE 29 DE MAIO DE 2026\nConstitui Grupo de Trabalho para governança e coordenação estratégica, no âmbito desta Secretaria, das iniciativas relacionadas ao Sistema de Gestão de Débitos Municipais — GDM, mantido pela Empresa de Tecnologia da Informação e Comunicação do Município de São Paulo - PRODAM-SP.\nO SECRETÁRIO MUNICIPAL DA FAZENDA, no uso de suas atribuições legais,\nRESOLVE:\nArt. 1º Constituir o Grupo de Trabalho responsável pela governança e coordenação estratégica das iniciativas relacionadas ao Sistema de Gestão de Débitos Municipais (GDM), denominado GT-GDM, no âmbito da Secretaria Municipal da Fazenda.\nArt. 2º O grupo de trabalho será integrado pelos servidores a seguir elencados:\nI - Ana Carolina Pontes, RF 805.652-8 (SUREM);\nII - Raphael Augusto Daniel Grilo, RF 805.744-3 (SUTEM);\nIII - Renato Ferreira da Cunha, RF 818.850-5 (SUREM);\nIV - Raphael Vinicius Pinheiro, RF 816.822-9 (SUREM);\nV - Christiano S. Oliveira, RF 690.186-7 (SUREM);\nVI - Fernando Di Ciero de Miranda, RF 816.794-0 (SUTEM);\nVII - Dênnis Ferreira Godoy, RF 939.454-1 (COTEC).\nParágrafo único. O GT-GDM será coordenado pelo servidor Renato Ferreira da Cunha, a quem competirá a organização dos trabalhos.\nArt. 3º Compete ao GT-GDM:\nI - avaliar os projetos de melhoria ou adequação ao sistema GDM e sobre eles opinar, inclusive no que se refere aos impactos à SF;\nII - centralizar, encaminhar e acompanhar as demandas relativas ao GDM enviadas à PRODAM-SP que impactem a SF, bem como avaliar, para fins de atendimento, e monitorar aquelas originadas em outros órgãos, ainda que possam não gerar impactos para a SF;\nIII - organizar os processos de homologação do sistema e deliberar sobre as unidades por ela responsável, em coordenação com os gestores das macroáreas da Secretaria;\nIV - acompanhar a atuação da liderança das demandas que envolvam o GDM;\nV - propor e receber propostas de adequação do escopo do sistema GDM, de forma a melhor atender aos objetivos estratégicos da Secretaria;\nVI - acompanhar as documentações a serem mantidas pela PRODAM-SP, garantindo a adequada governança quanto ao desenvolvimento do sistema GDM.\nArt. 4º O GT-GDM poderá solicitar a participação temporária de servidores de outras unidades da Secretaria Municipal da Fazenda para tratar de assuntos específicos relacionados às suas competências.\nArt. 5º A participação como membro deste GT se dará sem prejuízo das demais funções.\nArt. 6º O grupo de trabalho ora constituído executará suas funções até ulterior deliberação.\nArt. 7º Esta Portaria entrará em vigor na data da sua publicação, revogadas as disposições em contrário.\nPublicação Referente ao Doc. SEI! Nº157723683",
+  "tipo": "ato",
+  "titulo": "Atos e despachos do gabinete",
+  "unidade": "Coordenadoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3S0Otbhr09s73IlCApIQZzaY53Ke4_OOzQuGucUFVDGVobZoHFTMVOEL8e9uYCchvq8nm4o4CNmDu5PfzNYMKfcwPhvmkQk7hr_YgABEQLGxLUKngb1eaXWqZZUw54sv",
+  "url_pdf": null,
+  "valor": null
+}

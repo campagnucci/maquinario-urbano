@@ -1,0 +1,45 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "educação"
+    ],
+    "justificativa": "É compra pública de ensino de informática, mas sem sistema, dado pessoal ou IA envolvidos, por isso fica como relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura Vila Maria / Vila Guilherme autorizou a contratação direta, sem licitação, de um instituto para dar aulas básicas de informática a alunos. O custo previsto é de R$ 75 mil, e as aulas serão presenciais em laboratório.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:18:33-03:00",
+  "data": "2026-06-26",
+  "documento": "160040558",
+  "edicao": "Ano 71 / 159 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "informatica",
+      "digital",
+      "hardware"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-160040558",
+  "orgao_autor": "Subprefeitura Vila Maria / Vila Guilherme",
+  "referencia": "Despacho Autorizatório · doc. 160040558 · Subprefeitura Vila Maria / Vila Guilherme",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "INTERESSADO: SUB -MG\nASSUNTO : Inexigibilidade de Licitação\nDESPACHO\nI- No uso das atribuições a mim conferidas através do art. 2° do Decreto Municipal nº 62.100/22 e da Lei Municipal nº 13.399/02, e a vista dos elementos constantes do presente, em especial o Plano de Trabalho SEI 159659620, o Parecer da Supervisão de Cultura SEI 159659878 e a manifestação da Assessoria Jurídica SEI 160039167, sobretudo conforme permissivo legal constante no art. 74 Inciso III da Lei Federal 14.133/2021, art. 54 do Decreto Municipal nº 62.100/2022, AUTORIZO, a Contratação Direta por INEXIGIBILIDADE para o Projeto \"Introdução a Informática com Amor e Ação - Introdução aos fundamentos da informática, abrangendo desde os conceitos básicos de hardware e software até as principais ferramentas e aplicações utilizadas no mundo digital. O objetivo é fornecer aos alunos o conhecimento e as habilidades necessárias para utilizar a tecnologia de forma eficaz e produtiva em suas vidas pessoais e profissionais” através do INSTITUTO AMOR & AÇÃO, inscrita no CNPJ nº 48.175.316/0001-40.\nII - Todas as atividades acontecerão de forma presencial mediante Aulas em laboratório de informática, visando potencializar, o aprendizado em ambiente dotado de acompanhamento de profissionais com elevado conhecimento técnico, a ser realizado no Instituto Amor & Ação sito à Avenida Doutor Benedito Estevam dos Santos, 742, Vila Maria Alta, CEP 02136-000.\nIII - O custo total da contratação é no valor de R$ 75.000,00 (setenta e cinco mil reais), que onerará a dotação 47.10.13.392.4032.6.354.3.3.90.39.00.00.1.500.7011.1, conforme Nota de Reserva nº 44.218/2026 SEI 158977746.\nIV - A gestão do contrato ora estabelecido ficará a cargo do servidor Rodrigo Carvalho Mazieri, RF 887.835.8.\nV - PUBLIQUE-SE\nVI - Após, encaminhe-se a Supervisão de Finanças para emissão da respectiva Nota de Empenho e demais providências que julgar necessárias.\nSão Paulo, 25 de junho de 2026.\nPAULO CESAR FERREIRA DE OLIVEIRA\nSubprefeito Substituto\nSUB-MG",
+  "tipo": "ato",
+  "titulo": "Inexigibilidade de Licitação",
+  "unidade": "Assessoria Jurídica",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?cVS0-8YBiH9EC1GKF9gDXiHm3DmX4SjiHXG39rjWzaUiSMBsKOtAGkH_EIe5imB5uJxpbaUbUrDySM9LnWJnE41CeCuOR4tdomxRpQ-5T01b6H7sxGVv8IgoiKaCRof7",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-24T16:21:54-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Está no radar por ser uma compra de TI da prefeitura para o datacenter que abriga dados da Fazenda, mas por ser manutenção de infraestrutura sem componente novo de vigilância ou tratamento de dados, tem relevância baixa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria da Fazenda contratou a empresa GREEN4T por R$ 2,19 milhões para manter um datacenter, um local com computadores que guardam dados da prefeitura, por 36 meses. É manutenção de infraestrutura de rotina, sem sistema novo nem uso de dados pessoais descrito no extrato.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-24T16:17:08-03:00",
+  "data": "2026-06-08",
+  "documento": "158663074",
+  "edicao": "Ano 71 / 135 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "datacenter"
+    ]
+  },
+  "fonte": "doc",
+  "historico": true,
+  "id": "doc-158663074",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 158663074 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n092026\nContratado(a)\nGREEN4T SOLUCOES TI LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n03.698.620/0005-68\nData da Assinatura\n26/05/2026\nPrazo do Contrato\n36\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DO TERMO DE CONTRATO SF 09/2026 PROCESSO: 6017.2026/0004787-1 OBJETO: Contratação compreende o serviço de manutenção preventiva e corretiva de um datacenter do tipo Sala Cofre certificado por Organismo Certificador Independente acreditado pelo INMETRO conforme norma ABNT NBR 15.247 e NBR 60.529, incluindo toda a infraestrutura auxiliar necessária para sua operação segura e contínua pelo período de 36 meses, conforme especificações do Termo de Referência. CONTRATANTE: PREFEITURA DO MUNICÍPIO DE SÃO PAULO - Secretaria Municipal da Fazenda - CNPJ 46.392.130/0001-18 CONTRATADA: GREEN4T SOLUCOES TI LTDA, CNPJ 03.698.620/0005-68 NOTA DE EMPENHO: 42.379/2026 DOTAÇÃO A SER ONERADA: 17.20.04.126.4002.2818.3.3.90.40.00.08.1.759.1383.0 VALOR DA CONTRATAÇÃO: R$ 2.191.500,00 (dois milhões, cento e noventa e um mil e quinhentos reais). DATA DA ASSINATURA: 26/05/2026 PERIODO VIGÊNCIA CONTRATUAL: 36 (trinta e seis) meses INÍCIO VIGÊNCIA CONTRATUAL: 26/05/2026 TÉRMINO VIGÊNCIA CONTRATUAL: 26/05/2029 Termo de Contrato assinado (157574918).\nData de Publicação\n08/06/2026\nÍntegra do Contrato (Número do Documento SEI)\n157574918",
+  "tipo": "ato",
+  "titulo": "EXTRATO DO TERMO DE CONTRATO SF 09/2026 PROCESSO: 6017.2026/0004787-1 OBJETO: Contratação compreende o serviço de manutenção preventiva e corretiva de um datacenter do tipo Sala Cofre certificado por Organismo Certificador Independente acreditado pelo INMETRO conforme norma ABNT NBR 15.247 e NBR 60.",
+  "unidade": "Equipe",
+  "url_fonte": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?MlLGvZ9yrnn4JSdDsgL2aFGU-YTtmDt7TmDakmBDs6SbhBd1HpDFhQBFmN3SpvqJ0dOPhki-I6OkTIV3PV6Ih12053Z-XlIsLsbMJB6xWcYU83dWEGl16OU4bzfbXnQQ",
+  "url_pdf": null,
+  "valor": null
+}
