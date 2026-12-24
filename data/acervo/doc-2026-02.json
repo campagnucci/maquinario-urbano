@@ -1,0 +1,3823 @@
+{
+  "controle": [
+    "doc-142502395",
+    "doc-149132687",
+    "doc-149347798",
+    "doc-149376081",
+    "doc-149424855",
+    "doc-150062859",
+    "doc-150259199",
+    "doc-150297862",
+    "doc-150315126",
+    "doc-150334833",
+    "doc-150404084",
+    "doc-150409680",
+    "doc-150431984",
+    "doc-150433978",
+    "doc-150448810",
+    "doc-150535969",
+    "doc-150559332",
+    "doc-150620322",
+    "doc-150643950",
+    "doc-150647762",
+    "doc-150677153",
+    "doc-150687414",
+    "doc-150707325",
+    "doc-150831374",
+    "doc-150861577",
+    "doc-150890613",
+    "doc-150960396",
+    "doc-150964550",
+    "doc-151094441",
+    "doc-151128430",
+    "doc-151284068",
+    "doc-151286327",
+    "doc-151288049",
+    "doc-151290555",
+    "doc-151351439",
+    "doc-151389535",
+    "doc-151466219",
+    "doc-151499278",
+    "doc-151648326",
+    "doc-151743072"
+  ],
+  "corte": 0.03,
+  "custo_estimado": 0.2543,
+  "descartados_triagem": [
+    {
+      "chance": 0.009,
+      "data": "2026-02-04",
+      "id": "doc-128145439",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?p9BoMghbRKgw8SD2lnPEDKDx0HUKNcqS4Wx0mDTTEEdQ3OHkiVuWIOYlvuE1NMadowoPvey0rx8xzi1dINQQsJjPCs7d4Agg27ccFkvZDUyUWH8wNbSO3ue2jtJgi7eG"
+    },
+    {
+      "chance": 0.0142,
+      "data": "2026-02-12",
+      "id": "doc-142502395",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?FafFf_1V5aIbSO9zkCbxWvy0feD9Va8QZkFz5jtXh6pyThszPDt-w155qNLKZkDOd7a5vI-BTlqOu4dUsdqETS3SFND7dzofejm6_SDdddazc-KuUJ5l745KFV8o6hW-"
+    },
+    {
+      "chance": 0.0021,
+      "data": "2026-02-26",
+      "id": "doc-144424303",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?sPyvD7lJbOfy0pJ6dqkOI33qjIMlLSLhmG7TBmz4PBWuM56b_TXenuIJlfiaLZABKuAjzpf4Cw3z4Q97pP9lYtKfxXQuVQrdcpQsvxyP6u8lxVDwnGBYFPedltAgXNuP"
+    },
+    {
+      "chance": 0.0037,
+      "data": "2026-02-13",
+      "id": "doc-145283873",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?YTby9VYjmbWsmCikf63UlnIY65E59z4eR8mTKuUSHDS4u3s28TASaa-AXf78m01Ikl6AYS5on_hO9c8RLvCMyae_IJHDJgmgyhZVfnoPC4cX63cZHxzdJnKXWBUK0BWz"
+    },
+    {
+      "chance": 0.0049,
+      "data": "2026-02-13",
+      "id": "doc-145493545",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2Rj3BiZj-XELkjrsNzUyD3rmjuPW0oTI9R7RcARk0cX8yf1Rr9BF2ALtN88SD3nespdpYOkR4GrExPFXtWqZqEMQlnushTamEIWU6Dfy3LizMDarhAUk8n1rSTZXk0wS"
+    },
+    {
+      "chance": 0.0049,
+      "data": "2026-02-12",
+      "id": "doc-146566015",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xyc2uit30A8pJm3kkfoaPgyMHKj1qwRw4CrFyNHAf5GOTCq_B4hVGhtQRnIZd3r5lZyyL_fVHXJdBXa9z8c8ZLZoSLNj7q8jhLZL0xsrIl5pFKCg5pHsvDVXStqpSFGM"
+    },
+    {
+      "chance": 0.0043,
+      "data": "2026-02-04",
+      "id": "doc-147361555",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?OquaCHYNi6CGF6SnOuEIMp5WjcyIOgHEJCDTIm9fOJALQ3ZC2_ceU905uZ7b9MF2-qldXp-EqQVRf_6KayvbNO-6fVhiHp7Wp4iUjDqPniL7mA2bfTOdbVWtZ3AbGLl5"
+    },
+    {
+      "chance": 0.0264,
+      "data": "2026-02-04",
+      "id": "doc-148845265",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?EM8Ee88qXAs16yFsLPydFHrEPjRQacBHMmEd8eJeXZp9Imy0C4fNDf6I6q-S19eYrNyKq4OW-FOYF8NoVCq8YeYUIBVibS7b7chtOOY4h_GcrgZXyIDDjWO1w7hkMWcv"
+    },
+    {
+      "chance": 0.0296,
+      "data": "2026-02-04",
+      "id": "doc-148861641",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?SXTJFTOgsO3ZzwWGT4apyR_OzwoUmtb27TEDQWQotPIi7jh8gMxcUoeRYHUUjAgdbHRD20wY7__MRsclWpKk4gHc4aRL-XwnuMhUTy5eNl6YG3xuJEqQPym5-_2E7zX-"
+    },
+    {
+      "chance": 0.0025,
+      "data": "2026-02-13",
+      "id": "doc-148911544",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?m7NV23SderExeXsIX6zbCQ4N7BOziVlixiJpbDsbHZ8XXVJsQsQMQZn4gRs5ycZCqL7aoXLqQsFPjW2x5m9ShkYq21P7fpZ0-D2khUg4H3I0Naxl6-PZDaiqS5aQtDAi"
+    },
+    {
+      "chance": 0.0081,
+      "data": "2026-02-23",
+      "id": "doc-149068454",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?VRdIEwOQGhXxwRKFeDGDUfw5UWkfGSqdfKKopDQ36zF0b2NwCal4kearmVzbpTitRwkXTG0jz275DJAQ2kD2o3Jwomipxj0FQVwf8Wp21paMUgDJUWBs-UOhXMvjd6Lr"
+    },
+    {
+      "chance": 0.0283,
+      "data": "2026-02-04",
+      "id": "doc-149132687",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?RyNPH5la7chqi3uJsj6EqHWNVldoqQln0hx6WZRJDmpUMAVBC62hv194WY4ANKo0RdSts316bVFumhj_Bh45LWxjjhoV9jwn_TBu1PUY_v0SEcPSM_pxGijcyFBykMsL"
+    },
+    {
+      "chance": 0.0022,
+      "data": "2026-02-02",
+      "id": "doc-149218205",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?RNX3xJ4x6TqkMdwDlDhL2RlnMVALZXC9GUUPIPmPUwaetaSRaWq3mkTNRwlzrviSXyHU-CTguNN8_AGLVad5H2BK3aZFni3Zlw--nwIhBzLKlQrvWVu5oWNnQeQfVq5f"
+    },
+    {
+      "chance": 0.0007,
+      "data": "2026-02-02",
+      "id": "doc-149347798",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?W-gKc4EfeJ5dZA8kJhVOgo2Z_NrOMacc1kl5SGTNT5P4yno5eYl9HdNukkD3UoZaYNwIbDezXu8kmDZ2kdt7-HF-tAsY3zNDrE5NA1cL8gb-FdJpqN-fPuS_xJESwZ1M"
+    },
+    {
+      "chance": 0.0029,
+      "data": "2026-02-13",
+      "id": "doc-149376081",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Qdakg_2-3ykf85Li1svC5v2rv_TfzZ9CdqkaTOKbIy4F_TtNv4C42C0NwCMsIS4c9Db7wBhWERTxh4Kgf4xLLI03vzd72Tmh-xqleBHtKXTQsDAztceZJbIsvD6Da2gG"
+    },
+    {
+      "chance": 0.0117,
+      "data": "2026-02-06",
+      "id": "doc-149424855",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?sIQNnFSe_vKWgOY7T3YjJBSJWFc-biDCmnhsmPCUcPwAhHJU8RahVBO44zhkVZkvG89a8pwU3wfu7dXI43hfOnapf8Anqd0RmE8dew4WyAE06wo2gNTvcoYR5Bkt2dR-"
+    },
+    {
+      "chance": 0.0033,
+      "data": "2026-02-02",
+      "id": "doc-149493113",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kAP8p5Rz0sIPaac-SFwAJJVX0hUk9SELBdybujrFIxAvN1SINFtfbd-9OLkGxO6SQvHhty31pDqLlRUTJXxH0ZXOgd2Ba-yfXwm8LJb95o8HOs4xzbose8AXQwgVHdAR"
+    },
+    {
+      "chance": 0.0026,
+      "data": "2026-02-13",
+      "id": "doc-149503395",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?rblIDIHC9Tu9MIlF36--tOl3u_9y-VYx6mHnQQccl8wY4Msy6IGe3qxnvnv5fUAoGbMePw8-DadIjN9NlidMu1yk4yMcJsrczCYKfrwZ-befDLAlKGuhrEnzHTwBuKXn"
+    },
+    {
+      "chance": 0.0298,
+      "data": "2026-02-26",
+      "id": "doc-149659972",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?L_GK4bkvtDtXPUDwd9CKNd6_7qnsXc2fuHC9F373OOc9U6lyFLXsxlrJCyPigeJ-B_S0C5O1wYoPX-onLF5-kS6WxvX-cijJDMQz9iA0CaGwO9UolcF9KNqAgaCplGkv"
+    },
+    {
+      "chance": 0.0011,
+      "data": "2026-02-02",
+      "id": "doc-149724162",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?yf8c_RE1LJuB9xd_QYY-rI4ncOaCM7axHjNLsDVGB62v5rGesDc2MjA9wmxuWAsKUnBAo3IUNAieD7tw-Y_feng0zXA_CEO_F3CoWeaB34_cKXcXNuLTxuKKbCHGknqM"
+    },
+    {
+      "chance": 0.0009,
+      "data": "2026-02-03",
+      "id": "doc-149878768",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xszUjlhkVdqcI768bHfttNcbwgYSSjkxgRdS4CqlXdBFagAVSwUngw0a9uxozbBKf_V84CIcq6fdNsODU1ksYcW3HHDBAB2FQAXs01W2hPkxKzJjNPebgXp19fuQbyoN"
+    },
+    {
+      "chance": 0.0008,
+      "data": "2026-02-02",
+      "id": "doc-149901071",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?KYNDMcHPg9DZIQokMO-hmG_lKVL1kMWtKkOE2MyTXGFtFu1-Hdfpi4xy1nV-u0DFkqLUV4fW1whEoRT6a2mOu5eJxEItEsvFACBgmj4eecs-Rz9ajCeIWr_mCegNCBER"
+    },
+    {
+      "chance": 0.0014,
+      "data": "2026-02-05",
+      "id": "doc-149925154",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?mr98iQOGOpsCtkADoe2LDjFMjlIM6_1Eikr9DDj4AYQev9z4a997iTfy5yV35vEQj32ciuynEho7RxgVy2xi6YZwOVS1Odd-CFjpcJiMXe15Xhz-cs4KxmNOosywIvuD"
+    },
+    {
+      "chance": 0.0011,
+      "data": "2026-02-02",
+      "id": "doc-149967288",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?o3KRyC4CkDePF6rWzAlR11dPwts5uqnxsbc64vWEG370lBT5hV3O8YPLGveZUZAwdG_be4kkLWdxzmsupxgLJHsSDMClGL4pDeDgmpsu5q1bF7rgiJlDmCExZFKO1m1k"
+    },
+    {
+      "chance": 0.0299,
+      "data": "2026-02-26",
+      "id": "doc-149972553",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?HQqHJjcgZh7247Ly_1ynvugVqbyHNOTiAIJ3ukB9Lze86ESG_I0MvPJhkIoLtI7JQ2NYb7GhY9njH8vtQEWDwNwqPWX7IHQlBkqQn7Rlqeq_0NOPosjpdYulyPbIqiAf"
+    },
+    {
+      "chance": 0.0102,
+      "data": "2026-02-06",
+      "id": "doc-149985578",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?zYi25_mwne9-Q_IQZgB8lanJWx-vsAl3FeBJufSpyTJQ1D1tgtswpY4AWyzPTyaI5uZt75knJDsuwjr9pcVn248j1nt-wThqtYRQHDuRvFiDj37zSP9p6QeTRDFyNfqC"
+    },
+    {
+      "chance": 0.0055,
+      "data": "2026-02-04",
+      "id": "doc-149997055",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?aNjxxLuB4t4YCgthHAJphNT_twIWBBUDAAF8HH7uubapRqkOHXA9352GB0oYwdnhWHp41UGWy3ANdYqy1kYUoFqofT_X-vAEztVjmY0RUyXnMQTQUQk-K631L5cYL9AJ"
+    },
+    {
+      "chance": 0.0033,
+      "data": "2026-02-05",
+      "id": "doc-150012004",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6KspBOXX_xpS42rFdxb9bjQrLqJ3yX3cxmI3TDYioZKQLea8mL9NSaUYELjcPyGPPATFvac2zUEdcobeRKvvqIqeFBFpTdx-iiDacQYSKVc5TMUETxKWCPqEvDqV_ojh"
+    },
+    {
+      "chance": 0.0049,
+      "data": "2026-02-11",
+      "id": "doc-150027285",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?624MY0YjMq3vJlTi1_C_PLiazA85-Mcmw_5fmalxhASOs1SWJ8wdy7LYXSXKpniut6i4DIiz1KZ3_fdUhIvCexhJ3VMN9FU1kmCGF8lEdrnCahZdxDNw93h6RTxKGTRx"
+    },
+    {
+      "chance": 0.003,
+      "data": "2026-02-24",
+      "id": "doc-150054279",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?lDUlAV5wRntTlnq7tci--OH69vDeGvnGqNw2HcWrpK4FgnpTo07DheJqZlDsENl8WQIg6nXadk5K4mXjL5eVGtjmveOELVMoEMJNbCZutzNf9Adix5-4i0TqCiy-HV1A"
+    },
+    {
+      "chance": 0.0023,
+      "data": "2026-02-13",
+      "id": "doc-150056910",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?qfQguFay3qbqZ2QSRhpUlroSMWAQIrcT5ld4RCyF8SC4Ubdb4E2LACZfXGtXa2l98w56g8EXN-z6BmbOdp6cS1u8lz8677b0wfsaVOVznbRrAY5kdBz2bpt8s1jU7toz"
+    },
+    {
+      "chance": 0.0023,
+      "data": "2026-02-24",
+      "id": "doc-150059182",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?I7Px4ciEroPPKTwJW207F8wykf4JgHs4E2E8f8Jrp7AoxHaTF6R6ePd_X4Dm-1R9suZa-R6h6135nUKmacTzS-l8DPxr1Vi8NkrX55WycK99wLck_BvWRsUXxtF_I4Fw"
+    },
+    {
+      "chance": 0.006,
+      "data": "2026-02-13",
+      "id": "doc-150062859",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?B3YLK4Av3Zbiu5r6tfcAm3ROoO8fVBvKO3qTZGvxrP77RNTyI3QLZRVaYpwOpPv3RhQCcfdvYljx_Tvl_3Dl7umyH70xAtgtHmgicm3CHsvpai4Rp0XfoPTkGlNQojxj"
+    },
+    {
+      "chance": 0.0037,
+      "data": "2026-02-02",
+      "id": "doc-150065852",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?o34qTYgbUieLFy4YOGsjmbfICGGz8UGQVaYrzXOIq2F-My6WkO-sPa-Dr6QVJHa59b8X-I8DRgu3WeHH8FVPNQHMDtrPOxWVRKFUpTltlVsvM_MFpa1brKiEOxwPPu1L"
+    },
+    {
+      "chance": 0.0286,
+      "data": "2026-02-04",
+      "id": "doc-150068363",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?EZ0XZAUwi27JqTxxTCMv4xEBmityRciJkfZk-HnOBJQiZr2d0agm6gmBFrflX-_h_wDIJoB3DrGTq1gHwL-DI9_stZmzHQ4ENyLju95w0uEJYxDxGHVlP-K2uTgzzChC"
+    },
+    {
+      "chance": 0.0009,
+      "data": "2026-02-02",
+      "id": "doc-150076016",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Oh-C32ahZdD8YxfXWKAPMT2aracU6q6le6x5hHvKNl1AMZcXgWMhGNFE5csRsO9cdVALYmjyVtlQC9F4XyIVgPxC0hsOxUE7CioxYab6dzHoQXvghtvSXifL3RAULSch"
+    },
+    {
+      "chance": 0.0028,
+      "data": "2026-02-20",
+      "id": "doc-150086676",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?eRIuq5U--vTUYHqgzYlRl_g3Sn6z9WhJYKnMhw5EMy_3eI3x9-b0NARbKn50IJVxY5BNgstIq42CjU4hxd9OZqlFlLiH52Vo3Lv_lMQXk0jENK6LUOHnpgq7QIr7oDry"
+    },
+    {
+      "chance": 0.0015,
+      "data": "2026-02-02",
+      "id": "doc-150137426",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ygVqh1qVh1oEgmOWcUwm9gUES8PDG5jYRijRexYJJVU8IrZLmD0U5SxwmpmeUR-7E3GwTRH2K3_kPVoIIjaMb0JaPcDS4J8Un7VnB9sWhM_3UzxbKE-ngnMHIfihyCYb"
+    },
+    {
+      "chance": 0.0159,
+      "data": "2026-02-02",
+      "id": "doc-150139257",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Despacho Rerratificação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?jMscGQ1ZKA-8hnbp2dGGH9iYM7Q8-wG5_9Kh63FmIQJ4k6pE8WScgWHGuKOw4V8-6LC6ovtgwpmVagcR5zKY_NYOLjLBUIqJtYvU1Jy5BChNKdhD8h8uZ3TVUj5O1Mas"
+    },
+    {
+      "chance": 0.0016,
+      "data": "2026-02-02",
+      "id": "doc-150150698",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?olYPFxL8UDTfoFyLXH5Fr95XVT89dy_ioE8AP1FWYSokffjwrcwreByurduYLhCFPPPsYI-FDKRy-VHCgWdmbq4P0RlRbKCYZzOpAZzXaLeX8uNILcY6joOm97PcXMBE"
+    },
+    {
+      "chance": 0.0009,
+      "data": "2026-02-02",
+      "id": "doc-150152356",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?aD0UT4cDhh9hOlcTIlvyT78ObxBcQttJOVw8oDFZ9dJqarycCUam4fRxKM1AemMCsriatPwC94FnPygj8OBfsins3YgMyNN6dgcRM9pfPPpbGI9NMxQhLY0LXdhNNRx7"
+    },
+    {
+      "chance": 0.0009,
+      "data": "2026-02-02",
+      "id": "doc-150153943",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?bV7r161iJspUs9NJo8tFHkJ8JEmJvP3jCKeI2wyPlbbIAnSvNmIctyK530wkqVeWRWtOTkFEFYAE5MwF_Y6aQwnAA0Ez5pBnpdtv_bBRbbYkOdh-apdXRzQbZ6addwgi"
+    },
+    {
+      "chance": 0.0011,
+      "data": "2026-02-02",
+      "id": "doc-150157505",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?eh1Sncaxo_w30CoRbx3vmr3vlh9_W0FFE9zwWqhDJdOx6TOfMO1UrZfRk7Z2cZk-OpntThCVBl8XOyaCdMH53ARENd8T_pSlNi2XBYZegQF9t74Wrwu9y3R331d3g1qj"
+    },
+    {
+      "chance": 0.0009,
+      "data": "2026-02-02",
+      "id": "doc-150158055",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZGZohcxRBHOFSJDNWY6evme3_ER2kiK8RJRCPf2vVXeqLBhu37s0V8AlfgknKnNJewfOBSVudtzKbCmWoWrJfq-ru7pWWFuWSAd5rPi2OBv2E9mRwI-peYHQayRgOSDL"
+    },
+    {
+      "chance": 0.001,
+      "data": "2026-02-02",
+      "id": "doc-150175458",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?moNbX9llYEZ7nEKKpJWxPkP9ufh4-4E14e03gy0XQ2oZIdYd7W4Wnb1msBdDqC6T3jURkZIq7RkMuJ0b694pUJi7B-3LH8wbrEJQtOKYgqXRo0v731U3P07lT64Tmb1E"
+    },
+    {
+      "chance": 0.0018,
+      "data": "2026-02-02",
+      "id": "doc-150176009",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JBRpKQhRWalnfn5-XV_UNUMV9ybRtZfl2lnj11kpG19tfa6bGJbjl65a47V5me383HYMLPuL0nO-K09Vlis9x1QGOsvWuB-0nZFFC6SSpoh-z10qbjmFG65dyuETllBN"
+    },
+    {
+      "chance": 0.0061,
+      "data": "2026-02-13",
+      "id": "doc-150181967",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?RWTCeGsjLG2srGsZx-N-WAXKntZ9sStj7s2olct5EJutNCl0hg_A1XTaeOjANZ5tUWVL1hvS7talguXHhHv-nfcKH1NTnobxRAUO5qXqziWMhR2-tHMqtxU2yRrcoYjb"
+    },
+    {
+      "chance": 0.0008,
+      "data": "2026-02-02",
+      "id": "doc-150216596",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?h4VBwW192mVPfnjyGvLpyg9wTGFkGIcyft3T0ljiSOhm2PgRIaYHtF_PSxSL9W9d1WwBH7-KFtiPitFte12UXHgYqJOXhthRFCsKWJJUjwAuIFKno07958Od7GCWYUc_"
+    },
+    {
+      "chance": 0.0028,
+      "data": "2026-02-18",
+      "id": "doc-150259199",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?dSljiV7Gp7K70ObzdWSbihu0_85wrAm9iDxsbikwkYYj1JBzqlGcZEHNLzPpbN1u-ywxr9ZFwmPlxA6f-eshFRpKmyY4OiHed8nVFpUqj54KaxW8mbGv9jAbQNfGVMu3"
+    },
+    {
+      "chance": 0.0022,
+      "data": "2026-02-02",
+      "id": "doc-150259551",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato do Termo Aditivo",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ozBfUhUQ2UDcyI1o3xq05O8ejhYlFY291t6hPBjXyeUx2tS6I2-6TZFOuMS032iDaQjtG3NawmX5-Z-Q0oX6yEb2Fqzds4xunOvzMvLqosVqZvRTqYlROit1fw1eamrl"
+    },
+    {
+      "chance": 0.0055,
+      "data": "2026-02-02",
+      "id": "doc-150268314",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?d0pfOC4_5jlqE9Kh8jKwKFOiDWHnStZ94_nMYJmjf4kxzlLue4jHNwtqlTAxvxYGiU4F45TlCSl7akYTxi_Y7L3gxuodqBqVQvZl4EFn-hUoZ5eoKGNWLyGCvNHs6zw_"
+    },
+    {
+      "chance": 0.0206,
+      "data": "2026-02-06",
+      "id": "doc-150276776",
+      "orgao": "Secretaria Municipal de Relações Internacionais",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?h9wtWaoyBsLi4cT56aJ_V32xBYbsVKHEYZPHiqRkRHg8ZmxUMutPEXbi_vdU30F1CtZefi4IrPmtELU0u-HsgPlNJ9JknVrFBNXBMRVYolDbXG8dxEB6hRrK7vzyvLjL"
+    },
+    {
+      "chance": 0.0024,
+      "data": "2026-02-02",
+      "id": "doc-150297862",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?YALXz7lipQm2-uer_xbYLMARWDdkGzPzc1VNSp2vCQnjJIzBGBFQElEL3Qy1OAACns3c_3KSx8Tvt0Av8Ao4IQYmc6YtpEl5J-iwHJTuHF49Y5CoVnUZDm-glXC36E6S"
+    },
+    {
+      "chance": 0.0031,
+      "data": "2026-02-03",
+      "id": "doc-150299282",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?tiLeu5Oae99N_fJWg3bYHMvUkycyV2F9d8ItJ2NzNu_uK5LVt5FOxAMaCKu4XTVudgQe6-9TmEogoGAEVa1GbHCMwFUhb-__Qj_hh3jdPcrfC0dAs1CpI19IIQw5uinU"
+    },
+    {
+      "chance": 0.017,
+      "data": "2026-02-02",
+      "id": "doc-150300366",
+      "orgao": "Companhia de Engenharia de Tráfego",
+      "tipo": "Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6WBuN5z9kZdhN3-o9ynKgvJB_fpdbawZfOAB52t820Qa0YbjDc4SKq9-Kbiom8yIrvB3ihC7UFENzLUx71r15iwsJBpVkMvBJaw3m1nIywIZHSO7piSRL216kxasYGx_"
+    },
+    {
+      "chance": 0.001,
+      "data": "2026-02-09",
+      "id": "doc-150305540",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?h6up7RJ0NUtp99JB-OiQlKye6Za7NDrMFGYbZyRuBo8xZiHhCJzK8xi_mwvZyEexyzZbgPFs_VKPoyUNpU5IaHDKQeyuJlE1kFeoU1HaLcBTUTUIvKxysY-MXgksRUrn"
+    },
+    {
+      "chance": 0.0011,
+      "data": "2026-02-02",
+      "id": "doc-150306044",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?o04x9WqlViWqHzI0MOmnxTgUUq_1nrfDayz-PeFJDYHb26TCd0bu3NJuqnynrYVDFqWbGlriUaG8iieWLYpWFhus5GReDNqiw4f-ThdtNVNPtvRatXnpyj3QCCGKlDXN"
+    },
+    {
+      "chance": 0.005,
+      "data": "2026-02-04",
+      "id": "doc-150309940",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?AajvdjsKsSROYNoTwk7VWrrQPIbgR7GA6sU3l1OtKijynnkELYnNc9GLDYX06GdqQJNAa0Tu0hOP_NkJxT_B2yeg_XJbTeQrOAaKa_pnO-ErLou5UsfeVAt3zG5KBoyc"
+    },
+    {
+      "chance": 0.0101,
+      "data": "2026-02-02",
+      "id": "doc-150312590",
+      "orgao": "Secretaria Municipal de Mobilidade Urbana e Transporte",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Zy8GJXQCYtgYCRkW0N5V8sNixQTZ-B5jWUoBo-tV5IzPhjxMe_57Yh_En4OF-qGSwfMtG6WehRHy6GagnHzlWa2A14Q_DSq2cUKEHr1nKmBn6948I0yftJ9SNHcEdpLe"
+    },
+    {
+      "chance": 0.0063,
+      "data": "2026-02-02",
+      "id": "doc-150313205",
+      "orgao": "Secretaria Municipal de Cultura e Economia Criativa",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Jpe8F8TDeLwbMjznkO4YYBF4uekka7iNqelLs7cFnN0wgmyttNjhn8L8UK5lbPE2U1ekleYjpS9CJ7CtBr13p5POzyLLgFIKPiGrC-6tQdrRkcB8-K2AzJtyJkEUTXJX"
+    },
+    {
+      "chance": 0.0032,
+      "data": "2026-02-04",
+      "id": "doc-150315126",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?FETzsxv-5znxboibPSIeeQWuGBKa0U9K5lXJp-aKyDTJe3DoVYD9hbH0RqylQm8tzW2rrO1ziqkywnHTwOFiQqRVh7dTO4vmVLgfbI2URmwGSUhBFbOeIQPX_OUhXr6Z"
+    },
+    {
+      "chance": 0.0029,
+      "data": "2026-02-04",
+      "id": "doc-150315730",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?MC41Rd2wNj5BG34cUmYPjmJBAALU3A0C5tymbDzqGDfxOMTJ0pG4PBZc3CLceEMUj7RqUVnFm2rA_jTAeCRHS4FiyYyN6BD7YFzQW3YEVQurX-k75O29MxFEpvrs3KOM"
+    },
+    {
+      "chance": 0.006,
+      "data": "2026-02-02",
+      "id": "doc-150315893",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?KqOvNszeJ3WH9O1-7vp0tRoIiqhDDRET4RWeWPf1kBXLoO5aj3yODe5xDWw8dXECMeSRMvWSSAxSn3wrwXVldO8zrtC-ByOG1efoa-RVaDD3DDc54OVRquwLvlojoZ_T"
+    },
+    {
+      "chance": 0.0126,
+      "data": "2026-02-02",
+      "id": "doc-150316377",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?sZQ2H9mcFavxJDllrDevkPRfghRABPK0or0dbDfsCFmoWPNJsNqWc5XEaDhmI_vWFLy5ZkU1vEEGzeqwb2tGM57Y4XdBs_7xzviO8Exh99fTFpNJS1_3gP3MGvp8GhF1"
+    },
+    {
+      "chance": 0.0203,
+      "data": "2026-02-02",
+      "id": "doc-150318603",
+      "orgao": "Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?sYlkl5kDBc9IdTtseP7cI3vq0yMa3N8Oy58fzz-tyVHsYpx8kxtjKvbJED4l7ebrVqCZd0E_1SzVu073w1FuohK9StZJ1v9IKySAIO4pvoUnd2OFN4TpBvZx_zY_tWUd"
+    },
+    {
+      "chance": 0.0169,
+      "data": "2026-02-02",
+      "id": "doc-150322770",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?XTXYHT0t6TH0JkJAHN7PYE5uCti3FuZsEvbkrFLQHnDtajpcBDtWQbZlHad6bZcFZZC4l5F2ifoNhGWskP8JrBIKzAeagEgWSJdvGkmW0IYX3_vFVVDTHEXBoXk6l0ZJ"
+    },
+    {
+      "chance": 0.0035,
+      "data": "2026-02-09",
+      "id": "doc-150328650",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?nvTArkvKmy6pfB6mFI4lYYFLi3FCRku-_bfHfFx5DeImaOjkgQCpuQ52KmHWwEK9uTAF80Y2478CQjEJQPmgmuxNPXUA4nxdmEa3oOfyn2QdpkFkir9hlvbUkGur468r"
+    },
+    {
+      "chance": 0.0169,
+      "data": "2026-02-02",
+      "id": "doc-150334239",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2z-zE_kfwadbRCj_dXvU0pCr4WBLSYFLp-q67S-DbJqZBOOS9Z1AZ0tzGVFjninpivPbHCS53NTnUeBeRvMjoEv2EQO9_PKJm7SSCz-Dy3qsVBeItqkPg137C1_NAmeo"
+    },
+    {
+      "chance": 0.0293,
+      "data": "2026-02-02",
+      "id": "doc-150334833",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LaYMoYfGzMKF0eCtywGbZnVc5OBDulENCIcTMWWRcpRhl6p577qG1AS_jJNqaeSPaAturXD6Db3U_-MUgYvIAvNgw0ozyxqwYSoC5QIiXFnjzdnPyyCQ2j41gSTxzhaC"
+    },
+    {
+      "chance": 0.0071,
+      "data": "2026-02-02",
+      "id": "doc-150335064",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?bETw78975qIDJZx1DZCLZ_d_f1mLdMnH0bbCXbaxBDqcqvUf6RhiPxT8eYEWD4MMMywai_52K-Z12bAihBVcI2MUH7xQHLoecZAUt_H1IAx9CZr71MLx9RgEGSxnXF0x"
+    },
+    {
+      "chance": 0.0117,
+      "data": "2026-02-02",
+      "id": "doc-150336269",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho autorizatório (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?NP8bMZP5Ux9xAqexasK8o3JvNY9-GRgLISb1PBndkZq9KHiKxacU6Lz8PbP2yz5UbEAUwCQbDwpTOfkN_Nr_kC3S69fNyiU4DPDezYyFGnz6MHM_wZ--BA3tEetfUROU"
+    },
+    {
+      "chance": 0.0064,
+      "data": "2026-02-02",
+      "id": "doc-150342016",
+      "orgao": "Secretaria Municipal de Segurança Urbana",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?rUUNm0oItfmPXq8QHxjCghQRClDAqJdGkb9j25V2pc2BBVfEbrwBqKx5CRaah4RYmzkQ_lEwbzexFnA9pzWDOoI-xLS2vs9wAHvLSbonOB6CH9baOgHU001CogRtIl65"
+    },
+    {
+      "chance": 0.0016,
+      "data": "2026-02-05",
+      "id": "doc-150345739",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?p9oSDSa5rVW1b0jRVHJE4e4tjR4E1KLIKmet5KXk0UpvdhewBfDxQmVW6WTQ-ZXwKCaKeB1zozWbooxbL2C9xcO48YdXw8rQ7MO7onjxNkNmKE1A2r3eafoig9uvUEF9"
+    },
+    {
+      "chance": 0.0086,
+      "data": "2026-02-03",
+      "id": "doc-150346229",
+      "orgao": "Secretaria Municipal de Cultura e Economia Criativa",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kQ9_zPeglIkoCOcSkkckZ6uCHEGK1ZIGItzqQ961dRLYahzBY7TYUDklP-JD9PM80nf8lFGIlqZdQwnCN5UFMP09bfmLBTbNP00huDeBoAlExhmRXwZK1g2hgn2ni8HT"
+    },
+    {
+      "chance": 0.0197,
+      "data": "2026-02-02",
+      "id": "doc-150346809",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?dyiJE_d5o5mPR9f2ootQdfzJ1hkkjStzsNettpB6IEDTxpeN3CuLdTc5X-zzfAdLZPhFHX6J2PQgElb9G6OmKV3PDQ3TiUxFYdf-YpvFLx-w-Pe4tyDx9xEiCC939oHu"
+    },
+    {
+      "chance": 0.0259,
+      "data": "2026-02-02",
+      "id": "doc-150348175",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Pauta",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ywoTpQLOsR9tv1LySx53lUsiezbBX08wGvy_dEaHxXekabq7hTWfZFlB9lX9cUlDcx-Ui6ZjPw_PNz7q0zUdvCpa42Y-Un3eJTgzUF3pgPQrzQwOq-38_qcv1Hn6mApV"
+    },
+    {
+      "chance": 0.0043,
+      "data": "2026-02-02",
+      "id": "doc-150352407",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?bnSFdiUlsnyYRXsA5sLfSAk6nRBnY0BW0T0QwCYz-ZhtN5NB-MhnXKBGm1xIiABZ0F9MH2D9iDMutSN2ZpXVtmhMuIsquRzRHjwzJLtEvYcfngHJavRzzwVtOpyMXW32"
+    },
+    {
+      "chance": 0.0052,
+      "data": "2026-02-13",
+      "id": "doc-150353797",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?k8PmkjIudAeNValuAkFHUou3jATcEfXyN5ahiR7Haq_CMpsHKZvL8vCVKLXHQfX3cZr0Q_IsQG2_A8kqY6wuiRJcHBdpX65xN76THkTl_0ZusgGgI0qmx9wBf_L0PWJM"
+    },
+    {
+      "chance": 0.0059,
+      "data": "2026-02-23",
+      "id": "doc-150354025",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?H62Pp9hwUnxjcz7bpI4FwYs4FCu2nqVTsrHpi0asuqdXCIIsNsVI-bpT27Rz3Y3ir7NQlOwIajW8mEuLadE7BkoEHQOm2WAfMNEr6oXver-ofppOC89_daQkqkLPX0yx"
+    },
+    {
+      "chance": 0.0022,
+      "data": "2026-02-23",
+      "id": "doc-150356268",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Nx7_4Jz96YoVzsLmRr8wDcK-Jz9psrIRD2xVe3kY35W7EP9xUKi2iRg5s5ZvbyAC0VJz4kkTBOBfSHYAFWT2EVjx6X4mZ_amI7Hwz4nYqqkwiSq7JV9lAkEcrtXl9SlC"
+    },
+    {
+      "chance": 0.0127,
+      "data": "2026-02-06",
+      "id": "doc-150362159",
+      "orgao": "Secretaria Municipal de Relações Internacionais",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xKXtYUgqAF1zZ3kbYUsLKPywo2ioGRO2bVelpRGPoK1fO7P_55qyBIB0a38hj9jiBlPIbAF2ZV4lehc4ERYBkoyOIdEumw8d_AnXF00IycdLlF46gdI6ZYAlw7KyV1dj"
+    },
+    {
+      "chance": 0.0011,
+      "data": "2026-02-02",
+      "id": "doc-150362507",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xYVL6Kr6YRtx8uvNA8MwGWqy1jSs02Xr78aGnJZSnRjB-rafGYMXdsau_WUVa9XduzIhV162H_z9N8-xOj7P9b--FfGom-5ocXORVaeMImKv581JFUuXdSmgF7bDq0NZ"
+    },
+    {
+      "chance": 0.0044,
+      "data": "2026-02-02",
+      "id": "doc-150363216",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wP1wlMRn5BVFh8TZ0rT_66ShktvMjtOgw9ZfcFhTl4VShMuYFcKFGaZ86vxkCTQIWO2J3j5nWEdVjGd1gN9cP6Zog_Rb7-ULb8_pupTssqpTmY-CeSWC1FcvOAGTKr0y"
+    },
+    {
+      "chance": 0.0032,
+      "data": "2026-02-02",
+      "id": "doc-150363947",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Título de Nomeação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?dcWPRI-f9QlEJMkIi6fVbeaZVzgvVsgGJI1SUtYNDqfsC8Ylb_vspKOncHXfROI_3_qSYkORT1l8pyj9mUzPvTRIMp37dOK-wPtfrziAwi-Ob9F9_j96RpzVPos2kztA"
+    },
+    {
+      "chance": 0.0053,
+      "data": "2026-02-02",
+      "id": "doc-150363969",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Título de Nomeação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?HFn40Nnf1LxXPXeh2T0B6UXjzY1GPLrKcq3qg9mhBlMyiKRcJzo3ksCItZB0lFTTzkvqQDcgpvPdpBG0GW6R8_g0LqTfogYAtH_u-lWvx45XtPwVeXPb7gnAdPiSdEtY"
+    },
+    {
+      "chance": 0.0074,
+      "data": "2026-02-02",
+      "id": "doc-150364059",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Título de Nomeação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?0A56W9oRITGi6Ow0sGJk29scygc8KiBuVdWO9AqEE_SkuirhXZo9viFcWDQjOe-1WH0g1N76qeorCKH-gqU8ENKTPmG2fVKR2ErxoulTAAKYVjDz08B3deCabPXENi5R"
+    },
+    {
+      "chance": 0.0059,
+      "data": "2026-02-02",
+      "id": "doc-150364120",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?dBBx9r3ZDevtmN8GdQm-95Ui8aK-1-LWpCy4M6NTFCzt4gcj-h6aT1A5LOEV2Z42rOvm2pmtOiSPNkOBzunoWtHgSeLglzPw0fgmK82iQOzfflDmOUeBkXeImk5Yrw00"
+    },
+    {
+      "chance": 0.0106,
+      "data": "2026-02-02",
+      "id": "doc-150364443",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Portaria do Chefe de Gabinete do Prefeito",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?gC1JMjYeD5d1f4g-EdfJjdSRF4xvvapsbziaMQAUBimEO249kxNQhZGH40ekIlX_C6j2RC2K3MXcz7wmyah8RJX-F1HySggaKzOeXdWb6-O4qvSpYDPGJILNpl90Obx3"
+    },
+    {
+      "chance": 0.0017,
+      "data": "2026-02-03",
+      "id": "doc-150373419",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?p8_pjMb69_QS5t92baTzaNjujkzbN48vVbPAbI2zBz5A8wyC3c3l3ziEGbjf5Dvfb2ogKlJRpvYx4b5PSYdaM2l8hBl9Q0gWauoM7zkJnJYWXEjIYef1ICGOomYvDE6N"
+    },
+    {
+      "chance": 0.0036,
+      "data": "2026-02-03",
+      "id": "doc-150375323",
+      "orgao": "Secretaria Municipal de Segurança Urbana",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?n_Ink1KZ-PqJuVdn48Em_4Egj1ylC3ALQC2lf_OnhOucYRlnLp4vn9eWH6hg_U6GGKImhOd_Eu4gr_UZKmY2nMiTzVTSZxk20qPv9GgG3oeZxu8Z06LuEL8GlyB95ofT"
+    },
+    {
+      "chance": 0.0037,
+      "data": "2026-02-18",
+      "id": "doc-150378374",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?EFe4MA_H8P_kMWQTBzhpAWvvEnC1EpRGFqS5v82NIM6VDWSL3HKQg1O6DBOy2VBwx0g2SfSzjJ8k2RKd11KkqkHtaI_dnIoc0bhVGoRMA9F2Fp6oorV2mylACcuPqMK2"
+    },
+    {
+      "chance": 0.0032,
+      "data": "2026-02-18",
+      "id": "doc-150381196",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?NTRiwTElQD6RGA8V7FLGV0tX0XY-xjzt_lxceGzU0piOnXSQF81HygtxoRaVWTyfbAi5PmnFKI27Tg_rZt2UAFd2zc4wZr82fgGk8pLwUa0PKc8eAF7i2STHA_1asRpl"
+    },
+    {
+      "chance": 0.0032,
+      "data": "2026-02-18",
+      "id": "doc-150382751",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?nm1niXSvSTu1Tm3s7db0Ll8lQgzorQRpPHXT4iezYe1dnL1jRoKGxXxXKvFowIbGuqsfLspO4VSe3USo8F-rRowD5cbIgOsrRe-pA88q37dMG6wynWEaGp5-OVOU9_8f"
+    },
+    {
+      "chance": 0.0031,
+      "data": "2026-02-04",
+      "id": "doc-150385821",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?SZ-MkoKx34hGntpRkQfjj4YedJw3FP--Gt-3CWw6vr0BTxRgVF3Ab7ibYRryMSNxeR9zGuENbZvJk6m7j2q5Xvc0loEkRza7BOsqztEkH--IFSxCFb2TJakaFeoEV7tZ"
+    },
+    {
+      "chance": 0.0195,
+      "data": "2026-02-03",
+      "id": "doc-150386374",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?HcZBCnZbXrvyvRoaEfHYFE70gnu6x5xJ4ptlxdxwC5rNHNbbdxEE14OnmfIpKbqic9B5HpL_cWaQgHAzEDtSIc3XD8tvSVHVyAVGnuhfFjzjAofESwNX9A394b70o1Ix"
+    },
+    {
+      "chance": 0.0041,
+      "data": "2026-02-03",
+      "id": "doc-150391604",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?yBa418p_cJpIY8khPm_zffDCqcALkKxSxGMNyimm0H-vk9DPbOw3aiHeWlUUXTunbDZSVswfEEczOAbXdraH5uGz08bW-y3CAFTcRTJdIM_VTuCM2dTYKEQN9zDbvsXy"
+    },
+    {
+      "chance": 0.0032,
+      "data": "2026-02-25",
+      "id": "doc-150394398",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?j3JHTfAkywP_xsCdLtEjre1J7qdUrcO2hAh1C3c2W8r_g2UtU5bX-nxpEx2ne4OYPC4DfLISYYPB7Gnhp42khqTEctct1WC2oY3_u9mgl3mk5IX5_OC7rruOXPn_RZzO"
+    },
+    {
+      "chance": 0.0017,
+      "data": "2026-02-05",
+      "id": "doc-150396351",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?FNnOfcPQ3NJwouy3ogTtOF2IZMoAVUtPv23ZyHY9QLXKqmzkNwzxsS9aGYxgpmzhQs2rHpNHkVBr5vnNvDaiFb6PDvBsaMj5u-cdoqvdq5detIenJR6FOhFwgM7pbFqu"
+    },
+    {
+      "chance": 0.0032,
+      "data": "2026-02-25",
+      "id": "doc-150398374",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?oL_HbL_bBYCe8J29CBO3Gn6w9vn-Me-Bkj6Fwzvh3K7qkeDj30q68HYl45-EOyF7MR12Zf7x-Cd4r_LN5d_lXKmXeWODtxkDKsD3Y9meO3r1btmFUIvqCc7DT0Ht1o-t"
+    },
+    {
+      "chance": 0.0032,
+      "data": "2026-02-25",
+      "id": "doc-150400834",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?4jrVmFKqacKo0Ix6Bi_b3S3G0Pk9AxNBb951TGOk3Gzu6k6I1Wf9Xdfd6lASsOcdAz7o_PlrW6dW6WA3bkSaNDBT8VNEGOiYb5NBGuJeWIfPXzR1Ky1X7pB9qE33AFwB"
+    },
+    {
+      "chance": 0.009,
+      "data": "2026-02-04",
+      "id": "doc-150400896",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wN32M7GAVs5r5tesBVVo1RQ0h8HQpGjVh5RztTZIXp7_YTm4YLn220t_s5CifcydN2BkxZh6TRJK8meIoyM2gHtUW-pWhKSZfz2vhxjzMLfOa9NPj-QTZFBEN1J0RBis"
+    },
+    {
+      "chance": 0.0092,
+      "data": "2026-02-04",
+      "id": "doc-150401902",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?KL6SsojncGsLT03q6aLLY0fyjXcQ75qbhsH6Pxdo41QMk_kSdjbEKUqZGEiUgGKMvzifxadnAu9H7vJ5U4eIu_x1JbB2-o75of1k0fvwhx34KYG0LruO1Is17nIXthLZ"
+    },
+    {
+      "chance": 0.006,
+      "data": "2026-02-04",
+      "id": "doc-150402219",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Vg1XOsvSTtbI6rPhCEPYcRNxc_l2l89-9mCfW8YMKuvrzGl5GDMhZVTcfy61bSOMfhcXijg-2QRr2uB5axQZe_uTV2zRerpZS_V41Qi1Uez0XmTjE8JI3JjYm5_4QC9Z"
+    },
+    {
+      "chance": 0.0078,
+      "data": "2026-02-04",
+      "id": "doc-150402826",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Sx8S0u3bLa4SLBjq6dtODLJe3qMCpM1NbQRnFMtkzwfQ9xL7s_3WXa6yG-vYkhgL9ywzp6o547-xuZOuLuY3pal2t69v_-7grNeqe7EUfPbh0xDmDZ7LM3qFgbaj4tek"
+    },
+    {
+      "chance": 0.0051,
+      "data": "2026-02-04",
+      "id": "doc-150403387",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?W_J-NXxItNKxvsZkb-gyLK0XTYU4mkiuztwObUu6q37OU6mSh08y5j6hoCgnsAptyN4xdwO0BeEFLCDB3tSerywMRxPhoPKZjE-bpRHJ9V-L5ALoI7AETNX277uS9Vl_"
+    },
+    {
+      "chance": 0.0023,
+      "data": "2026-02-03",
+      "id": "doc-150403403",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?RqhjwdAeDoUOb5IKnCxdKYCRwo3pYILslLhP_RvlOlFwtmYmpZ8L8bOE0qlOQ9_4QFm6eE81RFWzfFf2SMu-M6pi-vQod0x1_u-iySOio0RhwHkQ6-_sPk-zZ_x1aSms"
+    },
+    {
+      "chance": 0.0044,
+      "data": "2026-02-04",
+      "id": "doc-150403855",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?zM67s9F-tN_WU_QjwwewvJhaDyAsWv-2rRXxgseol6WsvmB_6o2zxBJlx6NrLuFK17YLFFdk4YNKEOBFvjeeBAg6IfplVZDLbX43PjQPc_HcEGsVW9eKW4dxWpnA9A1O"
+    },
+    {
+      "chance": 0.0081,
+      "data": "2026-02-04",
+      "id": "doc-150404084",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?55tnsjwHb6NrBeLJ7XVJobd6urCs_cPHln3qGf5CqOcPo-LGHKdpsizejeHYwiDgJ4pDsA7INwDmqDF0l44QxpAFCyNA7MtXzA6OB-h7EZjzWBveoc75zfdNhneaZy-C"
+    },
+    {
+      "chance": 0.0032,
+      "data": "2026-02-25",
+      "id": "doc-150404983",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?cOCYNVEKpbkwH1XGQTGn-HnPfwBQiEHkPQYbJdj7d1FN5J0hrMGEOBINmxulOV3GnB73a6A8uwDzUjYgX20F43rTl99HigybWQT5pnBExc1rN5Dx0vE-SE9vUkt3UrBw"
+    },
+    {
+      "chance": 0.0039,
+      "data": "2026-02-25",
+      "id": "doc-150406211",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?hrd8OCvzt87hOH35uTQhCuGHtjuylKJE4P9VLvcGvw6hcuOW9AZczwx8kfk5RR6PkIsJazo1v_-DMSXRY8JVZGtSH6HaXpER98XRdb2vjsPdmP08BOQEBfddsT8z3J0u"
+    },
+    {
+      "chance": 0.005,
+      "data": "2026-02-04",
+      "id": "doc-150406946",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-eRCTSxxldOv0uFI4xgsbMUYvu1jHtLDLgZo-K238Ul13ZiBZ67YBBq-lczvWHnIrhCZlqXNRTJo0posLdPk8IRj1i_M0YG6CLDIkofyI3PReRXJ2oBIuAc357AfLsn8"
+    },
+    {
+      "chance": 0.0104,
+      "data": "2026-02-04",
+      "id": "doc-150407423",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BF1T2-xw7W9i6IyepYujX3RnsGOxqEIWamEENFHuUgcIMkbxCEMg45ep-kA69GJCy3ieVb5UbPR14M3d8uozWbBcMAiYWY4qj28cYzExcjwF7iAlBOjkTs-NbrogQ7gz"
+    },
+    {
+      "chance": 0.0041,
+      "data": "2026-02-04",
+      "id": "doc-150407708",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kcr-4dgEJ6Cmxeg70OVY-W9uDLlCGy8unMiUJPHwfjEAz_J2_8VuR4V_qUgiU8ZX0CCnuEWQzx3afETQtTDEN8xKlC-oWEBSeSKE1EvBgl5DpZNm9z4tFJvBfQyQ4A9y"
+    },
+    {
+      "chance": 0.006,
+      "data": "2026-02-04",
+      "id": "doc-150408300",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Aa5JAecjN-zPAI9dRDT2n7BYRQOuPaKXR1owC_zCb4qzmEiKtQYtgJ_fTGMRiliPsoYn8Au6xv18gdS4wqiljjxDb23lkVmcGO26_bQqBNoC2ctuRxpGGiQW5Uuvb2rO"
+    },
+    {
+      "chance": 0.0008,
+      "data": "2026-02-09",
+      "id": "doc-150408410",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZVi8RnpcGcONzAk67A_Sipoc7adbvjlSkXa8eeaijz6VTQu8tEPXjT9LjtWMQRQTvuCJO8kWsj4I3aNIAtC8EAa_0_UEHwVn78TOHeOCC3DyQNFquVQXyTVQBKLSrS_u"
+    },
+    {
+      "chance": 0.0052,
+      "data": "2026-02-04",
+      "id": "doc-150409127",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?652xujGpRXzjkX1mGW-5GWDNicPAsrDFX4JuOa0E4aZCad-Vi-Y6gP4qJt60pm2shrtp2Q2wtvvonTQJeEXT1NPUnwNFCbW08hDBwE5PaHyGpP2G3dlJYbs4dh1iQnHJ"
+    },
+    {
+      "chance": 0.0054,
+      "data": "2026-02-04",
+      "id": "doc-150409412",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-3krFTSCjcUiE2oNwpOIy3e_zfJVyGnW1ZAdUVif8lFBPygNd7rWe7kApoMnLyUQn8Af0Ujx73ASd3wBoEjo8nFrQbUEIB9Pu7EM932A-fVW0rgTe0NsEf4DzCYtOqSp"
+    },
+    {
+      "chance": 0.0066,
+      "data": "2026-02-04",
+      "id": "doc-150409680",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?RGCIVN1fu9ZBvV0yRQ78fpG3HFQYjAzy1ujPIS3lZeMp9rGxnSSY4S65zqf5n5LlqCnyb04LYTv4WoiwclGWgplx26RkqFludwXeap0DYUQGg_Dw_bsTjkVBfme0AwA4"
+    },
+    {
+      "chance": 0.0145,
+      "data": "2026-02-03",
+      "id": "doc-150412167",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho autorizatório (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LTMoSafixp-ACGk03E9sjo3EtHon2i7vVm-6Lcn4ofAl4ODpOq_W2gKYwnnbUmbgaHgo0kjdzUbe7zWfP_Ww2zCVaO9J3tYuN_TJuavwa8gZ7Z7ofxiMOShK4KQt73rN"
+    },
+    {
+      "chance": 0.0043,
+      "data": "2026-02-20",
+      "id": "doc-150413941",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?KA9yL4CS4c5ZZcQuZLHESSyX7IE4lJXQyeup8E1LDwMTPz9eXGrn5GqgRZkDsAS865vMaOpnLkc61btlNQwmieWCPqgD46E7RQqP0v1INKEoktx3vkAU1i04ADwNtsMi"
+    },
+    {
+      "chance": 0.0026,
+      "data": "2026-02-10",
+      "id": "doc-150415625",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?QT3v8cm20eKDzf3o5h0PfKhewJ5tqF2Z2m5GmF-G_oppcnQ6qveptP94v5CvJyMhdCL3h2H7UZ2eV8LGwCHkj24tB_xF47PekMZ1azohegXgB9qGMHQHPYeapXSXzDYg"
+    },
+    {
+      "chance": 0.0024,
+      "data": "2026-02-20",
+      "id": "doc-150418571",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?omxnSStRrUKrGDmFNmDOI54LHKKMyDmxjXwbbB9AVHwYx7Xw6PVKGSlkzewbZXd0ScrKd6Ct_ixG0hS0ryFb6yc7Q9DMTJK45yK4EztQZPsFVZiq8SOwxE3X4E3Phtoq"
+    },
+    {
+      "chance": 0.0035,
+      "data": "2026-02-25",
+      "id": "doc-150421240",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wHp0aMlNNOafmRWWjTA9GawEBhgQn_WKYAP0bZ8wbaVXObFLyWJobGC_TF89zFKDI99zC5P5GAo0n0fsNVW10BbR6jH5dz11Jw0gSXBKhm0QSlktteGEfo0Eqjd3WtQJ"
+    },
+    {
+      "chance": 0.0068,
+      "data": "2026-02-03",
+      "id": "doc-150423010",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?PolmHKCfJPmH0e7CUBqCZ2GS1oLA54fLv5KzMOD29mtEue4_dS8GFIUDV8cdMXFU_N3gMErGmKgb5J2H_N3eIr54C-JHl6bRqBh_seAMxfufIE2ODu5z8E2Uw7zHOZOe"
+    },
+    {
+      "chance": 0.0032,
+      "data": "2026-02-20",
+      "id": "doc-150427936",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?MXTe020kOf5FaMifjVJS-8a27YcLobvb2HvshTfnqviM7prDX2xucu-84iBTYtMCd4xXkwO-xwdH8CrlTPX8b89XPHxfOJjjBuQ11mVGcOg6r_YDJcc3w9lFTN8Txtkz"
+    },
+    {
+      "chance": 0.0089,
+      "data": "2026-02-03",
+      "id": "doc-150429022",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?XiKLP_0g1RFMMm6KSYzS8ECPNNBE6yOVwjSmzz2Q9FQ7Epjnd037-1v-ZEGm104VYPdbM1X3EhYKM5RODYinenOCFcgPi8a2EKKWA0JP_4viyfKseGNPSQs-hDJ5NMYO"
+    },
+    {
+      "chance": 0.0049,
+      "data": "2026-02-20",
+      "id": "doc-150429682",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2_46VqnidabalP_K2ndM-PwL6JCqmFjHlHDriW28H4CNObJejmHNklvgUj652XkYVidmA_dg5GD3V6aKAwqj6hjRwgxrPje2Vfvi4w74kZVulSy62tolVF7t_CT4xUbc"
+    },
+    {
+      "chance": 0.0035,
+      "data": "2026-02-25",
+      "id": "doc-150430063",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?iFSBYkYlycsPc---fDhWjDIYkICcKSjJbwFn4Rr-exvNXCMH_wY0MrHIwL0uRrX5vH7Z5VDqvBi9laiC3ndELN5wT8trAVagoay-qidXV3dE5RpmmZ4iOmtVMv6UNfLq"
+    },
+    {
+      "chance": 0.0027,
+      "data": "2026-02-20",
+      "id": "doc-150430184",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?vDvZFgVEYaVirsgKha0XwC1wp4H1HT3FtYLEwF0Xzj6P8twTwfbfuGV8MaHmtDwvJCP8Ob2DvLOAPAhRDDfQmAMWxGzgPjW7pI-QHNx3OcxIjvr4kC5RH_-3vkphuBTO"
+    },
+    {
+      "chance": 0.0038,
+      "data": "2026-02-04",
+      "id": "doc-150431662",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?IVJv25AcdcNIkLEPGTpyfaw6Gz7BLXznJeER0c6klEBiGCnG0UaMmRBNsj_hP62eHsfXQEbQEntOShPk62ysmbVYFfSZ91z7Ikcpnto_BVKcmguuoiinK9RHNQBAtF_T"
+    },
+    {
+      "chance": 0.0096,
+      "data": "2026-02-04",
+      "id": "doc-150431984",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?klqawq-yYBAMVhe9B6Q8qLqQ_f5Oo9bB6icd8aBB_teDC46jMAiozJfFOKTrUq7_dJSmg-WFNttkRhp-rtcSU0V28NVx4LgtssnZ6kkQ2HUhBWNllHI-CSTCO0EVIBCo"
+    },
+    {
+      "chance": 0.0082,
+      "data": "2026-02-04",
+      "id": "doc-150432162",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?W45Y3KI5nicoZf_9YAY5PpXoAxEiTs8unfn5vSlIgO_gnsSeEbDdSHzQbpEkyaSyvHNqngC8GVvJkaJzowKnPIG5mtmJ5YRdbdbv0qAEyJrWZq-50bKDi_V5EUZ4O_Uf"
+    },
+    {
+      "chance": 0.0038,
+      "data": "2026-02-04",
+      "id": "doc-150433031",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JNg5Idlq6Ch0Ek5jXk7ZmY44uvcQdaEyCGOQtp2AyYiq9NWi0Q3p53A1hXS6PFnH9CfhDvLq-a4fqXtlDDrFLbO8c83Ch6GwEpA8ByeoNIpuReuF_84oPG6Jh_4WT6c9"
+    },
+    {
+      "chance": 0.0035,
+      "data": "2026-02-25",
+      "id": "doc-150433142",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?IYUgGgwedvsrL0rSY1s4d51GSNO4EFwF3iBdICZpnnKNVn7YwWIAg2_ANsl2BRiSE0mne41QeHa7FLzr2G-hwqWZYFQ0cfeYGRsH8RhJTNyKe_nZqmuuMc1u7p9oiUIl"
+    },
+    {
+      "chance": 0.0055,
+      "data": "2026-02-04",
+      "id": "doc-150433401",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZM1b8CzfnfBzRPnbUb0l-wBa-T09nIJb9-stY-ZfqWfFIcJoRmK2e3L55SgEOtKo0jGzC58Zb3Mosww32Ke2d23D5q-hmxUyFYfF-er961ERdMJhtxLN5Q51M7G77azb"
+    },
+    {
+      "chance": 0.0094,
+      "data": "2026-02-04",
+      "id": "doc-150433731",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?oueoVe9fUAR8JCyNBPe4eKRaqNIxRqBqCApFKx8O7nF9ORWD9k61pAQDaeOuuxad76vcxp4bKZSAldo0hwj8nAsbesBn6bT_DJzNLjytpjATmzxxQyFtab5hjQ6Muqaz"
+    },
+    {
+      "chance": 0.0063,
+      "data": "2026-02-04",
+      "id": "doc-150433978",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?W9dGM780QRV84QYti1Gj78muJbzJFCzAfLx-AjY_bBeLpf4pBaWYQCZl8PZy34dVPCb3LP93PTWEfBj1nEt0ttezrgK9-dRV9-ibGn44FU5vIFRdoZR-8C-E41zhKeTu"
+    },
+    {
+      "chance": 0.0095,
+      "data": "2026-02-04",
+      "id": "doc-150434340",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?uISJd41a1t987k6v-ewLblVjWbG_8XAj8OOTcBO0AGDqPUeZcK9S3DsU76YyH_E3n3tLAvNIJXsLjFyv_-AmKP4sVfOzgQWMQxmcdmbGhdnb3bNvVFQtWVfDL39bK5LZ"
+    },
+    {
+      "chance": 0.0049,
+      "data": "2026-02-04",
+      "id": "doc-150434699",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?D2Z7tAXmJvPhm_pnwhT8vbmwByD3YByiiPEp_7TLauwi5y_VebutX9uvGDFI6eno8mieWavmmx2puWY4RH0M0tl5_lKCXMiBJNAHso2LXnZ-rgNMOEaicQX-xfTBh0-q"
+    },
+    {
+      "chance": 0.009,
+      "data": "2026-02-04",
+      "id": "doc-150435038",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Lf0-H-MQ6e9saDlFCKTenjmtatwhSNzFkdchqWOFHM5h2USKpfhhl-7dXxE7JJh4GXXyajtWvUpt67meI2TcJ6z3_soS7AuZJEG9zFwrRewE823gNW8fiARBEfSrGz2v"
+    },
+    {
+      "chance": 0.0061,
+      "data": "2026-02-04",
+      "id": "doc-150435338",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?tFoq3AAFhg7ik0AN2bNZ_MDsYwTPjAQNP0549ZJOAxBPc6JibwI2yIjWchoe94diVDzpNFlP1oHAmAH5-hImpMWsvqtPP3heRl7dkMx4XhIGvd4Sj-OiTDSegThNxR7g"
+    },
+    {
+      "chance": 0.0069,
+      "data": "2026-02-04",
+      "id": "doc-150435619",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?eAhSk2HuDDDkSiCaGtQegCpJ-qh7RnUvsKLGQv6SD_ehPUEuQVej9JmKSO1FlLolVtAwh1KZEV34kVzssSrRAhmGqCSaKGQE1PccUpiLVot_CVnH-56f9T_PcC9Ny_Ji"
+    },
+    {
+      "chance": 0.0079,
+      "data": "2026-02-04",
+      "id": "doc-150435903",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Y5mmcl8Z8UgmOMTkoaWcqAjGrvYuSdJRwv-j1PDYqWTTvAdjYyRgpx_8hy3DAhZ0eWr1-nNxPcIhEyF1VAundM1Z3rXtrWIWanTTqmkYwJCpIVlGcut8_7TPE9wIAab0"
+    },
+    {
+      "chance": 0.0058,
+      "data": "2026-02-04",
+      "id": "doc-150436175",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?lxJUST2bf0Vje0AxDKxfPNgc5skZcs2dq1HtvB78VVdWxI1xlgC0r_61R8QR0U_M7e6FwFMXTqnwSJ9aJnTeGuFcp0sv4YyfXePQxaK9EfJqT7DC3Luw8TnirtWx2a34"
+    },
+    {
+      "chance": 0.0067,
+      "data": "2026-02-04",
+      "id": "doc-150437012",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?pf2jYAclqg0nAYdlwdIbF_3PHNubwaEpoIZQMA6UufheYCbhdmnra6-FQdxV9CZ8CEAvpGfaZRkOSYOeBLIsKcyoWbNyo03pNawNo9x2netXCJTsWigrxsgksQDdzqyp"
+    },
+    {
+      "chance": 0.0154,
+      "data": "2026-02-03",
+      "id": "doc-150437535",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?X5TQxxnqlU46LAEf5QbN-Q5urrFJlzUXQRHS9xh7Zw3c6iwzgmp0ZBM3DVYgV4BqxmlkfD5S34mzy8_pTxGVODs8sWUDkeHu4Jp5Hu-IxitX_EHS6zGHg8EWEoAb-W4K"
+    },
+    {
+      "chance": 0.0065,
+      "data": "2026-02-06",
+      "id": "doc-150437635",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?MDqjiOMm-bsTCFcVJdL0WTp5DGXbaEeYDY0rXGIyMgjRq_dsrKlat7zf1H4G0gZ9Jw2B0JpicSt5OAFywWeI2234VnRDsFeUzOyeYCnmOmedKRIMaUPkBuAcANoPp9SA"
+    },
+    {
+      "chance": 0.0072,
+      "data": "2026-02-04",
+      "id": "doc-150437843",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?8k9MbAQz1crs8aCrvxpUdswUaKXExlkBZxR7oeyWLFp2mENJt-0ek-YFYoFW2ECWIFic0LqCCwLjhgJNtVtV2G6cPwMAZ8Y5o7Lg5XnAHnZ1mbywIEBYgB9sqtt5EAI1"
+    },
+    {
+      "chance": 0.0053,
+      "data": "2026-02-04",
+      "id": "doc-150438046",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ngGfCwt-Vz9G8U6Qdyvgzomhiw1t91zPm2b24f7Ck493OyaE1vcVdNBl3STqyuyR1rSqqdt_bj14gacDasF6OkbOX4tKS4MU8pGvPVXECNgpLJhndrBFRVhMAOqRSlen"
+    },
+    {
+      "chance": 0.0037,
+      "data": "2026-02-12",
+      "id": "doc-150438070",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?MQeZMc2lKGhuNVMIf-TytBXrBEvogxVAR3Ket5RCby8jX_hZL5XunC3EvcjZlwOa6jM53_610pq0GiFAGAbQI9_hVbdfdpudb-Hq-SjUUiPPNstxHpVBpO6O-6z2WecO"
+    },
+    {
+      "chance": 0.0049,
+      "data": "2026-02-04",
+      "id": "doc-150438300",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?hxVeg5sqrhiROwx2n4UHQZlOwnr76boReENoIK0IQvcihRAt47HX4lx_Z62f6BYOYeLh3tKQkd-QwUx0XLVsRaiCfnZLjPldEi6hhRH4e9-VH5cBIc0p99p90vAtdyax"
+    },
+    {
+      "chance": 0.0037,
+      "data": "2026-02-13",
+      "id": "doc-150438395",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?lybLobMmPZX0Jk8f1YxEhKYtlMnitENsSUeTs6NtGOUbyQlxDo8hgOpZVR8bGhKAEbO2OQIRiOQd_d63G-00UXAYe6RUxPiAI_c28ltNpyKfmQ3pkKzNGMRVv5EraPN1"
+    },
+    {
+      "chance": 0.004,
+      "data": "2026-02-04",
+      "id": "doc-150438547",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?_urY_NcjoKM3qBiSo1-oSj4GQx_LdkvnPIlIA1NqQj92PZNF-tN18yiusCJHAl_xUtlXTgCf_4iHK0aAeDs53WAESVdTcWTcxaD5ikDQFLf283VCX93biS8UZCxPActX"
+    },
+    {
+      "chance": 0.0038,
+      "data": "2026-02-13",
+      "id": "doc-150438563",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?hPzIlwpjzbN-P8dHPlGwZJ-NqGywuweGl4zYsGemNRHrlhQfnP8ndf8WmamnY0fXzZ0Lc8hwjLJ3qZ106yl7ZXgWjX7XWSDXDa9CEvPBbVe1XjnCkMm7APmTXoXSUuXy"
+    },
+    {
+      "chance": 0.0047,
+      "data": "2026-02-04",
+      "id": "doc-150438791",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZI6WsJKHuOhOGy0XWXMjyhQz7tSPVDpF35EvGkkirQHwCcLdpa9wlIZ2vIdU4-_1tkIN9r0ifnFO_4RA52kvN5FacMM2uCK-41H1whdsgv-qD5aruQccUGOA-pLnKX0s"
+    },
+    {
+      "chance": 0.006,
+      "data": "2026-02-04",
+      "id": "doc-150439095",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?vd0vDZ7Vomn3kvztFn9EnS9tlc3lKq_S2N6YreRj8leP0WZvumieBokzzZnyoJ9f40bLmLRmsL9aZuY8BFDjjnvxlcCLIVwsF9w84h_IAkA_pdXfNAUc-ShCrq1VFJ_z"
+    },
+    {
+      "chance": 0.0075,
+      "data": "2026-02-04",
+      "id": "doc-150439318",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?tfQ4Yvb1rZZdG5ACZOLZfYwUCM01kbYFqL1-9ri1e6hCt_HgZRkoK56sxNqi8DHnEQEftKKvJ3o-JMFWnnlugGaBrCnpvXzxXPTT4FLemkRlDcmNIadMMX3tfKtC5nGZ"
+    },
+    {
+      "chance": 0.0059,
+      "data": "2026-02-04",
+      "id": "doc-150439584",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?SSs3ckYo6eZtrRmJCU-Wv1Ikc-xpGZclSQJh_0RF09m5EwU-QX5ZlssNi_itVpdcn-MmhnPlDOSmUyVi_P6UpXfwcvY0NDbDfv4s-LeUFO-4LvIolJvhXYjkoP945s4O"
+    },
+    {
+      "chance": 0.0047,
+      "data": "2026-02-04",
+      "id": "doc-150439877",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?g51exTYaP0lr169e6QZb5DU6rWh5oZ9gIOo9fCXy4JEhKQwB3r4K8GjDUiWqrKAQLiJTu2lO6svDEVTE9AHUCU_6r7cuUKIQo1wu3HYXLsWh9BxU2x2TDa6IKVHwkWVV"
+    },
+    {
+      "chance": 0.0101,
+      "data": "2026-02-05",
+      "id": "doc-150441289",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BuP81lwUu1gHx7CulhraNppabFtTxQBA42JzhDsInRZHchhvuLbiqfc5TSCEI9kKepSoiBQORMUlC3pAxZXuo2c869FoOG_VJX43jhoymM5Hfa4i3u1XVyYdxaTlI9Ow"
+    },
+    {
+      "chance": 0.0032,
+      "data": "2026-02-04",
+      "id": "doc-150441939",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?oPCRdVQNgFaNEpV5n9Xryak6gEmxxLwpo4TM73hZCZtQ5r-R4D-Tr9GG1vRMRSjyPtmIUMwtltbWu53OBQYRx2gLNZ-7UMQ-c5__Nq3XTWXqcoxRAMpk-T4GPlDbEvw9"
+    },
+    {
+      "chance": 0.0058,
+      "data": "2026-02-04",
+      "id": "doc-150448303",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?fO9ywEtdbWBuDjT0-ickPkD6ypa3BCZ2Kxfnf3Omsds1HwWDqVxUAaYXFLh00oNV6m3FYnU6UDJG3OLOKJQfvJtNOsbFNxjVh5AOSSQAmvbzI8qKAQXHhFfbSOkQXdj7"
+    },
+    {
+      "chance": 0.0054,
+      "data": "2026-02-04",
+      "id": "doc-150448810",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Bf41amuq-MgTw0ncfudSRU2Rut38DZ13z7gUa2hoPembpZp3i2FBihLFEXnMrlEMvf7cW6I6itd6GayO4IIU-obYEvkpmaFGSi3eLmDuLn6Wv9Bbrp51UUoICcURDfJI"
+    },
+    {
+      "chance": 0.0018,
+      "data": "2026-02-04",
+      "id": "doc-150462866",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Q0uBOysgP99UR0L1fu8Byrz9dv-Wt-azuruVrZxzlvGlVIKvuLDBR0RVo0irGh4iYZPTliPFeciG714KaNudNTKaw5FUc-cDSf3qwbhZC3VKFxjgUr7tbDQ1FggIZybM"
+    },
+    {
+      "chance": 0.0044,
+      "data": "2026-02-10",
+      "id": "doc-150462982",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?AZCBnizgP8e3rL0U2hLpM-42EgGwE0PsDA3CXFTf7QDlMCm9-4Nyx7c8IyU42gsiUK2DRpfLva4zE1I-M9Qjkz8boh09hhSL0DTCMgdnlEtjcx2QhwqyeOLu0S6LmHzl"
+    },
+    {
+      "chance": 0.0016,
+      "data": "2026-02-04",
+      "id": "doc-150463300",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?YHdL7i7Z4jV8WDok2Hm5itqbKS-eJ784NB_vkSgorNq0sN0Xl23iIg3GeQcQyteEvBr87EZfckLpVmWDRx4hAfToD_L0ziiiI8URpBVdAm5yqpcuHCmlFsCojuyma7D2"
+    },
+    {
+      "chance": 0.0031,
+      "data": "2026-02-04",
+      "id": "doc-150463926",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BlnxHkVFeGiQ96kLEn6z_SoFznDmddgEX7tL1NDOV54e7ipZJ_ZYGqQY2oNrjMY7L_Qi3RghBnNI1fR_8JLsjFdxynsHkl5kfF0YB5I9LvJLk_KeYqe77bMDVlZhOKeJ"
+    },
+    {
+      "chance": 0.0029,
+      "data": "2026-02-04",
+      "id": "doc-150464322",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?V-kMqXrhM9Ii9ObiRn46lXGRWGTB4OpDQFiKW4OMhLQqkG8HnIWi1EFmCdfHkc0lcc0TNdK045F_VZXYVbXbFOGeTgcKOi5KLMjMSiJttdwtyH3v9-IYpvJ-5Tgnf9dS"
+    },
+    {
+      "chance": 0.0011,
+      "data": "2026-02-09",
+      "id": "doc-150465181",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?syURAuqVRa3feTa0baGK7-W2FBsiTFsPYjZUEO2tQiRUxz0JAp8K8wsNxucvSY6sCT7xKwp7nicl0M4KHrTTdQY4CkehrrKejiQTVUEEOU6y8fEuGe6RFJgFuK0I8G_d"
+    },
+    {
+      "chance": 0.0022,
+      "data": "2026-02-09",
+      "id": "doc-150471806",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?dZF4DsHSltdnrSIYDUUAaQ9yxmA5SrN6tRu8IfOQwJ9QEhe7h9ZpD-Aup69LUEVImaFF0Rn9gTOZ5rfvuR4avy18RSFSriRyVoKcvZY8Gzb502ut_sFuFN0CTz_I703U"
+    },
+    {
+      "chance": 0.0007,
+      "data": "2026-02-09",
+      "id": "doc-150472511",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?lMssTr8GIlYfSIlpOkDN7OHoa9xjwvdByW9vEuiGVpfg422nr0Pm4s6MJQguiqmtxaXQBkx1i-CgItsCm8w3p-ijS5asdQU7pmN8bMuIrEw1DsuZr_tfpofIIxz95wil"
+    },
+    {
+      "chance": 0.0024,
+      "data": "2026-02-05",
+      "id": "doc-150477416",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xNV5ALIC1XbwTUN1FgwNDHCDfKBfynooE945_zCMHcAZyA9BXSnQhgd2ceE3R-LwB4Lie-tSxqu1IAvwOQ9q5E206MGwhhAQKQKaMRfkTQZFFmnQIdxc8Rg1RgfAId3V"
+    },
+    {
+      "chance": 0.0035,
+      "data": "2026-02-25",
+      "id": "doc-150478915",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kwc7K-_XMmtzpEUSzviGT1eGLCFe_2BsPvtzDFd0anW0ACpoSbOjJHzxE2jN1xJN8rbMlVcKi2agvcj8sWWR2c-dyK2pRdZkAoc77lsCK5Zo2JAYQfMhQBHXr42f8opi"
+    },
+    {
+      "chance": 0.0153,
+      "data": "2026-02-04",
+      "id": "doc-150480743",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wGkk_92_0R4nIe7FGuQpgRqTFMRURL1XQ0N3oFHtpvTjt9bhfx9vCnrum7-fS-o_yF0OauF-aWSYSWs-WVJN42BMKF_8gGXc94PcxxS-e8Hc-Nrbbw-WfCFYsmcKm5Z0"
+    },
+    {
+      "chance": 0.0133,
+      "data": "2026-02-04",
+      "id": "doc-150488465",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho autorizatório (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?nBzq-64GJuxhUZkrflksgW3SumgYlo4NTQhVXsVkSLD7gS9QUFd46OsjcZcQ-5s8hnUxx1skz6t9YwwZ_grG7G-SZbtYeRG3FP23NrjSqv7i8Tj0zI2SFds_zQS4RsBo"
+    },
+    {
+      "chance": 0.0025,
+      "data": "2026-02-04",
+      "id": "doc-150490914",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?YYZv536mHVFt3pWdmwMdot1fM5Sz0SxtMI9Kf4iCB4dhh8W6wqXqvGl8aiTn1ryWeQCjPGmw6W4o7bMjww4nM5vCWv2-MB5lcAuwocaaA0_NZdbnKDme-2BYCtLuhQ7N"
+    },
+    {
+      "chance": 0.0018,
+      "data": "2026-02-09",
+      "id": "doc-150491569",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?V6Qjh1hgFH5GZ_tFyq2MoDbOND5ow97-oz94hwIThFoedn90pFTGVAlWLKVSR9uUUmG4KMbIHgAQrzJ0jUabZQPfOJzAEe9ut-eQ7w3zSmg_YX7Uvwrpl8s1PleGiL7F"
+    },
+    {
+      "chance": 0.0011,
+      "data": "2026-02-09",
+      "id": "doc-150492317",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JqEsHwWmy3tbNQeXeLhWybHuZweiGFoYlOwAdU-GbyCOLX0Z-7_hWMxQdJxR6Ay-4eej02aLqrSzxRBV3ZBexc5q1h5BgJaj-GBd0nRr2iOOeXHPB3tpwa2LphfW6A-f"
+    },
+    {
+      "chance": 0.0143,
+      "data": "2026-02-04",
+      "id": "doc-150493142",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho autorizatório (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?IlSPJvEEo7vDcNSpLX2eqGdwICzhoCvi_sO5heJhKPQyrE_Sx7hKI1LY9Nfh24h6YtOoNyim73XVBN1DxZ9bvPn5qyY3tkCoSeYDZt42SGGQUXryxrLEpnOr-xBaYMVp"
+    },
+    {
+      "chance": 0.0133,
+      "data": "2026-02-04",
+      "id": "doc-150493290",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho autorizatório (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?E2YZ4qy3jP6MO6nmke1mGi-nuChPdyGm98rnaE3xhTKSgUFAcv2KGsMmmHtlEN3t7mkmFBfQkqLircDa8BA7fMp9e6IPfUDWIBU0GpQInxT-SPomFQ_O7kVbx_od6Llx"
+    },
+    {
+      "chance": 0.0282,
+      "data": "2026-02-04",
+      "id": "doc-150494383",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Outras (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?R3s7bIrgkuXCJZzq_OCpG5TL3imeoqZS9f6HaW5raWLislGhakPk0teC_VMJcyW7zcvOuEp0STpiEeXsGUiyQKHksBJxkgAAuyjigJhScbXwVPFuFuAZf8MMPXEqYq-9"
+    },
+    {
+      "chance": 0.0008,
+      "data": "2026-02-09",
+      "id": "doc-150495670",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?awsyMks7xVbpl3S6P9g1gvHR5vd5DnPym6ZX3sq56XSMs03azWv1pi4fOkQMCu7dYcSUtnTpOH5hRt0sQWeZFmT_wGqDwwAXDyiGjm4JQLa9WoZYG982mqZvfLdi0Hle"
+    },
+    {
+      "chance": 0.0023,
+      "data": "2026-02-09",
+      "id": "doc-150496178",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JSubx2ZAnX573nkeUN9y7N_EEjyyAI3Y3d9Q-cPxWI44bQ6MUys-zQOZAA01wBiQVtICuetMB73tiYzjRPQpbxJyWr6-ir3kgAik6c8NNhUxsb9ixCNT1lqK0ZXVkHlW"
+    },
+    {
+      "chance": 0.0151,
+      "data": "2026-02-04",
+      "id": "doc-150502979",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho autorizatório (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?j3ADAsEFRmBB9aooV8YHnynZVrivxRdAE13OraLx_9upBSfOnAVN5GCRva0JRCbmXVQqYw6NHL2ICYZuLQZcnA2c2I40V_VoOCp9aChe4ct-HhtbQ1WkuirGt6CkUiGF"
+    },
+    {
+      "chance": 0.0225,
+      "data": "2026-02-04",
+      "id": "doc-150504232",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?bzoYl-OmrTjhQzeohc-k2zdfYVvZ8_OY37yz2f7Lj-IjkKw6sacY9jE8TBVwdQuETn4viD23a-bzd4-iSC_QaxA_sfON0wHpcTH1WO-CD8pd_UX_TWfUo4_rmVV1UFfE"
+    },
+    {
+      "chance": 0.0031,
+      "data": "2026-02-04",
+      "id": "doc-150504840",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?urjSyNQEZDp1CInCkI3BurwEkUK9KRY3blCdCEhUhFqZ5xqr2yAWV9sj7JbUZXBJuIA_PrukqqEPcSvCjLrRtFIyTTAMe1FbsQYtBs5yzi_d8ca_6zIDVzF416T--KlK"
+    },
+    {
+      "chance": 0.0089,
+      "data": "2026-02-06",
+      "id": "doc-150508622",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?0KenWJYeIimj55HCSUt6iaAGjEJOiHpM300IYmCE_p4kK3-qMbndo8-LWgYyUD9XzERZJQJC1OuRx5hHhudw-7pzq9zKZfEFelHier1pYHNVrG8raHCt1nKvatAMQH5i"
+    },
+    {
+      "chance": 0.0035,
+      "data": "2026-02-25",
+      "id": "doc-150510875",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?RgumbcMWVWGHE7tUI0g6Qwd3bSyiCb5aqBlJOeOq0poio9U8rIOOnI-tyWegKnBeeb5sENnbE7wFBYq46vu1OXGOvWBQcIEjepnYReYbo1Ee4p8Dmuc1_Dhi_oDTnj9l"
+    },
+    {
+      "chance": 0.0032,
+      "data": "2026-02-05",
+      "id": "doc-150516873",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?unPHhWkEwnNx8n8IMatfCZQqJX-Dn5M1OxLUTFR1gH_2vTxPrBYARNIFJAh3lAxmRwUubVQWuHhHG3MjtbbW_7IyCmA91D8llxscLCYNmqM6GJpQKLGoIWQfqz4_IXkv"
+    },
+    {
+      "chance": 0.0023,
+      "data": "2026-02-04",
+      "id": "doc-150523584",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?PBmdxn4TM6h0187Z7SAd1I6MJO0Dkpa2rUTeCJvsVSphe-QiX9MrNd90fHKaxVut46pqJpkyCzi7v7d3ANytAYdh1iWwlfrEyrckcrq-YPhUP651d85dPRfToVNg7hIu"
+    },
+    {
+      "chance": 0.0063,
+      "data": "2026-02-11",
+      "id": "doc-150527476",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ipmfRVP0XLXbU-rkJ91dCbq070yLTbkcXeSvmZA7dBUyRzGi7CPEVOdg7D9sicPh5knuWsHB2_HGpWrGXKtSFV99QDnSdORea4fBwz7d8iCmhqNw-uRNi3QqO8psLbE1"
+    },
+    {
+      "chance": 0.0038,
+      "data": "2026-02-04",
+      "id": "doc-150528654",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?qz3s0mlkUOIcDOv7eSWGm5u-G1Fl9_NyaD_kG_Tepn1M64H2yNPodKnGZB84heYE5b0CIkLyTIjcSm5qgZ-o8ona7Vwcf4-H2VLBtN9SDosmbAWVUM4D6-YSj0Wb8zmA"
+    },
+    {
+      "chance": 0.0145,
+      "data": "2026-02-04",
+      "id": "doc-150533768",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?tfBLggeYNBmV7JEu4nhVm43B0HnRKk3XUz4MkFfAxEBKmzh7ZKhkFBveOo0EZqB5ibh3v8ocpjXO8VE7HD9WKwwnEZ0CImLd2BL0GkyZuvg6OWTZb3ny5A5ZlYwd7yhT"
+    },
+    {
+      "chance": 0.0107,
+      "data": "2026-02-04",
+      "id": "doc-150533907",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?KRXmIXT582RKErrmoz8TIbeY3pXLNuHIA_2mnJ093G3S4Aj5VehLVujRmg9waKAHVn8drI2U67OYK0S4a48PyJMfSKmsQWGquyYkHOq5_1IRsg-rWs9gL_QqwVUYiUYh"
+    },
+    {
+      "chance": 0.0037,
+      "data": "2026-02-04",
+      "id": "doc-150535969",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kW694-k-cNbs9ZQx-rls0J_2KjxcQPzfaVOWvtYeV3dnead_AnBnMpFdUJGFsfkKw13bXr4ZjABhb9HA-zrp9in3KpHe7jagHXJGcRlLUBr_nhd1oQbMitWxWOKY2jSA"
+    },
+    {
+      "chance": 0.0024,
+      "data": "2026-02-06",
+      "id": "doc-150549630",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?HMAoeUzPjZ1adgtaHrAR9iNBlbj4ijST_cqSfI9H0ZAYLGmpzH9VWPwXU0lZDZR-AB8Qz_ZMkeEXmL75P90Rsgr5P4EHxtEVsfjGhbUGAYVbB70jkPx6U6_SlrXqZK0b"
+    },
+    {
+      "chance": 0.0033,
+      "data": "2026-02-10",
+      "id": "doc-150550331",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?eVSqgm54z9jyYe6CikzXqlFrY8EGjNwBGCoCx0HjaIKmFEJfZuTl5Y8PEXVOKUvFXt4satWZnuE8njJaB-QgZ2MRFf5SP6bsv7aJxlJBLxDq0agS1Cy9LNk-3i2JzrZ7"
+    },
+    {
+      "chance": 0.0133,
+      "data": "2026-02-05",
+      "id": "doc-150556999",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho autorizatório (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?S0JEMNZrNpHdwTqqYy8RV2PDSjqIHn8TShYUJkq5YfxPHGjS7YsTbo3hu1zfMUBx8au1mUBFo1hiiIt8upzqOPhsZAP69qllR_fMd9b-YkBxnnNMWbqbWa2rpqfwODu8"
+    },
+    {
+      "chance": 0.0027,
+      "data": "2026-02-05",
+      "id": "doc-150559034",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?rz4UKgoYt3dzUtzTXqLBo9WODghy8iOla3AY3ZxgArHdjnhCFBTn3lHEK6nl9hCI99z6M_eXfYzyu1nLVxuSJsjJPlrZV9qOg7Z6p55vFpcwh0T7UhthQ0MkZ1olXy5X"
+    },
+    {
+      "chance": 0.0121,
+      "data": "2026-02-05",
+      "id": "doc-150559332",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho autorizatório (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?U5A2Gtv8kU7WmdC6BwcDphnxoXvJIwP3AdMwt9rsYkgBnS4EQ3lotWgkcZysztrwoaGYczzzevAFlcygYwYMagS2n-OQn2tVj9crgOaEpEXz5ACDajwNQYcX9JxPPDDT"
+    },
+    {
+      "chance": 0.0037,
+      "data": "2026-02-25",
+      "id": "doc-150559551",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?VmUSUyu8Ngd7hl2T-T1iA9RQHk9ywrk8N2pTxlTF1cdZP9cPS6twnjpeWuvUF0ELH4qIIgm5Clfm9PQ5tDgXSEb-8jDYgaESp1MT_I9wphfLwBLSZfxIRL6IdHUM_yRT"
+    },
+    {
+      "chance": 0.0212,
+      "data": "2026-02-09",
+      "id": "doc-150559702",
+      "orgao": "Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BsHneU65XAlVIixODccwMdh09vouGxCPGg-tbg4CyqhAwuOAKZwpFB-d-v5xnagizw4TmkasJhjGu2-zvbQFUv7xQHkXxPIlQ9hzfDD_494ekczKi15ftMsFKEuxJz_F"
+    },
+    {
+      "chance": 0.0023,
+      "data": "2026-02-26",
+      "id": "doc-150559799",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xG4nMNG80JR0prfODsGy6O4nghn_ld3N8XQkZ9GqYwjoHQeFwMQ4WeiZz6oLqe1VMFnYlWlTGqE4dz48VIwPZvAtOwohKg-mRQP7hQaBXi9yDvDiRDEMbeLwxQoEDtjp"
+    },
+    {
+      "chance": 0.0031,
+      "data": "2026-02-06",
+      "id": "doc-150560164",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-OSKqVMCFHioOzOESdU1mnbKhC-AjvNBIyi8hltBUTOFQvurNLE-WXUVMgee8Q-8B7SxSPg9FU7014lK7gNGEYiEsGD_3jILBqI0PVInm6EiJ8Ql7nem9hRMapPHwB6o"
+    },
+    {
+      "chance": 0.0044,
+      "data": "2026-02-13",
+      "id": "doc-150562684",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?qWOfWa-i_GTMjnNgCoULnUrhJRWnj7wxLzdI8tY8wOU3IOqQNKffgW_g-K1-cDU-TLnh7R5hEQkFptE5DsVzESVXU6DW2DqqPVc8bllUu-ERwo4d78CjgNJnIoutgo-H"
+    },
+    {
+      "chance": 0.0264,
+      "data": "2026-02-09",
+      "id": "doc-150562902",
+      "orgao": "Secretaria Municipal de Cultura e Economia Criativa",
+      "tipo": "Ata de Reunião",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xntIKn4OCv2O8Q2kIoQOv5_rs37W8HFTzr1qBc6bAG6jlzMsErqlwagUg5RGStwu8_szFRSx17RJHanCmO2oLaWsLKhrMhvem9qDp47AAp96cWjDRyk-odkRkKmN0IxQ"
+    },
+    {
+      "chance": 0.0169,
+      "data": "2026-02-05",
+      "id": "doc-150563965",
+      "orgao": "Fundação Paulistana de Educação e Tecnologia",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Z4Gp9dmz-ML2jKmjoR4a-zlIJBNKKGDxEris9U25a4N2MCBNWtswM6I_zPhLWX4PuHocZfmOKwVsJpV_nFDm-hzXFEgeY17EXg3fDFoWfc2H-gljS9rAeZxaKEXQbRaz"
+    },
+    {
+      "chance": 0.0014,
+      "data": "2026-02-26",
+      "id": "doc-150565628",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?236P_G-e5RCRv-MgmI0RZhv0i5iMQHyp-0CteLILtSO4MR1Y94uNczf48oO9-pbVNfzRREwDtVZhpqmuranI7iZFD7pLcGryj6HRCBGqXYrhXlCvBB_x1T2lKHQhA3UF"
+    },
+    {
+      "chance": 0.0018,
+      "data": "2026-02-09",
+      "id": "doc-150568487",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?OdnLb8OtIL_xBfQHj7AV6fgs8XFtnwigtFSk8_ImsLl4vQLrTgZbmwV1k9gCf8DWGSrGQZ9fUGdYDM6Fgx1LpqdlJba0S14BUs7Kr6kZG98anRn525gTGCAOppZD7-es"
+    },
+    {
+      "chance": 0.001,
+      "data": "2026-02-09",
+      "id": "doc-150569027",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?NCguPSuSAbvlE10J5q3dyUOSH72RskmMUpX9V8zO5Huv5Pqu3yzJTgHP757w3LfCQf-zpaG6__4x6b9V0i3yFu60HZQhoyNRZba1SwNFuv-E79UWsx3no1juFqOTUrYv"
+    },
+    {
+      "chance": 0.011,
+      "data": "2026-02-09",
+      "id": "doc-150582647",
+      "orgao": "Subprefeitura da Cidade Ademar",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ye0aO_w5T2lGLylgi_ZGWTfHqCjJiI1QO6k5vB4IXIedNxaomFA6USfsCMIY6m2Hsixr70C3_vYbOTRSIMWv3j6Ilh8bXHlU8vCzpANrRRaWekxwdoPjtnP5ocZsnI-f"
+    },
+    {
+      "chance": 0.0026,
+      "data": "2026-02-25",
+      "id": "doc-150588816",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?l20UeHiBa_b5HQc8J6SnKTH40vj_IjkPj6JgPJuHFQuldNVyyL7_KVhhHXi-7USHiNwyYTTtS1V5nLuR26X7iBt9G6ne7xJANT_NXUo1HUX_cfhj5tZqCQ-XIkC0hv-y"
+    },
+    {
+      "chance": 0.0014,
+      "data": "2026-02-11",
+      "id": "doc-150589202",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Despacho Rerratificação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?TMuy0qzObwFjHWkeiTplmSkEhoV9jR10MYAKv7KLZWn0tvwV_id8H0-8oqm4ynQRsNmIfeGYHZ0lWWxc_LAMSgnvbzX5KF_z8zkrpU5pUP3IqaHkA86U7wWzg-eocQJf"
+    },
+    {
+      "chance": 0.0211,
+      "data": "2026-02-09",
+      "id": "doc-150591664",
+      "orgao": "Secretaria Municipal da Pessoa com Deficiência",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?eudmoVfSVESZ-2zTUcLzyvDunb-cjGU2_qGgmYyj8lE5sntaSxEY4XuX4cWcsAC7_nBfUfiMB5gMIe3Ukxv77JUndGsZSJ6qImWOFuwTHUMeuWrU93DQde1g2QuCqWaJ"
+    },
+    {
+      "chance": 0.006,
+      "data": "2026-02-05",
+      "id": "doc-150592315",
+      "orgao": "Secretaria Municipal de Segurança Urbana",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?nN2qVeGknJutXLw2MS-PylEeXgMauM6nRdCKiu9k0Hynl2I_pouTfMT_5tMeJkAxsHvYdWuyA575RffSrQOSGThxx6iqOTud5ggIoGyBnllQfsZUtsb6-HnxGSBMiT39"
+    },
+    {
+      "chance": 0.0175,
+      "data": "2026-02-05",
+      "id": "doc-150598278",
+      "orgao": "Secretaria Municipal de Gestão",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?uFHVpoQAmBVfI40BvG3XygNCN309-YVMsCu789895t5vAkhlsnZi3aa5nd14Z-jVMflLx0IhBaLciXlqnwiKFT8FJRCMr7dnqYX3p7tXN2ncuxnnYqZaNljYli26oTWz"
+    },
+    {
+      "chance": 0.0262,
+      "data": "2026-02-05",
+      "id": "doc-150598670",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?nUteS7hsVkQ0Kq6XmoORkmVfCqGyKrUplBSOkqSG61DBveLToqEbqN5y7bCzarIyIYWdN0W4bdSYtQoZN-RUV1yTY2T_Ld08Aep5nCPuPFBxhTEN0sHPCaPZb3LJvqW5"
+    },
+    {
+      "chance": 0.0016,
+      "data": "2026-02-25",
+      "id": "doc-150602375",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?CO1IY3paOaqoEcL8xKpEzlSJHDDiTakh60nUlcfxmgfNsCqT_dmZ6TYRgKA7j9Pmf6Jm18igsbi5EKey_hpWNYfq5X3roFQf-MddqrXQlq5e_7_SlQ4zyXuF8R_XcJ3s"
+    },
+    {
+      "chance": 0.0235,
+      "data": "2026-02-09",
+      "id": "doc-150607257",
+      "orgao": "Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5FI0P_x2cHRXmM5WfpSgHkv84eF7o4tgqL30KyUUksCp-zvAu3P_oq2XoUx02RfD_gUd4tGebUbPA1cTWsFKmoZVjvgmtPDz_wKeVDtjT0jLxCOV8nXNnO4iiU6qXFAu"
+    },
+    {
+      "chance": 0.0124,
+      "data": "2026-02-05",
+      "id": "doc-150615891",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?_i9ZZiirW7qEFYcSonoNZZarQK5ZZ8IOyvhDY9s94YBVMyg4PgkBNkjv5ZqXBCBRo6cDyapNaXpF26wn3Ji1EXzPVkAwbaTSuQYHFpXlkfMdMrMgJxZJqfwvQqDtt_kv"
+    },
+    {
+      "chance": 0.0023,
+      "data": "2026-02-05",
+      "id": "doc-150617665",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?4Nzmz98CQVIQQe4sAhZv9ATSaaOyPQeWNjvcm81yNN-Z0dwSYyybzKSLGwkYaNC-yLftRk-kNeTSDnQjVO4oO-CiD_Pq76qraf1krqgGxgjbKMypsmoERgWtDh57Xk5U"
+    },
+    {
+      "chance": 0.0023,
+      "data": "2026-02-05",
+      "id": "doc-150620322",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Título de Nomeação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3sf7BpYDgDemwm6G_u51gW0FTGfrHpJyI0adWRUE5ikdbWhqIk4d9gOVPDv6EbgxACtl63GdgcOtVGSfhGSdXdsg5wCCfJJXto365x1NI4bfSvDlJcKJZeeVdUzKmg9X"
+    },
+    {
+      "chance": 0.0056,
+      "data": "2026-02-06",
+      "id": "doc-150622369",
+      "orgao": "Fundação Paulistana de Educação e Tecnologia",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?grHIQvyVSW-j_k3LzEaknCIFPHdxkJPuTDtQt-EbmxsxgqkKDcSF6O3-DLdcLpQgC3MLvdJHYlsMdoVw9-bzqUyu2CQLEI45jji_SjLThdTd6OChh5nswp1DJ8tf5pHA"
+    },
+    {
+      "chance": 0.0038,
+      "data": "2026-02-12",
+      "id": "doc-150636458",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?WB5yaBcGxpOvj_p_pRbKnH_PvnecPNBMFdUqm1b8KlHYy5YXNHSRRnXNJf_Q-3A7pTdZymE3jWA4EsLLFDKL1bRopMR1kCUPsU8MazaT7Ac3hpIk7lHWkctgehK8WRos"
+    },
+    {
+      "chance": 0.0101,
+      "data": "2026-02-06",
+      "id": "doc-150637398",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?rF6oDHzVBWU7q6nqSjpXO4b8xiaSmArvQk-94LBnPTun33qOc9eMn_GOSNaPOHtQD7FxODi80AkZWXZOHsItkpwSC77Jwczbin3vrDINkw5qtAVAEIpq-nxYYdM2Mqmr"
+    },
+    {
+      "chance": 0.0072,
+      "data": "2026-02-06",
+      "id": "doc-150638095",
+      "orgao": "Secretaria Municipal de Segurança Urbana",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?rCW3yaOL9lz3cljRiUw7i-DjqZ8480BYA1vMw0gKTDjR0xXU_G10pXpg9SqYeRcXzimk-NcM46QuEm6pQMrM6LjblvET7X0llFi9I2fD5JOHrxznF5CAZfNtWY4S3W23"
+    },
+    {
+      "chance": 0.0013,
+      "data": "2026-02-09",
+      "id": "doc-150640161",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?zA6aUgJRX741IpUu7NYQabSbyGxg2zBcJHTpG6qEvFRvalSmOjNlEblP9ZgUgMvUHovjbES4EnuywhT4DtJ6cJpuYmsmmUJ9AzoysW2jWDZ77qNQEKcSc-QKz4fXNNh9"
+    },
+    {
+      "chance": 0.0014,
+      "data": "2026-02-09",
+      "id": "doc-150640693",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?eCwGhIv0o8HQE2gU4PF4R2774__w9KtubRs7MuKMhHzP-c_VCx7ipn3mgpenNXOga0emcDENIQRAd9vTkqbtWfyn28h6gu5tY_OhU9AOvGqoExPwnsetgJodgTJ47vqa"
+    },
+    {
+      "chance": 0.0039,
+      "data": "2026-02-12",
+      "id": "doc-150643950",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?e6p1hpKXENKSpnmghp5j9urjfYt0JCWbjirRfQmmYV3upCfB8CLrKazHbTyWHjkdJ_HaWEAcoC6rdRm9qQJ4sAARU72L6wGauhCnVjUrTHMg1QSghzEIiXRgknpmCfgh"
+    },
+    {
+      "chance": 0.0107,
+      "data": "2026-02-06",
+      "id": "doc-150646755",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?a25GnSblJwU_8zl2k0mTMwcsdgQ5JaDBLSyvGC5mT7cxS1G-SRJBMXgAvKCN9omwCRmbitd69wrcg0Diqyno5xO6XZ_--tc49mRzQ7bDzWILGfUUsCtFHu1u_H8VciAj"
+    },
+    {
+      "chance": 0.0143,
+      "data": "2026-02-06",
+      "id": "doc-150647762",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho autorizatório (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LXhkRzR3R5jTx_9twgMRsLRyId9odVUsUIdP9RGlyIQJ0JqA5euGFEqkgInf7657hvCzvKd-ShA-aRbztvP7NyRZA-trf0PN7vtMPIrXv2tjdxFsc2fdnRgpdgo9WRvD"
+    },
+    {
+      "chance": 0.0032,
+      "data": "2026-02-09",
+      "id": "doc-150648372",
+      "orgao": "Subprefeitura de Pinheiros",
+      "tipo": "Despacho Autorização",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?7tW_XwLs9krPWwOvFBXBy1FwbcbA5b_cRtnAlCWTjy-vzV4RHox0yGSZWy6kMJTovPkH-27Xl2SmlQ9dlyNTijFfJucAzDb0fHQkZQS6mhvKOhx0tp2XOpJFdTHuKUGV"
+    },
+    {
+      "chance": 0.0069,
+      "data": "2026-02-06",
+      "id": "doc-150651928",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?HHWv9HuUzcpj9JaevB9IQqycn-XpavfV1tAY3VmO2qDdpFx1dlNnU-jDT4XqWTyCGySbHvhxmEEbMjnRpPL3gVjximv6fHsa4SD2zsJJdqsENxPvXEWXkJRgF7dBl3_x"
+    },
+    {
+      "chance": 0.0024,
+      "data": "2026-02-09",
+      "id": "doc-150655129",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ysLeOXcQGQxEXxS4bHgxhPXc_rxwwcuKRxdpxmjzIgrJ6v7uSZ0JPI8wwGZT5ouGvZj37eQG7njvjjTv0KUz6YTt_rt6XaCA5emiaBokQ0Sw-U9ihzWxA7fCQuHzdnRc"
+    },
+    {
+      "chance": 0.0016,
+      "data": "2026-02-06",
+      "id": "doc-150657624",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?dPr-8sc4-xMWGKt6lVajD-V30TFI630V1Tg5ZiLaJUdeSCpB-3Yqo9hsRyT-KsCt3Sf0cpkw8-1YHMUvDx64BqgSZMgdlZLHeVc2wgxuQrvuEmIOBnZ9QBiTs_hEqT8m"
+    },
+    {
+      "chance": 0.0081,
+      "data": "2026-02-06",
+      "id": "doc-150657685",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3TzuFmF0JYqPMmDRzMO4VKbHW0LDvWCoEEZHq56fi9N4wmitsbcBXay5UbA3rJvS0o-KCdgsNLGwr6iL4kWThVfvOgxfz8WicK8lElOglfVsrfkeHn9z0A_JixoH8tEb"
+    },
+    {
+      "chance": 0.0077,
+      "data": "2026-02-06",
+      "id": "doc-150667372",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?FaqxdKbi90kBbSZqlEmWziXhodA_GiY-kUE5DA7gy4ImDGmh7RSPkv-KrdGUkJRAw-xJYv599iGduUc9Y179PSSwR-X8CgJ5f038peTP5Fhvh7hnKhOa7CSMHJbXLfrp"
+    },
+    {
+      "chance": 0.0178,
+      "data": "2026-02-06",
+      "id": "doc-150675286",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?iwvxrGx4V8sYrg4Q0UIZ5fPQ4gu9uclLuXJewAunMOBucLXA6EwVfY-JQyT7G1QRHjXQCtObNhQO-8bLm5YHyu9S2u5h-tSLjiIts_KEglfoZ8bhGVPz3qvs_DjOTrO4"
+    },
+    {
+      "chance": 0.0025,
+      "data": "2026-02-24",
+      "id": "doc-150675532",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?FO-ZpnxRuKo43UJg620ZoLWgu2euEjGN3K2Dne7s9G3G2BUdWY9fZx1n-gdcBSY5toU8IBomRoaQMpMsqWmwpzyJB8f8nqziMHS9MCHQGolmtaN7vQcuGWI-O858a-9h"
+    },
+    {
+      "chance": 0.0062,
+      "data": "2026-02-06",
+      "id": "doc-150675554",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?lrnJhBPNRQEWgGVTGIhoj2UejMpLIbucgI27-iQG2HtSFE7efsMRCF7TzvLdseH3D_JmlbGGWzDC13Nwt9J9B8cvRAXeFsEhr_jcUMtrfz5RlcKhVHAv7RZqsKqire3b"
+    },
+    {
+      "chance": 0.0247,
+      "data": "2026-02-13",
+      "id": "doc-150676965",
+      "orgao": "Secretaria Municipal de Urbanismo e Licenciamento",
+      "tipo": "Deliberação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?WceiHnBAtaFk5FjI9rhtKR-Zo_cncefNaUyXW0xJUsF3W5Ryz7V7b4kOZqO_u3L4WJ4xhVpE-j7DbZz1vpe1M3ILsnNiYX-Tjduh6fBCxAG8TMYWRr4PIfZ5aIY52_IA"
+    },
+    {
+      "chance": 0.013,
+      "data": "2026-02-13",
+      "id": "doc-150677153",
+      "orgao": "Secretaria Municipal de Urbanismo e Licenciamento",
+      "tipo": "Deliberação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?fw1YAuQ7T73Ct48kpBqr0UFbWJIZpz2cX3V-7Ee0KWKKI_2OYPQzVfEBlvfimscN_rYxJijl0-4S9VcjbLmt_7--nTdKxejpyEBAHpCj2Ey3cl8MANQMH80-b0rtyuxk"
+    },
+    {
+      "chance": 0.004,
+      "data": "2026-02-25",
+      "id": "doc-150677250",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?NaMAH3y0GR5EyJmmttsrds0qjIhltiHy8UITaEaTPyI6w-VTHiUA64hDp90dPXtpFzoxT-vKz2dpEt7TuJob6_a9U_ksw6dDrS2FQjLueZdgrBiIcEvx0MXxb2uDyTj3"
+    },
+    {
+      "chance": 0.0086,
+      "data": "2026-02-06",
+      "id": "doc-150680301",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3ltC0Wx9nKUwc-Gj2l0qQWFe4E62G3scsu676CdUN1rtlIhsgTBFot69dLJC0UTWoswCA04npJBc-6S7QIJrt9isRePazhbVqil4HgvP2sFIi26MiVsgqK6Yv03EAW_b"
+    },
+    {
+      "chance": 0.0124,
+      "data": "2026-02-06",
+      "id": "doc-150682344",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho autorizatório (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?txTVXlHvSTAyfNmomLxDyAd5ACJDKIhchxIXMjbMTM9_BH0oFqy8lCl4aAkewJCUUeghsuJ1746t-Q4R4XLxF8GK5pnSQSLGF6sw5yRTT_TG35Z7KXjg9EqRVX_J7hAs"
+    },
+    {
+      "chance": 0.0044,
+      "data": "2026-02-25",
+      "id": "doc-150683250",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZYxPSK88bXaUgy1miDs3rjWgT-CG9GmnzVChTl7U5U8hm-8myBjcwmpVaPK9LGkhYYjyGSC9bfgsiFNlMpLTdotRy_iaswFn4CwsIK_0jvWmgwe3wP1TG6nFHm6ollwW"
+    },
+    {
+      "chance": 0.003,
+      "data": "2026-02-09",
+      "id": "doc-150684016",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Q2GwHZHCqRnEkZVhUpqBuK0RJxCm1pgVVqvG_WkNLzF6GinXEcTm6tWUz6yddWKo4ItAr8ffGpxnq-ldCaiXMKDDzr88KmvgjEY7k0-whZlL-dYkyIiUdCcbNCOcliav"
+    },
+    {
+      "chance": 0.0029,
+      "data": "2026-02-06",
+      "id": "doc-150684687",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?7TxdKmLo-FLJyfak8Wwo8oYtNo5gnQJsbjIOzH_CGclwKNfZBN_e9Z8hdJwQIsXGicS4T7uK546fHMWiu1ml9N-2dV65_AuGPW0YISc9FHmn1Nfl27TefA3qFJwgkI3h"
+    },
+    {
+      "chance": 0.0047,
+      "data": "2026-02-12",
+      "id": "doc-150687079",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?u68iTR3lH2zAvivOxID7bdaw_wiX1SvM5G9gPToFPLbUwdfFlpzrlSdmqngm2EMLhzzEHsc1ngjvTQclVSJ1Dgd0hlvnLQV_MPB5OOMLnlDjcAXsqdc45TjBRPbgAs7R"
+    },
+    {
+      "chance": 0.0288,
+      "data": "2026-02-06",
+      "id": "doc-150687414",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho autorizatório (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?HhK2nG-Zj69zyoHdySitlXr8c-hXNJoZR7MLTZqyyeb6lsOLHJ508dgupR888rfAfxSs7sZkLJonQ0jpphX2J1w2h2BHijcfuoO-f0T-3QuotcMd6l7kn1psf84O0v27"
+    },
+    {
+      "chance": 0.0026,
+      "data": "2026-02-06",
+      "id": "doc-150689802",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?hnxhjY4SEgPhfdcDmFW2eRUnwFdCEhaaSvQptRGv7NES8zvxg7ODN_7dD8iXx56_Qfkv33HXn-VFcfBKWRxu0oi3uFWgJx2C_FoEbzYvodmNNRf9YPN2dtp0_nTTTu1Z"
+    },
+    {
+      "chance": 0.0056,
+      "data": "2026-02-23",
+      "id": "doc-150690884",
+      "orgao": "Secretaria Municipal de Relações Internacionais",
+      "tipo": "Despacho de Acolhimento",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?rbGmDzrcDHejcCIkVsYykVkmEmleKNqioxeUTP4UqyblWTO4sAxqr9I0PtFB-u3MhjSMq9G6z1bhG3dyxYLaOz9hyNQnNkNCs57SW-_yZItiQ3V24qyt4_xeRjAQwfmm"
+    },
+    {
+      "chance": 0.0017,
+      "data": "2026-02-09",
+      "id": "doc-150704296",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?0TJC0zBX7PqbHKBHn77-zFY_H3p9kDif-8i6CYLPbiJKzjIIXgCPdmdjtL4o-nGBWC-H7MIMi6i4lGVmgcm_rtaNNjvW6E6PkQDgdCQSAw9o_NFGohEjQI3lhBMnuWtk"
+    },
+    {
+      "chance": 0.0032,
+      "data": "2026-02-09",
+      "id": "doc-150707325",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?NqOrhPnqOAZZMc2leid2CMX3EjO6rHz7IdqyHVJE0n0hs_2R7gqDAjoWxQ24-7JQjDKZIJDu2drWPV569zMvgR3QyaYKSQjEYJbIgcI3QBy0NOD0K3G3HQand3gGAkpg"
+    },
+    {
+      "chance": 0.0102,
+      "data": "2026-02-09",
+      "id": "doc-150708391",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?WfXEbj2JyXrEjGoc958gPBCLsMQDaPCZLhr3aQIMb8VVuLelHrQvs3VTK2g4je33QwOQZzerQbTo0R_C1s0LwlQUfpOTocmkDKayxiPDyPrFJ5D7-wFyVLAi5wR1jq3L"
+    },
+    {
+      "chance": 0.0041,
+      "data": "2026-02-25",
+      "id": "doc-150708800",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?PZatEgOh6qqk12NU4bV7FQn83C2gFi5fdoW-NI2xDcTQeK-TaJpA9jNGkLxDn9iw05JeghcR__8pRu2YhdlSgCs2I0XaXJOfXNVQanXZbm6t6Lb4M_itl6mWAw46ZWYb"
+    },
+    {
+      "chance": 0.0066,
+      "data": "2026-02-11",
+      "id": "doc-150712898",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?CcDJ-qH4WdL49Yivb4PcsuuzydNp5Zx8oyRt_gilWcKXWt1L3vbSNR7CzugYzw2292AHymlpEpwKdw-SPiQ9Rm1zaphbeZIENyif-_0nnsSZq3Pgo8tk061jyvGWflnp"
+    },
+    {
+      "chance": 0.0072,
+      "data": "2026-02-11",
+      "id": "doc-150719272",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BmMdrcHs8eywhK1z-f2_JsXMI__dbFbxNl1EiaSVZlbAQrwgrW8LrgCaxRW47L1T6bRHRBwhoYdg9blVJLPMoqh7Um9hEthc9gXoAL9MHe2XZkqN6a2ur4F7qeaxmm-H"
+    },
+    {
+      "chance": 0.0275,
+      "data": "2026-02-10",
+      "id": "doc-150723137",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?iYk7RVNn4vWjNNxD83yjoZi8J9JVJCHMp4PHD-M77A9ZOyQNgr1gsEtwjRx4Qx6UxvPujxxLhfPgEPJR2ZI9GRKl8GoI3r-p9YQvIvLTTGmX61oPLdgNptIn6BJDGf9q"
+    },
+    {
+      "chance": 0.0059,
+      "data": "2026-02-09",
+      "id": "doc-150723748",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kKuZSTcpFJ4XM-faw7nPR1GJIP5-P2Qo9vGXaEHUBhHw6593cTz7eOH8EdyA9y7CjHZkNgJG454XJQXBCZYe_wMngGzSz8fnYEXNe6BRqqkdJR0IqmQref7AqZRR6rc_"
+    },
+    {
+      "chance": 0.0084,
+      "data": "2026-02-11",
+      "id": "doc-150724425",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?WnwgVXKH5VXLzIwhT3UIYepixdbr5j9Z_yUGbQACkxvUCqem6k_Lex02lA1PPuAC5Rihc6aIKBeecvINpmSMD7iuuZfFACQUkOpMnO_36HCQYP1QXgwjAUXkmXNiauEP"
+    },
+    {
+      "chance": 0.0013,
+      "data": "2026-02-09",
+      "id": "doc-150734163",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kQopPxubYkyNQQHhevuq9swXFDLMb3QRQ3pLrDUe4tWNdHoTZ6f8NC9ZELvYWqsSclIoUUxmImuUR3bkURn-BdqpdB9VxSqCQBnr3biLMOUKzaZ45TNKRxZ-xoNsM_nK"
+    },
+    {
+      "chance": 0.0015,
+      "data": "2026-02-09",
+      "id": "doc-150734740",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5MhiccaI28IpTTzYGfdSLR_KrPnpabHb5_KGaXX127JTYluaJiZI61V-af7rVmJVZsobft4CPKRR25Ey5l726hshwljXJknAdOinomH5I_LgX3QmbgWANa4tXHTSlki7"
+    },
+    {
+      "chance": 0.0155,
+      "data": "2026-02-09",
+      "id": "doc-150737924",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?lpAOAvvL6p6iXes6hIeMRBt8ad-obqljvBRzY6RT4dqqFlIJy13xDgsO1OoIypnA-F4Icp-EGD2eF0MvVwVJKUXqyxIRTdNe3eQKRF8_qQvW5pYBHc__YKTF9bZIdUQ8"
+    },
+    {
+      "chance": 0.0224,
+      "data": "2026-02-09",
+      "id": "doc-150738097",
+      "orgao": "Secretaria Municipal de Cultura e Economia Criativa",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?f9FXhrwZhArwvgJ7C0I5dSulc1Z6ZwxIqak8yeYwnEUqbe7hjignnQ6v-1nbu0i3ZiG6F0PxJfEdqSq2OkPm7RHlp85Ee8Ed2BHlAorwsgZSLezRzlTKBc_7XxFDv6CV"
+    },
+    {
+      "chance": 0.0093,
+      "data": "2026-02-18",
+      "id": "doc-150738233",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?rI8DeuJDyV9mwUsrUbwRhVwlhjKkWgyeSGDpj6cvM2F-CIySUCQUOt1_c7os6NW9jFntvMN1SBq9TFUou9iVmFSA_w6GYpSLlaStjVd_FKYtqoBS5Vm_wxt8iEPcHHHQ"
+    },
+    {
+      "chance": 0.0063,
+      "data": "2026-02-11",
+      "id": "doc-150738942",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xMB6hV1CeKRUNysgcHoZq1sMAKXn-vgDOWFHhU_b6oHq72gHw9xF7RHo7c46zT3mS8DjvDyps5bsfkrY2Xm6SCAPODkTdTp8ummn4x5N775JQNa7XxrfgaXyI3k81n5G"
+    },
+    {
+      "chance": 0.0053,
+      "data": "2026-02-09",
+      "id": "doc-150741856",
+      "orgao": "Secretaria Municipal de Segurança Urbana",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?KbjkTTEjNdEb96TYabhsvc3FSi6zf-582Qlc48PikATEBn4o4t-SghMNXfR_LrcHFEUIUEOJsAkd-ZMaV762DsNw63JuhJ31ar8w6vJYj3RvrApdBAvHekFtLxO5N9v8"
+    },
+    {
+      "chance": 0.0162,
+      "data": "2026-02-09",
+      "id": "doc-150742224",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?eacmCoU6TWlFMb34KV9wNNJI-5TtAKCo1sr9aoL-SK5dmJh_mcNDzUOAWLa8wwsS2PBJj1T5CYuCBQZLJbqj5nZ2jRlz-4qB6IwHkuR3gtl3K0jxA7nHLybv9WnP6GX_"
+    },
+    {
+      "chance": 0.0079,
+      "data": "2026-02-11",
+      "id": "doc-150742794",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?UzMz-7nJAUlHh-lJK4ofQIpkuECvchXPrYvJZ0Bgcf5LdDd_OrOA5QdIEayMu9UujiNLU7ma6xZJgHw-isunPU9M66jhNLwGEF1C6uKFzanB4-cdwoixo5I_6vMtu_ai"
+    },
+    {
+      "chance": 0.0052,
+      "data": "2026-02-09",
+      "id": "doc-150743684",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?7qpVY1-LJsdj3n6mPFkcUZz028xKA23_LjsH8NsAVR6JLojAJjvXM96XYJwMgmY8DrhUzDs6uEwd8kXkmMHu7iq8GwYfRpAmvi4WuaZ8fEqf9VAy8F8H5Ly9b7JQT01a"
+    },
+    {
+      "chance": 0.0109,
+      "data": "2026-02-09",
+      "id": "doc-150746162",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho autorizatório (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Q1ecfD30GKWA70kaIDd7UDtNxjNtdGw0JQ1lPl6yO8iM2uk1pyOHqrRPEeTF--dXAGSHiSSUCMrk2rH1d2lw82uQcN4HKolDG-1OwTKJhxGm8chHHRPMQ3ux7CrHdv22"
+    },
+    {
+      "chance": 0.0259,
+      "data": "2026-02-09",
+      "id": "doc-150753156",
+      "orgao": "Instituto de Previdência Municipal de São Paulo",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?EdXCa9Cd2NgsRYOtf1y7esC6gVc6VT4Q20xS8FEQb2eekWdmyXkbss89SbZ8lKQlpYDiBDT7uadJSIzhl814euGsrU_llH3IVjIReHEsOTYqDWYf3HHPISvIgVWubFGb"
+    },
+    {
+      "chance": 0.0034,
+      "data": "2026-02-25",
+      "id": "doc-150757762",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?8fX9zmlRjWwSGEIbYGQADPkyljbiqPi1rbXRzeiDcS2ok-56pznDJ4gUHCJuqMSGP80avioCdVrbbC0Q2pikTeY_t-ni80x8BCZT1Z8Y--Othhw5KZLhpVUroWCN4tkC"
+    },
+    {
+      "chance": 0.0021,
+      "data": "2026-02-09",
+      "id": "doc-150758961",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wX1Bo-eH2-Y2kBxdakBwXerWqhhTdzpU7RXSmCuCKkbBtam-RlOR_4rYPQPocaQSqaODs_cFo5IOKVJ9mu4ynCOprxjuqUi9-j6VwB6wWkWC6M5JZRWxay4lqoHtCxfS"
+    },
+    {
+      "chance": 0.0025,
+      "data": "2026-02-09",
+      "id": "doc-150759826",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?HT6fx-Xt1a-cyMDdCZORqpxYiBIpxWFWq9-nxIiYoG81FVsW5MrPXR4PSVAbd-6WXgHjeijcHlwWdZFKRIurpkfp3lTMUWSwPe9ef3AyNTRehZSR_ECD0j_nLSkkA3-L"
+    },
+    {
+      "chance": 0.0015,
+      "data": "2026-02-09",
+      "id": "doc-150763562",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?KEZYNL67KGgq7fbddngdRqEuOIN1SGSF5Me1e9Z2oxnCDqAKelBX7NuEkAZvODbDC19r17iHNogelKfmtmczDlhZN_JVcYWuJpa4_I6PgBYgo29y3jPyIU50jCsjenco"
+    },
+    {
+      "chance": 0.0151,
+      "data": "2026-02-09",
+      "id": "doc-150764471",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho autorizatório (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?jVjAPUc5X2gX0Gqb4_AUokm8t_z7LI6zrZs8aEInsyk1KfUHVPF2BUcNCLcsfpdNGAYW-TaAX0ZfO52LqK2_3eZZiqqXHLMQZmWDv18odFdk_KjxD7b417KPFy5hD2ei"
+    },
+    {
+      "chance": 0.0107,
+      "data": "2026-02-10",
+      "id": "doc-150764890",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?RkZ8mbz_NUYXfDW6UODXHFgIcCyY_IneJZQagdXpzspQmcp8jw-9ayDUfr45x2rYZ7CXWNQZwBYrOhKKwGsdql9o9DybDcnWSYBbijzx7xRyF4cAylcDjKecljZ9TY8-"
+    },
+    {
+      "chance": 0.0158,
+      "data": "2026-02-09",
+      "id": "doc-150766965",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho autorizatório (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Bb0-u51mNNEwyuKv9D1Iri_Q0Pu-aXt_DFpW2vtmLn9McNEzmJ0TTqSIWey8UkJLCP-uHQd1-JTkGRW4ls2Tibt4CU0JTp_lCCT37Y9_W4v2PNgGP0W18rsa1EMplLD5"
+    },
+    {
+      "chance": 0.0031,
+      "data": "2026-02-10",
+      "id": "doc-150767249",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?eGeKF02gM_SIhatRTYM0mwPVs0dXDubzW6TgzfQyjY7440elpAWW3w9EyPhOdIbxuAQA7-9ueUcchGDhCitcETdgtQTxB04hx8MLQAZU3W-7630d91iQ9nBtSJkZLtnq"
+    },
+    {
+      "chance": 0.0036,
+      "data": "2026-02-09",
+      "id": "doc-150767471",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?GGGVl-MnqdsRGPWqUkZ3VRbCKzjYs2XfttfI85K5k20fWTuD00RyREOjn2f7-16f3BuO0pMwJ90gG4qZT9L-BqC_HlpT7hCWpsLfR6jBkG0RFi37qGQaa-1kVKqGkrb7"
+    },
+    {
+      "chance": 0.0031,
+      "data": "2026-02-09",
+      "id": "doc-150767708",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?KHsJE4Xu3g4ncCpC8O4Dspw8ArR5lwA4zavjcZ3eGfTSCZf2L1YmFbaVznrrvDdebSEnRtPLRI2vCQe3pihyKYJXYBueAj7XkNAcKoGzIjo_0PqHoaRhvbK-Ha4HgLbR"
+    },
+    {
+      "chance": 0.0029,
+      "data": "2026-02-09",
+      "id": "doc-150770891",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wQBNrQK0iuO1jevEwqHDh8i98pqvRQ8A_MHaE7sstFGqwuM_1lnG5q3cWJidywqauzAbGNEDgJJBer0qBsONM0V00d5qqhmQvJPLo7bD_TlrEbG6iOMzPsURL__9vSQI"
+    },
+    {
+      "chance": 0.0068,
+      "data": "2026-02-09",
+      "id": "doc-150771554",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?cDu2zIqy2rOVCZ8pNltqfGBAZZeTnjfZMgERqhtSWxnxkTiwR2WmN0MpMT-wOrX7-xpGW1YpLHx0g-Y2n04FRIIEFayOoK46-tQnHFQRCH8R6kAbPlWZpH05N41c6NRz"
+    },
+    {
+      "chance": 0.0102,
+      "data": "2026-02-09",
+      "id": "doc-150780769",
+      "orgao": "Secretaria Municipal de Relações Internacionais",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?fwzi2rDJWg6iWLOeFhm9Ca305-6RodBKHDW8dn2PMw9pAFH026HBc3S0bbGr5ASWjR6PC_MQfmRAO8DzvC_qSojOsnDE48XM8ppYvnKauFjpq82nuVbfTfGcVBmhA36Q"
+    },
+    {
+      "chance": 0.0205,
+      "data": "2026-02-09",
+      "id": "doc-150780805",
+      "orgao": "Secretaria Municipal de Relações Internacionais",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?UBzhtsV4zvhgfhwKqfdRExD9znfKYCtG3r7-n-fvyZaP5M4lBtFTgxEkPKMHvXToLDOAgcVEa9rx0HoDa9KdeOT59IfaoTUYHuc0MnxtNy4am_Qh4fVMrupp6B4Aq6o8"
+    },
+    {
+      "chance": 0.0033,
+      "data": "2026-02-25",
+      "id": "doc-150803414",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?HXUo5sY42y-ii-6RddYSBl_yEH5zunTvHp9VqRA0fn8uUD2xH0d0cN4rL6f1mIpfL-LzW3pVJ2d4-El0gfoDBnUto-Jp-i4cEzrM61GtyWWrG-NbASVdza-2R-prXWZx"
+    },
+    {
+      "chance": 0.0052,
+      "data": "2026-02-10",
+      "id": "doc-150809216",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?0jImravblim5CkWqfTpprP7dWdGgut8Yu8Rtx9YyMmQUkyyGvgdkUdSxJkXBDM0m3l3b7obpQAyhnhP2pfMVE9UFlUR-wGtmYoTnGmQRjyOvSOXshsL9TH7VcEw5Gnnz"
+    },
+    {
+      "chance": 0.0292,
+      "data": "2026-02-10",
+      "id": "doc-150824441",
+      "orgao": "Secretaria Municipal de Segurança Urbana",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?S_iOXr3HCj9BHbjgIITfvPnMKtN0K2M-YUEMWzFTjUiM8zo3OmQC_Rls3ACRtEMqvt4fEoNSz048KBDyJeEM9UbyrZc8_ibhsr9cpPRpAsMugjkqSO_JJt7YSl4S5F4r"
+    },
+    {
+      "chance": 0.0145,
+      "data": "2026-02-10",
+      "id": "doc-150829103",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho autorizatório (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?1247OovpjkrFvM2Eb0Z6rq_IRdtmsemn7op45sTOuOMd03S-e4fXt_Zg-H_IHykCSALD3AyoztcZWN1dHS93JMAmuprJdsJ4h4yRLpfnEfJKKxjZgiQgnlzhjriRWQXM"
+    },
+    {
+      "chance": 0.0021,
+      "data": "2026-02-10",
+      "id": "doc-150831374",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?DIC0-PL9tGeaCfNgq5irN-n7muRVFYikmAe64BZ0G_nbu2U-YjzdXvPRTyXCO6-bGdhYSNoe8GTKtoh5Xoigiqn9Vgu0ZeU6SrKpC40n7SlhSSLKkbrFxu0TnA4DPNtj"
+    },
+    {
+      "chance": 0.0131,
+      "data": "2026-02-10",
+      "id": "doc-150833308",
+      "orgao": "Secretaria Municipal de Mobilidade Urbana e Transporte",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?hYftNr0Ma5uKYJVdQ1Pf_oKfwYkOx6LuE3rdiNBwi3LvWWZqeQISW9Dx9QxmngbGfVSOisZNvfrhJ6CdqLv52LiakEQJh4nnTxVajpQKfNsK6obaSZeFMjQU8QTA8_lv"
+    },
+    {
+      "chance": 0.0243,
+      "data": "2026-02-10",
+      "id": "doc-150835504",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?pnaCIeTpHhjvNhmaCgZtTOKIx0W1Eer78_ydYr6BXjXtN3zb89zoNW2jldk0A0zdapJmxT5IW2gnqvii_ekKVBzwCSIYbIk_SqKNeTUB5_nKyB-H7rA7XMNPy8QqNVbz"
+    },
+    {
+      "chance": 0.0293,
+      "data": "2026-02-13",
+      "id": "doc-150838342",
+      "orgao": "Secretaria Municipal de Infraestrutura Urbana",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BelYdjUsoSDeA-UkP4U6dxaE2TdtsDbNWBltVBKqKTBgTbZTiYIiL7_fvvZInRVvVF40ZensipqGDUka_i9eRHmCpNIzOp_2wsAbeDYyTg_2t1-lES8XzVMeUwVcIHB-"
+    },
+    {
+      "chance": 0.0092,
+      "data": "2026-02-10",
+      "id": "doc-150842358",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wuEoLUpJw3oMP8W33yViqIdC2RibaleuybRNOitlXCmojzr8M0wbr3Fs9JEwVyn0-N17AjaC37R4hllPckEWuKjwsgNX09FPd23_qslmm_buOT848qWl2bF-v8d4xhzk"
+    },
+    {
+      "chance": 0.0104,
+      "data": "2026-02-10",
+      "id": "doc-150843833",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?znzm3g0q-ikyWoU5Azk5AsUOw5l3_p7KhgXEVkb84Rgr9C_DTS1xQ_PeHsE6JWFiguJBMOgwx7RQPCnfOgs4zFRTmQT89B8rsyRg75GCPIhiqE8bzgWnVdYAFNyG_oJQ"
+    },
+    {
+      "chance": 0.0029,
+      "data": "2026-02-25",
+      "id": "doc-150845057",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?oc1LEUnDHb9ngWxZReXrIGnkRYbPPMunohqB8MQVmiRegm03ZvgvJ7odr1Iwwvt44u7Ko8FyJJPdfaLSdYSDeFUxTaexKcxPdJYkuHMg8Nn1wbnpyQcbygi0Qm2Ra-nH"
+    },
+    {
+      "chance": 0.0071,
+      "data": "2026-02-13",
+      "id": "doc-150848960",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?33D0WuzdegDorTWOh9vrAjTFoebglN2PFCMF9Pi0V92FcezaG6-4aaLrh1yOUHuz9mjm9a3eq0hDjfP4TPuUzHfLVd_g3jZQQJglR_24PAlIk4oTTdusrniMmDTIjdf2"
+    },
+    {
+      "chance": 0.0024,
+      "data": "2026-02-10",
+      "id": "doc-150854362",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?IcS9UHY0saOOve-RSYiG6Q28z79KThT842dWzvMalsKWgrFvzs0LjPkQU9WvweZabwSV7Qa5ahHLPDaWBVh0Hzquc_ftbgA6rQVP77HhV54RlM9_mCaBCEN1g5phUN_r"
+    },
+    {
+      "chance": 0.0211,
+      "data": "2026-02-10",
+      "id": "doc-150856086",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?q1Ltbd43BnlRrc7g5k_pvcfNfyddfDeo4Ap_LNMyDbEWzR82pL4mMCzRTsq71F1o2GuxU47sqIoIXBCl5xZmk3sPuDkdcxo4cQTVRAVJFOWQA_ZxNsaPY_bYr0czWOzH"
+    },
+    {
+      "chance": 0.0036,
+      "data": "2026-02-10",
+      "id": "doc-150856895",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?enChzDNz44oo-_c4_-ltjGH2RKFt7VdBQaoh9zNF8vwgJEfL548DZDsVV0_C9DMvaDZIss-0It-wllBHRmjdHAxUHkrzaIyL01UB2-LyCAoOpscfs67QcSXpSQGiwZX2"
+    },
+    {
+      "chance": 0.0017,
+      "data": "2026-02-13",
+      "id": "doc-150861577",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?a-hZ_P3Okfn_FZRjQWnggXpyDhEBAAipTJjJjCKP_HvHtTDAbfmDy2noHAPeTlKVee0MiBngQjRS0EtrlYVmF7CfH5ZQqeD8l50k3UAHxvEUaNDN8o_H1qYVhWLY4SeS"
+    },
+    {
+      "chance": 0.0017,
+      "data": "2026-02-10",
+      "id": "doc-150862180",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?t8JH171fFoxrLfQDOCMHKAGpojOgZw1eVOpKRLPgzph9Rq1dxXxmOwpy5WXovkEhDl8rl7T1J7hpyx7qNddl6YDJzjko7Pvvwru0FFz0toYb50GyqTvLEgYCXuQLLdTG"
+    },
+    {
+      "chance": 0.003,
+      "data": "2026-02-10",
+      "id": "doc-150863195",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?gjObmw-3gMTSRbZBXEOH-eGotknizP_pp5ZYfmxIgBKEQa4BxSRsml_vvSWx_1GFH9AB9xbaCjtLv302E-FyUdSBbfWSos0lWYyK_ipiaoi8VKgsrTws9n1rmej0H7Bj"
+    },
+    {
+      "chance": 0.0061,
+      "data": "2026-02-10",
+      "id": "doc-150872763",
+      "orgao": "Secretaria Municipal de Cultura e Economia Criativa",
+      "tipo": "Extrato de Aditamento (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?UMgCNZmGr7gTFMiwB_mri5IVQZwGw1nT5oJuVC7syMXyBLA7DrTqf00d2XMp1Hj_RUGzsNwnqOOziBCIhUV_vaaIYVWDZpI653OE33muwFkYoOWz7NdjLntoGBmeFb13"
+    },
+    {
+      "chance": 0.0039,
+      "data": "2026-02-10",
+      "id": "doc-150877271",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3sNv84uhsjspO9tsyHVC11vs-C6NRLSKe6PUa0LK1lwGeElgweJW9_cjk09wVok2riT-JXOpOgnwWCAxgkoe9rHVsNb_U_j_YB-aSzMe6w4oUHj2iVl-p7sVaYwi6Bw-"
+    },
+    {
+      "chance": 0.0024,
+      "data": "2026-02-23",
+      "id": "doc-150886636",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?irewBeB27jvEwkZ99NtlHYj3J1pP7lszwrGLa7yshKxyZ0ULHxsNGwWfmZc7beoEJsS8aM37Re4btyXoMOPKFMBaAHE10nUCrdo848LYqmhxHgkyImLH1aUAGc5AZX_v"
+    },
+    {
+      "chance": 0.0026,
+      "data": "2026-02-20",
+      "id": "doc-150887607",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?92IZ3kCydszY6OESYGOqkqyqrNz_2vF-USTOWuLVy5HkdJmHqEXQ7Ir6uLqB4LFBihBJlgxk_Ej5fRCrL3m3IWynDQfXDQICPGfqbntgGZZSk8afUoX8AWn_Do4dAQqO"
+    },
+    {
+      "chance": 0.0089,
+      "data": "2026-02-20",
+      "id": "doc-150889287",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Z4tfyTVjBcWROafbNnmCNcU1O9wEnb-X8kMmgIwG51KAk0LEi38dIUcxeUL2Ff8YeIeGHgyvY8ActMiRGQdRWUKh8SEbIwEtumlDLRuF2pSL-Af6JNAfTpmk_P2VD2DE"
+    },
+    {
+      "chance": 0.0027,
+      "data": "2026-02-23",
+      "id": "doc-150889294",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?c4Odwe99UCARxkvhrBIXLO_yjwpoeBXFN7eyM49VRX6Vmpc0wMvbMFfOiyBiM7p-zsuJL5Nq_wY3Rncm-V_WN1WOQMM9AGAVPjEzZ_K5GFa_pV8czcsfhBK3g1UpP8Sm"
+    },
+    {
+      "chance": 0.0025,
+      "data": "2026-02-23",
+      "id": "doc-150890613",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?DHsi7c1JpxvKIzmkSc_sRYnTb0rNxivxRX2Csv9aPB0rMInRV8OBII_LINMbM2Dr6BRRTkWZdq5Klw7OD23HpLapbCX_vh9TxNJABZyEFJD6QYfYLnYKBRu5Omp-2oQL"
+    },
+    {
+      "chance": 0.0026,
+      "data": "2026-02-23",
+      "id": "doc-150891722",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?zoG_7lVNukvWyVGdXxit-GiZVKsDPnxF6xTisPJd6QKKKYyPILmJlFMKBBiG2sz523VaRk6vQP_21Hh2W-RUuuNtepQ4jnQtW3Ofz6vNzReG2cfYWBpGJ2RbjVmyEMjo"
+    },
+    {
+      "chance": 0.0024,
+      "data": "2026-02-23",
+      "id": "doc-150892545",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?7ZVR2lkQiEOk_2CCQvi3XhuW2MOXNA5tdVBijciRv9K8oRDQBOmegzQFGQ9j4wYWLMjUGYx0GqN74SDTfmK4MCvtV9MFZdy_3XwNYDGIhXVsXJnTWhiOJnafXyGSnZFe"
+    },
+    {
+      "chance": 0.0027,
+      "data": "2026-02-23",
+      "id": "doc-150894308",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?DiUTkpFOO7mybM3ys0xpybgxnW32wUclJhtDLDOa6aMBqG_7SgaSakTxesEju2TKkJjTGL-AILgxOrBu0aNormvZJwRoeR8sTjH4NWlbYCaB1WwyzOzH7_KlaDUujMzB"
+    },
+    {
+      "chance": 0.0025,
+      "data": "2026-02-23",
+      "id": "doc-150895194",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?szd4WQBeUpTlqClmHekQ61sFqwvU7T2jFcpzTmRlsH8wUUzkwEUwa6XF7MHOLnhXsxE62NhEWowySN1BRdIubbgxdRhPbIwtVk_-yrfj_qBzzNKfYbrN31WnJH9CjM86"
+    },
+    {
+      "chance": 0.0026,
+      "data": "2026-02-23",
+      "id": "doc-150896302",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?aDGwPM6ypjnul-gi62_4EuJDeNqwRs08lOgwxMHElbUt_kLBLAaBw0EoekVKTPKAoxoT9XPeFH8YbWUrEcG-KK6dNmZJvjg52CCVYKgWn0gvXxjLlFjr22cj3T4uimhU"
+    },
+    {
+      "chance": 0.0033,
+      "data": "2026-02-25",
+      "id": "doc-150896992",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?jEn0nuXtJdurOrBwd-6ZN4TnTe-jmazrmfzDYhsOrRPJvhrSvMAif27yKd_8RCq08zmLdaUIfR9JpWricIr3FawRSYAB2PZpGqfl34PdRbvIz0vt5vnj9j_85kX4BwEr"
+    },
+    {
+      "chance": 0.0034,
+      "data": "2026-02-25",
+      "id": "doc-150901792",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xvjwPikX6nlinviRFLt4Oci1YJEHcmhcRpokHntV1mGa4q9-XuQqBPup76adCo0Bua1tszYu3kVTy6INmg12dBzNXZpg6bdqVEOexXfnd5L6QRlQRRIk9FiGld54XgXy"
+    },
+    {
+      "chance": 0.0092,
+      "data": "2026-02-11",
+      "id": "doc-150903595",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Bhxl_HCS2pKeGX9bD-zijITfD2TXDkVBIhIsD8gxMy_DWKPnsqyn-QRSM8Az1DzOEqdbFgVJl8jUeTvEYsTLkk3QFh1-YoUAY-YnPyiYUTerzXfGIMzKe_4Zu1fO_EY_"
+    },
+    {
+      "chance": 0.0035,
+      "data": "2026-02-18",
+      "id": "doc-150907062",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Ki6adMl6mRYnwzII8fXuYhv-lt2iujXGjrqxu8pzWiwAX1GwGLkXegSN0kFMPLzXC72rOuylr-vrqPtCel_kWsacyqaqqZfex8j7N1LVQV2xcSbj6VrY_guXG8JqwajV"
+    },
+    {
+      "chance": 0.002,
+      "data": "2026-02-13",
+      "id": "doc-150909137",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato do Termo Aditivo",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?sgYJwF-aeGxGkaGJGCPkuNsRfbmwc0mEdd4ykTwJsDJotFaGku9oBgv2C4SRpfZ_pOXPW-mz1VhYm5N5lu9c9Lj4r2p4N3YoOb_NNp4nGUk4W2uvpyqeYAAlV6o_Qnfz"
+    },
+    {
+      "chance": 0.0071,
+      "data": "2026-02-11",
+      "id": "doc-150916768",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?e9buxYQJDUCB6xYNH_lsQBkSYgEN_cxKuucNuoQtE1WaBiXAEipDfMDMUnTU5dJPSIz2En1iVy5jfdoXT7elgSccAfQgKm-hSIary3eM6GBQ-oCSwGcErxdjQF3awB3E"
+    },
+    {
+      "chance": 0.013,
+      "data": "2026-02-12",
+      "id": "doc-150931719",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?DUiX-LsDs84uBGFJgN43XCIZowldNfQTvwSwo7ZMomCI-5LZo9fsbZFM_SIALiPgo270Ptzkl0bmQzVBlnwHc79YabXrzWaltYUBqWRfri-K7LGy3NW1NGDuf1TMOMoM"
+    },
+    {
+      "chance": 0.0061,
+      "data": "2026-02-12",
+      "id": "doc-150932214",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?N4gyMonFP6Le2c-8eaw5rdU3BRzg8DnoRPPiFjFVJgVWvs2wsVUTyefqCwvSGOYXK6CJ6HK8yfMcJ_KkqwoP3MyfJUOr7Dnx9ejA0yJSFIaQxn6LuK1X3bsMJF5Ct30f"
+    },
+    {
+      "chance": 0.0194,
+      "data": "2026-02-19",
+      "id": "doc-150938068",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?CuBLTpK3LGlWjWmsjfQ80sMgg-FUzWLbaONLpmtyPomRucBhMdjn1SGiZ0Lg6oTol7e9kZOOVxWJB04E920LNRcww5-h-p20WQj7ciqofDaFvJ_HW1NyL1VfqJ1IBv7N"
+    },
+    {
+      "chance": 0.0073,
+      "data": "2026-02-12",
+      "id": "doc-150939290",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?qLl3SCut77HDzOIuPF2F7_fQfvDYAMpSexwLS0IOiqQ-eE2rWKHLXxnce5GpDQso02XqZ3t2dH6-ZVIXiRsXRcT9drTrErGImTDIkggyGKBppj4Q3gppzpt7RGmK87oD"
+    },
+    {
+      "chance": 0.0043,
+      "data": "2026-02-13",
+      "id": "doc-150942656",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?8SnRcp5G31uZlvRogLF2bUWzxdxu2vN08ZfZXBOry1X4IXFXtcVcznW5iLrl-Hj8uPo02Yk180QZPPmRhNFO65owX4vf-vbGaFAe2xxGIggSEdzgnMMR-4Ls2yQQV3dg"
+    },
+    {
+      "chance": 0.0031,
+      "data": "2026-02-13",
+      "id": "doc-150943489",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?KFoyhk_DDNuhSLwecnQS_3F5eRlWWH7oovqTZlitsyGWvGFO1rsDDpB3H9QeEeBai3b-a19TzKD03bQYTM7JJBmW2c-kTpfK9m1uEywLlBrWIfV6J2B0DxrSZ0qNNEOW"
+    },
+    {
+      "chance": 0.0111,
+      "data": "2026-02-12",
+      "id": "doc-150944923",
+      "orgao": "Secretaria Municipal de Cultura e Economia Criativa",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?q6oEOpZ1Z7zfYIoNH2lhYgvT0q_c6SW0LRJ66sYRkHdqftQRzqJMe29XP3blHwo_G9BLSjPwwjAytUeUrge6ChJLsbEMORxrQvN2ncjSoRbMZbXEobBF1c9z5wWB7Rcv"
+    },
+    {
+      "chance": 0.0081,
+      "data": "2026-02-12",
+      "id": "doc-150950575",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Ns-Wq-Hr_3eXHQxr4_qARhwL8jLSTo-QldnLBUROm9bXGQGSm2YOJdV3Jn4TTqC9G3FuqkibNOEV7kzpt2U_KbLetfCU-0eZnlJ2iCOu7qNrpLBcMvOctpljcNsj8MuY"
+    },
+    {
+      "chance": 0.0022,
+      "data": "2026-02-13",
+      "id": "doc-150956903",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?M_TAc2rx24uGU749bt1kZervTdO7ooLW9-U6BJiORe--Pda0vDMw4Qqb0DsTPuzbcZUYRYpBXECouPm_sHF7BtnrfNfZBdGiBAPUXxlKMTzt4PtBSwPuA40mcxgk-rj1"
+    },
+    {
+      "chance": 0.02,
+      "data": "2026-02-11",
+      "id": "doc-150960396",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wM_MNF70h54UWKzdE5I6S9U4QF8bJfr0dMOGvTLV1yV8clCPpPWGj9btysJZyKARIBYYryHInjFiO7H_8UFh3IlbdzbADw1aTsYznmbzPbLKmHjRDIjR3iyP6WOtYsm1"
+    },
+    {
+      "chance": 0.0083,
+      "data": "2026-02-12",
+      "id": "doc-150964550",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?l2JGfucH-wQori5X6Jo8MkPQlZmaVYk1PvGV76Bbw8yMZqcK9rhiWIIuxaqOhFR2JRJzmy62CCslM6OzZRh_TzaIuz6J-p_VIBSGvnMA2AMPQPH1MrkjN88h39sI9qhP"
+    },
+    {
+      "chance": 0.0169,
+      "data": "2026-02-11",
+      "id": "doc-150964901",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?OuQP8ADqgLJSnW-ApLZs2xXkYALr8DTOcVwT4o9oJ3-3YAarpwJovo3xFeYp0WTcNjr8dzptSNisVGrvF1NnMZSAQO5N2eAmtJvUBGrSUd0dHCjFATuo40Y022ue7vGP"
+    },
+    {
+      "chance": 0.0034,
+      "data": "2026-02-18",
+      "id": "doc-150984202",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?FvlgBO3xWmgxcVo_u0EgdeWYVPuKIlrhR-J2-dhLWl4f_sq-q2bZJY3JoZTpPxORNqJLwJj4zMfNQVtOpdOxGrQnF8B7WQ3YkBszZw6Mp2qFHFKvqiDItmNq04XhZNsE"
+    },
+    {
+      "chance": 0.0034,
+      "data": "2026-02-18",
+      "id": "doc-150985563",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xAM5vDchorYL2pQtQjZRb2mDaT2-7yrP16MAuCosokErnBAnYiJ1ObBEg0aqXKI5w1j79H0bECgJsLb5gmeadfRmDbTxUtKOppx6PUHc0WOyagrSdybntyHH5qyNJD8p"
+    },
+    {
+      "chance": 0.0043,
+      "data": "2026-02-12",
+      "id": "doc-150985627",
+      "orgao": "Secretaria Municipal de Segurança Urbana",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?T2xwjUf32_nkx9hjwk2j1evOl-z3cgtLALH5EAEnFXc3fdNZ00D_fkcLToyVtNsMlk6g9tBpiVtMT9oPjPL0Oxa7wKfKQu1j2AlDrsE1C-kJvA2KqyAYtqSsZm6bQ0hg"
+    },
+    {
+      "chance": 0.0034,
+      "data": "2026-02-18",
+      "id": "doc-150986920",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Aol31_gyBfJDeb5gd3f95buTxe4xrYXwBWkwMYkyPeO6J8QNxqEhv9iW0CcdYscdyFSrsACEPoFpjR_snUzLCe4zWhloy4t8kW17klt9bN3QHqF1yLhkZXP5DBr07ydO"
+    },
+    {
+      "chance": 0.0145,
+      "data": "2026-02-12",
+      "id": "doc-150997580",
+      "orgao": "Secretaria Municipal de Mobilidade Urbana e Transporte",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?tdLtyEgH47njuecDn_3KNTQ4IcHZIXjhiwFwynNPnPfH2NM_LEpet91-s0ob6aZ6GZo9kvLho-_DfwmF6QLJPDZ-jCMRWqA9EHqOat0JQxu2uA5Pkc6w6Mok31BT6pMu"
+    },
+    {
+      "chance": 0.0122,
+      "data": "2026-02-13",
+      "id": "doc-150999525",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?oG1mJQbPCED5ooY4CTrU143ouEMxB-MoGm7p264JXHjewuGOETdrAi5mLvFfzUekFbHTD5ahnfDtjKySYz8jQUddNRxHLYsghXAkmr13HDG06buyP8tnlH4Eja_rkdWn"
+    },
+    {
+      "chance": 0.0095,
+      "data": "2026-02-19",
+      "id": "doc-151020591",
+      "orgao": "Subprefeitura da Cidade Ademar",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?mfnWzNllf9zswvM5tczdYFPv_HWRMa2Ew8f9MP9wY4ZmfaTJAc4gSfKGVf__z_oSF42dXI2OCCsF_cEnLicnj95I2U7a9yR2l1KOaVwhTqh5DORwdAS_Q7ybHoWU_9p2"
+    },
+    {
+      "chance": 0.0136,
+      "data": "2026-02-12",
+      "id": "doc-151020923",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Extrato de Contrato/Nota de empenho (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?L3BoN-Ds6-c4dQ7UEVBuCeG6eROwwpbXODHr1gUew61A6fHu0SU1rxGmxsPRlHEk008QXTlG5PO6ydy3UUEKg-mdEkCur_yOUXDeziJhLrvlvFG6QAZK6cOwcKWHTmOi"
+    },
+    {
+      "chance": 0.0283,
+      "data": "2026-02-13",
+      "id": "doc-151025518",
+      "orgao": "Subprefeitura da Lapa",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?rcZ0LfMju5PJBry8ybG7Nmax55lx9imzysD7cP0CT6gnfIWqvysTVbvcbih5peQrY6yHQjDW3AJDuUj51vYUrvSF9aUutmucnGy_i10lOGK9Jj53_N_nTN2RvaFTUnrV"
+    },
+    {
+      "chance": 0.0037,
+      "data": "2026-02-12",
+      "id": "doc-151028983",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?pYpUBn9P6XipDdiHD_CmrTHNdKVzmZuyMpIlpa_4bTKdHaONmhe3gYMzVXCqsrVTwusGovxbCeDOa9HdsQM14zQvQK7MkRrZHR0J-r2cieLv8yghsy7nbffsWTmKq6NW"
+    },
+    {
+      "chance": 0.0068,
+      "data": "2026-02-12",
+      "id": "doc-151029347",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?GXUBBnBNvzvcBlkGiRhEibMygOC98t-1zZKkvgCSb7Bc4zSiURJSwYgPz0siVoDO53jdiDDsJE8LYOSBUI0dJ7Ls1otPeGYGznkBcqpwzZZmif7E8D8MzuOTXSYes0Df"
+    },
+    {
+      "chance": 0.0029,
+      "data": "2026-02-13",
+      "id": "doc-151031179",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?R5wVBopADV_UztkG8e7RYJ_ksuxDOK0976N7LGjp_-PIwwYSCtux0Db4jycBkOEi0bmuo735LnZm0Twf1nJDfW04NIqy1bKnnoBz4yyo5exh9MM5Y9DGvL_IycO_84C4"
+    },
+    {
+      "chance": 0.0255,
+      "data": "2026-02-13",
+      "id": "doc-151032158",
+      "orgao": "Secretaria Municipal de Cultura e Economia Criativa",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?OD0-dMrt3V4fqqQVQsg6OMGHIz6vYx4W-oa35rCCfcZxvoolWhBfGu0AFD-L71Kyx9WXV2JGtiVOOTXZ49wrB6UvpSM6rNV4NCvnldek5LRI7ptvmPm8qFxmoXE8yx9X"
+    },
+    {
+      "chance": 0.0018,
+      "data": "2026-02-19",
+      "id": "doc-151035932",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?XH1w_Ys1M-D9_VsWrR2OJ09IBj6rWjsqKlxlK72lziqQg_OMVaQQeHqiQHQcQQa9iCqK7mhHPnqbV4Qpgqb_Zlnts6PCo8d7CqaKYPJo9S8M-qBzOBK34JgNo_DXMQDT"
+    },
+    {
+      "chance": 0.0082,
+      "data": "2026-02-12",
+      "id": "doc-151061971",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?bGZZ_W9xjXbrmAvaV4GGkdQprIAkvEZy4I30kmOPsg47Bs0h-ZRyxYqj9Ze2O19sCS5a_Yc2V2w7LRnIK6FhpYD2PuTLMKMqv0UvY8_jtv8hxCcgK41o3230TZMkuCfB"
+    },
+    {
+      "chance": 0.0206,
+      "data": "2026-02-13",
+      "id": "doc-151062333",
+      "orgao": "Secretaria Municipal de Cultura e Economia Criativa",
+      "tipo": "SIGPEC Despacho Averbação de Tempo Extramunicipal",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BziNb-i4odaDKfKx_K_ARZDvNRfVImAttJaI7HMSfg8JOBF-fsyc75H3k4j_U6550f8TANvF5ty_Mly0fAt92_HJH_6Ar_WTY09WVLoXh-mWaReGm-gKrFf7lMPK0yai"
+    },
+    {
+      "chance": 0.0283,
+      "data": "2026-02-12",
+      "id": "doc-151062716",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Título de Nomeação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wj5g0wYWr_T40SJEcRcbkFR3SrSW1q0br7vCc0zA75p08X3uyAaLah1d49cNLL-HVdsBXS85wbADLR4DXeoL63HrMrV-gfKqkCWomSnM7I42oI_7tL2XrJ-avz8pPnVI"
+    },
+    {
+      "chance": 0.0034,
+      "data": "2026-02-13",
+      "id": "doc-151074611",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?FCgX9j2QrQRUI4quTaIKwhuBEGPT04AtGIdeLF9R5AIQ8uskwrVqUAFz2At8qBOnDPBgcRoLnEhG4I3wlxkbNYzWmAgNkTdtRXsoyTbS6cLjtIg5ht0R40o1GS5MDSGR"
+    },
+    {
+      "chance": 0.0261,
+      "data": "2026-02-18",
+      "id": "doc-151079202",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?cY0uHcZKd3ezC7vKaqS0wrXPNCkT0hKuBTMIjA0SFd8oFJXUhHDscRkP0kC19Ao8d4YMMU5vZD7aVLcVOWbjHP57MA_K_bFfD9RhxarLWU9JhS2NwdR_FLdzj3gVdQNe"
+    },
+    {
+      "chance": 0.0017,
+      "data": "2026-02-25",
+      "id": "doc-151083871",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?QffwD5YM6bViqoGSFUSRTPSspjqiN9FCNLPV8UtgLYQHloP87SLB-5MbpmzQCBfaWCgoTi68cjjmEXC11YNGeQxKGhZykKa5E0BJesFF0bWrMi-5XdH-N8z78HpMWnx4"
+    },
+    {
+      "chance": 0.0034,
+      "data": "2026-02-18",
+      "id": "doc-151091933",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?fd7BgotDkMna777f1asTYGg7U8J6fQ4w8k0BSW0iCYUO28US5l4jnbQmISh8p6_1rMT8hcYhWl4Bkn9yjNIsPXcT2JF79a4zibGezqpjarISQt-TOTH8VBfFqj1GRP3u"
+    },
+    {
+      "chance": 0.0051,
+      "data": "2026-02-20",
+      "id": "doc-151094441",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?sotBmdIJa5ACJ3mRPMetTw6Du1t-LRTdGRTwQjXro33sCRKfWhqN46lSw5KLNzDdMTllmdeO0dRrsQKW5t_L_RAvvbA9AweYbRUGcBx6JiSjonlLEYlLkREvZA-wLqrd"
+    },
+    {
+      "chance": 0.0048,
+      "data": "2026-02-13",
+      "id": "doc-151095012",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ldtnWmOp4yDF3Y4ZDBBxnSKqmsxK3zfOAesTFAv_Yo1Hx0zy2X1nt3bNPOs3mQecx0F0Wr2ddKYtQKTU8k-pxxlx4-Ues68QUUpHSEWFw0znCTi9JUZiQtrZbxTkCJiM"
+    },
+    {
+      "chance": 0.0034,
+      "data": "2026-02-18",
+      "id": "doc-151095322",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?zcFZvffhd0138PSyihx4DIKR6hOFshBqV4p1Q3GmWnPBJmKNrC8jMQv1hRFOH_Mx6dznmsp3qZTYPFuCHnBkCcCwBdArPQeKYpz1_JYdjYFUExIa8ZXkK6XsJX2ncoax"
+    },
+    {
+      "chance": 0.0134,
+      "data": "2026-02-24",
+      "id": "doc-151100810",
+      "orgao": "Secretaria Municipal de Urbanismo e Licenciamento",
+      "tipo": "Deliberação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?MqRXv4_pZL9aJCc_pxhK9ycIWsbPCeuKZZbj4IU1J5rOsuzrDCCvfDt7y7UjE_UCwfLdZesUbApZdbQbtTj8BimDsc7M4sZZylK9aohwemuLf17hT3FG3407-Sm-4b7m"
+    },
+    {
+      "chance": 0.0275,
+      "data": "2026-02-24",
+      "id": "doc-151101815",
+      "orgao": "Secretaria Municipal de Urbanismo e Licenciamento",
+      "tipo": "Deliberação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6txijKbFR0D8cvegcfyVwO8hkWfBa9MxdyIQUDS78EkUhnVnswuMr_NpqKhUHgdgHcidx_ZTuMkOAQVzt122DqKrSl6Y1qLbR4ImorHpZrKjOs5YtqvbOLCBn_gndRIQ"
+    },
+    {
+      "chance": 0.0027,
+      "data": "2026-02-19",
+      "id": "doc-151103240",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZPoSn0gX2q43bWQ6tvqQ4uzRPKpQiAJSllsk4ZrpmmJllGltCpae0LHcnuGpaSFSYtu3T5q1yQ6EKdnUOeOIflkFYxDQ3fbq6F6Q09D52KHv0qsS9lsd16SRCGgnWmnq"
+    },
+    {
+      "chance": 0.0174,
+      "data": "2026-02-24",
+      "id": "doc-151103274",
+      "orgao": "Secretaria Municipal de Urbanismo e Licenciamento",
+      "tipo": "Ata",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?HIqsDbV9UJFpB26NhTlXKpPy6H6aRCEOXKGoq5rlsZylB2frTlMkKZW9P5iMlNhSy09GS4WzT7uKOcBpW5P4153dxV3KukPEHtnlblkM7QV6Ehre-bz0XlWHJZCOfo3i"
+    },
+    {
+      "chance": 0.0022,
+      "data": "2026-02-13",
+      "id": "doc-151103423",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?VuXgDGBJ_8DLtcxUKqUTSIA86OoMQl-CbuoByQoVAJsrziPFVMBwb3AZpk7WHXEXZayJzn2R9qKex7KrUBwZ4fhABcNLau7NHaWp-nebPuA0vq_W0PGe-wU-fga7OVaE"
+    },
+    {
+      "chance": 0.0024,
+      "data": "2026-02-13",
+      "id": "doc-151103577",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?tvRAiRTjJ7ydtNZ4LjTL-G9K_JFGzUyRYuXBl04EujIztCk2PhTDrX9QxB18x1Fmbh_pkJu2qRbBdsFmkO-rFQ1B9Y5IVN8npwq-pCPRDZOZyaGU2jBUXxD-hCh9Z2JK"
+    },
+    {
+      "chance": 0.0016,
+      "data": "2026-02-13",
+      "id": "doc-151107131",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?nq4qpPCNGD0nGoA0VfVdln1oxBYZwa5od6hpjnteOeOzXraiar0arRUMflcxwGK96WQWBfD97q_ORV5sB4rp24XJ4HOf6k5WGELshuBKJrBYJXqCjnI0L90fCjXMjfHq"
+    },
+    {
+      "chance": 0.0015,
+      "data": "2026-02-19",
+      "id": "doc-151108163",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato do Termo Aditivo",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?93p6u6FCXOVy_o9UYw8QsHBri_-ISfdXbjMKPTLO-C9kF0jUUweyKQ3MPpYPpm9BgG6eUN6SJ23gXXmMDzAtxvTLiR8JccDDgzIRyMlcaoxSzzKYur83ejOjoB22gXuk"
+    },
+    {
+      "chance": 0.0011,
+      "data": "2026-02-19",
+      "id": "doc-151108630",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?v-QvZdOS6nob1T7uvJGyuebyJubbEzZ1GrLHqBCrDyPcLUDfWKaZ5_WRcMQekD6aSN3fhFGWZUKwnvwUTpZyaHfvW89MdJ4ioVoFw3eD-sUiF-jvHfCVddL9xflqEIUm"
+    },
+    {
+      "chance": 0.0044,
+      "data": "2026-02-19",
+      "id": "doc-151126063",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZsRsF8rSg0byjlh1cIhbJz3SAqPvwzt7_PVMAcByRKoggI7kdTlLiKl2r5Et_UEko_-AvOA5abajitWme37COo859N-aEEtumWcLcRKBiVHDiObSGjn4EMr0TcQ7CT3H"
+    },
+    {
+      "chance": 0.0028,
+      "data": "2026-02-27",
+      "id": "doc-151128430",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5GFV_Btg_ubfQbU9GxHOWAK9Xr7iJciXSQw3whmA4zEo18GfJ4XdPuOdeiO0H-Bxk7uz8iwXVypVkrH9FNQOyEN29Ra7-oWrWgEfb3L9kDiyPnIgThaTXPwral3Tx6b2"
+    },
+    {
+      "chance": 0.0232,
+      "data": "2026-02-13",
+      "id": "doc-151140358",
+      "orgao": "Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?9ugEsQtOufXdvDK4hhoGeytsM5-_8_nK41vQVAKbodHtnUT9i2ZPWLkia03e_PaKnH4McfdSD8bxe8TgHu7_-bHSezSjUpbFw5lshZvKUasSKKgpWQODG_gRakt_MeiR"
+    },
+    {
+      "chance": 0.0108,
+      "data": "2026-02-19",
+      "id": "doc-151149185",
+      "orgao": "Secretaria Municipal de Mobilidade Urbana e Transporte",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?oU8o6lKsmav_8hUF4tEGtfdr-mNDdkm9p1lR6CX84I1UcVf2k9fCD3exslEMAnqdyzwXvQw4uxYFAZ9UiY7Bcz9jVi27I5x7R_mgjj9oi2N_mp7wIVJGKvBE1QpbG8cZ"
+    },
+    {
+      "chance": 0.0109,
+      "data": "2026-02-19",
+      "id": "doc-151165168",
+      "orgao": "Subprefeitura da Cidade Ademar",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5BYO5er1Y6r2dIZzuJAXx4EbhY-DRWd2p2msXFmwijTXM1MyWGxdPfGKIUSu_9S5CzVwRLx5xl1O80V8DuPWAb7VRGcGAmy7JbVdisIstcqsv_zmbCR0pdjixNNUlIws"
+    },
+    {
+      "chance": 0.0127,
+      "data": "2026-02-19",
+      "id": "doc-151167470",
+      "orgao": "Subprefeitura da Cidade Ademar",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3cQ19hVSA50qv3z4Fzed84bGJ4zLjakEmrTExN93irlbRGUHXs_t2pVhGm2d4XacZe6uDZW9tFNHa9uDin8xZ9gsBXL8isH5wSQ7q9So_V9svSWop423tKYYOh5O9VBz"
+    },
+    {
+      "chance": 0.0019,
+      "data": "2026-02-25",
+      "id": "doc-151173557",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?g212zl5HfvYUzLELuaTNl06VPo7ge_jgumR9dhRziqXtww1T_XtxWOw2-MGntvh42IZa_xwGYfAZTVOdCzkDAM6x-Ph0Y2JRmzNfU5XTVWRHXytuzAV8WcBisIN3tEvK"
+    },
+    {
+      "chance": 0.0029,
+      "data": "2026-02-24",
+      "id": "doc-151176203",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?89df-Ji2gwFllxGg989CqWjC5ESV0ZMKSsUWDGkofdCVq375XAq-O8WJi82TINvPv9hOV_gLr_Af9VrdnfKVTxwH3ykXYGFgA8D2lMrG2-FEewd7hsu5P98JKVf31Akt"
+    },
+    {
+      "chance": 0.0049,
+      "data": "2026-02-19",
+      "id": "doc-151179121",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?uU5j7AbS0CbzIGZ5Y0tzdW8Mhp9udJo0Jp_jv_daYt3UHiDoKOGP2Xy_Eig8gqQ3HxZyUKpi4P9Gxz2MMDjO03BIXKjo1ytQV16snn70zNUbFmWAh7okhtARv-5BqrRZ"
+    },
+    {
+      "chance": 0.0038,
+      "data": "2026-02-18",
+      "id": "doc-151186189",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?787_S4heYnQTUKz4exdIyOHLeR8M8GBYOn5uTVD4ZzL2YTznAaeDwPY1mb1hYRxaOaToPVuaU6KoZU15fprDuIp8CidDId0VatbszH4QYJbmr2_7Nyq-uM0_4UkakJw5"
+    },
+    {
+      "chance": 0.0014,
+      "data": "2026-02-25",
+      "id": "doc-151202984",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ofTU1xgUMDI3zAmKIwn1IZsjTU2TrgoatSU7ZFzdH4o5wUv6HDwT1EyA2qlT3UDL1kpf3Ku-yp1hNL9VxIAMNlj_2vtU9HAVeuN1HLKmaZFRajmtc1OGoLEuVfeGIj4q"
+    },
+    {
+      "chance": 0.0094,
+      "data": "2026-02-19",
+      "id": "doc-151220301",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?zFegN_I5bRTen1OoAzW6IJNGK1egxpAcVQ2u2ACvtN-PXj22mGPcmSpBigtT2zIO6VmPY3TIDvTb0Y1v12PiCQCmeM0GaRJDLCyFjwJmSv1r2--W8Wl7wUvaiL-csAIa"
+    },
+    {
+      "chance": 0.0233,
+      "data": "2026-02-18",
+      "id": "doc-151222650",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?HACiR9UBymqCcTdVU1UNxX46WhfqbB3eayJZ3Iko-pphpcb3jXqR1g7UNl8EHy5K1T40iesuvLkgquyfyV5DPzzseUyxVwiWcfXPJ-rdUa71WyaATjXpBROicWfgIfeR"
+    },
+    {
+      "chance": 0.0034,
+      "data": "2026-02-19",
+      "id": "doc-151223953",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wmVr7Ro6FUe_Ev-YD7O6Smlb02qOUIwkw8MbzPY8ldni2ttqrQ_vPpNFIj1Ng4dvNTls0r7a8NNd3l9Pw3pabDZ9LHdvUhC2bsd5MHnisUTVO4B7yflV_5kCYiQ5Lem4"
+    },
+    {
+      "chance": 0.0109,
+      "data": "2026-02-19",
+      "id": "doc-151225900",
+      "orgao": "Secretaria Municipal de Mobilidade Urbana e Transporte",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?lh_YIu2VR0cua-JSBuhlCxK9xTWOAENaF_a6msZ2-_JUDcMcB_8xlI2jGWFS_NrO8mtCCt4H-B2Xo_dqWyFeX4jM7h5elEnOyNXZsHF0qBV5ho6lf7j17kHNW0cJIOv6"
+    },
+    {
+      "chance": 0.003,
+      "data": "2026-02-18",
+      "id": "doc-151232170",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?OZoMk1JS0EItqYK25HSrb6dpJZlp8fNrkiAhTYd1oQMkhHlhuqN5xxYMfammDjo1k2GrnA8aCFD2viBP9fWYk1-j9ZPEkrUUZW7e9p6ppMxYcvgvRfP29E7UAOGSXZTp"
+    },
+    {
+      "chance": 0.0146,
+      "data": "2026-02-26",
+      "id": "doc-151254952",
+      "orgao": "Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "tipo": "Resolução",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?8362jBVESrNBghdeKdHa_ivCc-1AtZ9qtxkxqgGB2h5GwnZzAx3lgBok6JXEd5NGj34U4urw2BJgnGZZYGejEQ3IziWQgPjv14lPuPdiYuAubWuZ6GDjO1I2Qs7xQVsw"
+    },
+    {
+      "chance": 0.0116,
+      "data": "2026-02-19",
+      "id": "doc-151263664",
+      "orgao": "Fundação Paulistana de Educação e Tecnologia",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LY_nu0oq-DagB86nt7Tvsp3km9I0kQQ05O5UVqISQc7s3GXCXPFaIBNnYhLMi7EFYnUj7F2HXZnL4iuAnZKzjdlwumQl6FwVcOlFian-_bBcyj9h5RO4m-wynDVBwUYh"
+    },
+    {
+      "chance": 0.0089,
+      "data": "2026-02-19",
+      "id": "doc-151264439",
+      "orgao": "Fundação Paulistana de Educação e Tecnologia",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?KZqdYT2q36IZB2AwEy1tbW8Np1ofTC0G4kX0RAmFtmwP3HohzPt94vFgivS4HMTfNjF0EcRis0aNObGuEOUj3uLWjepOFO0bOkKFsjG74jw2uDBp-DWTlbIxcQxjgg0Y"
+    },
+    {
+      "chance": 0.0036,
+      "data": "2026-02-19",
+      "id": "doc-151268024",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?tYWhBekOu-NzWGwoy1V8EfWwfQrYht2OWKW40TvO1_sCNACSAyaTNPA8f-UWl_zlWLorq-BCFQRpcmU2z-HSGkDv2gu3abKuZW_lz5tvtlZTjFRKU8dmZv5MTJlkuykJ"
+    },
+    {
+      "chance": 0.0021,
+      "data": "2026-02-23",
+      "id": "doc-151284001",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kP8CairTR7AKbKNEoBcCwanFVVWkEgvi7tshSpf0I7gP7PWO_4re5_exKzOjwnqnzW30jqNpjOWtHTV0jt9nRwJx9q4IRCrn5Qdb2lFXrDoMu4yVfGITfj5aQfefZfUS"
+    },
+    {
+      "chance": 0.0027,
+      "data": "2026-02-19",
+      "id": "doc-151284068",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?bw9Q-Nj9mxu8n61uXPHyxQKz-bkX3n-4b8nOZgYRvMG4x-L-iuCP_qLSsABWZNISQAvpSWnCewipbWA6chbBRJb6xon-jAyksfRU1iRawKYS0Ij7N20uoX1Hp9qT7oWZ"
+    },
+    {
+      "chance": 0.0035,
+      "data": "2026-02-19",
+      "id": "doc-151286327",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3-ychR5jQQO2IqUTXGn5_WeZ5_F82w1YS-U5uiq6CkojnkCRR0MW8dVE8kz25IvDk6vttny-vC9JHEm6Es7QpSiBtQPZMb5TZ-F7KHgVFZRMAfE15h8Ae5N6EGd_Wvu4"
+    },
+    {
+      "chance": 0.0031,
+      "data": "2026-02-20",
+      "id": "doc-151288049",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?9Bu8r71mjue4DK4Ogy9FxC544LoN0sT657xIPbrJjIx5DUPMkecn8uEdOz6B4lAY97XmqYvfRYEJUpT0hKfpMARQPTaxDzER_ghPsAqOvUq1N-73lxcKfheg4OUBU7cw"
+    },
+    {
+      "chance": 0.0033,
+      "data": "2026-02-19",
+      "id": "doc-151290555",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?PcVUrTCekMAtJ1ns7pTVsEURtjMeUzSeICi1NFaSchhg-2u6MSNX4x3xKoQLpwmJuoDd9v_J73YUmVNiyRaqZ-o0T9LY2aI9pS-BZBdImP9ZnzrAY3EX0YL3OZ4sRt64"
+    },
+    {
+      "chance": 0.0109,
+      "data": "2026-02-19",
+      "id": "doc-151291029",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3rOBXvyhcz6wd8JZdU_OOPxk3Su3OQ3hbiDD7ZCxN_0OzOcNky0uhp_cS2s63u_-L6RNYaWUBdXFhIuk0wVKpEB3y7m8DONmT3L72wQuBZ5zhBm_pTW_K9Kf3GMl_T-X"
+    },
+    {
+      "chance": 0.0111,
+      "data": "2026-02-19",
+      "id": "doc-151293086",
+      "orgao": "Subprefeitura da Cidade Ademar",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?643qWemXbyoOG262BMHGmxohtcQbN7f-YQ-HYAMmVPerHWMRpG8PJ1KuP7PyEU-ENYxfXCmFYtFvrfAqiwQSrVzWhoZ7uM_IkZGyYBePMuv_ye6vA7-9xJKis5Sq3nSz"
+    },
+    {
+      "chance": 0.0032,
+      "data": "2026-02-19",
+      "id": "doc-151299427",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?URVYUympI7MaqD3Ibn1TQnA2tVbJ0Atb6APrMohEUMfOKxR7nZODG2ae8MFFbIV5QlIebE1FhmC_qasf0kragVSCmNf9n7hubLwbqZpt_Gis0fbg_dUHUhLohR4VFo7f"
+    },
+    {
+      "chance": 0.0021,
+      "data": "2026-02-19",
+      "id": "doc-151300739",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ioz4mD2batwiJzQazCDPW6f4BoxhbDHgmcj0GmUVPxQuS54h86pbRVYiBhLhx2_raUtxeIDwtlmdhfWIWU1uVs1uu4LZxrRZZOKUGXYHu8NXdqJdItB6TSwjVt7eg5nB"
+    },
+    {
+      "chance": 0.0037,
+      "data": "2026-02-19",
+      "id": "doc-151300781",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Outras (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?aS6ax4JuZB0Q7lNVdDVePIIwJ5zup1MDgF4iOCLrVXRRBe_d1O7vc13Pb4c7KpdYCXSkpdMywqecq1txH23f7fv2t9tEogGsrsSRnitxtVEzXF9btmfeqiCN3OvT-hu0"
+    },
+    {
+      "chance": 0.0092,
+      "data": "2026-02-23",
+      "id": "doc-151304719",
+      "orgao": "Secretaria Municipal de Direitos Humanos e Cidadania",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?cZEZojuX0xwlTXPV7sLEBf0Ek1q0DjbXPmpsAB2j7ewoSBjtJB2QXDzFjYQbib854TCcaFobnQbthP_psQhMCIkyTxDbdPiinT4aiu4x47K06OxW3a3OhJQfArQBR-NT"
+    },
+    {
+      "chance": 0.0112,
+      "data": "2026-02-20",
+      "id": "doc-151309933",
+      "orgao": "Fundação Paulistana de Educação e Tecnologia",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?zgluwyPfL1Ah8wMikxEa0AlCty6C3GaGeVrHONPNXxGMJ55Uf3bFTPnuCMPp3oM3Bi2KRpd53HtddVKwgj5KG7s6AMXstZigK4xpfGSUreQ1Tfx-7cQBTQFWKgprMg8P"
+    },
+    {
+      "chance": 0.0039,
+      "data": "2026-02-23",
+      "id": "doc-151329379",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Extrato do Termo Aditivo",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?8vCPUZuUqefFVDxztsh5blaKAcpjz7aBpAtykoSICwEs515cd9G8ZRg1r__jgR0ArYhCeP_jr17NYKvOLysI2C6S-IjbZJUQtoP5OQTDZTyEGrh772VsNYBYHPCt0JBV"
+    },
+    {
+      "chance": 0.0088,
+      "data": "2026-02-23",
+      "id": "doc-151348230",
+      "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?qYE1thez-H6JUfUg1ym_fNKB7kjtuX1mMzy8djMinlOGayAOGb7DRKTowv3f3DgbcSzeq0kJtiConBSwloIcCPZl5V69x8f2osxvxf1wxvFQR1_-oRA9vGGlZJhoKfdt"
+    },
+    {
+      "chance": 0.0034,
+      "data": "2026-02-20",
+      "id": "doc-151349279",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?A8aEECVCzt3E4lqYstQhvo-v9ybN5iR__Teaij5etUuDYGnemvgibwvp8XlgTgdi9F7fttr_Y42a2ORitOMlb7e73kUfv7Moeyq0BPVlAESyikN6YcBEcIt83y3VYZud"
+    },
+    {
+      "chance": 0.0211,
+      "data": "2026-02-20",
+      "id": "doc-151351439",
+      "orgao": "Secretaria Municipal da Pessoa com Deficiência",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xxhZ32tcmBvwlpeS44Z0C1R-diOIIk6Vsd9E9v3PH1i57YAO-R0MXWZnsCuaVPmB8ycivtbGKmssfuiiMmiAJtKBlIcyNG1xyRX9ri2mauKRrKlQLfvjBhyc3o7KHmte"
+    },
+    {
+      "chance": 0.0043,
+      "data": "2026-02-20",
+      "id": "doc-151356149",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?RVH1yS--jeDjzcaxfvhU9NHffrUzMSV43ptYhYp5Is7EERcMicXfyMjaL3gcTKdYkQttJ2-PZHLWjZf2gf7zxxvWeExGL6qOC2pbnRIX5BF1kf7ASR2L61lKDyPWFlM_"
+    },
+    {
+      "chance": 0.0111,
+      "data": "2026-02-23",
+      "id": "doc-151360115",
+      "orgao": "Subprefeitura da Cidade Ademar",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LYfmA90R1brkraUSfpsl1eruUF3BMUEHDOMBDllE4bxi-l6xvPTvd-Y9zeZZ8x4LmbFPy-PHig8OTfYyUiH2skgGIpVBYmvLlXI40QFhhrje2y7iVPlYU8sFBcJs_m9n"
+    },
+    {
+      "chance": 0.0186,
+      "data": "2026-02-26",
+      "id": "doc-151362286",
+      "orgao": "Secretaria Municipal de Relações Internacionais",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?XBv7TtPRFxw93XdYQsUOACMNG9mPGlrl64FR7rDP5jqaR-vE-_yfnmRqxEiYbJ-gg3-A92xJiqMILZOmZRKSIGb_EEVjYZrosL8hUTRl2YwTUW9MSdhfYSqI7M0QP33N"
+    },
+    {
+      "chance": 0.0046,
+      "data": "2026-02-20",
+      "id": "doc-151388981",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Título de Nomeação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?_MQ8bAzYFG3ICmiTPb_1uYocFfDNsqqsChHsFyZhIhsTAUY4YFLw2-x0SYW_kPVKrqDB5SNhMi5iZuJrZWcGNS-__El66pDnRkXpbAcSyue1dqa5qr9FZGMpmdS7xoPB"
+    },
+    {
+      "chance": 0.0026,
+      "data": "2026-02-20",
+      "id": "doc-151389089",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Título de Nomeação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?FdK-yLN2gB3hu2sr8SCOPAtoqApy7uXbg9RzD0uBhKvsjWHq6l2YxPcQ1boxkCCrPxW8I6eYofd5dwUFuNRiR2PRw3dp-v8doJISd-Ouupcur74UNbhanlB1l0jt5iKT"
+    },
+    {
+      "chance": 0.0035,
+      "data": "2026-02-20",
+      "id": "doc-151389239",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Título de Nomeação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?axRjWAVAABVIit5l9983DV8S4Jrk6RkZD65Zmr6IqpXz9b2xjwSuMpHMfNCNl_7x44YUy81lsWNa7E7gxWrvNpwzm-jMnyNGOW22nyrW2puaKBtIZzDIadAKU0I2ZJR2"
+    },
+    {
+      "chance": 0.0061,
+      "data": "2026-02-20",
+      "id": "doc-151389535",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2w3towV_AjigHT5TaztPpjc98cFkHgGSKLioU8wTQ17fGgfnvfgV_Q-htfo1932FMb6ZJzp4tSZuimN0O1kjmND9MuMIvoAvmB_46fVqbINY9od3YQSCk2mv0PjEWg_c"
+    },
+    {
+      "chance": 0.0068,
+      "data": "2026-02-20",
+      "id": "doc-151389748",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?r1jxNYN4A7E9JES-H61sdzi_Q0-PdHYWP8CcM5y6t1KTwd9Jhy5ige94xm4ZsYmvicpmUDZKX93ijH5ZK_PmIPm2hapb4BQXPIDsRrouY4HUTCKhTRSzc6ENf1dpTyfp"
+    },
+    {
+      "chance": 0.0046,
+      "data": "2026-02-20",
+      "id": "doc-151389965",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?1pGdGWbD-IclTOSQQ4D6fw9DCQP68rlFWD424xKX_SuRgrn0BkipEp-QFQcIUpuTAr3akA3e6d_PFcE5Ex6QWkP_GneAtC-afTs6P_poobdpQTD0ExsZWaN8XtxvrxF3"
+    },
+    {
+      "chance": 0.024,
+      "data": "2026-02-20",
+      "id": "doc-151390130",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Portaria do Chefe de Gabinete do Prefeito",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?pAT1x5U2pnh5JzcnMvAO7kP8huTA03HQJW5Vs6geljDRds66I3e_xuXPCnhaQ9gssIBADLnsOUxRaNh_g4py90x1W027LfmoonjtXYQVWx__dN2TfYbzBUE-TpuOX9nh"
+    },
+    {
+      "chance": 0.0051,
+      "data": "2026-02-20",
+      "id": "doc-151392320",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?jcPhzsrq6XrktuS7Lq1N42iO8IhoWMduWqa6GrqvvWWE5BjM-k4rJiZKTx6JMknZCpav_ngn4OvNtW4zm-QN5wnuZUAzltxDg3Ne6C-m8ZEw6gVoO2d8fjh5ltwNVAYu"
+    },
+    {
+      "chance": 0.0231,
+      "data": "2026-02-20",
+      "id": "doc-151392559",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?QTJUh7xrQQ8PH3areRleYNCAPkQYSv0x6JxRwj7uADdYPeoUfr8KLJSwc5Qg4FKace0T4SB-R_WbKnXtJ3DfAVf9fKLcnR1BZbi0AQ-9VXTasFNK2H8ijCvOjue_On-3"
+    },
+    {
+      "chance": 0.0273,
+      "data": "2026-02-20",
+      "id": "doc-151392656",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?56DxCuqat6dL4zPh0VFs9D-O_N_F2Hs3PV-ndWAd8CqT8x5Rv_ZU4_EqcclXdydgaH9oNF_6lHu0SzLIEvsN-Xc_RVkcKNjvHl76O1amaJ_7nwbo_fA0MjkHDsIutkvu"
+    },
+    {
+      "chance": 0.0212,
+      "data": "2026-02-23",
+      "id": "doc-151401595",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Extrato",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?juXWJskZyBXJaqkOa3mG8Z0EFLWtqkKba2oGC0nE1tC_j9GIhdLM22eCAnzj2y8pwppVnxTOYAhE-H5PELMG1tXozi172lCYdgg7jZlJj-agx9PCtAHG5yJs9Py2144H"
+    },
+    {
+      "chance": 0.026,
+      "data": "2026-02-23",
+      "id": "doc-151443029",
+      "orgao": "Subprefeitura de Pirituba / Jaraguá",
+      "tipo": "Ata",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?GrERH5dLZhF6guiMt22BQDE4fsCZIAeNkSxIyOG0hZfKPyqSXnlsA9jUsHKVmD7Emewx9Q1H3O6rGJ2KBjcEiNFs3jd5NGudhjpIj7PWlOKPjme6t6qyyacpEiQfgFJv"
+    },
+    {
+      "chance": 0.0206,
+      "data": "2026-02-23",
+      "id": "doc-151447323",
+      "orgao": "Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?cTLt5NfBx1V7p2Nwl2Obv1kKnTnyzDvm-W5pGZeIP_iytXyKC34uTwY0HiXLtWXYnmqhVSSncG4vTPY9NvyRNw1n5S5PBheQeWNLa5wEwxAyHpfgZwBJ-cbnQXSna_sy"
+    },
+    {
+      "chance": 0.0061,
+      "data": "2026-02-23",
+      "id": "doc-151448285",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?lvi8bMmRO8TjAE9r8B0ttk37ipRRtqUlEX_LTqPOuPfLFY2Au-vTc9E2ZgVkBKPLP3tq2XYSjtnkEL2kpCe6fTnR2r9Ji2rtaA26MsW3ikDiXb3NoVkCQtZGeCr_ilIt"
+    },
+    {
+      "chance": 0.0209,
+      "data": "2026-02-23",
+      "id": "doc-151448945",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BLTIPe0Fsv45PgCGX2ZqiNjLUwY1HrDEDNSRx0zgXfLv-7X9qQ9lNJSezhkpSdcGDTOYfjj0Lc9mO_H1VkavXRareIuAtvXoksEGkiyTtBZtlaR2VXMzY7YtynVJxUUV"
+    },
+    {
+      "chance": 0.004,
+      "data": "2026-02-24",
+      "id": "doc-151449887",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?sVO56VS8QjgIO7mXQ29SQi2-_YMWhOjAxIpiGBvg3cr_ds8ouWrP-zWJZzejqqSmx_hMalpcVw-2fqzGSwIGjZvLuMqjmthKtjHwoG5w3FL4Xf_Af3uiZQvfjbhhNfc3"
+    },
+    {
+      "chance": 0.0082,
+      "data": "2026-02-23",
+      "id": "doc-151449972",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-rFo0T1v1Ts3z1arPyyXi7Z9sIfTY663UoWyQ-JLAgyrbB1FgcyBXYLsadcZOnTSB3IGS8XY7G3_zqhdVKjzVXd09V69yA3Duw_HeDZt_bdw1C4E8o_79RO4tWay_E8X"
+    },
+    {
+      "chance": 0.0061,
+      "data": "2026-02-23",
+      "id": "doc-151450931",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?N_3XTp9aLfUA7fzGSRjrMMRQbALzem_ygsypnXlkclNVPGp8jX5ZkNsZ68ZQew0gZuRXE_kLY3_Zd3MrqP_uo5BeTIaWCRKnOM4ssSmUlSUt0Q5ym-qwXVLeCs0LCyqp"
+    },
+    {
+      "chance": 0.0016,
+      "data": "2026-02-23",
+      "id": "doc-151456828",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xWVBgIkDDoXI49uLV9ZvMlnYHqI9Q3q2Uf182RMHG6pbbltTnt59lT9FiyDZQS6xBZfmDXUAdgYXuDFBIlJwI1KMNDuan2TbNW8kzJqaUypN-F73yaBbH0sL-qJddc-Z"
+    },
+    {
+      "chance": 0.0025,
+      "data": "2026-02-23",
+      "id": "doc-151457994",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3gdIKhv7zi52C7_Z25Xy8Ou-RqIwn3tp0n3lwUtxjTcSdbwAmIubVN7ybCc8lm1v7lTkW4KsJsCKH-GT2z5D4F_NPeOj9yEbWM1EuK8K1QwIYbXUr7wG4RaW72woW7zX"
+    },
+    {
+      "chance": 0.0023,
+      "data": "2026-02-23",
+      "id": "doc-151466219",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?An4BZ8UDv-ta6bjyVMLr8hm2Rvk2sAEIxYGU9Vhl5uxpZqxNKXaQYkMLErl2eBM4qYfe_UVo25_6vH1JEZJPgTCqPAlRDZiquY8lPmr4ZlxLhZ2km-AQmg0LLcc5WI77"
+    },
+    {
+      "chance": 0.0242,
+      "data": "2026-02-25",
+      "id": "doc-151466762",
+      "orgao": "Secretaria Municipal da Fazenda",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?M_5erWXHMr5R5BIOGmwHrdGpf13p04cZzqntuspF53LxNSya_cwvfAV2N-sBQnvU3Vny0OuYMtIj83Qx0UhdVtL1GkTHtoYXqCtIuTk0qKpiG7zlBbj-idgSJdxcxG23"
+    },
+    {
+      "chance": 0.0025,
+      "data": "2026-02-23",
+      "id": "doc-151470377",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?1ukbg6ineU8l9MWTfZtKyJVr3aKwGnMz2McxUXQFojIJE77a0_VH7D7pZyHNSLU69kuSF4aYl0gIp7t7pJgRCFwN_Fq5Jpc-Mt7iqOds-E6qqW70LqfmcndXHXM3Nb-a"
+    },
+    {
+      "chance": 0.0036,
+      "data": "2026-02-23",
+      "id": "doc-151475964",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Ysz7ncVDc5zcm-XBR8HiB2wTLIZT_My1gm7xTkJDA2R-iIh5WLVto2kxKIgOG2pACF0GJPIusTOAN2zm_mZhVxF-mgLIorjb3xZhfwIULMv4ZlvG3e1627CHIdJzIJiP"
+    },
+    {
+      "chance": 0.0038,
+      "data": "2026-02-23",
+      "id": "doc-151483355",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?c4eTM4uuGQlotoCxALJ0dkMN-Zmfup4NkYEJjMEfh6tIwIhmoL2HGPktyo97_4NQHZYOSrS43iGaF14e_sDB5iEtcw6eCnDsXRnG9S1g06Uohqimt4qJ6wpx1qsypAkk"
+    },
+    {
+      "chance": 0.0062,
+      "data": "2026-02-23",
+      "id": "doc-151492446",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?G1hfDLxBwoHy1wQZ7YPR7_plg385fzImw47V1Re5qfdjRSAt7d0Ofrn6FHGRdCmL5KCsIwd9_Jqaar5oMTgQJw5XGMlVPeIV_qlrMaTSWQVXunamQMts9P-3KnDkutg4"
+    },
+    {
+      "chance": 0.0109,
+      "data": "2026-02-24",
+      "id": "doc-151499278",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?CiyCFv0YbGhbR5g9_TADA9oIF8rHddjEARhLzfw6RD6Fx8Olt0Q9YEdes8Y-A6zT0LxTNTFZn5KsUUtlWQKA_axrFgV5ml7NpdTLTr9MgYtLs1PsgrOll21fY0tklrYg"
+    },
+    {
+      "chance": 0.0196,
+      "data": "2026-02-24",
+      "id": "doc-151502804",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZPtcg2kC23nbExRHKn_jNklIHO9vTeAPxcFSBehQ0QCGcqFrye0kTEMH2qcrUVmYugZX6E5f0-8OHXoMxo_I2W3nBGaHcrVB_z7s_KRf_z22MeW9ygsRG6V367yv7D5u"
+    },
+    {
+      "chance": 0.0086,
+      "data": "2026-02-25",
+      "id": "doc-151505955",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Despacho Autorizatório",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?u8fgzfR7_d1JBVpxlfZ5KfN4nUqw8__X0kUMQKOGiKg7rj95jTeWZh8oRNOWMTyJYfbD5UDX0JsXdeoKWTvSPrDICPQz9uMQTA0F6AqgVFeAhy_dzzDw1Lv28iHyq3Xk"
+    },
+    {
+      "chance": 0.0079,
+      "data": "2026-02-24",
+      "id": "doc-151518664",
+      "orgao": "Secretaria Municipal da Educação",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?u5Y0uj1bmmJGPUM8eooi2W3BsSXoxufjfeOFgNf5Gt3QyrfjHxVca4tgsu30ksGntEdSfGXxf5YXUPWHjDztD0ev9zX-yABDmcPyvlPrJAtEEE9xp8297piKe55UqNMB"
+    },
+    {
+      "chance": 0.0202,
+      "data": "2026-02-24",
+      "id": "doc-151528915",
+      "orgao": "Secretaria Municipal de Habitação",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Nlu5If4ARphG2ovzZHBd6uKtOehh3ZsHEYmGpDIYJ4AkGO8_iEvcgZi_HNOYZmp586dw-jwQSWH5mgFIVI7KohMP7ZXJwok4ZxdGWgeRFumyim5Zh0nrEBUX8HBaGArD"
+    },
+    {
+      "chance": 0.0036,
+      "data": "2026-02-24",
+      "id": "doc-151538584",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xv80J2EqzYXRMskWQgQuoI6K01Cfw8IWlHlWCKEJf_fjioefLITDLpvj0F0_IaMdi73GXtrgDFSM9RQCmRtuqQnl83N5b19RgiygziEBATTsLwLeB7ufZGVUln7kMUgF"
+    },
+    {
+      "chance": 0.0022,
+      "data": "2026-02-25",
+      "id": "doc-151545047",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kvA1sdfmq98vaVGAvuvCUPFIsA6C3pjkFwZ2uo3nnsQ58pPT3ObJyLnErMX6X37UmgNl-HI6zWS6mqEuegYPsOwkE27YygYYWn4iNVfEFso7CoacFgCjegz_QDWNE2Hc"
+    },
+    {
+      "chance": 0.0019,
+      "data": "2026-02-25",
+      "id": "doc-151546255",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?bs0YbLBlmPZOkM2RDsLXqTvXABaDacqpuARS7BERrHXn3xPLOfQLgLdDyb8-MR-K1FuCbps4yHcHO6rwFGeicPVZypijU8pOYm_-OJI0NoncTo1-Dq2juxJ8NCxGuVtl"
+    },
+    {
+      "chance": 0.002,
+      "data": "2026-02-25",
+      "id": "doc-151546971",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LnEkR2xcrAR2fLwt_oSCImp8Abu8PuAxcbEpw9TCFg8gbWJTkmyCAmWmlMoadJQsdB_p6Jhnr9XjcD1u9fydfVGpUQb4XjzmfOPK0aVGVosATaBkXJxZPGtmdcv6lwt0"
+    },
+    {
+      "chance": 0.0098,
+      "data": "2026-02-24",
+      "id": "doc-151549339",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Aviso de Licitação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?WyI8_BgBEeGbn7PPZ6MAhVdShLQCxyTSUTBW6DkW9deE27hZX0pywgz0zVk7gaWxrF-Aww0wGnPUHNCxbc6n1H9U2007g8WmZjeNRVWZlPkz5NJAAY9cWkT7ryBG2wvT"
+    },
+    {
+      "chance": 0.0024,
+      "data": "2026-02-25",
+      "id": "doc-151566748",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JKi_ggNl7VpoBfLgb0jWTpQR28pHu_JN2aJo0U-nEA-fwY4rgwJq6NWDlbhnkDKz7SG78xnyXtO2hE-BWbQry_xbLCHzbqfjbq2bSH-uOichd6LR-T2iQdRS9zYQvIby"
+    },
+    {
+      "chance": 0.0165,
+      "data": "2026-02-24",
+      "id": "doc-151567738",
+      "orgao": "Instituto de Previdência Municipal de São Paulo",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?WMXyIEieiXL6uHKKsld-wSW7ht-lJP4dSrBjYmhm2vbCwK3XPpC3wuOvsrM6XpN2oxPn60lVSs9L17bGCo4wP06oiVzsePYvvl3vGcDeq_Vpj8Y9DA6dFW2q621RiimN"
+    },
+    {
+      "chance": 0.0161,
+      "data": "2026-02-27",
+      "id": "doc-151577817",
+      "orgao": "Secretaria Municipal de Cultura e Economia Criativa",
+      "tipo": "SIGPEC Despacho Averbação de Tempo Extramunicipal",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?GHBl2xqJ00xz7Re8u1466kDOPI53nO5OT-fZTywrWQvn0_GCE55i77Lt9PdNGDudbW1eqtnghABgEO3XFgr9t1QkCrSC7N30cq7HGLFCfXUXza_uZCjEIUF1SUSJ1boa"
+    },
+    {
+      "chance": 0.0178,
+      "data": "2026-02-24",
+      "id": "doc-151580737",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?lTe1YQbr562tFJMesKnjTpVzE7arQlBiS3SzXskjwds9JRfuCSv-q_I6Z8KcaItpWaxb_bs4vD9YvCloTQa2r67i9RLa-yuu8BDzrkR4tvq1oKnAzIMs5uKolftD8DFT"
+    },
+    {
+      "chance": 0.0034,
+      "data": "2026-02-25",
+      "id": "doc-151594654",
+      "orgao": "Agência Reguladora de Serviços Públicos do Município de São Paulo",
+      "tipo": "Decisão",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3FIwGu_qVrZXkfZ4592fmseqIJEkUZLhDFtoFve6yWeChSr02hVgNDKK-mAVm2sDOgivS4iuS6Mop68exI8liLWoJuwQ2cLsSeCoTk0zU07gtrLrZOh09fKJVsZOYxta"
+    },
+    {
+      "chance": 0.0036,
+      "data": "2026-02-25",
+      "id": "doc-151604002",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?OM8c2cnSFIfSZ-XcLjb8fAEKQMsTkdV9GIZS4huLUWeYB2d7FnV5lGwOBH8DZTwfW3aJLbMBPIM0NWY5qpiJpc2UHTHmq5AcorFsEv_WhFdwHMjImsaMI16X09C1Vrr-"
+    },
+    {
+      "chance": 0.0045,
+      "data": "2026-02-25",
+      "id": "doc-151604255",
+      "orgao": "Secretaria Municipal de Segurança Urbana",
+      "tipo": "Despacho",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?UdhL0Oji_huSLewz_m1mKySPIu6YjvtExNFUSjuKN8FpTwRN9KwjgqnGrts1k4doRCtq3dk56n8JRJacAHwPqtBbeJ-oyYmpqZW6kRc8Nv_S0WNNIeBGX4xzg7cp2_7o"
+    },
+    {
+      "chance": 0.0015,
+      "data": "2026-02-25",
+      "id": "doc-151629368",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ryPNqiVMxurPN2ygLuKWJEzI3XKwNCfLYVZlwt3jM3yUEdTDfB-CvSNlqE7UUiE6wxhJhNLlkqjbiBIK4fBKsRhfpHZesQ0ZZMAE9ZKhXGWjtoJyKLNvCO7AMFRsj0uz"
+    },
+    {
+      "chance": 0.0026,
+      "data": "2026-02-25",
+      "id": "doc-151635303",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?YAdTcp6akhUR9SfiQA0eUiMccdhNl-kxbpZfpvlj6JiQ9FUpjGf5NG5MOOtPXa_HV-y8x0WQyatlhSaZcVPhB1r1KPBvuMrhNix6UPJwaCWrT1CDRfHRF2_w0BU8JrlC"
+    },
+    {
+      "chance": 0.0035,
+      "data": "2026-02-25",
+      "id": "doc-151642190",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?gwRRl6FHGcIwD4zZPPwqExW0lZC1LJ_lV3fXoSxecV-6vzVYTDWS_40NnaeAS6Uj-5WMoFAjH1awP6CALU80SXQVXmBbvFjE4o3CAKwE4HXG8-6tImBE00OF68gQQuAY"
+    },
+    {
+      "chance": 0.0031,
+      "data": "2026-02-25",
+      "id": "doc-151643662",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?IQsZBTIo2JINlLskAjdXpxlDxrc0mceJJ_m5Avi_lcTQ9KnsI981X1dV4J8jcG_zzwBY9qti-EynVu1GpRGkdPDPsP4vriWjPZJMCiaPXDHuTLnIkbnd-htACjToF0aQ"
+    },
+    {
+      "chance": 0.0031,
+      "data": "2026-02-25",
+      "id": "doc-151644495",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?a1-yj29uEUNMRV51EXaCLgR99YeUeaOLILlOdnhAz55A_c69ZI3JTrzPBd5e-5z1--AdEwThzZKl5qopBxe5la65qFLJuNEypreq9fFRS3vrpy0jvUxwsZwGo8nsx01z"
+    },
+    {
+      "chance": 0.0033,
+      "data": "2026-02-25",
+      "id": "doc-151644691",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?03V79ZpXPZYzCT3PQI3bhGCdHJFFirkR0Jv1hG8RTwvKFLUvJwjQaM0XnkunvLcIE1nO2AemAXjvrVhZkzdI-TkieGNvlbBJVUUZjtpTRhErJP67AGkvdx0nZOfbUQ4W"
+    },
+    {
+      "chance": 0.005,
+      "data": "2026-02-25",
+      "id": "doc-151647798",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?shp40NGeDnKIfNa4QgYoZAndnRjM3_3ZSg8Teu6eyKZ490_zoh0AelUqmIaTeO23snGUts0GnyKsL5zC_BC2uYaf9eySCIyTPJJcNK3t4Q3FYHqB-xQ3yl95em2WW_Xv"
+    },
+    {
+      "chance": 0.0275,
+      "data": "2026-02-25",
+      "id": "doc-151648326",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Outras (NP)",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?KZwTY8d9BDv9Cvk8u9Z90lnb3rqRIqfkfELiXLoMU3dr8PaIV60WxvZeoLUmYFn-6_spKSnaEOS0FHMFindx1YstGKb2JPFyimbAnqD6qQ_FW4XULMgSR2CKEjRB4Xrt"
+    },
+    {
+      "chance": 0.0031,
+      "data": "2026-02-25",
+      "id": "doc-151668205",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?B78TWVfbbaGoa3UBeuL7ZXX552l_TAg_XR6JOQ17kdYxvAzYaofZld3eM5BFjp-gqoRWRBsCOpjAWrSLgNbwGVPGwvU-sxPgETaZoJ20FIUDDWkXVKtCzWaRrHzDtM9d"
+    },
+    {
+      "chance": 0.0024,
+      "data": "2026-02-26",
+      "id": "doc-151717159",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5S-_tvTCWPx1vyyrECBb6xRFrBvo5QmrOFiGFUqve97XKKOpdKISm3wfUn9JfLYFpw-W9dYWttj72Z-4t7UZP8HoNOWzGQavTQCv3IWiS9hcDRPKzKAEmBVPHSga9TFo"
+    },
+    {
+      "chance": 0.0072,
+      "data": "2026-02-26",
+      "id": "doc-151720801",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZiZbGuTlnqJrkb91wadwiWV5w_a-L4vlyLmqcYwFc8v7Y0ezmlyun0ijY6LTFBSpWmn4K-cGs-YOsND5_1eIE5gIY3y5A5SJo0jGBpRWsDamEP2nsAYx1Xr2C7KEbB_X"
+    },
+    {
+      "chance": 0.0024,
+      "data": "2026-02-26",
+      "id": "doc-151743072",
+      "orgao": "Secretaria Municipal de Saúde",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?j6aiJ6fDGK-ZdLBFzKILknNu6FSMBEZB7tmcr5gpDHe1EU9IA_S8G4voitRK3CYquoAWqVIXlAoh8z8O6H_p9398PMr-IWVo6l-2TE0XryfOYcU9C3VTtTs6t5WBFzIW"
+    },
+    {
+      "chance": 0.0028,
+      "data": "2026-02-26",
+      "id": "doc-151757747",
+      "orgao": "Procuradoria Geral do Município",
+      "tipo": "Convocação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?a0m5-GNXn7OeMEvIM1rXMQlfIlgiBPeer6A3NDU2Fe6E5o-rZ-zCjaI8we20mliCSsr-aDY5Kqump_GhcENKJ5VF5lpbJ-VhwHYbpVb6S3g6j3d8lNa-E8jz-Cxbvs2I"
+    },
+    {
+      "chance": 0.003,
+      "data": "2026-02-26",
+      "id": "doc-151759936",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Título de Nomeação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?v7RW_G_kNpPyz70W_1yjyAH08Y4zmTdDxywcdZNrYOwrvwL9Mw4dhfRBAUfOIU8v5pDzawY0reK66t8o8ZQTtRub2e03DraqmO4AkZxdootwp0UN9-TmpCLUuIkLrTyK"
+    },
+    {
+      "chance": 0.0048,
+      "data": "2026-02-26",
+      "id": "doc-151760063",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?z61FSrvMPJ-zTgTjvi9bLRf1Tdn6ZFjkG9Kxs8xkY1rWtUM3fiHKeTY6g22F9gjFZDOp6BanwsueMkOy9NwXyYcckoEsoGTfpfMCMbNfKsIRF0P0kiX5kWvxO9oIUeg3"
+    },
+    {
+      "chance": 0.0188,
+      "data": "2026-02-27",
+      "id": "doc-151780322",
+      "orgao": "Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "tipo": "Comunicado",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6zA8u-md3g1zsnUWlw3wSxbCV_3KGB1oKcNA9xRCQbLGMdCEg-aVz0gYSECJAmquOtzRicLmm4P6a4CroRg1vH5zIuObJcojtnvDkHmJejxjeaRi-Y0nypuAcSe5rXZX"
+    },
+    {
+      "chance": 0.0047,
+      "data": "2026-02-27",
+      "id": "doc-151843888",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BjhBW-Nx_ez9TdpiNrwBfzSVvo-6QhKAGgH12ZLoGFMG4Wc67UEfQlqdKUweSwqt0HQfoaocWQqe1tcw9VEdQequd-BTz1NvbzmkCiUnc5xfrt-3HhCSeUSe3qYS1inb"
+    },
+    {
+      "chance": 0.0032,
+      "data": "2026-02-27",
+      "id": "doc-151843957",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Título de Nomeação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?dU-__5TOm89VqAaOyZVRaODLzOa-fuSetS0iQ0Uij9CS-HvJ70o7Apm2DAeEGPad51vdWqYYEX0zfb1402R8hY5XigfDw5S7h8WXGHsRa6xaXQUan0a6uEnAIZjg_FIZ"
+    },
+    {
+      "chance": 0.01,
+      "data": "2026-02-27",
+      "id": "doc-151844054",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Portaria",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?W8rROqYIAM_YfaFKul4Hf3alWr-SJkDnCFOgno-XEUhOab0VwatAQH7U1BxeXJEgqdU_gTxWKMuq5nf0N8TOzS5Ep1SR8DEkc5nHSn7ThrJIvDriFYt3gIYDz2mctdQn"
+    },
+    {
+      "chance": 0.0073,
+      "data": "2026-02-27",
+      "id": "doc-151844094",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Título de Nomeação",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?HRBPKtrMeIbF7opRjsN6erO4Vsz-4WBqxEQljgrTJwotYSWrLeGZJPN-Kk-I9t1_W9AOmh4Y1ntS7fNB7ba3FGxuHj5fNI4lhsKm_J_t1VzwFuhE7Iq7zgh7LiynN2Zs"
+    },
+    {
+      "chance": 0.0229,
+      "data": "2026-02-27",
+      "id": "doc-151844285",
+      "orgao": "Gabinete do Prefeito",
+      "tipo": "Portaria do Chefe de Gabinete do Prefeito",
+      "url": "http://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BxlxZ07pubbPCU2EGwaaA7vvpVcRE1YTo4s6G3qsiD06ppzDWw3UB53N9t1MnFje5641uQHWrpjhenxcuESaXGpi40jTHMVVKKSUZ160JqpuffGsjJax_-XhOw-aVOe-"
+    }
+  ],
+  "dias_com_falha": [],
+  "enviados": 697,
+  "lote": "msgbatch_01H8WbLRLN63PHF4iWBXKpT8",
+  "mes": "2026-02",
+  "peneira": 1168,
+  "publicacoes": 15238,
+  "recebido": false
+}
