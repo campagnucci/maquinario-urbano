@@ -1,0 +1,72 @@
+name: revisão
+
+# Ao fechar uma issue "revisar", grava em data/ o que foi marcado nela e publica o site.
+# "Close as not planned" fecha sem gravar nada.
+on:
+  issues:
+    types: [closed]
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+jobs:
+  aplicar:
+    # Só issues abertas pelo próprio robô: o texto de uma issue criada por outra pessoa nunca é lido.
+    if: >-
+      contains(github.event.issue.labels.*.name, 'revisar') &&
+      github.event.issue.user.login == 'github-actions[bot]' &&
+      github.event.issue.state_reason == 'completed'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      mudou: ${{ steps.gravar.outputs.mudou }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number }}
+      QUEM: ${{ github.event.sender.login }}
+    steps:
+      - name: Conferir se quem fechou pode escrever no repositório
+        run: |
+          papel=$(gh api "repos/$GH_REPO/collaborators/$QUEM/permission" --jq .permission)
+          case "$papel" in admin|write) ;; *) echo "::error::$QUEM não tem permissão de escrita"; exit 1 ;; esac
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Gravar as marcações
+        id: gravar
+        run: |
+          gh issue view "$ISSUE" --json body --jq .body > "$RUNNER_TEMP/corpo.md"
+          python scripts/fila_revisao.py --aplicar "$RUNNER_TEMP/corpo.md" > "$RUNNER_TEMP/resumo.md"
+          git config user.name "maquinario-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/itens
+          if git diff --cached --quiet; then echo "nada a gravar"; exit 0; fi
+          git commit -m "revisão: issue #$ISSUE"
+          ok=0
+          for n in 1 2 3; do
+            if git pull --rebase origin main && git push; then ok=1; break; fi
+            git rebase --abort 2>/dev/null || true
+            echo "push recusado; nova tentativa ($n)"; sleep 10
+          done
+          [ "$ok" = 1 ] || { echo "::error::não consegui enviar a revisão para a main"; exit 1; }
+          echo "mudou=true" >> "$GITHUB_OUTPUT"
+          gh issue comment "$ISSUE" --body-file "$RUNNER_TEMP/resumo.md"
+      - name: Avisar e reabrir se algo falhar
+        if: failure()
+        run: |
+          gh issue reopen "$ISSUE" || true
+          gh issue comment "$ISSUE" --body "Não consegui gravar esta revisão, e por isso reabri a issue. As marcas continuam aqui: feche de novo para tentar outra vez. [Ver o erro]($GITHUB_SERVER_URL/$GH_REPO/actions/runs/$GITHUB_RUN_ID)"
+
+  publicar:
+    needs: aplicar
+    if: needs.aplicar.outputs.mudou == 'true'
+    uses: ./.github/workflows/publicar.yml

@@ -1,0 +1,33 @@
+name: publicar site
+
+# Gera e publica o site. Chamado pela coleta (coleta.yml) e pela revisão (revisao.yml).
+on:
+  workflow_call:
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    # Se duas publicações coincidem, a mais nova espera a que está rodando: as duas partem da main atual.
+    concurrency:
+      group: paginas
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Gerar site
+        run: python site/build.py --saida _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
