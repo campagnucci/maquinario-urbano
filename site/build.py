@@ -775,11 +775,11 @@ def sobre() -> str:
 <li><strong>Câmara Municipal de São Paulo:</strong> web service público SPLegis, consultado todos os dias (projetos apresentados e eventos de tramitação).</li>
 <li><strong>Compras públicas:</strong> API de consultas do Portal Nacional de Contratações Públicas (PNCP), filtrada pelo município de São Paulo e por órgãos municipais.</li>
 <li><strong>Diário Oficial da Cidade:</strong> edição online do dia no portal da Prefeitura (diariooficial.prefeitura.sp.gov.br), lida publicação por publicação. Tipos rotineiros de gestão de pessoal, licenciamento de obras e tributos são descartados antes da peneira.</li>
-<li><strong>Em breve:</strong> Assembleia Legislativa (ALESP) e Diário Oficial da Cidade.</li>
+<li><strong>Em breve:</strong> Assembleia Legislativa (ALESP).</li>
 </ul>
 <h2>Como o filtro funciona</h2>
 <p>Primeiro, uma peneira de palavras-chave {f'(<a href="{termos_url}">lista pública</a>)' if termos_url else ''} separa tudo que pode ser tecnologia. Depois, um modelo de linguagem lê cada item, decide se ele é de fato relevante, atribui temas e uma relevância (alta, média ou baixa) e escreve um resumo de duas linhas.</p>
-<p>Todo resumo automático aparece marcado como tal. Itens de relevância alta passam por revisão humana antes de ganhar destaque na página inicial. Uma amostra dos itens descartados é revisada à mão todo mês, para achar falsos negativos.</p>
+<p>Todo resumo automático aparece marcado como tal. Os destaques da página inicial são escolhidos automaticamente entre os itens de relevância alta; a ficha indica se o resumo já foi revisado. Uma amostra dos itens descartados é revisada à mão todo mês, para achar falsos negativos.</p>
 <h2>Limites conhecidos</h2>
 <ul>
 <li>O filtro pode deixar passar itens importantes que não usam as palavras esperadas.</li>
