@@ -62,6 +62,6 @@ O [projeto que restringe o reconhecimento facial](https://maquinariourbano.tec.b
 
 No papel, há regras. O [edital de 2024](https://capital.sp.gov.br/documents/d/seguranca_urbana/edital-de-chamamento-publicodocsp-diario-oficial-cidade-de-sao-paulo_05_07_2024-pdf) que abriu o programa a câmeras privadas pede que o parceiro tenha política de segurança da informação e plano de resposta a incidentes.
 
-O aditivo estava autorizado, mas também não localizei o extrato da assinatura. Algumas perguntas ficam no ar. Quem confere se os parceiros cumprem o que o edital exige? Quem responde quando a câmera de um deles vaza? Algum teste independente foi feito depois de outubro?
+O aditivo estava autorizado, mas também não localizei o extrato da assinatura. Algumas perguntas ficam no ar. Quem confere se os parceiros cumprem o que o edital exige? Quem responde quando a câmera de um deles vaza? A Prefeitura diz que uma empresa independente foi contratada para analisar a segurança. O resultado será publicado?
 
 Nada disso exige revelar segredos do sistema. Um programa que pede acesso a tantas câmeras da cidade precisa, no mínimo, mostrar como cuida delas...
