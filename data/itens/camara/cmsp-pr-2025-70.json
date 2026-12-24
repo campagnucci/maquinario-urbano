@@ -5,7 +5,18 @@
     "SILVÃO LEITE"
   ],
   "chave_splegis": "522380",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:34:54-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Toca em ambientes digitais e na exposição de menores a conteúdos online, mas é uma frente parlamentar de debate, com efeito prático limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A proposta cria um grupo de vereadores para discutir e combater a exposição precoce e sexualizada de crianças e adolescentes em conteúdos de vídeo e redes digitais. Trata-se de uma instância de debate, sem efeito direto imediato sobre regras ou sistemas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-08-12",
   "desfecho": null,

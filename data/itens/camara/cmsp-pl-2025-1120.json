@@ -3,7 +3,18 @@
     "SANSÃO PEREIRA"
   ],
   "chave_splegis": "527974",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:34:30-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata da criação de um sistema digital do poder público, que entra no radar de governo digital, mas sem componente claro de dados pessoais, vigilância ou valor de contrato.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria uma plataforma digital da Prefeitura para divulgar informações e canais de comunicação sobre direitos dos animais. Na prática, é um novo serviço online do município, com efeito real mas limitado.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-09-19",
   "desfecho": null,

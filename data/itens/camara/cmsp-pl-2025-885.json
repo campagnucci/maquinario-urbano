@@ -3,7 +3,19 @@
     "GABRIEL ABREU"
   ],
   "chave_splegis": "522023",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:10-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Propõe o uso de tecnologia digital pelo poder público para fiscalizar e responsabilizar pessoas, o que pode envolver monitoramento, mas o texto ainda é genérico.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria um programa municipal que usa tecnologia digital para identificar e responsabilizar quem abandona ou maltrata animais em São Paulo. O texto é curto e não detalha quais ferramentas serão usadas nem como os dados serão tratados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-08-07",
   "desfecho": null,

@@ -3,7 +3,19 @@
     "NABIL BONDUKI"
   ],
   "chave_splegis": "535398",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:34:00-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Muda as regras de intermediação digital de imóveis e impõe obrigações a plataformas, com efeito direto sobre moradia e sobre a atuação das empresas na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria um cadastro municipal de moradias de interesse social e proíbe alugá-las por temporada em plataformas digitais. Também limita o preço do aluguel de longo prazo e obriga as plataformas a cooperar com a prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:36-03:00",
   "data": "2025-11-10",
   "desfecho": null,

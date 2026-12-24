@@ -3,7 +3,20 @@
     "GILBERTO NASCIMENTO"
   ],
   "chave_splegis": "544596",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:33:36-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "governo digital e serviços",
+      "dados e privacidade"
+    ],
+    "justificativa": "Regula plataformas digitais e cria um sistema municipal de registro de hóspedes, o que envolve dados pessoais da população e impacto direto sobre a regulação de plataformas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria regras para aluguel de curta duração feito por plataformas digitais, como Airbnb, na cidade. Também autoriza a criação do eVisitanteSP, um sistema digital que deve registrar os visitantes e hóspedes.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:23:51-03:00",
   "data": "2026-03-12",
   "desfecho": null,

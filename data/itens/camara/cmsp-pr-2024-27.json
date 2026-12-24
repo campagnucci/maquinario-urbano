@@ -3,7 +3,18 @@
     "MARLON LUZ"
   ],
   "chave_splegis": "482565",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:44-03:00",
+    "etiquetas": [
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Trata de trabalho por aplicativo, tema do observatório, mas cria apenas um grupo de debate e acompanhamento, sem mudar regras diretamente.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A proposta cria um grupo de vereadores para discutir e acompanhar os direitos de motoristas e entregadores de aplicativo. O grupo vai acompanhar as regras da cidade e do país para essa categoria.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-09-03",
   "desfecho": {

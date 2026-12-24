@@ -3,7 +3,19 @@
     "MARCELO MESSIAS"
   ],
   "chave_splegis": "545937",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:33:22-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "dados e privacidade"
+    ],
+    "justificativa": "Regula plataformas digitais e verificação de identidade de anunciantes, o que toca em dados pessoais e na atuação de plataformas no município.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga plataformas digitais de imóveis a checar se quem anuncia venda ou aluguel é de fato o dono ou tem autorização. A ideia é reduzir golpes e fraudes imobiliárias na cidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:23:51-03:00",
   "data": "2026-03-24",
   "desfecho": null,

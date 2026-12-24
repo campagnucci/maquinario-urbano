@@ -3,7 +3,16 @@
     "GILBERTO NASCIMENTO"
   ],
   "chave_splegis": "476970",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:59-03:00",
+    "etiquetas": [],
+    "justificativa": "Menciona veículos de aplicativo, mas só regula o espaço físico de embarque, sem componente digital, de dados ou de regras para plataformas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto define onde ônibus de turismo, táxis e carros de aplicativo podem parar para pegar e deixar passageiros perto de hotéis em São Paulo. Trata de organização de ruas e calçadas, sem mexer com dados ou tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-06-17",
   "desfecho": null,

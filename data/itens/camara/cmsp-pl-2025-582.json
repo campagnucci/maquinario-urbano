@@ -5,7 +5,19 @@
     "SILVINHO LEITE"
   ],
   "chave_splegis": "514916",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:39-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "dados e privacidade"
+    ],
+    "justificativa": "Propõe uma plataforma digital municipal com geolocalização, o que envolve serviços online do poder público e tratamento de dados, mesmo que o alcance seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria uma plataforma digital pública que usa localização e envia alertas em tempo real para ajudar a encontrar animais de estimação desaparecidos. Ele levanta a questão de como serão tratados os dados de localização e de quem tem os pets.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-05-21",
   "desfecho": null,

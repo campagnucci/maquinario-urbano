@@ -3,7 +3,19 @@
     "SARGENTO NANTES"
   ],
   "chave_splegis": "537519",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:33:50-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de regulação de plataformas digitais pelo poder público municipal, com efeito real sobre a relação entre plataformas e usuários, embora o impacto seja limitado ao setor de locações temporárias.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe regras para o aluguel de imóveis residenciais por temporada feito por meio de plataformas digitais, como aplicativos de hospedagem, na cidade de São Paulo. A medida pode afetar anfitriões, hóspedes e as empresas que intermediam essas locações.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:36-03:00",
   "data": "2025-12-02",
   "desfecho": null,

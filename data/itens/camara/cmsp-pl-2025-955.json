@@ -3,7 +3,19 @@
     "ANDRÉ SOUZA"
   ],
   "chave_splegis": "523378",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:34:41-03:00",
+    "etiquetas": [
+      "educação",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Projeto de lei municipal que cria política pública de formação tecnológica, tema de educação digital dentro do escopo do observatório.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe criar um programa municipal para ensinar habilidades digitais avançadas aos moradores de São Paulo. A medida tem efeito real na formação, mas o texto resumido não detalha orçamento nem público-alvo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-08-19",
   "desfecho": null,

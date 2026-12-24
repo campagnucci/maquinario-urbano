@@ -3,7 +3,19 @@
     "ANA CAROLINA OLIVEIRA"
   ],
   "chave_splegis": "545271",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:33:23-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de proteção de dados e de regras para o uso de serviços digitais por menores, mas o texto disponível é genérico e o efeito prático depende da regulamentação.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria um programa municipal para proteger crianças e adolescentes no ambiente digital. A proposta ainda não detalha quais ações ou regras serão adotadas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:23:51-03:00",
   "data": "2026-03-19",
   "desfecho": {

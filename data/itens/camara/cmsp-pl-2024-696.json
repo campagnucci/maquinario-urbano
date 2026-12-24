@@ -3,7 +3,16 @@
     "MARLON LUZ"
   ],
   "chave_splegis": "483468",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:38-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de uma homenagem com data comemorativa, sem regra sobre tecnologia, dados ou uso de sistemas pelo poder público, embora mencione o tema do trabalho por aplicativo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto cria um Dia do Motociclista de Aplicativos e Motofretistas, a ser celebrado todo dia 27 de julho. Ele inclui a data no calendário oficial de eventos da cidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-09-17",
   "desfecho": {

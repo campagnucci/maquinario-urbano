@@ -3,7 +3,19 @@
     "MARLON LUZ"
   ],
   "chave_splegis": "482624",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:40-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "dados e privacidade"
+    ],
+    "justificativa": "O projeto trata de regras para plataformas digitais de trabalho por aplicativo e de identidade de contas, temas ligados a dados e privacidade, com efeito real mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe uma campanha permanente da Prefeitura para combater perfis falsos e contas fake em aplicativos de transporte por passageiros, como Uber e similares. A ideia é proteger usuários e motoristas de fraudes e cadastros enganosos nessas plataformas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-09-05",
   "desfecho": {

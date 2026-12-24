@@ -3,7 +3,19 @@
     "CELSO GIANNAZI"
   ],
   "chave_splegis": "475707",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:37:01-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria um sistema digital de identificação de servidores, o que envolve tratamento de dados pessoais e mudança na forma como o poder público se identifica online.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto autoriza a prefeitura a criar uma carteira de identidade funcional digital para os servidores municipais. Ela serviria como documento de identificação em formato eletrônico.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-06-04",
   "desfecho": null,

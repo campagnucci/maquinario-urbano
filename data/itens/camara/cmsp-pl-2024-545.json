@@ -3,7 +3,19 @@
     "DRA. SANDRA TADEU"
   ],
   "chave_splegis": "480064",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:52-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria vigilância por câmeras em serviços públicos de assistência, o que gera imagens de pessoas vulneráveis e afeta diretamente a privacidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto quer instalar câmeras de monitoramento em equipamentos municipais de assistência social. Também proíbe a troca de roupa em locais públicos desses estabelecimentos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-07-30",
   "desfecho": null,

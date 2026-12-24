@@ -3,7 +3,19 @@
     "ANDRÉ SANTOS"
   ],
   "chave_splegis": "538519",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:33:48-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Cria um aplicativo e uma base de dados de mobilidade mantidos pelo poder público, com efeito real mas limitado sobre o dia a dia da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe criar um mapa oficial da cidade e um aplicativo que sugere caminhos mais seguros e acessíveis para quem anda a pé, de bicicleta ou usa ônibus e metrô. O projeto ainda depende de aprovação na Câmara Municipal.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:36-03:00",
   "data": "2025-12-09",
   "desfecho": null,

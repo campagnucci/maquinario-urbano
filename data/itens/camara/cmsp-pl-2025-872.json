@@ -10,7 +10,19 @@
     "SILVINHO LEITE"
   ],
   "chave_splegis": "521664",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:13-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Regula uma funcionalidade obrigatória em plataformas digitais de transporte por aplicativo, o que afeta diretamente como esses apps operam no município.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Projeto que obriga aplicativos de transporte, como Uber e 99, a oferecer a opção de escolher motorista mulher. A mudança valeria para passageiras e motoristas na cidade de São Paulo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-08-05",
   "desfecho": null,

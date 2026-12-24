@@ -3,7 +3,19 @@
     "RUTE COSTA"
   ],
   "chave_splegis": "521591",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:15-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "dados e privacidade"
+    ],
+    "justificativa": "Projeto de lei municipal que regula diretamente o uso de inteligência artificial e possível coleta de dados de crianças, por isso entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe proibir a venda, na cidade de São Paulo, de brinquedos infantis com inteligência artificial que conversem ou interajam o tempo todo com as crianças. A medida busca proteger os pequenos de possíveis riscos com dados e influência desses aparelhos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-08-04",
   "desfecho": null,

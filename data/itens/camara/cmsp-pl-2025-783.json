@@ -3,7 +3,19 @@
     "ISAC FÉLIX"
   ],
   "chave_splegis": "520906",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:20-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de política pública de incentivo à tecnologia aplicada à saúde, com efeito real mas ainda sem detalhamento sobre dados ou contratos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto permite que a Prefeitura crie incentivos para pesquisa e uso de novas tecnologias na saúde da cidade. Ainda é uma autorização geral, sem detalhes sobre quais ferramentas ou dados seriam usados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-07-11",
   "desfecho": null,

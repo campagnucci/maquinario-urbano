@@ -16,7 +16,19 @@
     "KEIT LIMA"
   ],
   "chave_splegis": "516337",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:36-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Muda regras de plataformas digitais e do trabalho por aplicativo, com impacto direto sobre motoristas e usuários.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria regras para empresas de aplicativo de carro e entrega de carga na cidade de São Paulo. Ele pode mudar as condições de trabalho de motoristas e as obrigações dessas plataformas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-05-30",
   "desfecho": null,

@@ -3,7 +3,19 @@
     "CRIS MONTEIRO"
   ],
   "chave_splegis": "533745",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:34:07-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Autoriza fiscalização automatizada por equipamentos que, pela prática comum, tendem a captar placas e dados de veículos, mas o texto é curto e não detalha esse ponto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto autoriza a prefeitura a instalar equipamentos que medem o barulho dos veículos e multam quem passa dos limites. Como esse tipo de radar costuma registrar placas e imagens, pode criar uma nova forma de monitoramento automático nas ruas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:36-03:00",
   "data": "2025-10-30",
   "desfecho": null,

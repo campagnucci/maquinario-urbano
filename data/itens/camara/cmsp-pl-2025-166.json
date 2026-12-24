@@ -3,7 +3,19 @@
     "KENJI ITO"
   ],
   "chave_splegis": "500434",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:14-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de critérios para ampliar câmeras de vigilância em espaços públicos, o que impacta a privacidade e os direitos da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto define regras para instalar câmeras de vigilância em ruas e praças de São Paulo, dentro do programa Smart Sampa. Ele afeta diretamente a forma como o poder público filma e acompanha a circulação de moradores.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-02-17",
   "desfecho": null,

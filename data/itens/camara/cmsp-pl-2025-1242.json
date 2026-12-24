@@ -3,7 +3,19 @@
     "ANDRÉ SANTOS"
   ],
   "chave_splegis": "531342",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:34:15-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Cria uma nova ferramenta digital do poder público municipal, com efeito real mas limitado, e o texto indica que será um painel de informações públicas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria um painel digital da prefeitura que mostra vagas prioritárias para pessoas com deficiência e idosos. A ideia é facilitar que essas pessoas encontrem e usem essas vagas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-10-15",
   "desfecho": null,

@@ -3,7 +3,16 @@
     "JANAÍNA LIMA"
   ],
   "chave_splegis": "484103",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:33-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave “conectividade” aparece no sentido social, e o projeto não trata de tecnologia, dados ou serviços digitais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Propõe um programa que oferece moradia gratuita a jovens em troca de convivência e cuidados com pessoas idosas. A “conectividade” citada é social, entre gerações, e não tecnológica.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-10-01",
   "desfecho": {

@@ -3,7 +3,20 @@
     "MARLON LUZ"
   ],
   "chave_splegis": "482623",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:39-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria rastreamento de localização de trabalhadores de plataformas pelo poder público, o que afeta diretamente sua privacidade e direitos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto autoriza a prefeitura a instalar rastreadores em carros e motos usados por motoristas de aplicativo e entregadores. A medida permite acompanhar a localização desses trabalhadores durante o serviço.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-09-05",
   "desfecho": {

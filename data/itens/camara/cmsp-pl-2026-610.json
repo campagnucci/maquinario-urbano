@@ -3,7 +3,16 @@
     "SIDNEY CRUZ"
   ],
   "chave_splegis": "558082",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:32:51-03:00",
+    "etiquetas": [],
+    "justificativa": "Embora use a palavra inovação no nome, o projeto é sobre fomento econômico e qualificação urbana, sem tratar de tecnologia, dados ou serviços digitais do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto de lei que cria um polo cultural, gastronômico, logístico e de inovação no bairro Casa Verde, com foco em samba e na reforma de prédios industriais antigos. Trata de desenvolvimento econômico e urbano da região.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:23:51-03:00",
   "data": "2026-08-04",
   "desfecho": null,

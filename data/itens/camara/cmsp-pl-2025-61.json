@@ -3,7 +3,19 @@
     "JAIR TATTO"
   ],
   "chave_splegis": "498662",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:23-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria um novo sistema de gravação de vídeo sobre a população no exercício de fiscalização municipal, o que envolve vigilância e tratamento de dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto propõe que fiscais da prefeitura passem a usar câmeras no corpo durante o trabalho. As imagens gravadas podem registrar pessoas e exigem regras sobre guarda e acesso.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-01-31",
   "desfecho": null,

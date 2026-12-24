@@ -3,7 +3,19 @@
     "SANDRA SANTANA"
   ],
   "chave_splegis": "469900",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:37:12-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É um projeto que cria um serviço digital próprio do poder público, com efeito real sobre a rotina de passageiros, embora com alcance limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que a Prefeitura tenha e mantenha um aplicativo de celular para ajudar quem usa ônibus, metrô e trem na cidade de São Paulo. O texto indica a criação de uma ferramenta pública digital voltada ao transporte coletivo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-03-26",
   "desfecho": {

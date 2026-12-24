@@ -4,7 +4,19 @@
     "SANSÃO PEREIRA"
   ],
   "chave_splegis": "522747",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:34:47-03:00",
+    "etiquetas": [
+      "educação",
+      "saúde digital"
+    ],
+    "justificativa": "Projeto de lei municipal que define regras para o uso de plataformas digitais e telas nas escolas públicas, com efeito real mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe uma política municipal para prevenir o uso excessivo de videogames, jogos eletrônicos e redes sociais nas escolas públicas de São Paulo. A ideia é cuidar da saúde mental dos alunos e ensinar um uso mais consciente da internet.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-08-13",
   "desfecho": null,

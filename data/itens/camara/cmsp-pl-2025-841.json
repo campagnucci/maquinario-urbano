@@ -6,7 +6,19 @@
     "SILVINHO LEITE"
   ],
   "chave_splegis": "521469",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:18-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Amplia o uso da rede de câmeras da prefeitura para identificar pessoas, o que toca diretamente em vigilância e privacidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto quer usar as câmeras do Smart Sampa para identificar tutores que abandonam animais na cidade. Também cria um programa de prevenção ao abandono e de guarda responsável.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-07-30",
   "desfecho": null,

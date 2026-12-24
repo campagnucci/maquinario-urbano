@@ -3,7 +3,19 @@
     "ANA CAROLINA OLIVEIRA"
   ],
   "chave_splegis": "512755",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:44-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "educação"
+    ],
+    "justificativa": "Políticas de vigilância em escolas municipais podem envolver câmeras e tratamento de dados de alunos, o que justifica acompanhar o texto completo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria regras gerais de segurança e vigilância nas escolas municipais de São Paulo. O texto enviado é curto, então ainda não dá para saber quais equipamentos ou dados seriam usados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-05-08",
   "desfecho": {

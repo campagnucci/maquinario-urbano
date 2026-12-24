@@ -3,7 +3,20 @@
     "RUBINHO NUNES"
   ],
   "chave_splegis": "500136",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:15-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade",
+      "educação"
+    ],
+    "justificativa": "Amplia a vigilância audiovisual e o armazenamento de dados de crianças e adolescentes em todas as escolas da cidade, com impacto direto em privacidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga a instalação de câmeras de monitoramento em escolas públicas e particulares de São Paulo. As gravações seriam armazenadas, o que cria um grande volume de dados sobre alunos e funcionários.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-02-13",
   "desfecho": {

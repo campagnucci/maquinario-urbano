@@ -5,7 +5,19 @@
     "SILVINHO LEITE"
   ],
   "chave_splegis": "514563",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:42-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria um novo serviço público online que vai coletar e tratar dados pessoais sensíveis, o que exige atenção à privacidade e à forma como as informações serão usadas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe criar um canal digital oficial da prefeitura para a população pedir orientação e fazer denúncias sobre situações que envolvam crianças e adolescentes. A ferramenta passaria a receber e tratar informações sensíveis sobre essas denúncias.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-05-20",
   "desfecho": null,

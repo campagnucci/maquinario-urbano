@@ -3,7 +3,19 @@
     "KENJI ITO"
   ],
   "chave_splegis": "518856",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:29-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "governo digital e serviços"
+    ],
+    "justificativa": "O projeto mexe no financiamento de um programa de vigilância por câmeras da cidade, e o texto curto não detalha limites de uso nem proteção de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A proposta trata de como a prefeitura pode arrecadar e usar recursos para melhorar o Smart Sampa, o sistema municipal de monitoramento por câmeras. Como o texto aponta para ampliar essa vigilância, ele merece acompanhamento.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-06-17",
   "desfecho": null,

@@ -3,7 +3,18 @@
     "LUCAS PAVANATO"
   ],
   "chave_splegis": "498684",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:22-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Trata de tecnologia de saúde financiada por política municipal, com efeito real para pacientes, embora em escala limitada.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe um vale (voucher) para que pacientes com diabetes tipo 1 comprem sensores que medem a glicose o tempo todo, sem depender só de furar o dedo. A medida pode facilitar o controle da doença para quem usa o sistema público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-02-04",
   "desfecho": {

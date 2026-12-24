@@ -4,7 +4,16 @@
     "SIMONE GANEM"
   ],
   "chave_splegis": "520652",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:22-03:00",
+    "etiquetas": [],
+    "justificativa": "Embora seja uma política pública municipal, o projeto não envolve tecnologia, dados, vigilância ou serviços digitais, então a palavra-chave que o trouxe à peneira aparece por acaso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Propõe criar a \"Sala Azul\", um espaço sensorial para acolher pessoas com autismo e outras neurodivergências em locais públicos e privados com grande circulação. O texto trata de acessibilidade e acolhimento, sem tecnologia, dados ou sistemas digitais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-07-04",
   "desfecho": {

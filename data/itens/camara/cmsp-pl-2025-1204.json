@@ -3,7 +3,19 @@
     "CELSO GIANNAZI"
   ],
   "chave_splegis": "530103",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:34:20-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Cria um serviço público online de consulta e dá transparência a uma mudança que afeta diretamente o IPTU de cada proprietário na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a Prefeitura a publicar na internet um simulador que mostra quanto cada imóvel pagaria de IPTU com a nova Planta Genérica de Valores. Assim, o contribuinte pode conferir a proposta antes de ela ser aprovada.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-10-07",
   "desfecho": null,

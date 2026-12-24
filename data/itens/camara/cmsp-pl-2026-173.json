@@ -3,7 +3,19 @@
     "AMANDA PASCHOAL"
   ],
   "chave_splegis": "543326",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:33:39-03:00",
+    "etiquetas": [
+      "educação",
+      "dados e privacidade"
+    ],
+    "justificativa": "Projeto de lei municipal que trata de tecnologia na educação e de dados pessoais, ao lidar com deepfakes sexuais, mas com alcance restrito ao ambiente escolar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe um programa nas escolas municipais para combater a misoginia na internet, incluindo deepfakes sexuais contra meninas. A ideia é ensinar prevenção e enfrentamento desse tipo de violência digital.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:23:51-03:00",
   "data": "2026-03-09",
   "desfecho": null,

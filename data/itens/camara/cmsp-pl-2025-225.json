@@ -3,7 +3,19 @@
     "PROFESSORA SILVIA FERRARO"
   ],
   "chave_splegis": "501862",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:12-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria vigilância permanente sobre abordagens feitas por agentes públicos e gera dados audiovisuais de pessoas, o que toca diretamente em privacidade e direitos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto torna obrigatório o uso de câmeras no corpo pelos guardas civis metropolitanos de São Paulo. As imagens gravadas podem ajudar a registrar abordagens e proteger tanto a população quanto os próprios agentes.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-02-25",
   "desfecho": null,

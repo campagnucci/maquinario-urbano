@@ -5,7 +5,18 @@
     "SILVÃO LEITE"
   ],
   "chave_splegis": "484586",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:32-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de uma política de conectividade pública com efeito real, porém limitado às áreas em regularização fundiária.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto inclui o programa Wi-Fi Livre Sampa nas áreas da cidade que estão em processo de regularização de moradia. Com isso, moradores desses locais poderiam ter acesso gratuito à internet pública.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-10-21",
   "desfecho": null,

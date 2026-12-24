@@ -3,7 +3,16 @@
     "SANSÃO PEREIRA"
   ],
   "chave_splegis": "518849",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:26-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave 'inovação' aparece no contexto de clima e não trata de vigilância, dados, IA, governo digital ou compras de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto atualiza a política municipal de mudança do clima, tratando de temas como justiça climática, resiliência e educação ambiental. Menciona um fundo de inovação climática, mas sem foco em tecnologia, dados ou serviços digitais do poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-06-17",
   "desfecho": null,

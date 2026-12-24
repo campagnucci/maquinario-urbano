@@ -3,7 +3,16 @@
     "GABRIEL ABREU"
   ],
   "chave_splegis": "531105",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:34:18-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra 'vigilância' aparece no sentido social de atenção à vizinhança, sem componente tecnológico explícito, então fica fora do radar salvo se o texto completo trouxer sistemas ou dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Propõe uma rede comunitária para observar e ajudar idosos em situação de vulnerabilidade ou isolamento na cidade. O texto não descreve câmeras, aplicativos ou uso de dados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-10-13",
   "desfecho": null,

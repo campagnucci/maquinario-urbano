@@ -3,7 +3,18 @@
     "DHEISON SILVA"
   ],
   "chave_splegis": "522984",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:34:44-03:00",
+    "etiquetas": [
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Cria uma ferramenta digital de publicação de dados públicos sobre um programa social, o que se encaixa no tema de transparência e dados abertos, embora com alcance limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe criar um portal na internet para mostrar informações sobre o Operação Trabalho, programa municipal que oferece vagas temporárias a pessoas em busca de emprego. A ideia é que a população possa acompanhar como o programa funciona e onde os recursos são aplicados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-08-15",
   "desfecho": null,

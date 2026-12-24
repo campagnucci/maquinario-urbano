@@ -3,7 +3,19 @@
     "MARCELO MESSIAS"
   ],
   "chave_splegis": "534290",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:34:04-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Cria política pública de inclusão digital com efeito real sobre serviços online, mas de alcance limitado e sem impacto direto em vigilância ou dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe um programa municipal para ensinar pessoas idosas a usar a internet e serviços digitais. Ajuda a reduzir a exclusão digital de quem tem mais dificuldade com celular e computador.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:36-03:00",
   "data": "2025-11-03",
   "desfecho": {

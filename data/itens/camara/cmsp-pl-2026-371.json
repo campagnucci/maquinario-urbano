@@ -3,7 +3,19 @@
     "PROFESSOR TONINHO VESPOLI"
   ],
   "chave_splegis": "551624",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:33:13-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É um projeto que cria um aplicativo público com efeito real na mobilidade, mas o alcance e os dados envolvidos ainda não estão claros.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe criar um aplicativo municipal para ajudar pessoas com deficiência e com mobilidade reduzida a se locomoverem pela cidade. O texto ainda não detalha quais informações o app vai usar nem quais serviços vai oferecer.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:23:51-03:00",
   "data": "2026-05-11",
   "desfecho": null,

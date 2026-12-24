@@ -3,7 +3,16 @@
     "SILVINHO LEITE"
   ],
   "chave_splegis": "540769",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:33:42-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave apareceu por acaso: o tema é abastecimento de medicamentos, sem vigilância, dados ou tecnologia envolvidos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto obriga unidades de saúde da cidade a manter soros contra picadas de cobra e de escorpião. Trata de estoque de medicamentos, não de tecnologia. Não há componente digital.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:23:51-03:00",
   "data": "2026-01-08",
   "desfecho": null,

@@ -3,7 +3,18 @@
     "RUTE COSTA"
   ],
   "chave_splegis": "488716",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:26-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Trata de política pública que leva um dispositivo de tecnologia de saúde a um grupo específico da população paulistana, com efeito real, embora limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que a prefeitura possa fornecer de graça sensores de glicose e medidores, como o FreeStyle Libre, a todas as crianças e adolescentes com diabetes. O aparelho acompanha o açúcar no sangue sem a necessidade de picadas constantes.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-12-18",
   "desfecho": null,

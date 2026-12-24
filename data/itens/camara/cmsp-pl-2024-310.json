@@ -3,7 +3,19 @@
     "CELSO GIANNAZI"
   ],
   "chave_splegis": "473358",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:37:05-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "educação"
+    ],
+    "justificativa": "Define regra sobre o uso de inteligência artificial pela rede pública municipal de ensino, tema diretamente ligado a tecnologia pelo poder público na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Projeto que proíbe as escolas públicas municipais de São Paulo de usar inteligência artificial para criar material de ensino ou para avaliar o desempenho dos alunos. Se aprovado, a decisão sobre como ensinar e avaliar fica com professores e não com algoritmos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-05-06",
   "desfecho": null,

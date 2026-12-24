@@ -3,7 +3,19 @@
     "DHEISON SILVA"
   ],
   "chave_splegis": "544759",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:33:30-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria um sistema integrado com tecnologias de monitoramento e tratamento de dados pessoais de mulheres em situação de violência, o que pode ampliar a vigilância pública e afetar direitos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria um sistema municipal que junta serviços de proteção a mulheres e usa tecnologias de monitoramento para acompanhar casos de violência. Como o texto prevê integração de dados e monitoramento, ele pode ampliar o acompanhamento de pessoas e exige regras claras de privacidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:23:51-03:00",
   "data": "2026-03-16",
   "desfecho": null,

@@ -3,7 +3,18 @@
     "MARLON LUZ"
   ],
   "chave_splegis": "482499",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:48-03:00",
+    "etiquetas": [
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Trata de política pública voltada a trabalhadores de plataformas digitais, tema central do observatório, mas com efeito limitado e sem componente de dados ou tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto autoriza a prefeitura a criar pontos de apoio para motoristas de aplicativo, com espaços para descanso e convivência. A medida trata das condições de trabalho de quem dirige por plataformas na cidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-09-02",
   "desfecho": {

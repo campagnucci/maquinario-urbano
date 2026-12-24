@@ -13,7 +13,19 @@
     "ANDRÉ SOUZA"
   ],
   "chave_splegis": "480757",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:50-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Muda regras para plataformas digitais e para o tratamento de dados pessoais da população, com impacto direto sobre privacidade e acesso à internet.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria um programa municipal para proteger crianças na internet e obriga empresas de internet e de aplicativos a verificar a idade dos usuários. Isso pode exigir a coleta de dados pessoais de todos que acessam esses serviços em São Paulo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-08-07",
   "desfecho": {

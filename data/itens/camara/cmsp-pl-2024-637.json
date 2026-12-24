@@ -4,7 +4,19 @@
     "MARCELO MESSIAS"
   ],
   "chave_splegis": "482498",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:47-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "dados e privacidade"
+    ],
+    "justificativa": "Projeto que cria uma política municipal de cidade inteligente, com impacto no uso de tecnologia e dados pessoais pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe um plano municipal para transformar São Paulo em uma cidade inteligente, usando tecnologia para melhorar serviços urbanos e sustentabilidade. O texto diz que a iniciativa deve seguir a lei de proteção de dados pessoais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-09-02",
   "desfecho": null,

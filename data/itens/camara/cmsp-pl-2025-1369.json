@@ -3,7 +3,19 @@
     "ANDRÉ SANTOS"
   ],
   "chave_splegis": "534472",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:34:01-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Trata de regulação de plataformas digitais de transporte por aplicativo, um tema de trabalho e mobilidade com efeito real sobre motoristas e passageiros, embora de alcance limitado a um tipo de veículo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Projeto que cria regras de segurança e de responsabilidade para empresas de aplicativo que oferecem corridas de moto na cidade de São Paulo. Se aprovado, as plataformas precisarão seguir critérios específicos para proteger quem pilota e quem é transportado.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:36-03:00",
   "data": "2025-11-04",
   "desfecho": null,

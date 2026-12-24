@@ -3,7 +3,18 @@
     "ANDRÉ SOUZA"
   ],
   "chave_splegis": "522248",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:00-03:00",
+    "etiquetas": [
+      "educação"
+    ],
+    "justificativa": "Trata de política municipal de tecnologia na educação, mas sem compra, dados ou vigilância envolvidos, e com efeito provavelmente limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O projeto cria um programa para formar jovens da cidade em tecnologias voltadas aos problemas do dia a dia urbano. A intenção é gerar renda e fortalecer o desenvolvimento local.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-08-11",
   "desfecho": null,

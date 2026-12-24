@@ -3,7 +3,18 @@
     "AMANDA VETTORAZZO"
   ],
   "chave_splegis": "535902",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:33:58-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata do uso de tecnologia financeira baseada em blockchain pelo poder público municipal, o que pode afetar pagamentos e serviços da prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria um programa municipal para incentivar criptomoedas e outros ativos digitais na economia da cidade. Ele também autoriza que a própria prefeitura use essas tecnologias em suas atividades.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:36-03:00",
   "data": "2025-11-14",
   "desfecho": null,

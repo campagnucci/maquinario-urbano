@@ -3,7 +3,19 @@
     "ANDRÉ SANTOS"
   ],
   "chave_splegis": "537660",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:33:53-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria obrigações de monitoramento e registro para plataformas digitais, o que envolve coleta de dados sobre vendas e regulação do comércio online pelo município.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que vendas de bebidas alcoólicas feitas por aplicativos e sites na cidade sejam acompanhadas, para que se saiba de onde cada produto vem. A medida mexe com o que as plataformas digitais precisariam informar e registrar sobre essas vendas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:36-03:00",
   "data": "2025-12-02",
   "desfecho": null,

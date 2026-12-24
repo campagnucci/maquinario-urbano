@@ -9,7 +9,19 @@
     "KENJI ITO"
   ],
   "chave_splegis": "521602",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:11-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Amplia a vigilância por câmeras sobre milhões de passageiros e liga essas imagens ao sistema SmartSampa, com impacto direto sobre privacidade e dados da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga empresas de ônibus públicas e privadas de São Paulo a instalar câmeras dentro dos veículos ligadas ao sistema SmartSampa. A justificativa é prevenir crimes, o que amplia a vigilância sobre quem usa o transporte.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-08-05",
   "desfecho": null,

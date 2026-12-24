@@ -4,7 +4,18 @@
     "CELSO GIANNAZI"
   ],
   "chave_splegis": "522272",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:05-03:00",
+    "etiquetas": [
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Tangencia o tema por regular a publicidade de plataformas digitais de apostas, mas não cria vigilância, tratamento de dados nem compra de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O projeto proíbe propagandas de casas de apostas e de aplicativos de apostas em prédios e espaços públicos da cidade. A medida trata da publicidade, não do uso de tecnologia pelo governo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-08-11",
   "desfecho": null,

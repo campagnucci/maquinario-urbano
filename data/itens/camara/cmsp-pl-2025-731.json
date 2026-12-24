@@ -3,7 +3,19 @@
     "SARGENTO NANTES"
   ],
   "chave_splegis": "519109",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:24-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Regulamenta o uso de drones pelo poder público e possivelmente por terceiros, o que pode ampliar vigilância sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria regras para o uso de drones na cidade de São Paulo, incluindo como podem voar e como serão fiscalizados. Drones podem filmar pessoas e áreas, então a regra afeta diretamente a vigilância e a privacidade dos moradores.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-06-23",
   "desfecho": null,

@@ -5,7 +5,19 @@
     "SILVINHO LEITE"
   ],
   "chave_splegis": "542792",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:33:40-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "educação"
+    ],
+    "justificativa": "Trata de inclusão digital e de acesso da população aos serviços públicos online, com efeito real, embora sem vigilância ou tratamento de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria uma política e um programa para ensinar pessoas idosas a usar a internet e os serviços digitais da cidade. A ideia é que idosos não fiquem para trás na vida digital e possam acessar direitos online.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:23:51-03:00",
   "data": "2026-03-05",
   "desfecho": null,

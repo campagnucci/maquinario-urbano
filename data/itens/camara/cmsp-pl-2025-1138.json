@@ -3,7 +3,19 @@
     "RUTE COSTA"
   ],
   "chave_splegis": "528652",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:34:24-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Autoriza o uso de IA em decisões administrativas da prefeitura, o que muda a forma como o poder público processa pedidos dos cidadãos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto permite que a Prefeitura de São Paulo use inteligência artificial para analisar pedidos de licenciamento, como aprovações de obras e atividades. Ainda não está claro quanto isso vai custar nem quais garantias existirão para quem pede a licença.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-09-24",
   "desfecho": {

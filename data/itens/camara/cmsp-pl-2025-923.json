@@ -3,7 +3,19 @@
     "ANDRÉ SOUZA"
   ],
   "chave_splegis": "522427",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:34:50-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Propõe uma política municipal de monitoramento do ambiente digital infantil, o que pode envolver vigilância e tratamento de dados de crianças, mas o texto disponível é só a ementa e os detalhes ainda são desconhecidos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria uma política municipal para combater a exploração sexual de crianças na internet e um \"Observatório\" para acompanhar o tema. Ele pode levar a mais monitoramento de ambientes digitais, o que exige atenção a como os dados das crianças serão tratados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-08-12",
   "desfecho": null,

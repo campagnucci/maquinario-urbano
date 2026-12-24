@@ -4,7 +4,19 @@
     "GABRIEL ABREU"
   ],
   "chave_splegis": "501422",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:13-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Cria um sistema de identificação de entregadores vinculado a uma plataforma municipal de monitoramento, o que envolve dados de trabalhadores e vigilância sobre quem circula na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga entregadores e veículos de entrega a ter um QR Code ligado ao sistema SmartSampa, para que possam ser identificados. A justificativa é aumentar a segurança pública na cidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-02-20",
   "desfecho": null,

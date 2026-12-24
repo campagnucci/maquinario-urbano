@@ -3,7 +3,19 @@
     "HÉLIO RODRIGUES"
   ],
   "chave_splegis": "523133",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:34:45-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Tem componente digital e de proteção de dados e pode gerar ações de monitoramento de plataformas e da população, mas o texto indicado é apenas a ementa, com efeito limitado a ser verificado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Projeto que cria regras municipais para combater a adultização e a exploração sexual de crianças e adolescentes na internet em São Paulo. Ele trata de proteção de menores em ambientes digitais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-08-15",
   "desfecho": null,

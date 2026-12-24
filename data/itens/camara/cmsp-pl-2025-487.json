@@ -4,7 +4,16 @@
     "SILVINHO LEITE"
   ],
   "chave_splegis": "512163",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:46-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata de formação de pessoas na área de proteção infantil, e o componente digital é apenas um dos casos citados, sem envolver tecnologia, dados ou compras do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Propõe um programa de treinamento para professores e equipes das escolas reconhecerem sinais de violência e abuso contra crianças e adolescentes, inclusive quando isso acontece na internet. Não cria sistemas, câmeras nem uso de dados pelo governo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-04-30",
   "desfecho": null,

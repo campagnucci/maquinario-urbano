@@ -3,7 +3,19 @@
     "JOÃO ANANIAS"
   ],
   "chave_splegis": "522388",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:34:48-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Trata de conteúdos digitais e plataformas, com efeito sobre a proteção de crianças, mas o alcance municipal e a aplicação prática ainda são limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria regras para combater a exposição precoce de crianças em conteúdos digitais, como vídeos e redes sociais. Ele também proíbe ganhar dinheiro com esse tipo de conteúdo no município.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-08-12",
   "desfecho": {

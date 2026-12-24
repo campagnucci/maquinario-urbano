@@ -18,7 +18,19 @@
     "ANDRÉ SOUZA"
   ],
   "chave_splegis": "507255",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:05-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "educação"
+    ],
+    "justificativa": "Envolve tecnologia de saúde distribuída pelo poder público municipal, com efeito real, embora restrito a um grupo específico de crianças.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga o SUS a fornecer sensores que medem a glicose o tempo todo para crianças de 4 a 12 anos com diabetes matriculadas em escolas públicas da cidade. A medida pode facilitar o controle da doença no dia a dia escolar.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-03-31",
   "desfecho": {

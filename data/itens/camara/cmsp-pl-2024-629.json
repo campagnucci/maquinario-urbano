@@ -3,7 +3,18 @@
     "ARSELINO TATTO"
   ],
   "chave_splegis": "482442",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:49-03:00",
+    "etiquetas": [
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Trata de trabalho por aplicativo na cidade de São Paulo, tema do observatório, mas com efeito limitado a serviços de apoio e não a dados ou tecnologia em si.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe um programa municipal de atendimento para motoristas e entregadores de aplicativos, com pontos de apoio em cada subprefeitura. A proposta trata das condições de trabalho de quem depende de plataformas digitais na cidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-08-29",
   "desfecho": {

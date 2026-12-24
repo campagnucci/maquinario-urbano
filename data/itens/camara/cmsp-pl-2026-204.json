@@ -4,7 +4,18 @@
     "KEIT LIMA"
   ],
   "chave_splegis": "544689",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:33:35-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Entra no radar apenas de forma tangencial, porque inclui expressamente a violência praticada em meios digitais, embora o foco principal seja de gênero e raça.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "Propõe uma política municipal para prevenir e enfrentar a violência contra mulheres e pessoas negras que atuam na política, inclusive quando ela acontece na internet. O texto menciona o ambiente digital, mas não trata diretamente de sistemas ou ferramentas de tecnologia do poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:23:51-03:00",
   "data": "2026-03-13",
   "desfecho": {

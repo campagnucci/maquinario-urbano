@@ -3,7 +3,19 @@
     "MARCELO MESSIAS"
   ],
   "chave_splegis": "539115",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:33:47-03:00",
+    "etiquetas": [
+      "transparência e dados abertos",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de transparência ativa e de dados públicos sobre infraestrutura, tema do observatório, embora o efeito direto sobre tecnologia seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a prefeitura a divulgar de forma ativa, em formato acessível, indicadores de quanto tempo a energia elétrica fica interrompida nos bairros da cidade. Assim, a população pode acompanhar a qualidade do serviço sem precisar pedir essas informações.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:36-03:00",
   "data": "2025-12-11",
   "desfecho": null,

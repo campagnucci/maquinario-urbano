@@ -6,7 +6,19 @@
     "SILVINHO LEITE"
   ],
   "chave_splegis": "498945",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:36:19-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Cria vigilância sobre pontos de descarte, com uso do Smart Sampa e sanções a pessoas identificadas, o que amplia monitoramento sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria um programa para vigiar pontos onde o lixo é jogado irregularmente, usando a estrutura do Smart Sampa. Quem descartar lixo nesses locais poderá receber multas e outras sanções.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-02-06",
   "desfecho": null,

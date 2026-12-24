@@ -3,7 +3,16 @@
     "FABIO RIVA"
   ],
   "chave_splegis": "510684",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:53-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de homenagem simbólica em calendário, sem efeito prático sobre vigilância, dados, compras ou uso de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto inclui um Dia Municipal da Acessibilidade Digital no calendário oficial de eventos da cidade. É uma data comemorativa, sem criar regras nem serviços novos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-04-16",
   "desfecho": {

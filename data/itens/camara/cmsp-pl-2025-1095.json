@@ -3,7 +3,18 @@
     "SIMONE GANEM"
   ],
   "chave_splegis": "527343",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:34:33-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Usa telemedicina, uma tecnologia de atendimento remoto pelo poder público, mas o alcance é limitado ao cuidado com animais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria um serviço gratuito de atendimento veterinário à distância, feito por videochamada ou outros meios digitais. A ideia é que tutores de animais consigam orientação sem precisar sair de casa.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-09-15",
   "desfecho": null,

@@ -4,7 +4,19 @@
     "MARCELO MESSIAS"
   ],
   "chave_splegis": "510008",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-24T14:35:59-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "saúde digital"
+    ],
+    "justificativa": "Cria um banco de dados de informações de saúde sensíveis de moradores, ligado a um programa municipal de monitoramento, o que afeta diretamente a privacidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe criar um cadastro com dados de pessoas que têm Alzheimer ou outras doenças que causam perda de memória, dentro do programa Smart Sampa. O objetivo é ajudar a localizar quem se perde.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:35-03:00",
   "data": "2025-04-11",
   "desfecho": null,
