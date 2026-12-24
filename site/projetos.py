@@ -1,0 +1,86 @@
+"""Andamento dos projetos de lei: traduz os eventos do SPLegis em onde o projeto está e o que aconteceu por último.
+
+Tudo aqui é estimado a partir do texto dos eventos. O que não é reconhecido aparece como a Câmara escreveu.
+"""
+
+from __future__ import annotations
+
+import re
+
+COMISSOES = {
+    "CCJ": "Constituição e Justiça",
+    "FIN": "Finanças e Orçamento",
+    "ADM": "Administração Pública",
+    "EDUC": "Educação, Cultura e Esportes",
+    "URB": "Política Urbana",
+    "SAUDE": "Saúde",
+}
+PROTOCOLO, APROVADO, ENCERRADO = "Aguardando comissões", "Aprovado em plenário", "Tramitação encerrada"
+
+# Trecho do evento -> frase para quem não conhece o rito da Câmara. Vale a primeira que casar.
+FRASES = [
+    (r"adiado sine die", "Votação na comissão adiada sem nova data"),
+    (r"designar relator", "Aguardando a escolha de relator(a)"),
+    (r"assinar relat[oó]rio", "Relatório aguardando assinatura do(a) relator(a)"),
+    (r"estudo para manifesta[cç][aã]o do relator", "Em estudo com o(a) relator(a)"),
+    (r"em condi[cç][aã]o de pauta", "Pronto para entrar na pauta da comissão"),
+    (r"motivo: apensado", "Passou a tramitar junto com outro projeto (apensado)"),
+    (r"aprovado em plen[aá]rio", "Aprovado pelos vereadores em plenário"),
+]
+
+
+def _texto(ev: dict) -> str:
+    """Descrição sem o prefixo 'Matéria PL 1/2026:'. Alguns eventos do SPLegis vêm só com o prefixo."""
+    return re.sub(r"^Matéria [^:]+:\s*", "", (ev.get("descricao") or "").strip()).strip()
+
+
+def _area(t: str) -> str:
+    m = re.search(r"para a área ([^.(]+)|recebida na área ([^.(]+)|tramitação interna - (\w+)/", t)
+    return next((g.strip() for g in m.groups() if g), "") if m else ""
+
+
+def _frase(t: str) -> str:
+    """O evento em linguagem simples. Setores internos ficam com a sigla da Câmara."""
+    t = re.sub(r"\s+", " ", t).strip()
+    for regra, frase in FRASES:
+        if re.search(regra, t, re.I):
+            return frase
+    if m := re.match(r"recebida na área ([^(]+?) \(", t):
+        return "Chegou à comissão" if m[1] in COMISSOES else f"Recebido por um setor interno da Câmara ({m[1]})"
+    if m := re.match(r"tramitação interna - \w+/([^/]+)/(.+)", t):
+        return f"{m[1]}: {m[2][:1].lower()}{m[2][1:]}"
+    if m := re.match(r"tramitada da área .+? para a área ([^.]+)\.(?: Motivo: (.+))?", t):
+        destino = f"a comissão de {COMISSOES[m[1]]}" if m[1] in COMISSOES else f"um setor interno da Câmara ({m[1]})"
+        return f"Enviado para {destino}" + (f": {m[2][:1].lower()}{m[2][1:]}".rstrip(".") if m[2] else "")
+    return t
+
+
+def andamento(it: dict) -> dict:
+    """{fase, local, na_comissao, ultimo, data}: `local` é a comissão atual ou a última por onde o projeto passou."""
+    eventos = [(ev.get("data") or "", _texto(ev)) for ev in it.get("eventos") or []]
+    eventos = [(d, t) for d, t in eventos if t]
+    fase = it.get("fase") or 1
+    if not eventos:
+        return {"fase": fase, "local": PROTOCOLO, "na_comissao": False, "ultimo": "Projeto apresentado", "data": (it.get("data") or "")[:10]}
+
+    data, ultimo = eventos[-1]
+    areas = [a for a in (_area(t) for _, t in eventos) if a]
+    comissoes = [a for a in areas if a in COMISSOES]
+    na_comissao = bool(areas) and areas[-1] in COMISSOES
+    tudo = " ".join(t for _, t in eventos).lower()
+    if areas and "ENCERRADA" in areas[-1]:
+        local = ENCERRADO
+    elif "aprovado em plenário" in tudo and "únicas" in tudo:
+        local, fase = APROVADO, max(fase, 4)  # votação única: não há segunda votação
+    elif comissoes:
+        local, fase = COMISSOES[comissoes[-1]], max(fase, 2)
+    else:
+        local = PROTOCOLO
+    return {"fase": fase, "local": local, "na_comissao": na_comissao, "ultimo": _frase(ultimo), "data": data[:10]}
+
+
+def rotulo_local(a: dict) -> str:
+    """'Comissão de Saúde' se está nela; 'Última comissão: Saúde' se já saiu."""
+    if a["local"] in (PROTOCOLO, APROVADO, ENCERRADO):
+        return a["local"]
+    return f"Comissão de {a['local']}" if a["na_comissao"] else f"Última comissão: {a['local']}"

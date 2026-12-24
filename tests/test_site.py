@@ -1,0 +1,105 @@
+"""Páginas do site: títulos em linguagem simples, destaques, Radar e endereços antigos."""
+
+import sys
+import unittest
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RAIZ))
+sys.path.insert(0, str(RAIZ / "site"))
+
+import build  # noqa: E402
+from projetos import andamento, rotulo_local  # noqa: E402
+
+
+def item(id_="x", resumo="A Prefeitura comprou drones. Eles vão filmar a cidade.", rel="alta", **extra):
+    c = {"relevante": True, "relevancia": rel, "resumo": resumo, "etiquetas": []} if resumo else None
+    return {"id": id_, "fonte": "doc", "titulo": "Despacho nº 1", "referencia": "doc. 1", "data": "2026-12-20", "classificacao": c, **extra}
+
+
+class TestTitulos(unittest.TestCase):
+    def test_primeira_frase(self):
+        self.assertEqual(build.frases(item()), ("A Prefeitura comprou drones.", "Eles vão filmar a cidade."))
+
+    def test_abreviacao_e_numero_nao_cortam(self):
+        self.assertEqual(build.frases(item(resumo="A escola EMEF Prof. Silva comprou 10 telas. Fim."))[0], "A escola EMEF Prof. Silva comprou 10 telas.")
+        self.assertEqual(build.frases(item(resumo="Contratou a L.P.M. Teltec por R$ 1.500. Fim."))[0], "Contratou a L.P.M. Teltec por R$ 1.500.")
+
+    def test_sem_classificacao_usa_titulo_oficial(self):
+        self.assertEqual(build.chamada(item(resumo=None)), "Despacho nº 1")
+
+    def test_orgao(self):
+        self.assertEqual(build.orgao({"orgao_autor": "PMSP - PROCURADORIA GERAL DO MUNICÍPIO"}), "Procuradoria Geral do Município")
+        self.assertEqual(build.orgao({"orgao_autor": "São Paulo Turismo"}), "São Paulo Turismo")
+
+
+def pl(*descricoes, **extra):
+    evs = [{"data": f"2026-12-{n + 1:02d}T10:00:00", "descricao": f"Matéria PL 1/2026: {d}".strip()} for n, d in enumerate(descricoes)]
+    return {"id": "cmsp-pl-2026-1", "fonte": "camara", "referencia": "PL 1/2026", "titulo": "Institui X", "data": "2026-11-01", "fase": 1, "eventos": evs, **extra}
+
+
+class TestAndamento(unittest.TestCase):
+    """Textos de eventos copiados do SPLegis."""
+
+    def test_na_comissao(self):
+        a = andamento(pl("tramitação interna - CCJ/Relator(a)/Estudo para manifestação do relator"))
+        self.assertEqual((rotulo_local(a), a["ultimo"], a["fase"]), ("Comissão de Constituição e Justiça", "Em estudo com o(a) relator(a)", 2))
+
+    def test_saiu_da_comissao(self):
+        a = andamento(pl("tramitação interna - SAUDE/Consultoria (SGP.52)/Para análise", "recebida na área SGP21 (enviada da área SAUDE)."))
+        self.assertEqual(rotulo_local(a), "Última comissão: Saúde")
+
+    def test_evento_vazio_nao_esconde_o_anterior(self):
+        a = andamento(pl("tramitação interna - CCJ/Secretaria (SGP12)/Adiado - PRAZO VENCIDO. ADIADO SINE DIE NA 19ª R.O.", ""))
+        self.assertEqual((a["ultimo"], a["data"]), ("Votação na comissão adiada sem nova data", "2026-12-01"))
+
+    def test_encerrado_e_aprovado(self):
+        a = andamento(pl("tramitada da área CCJ para a área TRAMITAÇÃO ENCERRADA.  Motivo: APENSADO."))
+        self.assertEqual(a["local"], "Tramitação encerrada")
+        a = andamento(pl("tramitada da área SGP21 para a área SGP23.  Motivo: Projeto aprovado em Plenário - Discussão e Votação Únicas."))
+        self.assertEqual((a["local"], a["fase"]), ("Aprovado em plenário", 4))
+
+    def test_sem_eventos(self):
+        a = andamento(pl())
+        self.assertEqual((a["local"], a["data"]), ("Aguardando comissões", "2026-11-01"))
+
+
+class TestPaginas(unittest.TestCase):
+    def test_destaques_priorizam_alta_e_completam_com_media(self):
+        itens = [item("m1", rel="média"), item("a1"), item("b1", rel="baixa"), item("a2")]
+        self.assertEqual([i["id"] for i in build.destaques(itens)], ["a1", "a2", "m1"])
+
+    def test_analises_vem_antes_do_radar_na_inicial(self):
+        a = build.A.Analise(slug="x", titulo="Um texto", data="2026-12-01", texto_md="", autoria="Autoria")
+        antes, build.ANALISES = build.ANALISES, [a]
+        try:
+            html = build.home([item("a1")])
+        finally:
+            build.ANALISES = antes
+        self.assertLess(html.index("analises/x.html"), html.index("Últimas do Radar"))
+
+    def test_analise_nao_repete_no_fim_o_item_mostrado_como_cartao(self):
+        a = build.A.Analise(slug="x", titulo="T", data="2026-12-01", texto_md="Veja:\n\n[[a1]]\n\nE também [[b1]].", itens=["a1", "b1"])
+        html = build.pagina_analise(a, [a], {"a1": item("a1"), "b1": item("b1")})
+        fim = html[html.index("Itens do Radar nesta análise"):]
+        self.assertIn("item/b1.html", fim)
+        self.assertNotIn("item/a1.html", fim)
+
+    def test_radar_traz_todos_os_itens(self):
+        html = build.radar([item(f"i{n}", rel="baixa") for n in range(80)] + [item("antigo")])
+        self.assertEqual(html.count('class="item"'), 81)
+        self.assertIn("item/antigo.html", html)
+
+    def test_painel_de_orcamento(self):
+        import orcamento
+        self.assertEqual(orcamento.nome_credor("BR BPO TECNOLOGIA E SERVICOS SA"), "BR BPO Tecnologia e Serviços")
+        self.assertEqual(orcamento.nome_orgao("Secretaria Municipal das Subprefeituras"), "Subprefeituras")
+        self.assertIn("Maiores fornecedores", orcamento.painel_inicio(RAIZ / "data" / "orcamento"))
+        self.assertEqual(orcamento.painel_inicio(RAIZ / "tests"), "")
+
+    def test_enderecos_antigos_mantem_os_filtros(self):
+        self.assertIn('location.replace("radar.html" + location.search)', build.redireciona("radar.html"))
+
+
+if __name__ == "__main__":
+    unittest.main()

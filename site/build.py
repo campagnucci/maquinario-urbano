@@ -9,6 +9,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import shutil
 import sys
 from collections import Counter
@@ -32,6 +33,7 @@ from maquinario.common import CONFIG, ESTADO, FUSO_SP, carregar_itens, hoje_sp, 
 
 sys.path.insert(0, str(RAIZ / "site"))
 import analises as A  # noqa: E402  (site/analises.py)
+from projetos import andamento, rotulo_local  # noqa: E402  (site/projetos.py)
 
 SITE = ler_json(CONFIG / "site.json", {})
 DESTAQUE = ler_json(CONFIG / "destaque.json", {})
@@ -42,18 +44,17 @@ TEM_ANALISES = bool(ANALISES)
 URL_CORRECOES = SITE.get("correcoes_url") or (f"https://github.com/{REPO}/issues/new?labels=correção" if REPO else "")
 
 FONTES = {
-    "camara": ("câmara municipal", "tag-camara", "Câmara Municipal de São Paulo (SPLegis)"),
-    "pncp": ("compras", "tag-pncp", "Portal Nacional de Contratações Públicas (PNCP)"),
-    "doc": ("diário oficial", "tag-doc", "Diário Oficial da Cidade de São Paulo"),
+    "camara": "Câmara Municipal de São Paulo (SPLegis)",
+    "pncp": "Portal Nacional de Contratações Públicas (PNCP)",
+    "doc": "Diário Oficial da Cidade de São Paulo",
 }
-SECOES = {"camara": "projetos de lei", "pncp": "compras e contratos", "doc": "diário oficial"}
+FONTE_CURTA = {"camara": "Câmara Municipal", "pncp": "Compras públicas", "doc": "Diário Oficial"}
 FASES = ["protocolo", "comissões", "1ª votação", "2ª votação", "sanção ou veto"]
-MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
 
 LOGO = (
-    '<svg width="{t}" height="{t}" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#FFC400"/>'
-    '<g fill="none" stroke="#14182B" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 36V14h24v22M24 14v15"/></g>'
-    '<g fill="#E0115F"><circle cx="12" cy="36" r="3.4"/><circle cx="24" cy="29.5" r="3.4"/><circle cx="36" cy="36" r="3.4"/></g></svg>'
+    '<svg width="{t}" height="{t}" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#ffb000"/>'
+    '<g fill="none" stroke="#1a1919" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 36V14h24v22M24 14v15"/></g>'
+    '<g fill="#e6002e"><circle cx="12" cy="36" r="3.4"/><circle cx="24" cy="29.5" r="3.4"/><circle cx="36" cy="36" r="3.4"/></g></svg>'
 )
 FAVICON = "data:image/svg+xml," + LOGO.format(t=48).replace('"', "'").replace("#", "%23").replace("<", "%3C").replace(">", "%3E")
 
@@ -91,12 +92,17 @@ def reais(v: float | None, curto: bool = False) -> str:
     return f"R$ {s}"
 
 
-def classe_rel(it: dict) -> tuple[str, str]:
+def nivel_rel(it: dict) -> str:
     c = it.get("classificacao")
-    if not c:
-        return "não classificado", "tag-pendente"
-    r = c.get("relevancia", "baixa")
-    return f"relevância {r}", {"alta": "tag-alta", "média": "tag-media"}.get(r, "tag-baixa")
+    return c.get("relevancia", "baixa") if c else "pendente"
+
+
+def marca_rel(it: dict) -> str:
+    """Relevância: uma bolinha na cor do nível e o nome dele. É a única cor da lista."""
+    r = nivel_rel(it)
+    rotulo, cls = {"alta": ("relevância alta", "alta"), "média": ("relevância média", "media"),
+                   "baixa": ("relevância baixa", "baixa")}.get(r, ("sem classificação", "pendente"))
+    return f'<span class="rel rel-{cls}">{rotulo}</span>'
 
 
 def sem_caixa_alta(t: str) -> str:
@@ -115,7 +121,6 @@ def atividade(it: dict) -> str:
 
 def titulo(it: dict) -> str:
     """Título para exibição, sem caixa alta e sem o 'e dá outras providências' de praxe."""
-    import re
     t = sem_caixa_alta((it.get("titulo") or "").strip().strip("“”\""))
     return re.sub(r",?\s*e d[aá] outras provid[eê]ncias\.?$", ".", t, flags=re.I).replace("..", ".")
 
@@ -131,6 +136,34 @@ def resumo(it: dict) -> str:
         t = "" if len(tit) >= 300 else t[len(tit):].strip()
     t = sem_caixa_alta(t)
     return (t[:220] + "…") if len(t) > 220 else t
+
+
+# Ponto que não termina frase: "Prof. Silva", "L.P.M. Ltda", "art. 5".
+_ABREVIADO = re.compile(r"(?:\b(?:prof|profa|dr|dra|sr|sra|art|arts|inc|av|ltda|nº|n|no|num|cia|sta|sto)|\b[A-Z])\.$", re.I)
+
+
+def frases(it: dict) -> tuple[str, str]:
+    """Separa a primeira frase do resumo, que serve de título em linguagem simples, do restante."""
+    t = ((it.get("classificacao") or {}).get("resumo") or "").strip()
+    for m in re.finditer(r"(?<=[.!?])\s+(?=[A-ZÀ-Ú0-9\"“])", t):
+        if not _ABREVIADO.search(t[:m.start()]):
+            return t[:m.start()], t[m.end():]
+    return t, ""
+
+
+def chamada(it: dict) -> str:
+    """Título do item no site: a primeira frase do resumo ou, sem classificação, o título oficial."""
+    return (frases(it)[0] or titulo(it)).replace("R$ ", "R$\u00a0")
+
+
+def orgao(it: dict) -> str:
+    """Nome do órgão para as listas: sem caixa alta, sem o prefixo do PNCP e com a Prodam pelo nome conhecido."""
+    nome = re.sub(r"^PMSP\s*-\s*", "", (it.get("orgao_autor") or "").strip())
+    if nome.lower().startswith("empresa de tecnologia da informação e comunicação do município"):
+        return "Prodam"
+    if nome.isupper() and " " in nome:
+        nome = " ".join(p.lower() if p.lower() in {"de", "da", "do", "das", "dos", "e", "em"} else p.capitalize() for p in nome.split())
+    return nome
 
 
 def etiquetas(it: dict) -> list[str]:
@@ -155,14 +188,14 @@ def pagina(titulo: str, corpo: str, *, nivel: str = "", atual: str = "", descric
     atualizado = ""
     if datas:
         u = datetime.fromisoformat(max(datas)).astimezone(FUSO_SP)
-        atualizado = f"última coleta: {u.strftime('%d/%m/%Y às %Hh%M')}"
+        atualizado = f"Última coleta: {u.strftime('%d/%m/%Y às %Hh%M')}."
 
     def link(href, rotulo, chave):
         cur = ' aria-current="page"' if chave == atual else ""
         return f'<a href="{nivel}{href}"{cur}>{rotulo}</a>'
 
     news = SITE.get("newsletter_url")
-    btn_news = f'<a class="btn" href="{e(news)}">assinar a newsletter</a>' if news else ""
+    link_news = f'<a href="{e(news)}">Newsletter</a>' if news else ""
     titulo_full = f"{titulo} · {nome}" if titulo != nome else f"{nome} · {tagline}"
     return f"""<!doctype html>
 <html lang="pt-BR">
@@ -174,40 +207,34 @@ def pagina(titulo: str, corpo: str, *, nivel: str = "", atual: str = "", descric
 <link rel="icon" href="{FAVICON}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&amp;family=Roboto+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{nivel}estilo.css?v={V_CSS}">
 <link rel="alternate" type="application/rss+xml" title="{e(nome)}: radar" href="{nivel}feed.xml">
 <link rel="alternate" type="application/rss+xml" title="{e(nome)}: análises" href="{nivel}analises/feed.xml">
 {extra_head}
 </head>
-<body>
+<body class="sec-{atual or 'inicio'}">
 <a class="pular" href="#conteudo">pular para o conteúdo</a>
 <header class="topo">
 <div class="wrap">
-<a class="marca" href="{nivel}index.html">{LOGO.format(t=48)}<span><span class="marca-nome">{e(nome)}</span><span class="marca-tag">{e(tagline)}</span></span></a>
+<a class="marca" href="{nivel}index.html">{LOGO.format(t=42)}<span><span class="marca-nome">{e(nome)}</span><span class="marca-tag">{e(tagline)}</span></span></a>
 <nav class="nav" aria-label="Principal">
-{link("index.html", "radar", "radar")}
+{link("radar.html", "radar", "radar")}
 {link("analises/index.html", "análises", "analises") if TEM_ANALISES else ""}
-{link("arquivo.html?fonte=camara", "projetos de lei", "camara")}
-{link("arquivo.html?fonte=pncp", "compras e contratos", "pncp")}
-{link("arquivo.html?fonte=doc", "diário oficial", "doc")}
-{link("temas.html", "temas", "temas")}
+{link("projetos.html", "projetos de lei", "projetos")}
 {link("orcamento.html", "orçamento", "orcamento") if (RAIZ / "data" / "orcamento").exists() else ""}
-{link("arquivo.html", "arquivo", "arquivo")}
-{link("sobre.html", "sobre e método", "sobre")}
-{btn_news}
+{link("sobre.html", "sobre", "sobre")}
 </nav>
 </div>
-<div class="faixa"><div class="wrap"><span>atualizado diariamente às 7h · fontes: câmara municipal de são paulo, pncp, diário oficial da cidade</span><span>{e(atualizado)}</span></div></div>
 </header>
 <main id="conteudo" class="wrap">
 {corpo}
 </main>
 <footer class="rodape">
 <div class="wrap">
-<div><span class="nome">{e(nome)}</span><span>{e(tagline)}.</span></div>
-<div><b>fontes monitoradas</b><span>Câmara Municipal de São Paulo (SPLegis)</span><span>Portal Nacional de Contratações Públicas</span><span>Diário Oficial da Cidade de São Paulo</span><span>em breve: ALESP</span></div>
-<div><b>método</b><span>Resumos marcados como automáticos são gerados por IA e revisados por amostragem. Todo item leva à fonte oficial.</span><a href="{nivel}sobre.html">como classificamos · correções</a><a href="{nivel}feed.xml">rss do radar</a>{f'<a href="{nivel}analises/feed.xml">rss das análises</a>' if TEM_ANALISES else ""}</div>
+<div><b>{e(nome)}</b><span>{e(tagline)}</span><span>Um projeto de <a href="https://fecampagnucci.com">Fernanda Campagnucci</a></span></div>
+<div><a href="{nivel}sobre.html">Sobre e método</a><a href="{nivel}feed.xml">RSS do Radar</a>{f'<a href="{nivel}analises/feed.xml">RSS das análises</a>' if TEM_ANALISES else ""}{link_news}</div>
+<p>Fontes: Câmara Municipal, Diário Oficial da Cidade e Portal Nacional de Contratações Públicas. {e(atualizado)}</p>
 </div>
 </footer>
 <script src="{nivel}filtros.js?v={V_JS}" defer></script>
@@ -218,56 +245,41 @@ def pagina(titulo: str, corpo: str, *, nivel: str = "", atual: str = "", descric
 
 # ---------- componentes ----------
 
+def linha_meta(it: dict) -> str:
+    """Linha discreta sob o título: relevância, fonte, quem assina e data."""
+    if it["fonte"] == "camara":
+        quem = f"{it.get('referencia', '')}, {rotulo_local(andamento(it)).lower()}"
+    else:
+        quem = orgao(it)
+    partes = [FONTE_CURTA[it["fonte"]], quem, dmy(atividade(it))]
+    return f'<span class="meta">{marca_rel(it)}{"".join(f"<span>{e(x)}</span>" for x in partes if x)}</span>'
+
+
 def cartao_item(it: dict, nivel: str = "") -> str:
-    rot, cls = FONTES[it["fonte"]][:2]
-    rel, rel_cls = classe_rel(it)
-    tags = "".join(f'<span class="tag tag-sm tag-tema">{e(t)}</span>' for t in etiquetas(it))
-    c = it.get("classificacao") or {}
-    data_rel = c.get("relevancia", "pendente") if c else "pendente"
-    valor = f" · {reais(it['valor'], curto=True)}" if it.get("valor") else ""
-    return f"""<a class="item" href="{url_item(it, nivel)}" data-fonte="{it['fonte']}" data-rel="{e(data_rel)}" data-temas="{e('|'.join(slug_tema(t) for t in etiquetas(it)))}" data-busca="{e((it.get('titulo','') + ' ' + (it.get('orgao_autor') or '') + ' ' + it.get('referencia','')).lower())}">
-<div class="item-meta"><span class="tag {cls}">{e(rot)}</span><span class="mono">{dm(atividade(it))}</span></div>
-<div class="item-corpo">
-<span class="mono">{e(it.get('referencia'))}</span>
-<span class="item-titulo">{e(titulo(it))}</span>
-{f'<span class="item-resumo">{e(resumo(it))}</span>' if resumo(it) else ''}
-<span class="item-tags"><span class="tag tag-sm {rel_cls}">{e(rel)}</span>{tags}<span>· {e(it.get('status'))}{e(valor)}</span></span>
-</div>
+    busca = " ".join([it.get("titulo", ""), resumo(it), it.get("orgao_autor") or "", it.get("referencia", "")]).lower()
+    return f"""<a class="item" href="{url_item(it, nivel)}" data-fonte="{it['fonte']}" data-rel="{e(nivel_rel(it))}" data-tema="{e('|'.join(slug_tema(t) for t in etiquetas(it)))}" data-busca="{e(busca)}">
+<span class="item-titulo">{e(chamada(it))}</span>
+{linha_meta(it)}
 </a>"""
 
 
-def trilho(fase: int | None) -> str:
-    f = fase or 1
-    return "".join(f'<span class="{"on" if i < f else ""}"></span>' for i in range(5))
+AVISO_IA = "Os títulos são resumos automáticos, feitos por IA, e podem conter erros. Cada item leva ao documento oficial."
 
 
-def botoes_fonte(contagem: Counter) -> str:
-    bts = [("todas", "todas as fontes")] + [(k, v[0]) for k, v in FONTES.items() if contagem.get(k)]
-    return "".join(
-        f'<button type="button" class="filtro" data-filtro-fonte="{k}" aria-pressed="{"true" if k == "todas" else "false"}">{e(r)}</button>'
-        for k, r in bts
-    )
-
-
-def semaforo(contagem: Counter) -> str:
-    """Filtro de relevância do radar: uma bolinha por nível, nas cores das etiquetas. Aceita mais de um nível."""
-    niveis = [("alta", "alta"), ("média", "media"), ("baixa", "baixa")]
+def semaforo(contagem: Counter, abrir_com: tuple = ("alta", "média")) -> str:
+    """Filtro de relevância do Radar: uma bolinha por nível. Aceita mais de um nível; filtros.js atualiza os números."""
+    niveis = [("alta", "alta", "alta"), ("média", "media", "média"), ("baixa", "baixa", "baixa")]
+    if contagem.get("pendente"):
+        niveis.append(("pendente", "pendente", "sem classificação"))
     bts = "".join(
-        f'<button type="button" class="ponto ponto-{c}" data-filtro-semaforo="{e(k)}" aria-pressed="false"'
-        f'{" disabled" if not contagem.get(k) else ""}><i aria-hidden="true"></i>{e(k)} <small>{contagem.get(k, 0)}</small></button>'
-        for k, c in niveis
+        f'<button type="button" class="nivel rel-{c}" data-filtro-semaforo="{e(k)}" aria-pressed="false">{e(r)} <small>{contagem.get(k, 0)}</small></button>'
+        for k, c, r in niveis
     )
-    pend = contagem.get("pendente", 0)
-    extra = (
-        f'<span class="relev-sep" aria-hidden="true"></span><button type="button" class="ponto ponto-pendente" data-filtro-semaforo="pendente" aria-pressed="false">'
-        f'<span>sem classificação</span> <small>{pend}</small></button>' if pend else ""
-    )
-    # Começa com alta e média marcadas; se não houver nenhuma das duas no período, começa mostrando tudo.
-    padrao = ",".join(k for k in ("alta", "média") if contagem.get(k))
-    todos = '<button type="button" class="ponto ponto-todos" data-filtro-rel-todos hidden>ver todos</button>'
+    # O Radar começa com alta e média marcadas. Sem nível marcado, a lista mostra tudo.
+    padrao = ",".join(k for k in abrir_com if contagem.get(k))
     return (
-        f'<div class="relev" role="group" aria-label="Filtrar por relevância (dá para marcar mais de um nível)" data-padrao="{e(padrao)}">'
-        f'<span class="relev-rotulo">relevância</span>{bts}{todos}{extra}</div>'
+        f'<div class="niveis" role="group" aria-label="Filtrar por relevância (dá para marcar mais de um nível)" data-padrao="{e(padrao)}">'
+        f'<span>Relevância</span>{bts}<button type="button" class="ver-todos" data-filtro-rel-todos hidden>ver todos</button></div>'
     )
 
 
@@ -279,154 +291,208 @@ def visiveis(itens: list[dict]) -> list[dict]:
     return sorted(vis, key=lambda it: (atividade(it), it["id"]), reverse=True)
 
 
-def home(itens: list[dict]) -> str:
-    """Página inicial: propósito e portas de entrada; análises, Radar dos últimos dias e números da semana em três colunas."""
-    hoje = hoje_sp()
-    dias = int(SITE.get("dias_radar", 7))
-    corte = (hoje - timedelta(days=dias)).isoformat()
-    radar = [it for it in itens if atividade(it) >= corte][:60]
-    segunda = (hoje - timedelta(days=hoje.weekday())).isoformat()
-    semana = [it for it in itens if atividade(it) >= segunda]
-    pls = sum(1 for it in semana if it["fonte"] == "camara")
-    compras = [it for it in semana if it["fonte"] == "pncp"]
-    soma = sum(it.get("valor") or 0 for it in compras)
-    altas = sum(1 for it in semana if (it.get("classificacao") or {}).get("relevancia") == "alta")
+# Ícones das seções no traço do logo: linhas grossas com pontas redondas e pontos nas extremidades.
+_IC = ('<svg class="ic" viewBox="0 0 48 48" aria-hidden="true">'
+       '<g class="ic-traco" fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">{tracos}</g><g class="ic-ponto">{pontos}</g></svg>')
+# Animações em SVG (SMIL), lentas e discretas; filtros.js pausa tudo para quem prefere movimento reduzido.
+ICONES = {
+    # radar: tela redonda com o ponteiro girando; o ponto captado acende quando o ponteiro passa
+    "Radar": _IC.format(
+        tracos='<circle cx="24" cy="24" r="13"/><path d="M24 24l8-8">'
+               '<animateTransform attributeName="transform" type="rotate" from="0 24 24" to="360 24 24" dur="4s" repeatCount="indefinite"/></path>',
+        pontos='<circle cx="24" cy="24" r="2.6"/><circle cx="17" cy="29" r="3.2">'
+               '<animate attributeName="opacity" values="0.25;0.25;1;0.25" keyTimes="0;0.55;0.62;1" dur="4s" repeatCount="indefinite"/></circle>'),
+    # análises: um olho (olhar crítico) que pisca de vez em quando, com a pupila olhando de lado a lado
+    "Análises": _IC.format(
+        tracos='<g transform="translate(24 24)"><g><animateTransform attributeName="transform" type="scale" values="1 1;1 1;1 0.12;1 1;1 1" '
+               'keyTimes="0;0.86;0.9;0.94;1" dur="5s" repeatCount="indefinite"/>'
+               '<path transform="translate(-24 -24)" d="M9 24c4-7 9-10 15-10s11 3 15 10c-4 7-9 10-15 10S13 31 9 24z"/></g></g>',
+        pontos='<circle cx="24" cy="24" r="4.2"><animate attributeName="cx" values="24;20;20;28;28;24;24" '
+               'keyTimes="0;0.1;0.3;0.4;0.6;0.7;1" dur="5s" repeatCount="indefinite"/></circle>'),
+    # orçamento: três barras que sobem e descem como um gráfico vivo, cada uma com um ponto no topo
+    "Orçamento": _IC.format(
+        tracos=''.join(
+            f'<path d="M{x} 36V{y}"><animate attributeName="d" values="M{x} 36V{y};M{x} 36V{y2};M{x} 36V{y}" dur="{d}s" repeatCount="indefinite"/></path>'
+            for x, y, y2, d in ((14, 26, 20, 3.2), (24, 14, 22, 3.6), (34, 21, 15, 2.8))),
+        pontos=''.join(
+            f'<circle cx="{x}" cy="{y}" r="3.4"><animate attributeName="cy" values="{y};{y2};{y}" dur="{d}s" repeatCount="indefinite"/></circle>'
+            for x, y, y2, d in ((14, 26, 20, 3.2), (24, 14, 22, 3.6), (34, 21, 15, 2.8)))),
+}
 
-    cont = Counter(it["fonte"] for it in radar)
-    cont_rel = Counter(
-        ((it.get("classificacao") or {}).get("relevancia", "pendente") if it.get("classificacao") else "pendente")
-        for it in radar
+
+def _linhas() -> str:
+    """Fundo da abertura: as linhas do logo, com três hastes que sobem e descem devagar (animação em estilo.css).
+    As hastes começam acima da barra e são cortadas nela, para poderem descer sem abrir um vão."""
+    hastes = "".join(
+        f'<g class="haste h{i}"><path d="M{x} -60V{y}"/><circle cx="{x}" cy="{y}" r="27"/></g>'
+        for i, (x, y) in enumerate(((940, 445), (1115, 395), (1290, 470)), 1)
     )
-    lista = "\n".join(cartao_item(it) for it in radar) or (
-        '<p class="vazio">Nada novo nos últimos dias. Veja o <a href="arquivo.html">arquivo completo</a>.</p>'
-    )
+    return ('<svg class="linhas" viewBox="0 0 1360 556" preserveAspectRatio="xMaxYMid meet" aria-hidden="true">'
+            '<defs><clipPath id="abaixo-da-barra"><path d="M0 60H4000V900H0z"/></clipPath></defs>'
+            f'<path d="M940 200V60H4000"/><g clip-path="url(#abaixo-da-barra)">{hastes}</g></svg>')
 
-    vigiados = [it for it in itens if it["fonte"] == "camara" and (it.get("classificacao") or {}).get("relevancia") == "alta"]
-    vigiados.sort(key=lambda it: (it.get("eventos") or [{}])[-1].get("data") or it.get("data") or "", reverse=True)
-    vig_html = "".join(
-        f'<a class="vigiado" href="{url_item(it)}"><span class="mono">{e(it["referencia"])} · CMSP</span><b>{e(titulo(it)[:140])}</b>'
-        f'<span class="trilho" aria-label="tramitação: {e(FASES[(it.get("fase") or 1) - 1])} ({it.get("fase") or 1} de 5)">{trilho(it.get("fase"))}</span>'
-        f'<span class="mono">fase atual: {e(FASES[(it.get("fase") or 1) - 1])}</span></a>'
-        for it in vigiados[:4]
-    ) or '<p class="muted" style="margin:0;font-size:14px">Os projetos de relevância alta aparecem aqui com a fase de tramitação.</p>'
 
-    news = SITE.get("newsletter_url")
-    news_html = (
-        f'<a class="btn" href="{e(news)}" style="align-self:flex-start">assinar</a>' if news
-        else '<span class="tag tag-neutra" style="align-self:flex-start">em breve</span>'
-    )
+def topo(titulo_: str, texto: str, icone: str, nota: str = "") -> str:
+    """Abertura das páginas de seção: faixa azul com o ícone animado da seção."""
+    return (f'<section class="topo-cor"><div><h1>{e(titulo_)}</h1><p>{texto}</p>{f"<p class=nota>{e(nota)}</p>" if nota else ""}</div>{ICONES[icone]}</section>')
 
-    # Faixa de análises: a de config/destaque.json ("analise": slug) vai primeiro; depois, as mais recentes.
-    fixa = next((a for a in ANALISES if a.slug == DESTAQUE.get("analise")), None)
-    ult = ([fixa] if fixa else []) + [a for a in ANALISES if a is not fixa]
-    faixa_an = "".join(
-        f'<a class="analise-faixa{" primeira" if i == 0 else ""}" href="{url_analise(a)}"><span class="mono">{dmy(a.data)}</span>'
-        f'<span class="analise-titulo">{e(a.titulo)}</span>{f"<span class=analise-fina>{e(a.linha_fina)}</span>" if a.linha_fina else ""}'
-        f'<span class="analise-ler">ler a análise →</span></a>'
-        for i, a in enumerate(ult[:3])
-    ) or '<p class="vazio" style="grid-column:1/-1;margin:0">As primeiras análises chegam em breve.</p>'
 
-    numeros = f"""<div class="numeros">
-<div class="numero"><b>{pls}</b><span>projetos de lei com movimentação</span></div>
-<div class="numero"><b>{len(compras)}</b><span>compras de tecnologia</span></div>
-<div class="numero"><b>{reais(soma, curto=True) if soma else "R$ 0"}</b><span>em contratações publicadas</span></div>
-<div class="numero"><b>{altas}</b><span>itens de relevância alta</span></div></div>"""
+def destaques(itens: list[dict], n: int = 3) -> list[dict]:
+    """Os itens mais recentes de relevância alta; se faltarem, completa com os de relevância média."""
+    altas = [it for it in itens if nivel_rel(it) == "alta"][:n]
+    return altas + [it for it in itens if nivel_rel(it) == "média"][:n - len(altas)]
 
+
+def linha_destaque(it: dict) -> str:
+    """Item do Radar na página inicial: data e fonte, título, relevância e quem assina."""
+    quem = it.get("referencia") if it["fonte"] == "camara" else orgao(it)
+    return (f'<a class="ultima" href="{url_item(it)}"><span class="ultima-quando"><b>{dmy(atividade(it))}</b><span>{e(FONTE_CURTA[it["fonte"]])}</span></span>'
+            f'<span class="item-titulo">{e(chamada(it))}</span><span class="ultima-quem">{marca_rel(it)}<span>{e(quem or "")}</span></span></a>')
+
+
+def trilho(fase: int) -> str:
+    return '<span class="trilho" aria-hidden="true">' + "".join('<i class="on"></i>' if n < fase else "<i></i>" for n in range(5)) + "</span>"
+
+
+def cartao_pl(it: dict) -> str:
+    a = andamento(it)
+    return (f'<a class="pl" href="{url_item(it)}"><span class="pl-num">{e(it.get("referencia"))}</span><span class="item-titulo">{e(titulo(it))}</span>'
+            f'<span class="pl-fase">{trilho(a["fase"])}<b>{e(rotulo_local(a))}</b><br>{e(a["ultimo"])}</span></a>')
+
+
+def linha_pl(it: dict) -> str:
+    """Projeto na página de acompanhamento: do que trata, à esquerda; onde está e o último movimento, à direita."""
+    a = andamento(it)
+    busca = " ".join([it.get("titulo", ""), resumo(it), it.get("orgao_autor") or "", it.get("referencia", "")]).lower()
+    return f"""<a class="item item-pl" href="{url_item(it)}" data-rel="{e(nivel_rel(it))}" data-local="{slug_tema(a['local'])}" data-tema="{e('|'.join(slug_tema(t) for t in etiquetas(it)))}" data-busca="{e(busca)}">
+<span class="pl-que"><span class="pl-num">{e(it.get('referencia'))}</span><span class="item-titulo">{e(chamada(it))}</span>
+<span class="meta">{marca_rel(it)}<span>{e(it.get('orgao_autor') or 'autoria não informada')}</span></span></span>
+<span class="pl-onde"><b>{e(rotulo_local(a))}</b><span>{e(a['ultimo'])}</span><span class="pl-data">Último movimento: {dmy(a['data'])}</span></span></a>"""
+
+
+def projetos(itens: list[dict]) -> str:
+    """Acompanhamento dos projetos de lei: quantos há em cada comissão e, em cada um, o último movimento."""
+    pls = sorted((it for it in itens if it["fonte"] == "camara"), key=lambda it: (andamento(it)["data"], it["id"]), reverse=True)
+    locais = Counter(andamento(it)["local"] for it in pls).most_common()
+    indice = "".join(f'<a href="projetos.html?local={slug_tema(n)}#lista"><span>{e(n)}</span><b>{q}</b></a>' for n, q in locais)
+    op_local = "".join(f'<option value="{slug_tema(n)}">{e(n)}</option>' for n, _ in locais)
+    usados = {t for it in pls for t in etiquetas(it)}
+    op_tema = "".join(f'<option value="{slug_tema(t)}">{e(t)}</option>' for t in ETIQUETAS if t in usados)
     corpo = f"""
-<section class="abertura" aria-labelledby="proposito">
-<div class="abertura-texto"><h1 id="proposito">{e(PROPOSITO_TIT)}</h1><p>{e(PROPOSITO_TXT)}</p></div>
-{bloco_secoes(len(radar), dias)}</section>
-<section class="faixa-analises" aria-labelledby="an">
-<div class="titulo-secao"><h2 id="an">Análises</h2>{'<a href="analises/index.html" class="ver-mais">todas as análises →</a>' if ANALISES else ''}</div>
-<div class="analises-faixa">{faixa_an}</div></section>
-<div class="colunas">
-<section class="col-principal" aria-labelledby="radar">
-<div class="titulo-secao"><h2 id="radar">Radar</h2><span>O que entrou nos últimos {dias} dias</span></div>
-<div class="filtros-radar"><div class="filtros" role="group" aria-label="Filtrar por fonte">{botoes_fonte(cont)}</div>{semaforo(cont_rel) if radar else ""}</div>
-<div class="lista" data-lista>{lista}</div>
-<p class="vazio" data-vazio hidden>Nenhum item com esses filtros no período.</p>
-<a class="btn btn-contorno" href="arquivo.html" style="align-self:flex-start">ver tudo no arquivo</a></section>
-<aside class="col-lateral">
-<section class="painel" aria-labelledby="sem"><h2 id="sem">Nesta semana</h2>{numeros}<p class="muted" style="margin:0;font-size:12px">Contagem automática desde segunda-feira.</p></section>
-<section class="painel" aria-labelledby="tram"><h2 id="tram">PLs que estamos acompanhando</h2>{vig_html}</section>
-<section class="cartao news painel" id="newsletter" aria-labelledby="nl"><h2 id="nl">A semana do maquinário, toda sexta no seu e-mail</h2>
-<p>As análises novas e o que entrou no Radar, com contexto.</p>{news_html}<span style="font-size:12px">Também por <a href="feed.xml" style="color:var(--azul)">RSS</a>.</span></section>
-</aside>
-</div>
-"""
-    return pagina(SITE.get("nome", "maquinário urbano"), corpo, atual="radar")
-
-
-def arquivo(itens: list[dict]) -> str:
-    cont = Counter(it["fonte"] for it in itens)
-    opcoes_tema = "".join(f'<option value="{slug_tema(t)}">{e(t)}</option>' for t in ETIQUETAS)
-    lista = "\n".join(cartao_item(it) for it in itens)
-    corpo = f"""
-<section class="col-principal" aria-labelledby="arq">
-<div class="titulo-secao"><h1 class="titulo-pagina" id="arq">Arquivo</h1><span data-contagem>{len(itens)} itens</span></div>
+<section class="topo-cor com-indice"><div><h1>Projetos de lei</h1>
+<p>Os projetos sobre tecnologia que tramitam na Câmara Municipal: do que tratam, em que comissão estão e quando andaram pela última vez.</p></div>
+<nav class="indice" aria-label="Projetos por comissão">{indice}</nav></section>
+<section id="lista" aria-label="Projetos de lei">
 <div class="filtros" role="group" aria-label="Filtrar">
-{botoes_fonte(cont)}
-<label class="pular" for="f-tema">tema</label>
-<select id="f-tema" class="filtro" data-filtro-tema><option value="">todos os temas</option>{opcoes_tema}</select>
-<label class="pular" for="f-rel">relevância</label>
-<select id="f-rel" class="filtro" data-filtro-rel><option value="">qualquer relevância</option><option value="alta">relevância alta</option><option value="média">relevância média</option><option value="baixa">relevância baixa</option><option value="pendente">não classificado</option></select>
-<label class="pular" for="f-busca">buscar</label>
-<input id="f-busca" class="filtro" type="search" placeholder="buscar por palavra, órgão ou número" data-filtro-busca style="flex:1 1 240px">
+<label class="campo campo-busca"><span>Buscar</span><input type="search" placeholder="palavra, autoria ou número" data-filtro-busca></label>
+<label class="campo"><span>Onde está</span><select data-filtro="local"><option value="">em qualquer lugar</option>{op_local}</select></label>
+<label class="campo"><span>Tema</span><select data-filtro="tema"><option value="">todos</option>{op_tema}</select></label>
 </div>
-<div class="lista" data-lista>{lista}</div>
-<p class="vazio" data-vazio hidden>Nenhum item com esses filtros.</p>
+{semaforo(Counter(nivel_rel(it) for it in pls), abrir_com=())}
+<p class="aviso"><span data-contagem aria-live="polite">{len(pls)} itens</span>. Os títulos são resumos automáticos, feitos por IA. O andamento é estimado a partir dos registros da Câmara e pode ter atraso.</p>
+<div class="lista" data-lista>{"".join(linha_pl(it) for it in pls)}</div>
+<p class="vazio" data-vazio hidden>Nenhum projeto com esses filtros.</p>
+<button type="button" class="btn" data-mais hidden>Mostrar mais</button>
 </section>
 """
-    return pagina("arquivo", corpo, atual="arquivo")
+    return pagina("projetos de lei", corpo, atual="projetos", descricao="Acompanhamento dos projetos de lei sobre tecnologia na Câmara Municipal de São Paulo.")
 
 
-def temas(itens: list[dict]) -> str:
-    cont = Counter(t for it in itens for t in etiquetas(it))
-    blocos = "".join(
-        f'<a class="painel" href="arquivo.html?tema={slug_tema(t)}"><h2>{e(t)}</h2><span class="muted">{cont.get(t, 0)} itens</span></a>'
-        for t in ETIQUETAS
-    )
-    corpo = f"""<section class="col-principal"><h1 class="titulo-pagina">Temas</h1>
-<p class="muted" style="margin:0">Cada item pode ter mais de uma etiqueta. Clique para ver tudo de um tema.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px">{blocos}</div></section>"""
-    return pagina("temas", corpo, atual="temas")
+def home(itens: list[dict]) -> str:
+    """Página inicial: a pergunta do projeto, as análises (se houver), as últimas do Radar, os projetos de lei e o orçamento."""
+    dest = destaques(itens)
+    lista = f'<div class="ultimas">{"".join(map(linha_destaque, dest))}</div>' if dest else '<p class="vazio">Nenhum destaque por enquanto.</p>'
+
+    pls = [it for it in itens if it["fonte"] == "camara" and nivel_rel(it) == "alta"][:3]
+    cartoes_pl = "".join(cartao_pl(it) for it in pls)
+    bloco_pl = f"""<section class="faixa-cor sec-projetos" aria-labelledby="pls"><div class="titulo-secao"><h2 id="pls">Projetos de lei em tramitação</h2><a href="projetos.html">Acompanhar todos</a></div>
+<div class="pls">{cartoes_pl}</div></section>""" if pls else ""
+
+    # Análises: a de config/destaque.json ("analise": slug) vai primeiro; depois, as mais recentes.
+    fixa = next((a for a in ANALISES if a.slug == DESTAQUE.get("analise")), None)
+    ult = ([fixa] if fixa else []) + [a for a in ANALISES if a is not fixa]
+    bloco_an = f"""<section class="sec-analises" aria-labelledby="an"><div class="titulo-secao"><h2 id="an">Análises</h2><a href="analises/index.html">Ver todas</a></div>
+<div class="analises-inicio">{"".join(map(bloco_analise, ult[:3]))}</div></section>""" if ult else ""
+
+    import orcamento  # site/orcamento.py
+    bloco_orc = orcamento.painel_inicio(RAIZ / "data" / "orcamento")
+
+    corpo = f"""
+<section class="topo-cor abertura">{_linhas()}<h1>{e(PROPOSITO_TIT)}</h1><p>{e(PROPOSITO_TXT)}</p></section>
+{bloco_an}
+<section aria-labelledby="dest"><div class="titulo-secao"><h2 id="dest">Últimas do Radar</h2><a href="radar.html">Ver tudo no Radar</a></div>
+{lista}
+<p class="aviso">{AVISO_IA}</p></section>
+{bloco_pl}{bloco_orc}
+"""
+    return pagina(SITE.get("nome", "maquinário urbano"), corpo, atual="inicio")
+
+
+def radar(itens: list[dict]) -> str:
+    """Todos os itens numa lista só, com busca e filtros por fonte, tema e relevância (site/static/filtros.js)."""
+    cont = Counter(it["fonte"] for it in itens)
+    usados = {t for it in itens for t in etiquetas(it)}
+    fontes = "".join(f'<option value="{k}">{e(r)}</option>' for k, r in FONTE_CURTA.items() if cont.get(k))
+    temas = "".join(f'<option value="{slug_tema(t)}">{e(t)}</option>' for t in ETIQUETAS if t in usados)
+    corpo = f"""
+{topo("Radar", "Tudo o que os robôs encontraram sobre tecnologia na Câmara Municipal, no Diário Oficial e nas compras da cidade, do mais recente para o mais antigo.", "Radar")}
+<section aria-label="Itens do Radar">
+<div class="filtros" role="group" aria-label="Filtrar">
+<label class="campo campo-busca"><span>Buscar</span><input type="search" placeholder="palavra, órgão ou número" data-filtro-busca></label>
+<label class="campo"><span>Fonte</span><select data-filtro="fonte"><option value="">todas</option>{fontes}</select></label>
+<label class="campo"><span>Tema</span><select data-filtro="tema"><option value="">todos</option>{temas}</select></label>
+</div>
+{semaforo(Counter(nivel_rel(it) for it in itens))}
+<p class="aviso"><span data-contagem aria-live="polite">{len(itens)} itens</span>. {AVISO_IA}</p>
+<div class="lista" data-lista>{"".join(cartao_item(it) for it in itens)}</div>
+<p class="vazio" data-vazio hidden>Nenhum item com esses filtros.</p>
+<button type="button" class="btn" data-mais hidden>Mostrar mais</button>
+</section>
+"""
+    return pagina("radar", corpo, atual="radar", descricao="Projetos de lei, compras e atos da Prefeitura de São Paulo sobre tecnologia.")
+
+
+def redireciona(destino: str) -> str:
+    """Página dos endereços antigos (arquivo.html, temas.html): leva ao novo, mantendo ?fonte= e ?tema=."""
+    return f"""<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>maquinário urbano</title><meta name="robots" content="noindex">
+<script>location.replace("{destino}" + location.search);</script><meta http-equiv="refresh" content="1; url={destino}"></head>
+<body><p>Esta página mudou para <a href="{destino}">{destino}</a>.</p></body></html>
+"""
 
 
 def ficha(it: dict, todos: list[dict]) -> str:
     n = "../"
-    rot, cls, nome_fonte = FONTES[it["fonte"]]
-    rel, rel_cls = classe_rel(it)
     c = it.get("classificacao") or {}
-    tags_tema = "".join(f'<span class="tag tag-noite">{e(t)}</span>' for t in etiquetas(it))
-    secao = SECOES[it["fonte"]]
+    primeira, resto = frases(it)
+    temas = selo_temas(etiquetas(it), n)
 
     if c:
-        selo = "resumo automático, revisado" if c.get("revisado") else "resumo automático, ainda não revisado"
-        bloco_resumo = f"""<section class="bloco" aria-labelledby="resumo">
-<div class="bloco-cab"><h2 id="resumo">Em resumo</h2><span class="tag tag-neutra">{e(selo)}</span></div>
-<p class="resumo">{e(c.get('resumo'))}</p>
-<p class="porque"><strong>Por que está no radar:</strong> {e(c.get('justificativa'))}</p>
-</section>"""
+        selo = "Resumo automático, revisado." if c.get("revisado") else "Resumo automático, feito por IA e ainda não revisado."
+        abre = f"""{f'<p class="lead">{e(resto)}</p>' if resto else ''}
+<p class="aviso">{selo}</p>"""
+        porque = f"""<section class="bloco" aria-labelledby="porque"><h2 id="porque">Por que está no Radar</h2><p>{e(c.get('justificativa'))}</p></section>""" if c.get("justificativa") else ""
     else:
-        bloco_resumo = f"""<section class="bloco" aria-labelledby="resumo">
-<div class="bloco-cab"><h2 id="resumo">Em resumo</h2><span class="tag tag-neutra">aguardando classificação</span></div>
-<p class="muted">Este item passou na peneira de palavras-chave ({e(', '.join((it.get('filtro') or {}).get('termos', [])[:6]))}) e ainda não foi lido pela classificação automática.</p>
-</section>"""
+        abre = f"""<p class="aviso">Este item passou na peneira de palavras-chave ({e(', '.join((it.get('filtro') or {}).get('termos', [])[:6]))}) e ainda não foi lido pela classificação automática.</p>"""
+        porque = ""
+    oficial = f"""<section class="bloco" aria-labelledby="oficial"><h2 id="oficial">Título oficial</h2><p>{e(titulo(it))}</p></section>""" if primeira else ""
 
     tram = ""
     if it["fonte"] == "camara":
-        f = it.get("fase") or 1
+        a = andamento(it)
+        f = a["fase"]
         fases = "".join(
             f'<div class="{"on" if i < f else ""}"><span class="barra"></span><span class="nome">{e(nome)}</span></div>' for i, nome in enumerate(FASES)
         )
         evs = list(reversed(it.get("eventos") or []))[:12]
         evs_html = "".join(
-            f'<li><span class="ponto"></span><span><span class="mono">{dmy(ev.get("data"))}</span><br>{e(ev.get("descricao"))}</span></li>' for ev in evs
-        ) or '<li><span class="ponto"></span><span>Nenhum evento de tramitação registrado desde que o projeto entrou no radar.</span></li>'
+            f'<li><span><span class="mono">{dmy(ev.get("data"))}</span><br>{e(ev.get("descricao"))}</span></li>' for ev in evs
+        ) or '<li><span>Nenhum evento de tramitação registrado desde que o projeto entrou no radar.</span></li>'
         tram = f"""<section class="bloco" aria-labelledby="tramit"><h2 id="tramit">Tramitação</h2>
+<p><b>{e(rotulo_local(a))}.</b> {e(a["ultimo"])}.</p>
 <div class="fases" aria-label="fase estimada: {e(FASES[f - 1])}">{fases}</div>
 <ol class="eventos">{evs_html}</ol>
-<p class="mono">A fase é estimada a partir do texto dos eventos e pode ter atraso em relação à Câmara.</p></section>"""
+<p class="aviso">A fase é estimada a partir do texto dos eventos e pode ter atraso em relação à Câmara.</p></section>"""
     elif it.get("texto") and it["fonte"] == "doc":
         tram = f'<section class="bloco" aria-labelledby="obj"><h2 id="obj">Texto da publicação</h2><p class="texto-integral">{e(it["texto"])}</p></section>'
     elif it.get("texto"):
@@ -436,28 +502,21 @@ def ficha(it: dict, todos: list[dict]) -> str:
     com = it.get("comentario")
     if com and com.get("texto"):
         leitura = f"""<section class="bloco leitura" aria-labelledby="coment"><h2 id="coment">Nossa leitura</h2>
-<span class="muted" style="font-size:13px">comentário editorial · por {e(com.get('autoria', 'redação'))} · {dmy(com.get('data'))}</span>
-<p>{e(com['texto'])}</p>{f'<a class="btn" href="{e(com["link"])}" style="align-self:flex-start">ler a análise completa</a>' if com.get('link') else ''}</section>"""
+<span class="muted">comentário editorial · por {e(com.get('autoria', 'redação'))} · {dmy(com.get('data'))}</span>
+<p>{e(com['texto'])}</p>{f'<a class="btn" href="{e(com["link"])}">ler a análise completa</a>' if com.get('link') else ''}</section>"""
 
     ligadas = analises_do_item(it["id"])
     if ligadas:
-        cartoes = "".join(
-            f'<a class="leitura-link" href="../{url_analise(a)}"><span class="mono">{assinatura(a)}</span><b>{e(a.titulo)}</b>'
-            f'{f"<span>{e(a.linha_fina)}</span>" if a.linha_fina else ""}<span class="analise-ler">ler a análise →</span></a>'
-            for a in ligadas
-        )
+        cartoes = "".join(cartao_analise(a, {o["id"]: o for o in todos}, n) for a in ligadas)
         rot_leitura = "Nossa leitura" if not leitura else "Análises sobre este item"
-        leitura += f'<section class="bloco leitura" aria-labelledby="analises-item"><h2 id="analises-item">{rot_leitura}</h2>{cartoes}</section>'
+        leitura += f'<section class="bloco leitura" aria-labelledby="analises-item"><h2 id="analises-item">{rot_leitura}</h2><div class="lista">{cartoes}</div></section>'
 
     minhas = set(etiquetas(it))
     rel_itens = [o for o in todos if o["id"] != it["id"] and minhas & set(etiquetas(o))][:3]
     relacionados = ""
     if rel_itens:
-        linhas = "".join(
-            f'<a class="item" style="grid-template-columns:auto 1fr;align-items:center" href="{o["id"]}.html"><span class="tag {FONTES[o["fonte"]][1]}">{e(FONTES[o["fonte"]][0])}</span><span style="font-weight:500">{e(titulo(o)[:160])}</span></a>'
-            for o in rel_itens
-        )
-        relacionados = f'<section style="display:flex;flex-direction:column;gap:12px" aria-labelledby="rel"><h2 id="rel" style="margin:0;font-size:20px;font-weight:500">Relacionados</h2>{linhas}</section>'
+        linhas = "".join(cartao_item(o, n) for o in rel_itens)
+        relacionados = f'<section class="bloco" aria-labelledby="rel"><h2 id="rel">Relacionados</h2><div class="lista">{linhas}</div></section>'
 
     if it["fonte"] == "camara":
         dl = [
@@ -487,23 +546,22 @@ def ficha(it: dict, todos: list[dict]) -> str:
         if it.get("url_origem"):
             botoes += f'<a class="btn btn-contorno" href="{e(it["url_origem"])}">sistema de origem ↗</a>'
     dl_html = "".join(f"<dt>{e(k)}</dt><dd>{e(v)}</dd>" for k, v in dl)
-    correcao = f'<a class="btn btn-contorno" href="{e(URL_CORRECOES)}" style="align-self:flex-start;background:#fff">sugerir correção</a>' if URL_CORRECOES else ""
+    correcao = f'<a class="btn btn-contorno" href="{e(URL_CORRECOES)}" >sugerir correção</a>' if URL_CORRECOES else ""
 
     corpo = f"""
-<nav class="trilha" aria-label="Trilha"><a href="../index.html">radar</a><span>/</span><a href="../arquivo.html?fonte={it['fonte']}">{secao}</a><span>/</span><span>{e(it.get('referencia'))}</span></nav>
-<div class="ficha-topo">
-<div class="tags"><span class="tag {cls}">{e(rot)}</span><span class="tag {rel_cls}">{e(rel)}</span>{tags_tema}</div>
-<span class="mono">{e(it.get('referencia'))}</span>
-<h1>{e(titulo(it))}</h1>
-</div>
+<header class="cab"><nav class="trilha" aria-label="Trilha"><a href="../radar.html">Radar</a><span>/</span><a href="../radar.html?fonte={it['fonte']}">{FONTE_CURTA[it['fonte']]}</a></nav>
+<h1 class="longo">{e(chamada(it))}</h1>
+{abre}
+{linha_meta(it)}</header>
 <div class="colunas">
-<div class="col-principal" style="gap:24px">{bloco_resumo}{tram}{leitura}{relacionados}</div>
-<aside class="col-lateral" style="gap:20px">
-<section class="bloco ficha-tecnica" aria-labelledby="dados"><h2 id="dados" style="font-size:18px">Ficha técnica</h2><dl>{dl_html}</dl>{botoes}</section>
-<section class="erro-box"><b style="font-size:16px">Encontrou um erro?</b><span>Resumos automáticos podem errar. Avise e corrigimos com registro público da correção.</span>{correcao}</section>
+<div class="col-principal">{leitura}{porque}{tram}{oficial}{relacionados}</div>
+<aside class="col-lateral">
+<section class="bloco ficha-tecnica" aria-labelledby="dados"><h2 id="dados">Ficha técnica</h2><div class="botoes">{botoes}</div><dl>{dl_html}</dl></section>
+{f'<section class="bloco"><h2>Temas</h2><div class="temas">{temas}</div></section>' if temas else ''}
+<section class="bloco"><h2>Encontrou um erro?</h2><p>Resumos automáticos podem errar. Avise e corrigimos com registro público da correção.</p>{correcao}</section>
 </aside>
 </div>"""
-    return pagina(it.get("referencia", "ficha"), corpo, nivel=n, atual=it["fonte"], descricao=resumo(it)[:200])
+    return pagina(it.get("referencia", "ficha"), corpo, nivel=n, atual="radar", descricao=resumo(it)[:200])
 
 
 # ---------- análises ----------
@@ -520,64 +578,48 @@ def url_analise(a, nivel: str = "") -> str:
     return f"{nivel}analises/{a.slug}.html"
 
 
-def item_mini(it: dict, nivel: str) -> str:
-    """Linha curta de um item do Radar: fonte, número e título."""
-    rot, cls = FONTES[it["fonte"]][:2]
-    rel, rel_cls = classe_rel(it)
-    return (
-        f'<a class="mini" href="{url_item(it, nivel)}"><span class="mini-meta"><span class="tag tag-sm {cls}">{e(rot)}</span>'
-        f'<span class="mono">{e(it.get("referencia"))}</span></span><span class="mini-titulo">{e(titulo(it)[:150])}</span></a>'
-    )
-
-
-def selo_temas(temas: list[str], nivel: str, cls: str = "tag-tema") -> str:
-    return "".join(f'<a class="tag tag-sm {cls}" href="{nivel}arquivo.html?tema={slug_tema(t)}">{e(t)}</a>' for t in temas)
+def selo_temas(temas: list[str], nivel: str) -> str:
+    return "".join(f'<a href="{nivel}radar.html?tema={slug_tema(t)}">{e(t)}</a>' for t in temas)
 
 
 def assinatura(a, completa: bool = False) -> str:
     partes = [data_extenso(a.data) if completa else dmy(a.data)]
     if a.autoria:
         partes.insert(0, f"por {e(a.autoria)}")
-    partes.append(f"{a.tempo_leitura} min de leitura")
+    partes.append(f"{a.tempo_leitura}\u00a0min\u00a0de\u00a0leitura")
     return " · ".join(partes)
 
 
 def caixa_news(nivel: str) -> str:
     news = SITE.get("newsletter_url")
-    acao = f'<a class="btn" href="{e(news)}" style="align-self:flex-start">assinar</a>' if news else '<span class="tag tag-neutra" style="align-self:flex-start">em breve</span>'
-    return f"""<section class="cartao news painel" aria-labelledby="nl"><h2 id="nl">As análises no seu e-mail</h2>
-<p>Cada texto novo chega por e-mail, com os itens do Radar que ele comenta.</p>{acao}
-<span style="font-size:12px">Ou assine o <a href="{nivel}analises/feed.xml" style="color:var(--azul)">RSS das análises</a>.</span></section>"""
+    acao = f'<a class="btn" href="{e(news)}">Assinar por e-mail</a>' if news else ""
+    return f"""<section class="bloco" aria-labelledby="nl"><h2 id="nl">Receba as análises</h2>
+<p>Cada texto novo sai também no <a href="{nivel}analises/feed.xml">RSS das análises</a>.</p>{acao}</section>"""
 
 
 def cartao_analise(a, por_id: dict, nivel: str) -> str:
-    """Linha da lista de análises: data à esquerda; título, linha fina, temas e quantos itens do Radar o texto lê."""
+    """Análise numa lista: título, linha fina e assinatura."""
     n_radar = sum(1 for i in a.itens if i in por_id)
-    temas = "".join(f'<span class="tag tag-sm tag-tema">{e(t)}</span>' for t in a.temas)
-    n_itens = f'<span class="mono">lê {n_radar} {"item" if n_radar == 1 else "itens"} do radar</span>' if n_radar else ""
-    return f"""<a class="analise-linha" href="{url_analise(a, nivel)}">
-<span class="mono analise-data">{dmy(a.data)}</span>
-<span class="analise-corpo"><span class="analise-titulo">{e(a.titulo)}</span>
-{f'<span class="analise-fina">{e(a.linha_fina)}</span>' if a.linha_fina else ''}
-<span class="item-tags">{temas}{n_itens}</span></span></a>"""
+    lidos = f"<span>lê {n_radar} {'item' if n_radar == 1 else 'itens'} do Radar</span>" if n_radar else ""
+    return f"""<a class="item" href="{url_analise(a, nivel)}"><span class="item-titulo">{e(a.titulo)}</span>
+{f'<span class="item-fina">{e(a.linha_fina)}</span>' if a.linha_fina else ''}
+<span class="meta"><span>{assinatura(a)}</span>{lidos}</span></a>"""
+
+
+def bloco_analise(a) -> str:
+    """Análise na página inicial: bloco na cor da seção, com mais peso que os itens do Radar."""
+    fina = f'<span class="analise-fina">{e(a.linha_fina)}</span>' if a.linha_fina else ""
+    return f'<a class="analise" href="{url_analise(a, "")}"><span class="analise-titulo">{e(a.titulo)}</span>{fina}<span class="analise-quem">{assinatura(a)}</span></a>'
 
 
 def indice_analises(lista: list, por_id: dict) -> str:
-    """Índice: lista com data à esquerda; newsletter e temas na lateral."""
     n = "../"
     apres = "Leituras curtas e críticas sobre o que aparece no Radar: o que pode mudar, para quem e por que prestar atenção."
     linhas = "".join(cartao_analise(a, por_id, n) for a in lista) or '<p class="vazio">Os primeiros textos chegam em breve.</p>'
-    total = f"{len(lista)} {'texto' if len(lista) == 1 else 'textos'}" if lista else ""
     corpo = f"""
-<div class="colunas">
-<section class="col-principal" aria-labelledby="an">
-<div class="titulo-secao"><h1 class="titulo-pagina" id="an">Análises</h1><span>{total}</span></div>
-<p class="muted" style="margin:0;font-size:17px;max-width:680px">{e(apres)}</p>
+{topo("Análises", e(apres), "Análises")}
 <div class="lista">{linhas}</div>
-</section>
-<aside class="col-lateral">{caixa_news(n)}
-<section class="painel" aria-labelledby="temas-an"><h2 id="temas-an">Temas</h2><div class="temas">{''.join(f'<a href="{n}arquivo.html?tema={slug_tema(t)}">{e(t)}</a>' for t in ETIQUETAS)}</div></section>
-</aside></div>"""
+{caixa_news(n)}"""
     return pagina("análises", corpo, nivel=n, atual="analises", descricao=apres)
 
 
@@ -591,29 +633,24 @@ def pagina_analise(a, lista: list, por_id: dict) -> str:
         return (por_id[i].get("referencia") or i, url_item(por_id[i], n)) if i in por_id else None
 
     texto = A.html(a, cartao, link)
-    itens = [por_id[i] for i in a.itens if i in por_id]
-    minis = "".join(item_mini(it, n) for it in itens)
-    outras = [o for o in lista if o.slug != a.slug][:3]
-    outras_html = "".join(
-        f'<a class="mini" href="{o.slug}.html"><span class="mono">{dmy(o.data)}</span><span class="mini-titulo">{e(o.titulo)}</span></a>' for o in outras
-    )
-    rasc = '<span class="tag tag-neutra">rascunho</span>' if a.rascunho else ""
+    no_texto = set(A.CARTAO.findall(a.texto_md))  # já aparecem como cartão; não repetir no fim
+    itens = "".join(cartao_item(por_id[i], n) for i in a.itens if i in por_id and i not in no_texto)
+    outras = "".join(cartao_analise(o, por_id, n) for o in [o for o in lista if o.slug != a.slug][:3])
+    rasc = '<p class="aviso">Rascunho: este texto ainda não está publicado.</p>' if a.rascunho else ""
     corpo = f"""
-<nav class="trilha" aria-label="Trilha"><a href="index.html">análises</a><span>/</span><span>{dmy(a.data)}</span></nav>
-<header class="ficha-topo analise-topo">
-<div class="tags"><span class="tag" style="background:var(--azul);color:#fff">análise</span>{rasc}{selo_temas(a.temas, n, "tag-noite")}</div>
+<header class="topo-cor topo-analise"><nav class="trilha" aria-label="Trilha"><a href="index.html">Análises</a></nav>
 <h1>{e(a.titulo)}</h1>
-{f'<p class="analise-linha-fina">{e(a.linha_fina)}</p>' if a.linha_fina else ''}
-<span class="mono">{assinatura(a, completa=True)}</span>
-</header>
+{f'<p class="lead">{e(a.linha_fina)}</p>' if a.linha_fina else ''}
+<span class="meta"><span>{assinatura(a, completa=True)}</span></span>{rasc}</header>
 <div class="colunas">
-<article class="col-principal bloco texto-analise">{texto}</article>
-<aside class="col-lateral analise-lateral">
-{f'<section class="painel" aria-labelledby="no-radar"><h2 id="no-radar">Itens do Radar nesta análise</h2><div class="minis">{minis}</div></section>' if minis else ''}
+<article class="col-principal prosa texto-analise">{texto}</article>
+<aside class="col-lateral">
+{f'<section class="bloco"><h2>Temas</h2><div class="temas">{selo_temas(a.temas, n)}</div></section>' if a.temas else ''}
 {caixa_news(n)}
-{f'<section class="painel" aria-labelledby="outras"><h2 id="outras">Outras análises</h2><div class="minis">{outras_html}</div></section>' if outras_html else ''}
 </aside>
-</div>"""
+</div>
+{f'<section class="bloco" aria-labelledby="no-radar"><h2 id="no-radar">Itens do Radar nesta análise</h2><div class="lista">{itens}</div></section>' if itens else ''}
+{f'<section class="bloco" aria-labelledby="outras"><h2 id="outras">Outras análises</h2><div class="lista">{outras}</div></section>' if outras else ''}"""
     return pagina(a.titulo, corpo, nivel=n, atual="analises", descricao=a.linha_fina[:200])
 
 
@@ -661,61 +698,15 @@ PROPOSITO_TXT = ("Câmeras, algoritmos, contratos de nuvem: muitas decisões sob
                  "O maquinário urbano lê todo dia a Câmara Municipal, o Diário Oficial e as compras públicas, separa o que é tecnologia e mostra o que está em jogo.")
 
 
-# Ícones das seções no traço do logo: quadrado arredondado, linhas grossas com pontas redondas e pontos nas extremidades.
-_IC = ('<svg class="ic" width="56" height="56" viewBox="0 0 48 48" aria-hidden="true"><rect class="ic-fundo" width="48" height="48" rx="14"/>'
-       '<g class="ic-traco" fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">{tracos}</g><g class="ic-ponto">{pontos}</g></svg>')
-# Animações em SVG (SMIL), lentas e discretas; filtros.js pausa tudo para quem prefere movimento reduzido.
-ICONES = {
-    # radar: tela redonda com o ponteiro girando; o ponto captado acende quando o ponteiro passa
-    "Radar": _IC.format(
-        tracos='<circle cx="24" cy="24" r="13"/><path d="M24 24l8-8">'
-               '<animateTransform attributeName="transform" type="rotate" from="0 24 24" to="360 24 24" dur="4s" repeatCount="indefinite"/></path>',
-        pontos='<circle cx="24" cy="24" r="2.6"/><circle cx="17" cy="29" r="3.2">'
-               '<animate attributeName="opacity" values="0.25;0.25;1;0.25" keyTimes="0;0.55;0.62;1" dur="4s" repeatCount="indefinite"/></circle>'),
-    # análises: um olho (olhar crítico) que pisca de vez em quando, com a pupila olhando de lado a lado
-    "Análises": _IC.format(
-        tracos='<g transform="translate(24 24)"><g><animateTransform attributeName="transform" type="scale" values="1 1;1 1;1 0.12;1 1;1 1" '
-               'keyTimes="0;0.86;0.9;0.94;1" dur="5s" repeatCount="indefinite"/>'
-               '<path transform="translate(-24 -24)" d="M9 24c4-7 9-10 15-10s11 3 15 10c-4 7-9 10-15 10S13 31 9 24z"/></g></g>',
-        pontos='<circle cx="24" cy="24" r="4.2"><animate attributeName="cx" values="24;20;20;28;28;24;24" '
-               'keyTimes="0;0.1;0.3;0.4;0.6;0.7;1" dur="5s" repeatCount="indefinite"/></circle>'),
-    # orçamento: três barras que sobem e descem como um gráfico vivo, cada uma com um ponto no topo
-    "Orçamento": _IC.format(
-        tracos=''.join(
-            f'<path d="M{x} 36V{y}"><animate attributeName="d" values="M{x} 36V{y};M{x} 36V{y2};M{x} 36V{y}" dur="{d}s" repeatCount="indefinite"/></path>'
-            for x, y, y2, d in ((14, 26, 20, 3.2), (24, 14, 22, 3.6), (34, 21, 15, 2.8))),
-        pontos=''.join(
-            f'<circle cx="{x}" cy="{y}" r="3.4"><animate attributeName="cy" values="{y};{y2};{y}" dur="{d}s" repeatCount="indefinite"/></circle>'
-            for x, y, y2, d in ((14, 26, 20, 3.2), (24, 14, 22, 3.6), (34, 21, 15, 2.8)))),
-}
-
-
-def bloco_secoes(n_radar: int, dias: int) -> str:
-    """As três portas de entrada do site, cada uma com seu ícone."""
-    secoes = [
-        ("#radar", "Radar", "O que entrou na Câmara, no Diário Oficial e nas compras, separado por robôs e classificado por relevância."),
-        ("analises/index.html", "Análises", "Leituras curtas e críticas: o que pode mudar, para quem e por que prestar atenção."),
-        ("orcamento.html", "Orçamento", "Quanto, como e com quem a cidade está gastando com tecnologia (em construção)."),
-    ]
-    if not ANALISES:
-        secoes.pop(1)
-    if not (RAIZ / "data" / "orcamento").exists():
-        secoes = [x for x in secoes if x[1] != "Orçamento"]
-    cel = "".join(
-        f'<a class="secao-ic" href="{h}">{ICONES[t]}<span class="secao-ic-txt"><b>{t}</b><span>{d}</span></span></a>' for h, t, d in secoes
-    )
-    return f'<nav class="secoes-ic" aria-label="Seções do site">{cel}</nav>'
-
-
 def sobre() -> str:
     termos_url = f"https://github.com/{REPO}/blob/main/config/palavras-chave.txt" if REPO else ""
     corpo = f"""<article class="prosa">
-<h1 class="titulo-pagina">Tecnologias são escolhas. E elas estão acontecendo o tempo todo na cidade.</h1>
+<h1>Tecnologias são escolhas. E elas estão acontecendo o tempo todo na cidade.</h1>
 <p>Câmeras que reconhecem rostos, aplicativos que decidem quem é atendido primeiro, contratos de nuvem que guardam os dados de milhões de pessoas. Muitas decisões que moldam a vida em São Paulo hoje passam por tecnologia, e quase sempre longe dos olhos de quem mora na cidade. Elas estão espalhadas em projetos de lei, editais, decretos e contratos que pouca gente tem tempo de ler — e, mesmo que tenha tempo, dificilmente conseguirá entender.</p>
 <p>Com o <strong>maquinário urbano</strong>, proponho um experimento de reunir essas peças num lugar só. Todo dia, robôs leem fontes oficiais selecionadas, separam o que é política de tecnologia e trazem para cá, sempre com link para o documento original. Em cima disso vem a leitura humana: o que importa, o que mudou e o que merece atenção.</p>
 <h2>Quem faz</h2>
-<p>Este é um projeto pessoal meu, <a href="https://fecampagnucci.com" style="color:var(--azul)">Fernanda Campagnucci</a>. Sou cidadã de São Paulo, já estive dentro da máquina pública como servidora e quero acompanhar o que acontece na cidade em que nasci, vivo e trabalho. Como pesquisadora e especialista em políticas públicas de tecnologia, quero também contribuir com análises e ajudar colegas pesquisadores e jornalistas a encontrar pautas nesse emaranhado que são as políticas do digital urbano.</p>
-<p>Como faço no meu tempo livre, o projeto será incrementado aos poucos. Colaborações ou parcerias serão bem-vindas, podemos conversar! Me encontre no <a href="https://www.linkedin.com/in/fernandacampagnucci/" style="color:var(--azul)">LinkedIn</a>.</p>
+<p>Este é um projeto pessoal meu, <a href="https://fecampagnucci.com">Fernanda Campagnucci</a>. Sou cidadã de São Paulo, já estive dentro da máquina pública como servidora e quero acompanhar o que acontece na cidade em que nasci, vivo e trabalho. Como pesquisadora e especialista em políticas públicas de tecnologia, quero também contribuir com análises e ajudar colegas pesquisadores e jornalistas a encontrar pautas nesse emaranhado que são as políticas do digital urbano.</p>
+<p>Como faço no meu tempo livre, o projeto será incrementado aos poucos. Colaborações ou parcerias serão bem-vindas, podemos conversar! Me encontre no <a href="https://www.linkedin.com/in/fernandacampagnucci/">LinkedIn</a>.</p>
 <h2>Para quem é</h2>
 <p>Para quem pesquisa, reporta ou fiscaliza, e para qualquer pessoa que queira saber quem está programando a cidade. Também pode ajudar gestores públicos que estão querendo pensar políticas de tecnologia melhores para a cidade. Os dados são abertos: dá para baixar tudo, assinar por RSS e reaproveitar, citando a fonte.</p>
 <h2>De onde vêm os dados</h2>
@@ -726,7 +717,7 @@ def sobre() -> str:
 <li><strong>Em breve:</strong> Assembleia Legislativa (ALESP) e Diário Oficial da Cidade.</li>
 </ul>
 <h2>Como o filtro funciona</h2>
-<p>Primeiro, uma peneira de palavras-chave {f'(<a href="{termos_url}" style="color:var(--azul)">lista pública</a>)' if termos_url else ''} separa tudo que pode ser tecnologia. Depois, um modelo de linguagem lê cada item, decide se ele é de fato relevante, atribui temas e uma relevância (alta, média ou baixa) e escreve um resumo de duas linhas.</p>
+<p>Primeiro, uma peneira de palavras-chave {f'(<a href="{termos_url}">lista pública</a>)' if termos_url else ''} separa tudo que pode ser tecnologia. Depois, um modelo de linguagem lê cada item, decide se ele é de fato relevante, atribui temas e uma relevância (alta, média ou baixa) e escreve um resumo de duas linhas.</p>
 <p>Todo resumo automático aparece marcado como tal. Itens de relevância alta passam por revisão humana antes de ganhar destaque na página inicial. Uma amostra dos itens descartados é revisada à mão todo mês, para achar falsos negativos.</p>
 <h2>Limites conhecidos</h2>
 <ul>
@@ -735,8 +726,8 @@ def sobre() -> str:
 <li>Valores de compras são os estimados na publicação, ou homologados quando disponíveis.</li>
 </ul>
 <h2>Correções</h2>
-<p>Encontrou um erro? {f'<a href="{e(URL_CORRECOES)}" style="color:var(--azul)">Abra uma correção</a>.' if URL_CORRECOES else 'Escreva para a redação.'} Toda correção fica registrada publicamente no histórico do repositório.</p>
-<p>Os dados coletados ficam disponíveis em <a href="dados/itens.json" style="color:var(--azul)">dados/itens.json</a>.</p>
+<p>Encontrou um erro? {f'<a href="{e(URL_CORRECOES)}">Abra uma correção</a>.' if URL_CORRECOES else 'Escreva para a redação.'} Toda correção fica registrada publicamente no histórico do repositório.</p>
+<p>Os dados coletados ficam disponíveis em <a href="dados/itens.json">dados/itens.json</a>.</p>
 </article>"""
     return pagina("sobre e método", corpo, atual="sobre")
 
@@ -769,8 +760,10 @@ def construir(saida: Path) -> int:
     shutil.copy(RAIZ / "site" / "static" / "filtros.js", saida / "filtros.js")
     shutil.copy(RAIZ / "site" / "static" / "logo.svg", saida / "logo.svg")
     (saida / "index.html").write_text(home(itens), encoding="utf-8")
-    (saida / "arquivo.html").write_text(arquivo(itens), encoding="utf-8")
-    (saida / "temas.html").write_text(temas(itens), encoding="utf-8")
+    (saida / "radar.html").write_text(radar(itens), encoding="utf-8")
+    (saida / "projetos.html").write_text(projetos(itens), encoding="utf-8")
+    (saida / "arquivo.html").write_text(redireciona("radar.html"), encoding="utf-8")
+    (saida / "temas.html").write_text(redireciona("radar.html"), encoding="utf-8")
     (saida / "sobre.html").write_text(sobre(), encoding="utf-8")
     (saida / "feed.xml").write_text(feed(itens), encoding="utf-8")
     por_id = {it["id"]: it for it in itens}
@@ -781,7 +774,7 @@ def construir(saida: Path) -> int:
         (saida / "analises" / f"{a.slug}.html").write_text(pagina_analise(a, ANALISES, por_id), encoding="utf-8")
     for it in itens:
         (saida / "item" / f"{it['id']}.html").write_text(ficha(it, itens), encoding="utf-8")
-    (saida / "404.html").write_text(pagina("página não encontrada", '<section class="prosa"><h1 class="titulo-pagina">Página não encontrada</h1><p><a href="/" style="color:var(--azul)">Voltar ao radar</a></p></section>', nivel="/"), encoding="utf-8")
+    (saida / "404.html").write_text(pagina("página não encontrada", '<section class="prosa"><h1>Página não encontrada</h1><p><a href="/">Voltar ao radar</a></p></section>', nivel="/"), encoding="utf-8")
     (saida / "dados").mkdir()
     (saida / "dados" / "itens.json").write_text(json.dumps(itens, ensure_ascii=False), encoding="utf-8")
     import orcamento  # site/orcamento.py

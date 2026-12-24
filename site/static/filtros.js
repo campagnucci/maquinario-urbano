@@ -1,85 +1,82 @@
-// Filtros do radar e do arquivo: fonte, tema, relevância e busca. Lê ?fonte= e ?tema= da URL.
+// Radar e projetos de lei: busca, relevância e os seletores data-filtro (fonte, tema, local), que comparam com o data-* do item.
+// Os filtros ficam no endereço (?fonte=, ?tema=, ?local=, ?rel=, ?q=), para dar para compartilhar.
 (function () {
   var lista = document.querySelector('[data-lista]');
   if (!lista) return;
+  var POR_VEZ = 30;
   var itens = Array.prototype.slice.call(lista.querySelectorAll('.item'));
   var vazio = document.querySelector('[data-vazio]');
   var contagem = document.querySelector('[data-contagem]');
-  var botoes = Array.prototype.slice.call(document.querySelectorAll('[data-filtro-fonte]'));
-  var selTema = document.querySelector('[data-filtro-tema]');
-  var selRel = document.querySelector('[data-filtro-rel]');
+  var mais = document.querySelector('[data-mais]');
+  var seletores = Array.prototype.slice.call(document.querySelectorAll('select[data-filtro]'));
   var busca = document.querySelector('[data-filtro-busca]');
-  var luzes = Array.prototype.slice.call(document.querySelectorAll('[data-filtro-semaforo]'));
+  var niveis = Array.prototype.slice.call(document.querySelectorAll('[data-filtro-semaforo]'));
   var verTodos = document.querySelector('[data-filtro-rel-todos]');
-  var relev = document.querySelector('[data-padrao]');
-  var padrao = relev ? relev.dataset.padrao.split(',').filter(Boolean) : [];
-  var params = new URLSearchParams(location.search);
-  // ?rel=alta,média escolhe níveis; ?rel=todos mostra tudo; sem ?rel= vale o padrão do radar (alta e média).
-  var relUrl = params.get('rel');
-  var rels = relUrl === null ? padrao.slice() : relUrl.split(',').filter(function (k) { return k && k !== 'todos'; });
-  var estado = { fonte: params.get('fonte') || 'todas', tema: params.get('tema') || '', rels: rels, q: '' };
+  var padrao = document.querySelector('[data-padrao]').dataset.padrao.split(',').filter(Boolean);
 
-  function iguais(a, b) { return a.length === b.length && a.every(function (k) { return b.indexOf(k) >= 0; }); }
-  function gravarRel() {
+  function normal(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  var textos = itens.map(function (el) { return normal(el.dataset.busca); });
+
+  // ?rel=alta,média escolhe níveis; ?rel=todos mostra tudo; sem ?rel= vale o padrão (alta e média).
+  var params = new URLSearchParams(location.search);
+  var rel = params.get('rel');
+  var rels = rel === null ? padrao.slice() : rel.split(',').filter(function (k) { return k && k !== 'todos'; });
+  var limite = POR_VEZ;
+  seletores.forEach(function (sel) {
+    sel.value = params.get(sel.dataset.filtro) || '';
+    if (sel.selectedIndex < 0) sel.value = ''; // valor desconhecido no endereço
+  });
+  busca.value = params.get('q') || '';
+
+  function gravar() {
     var u = new URL(location.href);
-    if (iguais(estado.rels, padrao)) u.searchParams.delete('rel');
-    else u.searchParams.set('rel', estado.rels.length ? estado.rels.join(',') : 'todos');
+    function por(k, v) { if (v) u.searchParams.set(k, v); else u.searchParams.delete(k); }
+    seletores.forEach(function (sel) { por(sel.dataset.filtro, sel.value); });
+    por('q', busca.value.trim());
+    var igual = rels.length === padrao.length && rels.every(function (k) { return padrao.indexOf(k) >= 0; });
+    por('rel', igual ? '' : (rels.join(',') || 'todos'));
     history.replaceState(null, '', u);
   }
 
-  function normal(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
-
   function aplicar() {
-    var n = 0, q = normal(estado.q);
-    itens.forEach(function (el) {
-      var ok = (estado.fonte === 'todas' || el.dataset.fonte === estado.fonte) &&
-        (!estado.tema || (el.dataset.temas || '').split('|').indexOf(estado.tema) >= 0) &&
-        (!estado.rels.length || estado.rels.indexOf(el.dataset.rel) >= 0) &&
-        (!q || normal(el.dataset.busca).indexOf(q) >= 0);
-      el.hidden = !ok;
+    var n = 0, q = normal(busca.value.trim()), porNivel = {};
+    itens.forEach(function (el, i) {
+      var ok = (!q || textos[i].indexOf(q) >= 0) && seletores.every(function (sel) {
+        return !sel.value || (el.dataset[sel.dataset.filtro] || '').split('|').indexOf(sel.value) >= 0;
+      });
+      // O número ao lado de cada nível conta o que ele tem com os outros filtros, esteja marcado ou não.
+      if (ok) porNivel[el.dataset.rel] = (porNivel[el.dataset.rel] || 0) + 1;
+      if (ok && rels.length && rels.indexOf(el.dataset.rel) < 0) ok = false;
       if (ok) n++;
+      el.hidden = !ok || n > limite;
     });
-    botoes.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.filtroFonte === estado.fonte ? 'true' : 'false'); });
-    luzes.forEach(function (b) { b.setAttribute('aria-pressed', estado.rels.indexOf(b.dataset.filtroSemaforo) >= 0 ? 'true' : 'false'); });
-    if (verTodos) verTodos.hidden = !estado.rels.length;
-    if (vazio) vazio.hidden = n > 0;
-    if (contagem) contagem.textContent = n + (n === 1 ? ' item' : ' itens');
+    niveis.forEach(function (b) {
+      b.setAttribute('aria-pressed', rels.indexOf(b.dataset.filtroSemaforo) >= 0 ? 'true' : 'false');
+      b.querySelector('small').textContent = porNivel[b.dataset.filtroSemaforo] || 0;
+    });
+    verTodos.hidden = !rels.length;
+    vazio.hidden = n > 0;
+    mais.hidden = n <= limite;
+    contagem.textContent = n + (n === 1 ? ' item' : ' itens');
   }
 
-  botoes.forEach(function (b) {
-    b.addEventListener('click', function () {
-      estado.fonte = b.dataset.filtroFonte;
-      var u = new URL(location.href);
-      if (estado.fonte === 'todas') u.searchParams.delete('fonte'); else u.searchParams.set('fonte', estado.fonte);
-      history.replaceState(null, '', u);
-      aplicar();
-    });
-  });
-  // Relevância no radar: cada bolinha liga e desliga um nível; nenhuma marcada mostra tudo.
-  luzes.forEach(function (b) {
-    b.addEventListener('click', function () {
-      var k = b.dataset.filtroSemaforo, i = estado.rels.indexOf(k);
-      if (i >= 0) estado.rels.splice(i, 1); else estado.rels.push(k);
-      gravarRel();
-      aplicar();
-    });
-  });
-  if (verTodos) verTodos.addEventListener('click', function () { estado.rels = []; gravarRel(); aplicar(); });
-  if (selTema) { selTema.value = estado.tema; selTema.addEventListener('change', function () { estado.tema = selTema.value; aplicar(); }); }
-  if (selRel) { selRel.value = estado.rels[0] || ''; selRel.addEventListener('change', function () { estado.rels = selRel.value ? [selRel.value] : []; aplicar(); }); }
-  if (busca) busca.addEventListener('input', function () { estado.q = busca.value; aplicar(); });
+  function mudou() { limite = POR_VEZ; gravar(); aplicar(); }
 
-  // Destaca o item de menu certo quando o arquivo é aberto com ?fonte=
-  if (location.pathname.indexOf('arquivo') >= 0 && estado.fonte !== 'todas') {
-    document.querySelectorAll('.nav a').forEach(function (a) {
-      a.removeAttribute('aria-current');
-      if (a.getAttribute('href').indexOf('fonte=' + estado.fonte) >= 0) a.setAttribute('aria-current', 'page');
+  seletores.forEach(function (sel) { sel.addEventListener('change', mudou); });
+  busca.addEventListener('input', mudou);
+  niveis.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var k = b.dataset.filtroSemaforo, i = rels.indexOf(k);
+      if (i >= 0) rels.splice(i, 1); else rels.push(k);
+      mudou();
     });
-  }
+  });
+  verTodos.addEventListener('click', function () { rels = []; mudou(); });
+  mais.addEventListener('click', function () { limite += POR_VEZ; aplicar(); });
   aplicar();
 })();
 
-// Ícones animados da página inicial: parados para quem prefere movimento reduzido.
+// Ícones animados: parados para quem prefere movimento reduzido.
 (function () {
   var mq = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
   function aplicar() {
