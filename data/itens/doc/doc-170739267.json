@@ -7,10 +7,10 @@
     ],
     "justificativa": "É uma compra de tecnologia pelo poder público acima de R$ 10 milhões, com computadores, licenças de Windows e assistência técnica para a rede de saúde.",
     "modelo": "claude-haiku-5-5",
-    "relevancia": "alta",
+    "relevancia": "média",
     "relevante": true,
     "resumo": "A Secretaria Municipal de Saúde aditou por 12 meses um contrato de aluguel de computadores com a empresa Simpress, com reajuste de preço. O valor total estimado chega a cerca de R$ 39 milhões.",
-    "revisado": false
+    "revisado": true
   },
   "coletado_em": "2026-12-15T03:54:47-03:00",
   "data": "2026-12-14",
