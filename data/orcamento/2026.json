@@ -10,7 +10,7 @@
       "orcado_atualizado": 286975355.77,
       "orcado_inicial": 301245685.0,
       "orgao": "órgão ",
-      "pago": 225981275.42
+      "pago": 226313214.13
     }
   ],
   "acoes_ti": [
@@ -23,7 +23,7 @@
       "orcado_atualizado": 761688777.52,
       "orcado_inicial": 620500000.0,
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 675346882.58
+      "pago": 675493032.44
     },
     {
       "cod": "2818",
@@ -34,7 +34,7 @@
       "orcado_atualizado": 241447225.75,
       "orcado_inicial": 233546475.0,
       "orgao": "Secretaria Municipal de Educação",
-      "pago": 109992873.56
+      "pago": 110916211.49
     },
     {
       "cod": "4300",
@@ -56,7 +56,7 @@
       "orcado_atualizado": 106444895.69,
       "orcado_inicial": 104835475.0,
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 74066409.84
+      "pago": 75154889.08
     },
     {
       "cod": "2171",
@@ -78,7 +78,7 @@
       "orcado_atualizado": 67754231.86,
       "orcado_inicial": 69676876.0,
       "orgao": "Secretaria Municipal de Inovação e Tecnologia",
-      "pago": 50969478.97
+      "pago": 51301417.68
     },
     {
       "cod": "2171",
@@ -100,7 +100,7 @@
       "orcado_atualizado": 47837039.67,
       "orcado_inicial": 57644826.0,
       "orgao": "Secretaria Municipal de Gestão",
-      "pago": 34648964.96
+      "pago": 37408401.05
     },
     {
       "cod": "4305",
@@ -144,7 +144,7 @@
       "orcado_atualizado": 24011874.89,
       "orcado_inicial": 26413288.0,
       "orgao": "Procuradoria Geral do Município - PGM",
-      "pago": 17483344.72
+      "pago": 17489045.12
     },
     {
       "cod": "2818",
@@ -177,7 +177,7 @@
       "orcado_atualizado": 22342794.58,
       "orcado_inicial": 20769954.0,
       "orgao": "Secretaria Municipal do Verde e do Meio Ambiente",
-      "pago": 17929716.33
+      "pago": 18053172.24
     },
     {
       "cod": "1220",
@@ -276,7 +276,7 @@
       "orcado_atualizado": 15946100.0,
       "orcado_inicial": 16046100.0,
       "orgao": "Câmara Municipal de São Paulo",
-      "pago": 10092082.65
+      "pago": 10190066.36
     },
     {
       "cod": "2818",
@@ -320,7 +320,7 @@
           "nome": "Secretaria Municipal de Gestão"
         }
       ],
-      "pago": 547630846.89,
+      "pago": 550678203.61,
       "processos": [
         "113512023",
         "1182025",
@@ -577,7 +577,7 @@
           "nome": "Secretaria Municipal de Cultura"
         }
       ],
-      "pago": 49250957.04,
+      "pago": 49282198.72,
       "processos": [
         "4772021",
         "6012202400080630",
@@ -699,7 +699,7 @@
           "nome": "Secretaria Municipal de Educação"
         }
       ],
-      "pago": 27791255.17,
+      "pago": 28714593.1,
       "processos": [
         "6016202400072044",
         "6016202400397024",
@@ -723,7 +723,7 @@
           "nome": "Secretaria Municipal das Subprefeituras"
         }
       ],
-      "pago": 22987492.21,
+      "pago": 24075971.45,
       "processos": [
         "6012201900095639",
         "6012202100111387",
@@ -1292,7 +1292,7 @@
       "documento": "15493523000194",
       "empenhado": 12238217.68,
       "empenhos": 15,
-      "liquidado": 6971852.48,
+      "liquidado": 7347727.62,
       "nome": "M TECH TECNOLOGIA DIGITAL LTDA",
       "orgaos": [
         {
@@ -1670,9 +1670,9 @@
       ]
     }
   ],
-  "data_base": "2026-12-24",
+  "data_base": "2026-12-25",
   "empenhos_tecnologia": 3125,
-  "extraido_em": "2026-12-24T06:44:42-03:00",
+  "extraido_em": "2026-12-25T14:07:37-03:00",
   "fonte": "API-SOF v4, Secretaria Municipal da Fazenda",
   "mes": 12,
   "por_orgao": [
@@ -1690,7 +1690,7 @@
         "liquidado": 678970367.63,
         "orcado_atualizado": 754390425.57,
         "orcado_inicial": 652901994.0,
-        "pago": 638047527.23
+        "pago": 638193677.09
       },
       "smit": false,
       "ti": {
@@ -1699,7 +1699,7 @@
         "liquidado": 718091240.53,
         "orcado_atualizado": 763612198.47,
         "orcado_inicial": 627896893.0,
-        "pago": 676815320.13
+        "pago": 677314549.99
       }
     },
     {
@@ -1716,7 +1716,7 @@
         "liquidado": 139118146.44,
         "orcado_atualizado": 243779278.89,
         "orcado_inicial": 255542138.0,
-        "pago": 129165938.54
+        "pago": 130089276.47
       },
       "smit": false,
       "ti": {
@@ -1725,7 +1725,7 @@
         "liquidado": 137731051.86,
         "orcado_atualizado": 268138994.75,
         "orcado_inicial": 263291262.0,
-        "pago": 127894215.7
+        "pago": 128817553.63
       }
     },
     {
@@ -1742,7 +1742,7 @@
         "liquidado": 19754546.58,
         "orcado_atualizado": 28601819.6,
         "orcado_inicial": 35005902.0,
-        "pago": 19568157.3
+        "pago": 19659795.22
       },
       "smit": true,
       "ti": {
@@ -1751,7 +1751,7 @@
         "liquidado": 213118093.3,
         "orcado_atualizado": 259934749.35,
         "orcado_inicial": 268008324.0,
-        "pago": 203617304.05
+        "pago": 203949242.76
       }
     },
     {
@@ -1794,7 +1794,7 @@
         "liquidado": 94458769.05,
         "orcado_atualizado": 117031936.49,
         "orcado_inicial": 116180241.0,
-        "pago": 82582117.74
+        "pago": 83670596.98
       },
       "smit": false,
       "ti": {
@@ -1803,7 +1803,7 @@
         "liquidado": 94582633.14,
         "orcado_atualizado": 117395281.16,
         "orcado_inicial": 116834291.0,
-        "pago": 82702501.83
+        "pago": 83790981.07
       }
     },
     {
@@ -1864,7 +1864,7 @@
       "prodam": {
         "empenhado": 47649032.1,
         "liquidado": 37408401.05,
-        "pago": 34648964.96
+        "pago": 37408401.05
       },
       "servicos_ti": {
         "congelado": 5647072.87,
@@ -1872,7 +1872,7 @@
         "liquidado": 42715135.06,
         "orcado_atualizado": 57164060.63,
         "orcado_inicial": 62397615.0,
-        "pago": 39620377.06
+        "pago": 42382556.95
       },
       "smit": false,
       "ti": {
@@ -1881,7 +1881,7 @@
         "liquidado": 42715135.06,
         "orcado_atualizado": 58137392.53,
         "orcado_inicial": 62397615.0,
-        "pago": 39620377.06
+        "pago": 42382556.95
       }
     },
     {
@@ -2002,7 +2002,7 @@
         "liquidado": 19461041.32,
         "orcado_atualizado": 28972308.86,
         "orcado_inicial": 49378793.0,
-        "pago": 17738630.48
+        "pago": 17744330.88
       },
       "smit": false,
       "ti": {
@@ -2011,7 +2011,7 @@
         "liquidado": 19461041.32,
         "orcado_atualizado": 25418069.9,
         "orcado_inicial": 29849624.0,
-        "pago": 17738630.48
+        "pago": 17744330.88
       }
     },
     {
@@ -2054,7 +2054,7 @@
         "liquidado": 16635831.51,
         "orcado_atualizado": 24773100.0,
         "orcado_inicial": 23486100.0,
-        "pago": 15704432.26
+        "pago": 15805832.63
       },
       "smit": false,
       "ti": {
@@ -2063,7 +2063,7 @@
         "liquidado": 17269453.65,
         "orcado_atualizado": 27398822.5,
         "orcado_inicial": 32353883.0,
-        "pago": 16338054.4
+        "pago": 16439454.77
       }
     },
     {
@@ -2072,7 +2072,7 @@
       "prodam": {
         "empenhado": 19136309.33,
         "liquidado": 16775545.14,
-        "pago": 15258807.33
+        "pago": 15382263.24
       },
       "servicos_ti": {
         "congelado": 3527604.22,
@@ -2080,7 +2080,7 @@
         "liquidado": 20508374.11,
         "orcado_atualizado": 24033095.47,
         "orcado_inicial": 22279733.0,
-        "pago": 18762585.42
+        "pago": 18886041.33
       },
       "smit": false,
       "ti": {
@@ -2089,7 +2089,7 @@
         "liquidado": 21369552.11,
         "orcado_atualizado": 25158583.82,
         "orcado_inicial": 24324550.0,
-        "pago": 19623763.42
+        "pago": 19747219.33
       }
     },
     {
@@ -2307,7 +2307,7 @@
       "servicos_ti": {
         "congelado": 2927439.3,
         "empenhado": 8211884.9,
-        "liquidado": 4455165.31,
+        "liquidado": 4831040.45,
         "orcado_atualizado": 8260731.64,
         "orcado_inicial": 3268714.0,
         "pago": 4411991.28
@@ -2316,7 +2316,7 @@
       "ti": {
         "congelado": 4134325.3,
         "empenhado": 9328755.56,
-        "liquidado": 4486502.97,
+        "liquidado": 4862378.11,
         "orcado_atualizado": 9377602.3,
         "orcado_inicial": 4490599.0,
         "pago": 4426990.28
@@ -2328,7 +2328,7 @@
       "prodam": {
         "empenhado": 6728769.23,
         "liquidado": 4941042.75,
-        "pago": 4433645.37
+        "pago": 4598110.09
       },
       "servicos_ti": {
         "congelado": 61434.79,
@@ -2336,7 +2336,7 @@
         "liquidado": 5906699.32,
         "orcado_atualizado": 8143664.32,
         "orcado_inicial": 7170140.0,
-        "pago": 5285436.28
+        "pago": 5449901.0
       },
       "smit": false,
       "ti": {
@@ -2345,7 +2345,7 @@
         "liquidado": 5997543.74,
         "orcado_atualizado": 8473913.35,
         "orcado_inicial": 7585140.0,
-        "pago": 5376280.7
+        "pago": 5540745.42
       }
     },
     {
@@ -2746,7 +2746,7 @@
         "liquidado": 414371.58,
         "orcado_atualizado": 458493.92,
         "orcado_inicial": 96252.0,
-        "pago": 374401.98
+        "pago": 375254.58
       },
       "smit": false,
       "ti": {
@@ -2755,7 +2755,7 @@
         "liquidado": 429585.06,
         "orcado_atualizado": 473707.4,
         "orcado_inicial": 343118.0,
-        "pago": 389615.46
+        "pago": 390468.06
       }
     },
     {
@@ -3097,7 +3097,7 @@
         "liquidado": 94561.04,
         "orcado_atualizado": 150685.63,
         "orcado_inicial": 250000.0,
-        "pago": 80324.92
+        "pago": 81735.52
       },
       "smit": false,
       "ti": {
@@ -3106,7 +3106,7 @@
         "liquidado": 110213.8,
         "orcado_atualizado": 166338.39,
         "orcado_inicial": 277000.0,
-        "pago": 95977.68
+        "pago": 97388.28
       }
     },
     {
@@ -3141,7 +3141,7 @@
         "liquidado": 87887.83,
         "orcado_atualizado": 103734.65,
         "orcado_inicial": 72500.0,
-        "pago": 80008.14
+        "pago": 83071.78
       },
       "smit": false,
       "ti": {
@@ -3150,7 +3150,7 @@
         "liquidado": 91087.29,
         "orcado_atualizado": 196678.16,
         "orcado_inicial": 113124.0,
-        "pago": 83207.6
+        "pago": 86271.24
       }
     },
     {
@@ -3441,15 +3441,15 @@
     "prodam": {
       "empenhado": 689201241.29,
       "liquidado": 578437640.48,
-      "pago": 548535055.35
+      "pago": 551582412.07
     },
     "servicos_ti": {
       "congelado": 340704107.81,
       "empenhado": 1802435163.52,
-      "liquidado": 1542869704.25,
+      "liquidado": 1543245579.39,
       "orcado_atualizado": 2021062992.2,
       "orcado_inicial": 2071258651.0,
-      "pago": 1448977544.16
+      "pago": 1454389677.24
     },
     "smit": {
       "congelado": 53488707.86,
@@ -3457,15 +3457,15 @@
       "liquidado": 235621785.13,
       "orcado_atualizado": 286975355.77,
       "orcado_inicial": 301245685.0,
-      "pago": 225981275.42
+      "pago": 226313214.13
     },
     "ti": {
       "congelado": 307998757.51,
       "empenhado": 1986466042.64,
-      "liquidado": 1674524873.09,
+      "liquidado": 1674900748.23,
       "orcado_atualizado": 2114598050.51,
       "orcado_inicial": 2006037170.0,
-      "pago": 1570883541.81
+      "pago": 1576889055.68
     }
   }
 }
