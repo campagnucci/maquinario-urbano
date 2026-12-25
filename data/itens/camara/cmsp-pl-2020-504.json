@@ -3,7 +3,18 @@
     "MARIO COVAS NETO"
   ],
   "chave_splegis": "363424",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:50:49-03:00",
+    "etiquetas": [
+      "trabalho e plataformas"
+    ],
+    "justificativa": "É uma regra municipal que regula a publicidade de plataformas de entrega, tema ligado ao trabalho por aplicativo, mas com efeito limitado ao uso visual de veículos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe proibir anúncios de aplicativos de entrega em bicicletas e motocicletas. A mudança afeta como essas empresas podem se divulgar nas ruas e atinge diretamente os entregadores que usam esses veículos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-08-06",
   "desfecho": {

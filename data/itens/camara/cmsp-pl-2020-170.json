@@ -3,7 +3,18 @@
     "JANAÍNA LIMA"
   ],
   "chave_splegis": "356244",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:35-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Cria uma regra nova sobre o uso de tecnologia para atendimento médico feito pela prefeitura, o que afeta diretamente o acesso da população aos serviços de saúde.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Projeto que autoriza médicos da rede pública municipal de saúde a atender pacientes por telemedicina, ou seja, por meios remotos, durante um período determinado. Muda a forma como o atendimento de saúde pode ser feito na cidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-03-20",
   "desfecho": {

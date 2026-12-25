@@ -3,7 +3,18 @@
     "DANILO DO POSTO DE SAÚDE"
   ],
   "chave_splegis": "447825",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:46:31-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Política municipal de segurança digital voltada a um público específico, mas com efeito limitado e sem uso ou compra de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe uma campanha municipal para orientar pessoas idosas sobre golpes em compras pela internet. A ideia é ensinar a reconhecer fraudes antes que causem prejuízo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:51-03:00",
   "data": "2023-05-11",
   "desfecho": null,

@@ -3,7 +3,19 @@
     "AURÉLIO NOMURA"
   ],
   "chave_splegis": "352257",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:52:41-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "saúde digital"
+    ],
+    "justificativa": "Cria coleta de biometria de recém-nascidos em larga escala pelo poder público municipal, o que afeta diretamente a privacidade e os dados pessoais de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe que as unidades de saúde da cidade colham dados biométricos de todos os recém-nascidos, criando um sistema com informações pessoais de bebês. Esses dados podem ficar guardados por anos e mudar como o poder público trata informações sensíveis de crianças.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-07-11",
   "desfecho": {
@@ -22,12 +34,16 @@
   "historico": true,
   "id": "cmsp-pl-2019-448",
   "orgao_autor": "Aurélio Nomura",
+  "original": {
+    "texto": "DISPÕE SOBRE SISTEMA DE COLETA DE DADOS BIOMÉTRICOS DE RECÉM-NASCIDOS NAS UNIDADE DE SAÚDE DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE SISTEMA DE COLETA DE DADOS BIOMÉTRICOS DE RECÉM-NASCIDOS NAS UNIDADE DE SAÚDE DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 448/2019",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE SISTEMA DE COLETA DE DADOS BIOMÉTRICOS DE RECÉM-NASCIDOS NAS UNIDADE DE SAÚDE DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre sistema de coleta de dados biométricos de recém-nascidos nas unidade de saúde do Município de São Paulo, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE SISTEMA DE COLETA DE DADOS BIOMÉTRICOS DE RECÉM-NASCIDOS NAS UNIDADE DE SAÚDE DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre sistema de coleta de dados biométricos de recém-nascidos nas unidade de saúde do Município de São Paulo, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0448-2019.pdf",
   "valor": null

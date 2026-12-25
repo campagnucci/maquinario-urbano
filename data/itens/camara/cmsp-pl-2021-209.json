@@ -4,7 +4,19 @@
     "LUANA ALVES"
   ],
   "chave_splegis": "391885",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:49:04-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "educação"
+    ],
+    "justificativa": "Muda regras sobre acesso público à internet na cidade, o que afeta diretamente como estudantes de baixa renda e suas comunidades se conectam.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Projeto que cria o direito a internet gratuita para cursinhos populares e para as comunidades onde moram os estudantes que se preparam para o vestibular. Na prática, pode levar acesso grátis à internet a quem estuda nesses cursos e vive nesses bairros.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-04-08",
   "desfecho": null,

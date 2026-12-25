@@ -4,7 +4,18 @@
     "RINALDI DIGILIO"
   ],
   "chave_splegis": "355277",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:48-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Cria um serviço digital da prefeitura que organiza o acesso do público a uma isenção tributária, o que tem efeito real, mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto autoriza a prefeitura a criar um pedido online para que igrejas e templos de qualquer religião peçam isenção do IPTU. Hoje esse pedido não aparece como serviço digital, e a mudança permitiria fazê-lo pela internet.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-12-20",
   "desfecho": {

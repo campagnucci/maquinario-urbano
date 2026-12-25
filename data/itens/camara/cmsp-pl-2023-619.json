@@ -3,7 +3,16 @@
     "ARMANDINHO FERREIRO"
   ],
   "chave_splegis": "461046",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:46:05-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata de sinais sonoros escolares para alunos com TEA, sem componente de tecnologia, dados ou serviços digitais pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto obriga escolas públicas e particulares a trocar os sinais sonoros, como campainhas, por alertas que não incomodem alunos com autismo. Não envolve tecnologia do poder público nem uso de dados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:52-03:00",
   "data": "2023-10-25",
   "desfecho": {

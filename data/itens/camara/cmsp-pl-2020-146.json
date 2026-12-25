@@ -3,7 +3,20 @@
     "RICARDO TEIXEIRA"
   ],
   "chave_splegis": "356158",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:39-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "trabalho e plataformas",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Projeto de lei municipal que regula o uso de câmeras de vigilância em um serviço de transporte por aplicativo, afetando a privacidade de quem usa e de quem trabalha no serviço.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga motoristas de aplicativos de transporte a instalar câmeras de segurança nos veículos. Isso significa que passageiros e motoristas passam a ser filmados durante as viagens.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-03-17",
   "desfecho": {

@@ -9,7 +9,16 @@
     "FELIPE BECARI"
   ],
   "chave_splegis": "391680",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:49:07-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave aparece num tema de fiscalização de trânsito sem componente de dados, vigilância ou uso de tecnologia pela prefeitura, por isso fica fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto proíbe radares de trânsito, móveis ou fixos, que não funcionem também como lombada eletrônica na cidade de São Paulo. O texto trata do modo de fiscalizar a velocidade e não menciona coleta ou uso de dados pessoais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-04-06",
   "desfecho": null,

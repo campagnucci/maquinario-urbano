@@ -3,7 +3,16 @@
     "PAULO FRANGE"
   ],
   "chave_splegis": "390355",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:49:12-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma frente parlamentar de debate, sem efeito direto sobre dados, serviços digitais ou contratações de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Cria um grupo de vereadores e representantes da sociedade para discutir ciência, tecnologia, pesquisa e inovação na cidade. O texto não define regras de uso de tecnologia nem compras pela prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-03-16",
   "desfecho": null,

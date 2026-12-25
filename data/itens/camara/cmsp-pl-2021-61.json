@@ -3,7 +3,19 @@
     "PROFESSORA SILVIA FERRARO"
   ],
   "chave_splegis": "383748",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:49:36-03:00",
+    "etiquetas": [
+      "educação",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Cria uma política municipal de distribuição de equipamentos e conectividade para milhares de alunos, o que muda diretamente o acesso à educação digital na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe entregar tablets e chips de internet móvel gratuitos a todos os alunos da rede municipal de ensino de São Paulo. A medida valeria apenas enquanto durar a pandemia de COVID-19.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-02-04",
   "desfecho": {

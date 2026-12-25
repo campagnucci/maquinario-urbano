@@ -5,7 +5,19 @@
     "ERIKA HILTON"
   ],
   "chave_splegis": "359133",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:08-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "educação"
+    ],
+    "justificativa": "Projeto de lei que cria política municipal de conectividade para a rede pública de ensino, o que muda direitos e serviços de estudantes e professores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe dar acesso gratuito à internet de banda larga a professores e alunos da rede pública municipal de São Paulo. A medida mudaria a forma como a prefeitura oferece conexão para quem estuda e ensina nas escolas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-06-26",
   "desfecho": null,

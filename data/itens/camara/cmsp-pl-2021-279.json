@@ -4,7 +4,18 @@
     "MARCELO MESSIAS"
   ],
   "chave_splegis": "393621",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:48:57-03:00",
+    "etiquetas": [
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Regula diretamente como plataformas digitais de trabalho por aplicativo atendem pessoas em São Paulo, o que organiza o acesso a um serviço, embora o efeito seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga empresas de aplicativos que prestam serviços na cidade a oferecer atendimento por telefone. A medida busca facilitar o contato de motoristas, entregadores e usuários com essas plataformas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-05-05",
   "desfecho": null,

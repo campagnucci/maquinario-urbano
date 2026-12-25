@@ -3,7 +3,18 @@
     "SANSÃO PEREIRA"
   ],
   "chave_splegis": "466779",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:45:27-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Muda a estrutura da Câmara para tratar de políticas de tecnologia da cidade, o que tem efeito real, mas limitado, sobre como a prefeitura é acompanhada nesse tema.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe criar uma comissão extraordinária na Câmara Municipal dedicada a inovação, tecnologia e cidade inteligente. A mudança não cria regras para a população, mas dá à Câmara um espaço próprio para discutir políticas de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-02-21",
   "desfecho": {

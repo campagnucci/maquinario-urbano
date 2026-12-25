@@ -4,7 +4,16 @@
     "LUNA ZARATTINI"
   ],
   "chave_splegis": "355240",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:51-03:00",
+    "etiquetas": [],
+    "justificativa": "A tecnologia aparece só como meio de transporte e não há componente digital, de dados ou de compra pública de tecnologia, então o item não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto autoriza a criação de áreas próprias para estacionar patinetes e bicicletas em pontos de ônibus movimentados. Trata-se de infraestrutura física de mobilidade, sem uso de dados, sistemas ou tecnologia pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-12-19",
   "desfecho": null,

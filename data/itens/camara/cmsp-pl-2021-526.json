@@ -3,7 +3,19 @@
     "SANSÃO PEREIRA"
   ],
   "chave_splegis": "401211",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:48:32-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria um banco de dados de saúde de toda a população da cidade, o que muda como a prefeitura trata informações pessoais sensíveis.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe criar um registro digital municipal com o histórico de vacinas de quem vive em São Paulo. Isso significa reunir dados de saúde pessoais em um sistema da prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-08-12",
   "desfecho": {

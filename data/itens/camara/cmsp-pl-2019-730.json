@@ -4,7 +4,16 @@
     "RINALDI DIGILIO"
   ],
   "chave_splegis": "354567",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:52:11-03:00",
+    "etiquetas": [],
+    "justificativa": "A câmera é exigida de estabelecimentos privados, e a prefeitura não a usa nem compra, então a tecnologia é apenas o cenário da lei.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Propõe que casas de repouso e outras instituições privadas para idosos instalem câmeras de vídeo em áreas internas e comuns. A regra vale para estabelecimentos privados, e o poder público não usa, compra nem regula a tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-11-01",
   "desfecho": {

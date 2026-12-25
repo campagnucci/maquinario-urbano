@@ -3,7 +3,19 @@
     "QUITO FORMIGA"
   ],
   "chave_splegis": "354869",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:52:01-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de um sistema digital de bilhetagem do poder público que organiza o acesso da população a um serviço, por isso entra no radar com relevância média.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe instalar em centros universitários pontos onde estudantes possam recarregar o Bilhete Único e validar créditos. A medida facilita o acesso ao transporte público, mas tem alcance limitado a esses locais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-11-26",
   "desfecho": {

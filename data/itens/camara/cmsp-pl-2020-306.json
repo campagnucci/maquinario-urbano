@@ -3,7 +3,16 @@
     "JAIR TATTO"
   ],
   "chave_splegis": "357225",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:17-03:00",
+    "etiquetas": [],
+    "justificativa": "O bilhete único aparece só como meio de benefício tarifário, sem uso, compra ou regulação de tecnologia pelo poder público, então a tecnologia é apenas cenário.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que cria um bilhete de transporte gratuito para estagiários e profissionais de saúde do SUS durante a pandemia de covid-19. O texto trata de tarifas, não de tecnologia usada ou regulada pela prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-05-08",
   "desfecho": {

@@ -7,7 +7,16 @@
     "THAMMY MIRANDA"
   ],
   "chave_splegis": "384913",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:49:35-03:00",
+    "etiquetas": [],
+    "justificativa": "O tema é um benefício de transporte para pacientes, sem política, compra ou uso de tecnologia pela prefeitura, então a palavra-chave aparece sem relação com o radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que mantém o bilhete único especial de transporte para pacientes com câncer durante todo o tratamento. Trata de benefício de locomoção, sem uso de tecnologia pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-02-11",
   "desfecho": null,

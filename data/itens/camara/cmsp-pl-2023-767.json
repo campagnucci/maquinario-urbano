@@ -3,7 +3,16 @@
     "RICARDO TEIXEIRA"
   ],
   "chave_splegis": "464357",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:45:52-03:00",
+    "etiquetas": [],
+    "justificativa": "Vigilância epidemiológica de zoonoses é atividade de rotina sem componente tecnológico, dados pessoais ou compra de sistemas, por isso fica fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto de lei que obriga a criação de uma Divisão de Vigilância de Zoonoses na Zona Leste de São Paulo, para cuidar de doenças transmitidas por animais. Trata de saúde animal e epidemiológica, sem uso de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:52-03:00",
   "data": "2023-12-14",
   "desfecho": {

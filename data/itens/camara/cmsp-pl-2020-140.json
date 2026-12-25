@@ -3,7 +3,18 @@
     "AURÉLIO NOMURA"
   ],
   "chave_splegis": "356139",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:45-03:00",
+    "etiquetas": [
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Regula plataformas digitais que intermediam hospedagem na cidade, o que se enquadra no radar, mas o efeito parece limitado ao aluguel de curta temporada.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Projeto que define regras para alugar imóveis residenciais por meio de aplicativos e plataformas de hospedagem em São Paulo. Como o texto enviado é só a ementa, não dá para saber quais obrigações as plataformas teriam.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-03-16",
   "desfecho": {

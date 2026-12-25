@@ -3,7 +3,19 @@
     "ATÍLIO FRANCISCO"
   ],
   "chave_splegis": "355034",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:56-03:00",
+    "etiquetas": [
+      "transparência e dados abertos",
+      "dados e privacidade"
+    ],
+    "justificativa": "Define como a Prefeitura publica na internet dados pessoais de beneficiários de programas habitacionais, o que toca transparência e privacidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a Prefeitura a publicar na internet, no site oficial, as listas de quem recebe benefícios dos programas de moradia. A medida amplia a transparência, mas expõe dados pessoais dos beneficiários.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-12-06",
   "desfecho": {

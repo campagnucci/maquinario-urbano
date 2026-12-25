@@ -3,7 +3,19 @@
     "COMISSÃO DE TRÂNSITO, TRANSPORTE, MOBILIDADE URBANA E ATIVIDADE ECONÔMICA"
   ],
   "chave_splegis": "353769",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:52:31-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Regula plataformas digitais e o trabalho por aplicativo em São Paulo, o que muda regras sobre tecnologia que afetam muitos trabalhadores e a operação das empresas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria regras para o motofrete na cidade, incluindo as empresas que usam aplicativos para entregar mercadorias, documentos e comidas. Ele mexe diretamente na vida de quem trabalha com entregas por aplicativo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-09-11",
   "desfecho": null,
@@ -18,12 +30,16 @@
   "historico": true,
   "id": "cmsp-pl-2019-578",
   "orgao_autor": "Comissão De Trânsito, Transporte, Mobilidade Urbana E Atividade Econômica",
+  "original": {
+    "texto": "DISPÕE SOBRE A ATIVIDADE DE MOTOFRETE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, INCLUSIVE EM RELAÇÃO ÀS EMPRESAS E PESSOAS JURÍDICAS QUE SE UTILIZAM DE APLICATIVOS PARA ENTREGA DE MERCADORIAS, PRODUTOS, DOCUMENTOS, E-COMMERCES E ALIMENTOS, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE A ATIVIDADE DE MOTOFRETE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, INCLUSIVE EM RELAÇÃO ÀS EMPRESAS E PESSOAS JURÍDICAS QUE SE UTILIZAM DE APLICATIVOS PARA ENTREGA DE MERCADORIAS, PRODUTOS, DOCUMENTOS, E-COMMERCES E ALIMENTOS, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 578/2019",
   "status": "sem desfecho registrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A ATIVIDADE DE MOTOFRETE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, INCLUSIVE EM RELAÇÃO ÀS EMPRESAS E PESSOAS JURÍDICAS QUE SE UTILIZAM DE APLICATIVOS PARA ENTREGA DE MERCADORIAS, PRODUTOS, DOCUMENTOS, E-COMMERCES E ALIMENTOS, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre a atividade de motofrete no âmbito do Município de São Paulo, inclusive em relação às empresas e pessoas jurídicas que se utilizam de aplicativos para entrega de mercadorias, produtos, documentos, e-commerces e alimentos, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A ATIVIDADE DE MOTOFRETE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, INCLUSIVE EM RELAÇÃO ÀS EMPRESAS E PESSOAS JURÍDICAS QUE SE UTILIZAM DE APLICATIVOS PARA ENTREGA DE MERCADORIAS, PRODUTOS, DOCUMENTOS, E-COMMERCES E ALIMENTOS, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre a atividade de motofrete no âmbito do Município de São Paulo, inclusive em relação às empresas e pessoas jurídicas que se utilizam de aplicativos para entrega de mercadorias, produtos, documentos, e-commerces e alimentos, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0578-2019.pdf",
   "valor": null

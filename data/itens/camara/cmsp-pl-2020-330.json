@@ -4,7 +4,19 @@
     "PROFESSOR TONINHO VESPOLI"
   ],
   "chave_splegis": "357524",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:11-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "educação"
+    ],
+    "justificativa": "Propõe uma nova regra sobre conectividade digital para toda a rede municipal de educação, o que muda o acesso de estudantes e professores à internet.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto prevê acesso à internet de banda larga para professores e alunos da rede municipal de ensino. Se aprovado, a prefeitura passaria a ter a obrigação de garantir essa conexão nas escolas e para o público escolar.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-05-26",
   "desfecho": null,

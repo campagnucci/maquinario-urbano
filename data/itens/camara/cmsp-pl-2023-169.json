@@ -4,7 +4,19 @@
     "KEIT LIMA"
   ],
   "chave_splegis": "444480",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:46:39-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Está no radar porque define como a prefeitura usará uma rede de sensores e dados ambientais, embora sem vigilância de pessoas nem tratamento de dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria uma política para medir a qualidade do ar da cidade com sensores baratos espalhados pelo território. Os dados podem ajudar a prefeitura a identificar áreas poluídas e a cobrar medidas para proteger a saúde.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:51-03:00",
   "data": "2023-04-10",
   "desfecho": null,

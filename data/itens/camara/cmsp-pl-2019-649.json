@@ -3,7 +3,19 @@
     "RICARDO TEIXEIRA"
   ],
   "chave_splegis": "354064",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:52:27-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Cria vigilância por câmeras de forma ampla sobre a população que usa o transporte público, o que muda como a cidade monitora as pessoas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe instalar câmeras de vigilância nos pontos de ônibus da cidade de São Paulo. Isso significa que a prefeitura passaria a filmar quem espera o transporte público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-09-30",
   "desfecho": {

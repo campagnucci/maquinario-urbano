@@ -3,7 +3,18 @@
     "PROFESSOR TONINHO VESPOLI"
   ],
   "chave_splegis": "356425",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:30-03:00",
+    "etiquetas": [
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Entra no radar por tocar o trabalho por aplicativo, mas o foco é higiene e saúde, com efeito limitado e sem componente tecnológico relevante.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "Obriga a oferta de kits de higiene contra a Covid-19 a motoristas de táxi, de aplicativo e do transporte público, além de entregadores ligados a plataformas digitais. A proposta trata da proteção sanitária dessas pessoas, não do uso de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-04-06",
   "desfecho": {

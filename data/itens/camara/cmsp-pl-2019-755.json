@@ -3,7 +3,16 @@
     "QUITO FORMIGA"
   ],
   "chave_splegis": "354692",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:52:06-03:00",
+    "etiquetas": [],
+    "justificativa": "A tecnologia não aparece como objeto da proposta, e a palavra-chave que levou o item até aqui parece ser apenas o nome do bilhete.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto de lei que cria o \"Bilhete Único do Artista\", um benefício voltado a artistas. O texto enviado traz só a ementa, sem detalhes sobre como funcionaria.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-11-12",
   "desfecho": {

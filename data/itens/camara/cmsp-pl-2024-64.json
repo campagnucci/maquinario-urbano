@@ -3,7 +3,18 @@
     "RICARDO TEIXEIRA"
   ],
   "chave_splegis": "466005",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:45:32-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de conectividade oferecida pelo poder público na cidade, com efeito real, mas limitado a acesso à rede nos órgãos municipais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga todos os órgãos da prefeitura e entidades ligadas a oferecer acesso gratuito à internet. Na prática, isso amplia o Wi-Fi público disponível nos prédios do governo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-02-02",
   "desfecho": null,

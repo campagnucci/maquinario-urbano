@@ -3,7 +3,19 @@
     "SOUZA SANTOS"
   ],
   "chave_splegis": "367453",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:50:03-03:00",
+    "etiquetas": [
+      "educação",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Propõe uma regra municipal sobre o uso de plataformas digitais no ensino público, mas o texto é genérico e tem pouco efeito concreto sobre alunos e professores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria um programa para levar o ensino para ambientes e plataformas online nas escolas municipais, do fundamental ao superior. Ele ainda está em tramitação e não detalha como funcionaria na prática.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-09-22",
   "desfecho": {

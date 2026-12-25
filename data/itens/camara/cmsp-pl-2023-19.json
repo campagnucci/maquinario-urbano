@@ -4,7 +4,20 @@
     "JANAÍNA LIMA"
   ],
   "chave_splegis": "437759",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:46:48-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "educação",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria uma nova vigilância por câmeras sobre crianças pequenas em equipamentos públicos, o que envolve imagens de menores e decisões da prefeitura sobre tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria uma política para instalar câmeras de monitoramento nos centros de educação infantil públicos e conveniados da cidade. Isso significa que as crianças e a rotina dessas escolas passarão a ser filmadas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:51-03:00",
   "data": "2023-02-01",
   "desfecho": {

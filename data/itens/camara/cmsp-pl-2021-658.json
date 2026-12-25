@@ -3,7 +3,19 @@
     "CELSO GIANNAZI"
   ],
   "chave_splegis": "404758",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:48:12-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria um documento digital de identificação do poder público, o que trata de dados pessoais de servidores e de serviços online, mas com alcance limitado a funcionários.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe criar uma carteira de identidade funcional digital para os servidores municipais de São Paulo, em formato eletrônico. A mudança afeta como esses dados de funcionários são emitidos e usados pela prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-09-24",
   "desfecho": null,

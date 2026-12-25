@@ -3,7 +3,16 @@
     "FERNANDO HOLIDAY"
   ],
   "chave_splegis": "404309",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:48:17-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata de incentivo fiscal a empresas de inovação, sem tratar de uso, compra ou regulação de tecnologia pelo poder público, nem de dados ou serviços para a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que autoriza descontos de impostos para empresas de economia criativa e startups instaladas na cidade. Não define como a prefeitura usa tecnologia nem mexe com dados ou serviços das pessoas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-09-21",
   "desfecho": {

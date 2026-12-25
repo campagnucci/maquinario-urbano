@@ -3,7 +3,19 @@
     "PROFESSOR TONINHO VESPOLI"
   ],
   "chave_splegis": "360785",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:50:56-03:00",
+    "etiquetas": [
+      "educação",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Projeto que cria política de conectividade para estudantes da rede pública, com efeito direto no acesso à educação durante a suspensão das aulas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe que a prefeitura possa dar chips com internet móvel aos alunos da rede municipal enquanto as aulas estiverem suspensas por emergência. A medida busca manter o estudo em casa durante a crise.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-07-13",
   "desfecho": null,

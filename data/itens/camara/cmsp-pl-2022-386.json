@@ -3,7 +3,19 @@
     "CRIS MONTEIRO"
   ],
   "chave_splegis": "426009",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:47:18-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Muda as regras sobre inteligência artificial em toda a administração municipal, o que afeta como a prefeitura decide e contrata tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria regras para o uso de inteligência artificial pela prefeitura e pelas empresas e órgãos ligados a ela. Ele também define cuidados para evitar riscos e orienta como a cidade deve contratar essas tecnologias.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:55-03:00",
   "data": "2022-06-01",
   "desfecho": null,

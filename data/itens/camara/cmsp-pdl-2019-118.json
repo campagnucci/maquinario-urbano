@@ -3,7 +3,18 @@
     "JANAÍNA LIMA"
   ],
   "chave_splegis": "354551",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:52:16-03:00",
+    "etiquetas": [
+      "mobilidade e apps"
+    ],
+    "justificativa": "Trata de regras sobre um serviço operado por plataformas digitais na cidade, o que muda diretamente como a prefeitura regula tecnologia de mobilidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe sustar uma resolução que definia as regras para empresas de patinetes elétricas compartilhadas, operadas por aplicativos. Se aprovado, as regras que permitiam essas empresas atuarem na cidade deixam de valer.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-10-31",
   "desfecho": {

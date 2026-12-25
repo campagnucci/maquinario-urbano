@@ -3,7 +3,18 @@
     "SOUZA SANTOS"
   ],
   "chave_splegis": "367210",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:50:14-03:00",
+    "etiquetas": [
+      "trabalho e plataformas"
+    ],
+    "justificativa": "É uma política municipal voltada ao trabalho em plataformas digitais, mas com efeito limitado e sem uso de dados, vigilância ou sistemas do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O projeto autoriza a prefeitura a criar fábricas para formar influenciadores digitais na cidade de São Paulo. A proposta trata de capacitação para o trabalho com conteúdo nas redes, sem mexer em dados pessoais ou em serviços públicos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-09-18",
   "desfecho": {

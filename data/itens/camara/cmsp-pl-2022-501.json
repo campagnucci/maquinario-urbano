@@ -5,7 +5,19 @@
     "MAJOR PALUMBO"
   ],
   "chave_splegis": "429532",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:47:12-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de política pública municipal de segurança digital voltada a serviços online, com efeito real mas limitado, e não cria vigilância nem uso de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria uma campanha municipal para orientar pessoas idosas sobre golpes na internet e em compras online. A ideia é ensinar como se proteger de fraudes digitais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:55-03:00",
   "data": "2022-08-05",
   "desfecho": {

@@ -3,7 +3,16 @@
     "AURÉLIO NOMURA"
   ],
   "chave_splegis": "423269",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:47:29-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra 'tecnologia' aparece só no nome do prêmio; a alteração é de rito de votação, sem efeito sobre dados, serviços ou compras de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Muda quem decide os vencedores de um prêmio da Câmara Municipal que leva o nome de Dorothy Stang e fala de humanidade, tecnologia e natureza. A mudança é de procedimento interno e não trata do uso de tecnologia pela prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:55-03:00",
   "data": "2022-05-02",
   "desfecho": {

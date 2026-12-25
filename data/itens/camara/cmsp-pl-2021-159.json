@@ -4,7 +4,18 @@
     "MARLON LUZ"
   ],
   "chave_splegis": "390253",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:49:20-03:00",
+    "etiquetas": [
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Cria uma regra municipal específica para motoristas de aplicativo, com efeito pequeno, mas que usa o cadastro em plataformas como critério para um benefício público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O projeto isenta motoristas de aplicativo cadastrados em plataformas de transporte do pagamento da Zona Azul por 30 minutos por dia. Na prática, o benefício usa o cadastro na plataforma para definir quem recebe a isenção.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-03-15",
   "desfecho": null,

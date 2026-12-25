@@ -3,7 +3,20 @@
     "DELEGADO PALUMBO"
   ],
   "chave_splegis": "420019",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:47:48-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "educação",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria vigilância por câmeras de forma obrigatória em creches públicas e privadas, o que afeta a privacidade de crianças e famílias na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga a instalar câmeras nas salas de berçário dos CEIs municipais e também das creches conveniadas e particulares. Na prática, crianças pequenas passariam a ser filmadas o tempo todo dentro da escola.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:55-03:00",
   "data": "2022-03-28",
   "desfecho": {

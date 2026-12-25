@@ -12,7 +12,19 @@
     "CRIS MONTEIRO"
   ],
   "chave_splegis": "380038",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:49:48-03:00",
+    "etiquetas": [
+      "educação",
+      "saúde digital"
+    ],
+    "justificativa": "Cria uma obrigação nova de a prefeitura fornecer tecnologia e software a alunos, o que muda regras sobre tecnologia na educação pública.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga a Rede Municipal de Educação a fornecer tablets com software de comunicação para alunos autistas e com paralisia cerebral que têm dificuldade de fala. A medida garante a esses estudantes um meio de se comunicar na escola.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-01-18",
   "desfecho": null,

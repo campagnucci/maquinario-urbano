@@ -3,7 +3,16 @@
     "CAMILO CRISTÓFARO"
   ],
   "chave_splegis": "444237",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:46:41-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma homenagem sem efeito sobre políticas de tecnologia, então a menção a aplicativos aparece só pelo nome da entidade homenageada.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto de decreto que concede a Salva de Prata, uma homenagem da Câmara, à associação de motofretistas AMABR. Não trata de tecnologia, dados ou serviços digitais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:51-03:00",
   "data": "2023-04-06",
   "desfecho": {

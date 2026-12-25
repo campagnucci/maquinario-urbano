@@ -3,7 +3,19 @@
     "OTA"
   ],
   "chave_splegis": "359335",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:00-03:00",
+    "etiquetas": [
+      "educação",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Propõe uma política municipal de tecnologia na educação com efeito real, embora limitado e ainda sem detalhamento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto autoriza a criação de um programa municipal para levar inclusão digital a alunos do ensino fundamental público, com o objetivo de reduzir a evasão escolar. O texto é curto e não detalha como o programa funcionaria.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-06-30",
   "desfecho": {

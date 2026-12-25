@@ -3,7 +3,19 @@
     "JORGE WILSON FILHO"
   ],
   "chave_splegis": "465173",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:45:47-03:00",
+    "etiquetas": [
+      "educação",
+      "dados e privacidade"
+    ],
+    "justificativa": "Regula o uso de tecnologia que monitora a presença de crianças em um serviço público de transporte escolar, o que envolve dados pessoais de menores, embora o efeito seja limitado a um tipo de veículo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga que vans e ônibus de transporte escolar tenham sensor de presença para crianças de até 12 anos. A ideia é avisar se alguma criança ficou esquecida no veículo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:52-03:00",
   "data": "2023-12-21",
   "desfecho": {

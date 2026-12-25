@@ -3,7 +3,19 @@
     "RICARDO TEIXEIRA"
   ],
   "chave_splegis": "463104",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:45:59-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Cria regra nova sobre tecnologia que trata a localização e a presença de crianças em larga escala, o que envolve dados pessoais sensíveis.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga vans e carros de transporte escolar a ter sensores que detectam a presença de crianças e a enviar alertas de embarque e desembarque. Pelo aplicativo, pais e responsáveis também veriam a localização em tempo real do veículo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:52-03:00",
   "data": "2023-11-27",
   "desfecho": null,

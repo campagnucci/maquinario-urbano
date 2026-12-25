@@ -3,7 +3,16 @@
     "CLAUDIO FONSECA"
   ],
   "chave_splegis": "355147",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:53-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave aparece apenas no nome de cargos administrativos, sem nenhuma política, compra ou uso de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que autoriza a prefeitura a conceder auxílio saúde a servidores de níveis básico e médio, incluindo cargos com 'suporte técnico' no nome. Trata de benefício de pessoal, não de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-12-17",
   "desfecho": {

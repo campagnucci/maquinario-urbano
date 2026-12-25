@@ -3,7 +3,18 @@
     "MARLON LUZ"
   ],
   "chave_splegis": "427445",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:47:16-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Como o projeto define as regras que permitem testar tecnologias na cidade, ele muda o marco regulatório de inovação sob responsabilidade da prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria um programa municipal chamado SAMPA SANDBOX, em que empresas e instituições podem testar inovações tecnológicas com regras flexibilizadas e acompanhamento da prefeitura. A proposta mexe em como novas tecnologias podem ser lançadas na cidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:55-03:00",
   "data": "2022-06-21",
   "desfecho": {

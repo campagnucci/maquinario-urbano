@@ -3,7 +3,19 @@
     "ELISEU GABRIEL"
   ],
   "chave_splegis": "361031",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:50:55-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "educação"
+    ],
+    "justificativa": "Cria uma nova política municipal de conectividade para alunos da rede pública, o que muda como a prefeitura provê acesso digital à educação.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe um programa que daria acesso gratuito à internet a alunos matriculados na rede municipal de ensino de São Paulo. Se aprovado, a prefeitura passaria a oferecer conexão para estudantes em casa.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-07-15",
   "desfecho": {

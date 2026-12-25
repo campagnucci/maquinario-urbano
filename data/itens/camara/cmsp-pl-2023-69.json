@@ -8,7 +8,16 @@
     "SARGENTO NANTES"
   ],
   "chave_splegis": "439977",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:46:45-03:00",
+    "etiquetas": [],
+    "justificativa": "O Bilhete Único aparece apenas como nome do benefício de tarifa, e o projeto não cria nem altera regras sobre tecnologia, dados ou vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto cria gratuidade no transporte coletivo municipal para policiais civis, militares e guardas civis metropolitanos. Trata de benefício de tarifa, sem uso de dados, vigilância ou tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:51-03:00",
   "data": "2023-02-24",
   "desfecho": null,

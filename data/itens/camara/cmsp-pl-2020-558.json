@@ -3,7 +3,16 @@
     "FERNANDO HOLIDAY"
   ],
   "chave_splegis": "365701",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:50:22-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave aparece no cenário (motoristas de aplicativo), sem que o poder público use, compre ou regule tecnologia, como ocorre com pontos de embarque para carros de aplicativo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto propõe que motoristas de táxi e de aplicativo não precisem pagar a zona azul enquanto esperam passageiros. A tecnologia aparece só como categoria de quem dirige, e o texto não trata de dados, vigilância ou uso de sistemas pela prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-09-02",
   "desfecho": {

@@ -4,7 +4,16 @@
     "CAMILO CRISTÓFARO"
   ],
   "chave_splegis": "381643",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:49:42-03:00",
+    "etiquetas": [],
+    "justificativa": "O aplicativo aparece só como cenário: a regra fala da idade dos veículos, e não de dados, plataformas ou tecnologia usada ou regulada pela prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto trata da idade permitida para carros usados no transporte escolar, táxi, aplicativos e moto frete durante a pandemia de Covid-19. Ele não cria nem regula uso de tecnologia pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-01-27",
   "desfecho": null,

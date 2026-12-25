@@ -4,7 +4,20 @@
     "GILBERTO NATALINI"
   ],
   "chave_splegis": "356174",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:42-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Cria um sistema digital de dados de saúde de grande alcance da população, o que afeta diretamente a privacidade e a forma como os serviços de saúde funcionam.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria um aplicativo municipal com o prontuário de saúde de pacientes da rede pública de São Paulo, para médicos e para os próprios pacientes. Isso significa reunir dados médicos sensíveis de muita gente num único sistema da prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-03-17",
   "desfecho": {

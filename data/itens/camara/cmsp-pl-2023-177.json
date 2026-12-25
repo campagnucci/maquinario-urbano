@@ -3,7 +3,19 @@
     "THAMMY MIRANDA"
   ],
   "chave_splegis": "444763",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:46:36-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "educação"
+    ],
+    "justificativa": "Cria vigilância por câmeras em larga escala sobre crianças e funcionários de creches e escolas municipais, o que muda diretamente a forma como o poder público observa a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto autoriza a criação de uma central que vai acompanhar, por câmeras, o que acontece dentro de creches e escolas públicas e parceiras da cidade. Isso significa mais monitoramento de crianças e da rotina das unidades.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:51-03:00",
   "data": "2023-04-11",
   "desfecho": {

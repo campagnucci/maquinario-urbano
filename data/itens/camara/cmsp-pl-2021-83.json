@@ -3,7 +3,18 @@
     "CELSO GIANNAZI"
   ],
   "chave_splegis": "385060",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:49:33-03:00",
+    "etiquetas": [
+      "mobilidade e apps"
+    ],
+    "justificativa": "Usa plataformas de aplicativo como serviço contratado pelo poder público para organizar o acesso da população à vacinação, com efeito real, porém restrito.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que a prefeitura contrate táxis e aplicativos de transporte para levar pessoas idosas e com deficiência até os postos de vacinação contra a COVID-19. A medida afeta o acesso a um serviço de saúde, mas tem alcance limitado.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-02-12",
   "desfecho": {

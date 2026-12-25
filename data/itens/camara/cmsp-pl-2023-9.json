@@ -3,7 +3,16 @@
     "MARLON LUZ"
   ],
   "chave_splegis": "437120",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:46:55-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de homenagem simbólica, sem nenhuma regra sobre tecnologia, dados ou uso de plataformas pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que cria o Dia do Motorista de Aplicativo na cidade de São Paulo. É uma data comemorativa, sem mudança de regras, serviços ou dados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:51-03:00",
   "data": "2023-01-18",
   "desfecho": {

@@ -3,7 +3,18 @@
     "JAIR TATTO"
   ],
   "chave_splegis": "354261",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:52:22-03:00",
+    "etiquetas": [
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Trata de transparência e de publicação de dados abertos sobre a atuação da Guarda Civil, o que muda como a prefeitura presta contas, embora o efeito seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Obriga a prefeitura a publicar na internet, no site da Secretaria da Segurança Urbana, as estatísticas das ocorrências feitas pela Guarda Civil Metropolitana. Assim, qualquer pessoa poderá consultar esses números.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-10-09",
   "desfecho": null,
