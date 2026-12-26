@@ -40,7 +40,19 @@
     "RODOLFO DESPACHANTE"
   ],
   "chave_splegis": "309829",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:52:36-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "mobilidade e apps"
+    ],
+    "justificativa": "A proposta altera diretamente as regras de um serviço de plataforma digital e de trabalho por aplicativo que milhares de pessoas usam ou exercem na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto propõe proibir que carros particulares cadastrados em aplicativos façam transporte pago de passageiros na cidade. Se aprovado, mudaria a forma como motoristas trabalham e como as pessoas se deslocam.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:04-03:00",
   "data": "2014-07-24",
   "desfecho": {

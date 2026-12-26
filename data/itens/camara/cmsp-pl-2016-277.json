@@ -3,7 +3,18 @@
     "JONAS CAMISA NOVA"
   ],
   "chave_splegis": "316390",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:38-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Propõe um novo sistema digital da prefeitura que atende diretamente o público, o que é relevante para o observatório, embora o efeito seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Projeto que cria um aplicativo da prefeitura com informações sobre como descartar resíduos sólidos na cidade. Se aprovado, moradores passam a ter um serviço público no celular para tirar dúvidas sobre o lixo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:54-03:00",
   "data": "2016-06-01",
   "desfecho": {

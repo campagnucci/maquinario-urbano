@@ -3,7 +3,19 @@
     "ARSELINO TATTO"
   ],
   "chave_splegis": "317100",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:26-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria uma nova camada de vigilância sobre milhões de passageiros diários, com impacto direto sobre a privacidade e sobre como o poder público regula a tecnologia no transporte.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Projeto que obriga a instalação de câmeras de segurança em todos os ônibus e outros veículos do transporte coletivo da cidade de São Paulo. Isso amplia a filmagem de passageiros durante o trajeto.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:55-03:00",
   "data": "2016-08-24",
   "desfecho": {

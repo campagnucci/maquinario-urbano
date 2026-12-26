@@ -3,7 +3,16 @@
     "JAIR TATTO"
   ],
   "chave_splegis": "300441",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:54:18-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave aparece por acaso: o texto regula o valor e a forma de cobrança da passagem, sem envolver sistemas, dados ou tecnologia do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto de lei de 2013 que cria um bilhete único diário para o transporte público. Trata de tarifa, não de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-03-07",
   "desfecho": null,

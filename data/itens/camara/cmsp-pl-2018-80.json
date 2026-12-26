@@ -4,7 +4,19 @@
     "RICARDO TEIXEIRA"
   ],
   "chave_splegis": "345917",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:02-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Muda regras para plataformas de tecnologia que operam na cidade, com efeito sobre motoristas, passageiros e a forma como a prefeitura regula apps de transporte.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Projeto que obriga empresas de aplicativo de transporte particular a pagar pelo uso das ruas da cidade. A regra mudaria as condições de operação dessas plataformas em São Paulo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:44-03:00",
   "data": "2018-03-02",
   "desfecho": {

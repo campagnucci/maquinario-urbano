@@ -3,7 +3,16 @@
     "PROFESSOR TONINHO VESPOLI"
   ],
   "chave_splegis": "308862",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:52:51-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave aparece por acaso: o Bilhete Único é um cartão de transporte, mas o projeto não cria nem altera política de dados, sistemas ou tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que altera dois artigos de uma lei de 2013 sobre o Bilhete Único mensal ou semanal para estudantes. O texto trata de tarifa de transporte e não define regras de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:04-03:00",
   "data": "2014-05-14",
   "desfecho": {

@@ -3,7 +3,16 @@
     "PAULO FIORILO"
   ],
   "chave_splegis": "311323",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:52:19-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata de vigilância epidemiológica sanitária, categoria excluída do radar, sem componente tecnológico relevante.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto trata de procedimentos de vigilância sanitária e epidemiológica para combater o mosquito que transmite dengue e chikungunya. Não envolve tecnologia, dados pessoais nem compras de sistemas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-02-25",
   "desfecho": {

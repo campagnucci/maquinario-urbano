@@ -3,7 +3,16 @@
     "OTA"
   ],
   "chave_splegis": "316763",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:33-03:00",
+    "etiquetas": [],
+    "justificativa": "A tecnologia aparece só como ambiente do problema e não como política, sistema ou compra do poder público, então fica fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que prevê atividades anuais nas escolas municipais para orientar alunos sobre o assédio moral em meios digitais, durante o mês de agosto. Trata de convivência e prevenção, sem uso, compra ou regulação de tecnologia pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:55-03:00",
   "data": "2016-08-02",
   "desfecho": {

@@ -3,7 +3,19 @@
     "ATÍLIO FRANCISCO"
   ],
   "chave_splegis": "312490",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:51:54-03:00",
+    "etiquetas": [
+      "transparência e dados abertos",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Trata de dados públicos disponibilizados online pelo poder público, o que se encaixa em transparência e dados abertos, com efeito limitado sobre um grupo específico de usuários.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a Prefeitura a publicar no site oficial onde ficam todas as vagas de estacionamento reservadas a pessoas com deficiência e idosos. A ideia é que quem precisa dessas vagas consiga encontrá-las antes de sair de casa.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-06-02",
   "desfecho": null,

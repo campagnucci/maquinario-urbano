@@ -3,7 +3,19 @@
     "NETINHO DE PAULA"
   ],
   "chave_splegis": "310109",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:52:27-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Define regras para a coleta de dados pessoais sensíveis pelo poder público em larga escala, o que afeta a privacidade e os serviços de toda a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga os sistemas de informação, pesquisas e censos da prefeitura a incluir o quesito cor ou raça das pessoas. Isso muda como a cidade coleta e usa dados pessoais de quem mora em São Paulo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:04-03:00",
   "data": "2014-08-20",
   "desfecho": {

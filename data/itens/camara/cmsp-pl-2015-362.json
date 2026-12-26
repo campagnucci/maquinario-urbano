@@ -3,7 +3,19 @@
     "SALOMÃO PEREIRA"
   ],
   "chave_splegis": "312794",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:51:43-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Trata da coleta de dados pessoais de locatários e do envio dessas informações à polícia, o que toca privacidade e vigilância, embora o alcance seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a registrar dados pessoais de quem aluga imóvel na cidade e a informar a delegacia de polícia local. Isso amplia o compartilhamento de informações pessoais com a polícia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-07-22",
   "desfecho": {

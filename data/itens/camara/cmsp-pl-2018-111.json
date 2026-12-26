@@ -3,7 +3,19 @@
     "ISAC FÉLIX"
   ],
   "chave_splegis": "346883",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:58-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "O projeto muda regras sobre câmeras de vigilância usadas em espaços públicos, o que afeta diretamente a privacidade de quem circula pela cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Projeto que define regras de segurança para instalar câmeras de vigilância em ruas, praças e outros equipamentos públicos de São Paulo. Trata de como essas imagens da população podem ser captadas e usadas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:45-03:00",
   "data": "2018-03-21",
   "desfecho": null,

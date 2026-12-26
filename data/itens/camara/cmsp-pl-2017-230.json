@@ -6,7 +6,19 @@
     "JANAÍNA LIMA"
   ],
   "chave_splegis": "330985",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:02-03:00",
+    "etiquetas": [
+      "transparência e dados abertos",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Muda como a prefeitura conduz e divulga suas compras e amplia o acesso público, por meio da internet, a sistemas de licitação, embora o efeito seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a gravar e transmitir ao vivo pela internet as sessões públicas de licitações presenciais da prefeitura. Também facilita o acesso ao sistema eletrônico usado nas licitações eletrônicas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-04-10",
   "desfecho": {

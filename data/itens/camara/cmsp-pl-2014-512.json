@@ -3,7 +3,19 @@
     "LAÉRCIO BENKO"
   ],
   "chave_splegis": "310809",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:52:23-03:00",
+    "etiquetas": [
+      "educação",
+      "dados e privacidade"
+    ],
+    "justificativa": "Define o conteúdo de uma política pública de educação digital nas escolas municipais, com efeito real mas limitado e sem mudar regras de vigilância ou de tratamento de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria uma matéria obrigatória sobre ética e segurança na internet para alunos do ensino fundamental. A ideia é ensinar as crianças a se proteger e a se comportar bem online desde cedo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:04-03:00",
   "data": "2014-11-12",
   "desfecho": {

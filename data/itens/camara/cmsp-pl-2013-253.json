@@ -3,7 +3,18 @@
     "PAULO FIORILO"
   ],
   "chave_splegis": "301318",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:53:53-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Se aprovado, o projeto cria uma regra municipal sobre conectividade sem fio, que pode afetar serviços e espaços usados pela população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Projeto de lei que quer tornar obrigatória a instalação de tecnologia para conectar aparelhos eletrônicos sem fio. A ementa não detalha onde ela seria exigida, então o alcance depende do texto completo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-04-24",
   "desfecho": {

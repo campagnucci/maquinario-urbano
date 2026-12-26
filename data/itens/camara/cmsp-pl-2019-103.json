@@ -4,7 +4,19 @@
     "FABIO RIVA"
   ],
   "chave_splegis": "350217",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:02-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Altera regras que a prefeitura aplica às operadoras de transporte por aplicativo credenciadas, embora o efeito seja limitado ao acesso de pessoas com deficiência visual.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Projeto que obriga aplicativos de transporte particular credenciados na cidade a aceitar passageiros com cães-guia dentro dos carros. Hoje a regra vale para o transporte individual em geral, e a mudança estende a obrigação às plataformas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-02-27",
   "desfecho": {

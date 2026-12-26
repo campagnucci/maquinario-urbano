@@ -3,7 +3,16 @@
     "FERNANDO HADDAD"
   ],
   "chave_splegis": "309228",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:52:40-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra tecnologia aparece só no nome da fundação e na reestruturação de pessoal, sem política, compra ou uso de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que reorganiza a Fundação Paulistana de Educação e Tecnologia, troca seu nome para incluir Cultura, cria cargos e plano de carreira e instala um centro de formação cultural em Cidade Tiradentes. Trata da estrutura administrativa e de pessoal da fundação, não de uso de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:04-03:00",
   "data": "2014-06-24",
   "desfecho": {

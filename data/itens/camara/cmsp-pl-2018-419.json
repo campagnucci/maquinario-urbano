@@ -3,7 +3,19 @@
     "ADILSON AMADEU"
   ],
   "chave_splegis": "348066",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:42-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "trabalho e plataformas"
+    ],
+    "justificativa": "O projeto muda as regras que a prefeitura aplicaria a plataformas digitais de transporte e a quem trabalha por meio delas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe regras para motoristas e empresas de transporte por aplicativo, como carros que levam passageiros cadastrados em plataformas. Também inclui caronas solidárias e carros sem motorista compartilhados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:45-03:00",
   "data": "2018-08-09",
   "desfecho": null,

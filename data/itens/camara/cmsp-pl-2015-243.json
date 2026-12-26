@@ -47,7 +47,19 @@
     "JONAS CAMISA NOVA"
   ],
   "chave_splegis": "312245",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:51:57-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Porque muda as regras de funcionamento de plataformas digitais de transporte por aplicativo na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria regras para os táxis que são chamados por aplicativo ou internet na cidade de São Paulo. Ele define como esse serviço deve funcionar e o que o poder público deve fiscalizar.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-05-20",
   "desfecho": {

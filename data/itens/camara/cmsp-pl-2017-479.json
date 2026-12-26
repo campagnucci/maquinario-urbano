@@ -4,7 +4,18 @@
     "SANDRA SANTANA"
   ],
   "chave_splegis": "332231",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:38-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Projeto de lei que cria uma política de tecnologia na prefeitura, com efeito real mas limitado, pois depende de como os laboratórios forem implantados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe criar laboratórios de tecnologia chamados SP Labs dentro das secretarias municipais. A ideia é que a prefeitura tenha espaços para testar e desenvolver soluções digitais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-07-14",
   "desfecho": null,

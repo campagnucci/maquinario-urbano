@@ -3,7 +3,19 @@
     "CAMILO CRISTÓFARO"
   ],
   "chave_splegis": "350995",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:47:39-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "educação"
+    ],
+    "justificativa": "Cria vigilância por câmeras em escolas públicas, o que afeta alunos e a comunidade, mas com alcance limitado a uma rede de unidades.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a instalar câmeras de monitoramento de segurança nas escolas públicas da cidade e em seus arredores. As imagens passam a registrar a circulação de alunos, professores e moradores perto das escolas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-04-12",
   "desfecho": {

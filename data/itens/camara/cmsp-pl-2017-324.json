@@ -5,7 +5,16 @@
     "SÂMIA BOMFIM"
   ],
   "chave_splegis": "331523",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:49-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave aparece apenas no nome do benefício tarifário; o projeto não trata de tecnologia, dados ou sistemas do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que cria um bilhete único para crianças de 3 a 5 anos no transporte público paulistano. O texto trata de tarifa e acesso ao ônibus e metrô, sem falar de tecnologia, dados ou sistemas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-05-17",
   "desfecho": null,

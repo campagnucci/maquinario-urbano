@@ -3,7 +3,19 @@
     "RICARDO TEIXEIRA"
   ],
   "chave_splegis": "350092",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:15-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Cria uma exigência técnica para carros de aplicativo e táxis, com efeito real sobre motoristas e passageiros, mas limitado a um dispositivo de sinalização.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que táxis e carros de aplicativo tenham uma luz de alerta de pânico, usada pelo passageiro ou motorista em caso de perigo. A medida muda o equipamento exigido desses veículos na cidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-01-11",
   "desfecho": {

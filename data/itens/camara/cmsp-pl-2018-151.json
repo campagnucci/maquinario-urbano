@@ -3,7 +3,20 @@
     "PATRÍCIA BEZERRA"
   ],
   "chave_splegis": "346796",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:56-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Muda regras sobre vigilância da população pelo poder público, o que afeta diretamente privacidade e direitos de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe regras para o uso de câmeras de vigilância e drones pelos órgãos públicos de São Paulo. A ideia é proteger os direitos das pessoas filmadas e dar transparência sobre essas imagens.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:45-03:00",
   "data": "2018-04-10",
   "desfecho": null,

@@ -4,7 +4,18 @@
     "JANAÍNA LIMA"
   ],
   "chave_splegis": "300940",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:54:07-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de uma iniciativa da prefeitura para desenvolver aplicativos que podem atender o público, com efeito real mas limitado e pouco detalhado no texto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe um concurso municipal para criar aplicativos de celular voltados à cidade. O texto não detalha quais serviços os apps atenderiam nem como o concurso funcionaria.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-04-08",
   "desfecho": null,

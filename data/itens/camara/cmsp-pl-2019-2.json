@@ -3,7 +3,16 @@
     "RICARDO TEIXEIRA"
   ],
   "chave_splegis": "350345",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:18-03:00",
+    "etiquetas": [],
+    "justificativa": "O projeto regula o descarte de resíduos eletrônicos e não envolve vigilância, dados, sistemas ou compras de tecnologia pela prefeitura, então fica fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que cria regras para recolher, reciclar e descartar lixo eletrônico, como celulares e computadores velhos, na cidade. Trata de meio ambiente e resíduos, não de uso de tecnologia pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-01-07",
   "desfecho": null,

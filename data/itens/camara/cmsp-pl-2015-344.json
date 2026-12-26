@@ -3,7 +3,19 @@
     "NELO RODOLFO"
   ],
   "chave_splegis": "312778",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:51:45-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "saúde digital"
+    ],
+    "justificativa": "Propõe um serviço público de saúde organizado por site oficial, o que afeta diretamente o acesso de quem vive na cidade, embora o efeito seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a prefeitura a permitir que consultas e exames da saúde municipal sejam marcados pelo site oficial. Isso muda a forma como a população consegue acessar atendimentos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-07-02",
   "desfecho": null,

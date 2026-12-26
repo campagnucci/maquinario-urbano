@@ -5,7 +5,19 @@
     "RODOLFO DESPACHANTE"
   ],
   "chave_splegis": "312219",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:52:00-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Um projeto de lei que cria uma política municipal de conectividade gratuita muda as regras sobre tecnologia no poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe um programa de internet Wi-Fi gratuita em todos os espaços e prédios públicos da cidade. Se aprovado, a prefeitura passa a oferecer acesso à rede sem custo para quem circula por esses locais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-05-15",
   "desfecho": {

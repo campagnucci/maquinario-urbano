@@ -3,7 +3,18 @@
     "ARSELINO TATTO"
   ],
   "chave_splegis": "344369",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:28-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Muda regras sobre sites e tecnologias de acessibilidade usados pela prefeitura, o que afeta diretamente o acesso de quem vive na cidade aos serviços digitais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Projeto que obriga sites e serviços digitais da prefeitura, além de estabelecimentos privados e comerciais, a funcionarem com recursos de acessibilidade para pessoas com deficiência, como leitores de tela e sistema braile. A regra mudaria como o poder público e o comércio oferecem serviços online na cidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-09-05",
   "desfecho": null,

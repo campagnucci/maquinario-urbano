@@ -3,7 +3,16 @@
     "COMISSÃO DE POLÍTICA URBANA, METROPOLITANA E MEIO AMBIENTE"
   ],
   "chave_splegis": "350447",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:47:48-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata-se de homenagem, que não muda regras, dados nem serviços tecnológicos da prefeitura, então não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto de decreto que concede um prêmio honorífico a uma pessoa, em homenagem à sua contribuição à tecnologia. Não cria nem altera regras sobre tecnologia usada pela cidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-03-18",
   "desfecho": {

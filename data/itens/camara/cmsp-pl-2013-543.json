@@ -3,7 +3,18 @@
     "GEORGE HATO"
   ],
   "chave_splegis": "303375",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:53:26-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Cria uma obrigação legal de vigilância por câmeras em espaços públicos, o que amplia o monitoramento da população pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga a prefeitura a instalar câmeras de monitoramento nas pistas municipais de skate da cidade. Na prática, isso amplia a vigilância sobre quem frequenta esses espaços públicos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-08-13",
   "desfecho": {

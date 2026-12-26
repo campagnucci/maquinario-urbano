@@ -3,7 +3,19 @@
     "RINALDI DIGILIO"
   ],
   "chave_splegis": "344362",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:32-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Está no radar porque define, por lei, quem pode usar um cartão eletrônico de transporte público, o que afeta o acesso a um serviço digital municipal.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto quer cancelar e proibir o uso, a venda e a emissão do Bilhete Único Municipal para quem cometer crimes sexuais no transporte público. Na prática, isso mexe no acesso de pessoas a um cartão eletrônico usado para pagar a viagem de ônibus, metrô e trem.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-09-04",
   "desfecho": {

@@ -10,7 +10,19 @@
     "SÂMIA BOMFIM"
   ],
   "chave_splegis": "344882",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:15-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "O projeto muda as regras de como toda a administração municipal coleta, usa e compartilha dados pessoais dos moradores, o que afeta diretamente a privacidade de quem vive em São Paulo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe uma política municipal para proteger os dados pessoais e a privacidade das pessoas tratados pela prefeitura e pelas entidades ligadas a ela. A regra valeria para todos os órgãos e empresas públicas da cidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-11-21",
   "desfecho": null,

@@ -3,7 +3,16 @@
     "RICARDO TEIXEIRA"
   ],
   "chave_splegis": "331186",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:56-03:00",
+    "etiquetas": [],
+    "justificativa": "O aplicativo serve apenas como critério para identificar os veículos, e a tecnologia não é o objeto da regra, então o item não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto permite suspender o rodízio de veículos de motoristas cadastrados em aplicativos de transporte nos dias de greve ou paralisação do transporte público. A medida trata de trânsito e não cria regras sobre dados, plataformas ou tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-04-18",
   "desfecho": {

@@ -3,7 +3,19 @@
     "DAVID SOARES"
   ],
   "chave_splegis": "314332",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:51:07-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Regula o uso de tecnologias de comunicação em um serviço público que atende milhões de pessoas, mas o texto disponível é apenas a ementa, então o alcance real ainda não está claro.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto trata de como os passageiros do transporte público coletivo de São Paulo podem usar novas tecnologias de comunicação, como celulares e internet. A proposta pode mudar o acesso à conectividade dentro de ônibus, trens e metrô.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-12-02",
   "desfecho": {

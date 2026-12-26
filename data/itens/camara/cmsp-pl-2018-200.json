@@ -3,7 +3,19 @@
     "FABIO RIVA"
   ],
   "chave_splegis": "346771",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:50-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Muda as regras de transparência e de validação de equipamentos de fiscalização eletrônica usados pelo poder público sobre motoristas, o que tem efeito real, mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a divulgar onde ficam os radares e outros aparelhos que medem a velocidade dos carros nas ruas, e como eles são checados. Também cria limites de tolerância para as medições feitas por esses equipamentos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:45-03:00",
   "data": "2018-04-25",
   "desfecho": null,

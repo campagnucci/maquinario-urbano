@@ -3,7 +3,16 @@
     "JAIR TATTO"
   ],
   "chave_splegis": "302525",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:53:37-03:00",
+    "etiquetas": [],
+    "justificativa": "Embora use o nome de um cartão eletrônico de transporte, o projeto trata apenas de uma política tarifária para crianças, sem compra, uso ou regulação de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto cria o bilhete único infantil, um desconto no transporte público para crianças. O texto trata de tarifa, e não de tecnologia, dados ou serviços digitais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-06-13",
   "desfecho": {

@@ -3,7 +3,18 @@
     "GEORGE HATO"
   ],
   "chave_splegis": "302894",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:53:30-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Cria obrigação de ampliar a vigilância por câmeras da população em áreas da cidade, o que muda regras sobre tecnologia de segurança pública.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga a prefeitura a instalar câmeras de monitoramento em áreas com muitas ocorrências policiais na cidade de São Paulo. Isso amplia a vigilância sobre quem circula nesses locais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-06-27",
   "desfecho": null,

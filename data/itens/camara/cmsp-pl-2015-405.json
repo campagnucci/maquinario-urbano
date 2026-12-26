@@ -3,7 +3,19 @@
     "DAVID SOARES"
   ],
   "chave_splegis": "312987",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:51:36-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "dados e privacidade"
+    ],
+    "justificativa": "Muda a lei que rege um sistema digital de saúde com dados pessoais de pacientes em toda a cidade, o que o torna relevante para o observatório.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto altera a lei que criou o prontuário eletrônico dos pacientes da rede municipal de saúde e permite definir uma ordem de prioridade para implantá-lo. Como esse prontuário guarda informações médicas de moradores, a regra mexe com dados pessoais sensíveis.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-08-11",
   "desfecho": {

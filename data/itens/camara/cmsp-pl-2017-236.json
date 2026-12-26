@@ -6,7 +6,18 @@
     "ADRIANA RAMALHO"
   ],
   "chave_splegis": "331008",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:59-03:00",
+    "etiquetas": [
+      "educação"
+    ],
+    "justificativa": "Define uma política pública municipal sobre o uso de tecnologia nas escolas, com efeito direto no atendimento de alunos com deficiência, mas com alcance limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria ações para indicar tecnologias assistivas, como recursos de apoio, a alunos com deficiência nas escolas municipais. A proposta trata de como a prefeitura atende esses estudantes na rede pública.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-04-11",
   "desfecho": {

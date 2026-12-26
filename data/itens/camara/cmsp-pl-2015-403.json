@@ -5,7 +5,19 @@
     "RUTE COSTA"
   ],
   "chave_splegis": "312985",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:51:39-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "educação"
+    ],
+    "justificativa": "Cria uma obrigação nova para a prefeitura sobre a conectividade de escolas públicas, o que muda regras de tecnologia na rede municipal de ensino.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga as escolas públicas municipais de São Paulo a oferecer internet sem fio (Wi-Fi) para alunos e professores. A medida pode ampliar o acesso à internet dentro das escolas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-08-10",
   "desfecho": null,

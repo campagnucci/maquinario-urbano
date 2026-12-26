@@ -3,7 +3,16 @@
     "ADOLFO QUINTAS"
   ],
   "chave_splegis": "312182",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:52:06-03:00",
+    "etiquetas": [],
+    "justificativa": "A tecnologia aparece como meio de comprovação exigido de vendedores privados, sem tratar de dados pessoais, vigilância, compras ou serviços públicos de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que pede que a venda de ingressos de eventos na cidade seja comprovada por meio digital. O objetivo declarado é a sustentabilidade, com foco em reduzir o uso de papel.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-05-12",
   "desfecho": {

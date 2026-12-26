@@ -3,7 +3,18 @@
     "ARSELINO TATTO"
   ],
   "chave_splegis": "313731",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:51:21-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de conectividade oferecida pelo poder público a moradores, com efeito real, mas limitado a um serviço específico.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que os ônibus-biblioteca da cidade ofereçam internet Wi-Fi gratuita aos frequentadores. Na prática, leva acesso à rede a quem usa esse serviço público itinerante.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-09-30",
   "desfecho": null,

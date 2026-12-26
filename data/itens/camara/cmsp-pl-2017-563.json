@@ -3,7 +3,19 @@
     "CONTE LOPES"
   ],
   "chave_splegis": "343699",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:36-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Cria um sistema digital com os dados de vacinação de toda a população, o que muda como a prefeitura guarda e usa dados pessoais de saúde.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe trocar o cartão de vacinação de papel por um registro digital. Com isso, o histórico de vacinas de quem vive na cidade passaria a ser guardado em sistema da prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-08-17",
   "desfecho": {

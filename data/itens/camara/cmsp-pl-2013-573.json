@@ -10,7 +10,18 @@
     "FABIO RIVA"
   ],
   "chave_splegis": "303594",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:53:23-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Muda a regra sobre oferta de conectividade gratuita em equipamentos públicos, com efeito direto sobre o acesso da população à internet.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga as bibliotecas públicas de São Paulo a oferecer internet sem fio gratuita aos frequentadores. Na prática, quem usa esses espaços poderia navegar na rede sem custo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-08-22",
   "desfecho": {

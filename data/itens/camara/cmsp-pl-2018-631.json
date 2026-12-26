@@ -3,7 +3,16 @@
     "ADILSON AMADEU"
   ],
   "chave_splegis": "349253",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:27-03:00",
+    "etiquetas": [],
+    "justificativa": "Regula veículos motorizados de mobilidade, sem componente digital, de dados ou de uso de tecnologia pelo poder público, por isso fica fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto quer exigir licença e placa para bicicletas, patinetes e similares com motor ou bateria que circulam nas ruas de São Paulo. Trata de trânsito e veículos, sem uso de dados, sistemas ou tecnologia digital pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:45-03:00",
   "data": "2018-11-29",
   "desfecho": {

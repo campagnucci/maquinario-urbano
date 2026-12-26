@@ -4,7 +4,19 @@
     "MARIO COVAS NETO"
   ],
   "chave_splegis": "317920",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:21-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Cria um banco de dados genéticos sensíveis da prefeitura sobre pessoas em situação de rua, o que muda o tratamento de dados pessoais em larga escala e pode servir à vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe criar um banco municipal com o perfil genético de pessoas em situação de rua sem documento e de pessoas falecidas como indigentes. Isso cria uma base de dados biológicos sensíveis sobre população vulnerável.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:49-03:00",
   "data": "2017-01-10",
   "desfecho": {

@@ -3,7 +3,19 @@
     "DAVID SOARES"
   ],
   "chave_splegis": "345933",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:07-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "educação"
+    ],
+    "justificativa": "Ele regula a coleta de dados biométricos de estudantes em toda a rede municipal, o que muda direitos de privacidade de crianças e adolescentes.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria regras para usar identificação biométrica, como impressão digital ou reconhecimento facial, nas escolas municipais. Isso significa coletar dados pessoais de alunos e funcionários em toda a rede.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:44-03:00",
   "data": "2018-02-22",
   "desfecho": {

@@ -3,7 +3,18 @@
     "FERNANDO HADDAD"
   ],
   "chave_splegis": "310020",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:52:30-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Embora a maior parte do texto trate de dívidas e reorganização de empresas, ele autoriza uma infraestrutura de assinatura digital do poder público, o que afeta como os serviços online são acessados e validados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria um programa para parcelar dívidas com a prefeitura com desconto e reorganiza empresas públicas da cidade. Ele também autoriza a criação de uma Autoridade Certificadora Digital, que emite certificados para assinaturas eletrônicas em serviços municipais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:04-03:00",
   "data": "2014-08-14",
   "desfecho": {

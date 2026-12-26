@@ -3,7 +3,19 @@
     "RUTE COSTA"
   ],
   "chave_splegis": "349257",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:23-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria um fluxo de dados pessoais de saúde entre bases municipais e o cartão do SUS, o que afeta a privacidade de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto manda passar para a carteirinha do SUS os registros de vacinação guardados no banco de dados da prefeitura. Isso faz informações de saúde de moradores circularem entre sistemas públicos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:45-03:00",
   "data": "2018-12-03",
   "desfecho": null,

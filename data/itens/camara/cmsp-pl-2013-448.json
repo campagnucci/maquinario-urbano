@@ -9,7 +9,19 @@
     "LAÉRCIO BENKO"
   ],
   "chave_splegis": "302652",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:53:35-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Cria uma nova base de dados genéticos pessoais mantida pelo poder público, o que afeta diretamente a privacidade de um grupo específico da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A proposta cria um banco com o perfil genético de pessoas em situação de rua sem documento e de pessoas mortas como indigentes. Ou seja, a prefeitura passaria a guardar dados biológicos sensíveis de gente vulnerável.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-06-24",
   "desfecho": {

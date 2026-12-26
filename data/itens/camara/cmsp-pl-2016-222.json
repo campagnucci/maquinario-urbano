@@ -3,7 +3,18 @@
     "JONAS CAMISA NOVA"
   ],
   "chave_splegis": "316051",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:48-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "É um sistema digital que a prefeitura criaria para atender o público, por isso entra no radar, mas sem vigilância, dados pessoais ou grandes gastos envolvidos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria um aplicativo municipal com um acervo virtual de obras que já são de domínio público, para que qualquer pessoa possa ler ou acessar esses materiais pelo celular. Trata-se de um serviço público digital novo, com efeito real mas limitado.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:54-03:00",
   "data": "2016-05-16",
   "desfecho": {

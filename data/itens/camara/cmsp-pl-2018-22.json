@@ -3,7 +3,19 @@
     "ALESSANDRO GUEDES"
   ],
   "chave_splegis": "345975",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:10-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Muda uma regra sobre o uso de câmeras pelo poder público para fiscalizar pessoas, o que interessa diretamente ao observatório.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto proíbe que a prefeitura multe motoristas com base em câmeras de videomonitoramento. Ele mexe em como a cidade usa imagens para fiscalizar o trânsito.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:45-03:00",
   "data": "2018-02-06",
   "desfecho": null,

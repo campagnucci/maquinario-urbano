@@ -3,7 +3,18 @@
     "FERNANDO HADDAD"
   ],
   "chave_splegis": "301178",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:54:01-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Define uma política municipal de apoio a tecnologia, mas o texto de 2013 é genérico e não mostra uso direto de sistemas ou dados pela prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "Propõe criar uma agência municipal de desenvolvimento e um programa para apoiar iniciativas tecnológicas na cidade. O texto trata de fomento à inovação, sem detalhar uso de dados ou tecnologia pela prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-04-18",
   "desfecho": {

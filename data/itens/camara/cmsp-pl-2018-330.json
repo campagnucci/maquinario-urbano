@@ -3,7 +3,18 @@
     "ADILSON AMADEU"
   ],
   "chave_splegis": "347593",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:47-03:00",
+    "etiquetas": [
+      "mobilidade e apps"
+    ],
+    "justificativa": "Regula a exploração comercial de um aplicativo de transporte mantido com apoio municipal, mas o efeito sobre dados, vigilância e serviços é limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O projeto permite vender anúncios dentro de prédios públicos e em grandes eventos, em troca de a Prefeitura patrocinar ou apoiar o aplicativo oficial de carros por aplicativo. Hoje a cidade ainda não tem regra clara sobre essa publicidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:45-03:00",
   "data": "2018-06-19",
   "desfecho": {

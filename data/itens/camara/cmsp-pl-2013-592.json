@@ -3,7 +3,18 @@
     "LAÉRCIO BENKO"
   ],
   "chave_splegis": "303742",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:53:16-03:00",
+    "etiquetas": [
+      "educação"
+    ],
+    "justificativa": "Muda as regras de um programa municipal que entrega benefícios a crianças em idade escolar, com efeito real, mas limitado, sobre o acesso à tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto permite que crianças beneficiadas pelo programa de saúde escolar Presente troquem o benefício por um notebook. Assim, a política pública passa a oferecer um equipamento de tecnologia como alternativa.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-08-28",
   "desfecho": {

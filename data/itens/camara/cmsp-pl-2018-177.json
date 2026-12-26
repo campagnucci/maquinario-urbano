@@ -3,7 +3,16 @@
     "JAIR TATTO"
   ],
   "chave_splegis": "346822",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:52-03:00",
+    "etiquetas": [],
+    "justificativa": "A lei exige câmeras de estabelecimentos privados, então a tecnologia aparece só como cenário e não como política de uso ou compra pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que obriga hospitais, clínicas e maternidades da cidade a instalar câmeras de vídeo em berçários e UTIs neonatais. A medida regula estabelecimentos privados e não cria uso de tecnologia pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:45-03:00",
   "data": "2018-04-19",
   "desfecho": null,

@@ -3,7 +3,19 @@
     "ALFREDINHO"
   ],
   "chave_splegis": "351517",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:47:38-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Muda regras sobre plataformas digitais e o trabalho de motoristas de aplicativo, e cria uma estrutura nova na prefeitura para tratar do tema.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe um teto para a taxa e as comissões que aplicativos de transporte cobram dos motoristas. Também autoriza a prefeitura a criar uma coordenadoria de apoio a esses motoristas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-05-08",
   "desfecho": {

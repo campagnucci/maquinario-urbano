@@ -6,7 +6,19 @@
     "RINALDI DIGILIO"
   ],
   "chave_splegis": "350707",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:47:42-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "governo digital e serviços"
+    ],
+    "justificativa": "É um projeto que cria uma nova regra municipal sobre tecnologia e acesso digital, substituindo a lei de 2008.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe uma política municipal para ampliar o acesso da população à internet e às tecnologias digitais. O texto também revoga a lei anterior sobre o tema, de 2008.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-04-02",
   "desfecho": null,

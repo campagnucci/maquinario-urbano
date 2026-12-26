@@ -3,7 +3,19 @@
     "JAIR TATTO"
   ],
   "chave_splegis": "332191",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:40-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de política pública de conectividade pública na cidade, com efeito real mas limitado a bibliotecas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe criar um programa de internet sem fio gratuita nas bibliotecas municipais de São Paulo. Assim, quem frequenta esses espaços poderia se conectar à internet sem custo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-06-28",
   "desfecho": null,

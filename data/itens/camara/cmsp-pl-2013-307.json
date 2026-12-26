@@ -4,7 +4,19 @@
     "EDUARDO TUMA"
   ],
   "chave_splegis": "301580",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:53:46-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "compras de ti"
+    ],
+    "justificativa": "É uma regra nova sobre tecnologia no poder público municipal, o que a coloca entre os itens de maior impacto para o radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga os órgãos públicos a usar software livre nos computadores. Isso muda como a prefeitura escolhe e paga pelos programas que usa.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-05-08",
   "desfecho": {

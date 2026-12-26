@@ -3,7 +3,18 @@
     "JAIR TATTO"
   ],
   "chave_splegis": "304339",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:53:08-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Cria um canal digital institucional de serviços para o público, o que tem efeito real, mas limitado, sobre como as pessoas acessam a prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe criar um aplicativo oficial da prefeitura, chamado São Paulo Online, com serviços de utilidade pública para moradores e turistas. A proposta ainda está no início e não detalha quais serviços entrariam nem como seriam feitos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-09-11",
   "desfecho": null,

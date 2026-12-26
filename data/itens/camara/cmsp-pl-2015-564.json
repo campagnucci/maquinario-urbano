@@ -3,7 +3,18 @@
     "JONAS CAMISA NOVA"
   ],
   "chave_splegis": "313885",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:51:16-03:00",
+    "etiquetas": [
+      "dados e privacidade"
+    ],
+    "justificativa": "Trata de segurança digital e proteção de dados pessoais da população, embora seja uma campanha de conscientização sem efeito direto sobre serviços ou vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe uma campanha municipal para orientar a população sobre o uso seguro de celulares, tablets, computadores e pendrives. O foco é evitar vazamento e uso indevido das informações guardadas e trocadas nesses aparelhos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-10-14",
   "desfecho": {

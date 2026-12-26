@@ -4,7 +4,19 @@
     "RODOLFO DESPACHANTE"
   ],
   "chave_splegis": "311735",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:52:12-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Regula câmeras que captam imagens de pessoas em um serviço de transporte público concedido pela prefeitura, o que afeta a privacidade de quem usa e de quem trabalha no serviço.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a instalação de câmeras de segurança nos táxis da cidade e define regras para elas. As imagens passam a registrar passageiros e motoristas durante as corridas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-03-30",
   "desfecho": {

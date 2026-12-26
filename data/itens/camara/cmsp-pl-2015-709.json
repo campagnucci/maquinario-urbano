@@ -3,7 +3,19 @@
     "PROFESSOR TONINHO VESPOLI"
   ],
   "chave_splegis": "314345",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:59-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Trata da coleta de biometria de trabalhadores pelo poder público, um tema de dados pessoais, embora com alcance limitado a motoristas de ônibus.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga o cadastro com dados biométricos, como impressões digitais ou rosto, de quem dirige ônibus na cidade. Isso significa guardar informações pessoais sensíveis de motoristas para controlar quem pode operar os veículos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-12-08",
   "desfecho": null,

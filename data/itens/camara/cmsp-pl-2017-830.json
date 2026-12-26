@@ -8,7 +8,19 @@
     "SANDRA SANTANA"
   ],
   "chave_splegis": "345187",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:13-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Propõe regras novas sobre o uso de tecnologia pela prefeitura, o que pode mudar como a cidade coleta dados e presta serviços.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Projeto que cria regras para as chamadas cidades inteligentes, ou seja, para o uso de tecnologia na gestão da cidade. O texto disponível traz apenas a ementa, então ainda não dá para saber quais serviços e dados seriam afetados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-11-29",
   "desfecho": null,

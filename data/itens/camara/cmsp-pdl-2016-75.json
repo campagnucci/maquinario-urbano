@@ -3,7 +3,16 @@
     "MESA DA CAMARA MUNICIPAL DE SAO PAULO"
   ],
   "chave_splegis": "316433",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:42-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma homenagem; a palavra 'tecnologia' aparece só no nome da Cetesb, sem qualquer política ou uso de tecnologia pelo poder público paulistano.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que concede homenagens da Câmara Municipal a um jornalista, à Cetesb e a um programa de TV sobre meio ambiente. Não trata de tecnologia usada ou regulada pela prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:54-03:00",
   "data": "2016-05-31",
   "desfecho": {

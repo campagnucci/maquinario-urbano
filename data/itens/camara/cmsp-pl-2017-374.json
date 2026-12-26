@@ -3,7 +3,18 @@
     "GILBERTO NASCIMENTO"
   ],
   "chave_splegis": "331802",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:44-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Cria uma obrigação de câmeras em estabelecimentos privados e dá à GCM acesso às imagens, o que amplia a vigilância da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga estacionamentos comerciais a instalar câmeras de segurança. Além disso, a Guarda Civil Metropolitana poderá conferir essas imagens sempre que pedir.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-06-06",
   "desfecho": {

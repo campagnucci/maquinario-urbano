@@ -3,7 +3,19 @@
     "VALDECIR CABRABOM"
   ],
   "chave_splegis": "313192",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:51:30-03:00",
+    "etiquetas": [
+      "saúde digital",
+      "dados e privacidade"
+    ],
+    "justificativa": "Altera regras sobre um sistema digital que armazena dados médicos de muitos moradores da cidade, o que afeta diretamente a privacidade e o serviço de saúde.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto muda a lei que criou o prontuário eletrônico de saúde, o registro digital das informações médicas dos pacientes. Ele mexe em como esses dados pessoais e sensíveis são guardados e usados pela prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-08-31",
   "desfecho": {

@@ -3,7 +3,18 @@
     "ALFREDINHO"
   ],
   "chave_splegis": "314601",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:55-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "O projeto cria uma política municipal de conectividade pública, ainda que com alcance geográfico restrito.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe criar um programa de internet móvel gratuita, o Wi-Fi EcoOnline, na região do Polo de Ecoturismo de São Paulo. O efeito é limitado a essa área, mas trata de acesso público à internet.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:54-03:00",
   "data": "2016-01-15",
   "desfecho": null,

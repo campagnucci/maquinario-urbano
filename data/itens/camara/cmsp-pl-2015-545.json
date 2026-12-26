@@ -3,7 +3,19 @@
     "VALDECIR CABRABOM"
   ],
   "chave_splegis": "313739",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:51:19-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "mobilidade e apps"
+    ],
+    "justificativa": "O projeto cria vigilância por câmeras sobre a população em larga escala, o que muda diretamente a privacidade de quem usa o transporte público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe instalar câmeras de segurança em todos os ônibus e terminais municipais de São Paulo. Isso significa que os passageiros passariam a ser filmados em todo o transporte coletivo da cidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-10-06",
   "desfecho": {

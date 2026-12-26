@@ -3,7 +3,19 @@
     "GILBERTO NASCIMENTO"
   ],
   "chave_splegis": "344815",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:18-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Cria um serviço digital da prefeitura que atende usuários do transporte e mexe com dados de uso deles, mas o alcance é limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria um serviço para que quem usa o transporte público de São Paulo consulte o extrato de consumo dos créditos do Bilhete Único. Ele trata de um sistema digital que atende diretamente o público e mostra como os créditos são gastos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-11-14",
   "desfecho": null,

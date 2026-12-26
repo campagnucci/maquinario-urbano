@@ -3,7 +3,19 @@
     "RICARDO TEIXEIRA"
   ],
   "chave_splegis": "317929",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:16-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Regula o uso de veículos de plataformas de transporte por aplicativo em uma política municipal de trânsito, com efeito real, mas limitado, sobre motoristas e passageiros.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto quer permitir que carros cadastrados em aplicativos de transporte, como os de motoristas de corrida por app, circulem nos dias de rodízio da cidade. Ele muda a regra de mobilidade para quem trabalha com esses aplicativos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:49-03:00",
   "data": "2017-01-16",
   "desfecho": {

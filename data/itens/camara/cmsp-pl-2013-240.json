@@ -3,7 +3,18 @@
     "PR. EDEMILSON CHAVES"
   ],
   "chave_splegis": "301225",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:53:56-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de política pública de conectividade gratuita na cidade, mas o texto disponível é genérico e o efeito real depende do conteúdo da alteração.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe mudar um decreto de 2005 que trata do acesso gratuito à internet de banda larga para a população. O texto é curto e não detalha como a mudança funcionaria na prática.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-04-23",
   "desfecho": null,

@@ -3,7 +3,19 @@
     "JAIR TATTO"
   ],
   "chave_splegis": "330730",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:08-03:00",
+    "etiquetas": [
+      "transparência e dados abertos",
+      "dados e privacidade"
+    ],
+    "justificativa": "Define como a prefeitura publica dados pessoais de beneficiários na internet, o que toca diretamente em transparência e privacidade, embora o alcance seja limitado a um tipo de programa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Projeto que obriga a Prefeitura a divulgar na internet quem recebe programas sociais. Isso torna pública uma lista de dados de beneficiários, o que levanta a questão de até onde vai a transparência sem expor a privacidade das pessoas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:49-03:00",
   "data": "2017-03-14",
   "desfecho": null,

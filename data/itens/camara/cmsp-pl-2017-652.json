@@ -3,7 +3,18 @@
     "SOUZA SANTOS"
   ],
   "chave_splegis": "344418",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:21-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Propõe regras para a instalação de câmeras de vigilância na cidade, o que pode ampliar a vigilância sobre a população e mexer com dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto trata da instalação de câmeras de monitoramento em todo o município de São Paulo. Como o texto apenas anuncia o tema, ainda não dá para saber quem poderá instalar as câmeras, onde nem como as imagens serão guardadas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-09-20",
   "desfecho": {

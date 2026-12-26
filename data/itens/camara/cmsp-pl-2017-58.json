@@ -3,7 +3,16 @@
     "ISAC FÉLIX"
   ],
   "chave_splegis": "318055",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:11-03:00",
+    "etiquetas": [],
+    "justificativa": "A internet aparece apenas como canal de vendas de animais, e o projeto não trata de tecnologia, dados ou serviços digitais da prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto proíbe a venda e a distribuição de animais domésticos em sites da internet na cidade de São Paulo. O foco é a proteção dos animais, e não o uso de tecnologia pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:49-03:00",
   "data": "2017-02-08",
   "desfecho": {

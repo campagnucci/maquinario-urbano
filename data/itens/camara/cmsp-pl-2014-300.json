@@ -3,7 +3,19 @@
     "POLICE"
   ],
   "chave_splegis": "309082",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:52:45-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria vigilância por câmeras e tratamento de dados pessoais de um grande número de torcedores, o que muda a forma como a cidade vigia a população, mesmo que a obrigação recaia sobre estabelecimentos privados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga estádios grandes a identificar torcedores na entrada por meio de um certificado digital e a filmar todas as áreas de uso comum nos dias de jogos. Isso significa que quem vai ao futebol pode passar a ter seus dados pessoais checados e suas imagens monitoradas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:04-03:00",
   "data": "2014-06-05",
   "desfecho": {

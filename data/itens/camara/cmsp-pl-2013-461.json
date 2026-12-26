@@ -3,7 +3,18 @@
     "GEORGE HATO"
   ],
   "chave_splegis": "302893",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:53:29-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Trata da instalação de câmeras de vigilância pelo poder público em locais onde a população é atendida, o que tem efeito real, porém limitado a prédios públicos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que todas as repartições públicas da cidade de São Paulo tenham câmeras nas áreas de uso comum. Quem frequenta esses prédios passaria a ser filmado.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-06-27",
   "desfecho": null,

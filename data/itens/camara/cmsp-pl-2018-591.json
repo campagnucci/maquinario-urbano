@@ -4,7 +4,18 @@
     "JAIR TATTO"
   ],
   "chave_splegis": "348981",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:31-03:00",
+    "etiquetas": [
+      "mobilidade e apps"
+    ],
+    "justificativa": "Trata de tecnologia instalada pelo poder público na via pública, com sensores que detectam pessoas, mas o alcance é limitado e não há indicação de vigilância ou tratamento de dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a instalação de sensores nos semáforos da cidade para que o sinal de pedestres fique aberto por mais tempo quando houver idosos atravessando. A medida usa tecnologia na infraestrutura pública, mas com efeito restrito à travessia de pedestres.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:45-03:00",
   "data": "2018-11-05",
   "desfecho": null,

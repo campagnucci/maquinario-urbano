@@ -3,7 +3,19 @@
     "RUTE COSTA"
   ],
   "chave_splegis": "331536",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:47-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "governo digital e serviços"
+    ],
+    "justificativa": "O projeto organiza o acesso ao Bilhete Único, um sistema eletrônico que atende diretamente o público, por isso entra no radar com relevância média.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Permite recarregar o Bilhete Único, cartão eletrônico do transporte público, em farmácias, lotéricas, bancas, bares e restaurantes. Hoje a recarga fica concentrada em poucos pontos, e a mudança amplia as opções para quem usa ônibus e metrô.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-05-23",
   "desfecho": {

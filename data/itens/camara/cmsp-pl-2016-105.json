@@ -3,7 +3,16 @@
     "EDIR SALES"
   ],
   "chave_splegis": "315437",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:52-03:00",
+    "etiquetas": [],
+    "justificativa": "É apenas uma homenagem em calendário oficial, sem mudança em políticas, dados ou uso de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto acrescenta ao calendário oficial da cidade um dia dedicado aos profissionais de imprensa de mídia eletrônica e digital. Trata-se de uma homenagem, sem efeito sobre serviços, dados ou tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:54-03:00",
   "data": "2016-03-16",
   "desfecho": {

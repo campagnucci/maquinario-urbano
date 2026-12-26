@@ -3,7 +3,16 @@
     "AURÉLIO NOMURA"
   ],
   "chave_splegis": "348247",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:37-03:00",
+    "etiquetas": [],
+    "justificativa": "Regula o barulho de alarmes de vigilância privada, sem tratar de dados, câmeras ou tecnologia que o poder público use, compre ou regule.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto proíbe empresas privadas de vigilância urbana de usar sirenes e alarmes à noite. A medida trata de barulho, não de dados, câmeras ou tecnologia usada pela prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:45-03:00",
   "data": "2018-08-23",
   "desfecho": {

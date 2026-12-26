@@ -3,7 +3,18 @@
     "NELO RODOLFO"
   ],
   "chave_splegis": "301985",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:53:40-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Muda regras sobre tecnologia na saúde em toda a cidade, atingindo tanto a rede pública quanto a privada.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Projeto que obriga médicos e hospitais públicos e privados da cidade a emitir atestados médicos em formato digital. Na prática, isso muda a forma como os pacientes recebem e usam esses documentos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-05-23",
   "desfecho": {

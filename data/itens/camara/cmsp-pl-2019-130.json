@@ -5,7 +5,19 @@
     "CAMILO CRISTÓFARO"
   ],
   "chave_splegis": "350322",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:47:58-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Muda as regras que alcançam plataformas digitais de intermediação de frete e o trabalho de motofretistas que dependem delas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto muda a lei do motofrete para incluir microempreendedores e plataformas digitais que conectam motoboys a clientes de entregas. Também exige carteira assinada para que uma mesma empresa registre mais de um condutor no mesmo veículo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-03-12",
   "desfecho": null,
