@@ -71,7 +71,7 @@ def ler(arq: Path) -> Analise:
     data = meta.get("data") or (m.group(1) if m else date.today().isoformat())
     itens = _lista(meta.get("itens", ""))
     itens = list(dict.fromkeys(itens + REF.findall(corpo)))
-    palavras = len(re.findall(r"\w+", corpo))
+    palavras = len(re.findall(r"\w+", re.sub(r"<[^>]+>", " ", corpo)))  # sem contar o HTML das figuras
     return Analise(
         slug=meta.get("slug") or slug,
         titulo=meta.get("titulo") or slug.replace("-", " "),

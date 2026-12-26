@@ -242,6 +242,33 @@ main > .faixa-cor:last-child { margin-bottom: calc(clamp(64px, 8vw, 112px) * -1)
 .texto-analise { display: block; }
 .texto-analise .item { border-top: 1px solid var(--fio); }
 
+/* figuras das análises: barras, quadrados (um por unidade) e tabela */
+.fig { margin: 2em 0; }
+.fig figcaption { display: flex; flex-direction: column; margin-bottom: 18px; line-height: 1.4; }
+.fig figcaption b { font-size: 21px; font-weight: 600; }
+.fig figcaption span, .fig-legenda, .fig-nota, .fig-quadros span { font-size: 15px; line-height: 1.5; color: var(--tinta-2); }
+.fig-nota { margin-top: 18px; }
+.fig-linha { display: grid; grid-template-columns: 210px minmax(0, 1fr) 76px; gap: 14px; align-items: center; padding: 7px 0; border-bottom: 1px solid var(--fio); font-size: 15px; line-height: 1.35; }
+.fig-linha b { display: block; font-weight: 600; }
+.fig-linha i { height: 16px; width: calc(var(--v) * 100%); min-width: 2px; border-radius: 0 4px 4px 0; background: var(--azul); }
+.fig-valor { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.fig-legenda { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-bottom: 14px; }
+.fig-legenda span::before { content: ""; display: inline-block; width: 11px; height: 11px; margin-right: 7px; background: var(--azul); }
+.fig-legenda .claro::before { background: var(--azul-medio); }
+.fig-quadros { padding: 10px 0 14px; border-top: 1px solid var(--fio); }
+.fig-quadros p { font-size: 16px; line-height: 1.4; }
+.fig-quadros b { margin-right: 6px; font-weight: 600; }
+.fig-quadros svg { display: block; width: 100%; height: auto; margin-top: 8px; }
+.fig-quadros path { fill: none; stroke: var(--azul); stroke-width: 10; stroke-dasharray: 10 2; }
+.fig-quadros path.claro { stroke: var(--azul-medio); }
+.fig-tabela table { min-width: 660px; }
+.fig-tabela .orc-tab { font-size: 15px; }
+.fig-tabela .orc-tab td:nth-child(n+3) { white-space: normal; }
+@media (max-width: 640px) {
+  .fig-linha { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 14px; }
+  .fig-linha i { grid-row: 2; grid-column: 1 / -1; height: 12px; }
+}
+
 /* rodapé */
 .rodape { background: var(--tinta); color: #fff; font-size: 16px; }
 .rodape .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; padding-block: 52px; }
