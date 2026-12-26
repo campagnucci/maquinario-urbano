@@ -10,8 +10,8 @@
   --alta: #e6002e;
   --media: #ffb000;
   --baixa: #aaa5a0;
-  --pad: max(5vw, 20px);
-  --largura: 1240px;
+  --pad: clamp(20px, 5vw, 64px); /* com limite: sem ele, o conteúdo encolhe quando a janela cresce */
+  --largura: 1400px;
   --respiro: clamp(32px, 5vw, 64px);
   --margem: max(var(--pad), calc((100vw - var(--largura)) / 2 + var(--pad))); /* da borda da janela até o texto */
 }
