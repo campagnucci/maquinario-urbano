@@ -3,7 +3,16 @@
     "JOSÉ FERREIRA (ZELÃO)"
   ],
   "chave_splegis": "258694",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:26:42-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave aparece apenas no nome do bilhete de transporte; o projeto não cria nem altera sistemas, dados ou compras de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Propõe criar um bilhete de transporte com desconto ou benefício para crianças na cidade. O texto trata de tarifa e benefício social, sem tratar de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:05-03:00",
   "data": "2009-05-26",
   "desfecho": null,

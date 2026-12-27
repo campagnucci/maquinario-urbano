@@ -4,7 +4,18 @@
     "POLICE"
   ],
   "chave_splegis": "264050",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:26:00-03:00",
+    "etiquetas": [
+      "educação"
+    ],
+    "justificativa": "Muda o currículo municipal para incluir ensino de informática na EJA, um efeito real porém limitado sobre a tecnologia na educação.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe incluir aulas de informática no currículo da Educação de Jovens e Adultos, junto com educação física, artes e literatura. A proposta trata de ensino de tecnologia para quem está na escola de adultos, mas não cria sistemas nem coleta dados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:05-03:00",
   "data": "2009-11-27",
   "desfecho": null,

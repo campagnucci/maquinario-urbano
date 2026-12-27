@@ -3,7 +3,18 @@
     "DALTON SILVANO"
   ],
   "chave_splegis": "263582",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:26:06-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Trata de câmeras e imagens da cidade instaladas pelo poder público, com efeito real mas limitado a pontos de descarte irregular.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe instalar câmeras de vigilância em pontos onde o lixo e entulho são jogados de forma irregular na cidade. A medida amplia o monitoramento de áreas públicas por imagens.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:05-03:00",
   "data": "2009-11-17",
   "desfecho": {

@@ -3,7 +3,18 @@
     "MARCO AURELIO CUNHA"
   ],
   "chave_splegis": "272474",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:24:50-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de um serviço digital que atende o público diretamente, por isso entra no radar com relevância média.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que o site da Prefeitura tenha um ícone para enviar arquivos e fotos pelo canal de atendimento ao cidadão (SAC). Na prática, muda a forma como a população pode anexar documentos ao pedir atendimento online.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2010-12-07",
   "desfecho": {

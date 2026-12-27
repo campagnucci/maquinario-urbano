@@ -3,7 +3,16 @@
     "COMISSÃO DE POLÍTICA URBANA, METROPOLITANA E MEIO AMBIENTE"
   ],
   "chave_splegis": "235945",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:28:07-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra 'tecnologia' aparece apenas no nome de um prêmio honorífico, sem relação com política, compra ou uso de tecnologia pelo poder público na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto de decreto legislativo que concede um prêmio em homenagem à polícia ambiental do estado. Trata de reconhecimento simbólico, sem mudar regras de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:27-03:00",
   "data": "2007-11-06",
   "desfecho": {

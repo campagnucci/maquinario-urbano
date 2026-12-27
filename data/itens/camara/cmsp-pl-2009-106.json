@@ -3,7 +3,18 @@
     "CLAUDIO FONSECA"
   ],
   "chave_splegis": "256279",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:27:13-03:00",
+    "etiquetas": [
+      "educação"
+    ],
+    "justificativa": "Cria uma política municipal de ensino de ciência e tecnologia, tema ligado à tecnologia na educação, mas com efeito limitado e sem detalhes sobre sistemas ou dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe criar centros pedagógicos para ensinar ciências e tecnologia nas escolas municipais de São Paulo. A proposta ainda depende de aprovação na Câmara.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:05-03:00",
   "data": "2009-03-05",
   "desfecho": null,

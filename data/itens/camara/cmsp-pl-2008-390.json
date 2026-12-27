@@ -9,7 +9,19 @@
     "ANDREA MATARAZZO"
   ],
   "chave_splegis": "246511",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:27:49-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "saúde digital"
+    ],
+    "justificativa": "Define como um sistema de dados da prefeitura armazena informações pessoais sensíveis sobre vítimas, o que toca em privacidade e no uso de sistemas públicos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga o Sistema de Informação para a Vigilância de Violências e Acidentes da prefeitura a registrar casos de violência e maus-tratos contra idosos, crianças, adolescentes, mulheres, negros e pessoas LGBT. Ele trata de como esses dados pessoais sensíveis são guardados e organizados pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:21-03:00",
   "data": "2008-06-10",
   "desfecho": {

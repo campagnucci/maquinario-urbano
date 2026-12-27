@@ -3,7 +3,18 @@
     "ABOU ANNI"
   ],
   "chave_splegis": "290017",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:23:53-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Cria um serviço online para o cidadão acessar notificações de autuação e penalidade, o que tem efeito real, mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a Prefeitura a disponibilizar na internet os autos de infração e as notificações de multa. Assim, quem foi multado poderá consultar e acompanhar essas notificações pela página da Prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:44-03:00",
   "data": "2012-02-27",
   "desfecho": null,

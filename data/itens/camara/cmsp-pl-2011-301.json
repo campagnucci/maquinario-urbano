@@ -5,7 +5,18 @@
     "MESA DA CAMARA MUNICIPAL DE SAO PAULO"
   ],
   "chave_splegis": "279176",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:24:18-03:00",
+    "etiquetas": [
+      "transparência e dados abertos"
+    ],
+    "justificativa": "O projeto muda as regras de como os órgãos públicos de São Paulo tratam e divulgam dados, o que afeta diretamente o acesso da população às informações.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe regras para que a prefeitura, a Câmara e o Tribunal de Contas publiquem dados em formatos abertos que qualquer pessoa pode usar. A ideia é facilitar o acesso da população às informações públicas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:54-03:00",
   "data": "2011-06-20",
   "desfecho": {

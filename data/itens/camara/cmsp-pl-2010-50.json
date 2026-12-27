@@ -4,7 +4,16 @@
     "RODRIGO GOULART"
   ],
   "chave_splegis": "266285",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:25:52-03:00",
+    "etiquetas": [],
+    "justificativa": "A ementa trata de inovação e gestão do conhecimento de forma genérica, sem componente tecnológico explícito, e o texto completo não foi fornecido para confirmar um vínculo com tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto cria diretrizes gerais para gestão do conhecimento e inovação na prefeitura de São Paulo. O texto disponível é só a ementa, e ela não menciona tecnologia, dados ou serviços digitais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2010-02-22",
   "desfecho": {

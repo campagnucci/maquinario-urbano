@@ -10,7 +10,19 @@
     "FABIO RIVA"
   ],
   "chave_splegis": "299909",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:23:07-03:00",
+    "etiquetas": [
+      "transparência e dados abertos",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de regra sobre publicação digital de informações da Prefeitura, com efeito real mas limitado sobre transparência e acesso a serviços.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a Prefeitura a publicar na internet a imagem do alvará de funcionamento de locais de reunião, como casas de show, templos e salões. Os estabelecimentos também teriam de colocar no próprio site um link para esse alvará.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:13-03:00",
   "data": "2013-01-31",
   "desfecho": null,

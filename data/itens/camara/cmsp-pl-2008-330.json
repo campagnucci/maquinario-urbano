@@ -3,7 +3,18 @@
     "ANTONIO DONATO"
   ],
   "chave_splegis": "245547",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:27:54-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Propõe regra sobre câmeras que vigiam pessoas em espaços públicos, o que pode afetar a privacidade de quem participa desses eventos, embora o alcance exato só se veja no texto completo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto permite o uso de câmeras para monitorar grandes eventos abertos ao público na cidade. Ele trata de vigilância de quem frequenta esses eventos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:21-03:00",
   "data": "2008-05-21",
   "desfecho": {

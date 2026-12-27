@@ -3,7 +3,16 @@
     "AURÉLIO NOMURA"
   ],
   "chave_splegis": "280961",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:24:15-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma regra de infraestrutura energética sem componente digital, vigilância ou uso de dados pessoais, então a tecnologia aparece só como cenário.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que pede que a nova iluminação pública da cidade use equipamentos de máxima eficiência energética e fixa prazo para trocar os já instalados. Trata de economia de energia, não de dados, vigilância ou serviços digitais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:54-03:00",
   "data": "2011-08-23",
   "desfecho": {

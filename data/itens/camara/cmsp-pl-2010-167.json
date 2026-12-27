@@ -3,7 +3,18 @@
     "GILSON BARRETO"
   ],
   "chave_splegis": "267914",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:25:36-03:00",
+    "etiquetas": [
+      "educação"
+    ],
+    "justificativa": "Trata de tecnologia na educação e de uma política pública de inclusão digital, com efeito real, mas limitado, sobre os idosos da cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria um programa municipal para ensinar idosos a usar computadores, celulares e a internet. A proposta busca reduzir a exclusão digital dessa parte da população.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2010-04-30",
   "desfecho": {

@@ -4,7 +4,19 @@
     "LENICE LEMOS"
   ],
   "chave_splegis": "210298",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:30:08-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Embora seja um projeto de 2005 com efeito limitado, ele cria uma obrigação de publicar dados pessoais e imagens de pessoas online pelo poder público, o que toca em privacidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a Câmara Municipal a divulgar no site e na TV Câmara listas e fotos de pessoas desaparecidas. Ele trata de como a imagem e os dados de pessoas são expostos pelo poder público na internet.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:36-03:00",
   "data": "2005-05-19",
   "desfecho": null,

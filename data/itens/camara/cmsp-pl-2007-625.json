@@ -3,7 +3,19 @@
     "POLICE"
   ],
   "chave_splegis": "234024",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:28:24-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "saúde digital"
+    ],
+    "justificativa": "Muda as regras de um sistema de informação digital da prefeitura que trata dados sobre acidentes, com efeito real mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto organiza como a prefeitura registra informações sobre acidentes de consumo no sistema municipal de vigilância de violências e acidentes. Ele define como esses dados são tratados dentro de um sistema digital do poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:27-03:00",
   "data": "2007-09-17",
   "desfecho": null,

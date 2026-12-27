@@ -3,7 +3,19 @@
     "POLICE"
   ],
   "chave_splegis": "234025",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:28:28-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Por instituir uma política municipal de tecnologia que organiza o acesso da população a serviços digitais, o projeto merece acompanhamento, embora seu efeito concreto dependa da regulamentação.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe criar uma política e um sistema municipal para ampliar o acesso da população à internet e às ferramentas digitais. A proposta pode beneficiar quem hoje fica sem conexão ou sem habilidade para usar serviços online.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:27-03:00",
   "data": "2007-09-17",
   "desfecho": {

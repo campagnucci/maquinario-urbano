@@ -3,7 +3,19 @@
     "PAULO FRANGE"
   ],
   "chave_splegis": "269895",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:25:10-03:00",
+    "etiquetas": [
+      "transparência e dados abertos",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Cria uma obrigação de publicação online de dados de processos públicos, o que afeta a transparência e o acesso dos cidadãos a serviços digitais da prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a Prefeitura a publicar na internet informações sobre projetos protocolados na Secretaria de Habitação e nas Subprefeituras. A medida busca que moradores acompanhem processos de habitação pelo site oficial.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2010-08-10",
   "desfecho": null,

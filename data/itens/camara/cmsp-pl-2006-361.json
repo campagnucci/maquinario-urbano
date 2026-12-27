@@ -3,7 +3,16 @@
     "ADEMIR DA GUIA"
   ],
   "chave_splegis": "220348",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:29:10-03:00",
+    "etiquetas": [],
+    "justificativa": "A tecnologia aparece só como cenário: a lei regula equipamentos de prédios privados, sem vigilância, dados pessoais ou compra e uso pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto de lei de 2006 que obriga prédios residenciais e comerciais a instalar chapas de soleira e cortinas de sensor nas portas dos elevadores. É uma regra de segurança para edifícios privados, sem uso de dados ou tecnologia pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:32-03:00",
   "data": "2006-06-01",
   "desfecho": null,

@@ -5,7 +5,19 @@
     "MARCELO MESSIAS"
   ],
   "chave_splegis": "294520",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:23:45-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "mobilidade e apps"
+    ],
+    "justificativa": "O projeto cria uma regra nova sobre conectividade oferecida pela cidade a quem usa o transporte público, o que muda um serviço de uso diário.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe oferecer internet sem fio gratuita dentro dos ônibus, trens e metrô da cidade. Quem usa o transporte público teria acesso à rede durante o trajeto.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:44-03:00",
   "data": "2012-04-19",
   "desfecho": null,

@@ -6,7 +6,18 @@
     "FLORIANO PESARO"
   ],
   "chave_splegis": "297619",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:23:33-03:00",
+    "etiquetas": [
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Regula diretamente plataformas digitais de venda de ingressos e as taxas cobradas de consumidores paulistanos, com efeito real mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Projeto de lei que quer regular a cobrança de taxas extras em compras de ingressos feitas pela internet ou por telefone. Se aprovado, valeria para quem compra shows e eventos na cidade de São Paulo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:44-03:00",
   "data": "2012-06-27",
   "desfecho": null,

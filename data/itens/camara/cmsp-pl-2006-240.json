@@ -3,7 +3,16 @@
     "FARHAT"
   ],
   "chave_splegis": "217111",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:29:15-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave 'radar' aparece no sentido de fiscalização de trânsito, sem componente de dados, vigilância ou compra de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto obriga a divulgar onde ficam os radares de velocidade, fixos ou móveis, no diário oficial e na internet. Trata de avisar motoristas sobre a fiscalização, sem envolver dados pessoais nem sistemas novos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:31-03:00",
   "data": "2006-04-10",
   "desfecho": null,

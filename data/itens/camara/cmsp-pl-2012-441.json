@@ -3,7 +3,16 @@
     "FERNANDO ESTIMA"
   ],
   "chave_splegis": "299018",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:23:22-03:00",
+    "etiquetas": [],
+    "justificativa": "A tecnologia aparece só como meio do bilhete, e o projeto não trata de dados, vigilância, compras de TI nem de sistemas do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto muda as regras para comprar o Bilhete Único Escolar, que passa a exigir a apresentação da carteira de identidade estudantil. Trata do acesso ao transporte pelos estudantes, sem criar vigilância nem uso de dados ou de sistemas novos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:44-03:00",
   "data": "2012-10-18",
   "desfecho": null,

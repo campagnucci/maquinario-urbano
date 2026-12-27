@@ -3,7 +3,16 @@
     "COMISSÃO DE POLÍTICA URBANA, METROPOLITANA E MEIO AMBIENTE"
   ],
   "chave_splegis": "262235",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:26:13-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma homenagem a uma empresa, sem política, compra ou uso de tecnologia pelo poder público, então a palavra 'tecnologia' aparece só no nome do prêmio.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que concede um prêmio da Câmara Municipal a uma empresa da indústria química. Não trata de serviços públicos, dados ou uso de tecnologia pela prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:05-03:00",
   "data": "2009-10-08",
   "desfecho": {
