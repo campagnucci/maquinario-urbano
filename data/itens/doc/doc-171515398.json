@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-28T16:30:39-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de processo individual, com a tecnologia aparecendo apenas como sistema interno de processos, por isso não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho que manda parar de descontar imposto de renda da pensão por morte de um pensionista específico, por causa de uma decisão judicial. Trata de um caso individual de um servidor, sem uso de tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-28T16:28:24-03:00",
+  "data": "2026-12-28",
+  "documento": "171515398",
+  "edicao": "Ano 71 / 338 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "digital"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171515398",
+  "orgao_autor": "Instituto de Previdência Municipal de São Paulo",
+  "referencia": "Despacho · doc. 171515398 · Instituto de Previdência Municipal de São Paulo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "PROCESSO SEI Nº 6021.2026/0082554-0\nPROCESSO DIGITAL Nº 6126299-47.2026.8.26.0053 - 1ª VARA DO JUIZADO ESPECIAL DA FAZENDA PÚBLICA DA COMARCA DE SÃO PAULO\nINTERESSADA: JALCI SANTOS DA SILVA\nASSUNTO: Pensionista. Isenção de imposto de renda. Concessão de tutela de urgência para cessação de dedução sobre proventos de pensão por morte. Cumprimento provisório.\nDESPACHO:\nI - Nos termos de orientação do Departamento Fiscal - FISC 43 por meio o item 3 do Encaminhamento PGM/FISC-43 nº 171066503, constante do processo administrativo SEI nº 6212.2026/0082554-0, para cumprimento de provisório de tutela de urgência concedida nos autos do Processo Digital nº 6126299-47.2026.8.26.0053, movido por JALCI SANTOS DA SILVA, em tramitação perante a 1ª Vara do Juizado Especial da Fazenda Pública da Comarca de São Paulo, visando isenção do desconto de imposto de renda e repetição de indébito de valores descontados sobre proventos de pensão por morte, determino. em caráter provisório, a cessação do desconto de imposto de renda, a partir de janeiro de 2027, nos proventos de pensão por morte pagos ao autor JALCI SANTOS DA SILVA, pensionista nº 51....9, nascido em ../../1964, portador da identidade RG 18.......-7 SSP/SP e do CPF/MF nº 114......./89, na condição de companheiro da ex-servidora municipal MARA VIEIRA DE SOUZA, falecida em 29/08/2024.\nII - Publique-se.\nSão Paulo, 23 de dezembro de 2026",
+  "tipo": "ato",
+  "titulo": "Pensionista. Isenção de imposto de renda. Concessão de tutela de urgência para cessação de dedução sobre proventos de pensão por morte. Cumprimento provisório.",
+  "unidade": "Superintendência",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?FwpvkAcIqDkffVufTEnFjIJLIU-8p7s7nIjKkPrCrTR-SBA67ef458_LnnACKbGBV8ISHNvyZeQAsB5ZwNU9Mr-kLI24FDzwK8cJTnqJS88N_l0_K9bQjB90PFZnB_cX",
+  "url_pdf": null,
+  "valor": null
+}

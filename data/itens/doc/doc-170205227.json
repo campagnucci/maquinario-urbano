@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-28T16:29:30-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "compras de ti",
+      "dados e privacidade"
+    ],
+    "justificativa": "Entra no radar porque a compra inclui catraca, webcams e um sistema de cadastro que registra pessoas, o que envolve câmeras e dados pessoais de quem frequenta o prédio, embora o valor e o alcance sejam limitados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Subprefeitura Aricanduva/Formosa/Carrão autorizou um gasto de cerca de R$ 134 mil com uma empresa de limpeza e serviços gerais para a recepção de um prédio público. O pacote inclui computadores, uma catraca, duas webcams e uma impressora de crachás, ligados a um sistema de cadastro de quem entra.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-28T16:28:24-03:00",
+  "data": "2026-12-28",
+  "documento": "170205227",
+  "edicao": "Ano 71 / 338 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "computador*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170205227",
+  "orgao_autor": "Subprefeitura de Aricanduva / Formosa / Carrão",
+  "referencia": "Despacho Autorização · doc. 170205227 · Subprefeitura de Aricanduva / Formosa / Carrão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "Interessado: SUB-AF\nAssunto: Emissão de Nota de Empenho para o exercício 2027\nI - DESPACHO:\nNo exercício da competência que me foi legalmente conferida pela Lei 13.399/2002 e os elementos constantes no presente, AUTORIZO a emissão da Nota de Empenho para o exercício 2027, no valor de R$ 134.844,73 (cento e trinta e quatro mil oitocentos e quarenta e quatro reais e setenta e três centavos), a favor da empresa LYNCRA LIMPEZA E SERVIÇOS GERAIS LTDA. , inscrita no CNPJ Nº 96.647.755/0001-51 objetivando a contratação para a prestação de serviços de Recepção, com fornecimento de mão de obra e material, 2 computadores, 1 (uma) catraca, 2 (duas) webcam, impressora de crachá/etiqueta suficiente para atendimento dos postos contratados e compatível com o sistema de cadastro fornecido pela contratada. A despesa onerará a dotação orçamentária 66.10.15.122.4001.2100.3.3.90.39.00.00.1.500.9001-0. Os documentos notas de reserva, empenho e/ou liquidação serão processadas a partir da abertura do sistema SOF no exercício de 2027.\nII - PUBLIQUE-SE.\nIII - Emitam-se as Notas de Reserva e Empenho.\n(assinado eletronicamente)\nRAFAEL MEIRA\nSubprefeito\nSUB-AF",
+  "tipo": "ato",
+  "titulo": "Emissão de Nota de Empenho para o exercício 2027",
+  "unidade": "Supervisão de Finanças",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?7C1nU6A0rzTHhT3-HJpEriuKDSpvJEI7ITtv-BSTLUEu0u_ultqY_K2pKE5v0hWYCJwfevD1UhEb6xp2xIEMnSNJ-ELowwMkZVN--BVY3DaiSykDncJbamDamf6KGo3o",
+  "url_pdf": null,
+  "valor": null
+}

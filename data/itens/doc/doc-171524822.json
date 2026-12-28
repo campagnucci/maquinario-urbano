@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-28T16:30:52-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata da infraestrutura de rádio de uma força de segurança pública e do compartilhamento de dados técnicos de torres com uma empresa privada, ainda que sem contrato de compra nem valor envolvido.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura, pela Secretaria de Segurança Urbana, firmou um acordo de sigilo com a American Tower sobre dados de antenas e torres de telefonia. As informações servem para planejar a futura contratação do sistema de rádio da Guarda Civil Metropolitana, sem pagamento entre as partes.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-28T16:28:24-03:00",
+  "data": "2026-12-28",
+  "documento": "171524822",
+  "edicao": "Ano 71 / 338 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171524822",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Extrato · doc. 171524822 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Extrato",
+  "texto": "Processo 6029.2026/0021694-6\nTermo de Confidencialidade\nPartícipes e Signatários: SECRETARIA MUNICIPAL DE SEGURANÇA URBANA e AMERICAN TOWER DO BRASIL.\nData de Assinatura: 22/12/2026.\nVigência: 22/12/2031.\nObjeto: Tratamento, pela SMSU, das informações técnicas e de localização de sites e infraestruturas de telecomunicações para o planejamento de futura contratação relativa ao sistema de radiocomunicação da Guarda Civil Metropolitana.\nDos Recursos: O presente Termo não implicará no repasse de qualquer recurso público entre as Partes, e não envolverá nenhum pagamento entre as partes, seja a que título for, em razão das atividades dele decorrentes.",
+  "tipo": "ato",
+  "titulo": "Tratamento, pela SMSU, das informações técnicas e de localização de sites e infraestruturas de telecomunicações para o planejamento de futura contratação relativa ao sistema de radiocomunicação da Guarda Civil Metropolitana.",
+  "unidade": "Divisão de Parcerias e Cooperação Técnica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?sVzjUW4dlVy6ppIUhzxAkCS22yPLeB7DzrH5L2pBSDQIkReSQPTfZQ_dnDLL6Xa1VJToXTLzlUPPI5lp_SUoEQNKd31Y-H65LdSHjkN6MuxOxIlqeQY34MwGqnt5froB",
+  "url_pdf": null,
+  "valor": null
+}
