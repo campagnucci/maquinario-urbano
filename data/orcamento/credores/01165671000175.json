@@ -58,13 +58,13 @@
       "pago_restos": 5733674.5
     },
     "2026": {
-      "empenhado": 37965485.67,
-      "liquidado": 26894176.47,
-      "pago": 22987492.21,
+      "empenhado": 38310708.39,
+      "liquidado": 27510076.8,
+      "pago": 24075971.45,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-21T06:46:57-03:00",
+  "atualizado_em": "2026-12-28T16:48:52-03:00",
   "cnpj": "01165671000175",
   "contratos": [
     {
@@ -139,12 +139,12 @@
       "aditamentos": 0.0,
       "assinatura": null,
       "empenhado": 7172709.99,
-      "liquidado": 4493363.68,
+      "liquidado": 5109264.01,
       "modalidade": "Pregão",
       "numero": "21871/2026",
       "objeto": "Contratação de empresa especializada em tecnologia da informação para modernização das licenças (trade-up) da plataforma IBM Maximo EAM para IBM Maximo Application Suite e renovação das subscrições, compreendendo serviços especializados de instalação e migração do ambiente atual MAXIMO EAM 7.6 para a mais recente versão do MAS (Maximo Application Suite) pelo período CONTRATUAL DE 24 (VINTE E QUATRO) MESES.",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 3404884.44,
+      "pago": 4493363.68,
       "processo": "6012202500216305",
       "publicacao": null,
       "reajustes": 0.0,
@@ -189,7 +189,7 @@
     {
       "aditamentos": 888000.0,
       "assinatura": "2025-08-21",
-      "empenhado": 1418249.6,
+      "empenhado": 1763472.32,
       "liquidado": 1311515.5,
       "modalidade": "Pregão",
       "numero": "52/SMSUB/COGEL/2025",
@@ -248,6 +248,14 @@
       ]
     },
     {
+      "descricao": "CONVIAS - Serv. especializados de desenvolv, manut., doc., sustentação de soluções de Inteligência Artificial e ciência de dados a serem integrados à Plataforma de Zeladoria utilizada para as atuais necessidades operacionais e estratégicas da Secretaria",
+      "empenhado": 875472.32,
+      "empenhos": 3,
+      "orgaos": [
+        "Secretaria Municipal das Subprefeituras"
+      ]
+    },
+    {
       "descricao": "COPLAN - Serviços especializados de manutenção evolutiva e adaptativa da atual plataforma de zeladoria",
       "empenhado": 858199.36,
       "empenhos": 3,
@@ -272,14 +280,6 @@
       ]
     },
     {
-      "descricao": "CONVIAS - Serv. especializados de desenvolv, manut., doc., sustentação de soluções de Inteligência Artificial e ciência de dados a serem integrados à Plataforma de Zeladoria utilizada para as atuais necessidades operacionais e estratégicas da Secretaria",
-      "empenhado": 530249.6,
-      "empenhos": 2,
-      "orgaos": [
-        "Secretaria Municipal das Subprefeituras"
-      ]
-    },
-    {
       "descricao": "COPLAN - Aquisição e renovação de licenças de direito de uso da atual plataforma SMGI-SGZ, soluções para expansão da atual plataforma SMGI-SGZ com contratação de serviços",
       "empenhado": 495306.07,
       "empenhos": 3,
@@ -299,42 +299,42 @@
   "por_acao": [
     {
       "cod": "2171",
-      "empenhado": 37965485.67,
-      "liquidado": 26894176.47,
+      "empenhado": 38310708.39,
+      "liquidado": 27510076.8,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 22987492.21
+      "pago": 24075971.45
     }
   ],
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
-      "empenhado": 37965485.67,
-      "liquidado": 26894176.47,
+      "empenhado": 38310708.39,
+      "liquidado": 27510076.8,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 22987492.21
+      "pago": 24075971.45
     }
   ],
   "por_orgao": [
     {
       "cod": "12",
-      "empenhado": 37965485.67,
-      "liquidado": 26894176.47,
+      "empenhado": 38310708.39,
+      "liquidado": 27510076.8,
       "nome": "Secretaria Municipal das Subprefeituras",
-      "pago": 22987492.21
+      "pago": 24075971.45
     }
   ],
   "primeiro_empenho": "2026-01-20",
   "tecnologia": {
-    "empenhado": 37965485.67,
-    "empenhos": 18,
-    "liquidado": 26894176.47,
-    "pago": 22987492.21
+    "empenhado": 38310708.39,
+    "empenhos": 19,
+    "liquidado": 27510076.8,
+    "pago": 24075971.45
   },
   "total": {
-    "empenhado": 37965485.67,
-    "empenhos": 18,
-    "liquidado": 26894176.47,
-    "pago": 22987492.21
+    "empenhado": 38310708.39,
+    "empenhos": 19,
+    "liquidado": 27510076.8,
+    "pago": 24075971.45
   }
 }

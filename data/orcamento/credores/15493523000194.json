@@ -24,12 +24,12 @@
     },
     "2026": {
       "empenhado": 12238217.68,
-      "liquidado": 6971852.48,
+      "liquidado": 7347727.62,
       "pago": 6886818.05,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-21T06:48:53-03:00",
+  "atualizado_em": "2026-12-28T16:50:15-03:00",
   "cnpj": "15493523000194",
   "contratos": [
     {
@@ -70,7 +70,7 @@
       "aditamentos": 0.0,
       "assinatura": "2026-07-01",
       "empenhado": 4768350.21,
-      "liquidado": 2649739.44,
+      "liquidado": 3025614.58,
       "modalidade": "Pregão",
       "numero": " 19/SMT.GAB/2026",
       "objeto": "Contratação de Empresa especializada em diagnóstico de soluções de TI, manutenção, sustentação, testes e controle de qualidade de software WEB e MOBILE, ferramentas, automações e inovação com utilização de metodologias ágeis, mediante alocação de perfil profissional de TI vínculo ao alcance de resultados sob demanda.",
@@ -232,7 +232,7 @@
     {
       "cod": "2818",
       "empenhado": 5515368.47,
-      "liquidado": 3387554.82,
+      "liquidado": 3763429.96,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal de Mobilidade Urbana e Transporte - SMT",
       "pago": 3387554.82
@@ -282,7 +282,7 @@
     {
       "cod": "00.1.500.9001",
       "empenhado": 12238217.68,
-      "liquidado": 6971852.48,
+      "liquidado": 7347727.62,
       "nome": "Recursos não vinculados de Impostos",
       "pago": 6886818.05
     }
@@ -291,7 +291,7 @@
     {
       "cod": "20",
       "empenhado": 5515368.47,
-      "liquidado": 3387554.82,
+      "liquidado": 3763429.96,
       "nome": "Secretaria Municipal de Mobilidade Urbana e Transporte - SMT",
       "pago": 3387554.82
     },
@@ -328,13 +328,13 @@
   "tecnologia": {
     "empenhado": 12238217.68,
     "empenhos": 15,
-    "liquidado": 6971852.48,
+    "liquidado": 7347727.62,
     "pago": 6886818.05
   },
   "total": {
     "empenhado": 12238217.68,
     "empenhos": 15,
-    "liquidado": 6971852.48,
+    "liquidado": 7347727.62,
     "pago": 6886818.05
   }
 }

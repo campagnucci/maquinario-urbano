@@ -69,12 +69,12 @@
     },
     "2026": {
       "empenhado": 38144671.68,
-      "liquidado": 29176620.66,
-      "pago": 28068775.56,
+      "liquidado": 30149071.68,
+      "pago": 29054026.38,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-21T06:46:46-03:00",
+  "atualizado_em": "2026-12-28T16:49:00-03:00",
   "cnpj": "62577929000135",
   "contratos": [
     {
@@ -98,12 +98,12 @@
       "aditamentos": 32599645.21,
       "assinatura": "2021-12-30",
       "empenhado": 52657455.57,
-      "liquidado": 50629263.31,
+      "liquidado": 51601714.33,
       "modalidade": "Dispensa de Licitação",
       "numero": "438/SME/2021",
       "objeto": "Serviços de Wi-fi as a service-Waas em 4.850 pontos",
       "orgao": "Secretaria Municipal de Educação",
-      "pago": 49656812.29,
+      "pago": 50629263.31,
       "processo": "6016202101137497",
       "publicacao": "2022-04-26",
       "reajustes": 2305998.73,
@@ -188,7 +188,7 @@
       "numero": "186/SMSUB/COGEL/2023",
       "objeto": "Prestação de serviços de processamento no data center da PRODESP para realização de consultas às bases do sistema integrado de multas",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 404104.65,
+      "pago": 416904.45,
       "processo": "6012202200300270",
       "publicacao": "2023-06-26",
       "reajustes": 5659.6,
@@ -318,10 +318,10 @@
     {
       "cod": "2818",
       "empenhado": 11825008.62,
-      "liquidado": 9797720.77,
+      "liquidado": 10770171.79,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal de Educação",
-      "pago": 8825269.75
+      "pago": 9797720.77
     },
     {
       "cod": "2818",
@@ -337,7 +337,7 @@
       "liquidado": 254014.38,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 241214.58
+      "pago": 254014.38
     },
     {
       "cod": "2818",
@@ -359,9 +359,9 @@
     {
       "cod": "00.1.500.9001",
       "empenhado": 17825042.34,
-      "liquidado": 12378012.5,
+      "liquidado": 13350463.52,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 11270167.4
+      "pago": 12255418.22
     }
   ],
   "por_orgao": [
@@ -375,9 +375,9 @@
     {
       "cod": "16",
       "empenhado": 11825008.62,
-      "liquidado": 9797720.77,
+      "liquidado": 10770171.79,
       "nome": "Secretaria Municipal de Educação",
-      "pago": 8825269.75
+      "pago": 9797720.77
     },
     {
       "cod": "13",
@@ -391,7 +391,7 @@
       "empenhado": 296461.79,
       "liquidado": 254014.38,
       "nome": "Secretaria Municipal das Subprefeituras",
-      "pago": 241214.58
+      "pago": 254014.38
     },
     {
       "cod": "36",
@@ -405,13 +405,13 @@
   "tecnologia": {
     "empenhado": 38144671.68,
     "empenhos": 21,
-    "liquidado": 29176620.66,
-    "pago": 28068775.56
+    "liquidado": 30149071.68,
+    "pago": 29054026.38
   },
   "total": {
     "empenhado": 38144671.68,
     "empenhos": 21,
-    "liquidado": 29176620.66,
-    "pago": 28068775.56
+    "liquidado": 30149071.68,
+    "pago": 29054026.38
   }
 }

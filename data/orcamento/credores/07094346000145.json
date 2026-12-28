@@ -35,11 +35,11 @@
     "2026": {
       "empenhado": 18797242.18,
       "liquidado": 17080909.09,
-      "pago": 13679646.34,
+      "pago": 15377088.07,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-21T06:48:04-03:00",
+  "atualizado_em": "2026-12-28T16:49:41-03:00",
   "cnpj": "07094346000145",
   "contratos": [
     {
@@ -51,7 +51,7 @@
       "numero": "126/2022",
       "objeto": "Prestação de serviços de informática na área de sustentação de sistemas da informação, a fim de atender as demandas desta Secretaria Municipal de Saúde de São Paulo, bem como a gestão destes.",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 72164717.67,
+      "pago": 73862159.4,
       "processo": "6018202100723474",
       "publicacao": "2022-08-10",
       "reajustes": 2228952.31,
@@ -103,7 +103,7 @@
       "liquidado": 17080909.09,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Saúde",
-      "pago": 13679646.34
+      "pago": 15377088.07
     }
   ],
   "por_fonte": [
@@ -112,7 +112,7 @@
       "empenhado": 18797242.18,
       "liquidado": 17080909.09,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 13679646.34
+      "pago": 15377088.07
     }
   ],
   "por_orgao": [
@@ -121,7 +121,7 @@
       "empenhado": 18797242.18,
       "liquidado": 17080909.09,
       "nome": "Fundo Municipal de Saúde",
-      "pago": 13679646.34
+      "pago": 15377088.07
     }
   ],
   "primeiro_empenho": "2026-01-23",
@@ -129,12 +129,12 @@
     "empenhado": 18797242.18,
     "empenhos": 4,
     "liquidado": 17080909.09,
-    "pago": 13679646.34
+    "pago": 15377088.07
   },
   "total": {
     "empenhado": 18797242.18,
     "empenhos": 4,
     "liquidado": 17080909.09,
-    "pago": 13679646.34
+    "pago": 15377088.07
   }
 }

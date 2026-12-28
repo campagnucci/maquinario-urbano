@@ -1670,9 +1670,9 @@
       ]
     }
   ],
-  "data_base": "2026-12-27",
+  "data_base": "2026-12-28",
   "empenhos_tecnologia": 3125,
-  "extraido_em": "2026-12-27T13:44:55-03:00",
+  "extraido_em": "2026-12-28T16:47:31-03:00",
   "fonte": "API-SOF v4, Secretaria Municipal da Fazenda",
   "mes": 12,
   "por_orgao": [
@@ -2342,7 +2342,7 @@
       "ti": {
         "congelado": 220961.77,
         "empenhado": 8433913.35,
-        "liquidado": 5997543.74,
+        "liquidado": 6058457.14,
         "orcado_atualizado": 8473913.35,
         "orcado_inicial": 7585140.0,
         "pago": 5540745.42
@@ -3462,7 +3462,7 @@
     "ti": {
       "congelado": 307998757.51,
       "empenhado": 1986466042.64,
-      "liquidado": 1674911151.73,
+      "liquidado": 1674972065.13,
       "orcado_atualizado": 2114598050.51,
       "orcado_inicial": 2006037170.0,
       "pago": 1579268085.26

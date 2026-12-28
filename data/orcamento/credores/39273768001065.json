@@ -24,19 +24,19 @@
     },
     "2026": {
       "empenhado": 38783289.05,
-      "liquidado": 28714593.1,
-      "pago": 27791255.17,
+      "liquidado": 31186496.57,
+      "pago": 28714593.1,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-21T06:46:41-03:00",
+  "atualizado_em": "2026-12-28T16:48:49-03:00",
   "cnpj": "39273768001065",
   "contratos": [
     {
       "aditamentos": 62184177.84,
       "assinatura": "2024-09-05",
       "empenhado": 40780300.32,
-      "liquidado": 30139641.7,
+      "liquidado": 32110523.77,
       "modalidade": "Pregão",
       "numero": "304/SME/2024",
       "objeto": "Prestação de serviços especializados de consultoria, transferência de conhecimento, desenvolvimento, construção, implantação, documentação, suporte e manutenção de software, seguindo a metodologia da Secretaria Municipal de Educação - SME, baseada nas ideias e práticas dos movimentos ágil, software craftsmanship e DevOps - COTIC",
@@ -58,7 +58,7 @@
       "numero": "109/SME/2024",
       "objeto": "Serviços técnicos especializados de opração, sustentação e suporte de infraestrutura por meio do service desk e experiência do usuário (N0/N1) campo logística (N2) serviços de TI projetos (GSTI/EP) - COTIC",
       "orgao": "Secretaria Municipal de Educação",
-      "pago": 34026340.15,
+      "pago": 34949678.08,
       "processo": "6016202400397024",
       "publicacao": "2024-04-24",
       "reajustes": 0.0,
@@ -70,7 +70,7 @@
       "aditamentos": 18036770.4,
       "assinatura": "2024-07-02",
       "empenhado": 14780131.3,
-      "liquidado": 13277067.1,
+      "liquidado": 13778088.5,
       "modalidade": "Pregão",
       "numero": "218/SME/2024",
       "objeto": "Contratação de empresa especializada em prestar serviços técnicos especializados de Operação, SNOC - Centro de Operações e monitoramente de Datacenter (N3), para a Secretaria Municipal de Educação de São Paulo - SME/COTIC",
@@ -140,41 +140,41 @@
     {
       "cod": "2818",
       "empenhado": 38783289.05,
-      "liquidado": 28714593.1,
+      "liquidado": 31186496.57,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal de Educação",
-      "pago": 27791255.17
+      "pago": 28714593.1
     }
   ],
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
       "empenhado": 38783289.05,
-      "liquidado": 28714593.1,
+      "liquidado": 31186496.57,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 27791255.17
+      "pago": 28714593.1
     }
   ],
   "por_orgao": [
     {
       "cod": "16",
       "empenhado": 38783289.05,
-      "liquidado": 28714593.1,
+      "liquidado": 31186496.57,
       "nome": "Secretaria Municipal de Educação",
-      "pago": 27791255.17
+      "pago": 28714593.1
     }
   ],
   "primeiro_empenho": "2026-01-28",
   "tecnologia": {
     "empenhado": 38783289.05,
     "empenhos": 6,
-    "liquidado": 28714593.1,
-    "pago": 27791255.17
+    "liquidado": 31186496.57,
+    "pago": 28714593.1
   },
   "total": {
     "empenhado": 38783289.05,
     "empenhos": 6,
-    "liquidado": 28714593.1,
-    "pago": 27791255.17
+    "liquidado": 31186496.57,
+    "pago": 28714593.1
   }
 }

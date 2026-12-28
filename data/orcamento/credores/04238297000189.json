@@ -44,12 +44,12 @@
     },
     "2026": {
       "empenhado": 21392007.99,
-      "liquidado": 19480675.56,
-      "pago": 17701783.68,
+      "liquidado": 19484690.56,
+      "pago": 17726535.39,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-21T06:48:21-03:00",
+  "atualizado_em": "2026-12-28T16:49:52-03:00",
   "cnpj": "04238297000189",
   "contratos": [
     {
@@ -95,7 +95,7 @@
       "numero": "09/2022-SGM ",
       "objeto": "Contratação de empresa especializada na prestação de serviços de Locação de sistema Central de PABX com DDR, aparelhos telefônicos e URA, para atender as necessidades da Sede do Governo Municipal, conforme condições e especificações contidas no Termo de Referência.",
       "orgao": "Secretaria do Governo Municipal",
-      "pago": 1043989.17,
+      "pago": 1068740.88,
       "processo": "6011202200003319",
       "publicacao": "2022-06-03",
       "reajustes": 35374.62,
@@ -141,7 +141,7 @@
       "aditamentos": 0.0,
       "assinatura": "2024-12-12",
       "empenhado": 77241.4,
-      "liquidado": 69211.4,
+      "liquidado": 73226.4,
       "modalidade": "Pregão",
       "numero": "437/SMDHC/2024",
       "objeto": "Prestação de Serviços por empresa especializada em locação de Sistema PABX (Private Automatic Branch Exchange), com DDR, incluídos os serviços de instalação, gerenciamento e manutenção, visando atender as necessidades da Secretaria Municipal de Direitos Humanos e Cidadania – SMDHC e da Casa da Mulher Brasileira – CMB.",
@@ -278,12 +278,12 @@
       "liquidado": 220005.05,
       "nome": "Administração do Edifício Matarazzo",
       "orgao": "Secretaria do Governo Municipal",
-      "pago": 195253.34
+      "pago": 220005.05
     },
     {
       "cod": "2100",
       "empenhado": 36703.2,
-      "liquidado": 30586.0,
+      "liquidado": 33644.6,
       "nome": "Administração da Unidade",
       "orgao": "Secretaria Municipal de Direitos Humanos e Cidadania",
       "pago": 30586.0
@@ -307,7 +307,7 @@
     {
       "cod": "2053",
       "empenhado": 11476.8,
-      "liquidado": 9564.0,
+      "liquidado": 10520.4,
       "nome": "Manutenção e Operação da Casa da Mulher Brasileira",
       "orgao": "Secretaria Municipal de Direitos Humanos e Cidadania",
       "pago": 9564.0
@@ -317,9 +317,9 @@
     {
       "cod": "00.1.500.9001",
       "empenhado": 17986370.3,
-      "liquidado": 16075038.87,
+      "liquidado": 16079053.87,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 14296146.99
+      "pago": 14320898.7
     },
     {
       "cod": "02.1.600.1168",
@@ -342,12 +342,12 @@
       "empenhado": 309778.79,
       "liquidado": 220005.05,
       "nome": "Secretaria do Governo Municipal",
-      "pago": 195253.34
+      "pago": 220005.05
     },
     {
       "cod": "34",
       "empenhado": 48180.0,
-      "liquidado": 40150.0,
+      "liquidado": 44165.0,
       "nome": "Secretaria Municipal de Direitos Humanos e Cidadania",
       "pago": 40150.0
     },
@@ -369,7 +369,7 @@
   "total": {
     "empenhado": 21392007.99,
     "empenhos": 19,
-    "liquidado": 19480675.56,
-    "pago": 17701783.68
+    "liquidado": 19484690.56,
+    "pago": 17726535.39
   }
 }
