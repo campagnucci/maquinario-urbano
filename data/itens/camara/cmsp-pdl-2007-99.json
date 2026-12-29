@@ -3,7 +3,16 @@
     "COMISSÃO DE POLÍTICA URBANA, METROPOLITANA E MEIO AMBIENTE"
   ],
   "chave_splegis": "235943",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:28:08-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma homenagem e não trata de política, compra ou uso de tecnologia pelo poder público, então a palavra-chave 'tecnologia' apareceu por acaso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que concede um prêmio da Câmara ao Centro de Referência em Reúso da Água, na categoria tecnologia. Trata-se de homenagem, sem mudança em serviços, dados ou gastos com tecnologia pela prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:27-03:00",
   "data": "2007-11-06",
   "desfecho": {

@@ -8,7 +8,18 @@
     "CRIS MONTEIRO"
   ],
   "chave_splegis": "406554",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:48:10-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Amplia a vigilância da população ao integrar câmeras privadas à rede de monitoramento do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria incentivos para que empresas liguem suas câmeras de segurança ao City Câmeras, sistema de monitoramento da prefeitura. Empresas que aderirem poderão receber um selo de \"Empresa Amiga da Segurança\".",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-10-14",
   "desfecho": null,

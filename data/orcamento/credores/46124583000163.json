@@ -35,11 +35,11 @@
     "2026": {
       "empenhado": 34670822.58,
       "liquidado": 30790162.53,
-      "pago": 27516690.07,
+      "pago": 28051492.15,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-21T06:47:37-03:00",
+  "atualizado_em": "2026-12-28T16:49:24-03:00",
   "cnpj": "46124583000163",
   "contratos": [
     {
@@ -71,7 +71,7 @@
       "pago": 30138514.69,
       "processo": "6012202200081528",
       "publicacao": "2022-11-09",
-      "reajustes": 899749.2,
+      "reajustes": 1186903.2,
       "tipo": "Termo de Contrato - Serviços",
       "valor_principal": 7109933.04,
       "vigencia": "2027-11-01"
@@ -85,7 +85,7 @@
       "numero": "115/SMSUB/COGEL/2024",
       "objeto": "Contratação de Empresa para Prestação de Serviços Tecnológicos de Sustentação, Manutenção e Evolução do Sistema",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 15854725.72,
+      "pago": 16389527.8,
       "processo": "6012202400118697",
       "publicacao": "2024-08-08",
       "reajustes": 646542.67,
@@ -105,16 +105,16 @@
       "pago": 9324140.83,
       "processo": "6012202200111516",
       "publicacao": "2022-11-12",
-      "reajustes": 287447.36,
+      "reajustes": 379171.76,
       "tipo": "Termo de Contrato - Serviços",
       "valor_principal": 2267998.8,
       "vigencia": "2027-12-15"
     },
     {
-      "aditamentos": 0.0,
+      "aditamentos": 5918354.08,
       "assinatura": "2025-12-22",
       "empenhado": 5083198.37,
-      "liquidado": 3960756.4,
+      "liquidado": 4260359.78,
       "modalidade": "Concorrência",
       "numero": "115/SMSUB/COGEL/2025",
       "objeto": "Contratação de empresa para monitoramento técnico in loco das obras e serviços de infraestrutura urbana realizados por concessionárias e permissionárias nas vias públicas do Município de São Paulo, com apoio de sistema informatizado de otimização que possibilite o registro, o controle e a análise das intervenções, assegurando a conformidade com as normas técnicas e regulamentações municipais vigentes.",
@@ -125,7 +125,7 @@
       "reajustes": 0.0,
       "tipo": "Termo de Contrato - Consórcio",
       "valor_principal": 5918354.08,
-      "vigencia": "2026-12-22"
+      "vigencia": "2027-12-22"
     }
   ],
   "mes": 12,
@@ -227,7 +227,7 @@
       "liquidado": 22169845.87,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Secretaria Municipal das Subprefeituras",
-      "pago": 19692248.38
+      "pago": 20227050.46
     },
     {
       "cod": "1137",
@@ -252,7 +252,7 @@
       "empenhado": 26561019.31,
       "liquidado": 23447953.81,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 20841954.87
+      "pago": 21376756.95
     },
     {
       "cod": "00.1.500.0003",
@@ -268,7 +268,7 @@
       "empenhado": 34670822.58,
       "liquidado": 30790162.53,
       "nome": "Secretaria Municipal das Subprefeituras",
-      "pago": 27516690.07
+      "pago": 28051492.15
     }
   ],
   "primeiro_empenho": "2026-01-20",
@@ -276,12 +276,12 @@
     "empenhado": 25022369.61,
     "empenhos": 14,
     "liquidado": 22169845.87,
-    "pago": 19692248.38
+    "pago": 20227050.46
   },
   "total": {
     "empenhado": 34670822.58,
     "empenhos": 20,
     "liquidado": 30790162.53,
-    "pago": 27516690.07
+    "pago": 28051492.15
   }
 }

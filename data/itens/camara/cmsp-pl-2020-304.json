@@ -4,7 +4,18 @@
     "CLAUDIO FONSECA"
   ],
   "chave_splegis": "357222",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:15-03:00",
+    "etiquetas": [
+      "educação"
+    ],
+    "justificativa": "Trata de tecnologia na educação, mas o texto disponível é só a ementa, então o alcance real do programa ainda não dá para medir.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria um programa municipal chamado Computador para Educação. Pelo título, ele trata de levar computadores às escolas públicas, mas o texto completo não foi disponibilizado.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-05-08",
   "desfecho": null,
@@ -19,12 +30,16 @@
   "historico": true,
   "id": "cmsp-pl-2020-304",
   "orgao_autor": "Aurélio Nomura, Claudio Fonseca",
+  "original": {
+    "texto": "DISPÕE SOBRE O PROGRAMA COMPUTADOR PARA EDUCAÇÃO, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE O PROGRAMA COMPUTADOR PARA EDUCAÇÃO, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 304/2020",
   "status": "1ª votação",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE O PROGRAMA COMPUTADOR PARA EDUCAÇÃO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre o Programa Computador para Educação, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE O PROGRAMA COMPUTADOR PARA EDUCAÇÃO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre o Programa Computador para Educação, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0304-2020.pdf",
   "valor": null,

@@ -3,7 +3,19 @@
     "RICARDO TEIXEIRA"
   ],
   "chave_splegis": "464356",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:45:50-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "educação"
+    ],
+    "justificativa": "Cria uma regra municipal que amplia a vigilância de crianças e adolescentes em todas as escolas, com impacto direto sobre dados e imagens pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe obrigar a instalação de câmeras de monitoramento em todas as escolas da cidade, públicas e particulares. Isso amplia a vigilância sobre estudantes e exige que a prefeitura regule o uso dessas imagens.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:52-03:00",
   "data": "2023-12-14",
   "desfecho": {

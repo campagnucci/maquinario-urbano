@@ -3,7 +3,16 @@
     "CELSO JATENE"
   ],
   "chave_splegis": "211744",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:29:49-03:00",
+    "etiquetas": [],
+    "justificativa": "O radar aparece só como cenário de uma regra de multas de trânsito, sem componente de dados, vigilância ou compra de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto de lei que propõe dispensar ambulâncias de multas registradas por radares eletrônicos na cidade de São Paulo. Trata de regra de trânsito e não de dados, vigilância ou uso de tecnologia pela prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:36-03:00",
   "data": "2005-06-30",
   "desfecho": null,

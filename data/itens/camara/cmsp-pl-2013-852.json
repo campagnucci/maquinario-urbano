@@ -3,7 +3,16 @@
     "PROFESSOR TONINHO VESPOLI"
   ],
   "chave_splegis": "306078",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:52:59-03:00",
+    "etiquetas": [],
+    "justificativa": "A tecnologia aparece só como cenário do transporte, e o texto não cria nem altera sistemas, dados ou compras de tecnologia pela prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto de lei que cria o bilhete único para crianças e adolescentes no transporte público de São Paulo. O texto trata de tarifa e não menciona sistemas, dados ou tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-11-28",
   "desfecho": {
@@ -22,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2013-852",
   "orgao_autor": "Professor Toninho Vespoli",
+  "original": {
+    "texto": "INSTITUI O BILHETE ÚNICO PARA CRIANÇAS E ADOLESCENTES NO MUNICÍPIO DE SÃO PAULO.",
+    "titulo": "INSTITUI O BILHETE ÚNICO PARA CRIANÇAS E ADOLESCENTES NO MUNICÍPIO DE SÃO PAULO."
+  },
   "referencia": "PL 852/2013",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "INSTITUI O BILHETE ÚNICO PARA CRIANÇAS E ADOLESCENTES NO MUNICÍPIO DE SÃO PAULO.",
+  "texto": "Institui o bilhete único para crianças e adolescentes no Município de São Paulo.",
   "tipo": "pl",
-  "titulo": "INSTITUI O BILHETE ÚNICO PARA CRIANÇAS E ADOLESCENTES NO MUNICÍPIO DE SÃO PAULO.",
+  "titulo": "Institui o bilhete único para crianças e adolescentes no Município de São Paulo.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0852-2013.pdf",
   "valor": null

@@ -4,7 +4,19 @@
     "POLICE"
   ],
   "chave_splegis": "269127",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:25:21-03:00",
+    "etiquetas": [
+      "educação",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Define uma política de uso de tecnologia pelo poder público na rede municipal de ensino, mas com efeito limitado e sem detalhes operacionais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Projeto de lei que propõe um programa para levar educação tecnológica e inclusão digital às escolas municipais públicas de São Paulo. O texto enviado é breve e não detalha como a proposta funcionaria.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2010-06-23",
   "desfecho": {

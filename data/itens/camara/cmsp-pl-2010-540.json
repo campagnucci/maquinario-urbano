@@ -3,7 +3,18 @@
     "DALTON SILVANO"
   ],
   "chave_splegis": "272425",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:24:57-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Cria vigilância por câmeras em equipamentos públicos, o que é um efeito real, ainda que limitado a cemitérios.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe instalar câmeras de vigilância em todos os cemitérios municipais de São Paulo. A medida amplia o monitoramento de imagens em espaços públicos da cidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2010-11-23",
   "desfecho": {

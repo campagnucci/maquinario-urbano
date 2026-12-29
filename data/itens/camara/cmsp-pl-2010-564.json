@@ -3,7 +3,16 @@
     "NOEMI NONATO"
   ],
   "chave_splegis": "272476",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:24:48-03:00",
+    "etiquetas": [],
+    "justificativa": "A tecnologia aparece só como equipamento de segurança exigido de edifícios privados, sem vigilância, dados pessoais ou uso ou compra pelo poder público, então não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto de lei que obriga prédios a instalar sensores em portões eletrônicos de garagem, para que o portão pare ao detectar um obstáculo. Trata de segurança física, sem coleta de dados nem uso de tecnologia pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2010-12-08",
   "desfecho": {

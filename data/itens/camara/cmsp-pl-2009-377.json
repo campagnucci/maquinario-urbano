@@ -3,7 +3,18 @@
     "ELISEU GABRIEL"
   ],
   "chave_splegis": "258830",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:26:39-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Um conselho que orienta a política de tecnologia da prefeitura muda o modo como a cidade decide sobre o tema, mas o efeito direto sobre os moradores tende a ser limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A proposta cria um conselho para discutir e orientar as políticas de ciência e inovação da cidade. O texto ainda não detalha quem participa nem quais poderes o grupo teria.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:05-03:00",
   "data": "2009-06-02",
   "desfecho": {

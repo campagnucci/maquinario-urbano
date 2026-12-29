@@ -3,7 +3,16 @@
     "JAMIL MURAD"
   ],
   "chave_splegis": "280954",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:24:12-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata de vigilância sanitária, um tema de rotina que aparece na peneira por palavra-chave e não envolve tecnologia, dados pessoais ou compras de TI.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto muda a regra de inscrição anual de produtos no cadastro municipal de vigilância em saúde. Trata de controle sanitário, sem uso de tecnologia pela prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:54-03:00",
   "data": "2011-08-23",
   "desfecho": {

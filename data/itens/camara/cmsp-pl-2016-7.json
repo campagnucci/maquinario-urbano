@@ -3,7 +3,18 @@
     "ALFREDINHO"
   ],
   "chave_splegis": "314601",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:55-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "O projeto cria uma política municipal de conectividade pública, ainda que com alcance geográfico restrito.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe criar um programa de internet móvel gratuita, o Wi-Fi EcoOnline, na região do Polo de Ecoturismo de São Paulo. O efeito é limitado a essa área, mas trata de acesso público à internet.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:54-03:00",
   "data": "2016-01-15",
   "desfecho": null,
@@ -19,12 +30,16 @@
   "historico": true,
   "id": "cmsp-pl-2016-7",
   "orgao_autor": "Alfredinho",
+  "original": {
+    "texto": "CRIA O PROGRAMA DE INTERNET MÓVEL WI-FI ECOONLINE NO ÂMBITO DO POLO DE ECOTURISMO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "CRIA O PROGRAMA DE INTERNET MÓVEL WI-FI ECOONLINE NO ÂMBITO DO POLO DE ECOTURISMO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 7/2016",
   "status": "sem desfecho registrado",
   "subtipo": "Projeto de Lei",
-  "texto": "CRIA O PROGRAMA DE INTERNET MÓVEL WI-FI ECOONLINE NO ÂMBITO DO POLO DE ECOTURISMO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Cria o programa de internet móvel Wi-Fi EcoOnline no âmbito do Polo de Ecoturismo de São Paulo e dá outras providências.",
   "tipo": "pl",
-  "titulo": "CRIA O PROGRAMA DE INTERNET MÓVEL WI-FI ECOONLINE NO ÂMBITO DO POLO DE ECOTURISMO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Cria o programa de internet móvel Wi-Fi EcoOnline no âmbito do Polo de Ecoturismo de São Paulo e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0007-2016.pdf",
   "valor": null

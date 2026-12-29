@@ -3,7 +3,16 @@
     "JAMIL MURAD"
   ],
   "chave_splegis": "317042",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:30-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave 'mídias digitais' aparece, mas o projeto é de fomento à produção de conteúdo, sem regra sobre tecnologia, dados ou uso de sistemas pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Propõe uma política municipal para apoiar veículos de mídia local e quem produz conteúdo para internet. Trata de incentivo cultural e de comunicação, sem mexer em tecnologia, dados ou serviços públicos digitais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:55-03:00",
   "data": "2016-08-10",
   "desfecho": {
@@ -22,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2016-432",
   "orgao_autor": "Jamil Murad",
+  "original": {
+    "texto": "DISPÕE SOBRE POLÍTICA MUNICIPAL DE INCENTIVO E FOMENTO ÀS MÍDIAS LOCAIS E PRODUTORES DE CONTEÚDO DE MÍDIAS DIGITAIS NO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE POLÍTICA MUNICIPAL DE INCENTIVO E FOMENTO ÀS MÍDIAS LOCAIS E PRODUTORES DE CONTEÚDO DE MÍDIAS DIGITAIS NO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 432/2016",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE POLÍTICA MUNICIPAL DE INCENTIVO E FOMENTO ÀS MÍDIAS LOCAIS E PRODUTORES DE CONTEÚDO DE MÍDIAS DIGITAIS NO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre política municipal de incentivo e fomento às mídias locais e produtores de conteúdo de mídias digitais no Município de São Paulo e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE POLÍTICA MUNICIPAL DE INCENTIVO E FOMENTO ÀS MÍDIAS LOCAIS E PRODUTORES DE CONTEÚDO DE MÍDIAS DIGITAIS NO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre política municipal de incentivo e fomento às mídias locais e produtores de conteúdo de mídias digitais no Município de São Paulo e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0432-2016.pdf",
   "valor": null

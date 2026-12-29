@@ -8,7 +8,19 @@
     "PROFESSOR TONINHO VESPOLI"
   ],
   "chave_splegis": "276692",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:24:28-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Cria uma nova política municipal de conectividade, o que muda as regras de acesso à internet na cidade, mas o texto disponível é apenas o título.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Projeto de lei que cria um programa para ampliar o acesso à internet para moradores de São Paulo. O texto disponível é só o título, então os detalhes de funcionamento ainda não aparecem.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:54-03:00",
   "data": "2011-04-12",
   "desfecho": null,

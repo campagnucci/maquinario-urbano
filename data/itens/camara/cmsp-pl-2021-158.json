@@ -4,7 +4,18 @@
     "DELEGADO PALUMBO"
   ],
   "chave_splegis": "390243",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:49:15-03:00",
+    "etiquetas": [
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Regula como plataformas de transporte por aplicativo tratam motoristas em suspensões e exclusões, o que afeta diretamente quem trabalha por essas plataformas na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Projeto que obriga as empresas de aplicativos de transporte a avisar os motoristas cadastrados quando eles forem suspensos ou excluídos da plataforma. A medida busca dar aos motoristas ciência e chance de entender e contestar a decisão.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-03-15",
   "desfecho": {

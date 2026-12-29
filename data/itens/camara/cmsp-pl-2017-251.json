@@ -3,7 +3,16 @@
     "RICARDO TEIXEIRA"
   ],
   "chave_splegis": "331186",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:56-03:00",
+    "etiquetas": [],
+    "justificativa": "O aplicativo serve apenas como critério para identificar os veículos, e a tecnologia não é o objeto da regra, então o item não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto permite suspender o rodízio de veículos de motoristas cadastrados em aplicativos de transporte nos dias de greve ou paralisação do transporte público. A medida trata de trânsito e não cria regras sobre dados, plataformas ou tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-04-18",
   "desfecho": {
@@ -22,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2017-251",
   "orgao_autor": "Ricardo Teixeira",
+  "original": {
+    "texto": "DISPÕE SOBRE A AUTORIZAÇÃO DA SUSPENSÃO DE RODÍZIO DOS VEÍCULOS CADASTRADOS NOS APLICATIVOS DE TRANSPORTE INDIVIDUAL DE PASSAGEIROS NOS DIAS DE PARALISAÇÃO DO SISTEMA DE TRANSPORTE PÚBLICO, EM SITUAÇÕES DE GREVE E DURANTE O RODÍZIO MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE A AUTORIZAÇÃO DA SUSPENSÃO DE RODÍZIO DOS VEÍCULOS CADASTRADOS NOS APLICATIVOS DE TRANSPORTE INDIVIDUAL DE PASSAGEIROS NOS DIAS DE PARALISAÇÃO DO SISTEMA DE TRANSPORTE PÚBLICO, EM SITUAÇÕES DE GREVE E DURANTE O RODÍZIO MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 251/2017",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A AUTORIZAÇÃO DA SUSPENSÃO DE RODÍZIO DOS VEÍCULOS CADASTRADOS NOS APLICATIVOS DE TRANSPORTE INDIVIDUAL DE PASSAGEIROS NOS DIAS DE PARALISAÇÃO DO SISTEMA DE TRANSPORTE PÚBLICO, EM SITUAÇÕES DE GREVE E DURANTE O RODÍZIO MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre a autorização da suspensão de rodízio dos veículos cadastrados nos aplicativos de transporte individual de passageiros nos dias de paralisação do sistema de transporte público, em situações de greve e durante o rodízio municipal e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A AUTORIZAÇÃO DA SUSPENSÃO DE RODÍZIO DOS VEÍCULOS CADASTRADOS NOS APLICATIVOS DE TRANSPORTE INDIVIDUAL DE PASSAGEIROS NOS DIAS DE PARALISAÇÃO DO SISTEMA DE TRANSPORTE PÚBLICO, EM SITUAÇÕES DE GREVE E DURANTE O RODÍZIO MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre a autorização da suspensão de rodízio dos veículos cadastrados nos aplicativos de transporte individual de passageiros nos dias de paralisação do sistema de transporte público, em situações de greve e durante o rodízio municipal e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0251-2017.pdf",
   "valor": null

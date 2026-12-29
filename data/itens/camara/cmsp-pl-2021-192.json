@@ -3,7 +3,18 @@
     "RICARDO TEIXEIRA"
   ],
   "chave_splegis": "391551",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:49:10-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Cria um novo uso das câmeras da cidade para vigiar e multar moradores, o que muda a forma como o poder público fiscaliza e trata imagens das pessoas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto permite que as câmeras da CET, da Polícia Militar e da GCM sejam usadas para flagrar e multar quem joga lixo irregularmente na cidade. Isso amplia o uso de câmeras públicas para fiscalizar o dia a dia da população.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-04-05",
   "desfecho": {

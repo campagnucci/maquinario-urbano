@@ -5,7 +5,19 @@
     "ERIKA HILTON"
   ],
   "chave_splegis": "359133",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:08-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "educação"
+    ],
+    "justificativa": "Projeto de lei que cria política municipal de conectividade para a rede pública de ensino, o que muda direitos e serviços de estudantes e professores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe dar acesso gratuito à internet de banda larga a professores e alunos da rede pública municipal de São Paulo. A medida mudaria a forma como a prefeitura oferece conexão para quem estuda e ensina nas escolas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-06-26",
   "desfecho": null,
@@ -21,12 +33,16 @@
   "historico": true,
   "id": "cmsp-pl-2020-395",
   "orgao_autor": "Juliana Cardoso, Professor Toninho Vespoli, Erika Hilton",
+  "original": {
+    "texto": "“DISPÕE SOBRE O ACESSO GRATUITO DE INTERNET BANDA LARGA POR PROFESSORES E ALUNOS DA REDE PÚBLICA DO MUNICÍPIO DE SÃO PAULO”.",
+    "titulo": "“DISPÕE SOBRE O ACESSO GRATUITO DE INTERNET BANDA LARGA POR PROFESSORES E ALUNOS DA REDE PÚBLICA DO MUNICÍPIO DE SÃO PAULO”."
+  },
   "referencia": "PL 395/2020",
   "status": "sem desfecho registrado",
   "subtipo": "Projeto de Lei",
-  "texto": "“DISPÕE SOBRE O ACESSO GRATUITO DE INTERNET BANDA LARGA POR PROFESSORES E ALUNOS DA REDE PÚBLICA DO MUNICÍPIO DE SÃO PAULO”.",
+  "texto": "“dispõe sobre o acesso gratuito de internet banda larga por professores e alunos da rede pública do município de são paulo”.",
   "tipo": "pl",
-  "titulo": "“DISPÕE SOBRE O ACESSO GRATUITO DE INTERNET BANDA LARGA POR PROFESSORES E ALUNOS DA REDE PÚBLICA DO MUNICÍPIO DE SÃO PAULO”.",
+  "titulo": "“dispõe sobre o acesso gratuito de internet banda larga por professores e alunos da rede pública do município de são paulo”.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0395-2020.pdf",
   "valor": null

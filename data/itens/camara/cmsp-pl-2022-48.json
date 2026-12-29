@@ -3,7 +3,18 @@
     "RUBINHO NUNES"
   ],
   "chave_splegis": "414892",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:48:00-03:00",
+    "etiquetas": [
+      "mobilidade e apps"
+    ],
+    "justificativa": "Regula um serviço de mobilidade operado por aplicativos e plataformas, o que muda a forma como a prefeitura controla e usa essas plataformas no espaço público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria regras para o aluguel compartilhado de bicicletas, patinetes e outros equipamentos elétricos nas ruas e calçadas de São Paulo. Serviços desse tipo costumam funcionar por aplicativo, então as regras afetam quem usa e como a prefeitura fiscaliza.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:55-03:00",
   "data": "2022-02-11",
   "desfecho": null,

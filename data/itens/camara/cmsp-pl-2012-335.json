@@ -3,7 +3,16 @@
     "ARSELINO TATTO"
   ],
   "chave_splegis": "297929",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:23:27-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave aparece por acaso: o projeto cuida de transporte de servidores de vigilância epidemiológica, sem componente tecnológico nem uso de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto de lei sobre a contratação de empresas para transportar servidores da Coordenação de Vigilância em Saúde (COVISA). Trata de transporte de pessoal, não de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:44-03:00",
   "data": "2012-08-07",
   "desfecho": {

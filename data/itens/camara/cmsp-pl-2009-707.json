@@ -4,7 +4,16 @@
     "MARA GABRILLI"
   ],
   "chave_splegis": "263250",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:26:08-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata de segurança hidráulica de piscinas, sem componente tecnológico nem uso, compra ou regulação de tecnologia pela prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto de lei de 2009 que obriga o cumprimento de normas de segurança para a construção e a manutenção da circulação e do tratamento da água de piscinas. Não envolve tecnologia, dados ou serviços digitais do poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:05-03:00",
   "data": "2009-11-05",
   "desfecho": {

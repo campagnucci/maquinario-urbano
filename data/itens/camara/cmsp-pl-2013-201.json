@@ -4,7 +4,18 @@
     "JANAÍNA LIMA"
   ],
   "chave_splegis": "300940",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:54:07-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de uma iniciativa da prefeitura para desenvolver aplicativos que podem atender o público, com efeito real mas limitado e pouco detalhado no texto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe um concurso municipal para criar aplicativos de celular voltados à cidade. O texto não detalha quais serviços os apps atenderiam nem como o concurso funcionaria.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-04-08",
   "desfecho": null,
@@ -19,12 +30,16 @@
   "historico": true,
   "id": "cmsp-pl-2013-201",
   "orgao_autor": "Eduardo Tuma, Janaína Lima",
+  "original": {
+    "texto": "DISPÕE SOBRE A CRIAÇÃO DO CONCURSO \"SP APPS\", E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE A CRIAÇÃO DO CONCURSO \"SP APPS\", E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 201/2013",
   "status": "1ª votação",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A CRIAÇÃO DO CONCURSO \"SP APPS\", E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre a criação do concurso \"SP Apps\", e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A CRIAÇÃO DO CONCURSO \"SP APPS\", E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre a criação do concurso \"SP Apps\", e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0201-2013.pdf",
   "valor": null,

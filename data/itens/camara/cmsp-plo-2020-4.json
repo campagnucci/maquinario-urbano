@@ -3,7 +3,19 @@
     "BRUNO COVAS"
   ],
   "chave_splegis": "369467",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:49:56-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Muda a regra constitucional municipal sobre tecnologia e conectividade, o que afeta o acesso de todos os moradores aos serviços digitais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe incluir na Lei Orgânica do Município a obrigação de levar acesso à internet a toda a população de São Paulo. Prevê manter e melhorar as redes de dados e adotar novas tecnologias da informação na cidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-10-16",
   "desfecho": null,

@@ -3,7 +3,20 @@
     "PATRÍCIA BEZERRA"
   ],
   "chave_splegis": "346796",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:56-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Muda regras sobre vigilância da população pelo poder público, o que afeta diretamente privacidade e direitos de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe regras para o uso de câmeras de vigilância e drones pelos órgãos públicos de São Paulo. A ideia é proteger os direitos das pessoas filmadas e dar transparência sobre essas imagens.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:45-03:00",
   "data": "2018-04-10",
   "desfecho": null,
@@ -18,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2018-151",
   "orgao_autor": "Patrícia Bezerra",
+  "original": {
+    "texto": "DISPÕE SOBRE DIRETRIZES DE PROTEÇÃO E TRANSPARÊNCIA VISANDO GARANTIR DIREITOS NO USO DE VIDEOMONITORAMENTO E DE VEÍCULOS AÉREOS NÃO TRIPULADOS PELOS ÓRGÃOS PÚBLICOS NA CIDADE DE SÃO PAULO E OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE DIRETRIZES DE PROTEÇÃO E TRANSPARÊNCIA VISANDO GARANTIR DIREITOS NO USO DE VIDEOMONITORAMENTO E DE VEÍCULOS AÉREOS NÃO TRIPULADOS PELOS ÓRGÃOS PÚBLICOS NA CIDADE DE SÃO PAULO E OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 151/2018",
   "status": "1ª votação",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE DIRETRIZES DE PROTEÇÃO E TRANSPARÊNCIA VISANDO GARANTIR DIREITOS NO USO DE VIDEOMONITORAMENTO E DE VEÍCULOS AÉREOS NÃO TRIPULADOS PELOS ÓRGÃOS PÚBLICOS NA CIDADE DE SÃO PAULO E OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre diretrizes de proteção e transparência visando garantir direitos no uso de videomonitoramento e de veículos aéreos não tripulados pelos órgãos públicos na cidade de São Paulo e outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE DIRETRIZES DE PROTEÇÃO E TRANSPARÊNCIA VISANDO GARANTIR DIREITOS NO USO DE VIDEOMONITORAMENTO E DE VEÍCULOS AÉREOS NÃO TRIPULADOS PELOS ÓRGÃOS PÚBLICOS NA CIDADE DE SÃO PAULO E OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre diretrizes de proteção e transparência visando garantir direitos no uso de videomonitoramento e de veículos aéreos não tripulados pelos órgãos públicos na cidade de São Paulo e outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0151-2018.pdf",
   "valor": null,

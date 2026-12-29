@@ -3,7 +3,18 @@
     "ANTONIO DONATO"
   ],
   "chave_splegis": "241125",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:28:03-03:00",
+    "etiquetas": [
+      "mobilidade e apps"
+    ],
+    "justificativa": "Trata de como o sistema eletrônico de bilhetagem organiza o acesso da população a um serviço público, o que o torna relevante para o radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe regras para cobrar a passagem de ônibus, metrô e trem aos domingos e feriados usando o Bilhete Único, o cartão eletrônico de transporte. A mudança afeta quem usa o sistema de transporte nesses dias.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:21-03:00",
   "data": "2008-03-11",
   "desfecho": {

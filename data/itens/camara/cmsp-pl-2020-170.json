@@ -3,7 +3,18 @@
     "JANAÍNA LIMA"
   ],
   "chave_splegis": "356244",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:35-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Cria uma regra nova sobre o uso de tecnologia para atendimento médico feito pela prefeitura, o que afeta diretamente o acesso da população aos serviços de saúde.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Projeto que autoriza médicos da rede pública municipal de saúde a atender pacientes por telemedicina, ou seja, por meios remotos, durante um período determinado. Muda a forma como o atendimento de saúde pode ser feito na cidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-03-20",
   "desfecho": {
@@ -22,12 +33,16 @@
   "historico": true,
   "id": "cmsp-pl-2020-170",
   "orgao_autor": "Janaína Lima",
+  "original": {
+    "texto": "AUTORIZA A PRÁTICA DE TELEMEDICINA PELOS MÉDICOS DA REDE PÚBLICA MUNICIPAL DE SAÚDE NO PERÍODO QUE ESPECIFICA",
+    "titulo": "AUTORIZA A PRÁTICA DE TELEMEDICINA PELOS MÉDICOS DA REDE PÚBLICA MUNICIPAL DE SAÚDE NO PERÍODO QUE ESPECIFICA"
+  },
   "referencia": "PL 170/2020",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "AUTORIZA A PRÁTICA DE TELEMEDICINA PELOS MÉDICOS DA REDE PÚBLICA MUNICIPAL DE SAÚDE NO PERÍODO QUE ESPECIFICA",
+  "texto": "Autoriza a prática de telemedicina pelos médicos da Rede Pública Municipal de Saúde no período que especifica",
   "tipo": "pl",
-  "titulo": "AUTORIZA A PRÁTICA DE TELEMEDICINA PELOS MÉDICOS DA REDE PÚBLICA MUNICIPAL DE SAÚDE NO PERÍODO QUE ESPECIFICA",
+  "titulo": "Autoriza a prática de telemedicina pelos médicos da Rede Pública Municipal de Saúde no período que especifica",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0170-2020.pdf",
   "valor": null

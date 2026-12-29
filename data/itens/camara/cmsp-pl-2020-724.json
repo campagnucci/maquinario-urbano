@@ -3,7 +3,19 @@
     "OTA"
   ],
   "chave_splegis": "371099",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:49:53-03:00",
+    "etiquetas": [
+      "educação",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Política municipal de tecnologia que cria treinamento digital para idosos, com efeito real mas limitado ao público atendido.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe um programa municipal que ensina informática básica a pessoas idosas, com apoio de jovens aprendizes. A ideia é ajudar quem tem dificuldade com serviços e ferramentas digitais a usar a tecnologia no dia a dia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-11-12",
   "desfecho": {

@@ -3,7 +3,19 @@
     "GILBERTO NASCIMENTO"
   ],
   "chave_splegis": "365013",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:50:33-03:00",
+    "etiquetas": [
+      "educação",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Trata de uma política pública de tecnologia na educação municipal, com efeito real sobre alunos, mas de alcance limitado e sem sinais de vigilância ou tratamento de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe medidas de emergência para que estudantes da rede municipal paulistana tenham acesso a equipamentos e recursos digitais para estudar. O texto disponível é só a ementa, então os detalhes sobre quem recebe e como funcionaria ainda precisam ser verificados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-08-25",
   "desfecho": null,
@@ -18,12 +30,16 @@
   "historico": true,
   "id": "cmsp-pl-2020-538",
   "orgao_autor": "Gilberto Nascimento",
+  "original": {
+    "texto": "“ESTABELECE MEDIDAS EMERGENCIAIS PARA GARANTIA DE ACESSO AOS RECURSOS TECNOLÓGICOS A ALUNOS DA REDE MUNICIPAL DE ENSINO, NO ÂMBITO DA CIDADE DE SÃO PAULO, NAS CONDIÇÕES QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.”",
+    "titulo": "“ESTABELECE MEDIDAS EMERGENCIAIS PARA GARANTIA DE ACESSO AOS RECURSOS TECNOLÓGICOS A ALUNOS DA REDE MUNICIPAL DE ENSINO, NO ÂMBITO DA CIDADE DE SÃO PAULO, NAS CONDIÇÕES QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.”"
+  },
   "referencia": "PL 538/2020",
   "status": "sem desfecho registrado",
   "subtipo": "Projeto de Lei",
-  "texto": "“ESTABELECE MEDIDAS EMERGENCIAIS PARA GARANTIA DE ACESSO AOS RECURSOS TECNOLÓGICOS A ALUNOS DA REDE MUNICIPAL DE ENSINO, NO ÂMBITO DA CIDADE DE SÃO PAULO, NAS CONDIÇÕES QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.”",
+  "texto": "“estabelece medidas emergenciais para garantia de acesso aos recursos tecnológicos a alunos da rede municipal de ensino, no âmbito da cidade de são paulo, nas condições que especifica e dá outras providências.”",
   "tipo": "pl",
-  "titulo": "“ESTABELECE MEDIDAS EMERGENCIAIS PARA GARANTIA DE ACESSO AOS RECURSOS TECNOLÓGICOS A ALUNOS DA REDE MUNICIPAL DE ENSINO, NO ÂMBITO DA CIDADE DE SÃO PAULO, NAS CONDIÇÕES QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.”",
+  "titulo": "“estabelece medidas emergenciais para garantia de acesso aos recursos tecnológicos a alunos da rede municipal de ensino, no âmbito da cidade de são paulo, nas condições que especifica e dá outras providências.”",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0538-2020.pdf",
   "valor": null

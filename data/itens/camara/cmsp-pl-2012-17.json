@@ -3,7 +3,18 @@
     "DALTON SILVANO"
   ],
   "chave_splegis": "289209",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:23:55-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Cria vigilância por câmeras sobre a população usuária do transporte coletivo, o que muda diretamente a privacidade de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga a instalação de câmeras de vigilância nos ônibus públicos de São Paulo. Na prática, passam a ser gravadas as imagens de quem usa o transporte todos os dias.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:44-03:00",
   "data": "2012-01-24",
   "desfecho": {

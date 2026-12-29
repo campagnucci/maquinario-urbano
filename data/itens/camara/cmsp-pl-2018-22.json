@@ -3,7 +3,19 @@
     "ALESSANDRO GUEDES"
   ],
   "chave_splegis": "345975",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:10-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Muda uma regra sobre o uso de câmeras pelo poder público para fiscalizar pessoas, o que interessa diretamente ao observatório.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto proíbe que a prefeitura multe motoristas com base em câmeras de videomonitoramento. Ele mexe em como a cidade usa imagens para fiscalizar o trânsito.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:45-03:00",
   "data": "2018-02-06",
   "desfecho": null,
@@ -18,12 +30,16 @@
   "historico": true,
   "id": "cmsp-pl-2018-22",
   "orgao_autor": "Alessandro Guedes",
+  "original": {
+    "texto": "DISPÕE SOBRE A PROIBIÇÃO DE AUTUAÇÃO DE TRÂNSITO POR VIDEOMONITORAMENTO NO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE A PROIBIÇÃO DE AUTUAÇÃO DE TRÂNSITO POR VIDEOMONITORAMENTO NO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 22/2018",
   "status": "1ª votação",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A PROIBIÇÃO DE AUTUAÇÃO DE TRÂNSITO POR VIDEOMONITORAMENTO NO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre a proibição de autuação de trânsito por videomonitoramento no Município de São Paulo, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A PROIBIÇÃO DE AUTUAÇÃO DE TRÂNSITO POR VIDEOMONITORAMENTO NO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre a proibição de autuação de trânsito por videomonitoramento no Município de São Paulo, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0022-2018.pdf",
   "valor": null,

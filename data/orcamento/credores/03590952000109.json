@@ -33,13 +33,13 @@
       "pago_restos": 0.0
     },
     "2026": {
-      "empenhado": 182195828.12,
+      "empenhado": 182027800.29,
       "liquidado": 170586065.98,
       "pago": 158136299.04,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-21T06:45:56-03:00",
+  "atualizado_em": "2026-12-28T16:48:21-03:00",
   "cnpj": "03590952000109",
   "contratos": [
     {
@@ -62,7 +62,7 @@
     {
       "aditamentos": 252227297.88,
       "assinatura": "2022-05-20",
-      "empenhado": 271703083.01,
+      "empenhado": 271535055.18,
       "liquidado": 260093320.87,
       "modalidade": "Pregão",
       "numero": "065/2022",
@@ -130,7 +130,7 @@
     },
     {
       "descricao": "SMS/TI - SERVIÇOS TÉCNICOS ESPECIALIZADO. DE PLANEJAMENTO, DESENVOLVIMENTO, MANUTENÇÃO EVOLUTIVA,IMPLANTAÇÃO, TREINAMENTO, SUPORTE, APOIO À GESTÃO DE OPERAÇÃO DE SISTEMA IMPLANTADO. - PERÍODO DE: 21/10 a 31/12/2026. – 4.3ª PRORROGAÇÃO",
-      "empenhado": 12064316.76,
+      "empenhado": 11935734.09,
       "empenhos": 2,
       "orgaos": [
         "Fundo Municipal de Saúde"
@@ -180,7 +180,7 @@
   "por_acao": [
     {
       "cod": "2171",
-      "empenhado": 182195828.12,
+      "empenhado": 182027800.29,
       "liquidado": 170586065.98,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Saúde",
@@ -190,7 +190,7 @@
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
-      "empenhado": 182195828.12,
+      "empenhado": 182027800.29,
       "liquidado": 170586065.98,
       "nome": "Recursos não vinculados de Impostos",
       "pago": 158136299.04
@@ -199,7 +199,7 @@
   "por_orgao": [
     {
       "cod": "84",
-      "empenhado": 182195828.12,
+      "empenhado": 182027800.29,
       "liquidado": 170586065.98,
       "nome": "Fundo Municipal de Saúde",
       "pago": 158136299.04
@@ -207,13 +207,13 @@
   ],
   "primeiro_empenho": "2026-01-23",
   "tecnologia": {
-    "empenhado": 182195828.12,
+    "empenhado": 182027800.29,
     "empenhos": 20,
     "liquidado": 170586065.98,
     "pago": 158136299.04
   },
   "total": {
-    "empenhado": 182195828.12,
+    "empenhado": 182027800.29,
     "empenhos": 20,
     "liquidado": 170586065.98,
     "pago": 158136299.04

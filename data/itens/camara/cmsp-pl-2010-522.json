@@ -3,7 +3,19 @@
     "MARTA COSTA"
   ],
   "chave_splegis": "271836",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:25:01-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Trata da transparência sobre equipamentos de fiscalização eletrônica usados pelo poder público, mas com efeito limitado, pois não envolve dados pessoais nem sistemas novos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Projeto que obriga a prefeitura a divulgar onde ficam os radares de velocidade, fixos ou móveis, no Diário Oficial e na internet. Ajuda motoristas e cidadãos a saber onde a cidade usa equipamentos de fiscalização automática.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2010-11-16",
   "desfecho": null,

@@ -4,7 +4,16 @@
     "LUNA ZARATTINI"
   ],
   "chave_splegis": "355240",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:51-03:00",
+    "etiquetas": [],
+    "justificativa": "A tecnologia aparece só como meio de transporte e não há componente digital, de dados ou de compra pública de tecnologia, então o item não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto autoriza a criação de áreas próprias para estacionar patinetes e bicicletas em pontos de ônibus movimentados. Trata-se de infraestrutura física de mobilidade, sem uso de dados, sistemas ou tecnologia pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-12-19",
   "desfecho": null,
@@ -19,12 +28,16 @@
   "historico": true,
   "id": "cmsp-pl-2019-858",
   "orgao_autor": "Senival Moura, Luna Zarattini",
+  "original": {
+    "texto": "AUTORIZA A CONSTRUÇÃO E INSTALAÇÃO DE BOLSÕES PARA PATINETES E BICICLETAS NOS PONTOS DE ÔNIBUS DE GRANDE CIRCULAÇÃO DE PESSOAS.",
+    "titulo": "AUTORIZA A CONSTRUÇÃO E INSTALAÇÃO DE BOLSÕES PARA PATINETES E BICICLETAS NOS PONTOS DE ÔNIBUS DE GRANDE CIRCULAÇÃO DE PESSOAS."
+  },
   "referencia": "PL 858/2019",
   "status": "sem desfecho registrado",
   "subtipo": "Projeto de Lei",
-  "texto": "AUTORIZA A CONSTRUÇÃO E INSTALAÇÃO DE BOLSÕES PARA PATINETES E BICICLETAS NOS PONTOS DE ÔNIBUS DE GRANDE CIRCULAÇÃO DE PESSOAS.",
+  "texto": "Autoriza a construção e instalação de bolsões para patinetes e bicicletas nos pontos de ônibus de grande circulação de pessoas.",
   "tipo": "pl",
-  "titulo": "AUTORIZA A CONSTRUÇÃO E INSTALAÇÃO DE BOLSÕES PARA PATINETES E BICICLETAS NOS PONTOS DE ÔNIBUS DE GRANDE CIRCULAÇÃO DE PESSOAS.",
+  "titulo": "Autoriza a construção e instalação de bolsões para patinetes e bicicletas nos pontos de ônibus de grande circulação de pessoas.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0858-2019.pdf",
   "valor": null

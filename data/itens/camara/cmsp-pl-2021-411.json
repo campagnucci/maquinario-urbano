@@ -3,7 +3,18 @@
     "MARLON LUZ"
   ],
   "chave_splegis": "397543",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:48:45-03:00",
+    "etiquetas": [
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Regula diretamente o trabalho e a atividade de plataformas digitais de entrega, um tema central do observatório, mas com efeito limitado a um setor específico.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria regras para empresas que intermediam entregas de mercadorias e pequenas cargas feitas por aplicativos ou plataformas digitais na cidade. Ele define as condições para que essas plataformas possam funcionar legalmente em São Paulo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-06-23",
   "desfecho": null,

@@ -3,7 +3,18 @@
     "OTA"
   ],
   "chave_splegis": "304585",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:53:06-03:00",
+    "etiquetas": [
+      "mobilidade e apps"
+    ],
+    "justificativa": "Trata das regras de acesso a um sistema eletrônico de transporte que atende o público, embora o alcance da mudança seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que a segunda via do Bilhete Único, o cartão de transporte, seja gratuita quando o cartão for roubado, furtado, perdido ou extraviado. A medida afeta quem usa o transporte público e precisa repor o cartão eletrônico.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-09-24",
   "desfecho": null,
@@ -18,12 +29,16 @@
   "historico": true,
   "id": "cmsp-pl-2013-677",
   "orgao_autor": "Ota",
+  "original": {
+    "texto": "DISPÕE SOBRE A GRATUIDADE NA EXPEDIÇÃO DA SEGUNDA VIA DO BILHETE ÚNICO, QUANDO EMITIDO EM RAZÃO DE ROUBO, FURTO, PERDA OU EXTRAVIO, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE A GRATUIDADE NA EXPEDIÇÃO DA SEGUNDA VIA DO BILHETE ÚNICO, QUANDO EMITIDO EM RAZÃO DE ROUBO, FURTO, PERDA OU EXTRAVIO, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 677/2013",
   "status": "1ª votação",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A GRATUIDADE NA EXPEDIÇÃO DA SEGUNDA VIA DO BILHETE ÚNICO, QUANDO EMITIDO EM RAZÃO DE ROUBO, FURTO, PERDA OU EXTRAVIO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre a gratuidade na expedição da segunda via do Bilhete Único, quando emitido em razão de roubo, furto, perda ou extravio, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A GRATUIDADE NA EXPEDIÇÃO DA SEGUNDA VIA DO BILHETE ÚNICO, QUANDO EMITIDO EM RAZÃO DE ROUBO, FURTO, PERDA OU EXTRAVIO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre a gratuidade na expedição da segunda via do Bilhete Único, quando emitido em razão de roubo, furto, perda ou extravio, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0677-2013.pdf",
   "valor": null,

@@ -4,47 +4,47 @@
     "coletados": 0,
     "erro": null,
     "janela": [
-      "2026-12-22",
-      "2026-12-24"
+      "2026-12-27",
+      "2026-12-29"
     ],
     "novos": 0,
     "status": "ok",
-    "ultima_coleta": "2026-12-24",
-    "ultima_execucao": "2026-12-24T06:26:20-03:00"
+    "ultima_coleta": "2026-12-29",
+    "ultima_execucao": "2026-12-29T06:24:14-03:00"
   },
   "doc": {
-    "atualizados": 204,
-    "coletados": 2150,
+    "atualizados": 74,
+    "coletados": 2073,
     "erro": null,
     "janela": [
-      "2026-12-22",
-      "2026-12-24"
+      "2026-12-27",
+      "2026-12-29"
     ],
-    "novos": 0,
+    "novos": 100,
     "status": "ok",
-    "ultima_coleta": "2026-12-24",
-    "ultima_execucao": "2026-12-24T06:27:19-03:00"
+    "ultima_coleta": "2026-12-29",
+    "ultima_execucao": "2026-12-29T06:26:58-03:00"
   },
   "orcamento": {
-    "chamadas": 376,
+    "chamadas": 378,
     "erro": null,
     "fonte": "api",
     "referencia": "2026-12",
     "status": "ok",
-    "ultima_coleta": "2026-12-24",
-    "ultima_execucao": "2026-12-24T06:27:53-03:00"
+    "ultima_coleta": "2026-12-29",
+    "ultima_execucao": "2026-12-29T06:33:10-03:00"
   },
   "pncp": {
-    "atualizados": 1,
-    "coletados": 47,
+    "atualizados": 0,
+    "coletados": 18,
     "erro": null,
     "janela": [
-      "2026-12-22",
-      "2026-12-24"
+      "2026-12-25",
+      "2026-12-29"
     ],
     "novos": 1,
     "status": "ok",
-    "ultima_coleta": "2026-12-24",
-    "ultima_execucao": "2026-12-24T06:26:45-03:00"
+    "ultima_coleta": "2026-12-29",
+    "ultima_execucao": "2026-12-29T06:24:47-03:00"
   }
 }

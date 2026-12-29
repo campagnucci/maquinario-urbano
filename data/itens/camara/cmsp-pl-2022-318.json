@@ -3,7 +3,16 @@
     "RUBINHO NUNES"
   ],
   "chave_splegis": "423406",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:47:27-03:00",
+    "etiquetas": [],
+    "justificativa": "A tecnologia aparece só como meio de transporte, sem uso, compra ou regulação digital pelo poder público, então não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que obriga motociclistas e motoneta de entregas e serviços a usarem identificação visível. O texto não trata de tecnologia, dados nem de compras ou sistemas do poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:55-03:00",
   "data": "2022-05-03",
   "desfecho": {

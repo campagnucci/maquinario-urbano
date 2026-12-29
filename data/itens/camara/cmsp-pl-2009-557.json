@@ -3,7 +3,19 @@
     "EDIR SALES"
   ],
   "chave_splegis": "260740",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:26:28-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Cria uma nova regra sobre tecnologia na cidade, embora o texto não deixe claro se a obrigação vale só para órgãos públicos ou também para empresas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto torna obrigatório que sistemas de telefonia e de informática possam ser usados por pessoas com deficiência. Na prática, equipamentos e programas passariam a precisar de adaptações de acessibilidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:05-03:00",
   "data": "2009-09-01",
   "desfecho": null,

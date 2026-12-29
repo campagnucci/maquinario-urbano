@@ -3,7 +3,19 @@
     "QUITO FORMIGA"
   ],
   "chave_splegis": "257641",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:27:08-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "educação"
+    ],
+    "justificativa": "Cria coleta obrigatória de dados biométricos de toda a população estudantil da rede municipal, o que afeta a privacidade de muitas crianças e adolescentes.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga a coleta de dados biométricos de todos os alunos da rede municipal de ensino fundamental e médio. Isso significa guardar informações do corpo de crianças e adolescentes em larga escala.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:05-03:00",
   "data": "2009-04-13",
   "desfecho": null,

@@ -69,12 +69,12 @@
     },
     "2026": {
       "empenhado": 34818320.82,
-      "liquidado": 21295909.04,
-      "pago": 19096237.01,
+      "liquidado": 21410921.59,
+      "pago": 19157856.71,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-21T06:47:18-03:00",
+  "atualizado_em": "2026-12-28T16:49:13-03:00",
   "cnpj": "03756801000170",
   "contratos": [
     {
@@ -302,7 +302,7 @@
       "aditamentos": 0.0,
       "assinatura": null,
       "empenhado": 348508.75,
-      "liquidado": 233496.2,
+      "liquidado": 348508.75,
       "modalidade": "Não Aplicável",
       "numero": "26681/2026",
       "objeto": "Contratação de empresa especializada em serviços de infraestrutura com manutenção corretiva, manutenção preventiva, instalações, desinstalações, remanejamentos e execução de projetos em rede detelefonia, lógia e elétrica, compreendendo ainda, o fornecimento e instalação de equipamentos gpon (gigabit passive optical network) para a Controladoria Geral do Município.",
@@ -409,7 +409,7 @@
       "numero": "052/2026",
       "objeto": "Adesão à Ata de Registro de Preços nº 24.10/2025 PRODAM-SP, para contratação de empresaespecializada na prestação de serviços de infraestrutura, manutenção, instalação e execução de projetosem redes de telefonia, lógica e elétrica, incluindo o fornecimento e a instalação de equipamentos GPON, destinados à Casa Mãe Paulistana - Zona Sul.",
       "orgao": "Secretaria Municipal da Pessoa com Deficiência",
-      "pago": 0.0,
+      "pago": 61619.7,
       "processo": "6065202600006794",
       "publicacao": "2026-10-19",
       "reajustes": 0.0,
@@ -598,7 +598,7 @@
     {
       "cod": "2171",
       "empenhado": 509805.75,
-      "liquidado": 233496.2,
+      "liquidado": 348508.75,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Controladoria Geral do Município",
       "pago": 233496.2
@@ -681,7 +681,7 @@
       "liquidado": 61619.7,
       "nome": "Construção e Implantação da Casa Mãe Paulistana",
       "orgao": "Secretaria Municipal da Pessoa com Deficiência",
-      "pago": 0.0
+      "pago": 61619.7
     },
     {
       "cod": "2171",
@@ -696,9 +696,9 @@
     {
       "cod": "00.1.500.9001",
       "empenhado": 34818320.82,
-      "liquidado": 21295909.04,
+      "liquidado": 21410921.59,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 19096237.01
+      "pago": 19157856.71
     }
   ],
   "por_orgao": [
@@ -726,7 +726,7 @@
     {
       "cod": "32",
       "empenhado": 509805.75,
-      "liquidado": 233496.2,
+      "liquidado": 348508.75,
       "nome": "Controladoria Geral do Município",
       "pago": 233496.2
     },
@@ -798,7 +798,7 @@
       "empenhado": 61619.7,
       "liquidado": 61619.7,
       "nome": "Secretaria Municipal da Pessoa com Deficiência",
-      "pago": 0.0
+      "pago": 61619.7
     },
     {
       "cod": "7:33",
@@ -812,13 +812,13 @@
   "tecnologia": {
     "empenhado": 34053897.91,
     "empenhos": 31,
-    "liquidado": 21037056.38,
+    "liquidado": 21152068.93,
     "pago": 18899004.05
   },
   "total": {
     "empenhado": 34818320.82,
     "empenhos": 39,
-    "liquidado": 21295909.04,
-    "pago": 19096237.01
+    "liquidado": 21410921.59,
+    "pago": 19157856.71
   }
 }

@@ -3,7 +3,19 @@
     "AGNALDO TIMÓTEO"
   ],
   "chave_splegis": "214115",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:29:38-03:00",
+    "etiquetas": [
+      "transparência e dados abertos",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Regula o uso da internet pela Câmara para dar acesso público às suas atividades, o que se encaixa em transparência e serviços digitais, embora o efeito seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que a programação da TV Câmara seja transmitida pela internet, para que qualquer pessoa possa acompanhar as sessões e os debates da Câmara Municipal de casa. O texto é de 2005 e trata do acesso público ao processo legislativo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:36-03:00",
   "data": "2005-10-26",
   "desfecho": null,
@@ -18,12 +30,16 @@
   "historico": true,
   "id": "cmsp-pr-2005-34",
   "orgao_autor": "Agnaldo Timóteo",
+  "original": {
+    "texto": "DISPÕE SOBRE A TRANSMISSÃO DA PROGRAMAÇÃO DA TV CÂMARA ATRAVÉS DA \" INTERNET\" E DÁ OUTRAS PROVIDÊNCIAS",
+    "titulo": "DISPÕE SOBRE A TRANSMISSÃO DA PROGRAMAÇÃO DA TV CÂMARA ATRAVÉS DA \" INTERNET\" E DÁ OUTRAS PROVIDÊNCIAS"
+  },
   "referencia": "PR 34/2005",
   "status": "sem desfecho registrado",
   "subtipo": "Projeto de Resolução",
-  "texto": "DISPÕE SOBRE A TRANSMISSÃO DA PROGRAMAÇÃO DA TV CÂMARA ATRAVÉS DA \" INTERNET\" E DÁ OUTRAS PROVIDÊNCIAS",
+  "texto": "Dispõe sobre a transmissão da programação da TV Câmara através da \" Internet\" e dá outras providências",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A TRANSMISSÃO DA PROGRAMAÇÃO DA TV CÂMARA ATRAVÉS DA \" INTERNET\" E DÁ OUTRAS PROVIDÊNCIAS",
+  "titulo": "Dispõe sobre a transmissão da programação da TV Câmara através da \" Internet\" e dá outras providências",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PR0034-2005.pdf",
   "valor": null

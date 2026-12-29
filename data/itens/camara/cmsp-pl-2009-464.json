@@ -3,7 +3,16 @@
     "ADOLFO QUINTAS"
   ],
   "chave_splegis": "259710",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:26:31-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata de descarte ambiental de equipamentos eletrônicos, sem componente de vigilância, dados, IA, serviços digitais ou compras de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Propõe um plano para dar destino ambientalmente correto a computadores, celulares e outros equipamentos de informática e telecomunicações quando eles chegam ao fim da vida útil. Trata de lixo eletrônico e não de como a prefeitura usa ou regula dados e tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:05-03:00",
   "data": "2009-07-03",
   "desfecho": null,

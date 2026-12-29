@@ -3,7 +3,18 @@
     "GEORGE HATO"
   ],
   "chave_splegis": "303375",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:53:26-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Cria uma obrigação legal de vigilância por câmeras em espaços públicos, o que amplia o monitoramento da população pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga a prefeitura a instalar câmeras de monitoramento nas pistas municipais de skate da cidade. Na prática, isso amplia a vigilância sobre quem frequenta esses espaços públicos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-08-13",
   "desfecho": {
@@ -23,12 +34,16 @@
   "historico": true,
   "id": "cmsp-pl-2013-543",
   "orgao_autor": "George Hato",
+  "original": {
+    "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DO PODER PÚBLICO INSTALAR CÂMERAS DE MONITORAMENTO E VIGILÂNCIA EM PISTAS MUNICIPAIS DE SKATE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO.",
+    "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DO PODER PÚBLICO INSTALAR CÂMERAS DE MONITORAMENTO E VIGILÂNCIA EM PISTAS MUNICIPAIS DE SKATE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO."
+  },
   "referencia": "PL 543/2013",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DO PODER PÚBLICO INSTALAR CÂMERAS DE MONITORAMENTO E VIGILÂNCIA EM PISTAS MUNICIPAIS DE SKATE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO.",
+  "texto": "Dispõe sobre a obrigatoriedade do Poder Público instalar câmeras de monitoramento e vigilância em pistas municipais de skate no âmbito do Município de São Paulo.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DO PODER PÚBLICO INSTALAR CÂMERAS DE MONITORAMENTO E VIGILÂNCIA EM PISTAS MUNICIPAIS DE SKATE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO.",
+  "titulo": "Dispõe sobre a obrigatoriedade do Poder Público instalar câmeras de monitoramento e vigilância em pistas municipais de skate no âmbito do Município de São Paulo.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0543-2013.pdf",
   "valor": null

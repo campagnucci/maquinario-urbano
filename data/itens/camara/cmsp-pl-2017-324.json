@@ -5,7 +5,16 @@
     "SÂMIA BOMFIM"
   ],
   "chave_splegis": "331523",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:49-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave aparece apenas no nome do benefício tarifário; o projeto não trata de tecnologia, dados ou sistemas do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que cria um bilhete único para crianças de 3 a 5 anos no transporte público paulistano. O texto trata de tarifa e acesso ao ônibus e metrô, sem falar de tecnologia, dados ou sistemas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-05-17",
   "desfecho": null,
@@ -20,12 +29,16 @@
   "historico": true,
   "id": "cmsp-pl-2017-324",
   "orgao_autor": "Ricardo Teixeira, Jair Tatto, Sâmia Bomfim",
+  "original": {
+    "texto": "INSTITUI O BILHETE ÚNICO INFANTIL. (REF. AO TRANSPORTE PÚBLICO DE CRIANÇAS COM IDADE ENTRE 3 (TRÊS) E 5 (CINCO) ANOS, NO MUNICÍPIO DE SÃO PAULO).",
+    "titulo": "INSTITUI O BILHETE ÚNICO INFANTIL. (REF. AO TRANSPORTE PÚBLICO DE CRIANÇAS COM IDADE ENTRE 3 (TRÊS) E 5 (CINCO) ANOS, NO MUNICÍPIO DE SÃO PAULO)."
+  },
   "referencia": "PL 324/2017",
   "status": "1ª votação",
   "subtipo": "Projeto de Lei",
-  "texto": "INSTITUI O BILHETE ÚNICO INFANTIL. (REF. AO TRANSPORTE PÚBLICO DE CRIANÇAS COM IDADE ENTRE 3 (TRÊS) E 5 (CINCO) ANOS, NO MUNICÍPIO DE SÃO PAULO).",
+  "texto": "Institui o bilhete único infantil. (Ref. ao transporte público de crianças com idade entre 3 (três) e 5 (cinco) anos, no Município de São Paulo).",
   "tipo": "pl",
-  "titulo": "INSTITUI O BILHETE ÚNICO INFANTIL. (REF. AO TRANSPORTE PÚBLICO DE CRIANÇAS COM IDADE ENTRE 3 (TRÊS) E 5 (CINCO) ANOS, NO MUNICÍPIO DE SÃO PAULO).",
+  "titulo": "Institui o bilhete único infantil. (Ref. ao transporte público de crianças com idade entre 3 (três) e 5 (cinco) anos, no Município de São Paulo).",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0324-2017.pdf",
   "valor": null,

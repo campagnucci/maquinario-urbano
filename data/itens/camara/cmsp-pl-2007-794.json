@@ -3,7 +3,16 @@
     "CELSO JATENE"
   ],
   "chave_splegis": "236094",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:28:05-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata de vigilância patrimonial com vigilantes, sem componente tecnológico, dados pessoais ou uso de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto define regras para a contratação de empresas de vigilância e segurança privada no município. Trata de contratação de pessoas e serviços de segurança, não de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:27-03:00",
   "data": "2007-11-14",
   "desfecho": null,

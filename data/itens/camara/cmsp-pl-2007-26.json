@@ -3,7 +3,18 @@
     "DOMINGOS DISSEI"
   ],
   "chave_splegis": "224923",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:28:53-03:00",
+    "etiquetas": [
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Trata de regra sobre publicação online de dados de gastos públicos, ou seja, transparência digital da prestação de contas, com efeito real mas limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a prefeitura a publicar na internet os convênios em que repassa dinheiro público a entidades parceiras. Assim, qualquer pessoa pode acompanhar para onde esse dinheiro vai.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:27-03:00",
   "data": "2007-02-01",
   "desfecho": {

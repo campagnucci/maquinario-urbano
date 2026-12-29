@@ -3,7 +3,19 @@
     "CARLOS GIANNAZI"
   ],
   "chave_splegis": "209496",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:30:12-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "compras de ti"
+    ],
+    "justificativa": "O projeto muda as regras sobre quais tecnologias o poder público adota e como gasta com sistemas de informática, o que afeta todos os serviços municipais de TI.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe um programa para estimular a prefeitura de São Paulo a usar softwares livres, que podem ser usados, copiados e modificados por qualquer pessoa. A ideia é reduzir a dependência de programas pagos de empresas específicas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:35-03:00",
   "data": "2005-03-21",
   "desfecho": null,

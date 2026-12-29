@@ -3,7 +3,18 @@
     "RUBINHO NUNES"
   ],
   "chave_splegis": "389896",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:49:30-03:00",
+    "etiquetas": [
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Trata de regras de trabalho para motoristas de aplicativo, tema do observatório, embora a tecnologia apareça só como contexto da ocupação e o efeito seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto suspende o rodízio de veículos na capital durante a pandemia. Também daria a motoristas de aplicativo isenção das restrições de circulação.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-03-11",
   "desfecho": {

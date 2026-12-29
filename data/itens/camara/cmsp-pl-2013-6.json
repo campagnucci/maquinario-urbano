@@ -10,7 +10,19 @@
     "FABIO RIVA"
   ],
   "chave_splegis": "299909",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:23:07-03:00",
+    "etiquetas": [
+      "transparência e dados abertos",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de regra sobre publicação digital de informações da Prefeitura, com efeito real mas limitado sobre transparência e acesso a serviços.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a Prefeitura a publicar na internet a imagem do alvará de funcionamento de locais de reunião, como casas de show, templos e salões. Os estabelecimentos também teriam de colocar no próprio site um link para esse alvará.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:13-03:00",
   "data": "2013-01-31",
   "desfecho": null,
@@ -25,12 +37,16 @@
   "historico": true,
   "id": "cmsp-pl-2013-6",
   "orgao_autor": "Gilson Barreto, Claudinho De Souza, Floriano Pesaro, Mario Covas Neto, Andrea Matarazzo, Coronel Telhada, Patrícia Bezerra, Fabio Riva",
+  "original": {
+    "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DA PREFEITURA DIVULGAR VIA INTERNET A IMAGEM DO ALVARÁ DE FUNCIONAMENTO DOS LOCAIS DE REUNIÃO; DETERMINA A DIVULGAÇÃO DO LINK COM O ALVARÁ DE FUNCIONAMENTO DIVULGADO PELA PREFEITURA NO SITE DO ESTABELECIMENTO, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DA PREFEITURA DIVULGAR VIA INTERNET A IMAGEM DO ALVARÁ DE FUNCIONAMENTO DOS LOCAIS DE REUNIÃO; DETERMINA A DIVULGAÇÃO DO LINK COM O ALVARÁ DE FUNCIONAMENTO DIVULGADO PELA PREFEITURA NO SITE DO ESTABELECIMENTO, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 6/2013",
   "status": "sem desfecho registrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DA PREFEITURA DIVULGAR VIA INTERNET A IMAGEM DO ALVARÁ DE FUNCIONAMENTO DOS LOCAIS DE REUNIÃO; DETERMINA A DIVULGAÇÃO DO LINK COM O ALVARÁ DE FUNCIONAMENTO DIVULGADO PELA PREFEITURA NO SITE DO ESTABELECIMENTO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre a obrigatoriedade da Prefeitura divulgar via internet a imagem do alvará de funcionamento dos locais de reunião; determina a divulgação do link com o alvará de funcionamento divulgado pela Prefeitura no site do estabelecimento, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DA PREFEITURA DIVULGAR VIA INTERNET A IMAGEM DO ALVARÁ DE FUNCIONAMENTO DOS LOCAIS DE REUNIÃO; DETERMINA A DIVULGAÇÃO DO LINK COM O ALVARÁ DE FUNCIONAMENTO DIVULGADO PELA PREFEITURA NO SITE DO ESTABELECIMENTO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre a obrigatoriedade da Prefeitura divulgar via internet a imagem do alvará de funcionamento dos locais de reunião; determina a divulgação do link com o alvará de funcionamento divulgado pela Prefeitura no site do estabelecimento, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0006-2013.pdf",
   "valor": null

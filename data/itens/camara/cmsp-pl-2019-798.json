@@ -3,7 +3,19 @@
     "QUITO FORMIGA"
   ],
   "chave_splegis": "354869",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:52:01-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata de um sistema digital de bilhetagem do poder público que organiza o acesso da população a um serviço, por isso entra no radar com relevância média.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe instalar em centros universitários pontos onde estudantes possam recarregar o Bilhete Único e validar créditos. A medida facilita o acesso ao transporte público, mas tem alcance limitado a esses locais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-11-26",
   "desfecho": {
@@ -22,12 +34,16 @@
   "historico": true,
   "id": "cmsp-pl-2019-798",
   "orgao_autor": "Quito Formiga",
+  "original": {
+    "texto": "INSTITUI DISPONIBILIZAÇÃO DE PONTOS DE RECARGA E VALIDAÇÃO DE CRÉDITOS DO BILHETE ÚNICO EM CENTROS UNIVERSITÁRIOS",
+    "titulo": "INSTITUI DISPONIBILIZAÇÃO DE PONTOS DE RECARGA E VALIDAÇÃO DE CRÉDITOS DO BILHETE ÚNICO EM CENTROS UNIVERSITÁRIOS"
+  },
   "referencia": "PL 798/2019",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "INSTITUI DISPONIBILIZAÇÃO DE PONTOS DE RECARGA E VALIDAÇÃO DE CRÉDITOS DO BILHETE ÚNICO EM CENTROS UNIVERSITÁRIOS",
+  "texto": "Institui disponibilização de pontos de recarga e validação de créditos do Bilhete Único em centros universitários",
   "tipo": "pl",
-  "titulo": "INSTITUI DISPONIBILIZAÇÃO DE PONTOS DE RECARGA E VALIDAÇÃO DE CRÉDITOS DO BILHETE ÚNICO EM CENTROS UNIVERSITÁRIOS",
+  "titulo": "Institui disponibilização de pontos de recarga e validação de créditos do Bilhete Único em centros universitários",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0798-2019.pdf",
   "valor": null

@@ -3,7 +3,16 @@
     "COMISSÃO DE SAÚDE, PROMOÇÃO SOCIAL, TRABALHO, MULHER E PESSOA COM DEFICIÊNCIA"
   ],
   "chave_splegis": "268824",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:25:29-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata de contratação de pessoal para vigilância epidemiológica, sem componente tecnológico, e a palavra-chave aparece apenas pelo tema de saúde pública.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que mantém nos quadros da Secretaria da Saúde agentes contratados de forma emergencial para o controle de zoonoses, como o combate a mosquitos e outros transmissores de doenças. Não trata de tecnologia, dados ou compras de TI.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2010-06-10",
   "desfecho": null,

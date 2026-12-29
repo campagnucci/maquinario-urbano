@@ -3,7 +3,16 @@
     "PROFESSOR TONINHO VESPOLI"
   ],
   "chave_splegis": "346809",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:54-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave aparece apenas no nome do bilhete de transporte; o projeto não cria, compra nem regula tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto de lei que autoriza a Prefeitura a criar um bilhete de transporte especial para trabalhadores desempregados. O texto trata de tarifa de ônibus e metrô, sem mencionar tecnologia, dados ou sistemas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:45-03:00",
   "data": "2018-04-13",
   "desfecho": {
@@ -22,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2018-163",
   "orgao_autor": "Professor Toninho Vespoli",
+  "original": {
+    "texto": "AUTORIZA A PREFEITURA MUNICIPAL A CRIAR O BILHETE ÚNICO ESPECIAL DO TRABALHADOR DESEMPREGADO NO ÂMBITO MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "AUTORIZA A PREFEITURA MUNICIPAL A CRIAR O BILHETE ÚNICO ESPECIAL DO TRABALHADOR DESEMPREGADO NO ÂMBITO MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 163/2018",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "AUTORIZA A PREFEITURA MUNICIPAL A CRIAR O BILHETE ÚNICO ESPECIAL DO TRABALHADOR DESEMPREGADO NO ÂMBITO MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Autoriza a Prefeitura Municipal a criar o Bilhete Único Especial do Trabalhador Desempregado no âmbito municipal e dá outras providências.",
   "tipo": "pl",
-  "titulo": "AUTORIZA A PREFEITURA MUNICIPAL A CRIAR O BILHETE ÚNICO ESPECIAL DO TRABALHADOR DESEMPREGADO NO ÂMBITO MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Autoriza a Prefeitura Municipal a criar o Bilhete Único Especial do Trabalhador Desempregado no âmbito municipal e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0163-2018.pdf",
   "valor": null

@@ -3,7 +3,18 @@
     "RUBINHO NUNES"
   ],
   "chave_splegis": "413651",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:48:03-03:00",
+    "etiquetas": [
+      "mobilidade e apps"
+    ],
+    "justificativa": "Regula um serviço de mobilidade compartilhado que, na prática, depende de plataformas digitais, mas o texto em si não detalha sistemas, dados ou tecnologia do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe regras para o aluguel compartilhado de bicicletas e patinetes elétricos nas ruas e calçadas de São Paulo. Esses serviços costumam funcionar por aplicativo, o que afeta quem usa e quem oferece o serviço.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:55-03:00",
   "data": "2022-01-27",
   "desfecho": {

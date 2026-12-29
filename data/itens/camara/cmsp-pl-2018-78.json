@@ -3,7 +3,18 @@
     "RUTE COSTA"
   ],
   "chave_splegis": "345915",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:05-03:00",
+    "etiquetas": [
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Trata de como o poder público organiza informações em seu site oficial, mas tem efeito limitado sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O projeto obriga a prefeitura a colocar um ícone no site oficial com informações sobre os Conselhos Municipais. É uma medida pequena de transparência na internet.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:44-03:00",
   "data": "2018-03-01",
   "desfecho": null,
@@ -18,12 +29,16 @@
   "historico": true,
   "id": "cmsp-pl-2018-78",
   "orgao_autor": "Rute Costa",
+  "original": {
+    "texto": "DETERMINA QUE O EXECUTIVO MUNICIPAL DISPONIBILIZE EM SUA PÁGINA OFICIAL NA INTERNET, UM ÍCONE CONTENDO INFORMAÇÕES DOS CONSELHOS MUNICIPAIS E DA OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DETERMINA QUE O EXECUTIVO MUNICIPAL DISPONIBILIZE EM SUA PÁGINA OFICIAL NA INTERNET, UM ÍCONE CONTENDO INFORMAÇÕES DOS CONSELHOS MUNICIPAIS E DA OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 78/2018",
   "status": "sem desfecho registrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DETERMINA QUE O EXECUTIVO MUNICIPAL DISPONIBILIZE EM SUA PÁGINA OFICIAL NA INTERNET, UM ÍCONE CONTENDO INFORMAÇÕES DOS CONSELHOS MUNICIPAIS E DA OUTRAS PROVIDÊNCIAS.",
+  "texto": "Determina que o Executivo Municipal disponibilize em sua página oficial na internet, um ícone contendo informações dos Conselhos Municipais e da outras providências.",
   "tipo": "pl",
-  "titulo": "DETERMINA QUE O EXECUTIVO MUNICIPAL DISPONIBILIZE EM SUA PÁGINA OFICIAL NA INTERNET, UM ÍCONE CONTENDO INFORMAÇÕES DOS CONSELHOS MUNICIPAIS E DA OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Determina que o Executivo Municipal disponibilize em sua página oficial na internet, um ícone contendo informações dos Conselhos Municipais e da outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0078-2018.pdf",
   "valor": null

@@ -3,7 +3,16 @@
     "DALTON SILVANO"
   ],
   "chave_splegis": "309840",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:52:32-03:00",
+    "etiquetas": [],
+    "justificativa": "As câmeras são exigidas de empresas privadas e a tecnologia é apenas o cenário, sem uso, compra ou regulação de dados pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto obriga pet shops e locais de banho e tosa a instalar câmeras que gravam e transmitem pela internet. A regra vale para estabelecimentos privados, e o poder público não usa nem compra essa tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:04-03:00",
   "data": "2014-08-01",
   "desfecho": null,
@@ -19,12 +28,16 @@
   "historico": true,
   "id": "cmsp-pl-2014-360",
   "orgao_autor": "Dalton Silvano",
+  "original": {
+    "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DOS PET SHOP E TODOS OS ESTABELECIMENTOS E LOCAIS SIMILARES QUE OFERECEM OS SERVIÇOS DE BANHO E TOSA PARA CÃES E GATOS INSTALADOS NA CIDADE DE SÃO PAULO, A INSTALAREM SISTEMAS DE GRAVAÇÃO POR CÂMERAS DE VÍDEO E DISPONIBILIZAR OS SERVIÇOS CONECTADAS A INTERNET ONLINE, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DOS PET SHOP E TODOS OS ESTABELECIMENTOS E LOCAIS SIMILARES QUE OFERECEM OS SERVIÇOS DE BANHO E TOSA PARA CÃES E GATOS INSTALADOS NA CIDADE DE SÃO PAULO, A INSTALAREM SISTEMAS DE GRAVAÇÃO POR CÂMERAS DE VÍDEO E DISPONIBILIZAR OS SERVIÇOS CONECTADAS A INTERNET ONLINE, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 360/2014",
   "status": "1ª votação",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DOS PET SHOP E TODOS OS ESTABELECIMENTOS E LOCAIS SIMILARES QUE OFERECEM OS SERVIÇOS DE BANHO E TOSA PARA CÃES E GATOS INSTALADOS NA CIDADE DE SÃO PAULO, A INSTALAREM SISTEMAS DE GRAVAÇÃO POR CÂMERAS DE VÍDEO E DISPONIBILIZAR OS SERVIÇOS CONECTADAS A INTERNET ONLINE, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre a obrigatoriedade dos pet shop e todos os estabelecimentos e locais similares que oferecem os serviços de banho e tosa para cães e gatos instalados na cidade de São Paulo, a instalarem sistemas de gravação por câmeras de vídeo e disponibilizar os serviços conectadas a internet online, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DOS PET SHOP E TODOS OS ESTABELECIMENTOS E LOCAIS SIMILARES QUE OFERECEM OS SERVIÇOS DE BANHO E TOSA PARA CÃES E GATOS INSTALADOS NA CIDADE DE SÃO PAULO, A INSTALAREM SISTEMAS DE GRAVAÇÃO POR CÂMERAS DE VÍDEO E DISPONIBILIZAR OS SERVIÇOS CONECTADAS A INTERNET ONLINE, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre a obrigatoriedade dos pet shop e todos os estabelecimentos e locais similares que oferecem os serviços de banho e tosa para cães e gatos instalados na cidade de São Paulo, a instalarem sistemas de gravação por câmeras de vídeo e disponibilizar os serviços conectadas a internet online, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0360-2014.pdf",
   "valor": null,

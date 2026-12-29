@@ -13,7 +13,20 @@
     "MAJOR PALUMBO"
   ],
   "chave_splegis": "401020",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:48:35-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "educação",
+      "dados e privacidade"
+    ],
+    "justificativa": "Propõe criar vigilância por câmeras em equipamentos públicos que atendem crianças, o que muda regras sobre tecnologia e gera dados pessoais sensíveis.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria uma política de câmeras de monitoramento nas creches públicas e conveniadas da cidade. Ele amplia a vigilância sobre crianças pequenas e levanta dúvidas sobre quem terá acesso às imagens.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-08-11",
   "desfecho": null,

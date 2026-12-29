@@ -5,7 +5,19 @@
     "SILVÃO LEITE"
   ],
   "chave_splegis": "350254",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:09-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "educação"
+    ],
+    "justificativa": "Cria vigilância por câmeras de forma obrigatória em toda a rede pública de ensino, o que amplia a vigilância sobre a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga escolas públicas municipais de São Paulo a instalar câmeras de vigilância. Isso significa filmar alunos, professores e funcionários no dia a dia das unidades.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-02-13",
   "desfecho": null,
@@ -21,12 +33,16 @@
   "historico": true,
   "id": "cmsp-pl-2019-64",
   "orgao_autor": "Ricardo Nunes, Marcelo Messias, Silvão Leite",
+  "original": {
+    "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DE IMPLANTAÇÃO DE SISTEMA DE VIGILÂNCIA ELETRÔNICA POR CÂMERAS NAS UNIDADES EDUCACIONAIS DA REDE PÚBLICA DO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DE IMPLANTAÇÃO DE SISTEMA DE VIGILÂNCIA ELETRÔNICA POR CÂMERAS NAS UNIDADES EDUCACIONAIS DA REDE PÚBLICA DO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 64/2019",
   "status": "sem desfecho registrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DE IMPLANTAÇÃO DE SISTEMA DE VIGILÂNCIA ELETRÔNICA POR CÂMERAS NAS UNIDADES EDUCACIONAIS DA REDE PÚBLICA DO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre a obrigatoriedade de implantação de sistema de vigilância eletrônica por câmeras nas unidades educacionais da rede pública do Município de São Paulo e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DE IMPLANTAÇÃO DE SISTEMA DE VIGILÂNCIA ELETRÔNICA POR CÂMERAS NAS UNIDADES EDUCACIONAIS DA REDE PÚBLICA DO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre a obrigatoriedade de implantação de sistema de vigilância eletrônica por câmeras nas unidades educacionais da rede pública do Município de São Paulo e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0064-2019.pdf",
   "valor": null

@@ -3,7 +3,18 @@
     "JUSCELINO GADELHA"
   ],
   "chave_splegis": "225558",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:28:45-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Cria um serviço público online que atende o público, mas o alcance é limitado e o texto não traz detalhes técnicos.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria uma biblioteca digital mantida pela prefeitura, para que moradores possam acessar livros e materiais pela internet. O texto apresentado é curto e não detalha como o acervo será montado nem quanto custará.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:27-03:00",
   "data": "2007-02-28",
   "desfecho": null,

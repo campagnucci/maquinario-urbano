@@ -4,7 +4,19 @@
     "THAMMY MIRANDA"
   ],
   "chave_splegis": "437722",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:46:53-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Muda a regra sobre o uso de tecnologia na rede municipal de ensino e pode atingir muitos alunos, com acesso à internet fornecido pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "A proposta permite que a prefeitura dê tablets e chips de internet a alunos da rede municipal, como parte do material escolar. Na prática, a tecnologia passaria a fazer parte do que o estudante recebe da escola pública.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:51-03:00",
   "data": "2023-01-27",
   "desfecho": {

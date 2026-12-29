@@ -3,7 +3,18 @@
     "FELIPE BECARI"
   ],
   "chave_splegis": "391833",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:49:01-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Projeto de lei que regula como a prefeitura passa a guardar e acessar seus processos, o que afeta o modo como o poder público organiza seus serviços e dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que a prefeitura transforme em arquivos digitais os processos em papel guardados nos seus arquivos. Isso pode facilitar a consulta de documentos, mas exige cuidado com dados pessoais contidos neles.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-04-08",
   "desfecho": {

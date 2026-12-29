@@ -3,7 +3,16 @@
     "GILBERTO KASSAB"
   ],
   "chave_splegis": "276175",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:24:35-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata apenas de regras de provimento de empregos públicos, sem componente tecnológico, de dados ou de uso de sistemas pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto muda a forma de contratar pessoas para cargos públicos de uma escola técnica de saúde ligada à Fundação Paulistana. Não trata de tecnologia, dados ou serviços digitais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:54-03:00",
   "data": "2011-02-07",
   "desfecho": {

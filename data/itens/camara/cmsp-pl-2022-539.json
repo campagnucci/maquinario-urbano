@@ -3,7 +3,18 @@
     "MARLON LUZ"
   ],
   "chave_splegis": "430954",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:47:06-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Define uma política municipal de tecnologia e inovação e cria um conselho para conduzi-la, mas sem detalhar uso de dados, vigilância ou compras específicas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria incentivos para inovação e pesquisa científica e tecnológica em empresas da cidade. Ele também cria um Conselho Municipal de Inovação para orientar essas políticas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:55-03:00",
   "data": "2022-09-05",
   "desfecho": {

@@ -3,7 +3,19 @@
     "CAMILO CRISTÓFARO"
   ],
   "chave_splegis": "350995",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:47:39-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "educação"
+    ],
+    "justificativa": "Cria vigilância por câmeras em escolas públicas, o que afeta alunos e a comunidade, mas com alcance limitado a uma rede de unidades.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a instalar câmeras de monitoramento de segurança nas escolas públicas da cidade e em seus arredores. As imagens passam a registrar a circulação de alunos, professores e moradores perto das escolas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-04-12",
   "desfecho": {
@@ -22,12 +34,16 @@
   "historico": true,
   "id": "cmsp-pl-2019-276",
   "orgao_autor": "Camilo Cristófaro",
+  "original": {
+    "texto": "DISPÕE SOBRE A INSTALAÇÃO DE CÂMERAS DE MONITORAMENTO DE SEGURANÇA NAS ESCOLAS DA REDE PÚBLICA DO MUNICÍPIO DE SÃO PAULO E CERCANIAS.",
+    "titulo": "DISPÕE SOBRE A INSTALAÇÃO DE CÂMERAS DE MONITORAMENTO DE SEGURANÇA NAS ESCOLAS DA REDE PÚBLICA DO MUNICÍPIO DE SÃO PAULO E CERCANIAS."
+  },
   "referencia": "PL 276/2019",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A INSTALAÇÃO DE CÂMERAS DE MONITORAMENTO DE SEGURANÇA NAS ESCOLAS DA REDE PÚBLICA DO MUNICÍPIO DE SÃO PAULO E CERCANIAS.",
+  "texto": "Dispõe sobre a instalação de câmeras de monitoramento de segurança nas escolas da rede pública do Município de São Paulo e cercanias.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A INSTALAÇÃO DE CÂMERAS DE MONITORAMENTO DE SEGURANÇA NAS ESCOLAS DA REDE PÚBLICA DO MUNICÍPIO DE SÃO PAULO E CERCANIAS.",
+  "titulo": "Dispõe sobre a instalação de câmeras de monitoramento de segurança nas escolas da rede pública do Município de São Paulo e cercanias.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0276-2019.pdf",
   "valor": null

@@ -6,7 +6,16 @@
     "RENATA FALZONI"
   ],
   "chave_splegis": "463103",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:45:54-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata de tarifa e gratuidade no transporte, e o Bilhete Único aparece apenas como meio de pagamento, sem regra nova sobre tecnologia, dados ou compra de sistemas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que altera os dias e horários em que o Bilhete Único é cobrado no transporte por ônibus da cidade. Ele propõe tornar gratuitas as viagens aos domingos e feriados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:52-03:00",
   "data": "2023-11-27",
   "desfecho": null,

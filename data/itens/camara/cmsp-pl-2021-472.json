@@ -5,7 +5,19 @@
     "RUTE COSTA"
   ],
   "chave_splegis": "399845",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:48:38-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Cria uma plataforma digital pública com dados de vagas em parceria com empresas privadas, o que afeta quem procura emprego na cidade e a forma como a prefeitura presta esse serviço.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto propõe que a Prefeitura de São Paulo crie, junto com empresas privadas, uma plataforma digital com um banco de dados de vagas de emprego. Ele pode facilitar a busca por trabalho, mas o texto não detalha como os dados seriam guardados ou compartilhados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-07-26",
   "desfecho": null,

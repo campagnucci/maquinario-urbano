@@ -3,7 +3,19 @@
     "ALFREDINHO"
   ],
   "chave_splegis": "351517",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:47:38-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Muda regras sobre plataformas digitais e o trabalho de motoristas de aplicativo, e cria uma estrutura nova na prefeitura para tratar do tema.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe um teto para a taxa e as comissões que aplicativos de transporte cobram dos motoristas. Também autoriza a prefeitura a criar uma coordenadoria de apoio a esses motoristas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-05-08",
   "desfecho": {
@@ -22,12 +34,16 @@
   "historico": true,
   "id": "cmsp-pl-2019-327",
   "orgao_autor": "Alfredinho",
+  "original": {
+    "texto": "“FIXA LIMITE DE COBRANÇA DE TAXA E/OU COMISSÕES PELOS APLICATIVOS DE TRANSPORTE REMUNERADO PRIVADO INDIVIDUAL DE PASSAGEIROS AOS MOTORISTAS, AUTORIZA O EXECUTIVO CRIAR A COORDENADORIA DE APOIO AO MOTORISTA DE APLICATIVOS, BEM COMO DE TRANSPORTE DE APLICATIVOS, E DÁ OUTRAS PROVIDÊNCIAS. ”",
+    "titulo": "“FIXA LIMITE DE COBRANÇA DE TAXA E/OU COMISSÕES PELOS APLICATIVOS DE TRANSPORTE REMUNERADO PRIVADO INDIVIDUAL DE PASSAGEIROS AOS MOTORISTAS, AUTORIZA O EXECUTIVO CRIAR A COORDENADORIA DE APOIO AO MOTORISTA DE APLICATIVOS, BEM COMO DE TRANSPORTE DE APLICATIVOS, E DÁ OUTRAS PROVIDÊNCIAS. ”"
+  },
   "referencia": "PL 327/2019",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "“FIXA LIMITE DE COBRANÇA DE TAXA E/OU COMISSÕES PELOS APLICATIVOS DE TRANSPORTE REMUNERADO PRIVADO INDIVIDUAL DE PASSAGEIROS AOS MOTORISTAS, AUTORIZA O EXECUTIVO CRIAR A COORDENADORIA DE APOIO AO MOTORISTA DE APLICATIVOS, BEM COMO DE TRANSPORTE DE APLICATIVOS, E DÁ OUTRAS PROVIDÊNCIAS. ”",
+  "texto": "“fixa limite de cobrança de taxa e/ou comissões pelos aplicativos de transporte remunerado privado individual de passageiros aos motoristas, autoriza o executivo criar a coordenadoria de apoio ao motorista de aplicativos, bem como de transporte de aplicativos, e dá outras providências. ”",
   "tipo": "pl",
-  "titulo": "“FIXA LIMITE DE COBRANÇA DE TAXA E/OU COMISSÕES PELOS APLICATIVOS DE TRANSPORTE REMUNERADO PRIVADO INDIVIDUAL DE PASSAGEIROS AOS MOTORISTAS, AUTORIZA O EXECUTIVO CRIAR A COORDENADORIA DE APOIO AO MOTORISTA DE APLICATIVOS, BEM COMO DE TRANSPORTE DE APLICATIVOS, E DÁ OUTRAS PROVIDÊNCIAS. ”",
+  "titulo": "“fixa limite de cobrança de taxa e/ou comissões pelos aplicativos de transporte remunerado privado individual de passageiros aos motoristas, autoriza o executivo criar a coordenadoria de apoio ao motorista de aplicativos, bem como de transporte de aplicativos, e dá outras providências. ”",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0327-2019.pdf",
   "valor": null

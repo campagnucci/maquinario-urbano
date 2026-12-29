@@ -3,7 +3,16 @@
     "AGNALDO TIMÓTEO"
   ],
   "chave_splegis": "228179",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:28:35-03:00",
+    "etiquetas": [],
+    "justificativa": "A tecnologia aparece só como cenário, porque a lei exige câmeras de empresas privadas e não cria vigilância nem compra de tecnologia pela prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto de 2007 que obrigaria restaurantes grandes a instalar câmeras nas cozinhas, com monitores nas salas de refeição. A regra vale para estabelecimentos privados, e o poder público não usaria nem compraria essas câmeras.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:27-03:00",
   "data": "2007-05-04",
   "desfecho": {

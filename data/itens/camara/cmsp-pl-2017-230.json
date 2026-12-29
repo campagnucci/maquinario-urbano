@@ -6,7 +6,19 @@
     "JANAÍNA LIMA"
   ],
   "chave_splegis": "330985",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:02-03:00",
+    "etiquetas": [
+      "transparência e dados abertos",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Muda como a prefeitura conduz e divulga suas compras e amplia o acesso público, por meio da internet, a sistemas de licitação, embora o efeito seja limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a gravar e transmitir ao vivo pela internet as sessões públicas de licitações presenciais da prefeitura. Também facilita o acesso ao sistema eletrônico usado nas licitações eletrônicas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-04-10",
   "desfecho": {
@@ -25,12 +37,16 @@
   "historico": true,
   "id": "cmsp-pl-2017-230",
   "orgao_autor": "Alessandro Guedes, Gilberto Nascimento, Rinaldi Digilio, Janaína Lima",
+  "original": {
+    "texto": "ALTERA A LEI Nº 13.278, DE 07 DE JANEIRO DE 2002, PARA DISPOR SOBRE A OBRIGATORIEDADE DE FILMAR, GRAVAR E TRANSMIRTIR AO VIVO, VIA INTERNET, AS SESSÕES PÚBLICAS DAS LICITAÇÕES PRESENCIAIS E FACILITAR O ACESSO AO SISTEMA ELETRÔNICO ATIVO EM CADA LICITAÇÃO ELETRÔNICA, NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "ALTERA A LEI Nº 13.278, DE 07 DE JANEIRO DE 2002, PARA DISPOR SOBRE A OBRIGATORIEDADE DE FILMAR, GRAVAR E TRANSMIRTIR AO VIVO, VIA INTERNET, AS SESSÕES PÚBLICAS DAS LICITAÇÕES PRESENCIAIS E FACILITAR O ACESSO AO SISTEMA ELETRÔNICO ATIVO EM CADA LICITAÇÃO ELETRÔNICA, NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 230/2017",
   "status": "aprovado",
   "subtipo": "Projeto de Lei",
-  "texto": "ALTERA A LEI Nº 13.278, DE 07 DE JANEIRO DE 2002, PARA DISPOR SOBRE A OBRIGATORIEDADE DE FILMAR, GRAVAR E TRANSMIRTIR AO VIVO, VIA INTERNET, AS SESSÕES PÚBLICAS DAS LICITAÇÕES PRESENCIAIS E FACILITAR O ACESSO AO SISTEMA ELETRÔNICO ATIVO EM CADA LICITAÇÃO ELETRÔNICA, NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Altera a Lei nº 13.278, de 07 de janeiro de 2002, para dispor sobre a obrigatoriedade de filmar, gravar e transmirtir ao vivo, via internet, as sessões públicas das licitações presenciais e facilitar o acesso ao sistema eletrônico ativo em cada licitação eletrônica, no âmbito do município de São Paulo e dá outras providências.",
   "tipo": "pl",
-  "titulo": "ALTERA A LEI Nº 13.278, DE 07 DE JANEIRO DE 2002, PARA DISPOR SOBRE A OBRIGATORIEDADE DE FILMAR, GRAVAR E TRANSMIRTIR AO VIVO, VIA INTERNET, AS SESSÕES PÚBLICAS DAS LICITAÇÕES PRESENCIAIS E FACILITAR O ACESSO AO SISTEMA ELETRÔNICO ATIVO EM CADA LICITAÇÃO ELETRÔNICA, NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Altera a Lei nº 13.278, de 07 de janeiro de 2002, para dispor sobre a obrigatoriedade de filmar, gravar e transmirtir ao vivo, via internet, as sessões públicas das licitações presenciais e facilitar o acesso ao sistema eletrônico ativo em cada licitação eletrônica, no âmbito do município de São Paulo e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0230-2017.pdf",
   "valor": null

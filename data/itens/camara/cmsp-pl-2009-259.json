@@ -3,7 +3,18 @@
     "RICARDO TEIXEIRA"
   ],
   "chave_splegis": "257859",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:27:01-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "O projeto cria vigilância por câmeras sobre todos os passageiros e pedestres do transporte coletivo paulistano, o que afeta diretamente a privacidade de milhões de pessoas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe que todos os ônibus que circulam na cidade tenham câmeras que gravam imagens por dentro e por fora. Na prática, isso significa filmagem constante de quem usa o transporte e de quem está nas ruas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:05-03:00",
   "data": "2009-04-23",
   "desfecho": null,

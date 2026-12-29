@@ -4,7 +4,16 @@
     "JEAN MADEIRA"
   ],
   "chave_splegis": "300938",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:54:04-03:00",
+    "etiquetas": [],
+    "justificativa": "O termo 'biométrico' aqui se refere a medições de saúde, e não a identificação de pessoas ou tecnologia do poder público, então a palavra-chave aparece por acaso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto torna obrigatórios exames de visão, audição, obesidade e capacidade física nas escolas municipais. Trata-se de avaliação de saúde dos estudantes, sem uso de dados pessoais ou tecnologia de identificação.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-04-08",
   "desfecho": null,
@@ -19,12 +28,16 @@
   "historico": true,
   "id": "cmsp-pl-2013-200",
   "orgao_autor": "Mario Covas Neto, Jean Madeira",
+  "original": {
+    "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DOS EXAMES BIOMÉTRICOS DE VISTA, AUDIOMETRIA, DIAGNÓSTICO DE OBESIDADE E DE CAPACIDADE FÍSICA NAS ESCOLAS DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DOS EXAMES BIOMÉTRICOS DE VISTA, AUDIOMETRIA, DIAGNÓSTICO DE OBESIDADE E DE CAPACIDADE FÍSICA NAS ESCOLAS DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 200/2013",
   "status": "1ª votação",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DOS EXAMES BIOMÉTRICOS DE VISTA, AUDIOMETRIA, DIAGNÓSTICO DE OBESIDADE E DE CAPACIDADE FÍSICA NAS ESCOLAS DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre a obrigatoriedade dos exames biométricos de vista, audiometria, diagnóstico de obesidade e de capacidade física nas escolas do Município de São Paulo, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DOS EXAMES BIOMÉTRICOS DE VISTA, AUDIOMETRIA, DIAGNÓSTICO DE OBESIDADE E DE CAPACIDADE FÍSICA NAS ESCOLAS DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre a obrigatoriedade dos exames biométricos de vista, audiometria, diagnóstico de obesidade e de capacidade física nas escolas do Município de São Paulo, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0200-2013.pdf",
   "valor": null,

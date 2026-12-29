@@ -3,7 +3,18 @@
     "AURÉLIO NOMURA"
   ],
   "chave_splegis": "356139",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:45-03:00",
+    "etiquetas": [
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Regula plataformas digitais que intermediam hospedagem na cidade, o que se enquadra no radar, mas o efeito parece limitado ao aluguel de curta temporada.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Projeto que define regras para alugar imóveis residenciais por meio de aplicativos e plataformas de hospedagem em São Paulo. Como o texto enviado é só a ementa, não dá para saber quais obrigações as plataformas teriam.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-03-16",
   "desfecho": {
@@ -22,12 +33,16 @@
   "historico": true,
   "id": "cmsp-pl-2020-140",
   "orgao_autor": "Aurélio Nomura",
+  "original": {
+    "texto": "DISPÕE SOBRE A EXPLORAÇÃO DE IMÓVEIS RESIDENCIAIS NO SERVIÇO DE HOSPEDAGEM ATRAVÉS DE APLICATIVOS OU PLATAFORMAS DE INTERMEDIAÇÃO NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO.",
+    "titulo": "DISPÕE SOBRE A EXPLORAÇÃO DE IMÓVEIS RESIDENCIAIS NO SERVIÇO DE HOSPEDAGEM ATRAVÉS DE APLICATIVOS OU PLATAFORMAS DE INTERMEDIAÇÃO NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO."
+  },
   "referencia": "PL 140/2020",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A EXPLORAÇÃO DE IMÓVEIS RESIDENCIAIS NO SERVIÇO DE HOSPEDAGEM ATRAVÉS DE APLICATIVOS OU PLATAFORMAS DE INTERMEDIAÇÃO NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO.",
+  "texto": "Dispõe sobre a exploração de imóveis residenciais no serviço de hospedagem através de aplicativos ou plataformas de intermediação no âmbito do Município de São Paulo.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A EXPLORAÇÃO DE IMÓVEIS RESIDENCIAIS NO SERVIÇO DE HOSPEDAGEM ATRAVÉS DE APLICATIVOS OU PLATAFORMAS DE INTERMEDIAÇÃO NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO.",
+  "titulo": "Dispõe sobre a exploração de imóveis residenciais no serviço de hospedagem através de aplicativos ou plataformas de intermediação no âmbito do Município de São Paulo.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0140-2020.pdf",
   "valor": null

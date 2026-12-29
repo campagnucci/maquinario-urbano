@@ -3,7 +3,18 @@
     "NELO RODOLFO"
   ],
   "chave_splegis": "301985",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:53:40-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Muda regras sobre tecnologia na saúde em toda a cidade, atingindo tanto a rede pública quanto a privada.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Projeto que obriga médicos e hospitais públicos e privados da cidade a emitir atestados médicos em formato digital. Na prática, isso muda a forma como os pacientes recebem e usam esses documentos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-05-23",
   "desfecho": {
@@ -22,12 +33,16 @@
   "historico": true,
   "id": "cmsp-pl-2013-361",
   "orgao_autor": "Nelo Rodolfo",
+  "original": {
+    "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DE EMISSÃO DE ATESTADOS MÉDICOS DIGITAIS EM TODA A REDE HOSPITALAR PÚBLICA E PRIVADA, E AOS MÉDICOS EM GERAL, NO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DE EMISSÃO DE ATESTADOS MÉDICOS DIGITAIS EM TODA A REDE HOSPITALAR PÚBLICA E PRIVADA, E AOS MÉDICOS EM GERAL, NO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 361/2013",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DE EMISSÃO DE ATESTADOS MÉDICOS DIGITAIS EM TODA A REDE HOSPITALAR PÚBLICA E PRIVADA, E AOS MÉDICOS EM GERAL, NO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre a obrigatoriedade de emissão de atestados médicos digitais em toda a rede hospitalar pública e privada, e aos médicos em geral, no Município de São Paulo, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DE EMISSÃO DE ATESTADOS MÉDICOS DIGITAIS EM TODA A REDE HOSPITALAR PÚBLICA E PRIVADA, E AOS MÉDICOS EM GERAL, NO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre a obrigatoriedade de emissão de atestados médicos digitais em toda a rede hospitalar pública e privada, e aos médicos em geral, no Município de São Paulo, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0361-2013.pdf",
   "valor": null

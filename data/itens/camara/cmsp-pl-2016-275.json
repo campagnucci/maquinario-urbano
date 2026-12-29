@@ -3,7 +3,16 @@
     "CALVO"
   ],
   "chave_splegis": "316385",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:45-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave aparece como radar de trânsito sem componente de dados, então o item não muda direitos, dados nem serviços digitais de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que proíbe instalar radares e aparelhos de medir velocidade a menos de 200 metros do início da faixa de mudança de velocidade. Trata de onde os equipamentos podem ficar, sem falar de coleta ou uso de dados pessoais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:54-03:00",
   "data": "2016-05-31",
   "desfecho": null,
@@ -18,12 +27,16 @@
   "historico": true,
   "id": "cmsp-pl-2016-275",
   "orgao_autor": "Calvo",
+  "original": {
+    "texto": "DISPÕE SOBRE A PROIBIÇÃO DA INSTALAÇÃO DE RADARES, FISCALIZADORES ELETRÔNICOS E/OU AFERIDORES DE VELOCIDADES A MENOS DE 200 METROS DO INÍCIO DA FAIXA DE MUDANÇA DE VELOCIDADE.",
+    "titulo": "DISPÕE SOBRE A PROIBIÇÃO DA INSTALAÇÃO DE RADARES, FISCALIZADORES ELETRÔNICOS E/OU AFERIDORES DE VELOCIDADES A MENOS DE 200 METROS DO INÍCIO DA FAIXA DE MUDANÇA DE VELOCIDADE."
+  },
   "referencia": "PL 275/2016",
   "status": "1ª votação",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A PROIBIÇÃO DA INSTALAÇÃO DE RADARES, FISCALIZADORES ELETRÔNICOS E/OU AFERIDORES DE VELOCIDADES A MENOS DE 200 METROS DO INÍCIO DA FAIXA DE MUDANÇA DE VELOCIDADE.",
+  "texto": "Dispõe sobre a proibição da instalação de radares, fiscalizadores eletrônicos e/ou aferidores de velocidades a menos de 200 metros do início da faixa de mudança de velocidade.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A PROIBIÇÃO DA INSTALAÇÃO DE RADARES, FISCALIZADORES ELETRÔNICOS E/OU AFERIDORES DE VELOCIDADES A MENOS DE 200 METROS DO INÍCIO DA FAIXA DE MUDANÇA DE VELOCIDADE.",
+  "titulo": "Dispõe sobre a proibição da instalação de radares, fiscalizadores eletrônicos e/ou aferidores de velocidades a menos de 200 metros do início da faixa de mudança de velocidade.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0275-2016.pdf",
   "valor": null,

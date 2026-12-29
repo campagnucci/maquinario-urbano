@@ -3,7 +3,16 @@
     "AURÉLIO NOMURA"
   ],
   "chave_splegis": "354785",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:52:03-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata de equipamento de segurança em imóveis privados, sem vigilância, dados pessoais ou uso de tecnologia pela prefeitura, então a menção a sensores é só cenário.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto obriga a instalação de sensores de monóxido e dióxido de carbono em casas que têm aparelhos a gás, para dar mais segurança contra vazamentos. Trata de segurança doméstica, sem coleta de dados nem uso de tecnologia pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-11-19",
   "desfecho": {
@@ -22,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2019-768",
   "orgao_autor": "Aurélio Nomura",
+  "original": {
+    "texto": "DISPÕE SOBRE A INSTALAÇÃO DE SENSOR DE MONÓXIDO E DIÓXIDO DE CARBONO EM IMÓVEIS RESIDENCIAIS QUE DISPONHAM DE EQUIPAMENTO OU INSTALAÇÃO COM FUNCIONAMENTO A GÁS NO MUNICÍPIO DE SÃO PAULO.",
+    "titulo": "DISPÕE SOBRE A INSTALAÇÃO DE SENSOR DE MONÓXIDO E DIÓXIDO DE CARBONO EM IMÓVEIS RESIDENCIAIS QUE DISPONHAM DE EQUIPAMENTO OU INSTALAÇÃO COM FUNCIONAMENTO A GÁS NO MUNICÍPIO DE SÃO PAULO."
+  },
   "referencia": "PL 768/2019",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A INSTALAÇÃO DE SENSOR DE MONÓXIDO E DIÓXIDO DE CARBONO EM IMÓVEIS RESIDENCIAIS QUE DISPONHAM DE EQUIPAMENTO OU INSTALAÇÃO COM FUNCIONAMENTO A GÁS NO MUNICÍPIO DE SÃO PAULO.",
+  "texto": "Dispõe sobre a instalação de sensor de monóxido e dióxido de carbono em imóveis residenciais que disponham de equipamento ou instalação com funcionamento a gás no Município de São Paulo.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A INSTALAÇÃO DE SENSOR DE MONÓXIDO E DIÓXIDO DE CARBONO EM IMÓVEIS RESIDENCIAIS QUE DISPONHAM DE EQUIPAMENTO OU INSTALAÇÃO COM FUNCIONAMENTO A GÁS NO MUNICÍPIO DE SÃO PAULO.",
+  "titulo": "Dispõe sobre a instalação de sensor de monóxido e dióxido de carbono em imóveis residenciais que disponham de equipamento ou instalação com funcionamento a gás no Município de São Paulo.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0768-2019.pdf",
   "valor": null

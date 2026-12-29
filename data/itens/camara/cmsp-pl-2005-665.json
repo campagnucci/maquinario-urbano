@@ -3,7 +3,18 @@
     "AURÉLIO NOMURA"
   ],
   "chave_splegis": "213786",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:29:42-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Propõe uma política de conectividade e inclusão digital com uso de tecnologia específica em edificações da cidade, mas com efeito limitado e ainda em fase de projeto.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Projeto que cria um programa para economizar energia e gás em prédios e levar inclusão digital aos moradores, usando a própria rede elétrica para transmitir dados (tecnologia PLC). Ainda está em tramitação e pode mudar como as edificações acessam a internet.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:36-03:00",
   "data": "2005-10-18",
   "desfecho": {

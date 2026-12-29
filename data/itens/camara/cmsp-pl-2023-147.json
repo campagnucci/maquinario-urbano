@@ -4,7 +4,19 @@
     "NUNES PEIXEIRO"
   ],
   "chave_splegis": "443457",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:46:43-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "educação"
+    ],
+    "justificativa": "Cria vigilância por câmeras de forma ampla sobre a população escolar da rede municipal, o que muda diretamente como a prefeitura monitora pessoas.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto prevê a instalação de câmeras de vídeo e monitoramento em todas as escolas municipais de São Paulo. A medida amplia a vigilância sobre alunos, professores e funcionários.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:51-03:00",
   "data": "2023-03-30",
   "desfecho": null,

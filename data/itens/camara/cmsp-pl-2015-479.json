@@ -3,7 +3,19 @@
     "PROFESSOR TONINHO VESPOLI"
   ],
   "chave_splegis": "313484",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:51:26-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "trabalho e plataformas"
+    ],
+    "justificativa": "Muda regras sobre tecnologia e sobre o funcionamento de plataformas digitais de transporte na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria uma plataforma digital para o serviço de táxi em São Paulo e muda as regras que valem para motoristas e para o serviço. Ele mexe em como as corridas são organizadas por aplicativo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-09-10",
   "desfecho": {
@@ -23,12 +35,16 @@
   "historico": true,
   "id": "cmsp-pl-2015-479",
   "orgao_autor": "Professor Toninho Vespoli",
+  "original": {
+    "texto": "ALTERA DISPOSITIVOS DA LEI Nº 7.329, DE 11 DE JULHO DE 1969, COM AS ALTERAÇÕES POSTERIORES, PARA CRIAR A PLATAFORMA DIGITAL E MODIFICAR O SERVIÇO DE TRANSPORTE INDIVIDUAL DE PASSAGEIROS POR TÁXI NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "ALTERA DISPOSITIVOS DA LEI Nº 7.329, DE 11 DE JULHO DE 1969, COM AS ALTERAÇÕES POSTERIORES, PARA CRIAR A PLATAFORMA DIGITAL E MODIFICAR O SERVIÇO DE TRANSPORTE INDIVIDUAL DE PASSAGEIROS POR TÁXI NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 479/2015",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "ALTERA DISPOSITIVOS DA LEI Nº 7.329, DE 11 DE JULHO DE 1969, COM AS ALTERAÇÕES POSTERIORES, PARA CRIAR A PLATAFORMA DIGITAL E MODIFICAR O SERVIÇO DE TRANSPORTE INDIVIDUAL DE PASSAGEIROS POR TÁXI NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Altera dispositivos da Lei nº 7.329, de 11 de julho de 1969, com as alterações posteriores, para criar a plataforma digital e modificar o serviço de transporte individual de passageiros por táxi no âmbito do Município de São Paulo, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "ALTERA DISPOSITIVOS DA LEI Nº 7.329, DE 11 DE JULHO DE 1969, COM AS ALTERAÇÕES POSTERIORES, PARA CRIAR A PLATAFORMA DIGITAL E MODIFICAR O SERVIÇO DE TRANSPORTE INDIVIDUAL DE PASSAGEIROS POR TÁXI NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Altera dispositivos da Lei nº 7.329, de 11 de julho de 1969, com as alterações posteriores, para criar a plataforma digital e modificar o serviço de transporte individual de passageiros por táxi no âmbito do Município de São Paulo, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0479-2015.pdf",
   "valor": null

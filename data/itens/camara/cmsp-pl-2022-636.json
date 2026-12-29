@@ -6,7 +6,19 @@
     "SILVINHO LEITE"
   ],
   "chave_splegis": "434605",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:47:01-03:00",
+    "etiquetas": [
+      "educação",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Define uma política pública de inclusão digital para idosos, com efeito real sobre o acesso a serviços, embora limitado a um programa de capacitação.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe um programa municipal para ensinar pessoas idosas a usar celular, internet e aplicativos de comunicação. A ideia é ajudar essa parcela da população a acessar serviços e falar com familiares e órgãos públicos online.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:55-03:00",
   "data": "2022-11-16",
   "desfecho": {

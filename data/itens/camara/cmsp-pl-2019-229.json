@@ -3,7 +3,16 @@
     "DANIEL ANNENBERG"
   ],
   "chave_splegis": "350704",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:47:44-03:00",
+    "etiquetas": [],
+    "justificativa": "O projeto trata de premiação genérica de inovação, sem componente claro de tecnologia usada, comprada ou regulada pela prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Propõe criar um prêmio municipal para pessoas e organizações que façam boas práticas de inovação em São Paulo. O texto não define tecnologia específica nem uso de sistemas ou dados pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-04-02",
   "desfecho": {
@@ -22,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2019-229",
   "orgao_autor": "Daniel Annenberg",
+  "original": {
+    "texto": "“INSTITUI O PREMIA SAMPA - PRÊMIO DE INOVAÇÃO DA CIDADE DE SÃO PAULO, A SER CONCEDIDO A PESSOAS FÍSICAS OU JURÍDICAS, DE DIREITO PÚBLICO OU PRIVADO, QUE DESENVOLVAM BOAS PRÁTICAS PARA AMPLIAR O POTENCIAL INOVADOR DA CAPITAL.”",
+    "titulo": "“INSTITUI O PREMIA SAMPA - PRÊMIO DE INOVAÇÃO DA CIDADE DE SÃO PAULO, A SER CONCEDIDO A PESSOAS FÍSICAS OU JURÍDICAS, DE DIREITO PÚBLICO OU PRIVADO, QUE DESENVOLVAM BOAS PRÁTICAS PARA AMPLIAR O POTENCIAL INOVADOR DA CAPITAL.”"
+  },
   "referencia": "PL 229/2019",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "“INSTITUI O PREMIA SAMPA - PRÊMIO DE INOVAÇÃO DA CIDADE DE SÃO PAULO, A SER CONCEDIDO A PESSOAS FÍSICAS OU JURÍDICAS, DE DIREITO PÚBLICO OU PRIVADO, QUE DESENVOLVAM BOAS PRÁTICAS PARA AMPLIAR O POTENCIAL INOVADOR DA CAPITAL.”",
+  "texto": "“institui o premia sampa - prêmio de inovação da cidade de são paulo, a ser concedido a pessoas físicas ou jurídicas, de direito público ou privado, que desenvolvam boas práticas para ampliar o potencial inovador da capital.”",
   "tipo": "pl",
-  "titulo": "“INSTITUI O PREMIA SAMPA - PRÊMIO DE INOVAÇÃO DA CIDADE DE SÃO PAULO, A SER CONCEDIDO A PESSOAS FÍSICAS OU JURÍDICAS, DE DIREITO PÚBLICO OU PRIVADO, QUE DESENVOLVAM BOAS PRÁTICAS PARA AMPLIAR O POTENCIAL INOVADOR DA CAPITAL.”",
+  "titulo": "“institui o premia sampa - prêmio de inovação da cidade de são paulo, a ser concedido a pessoas físicas ou jurídicas, de direito público ou privado, que desenvolvam boas práticas para ampliar o potencial inovador da capital.”",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0229-2019.pdf",
   "valor": null

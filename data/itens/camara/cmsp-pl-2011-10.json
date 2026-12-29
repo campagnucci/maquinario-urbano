@@ -3,7 +3,16 @@
     "JAMIL MURAD"
   ],
   "chave_splegis": "276299",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:24:42-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra 'vigilância' aparece no sentido sanitário e policial de telefones de contato, sem tratar de tecnologia, dados ou compras do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto obriga estabelecimentos comerciais a exibir na entrada os telefones da vigilância em saúde e de uma delegacia de proteção ao cidadão. Não há tecnologia, dados pessoais nem uso do poder público em jogo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:54-03:00",
   "data": "2010-12-15",
   "desfecho": {

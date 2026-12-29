@@ -3,7 +3,16 @@
     "ROBERTO TRÍPOLI"
   ],
   "chave_splegis": "311327",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:52:15-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave de vigilância aparece, mas o tema é o uso de animais por empresas privadas, sem componente tecnológico nem uso pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que proíbe empresas de segurança privada de usar cães para guarda na cidade. Não trata de tecnologia, dados ou uso de sistemas pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-02-26",
   "desfecho": {
@@ -22,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2015-55",
   "orgao_autor": "Roberto Trípoli",
+  "original": {
+    "texto": "PROÍBE A UTILIZAÇÃO DE CÃES POR EMPRESAS DE SEGURANÇA PATRIMONIAL PRIVADA E DE VIGILÂNCIA, PARA FINS DE GUARDA, NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "PROÍBE A UTILIZAÇÃO DE CÃES POR EMPRESAS DE SEGURANÇA PATRIMONIAL PRIVADA E DE VIGILÂNCIA, PARA FINS DE GUARDA, NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 55/2015",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "PROÍBE A UTILIZAÇÃO DE CÃES POR EMPRESAS DE SEGURANÇA PATRIMONIAL PRIVADA E DE VIGILÂNCIA, PARA FINS DE GUARDA, NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Proíbe a utilização de cães por empresas de segurança patrimonial privada e de vigilância, para fins de guarda, no âmbito do Município de São Paulo e dá outras providências.",
   "tipo": "pl",
-  "titulo": "PROÍBE A UTILIZAÇÃO DE CÃES POR EMPRESAS DE SEGURANÇA PATRIMONIAL PRIVADA E DE VIGILÂNCIA, PARA FINS DE GUARDA, NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Proíbe a utilização de cães por empresas de segurança patrimonial privada e de vigilância, para fins de guarda, no âmbito do Município de São Paulo e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0055-2015.pdf",
   "valor": null

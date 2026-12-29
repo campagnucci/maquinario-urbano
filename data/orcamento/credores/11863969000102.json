@@ -24,12 +24,12 @@
     },
     "2026": {
       "empenhado": 19483516.9,
-      "liquidado": 17496789.92,
+      "liquidado": 17530412.44,
       "pago": 17496789.92,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-21T06:47:58-03:00",
+  "atualizado_em": "2026-12-28T16:49:37-03:00",
   "cnpj": "11863969000102",
   "contratos": [
     {
@@ -70,7 +70,7 @@
       "aditamentos": 844830.8,
       "assinatura": null,
       "empenhado": 901101.02,
-      "liquidado": 805613.06,
+      "liquidado": 839235.58,
       "modalidade": "Pregão",
       "numero": "33968/2024",
       "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE LIMPEZA, ASSEIO E CONSERVAÇÃO PREDIAL VISANDO À OBTENÇÃO DE ADEQUADAS CONDIÇÕES DE SALUBRIDADE E HIGIENE COM DISPONIBILIZAÇÃO DE MÃO DE OBRA E COM FORNECIMENTO DE MATERIAIS DE LIMPEZA, SABONETEIRAS, DISPENSER DE PAPEL, MÁQUINAS, UTENSÍLIOS E EQUIPAMENTOS INCLUINDO-SE DESINSETIZAÇÃO E DESRATIZAÇÃO A SEREM EXECUTADOS NAS INSTALAÇÕES DA SEDE DA SUBPREFEITURA DA CASA VERDE/CACHOEIRINHA, SITUADA NA AVENIDA ORDEM E PROGRESSO, 1001 – JARDIM DAS LARANJEIRAS – CEP 02518-130, pelo período de 12 (doze) meses, conforme especificações constantes do Anexo II – Termo de Referência - deste Edital",
@@ -196,7 +196,7 @@
     {
       "cod": "2100",
       "empenhado": 409533.51,
-      "liquidado": 336225.2,
+      "liquidado": 369847.72,
       "nome": "Administração da Unidade",
       "orgao": "Subprefeitura Casa Verde/Limão/Cachoeirinha",
       "pago": 336225.2
@@ -214,7 +214,7 @@
     {
       "cod": "00.1.500.9001",
       "empenhado": 19483516.9,
-      "liquidado": 17496789.92,
+      "liquidado": 17530412.44,
       "nome": "Recursos não vinculados de Impostos",
       "pago": 17496789.92
     },
@@ -237,7 +237,7 @@
     {
       "cod": "44",
       "empenhado": 409533.51,
-      "liquidado": 336225.2,
+      "liquidado": 369847.72,
       "nome": "Subprefeitura Casa Verde/Limão/Cachoeirinha",
       "pago": 336225.2
     },
@@ -259,7 +259,7 @@
   "total": {
     "empenhado": 19483516.9,
     "empenhos": 29,
-    "liquidado": 17496789.92,
+    "liquidado": 17530412.44,
     "pago": 17496789.92
   }
 }

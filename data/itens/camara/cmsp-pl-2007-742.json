@@ -3,7 +3,18 @@
     "ANTONIO DONATO"
   ],
   "chave_splegis": "235366",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:28:15-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Regula o uso de câmeras para vigiar multidões na cidade, embora o efeito seja limitado a eventos e o texto seja antigo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Projeto de 2007 que obriga o monitoramento por câmeras em eventos que reúnem público. A proposta trata de vigilância por imagens, mas o texto disponível não mostra se ainda está em tramitação.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:27-03:00",
   "data": "2007-10-25",
   "desfecho": null,

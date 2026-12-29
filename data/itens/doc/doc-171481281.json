@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-28T16:30:04-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de rotina que apenas corrige a numeração de um processo individual de multas, sem relação com política ou compra de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Subprefeitura da Mooca corrigiu o número de um processo de cancelamento de multas aplicadas à empresa de patinetes Whoosh. A mudança é apenas de número de processo, sem alterar regras ou dados.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-28T16:28:24-03:00",
+  "data": "2026-12-28",
+  "documento": "171481281",
+  "edicao": "Ano 71 / 338 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "patinete*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171481281",
+  "orgao_autor": "Subprefeitura da Mooca",
+  "referencia": "Despacho Rerratificação · doc. 171481281 · Subprefeitura da Mooca",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Rerratificação",
+  "texto": "6042.2026/0001593-3 - Multas: cancelamento\nDespacho rerratificação\nInteressado(a): WHOOSH BR ALUGUEL DE PATINETES LTDA.\nDESPACHO: O Subprefeito da Mooca, no uso das competências que lhe são atribuídas por Lei, RERRATIFICA o Despacho publicado no dia 23/12/2026, Atos do Executivo n° 2454122. Onde se lê \"...Processo 6046.2026/002129-0...\" leia-se \"...Processo 6046.2026/0016262-8...\".",
+  "tipo": "ato",
+  "titulo": "6042.2026/0001593-3 - Multas: cancelamento",
+  "unidade": "Unidade de Autos de Infração",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?NyJR_5hGK09PFGz3hDHeARYcU6EtWbt-HJK2RFn5yTYFdd4vu6c7Oq9QdWVh-z8qFvQ2bGLFnHG5ApJuMeGDS44H3Pu-S57s7X0rG1FkF5M6PYLfvzQz5gL7q4uU9GUn",
+  "url_pdf": null,
+  "valor": null
+}

@@ -3,7 +3,16 @@
     "FLORIANO PESARO"
   ],
   "chave_splegis": "261489",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:26:21-03:00",
+    "etiquetas": [],
+    "justificativa": "Regula o descarte de resíduos eletrônicos, sem componente de vigilância, dados pessoais, sistemas ou compras de TI pela prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto de 2009 que define regras para coletar, reciclar e dar destino final ao lixo eletrônico na cidade. Trata de meio ambiente e resíduos, não de vigilância, dados ou uso de tecnologia pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:05-03:00",
   "data": "2009-09-21",
   "desfecho": null,

@@ -3,7 +3,16 @@
     "EDIR SALES"
   ],
   "chave_splegis": "315437",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:52-03:00",
+    "etiquetas": [],
+    "justificativa": "É apenas uma homenagem em calendário oficial, sem mudança em políticas, dados ou uso de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto acrescenta ao calendário oficial da cidade um dia dedicado aos profissionais de imprensa de mídia eletrônica e digital. Trata-se de uma homenagem, sem efeito sobre serviços, dados ou tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:54-03:00",
   "data": "2016-03-16",
   "desfecho": {
@@ -22,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2016-105",
   "orgao_autor": "Edir Sales",
+  "original": {
+    "texto": "ALTERA A LEI Nº 14.485, DE 19 DE JULHO DE 2007, COM A FINALIDADE DE INCLUIR NO CALENDÁRIO OFICIAL DE EVENTOS DA CIDADE DE SÃO PAULO O DIA DO PROFISSIONAL DE IMPRENSA DE MÍDIA ELETRÔNICA E DE MÍDIA DIGITAL, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "ALTERA A LEI Nº 14.485, DE 19 DE JULHO DE 2007, COM A FINALIDADE DE INCLUIR NO CALENDÁRIO OFICIAL DE EVENTOS DA CIDADE DE SÃO PAULO O DIA DO PROFISSIONAL DE IMPRENSA DE MÍDIA ELETRÔNICA E DE MÍDIA DIGITAL, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 105/2016",
   "status": "aprovado",
   "subtipo": "Projeto de Lei",
-  "texto": "ALTERA A LEI Nº 14.485, DE 19 DE JULHO DE 2007, COM A FINALIDADE DE INCLUIR NO CALENDÁRIO OFICIAL DE EVENTOS DA CIDADE DE SÃO PAULO O DIA DO PROFISSIONAL DE IMPRENSA DE MÍDIA ELETRÔNICA E DE MÍDIA DIGITAL, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Altera a Lei nº 14.485, de 19 de julho de 2007, com a finalidade de incluir no Calendário Oficial de Eventos da Cidade de São Paulo o Dia do Profissional de Imprensa de Mídia Eletrônica e de Mídia Digital, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "ALTERA A LEI Nº 14.485, DE 19 DE JULHO DE 2007, COM A FINALIDADE DE INCLUIR NO CALENDÁRIO OFICIAL DE EVENTOS DA CIDADE DE SÃO PAULO O DIA DO PROFISSIONAL DE IMPRENSA DE MÍDIA ELETRÔNICA E DE MÍDIA DIGITAL, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Altera a Lei nº 14.485, de 19 de julho de 2007, com a finalidade de incluir no Calendário Oficial de Eventos da Cidade de São Paulo o Dia do Profissional de Imprensa de Mídia Eletrônica e de Mídia Digital, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0105-2016.pdf",
   "valor": null

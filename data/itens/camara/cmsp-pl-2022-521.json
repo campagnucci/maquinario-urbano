@@ -4,7 +4,16 @@
     "GILBERTO NASCIMENTO"
   ],
   "chave_splegis": "430402",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:47:09-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave aparece por causa do serviço de aplicativo, mas a tecnologia é só o cenário e a proposta não trata de dados, plataformas ou sistemas do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto permitiria anúncios e propaganda nos carros usados em transporte por aplicativo na cidade de São Paulo. O tema é publicidade em veículos, e não o uso de tecnologia ou dados pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:55-03:00",
   "data": "2022-08-24",
   "desfecho": null,

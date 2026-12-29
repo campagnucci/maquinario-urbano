@@ -3,7 +3,19 @@
     "MARLON LUZ"
   ],
   "chave_splegis": "401730",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:48:27-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria uma exigência de cadastro e regula o registro de dados pessoais de usuários de plataformas digitais em larga escala, o que muda direitos de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga quem usa aplicativos de transporte como Uber e 99 a fazer um cadastro antes de pedir corridas. Também define regras para o cadastro de usuários feito pelas plataformas, o que envolve dados pessoais de muita gente.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-08-20",
   "desfecho": null,

@@ -3,7 +3,18 @@
     "PAULO FIORILO"
   ],
   "chave_splegis": "301318",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:53:53-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Se aprovado, o projeto cria uma regra municipal sobre conectividade sem fio, que pode afetar serviços e espaços usados pela população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Projeto de lei que quer tornar obrigatória a instalação de tecnologia para conectar aparelhos eletrônicos sem fio. A ementa não detalha onde ela seria exigida, então o alcance depende do texto completo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-04-24",
   "desfecho": {
@@ -22,12 +33,16 @@
   "historico": true,
   "id": "cmsp-pl-2013-253",
   "orgao_autor": "Paulo Fiorilo",
+  "original": {
+    "texto": "TORNA OBRIGATÓRIA A INSTALAÇÃO DA TECNOLOGIA DE CONEXÃO DE DISPOSITIVOS ELETRÔNICOS SEM FIO E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "TORNA OBRIGATÓRIA A INSTALAÇÃO DA TECNOLOGIA DE CONEXÃO DE DISPOSITIVOS ELETRÔNICOS SEM FIO E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 253/2013",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "TORNA OBRIGATÓRIA A INSTALAÇÃO DA TECNOLOGIA DE CONEXÃO DE DISPOSITIVOS ELETRÔNICOS SEM FIO E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Torna obrigatória a instalação da tecnologia de conexão de dispositivos eletrônicos sem fio e dá outras providências.",
   "tipo": "pl",
-  "titulo": "TORNA OBRIGATÓRIA A INSTALAÇÃO DA TECNOLOGIA DE CONEXÃO DE DISPOSITIVOS ELETRÔNICOS SEM FIO E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Torna obrigatória a instalação da tecnologia de conexão de dispositivos eletrônicos sem fio e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0253-2013.pdf",
   "valor": null

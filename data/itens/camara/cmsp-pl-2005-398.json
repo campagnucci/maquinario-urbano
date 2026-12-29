@@ -3,7 +3,19 @@
     "EDIVALDO ESTIMA"
   ],
   "chave_splegis": "211356",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:29:51-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Porque define por lei como a prefeitura escolhe e usa softwares, o que muda a forma como o poder público decide e gasta com tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga a Prefeitura de São Paulo a dar preferência a programas e sistemas de computador abertos, que qualquer pessoa pode examinar, usar e modificar. Isso pode reduzir a dependência de empresas fornecedoras e tornar as contas de tecnologia da cidade mais transparentes.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:36-03:00",
   "data": "2005-06-23",
   "desfecho": null,

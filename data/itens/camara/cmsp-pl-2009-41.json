@@ -3,7 +3,19 @@
     "AURÉLIO MIGUEL"
   ],
   "chave_splegis": "255882",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:27:20-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Cria um sistema de rastreamento por localização e biometria ligado à telefonia celular, o que toca em dados pessoais sensíveis, mesmo com alcance limitado a um grupo específico.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe um sistema de GPS com biometria para rastrear pessoas com deficiência visual ou baixa visão pelo celular. A ideia é de apoio à mobilidade, mas exige localização e dados biométricos dessas pessoas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:05-03:00",
   "data": "2009-02-05",
   "desfecho": null,

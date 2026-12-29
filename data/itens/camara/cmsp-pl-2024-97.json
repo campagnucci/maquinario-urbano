@@ -3,7 +3,19 @@
     "RINALDI DIGILIO"
   ],
   "chave_splegis": "466604",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:45:30-03:00",
+    "etiquetas": [
+      "educação",
+      "dados e privacidade"
+    ],
+    "justificativa": "Propõe um sistema digital na rede escolar que monitora a chegada de crianças, o que envolve dados pessoais de menores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria um aplicativo que avisa os pais quando a criança chega à escola. Ele trata de dados sobre a localização e a rotina de menores, o que exige cuidado com privacidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-02-16",
   "desfecho": {

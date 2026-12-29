@@ -3,7 +3,16 @@
     "DALTON SILVANO"
   ],
   "chave_splegis": "312769",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:51:48-03:00",
+    "etiquetas": [],
+    "justificativa": "A tecnologia aparece só como cenário de uma obrigação imposta a empresas privadas, sem uso, compra ou dado do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Propõe obrigar estabelecimentos comerciais e de serviços privados a informar, por sistemas automatizados, quantas pessoas há dentro deles. A prefeitura não usa, compra nem fiscaliza essa tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-06-30",
   "desfecho": {
@@ -22,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2015-335",
   "orgao_autor": "Dalton Silvano",
+  "original": {
+    "texto": "DISPÕE SOBRE A ADOÇÃO DE SISTEMAS AUTOMATIZADOS DE INFORMAÇÃO DA LOTAÇÃO PELOS ESTABELECIMENTOS COMERCIAIS E DE SERVIÇOS PRIVADOS QUE ATENDAM À POPULAÇÃO NA CIDADE DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE A ADOÇÃO DE SISTEMAS AUTOMATIZADOS DE INFORMAÇÃO DA LOTAÇÃO PELOS ESTABELECIMENTOS COMERCIAIS E DE SERVIÇOS PRIVADOS QUE ATENDAM À POPULAÇÃO NA CIDADE DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 335/2015",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A ADOÇÃO DE SISTEMAS AUTOMATIZADOS DE INFORMAÇÃO DA LOTAÇÃO PELOS ESTABELECIMENTOS COMERCIAIS E DE SERVIÇOS PRIVADOS QUE ATENDAM À POPULAÇÃO NA CIDADE DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre a adoção de sistemas automatizados de informação da lotação pelos estabelecimentos comerciais e de serviços privados que atendam à população na Cidade de São Paulo, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A ADOÇÃO DE SISTEMAS AUTOMATIZADOS DE INFORMAÇÃO DA LOTAÇÃO PELOS ESTABELECIMENTOS COMERCIAIS E DE SERVIÇOS PRIVADOS QUE ATENDAM À POPULAÇÃO NA CIDADE DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre a adoção de sistemas automatizados de informação da lotação pelos estabelecimentos comerciais e de serviços privados que atendam à população na Cidade de São Paulo, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0335-2015.pdf",
   "valor": null

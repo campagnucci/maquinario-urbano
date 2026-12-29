@@ -3,7 +3,16 @@
     "EDUARDO TUMA"
   ],
   "chave_splegis": "303913",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:53:12-03:00",
+    "etiquetas": [],
+    "justificativa": "É um projeto de calendário e conscientização, sem efeito sobre vigilância, dados, serviços digitais ou compras de tecnologia do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Propõe uma semana anual de campanhas educativas sobre crimes cometidos pela internet, como golpes e fraudes. Não cria novas regras de tecnologia nem muda serviços ou dados da prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-08-30",
   "desfecho": {
@@ -22,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2013-608",
   "orgao_autor": "Eduardo Tuma",
+  "original": {
+    "texto": "ESTABELECE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO A SEMANA EDUCATIVA DE COMBATE AOS CRIMES DE INTERNET, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "ESTABELECE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO A SEMANA EDUCATIVA DE COMBATE AOS CRIMES DE INTERNET, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 608/2013",
   "status": "aprovado",
   "subtipo": "Projeto de Lei",
-  "texto": "ESTABELECE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO A SEMANA EDUCATIVA DE COMBATE AOS CRIMES DE INTERNET, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Estabelece no âmbito do Município de São Paulo a Semana Educativa de Combate aos Crimes de Internet, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "ESTABELECE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO A SEMANA EDUCATIVA DE COMBATE AOS CRIMES DE INTERNET, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Estabelece no âmbito do Município de São Paulo a Semana Educativa de Combate aos Crimes de Internet, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0608-2013.pdf",
   "valor": null

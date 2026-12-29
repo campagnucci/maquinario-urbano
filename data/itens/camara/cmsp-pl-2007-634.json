@@ -3,7 +3,18 @@
     "ELISEU GABRIEL"
   ],
   "chave_splegis": "234184",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:28:21-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata da governança de políticas de tecnologia no município, mas sem medidas concretas sobre sistemas, dados ou serviços, e o projeto é de 2007.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe a criação de um conselho na prefeitura para orientar as políticas de ciência e tecnologia da cidade. Ele seria um espaço para discutir como o poder público planeja e usa essas áreas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:27-03:00",
   "data": "2007-09-18",
   "desfecho": {

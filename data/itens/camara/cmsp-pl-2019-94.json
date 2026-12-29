@@ -3,7 +3,18 @@
     "RICARDO TEIXEIRA"
   ],
   "chave_splegis": "350206",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:08-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Cria um serviço digital da prefeitura que atende o público diretamente, com efeito real mas limitado ao tema de proteção animal.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto propõe que a Prefeitura de São Paulo crie um aplicativo para que a população denuncie casos de maus-tratos contra animais. Seria um canal digital novo para receber e encaminhar essas denúncias.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-02-22",
   "desfecho": {
@@ -22,12 +33,16 @@
   "historico": true,
   "id": "cmsp-pl-2019-94",
   "orgao_autor": "Ricardo Teixeira",
+  "original": {
+    "texto": "DISPÕE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO SOBRE A CRIAÇÃO DE APLICATIVO PARA DENUNCIAR MAUS TRATOS DE ANIMAIS E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO SOBRE A CRIAÇÃO DE APLICATIVO PARA DENUNCIAR MAUS TRATOS DE ANIMAIS E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 94/2019",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO SOBRE A CRIAÇÃO DE APLICATIVO PARA DENUNCIAR MAUS TRATOS DE ANIMAIS E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe no âmbito do Município de São Paulo sobre a criação de aplicativo para denunciar maus tratos de animais e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO SOBRE A CRIAÇÃO DE APLICATIVO PARA DENUNCIAR MAUS TRATOS DE ANIMAIS E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe no âmbito do Município de São Paulo sobre a criação de aplicativo para denunciar maus tratos de animais e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0094-2019.pdf",
   "valor": null

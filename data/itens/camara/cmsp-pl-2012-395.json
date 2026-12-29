@@ -3,7 +3,18 @@
     "FERNANDO ESTIMA"
   ],
   "chave_splegis": "298463",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:23:26-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Cria uma política municipal nova de conectividade pública, que muda regras sobre tecnologia e o acesso da população à internet.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe criar um programa que oferece internet sem fio gratuita em pontos específicos da cidade. Hoje o texto trata de regras para esse serviço público de conexão.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:44-03:00",
   "data": "2012-09-11",
   "desfecho": null,

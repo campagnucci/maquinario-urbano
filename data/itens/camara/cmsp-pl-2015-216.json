@@ -3,7 +3,16 @@
     "MARCOS BELIZÁRIO"
   ],
   "chave_splegis": "312178",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:52:02-03:00",
+    "etiquetas": [],
+    "justificativa": "A tecnologia é apenas um detalhe físico de instalação exigida de estabelecimentos privados, sem relação com dados, vigilância ou compras e serviços do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto exige que banheiros de restaurantes tenham porta com abertura automática por sensor de presença. A tecnologia aparece só como detalhe de construção e não envolve dados, vigilância ou uso pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-05-12",
   "desfecho": {
@@ -22,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2015-216",
   "orgao_autor": "Marcos Belizário",
+  "original": {
+    "texto": "ACRESCE SEÇÃO 14.3 AO CAPÍTULO 14 DO ANEXO I, INTEGRANTE À LEI Nº 11.228, DE 25 DE JUNHO DE 1992, E DÁ OUTRAS PROVIDÊNCIAS. (REF. A INSTALAÇÕES SANITÁRIAS EM RESTAURANTES - DEVERÃO POSSUIR PORTA DE ABERTURA AUTOMÁTICA COM SENSOR DE PRESENÇA).",
+    "titulo": "ACRESCE SEÇÃO 14.3 AO CAPÍTULO 14 DO ANEXO I, INTEGRANTE À LEI Nº 11.228, DE 25 DE JUNHO DE 1992, E DÁ OUTRAS PROVIDÊNCIAS. (REF. A INSTALAÇÕES SANITÁRIAS EM RESTAURANTES - DEVERÃO POSSUIR PORTA DE ABERTURA AUTOMÁTICA COM SENSOR DE PRESENÇA)."
+  },
   "referencia": "PL 216/2015",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "ACRESCE SEÇÃO 14.3 AO CAPÍTULO 14 DO ANEXO I, INTEGRANTE À LEI Nº 11.228, DE 25 DE JUNHO DE 1992, E DÁ OUTRAS PROVIDÊNCIAS. (REF. A INSTALAÇÕES SANITÁRIAS EM RESTAURANTES - DEVERÃO POSSUIR PORTA DE ABERTURA AUTOMÁTICA COM SENSOR DE PRESENÇA).",
+  "texto": "AcrescE seção 14.3 ao Capítulo 14 do Anexo I, integrante à Lei nº 11.228, de 25 de junho de 1992, e dá outras providências. (Ref. a instalações sanitárias em restaurantes - deverão possuir porta de abertura automática com sensor de presença).",
   "tipo": "pl",
-  "titulo": "ACRESCE SEÇÃO 14.3 AO CAPÍTULO 14 DO ANEXO I, INTEGRANTE À LEI Nº 11.228, DE 25 DE JUNHO DE 1992, E DÁ OUTRAS PROVIDÊNCIAS. (REF. A INSTALAÇÕES SANITÁRIAS EM RESTAURANTES - DEVERÃO POSSUIR PORTA DE ABERTURA AUTOMÁTICA COM SENSOR DE PRESENÇA).",
+  "titulo": "AcrescE seção 14.3 ao Capítulo 14 do Anexo I, integrante à Lei nº 11.228, de 25 de junho de 1992, e dá outras providências. (Ref. a instalações sanitárias em restaurantes - deverão possuir porta de abertura automática com sensor de presença).",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0216-2015.pdf",
   "valor": null

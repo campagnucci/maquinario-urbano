@@ -3,7 +3,19 @@
     "ATÍLIO FRANCISCO"
   ],
   "chave_splegis": "312490",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:51:54-03:00",
+    "etiquetas": [
+      "transparência e dados abertos",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Trata de dados públicos disponibilizados online pelo poder público, o que se encaixa em transparência e dados abertos, com efeito limitado sobre um grupo específico de usuários.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga a Prefeitura a publicar no site oficial onde ficam todas as vagas de estacionamento reservadas a pessoas com deficiência e idosos. A ideia é que quem precisa dessas vagas consiga encontrá-las antes de sair de casa.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-06-02",
   "desfecho": null,
@@ -18,12 +30,16 @@
   "historico": true,
   "id": "cmsp-pl-2015-274",
   "orgao_autor": "Atílio Francisco",
+  "original": {
+    "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DE DISPONIBILIZAR NO SÍTIO OFICIAL DA INTERNET DA CIDADE DE SÃO PAULO A LOCALIZAÇÃO DE TODAS AS VAGAS DE ESTACIONAMENTO PARA PESSOAS COM DEFICIÊNCIA E IDOSOS, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DE DISPONIBILIZAR NO SÍTIO OFICIAL DA INTERNET DA CIDADE DE SÃO PAULO A LOCALIZAÇÃO DE TODAS AS VAGAS DE ESTACIONAMENTO PARA PESSOAS COM DEFICIÊNCIA E IDOSOS, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 274/2015",
   "status": "1ª votação",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A OBRIGATORIEDADE DE DISPONIBILIZAR NO SÍTIO OFICIAL DA INTERNET DA CIDADE DE SÃO PAULO A LOCALIZAÇÃO DE TODAS AS VAGAS DE ESTACIONAMENTO PARA PESSOAS COM DEFICIÊNCIA E IDOSOS, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre a obrigatoriedade de disponibilizar no sítio oficial da internet da Cidade de São Paulo a localização de todas as vagas de estacionamento para pessoas com deficiência e idosos, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DE DISPONIBILIZAR NO SÍTIO OFICIAL DA INTERNET DA CIDADE DE SÃO PAULO A LOCALIZAÇÃO DE TODAS AS VAGAS DE ESTACIONAMENTO PARA PESSOAS COM DEFICIÊNCIA E IDOSOS, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre a obrigatoriedade de disponibilizar no sítio oficial da internet da Cidade de São Paulo a localização de todas as vagas de estacionamento para pessoas com deficiência e idosos, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0274-2015.pdf",
   "valor": null,

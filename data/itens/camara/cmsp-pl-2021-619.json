@@ -3,7 +3,16 @@
     "ANDRÉ SANTOS"
   ],
   "chave_splegis": "403437",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:48:20-03:00",
+    "etiquetas": [],
+    "justificativa": "O projeto cria equipamentos físicos de recarga elétrica, sem mudar regras de tecnologia, dados pessoais ou serviços digitais do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Autoriza a prefeitura a instalar totens em vias públicas para recarregar bicicletas e patinetes elétricos. Trata de infraestrutura de mobilidade, sem coleta de dados, vigilância ou serviço digital.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-09-14",
   "desfecho": null,

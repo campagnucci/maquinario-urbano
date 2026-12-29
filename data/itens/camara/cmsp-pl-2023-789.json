@@ -3,7 +3,20 @@
     "JORGE WILSON FILHO"
   ],
   "chave_splegis": "465171",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:45:43-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade",
+      "educação"
+    ],
+    "justificativa": "Amplia o uso de reconhecimento facial sobre crianças nas escolas da cidade, o que envolve dados biométricos de menores em larga escala.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga escolas municipais a usar reconhecimento facial para registrar a entrada e a saída dos alunos. Os pais receberiam mensagens de texto com esses horários.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:52-03:00",
   "data": "2023-12-21",
   "desfecho": {

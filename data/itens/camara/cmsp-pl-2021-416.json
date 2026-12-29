@@ -26,7 +26,19 @@
     "LUNA ZARATTINI"
   ],
   "chave_splegis": "397763",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:48:41-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "Cria vigilância por câmeras sobre agentes e abordagens feitas na cidade, com geração de imagens que tratam dados pessoais da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga a Guarda Civil Metropolitana a usar microcâmeras presas a coletes, capacetes ou outros equipamentos nas ações de rua. Também prevê câmeras externas nas viaturas dos órgãos de segurança pública.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-06-25",
   "desfecho": null,

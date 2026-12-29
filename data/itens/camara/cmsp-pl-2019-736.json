@@ -4,7 +4,16 @@
     "GILBERTO NATALINI"
   ],
   "chave_splegis": "354593",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:52:09-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave aparece por acaso: o registro é de equipamentos de energia de terceiros, sem componente de dados pessoais, vigilância ou sistemas do poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto cria um registro público com as instalações de geradores elétricos na cidade. Trata de equipamentos de energia, não de tecnologia digital usada ou regulada pelo poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-11-05",
   "desfecho": {
@@ -23,12 +32,16 @@
   "historico": true,
   "id": "cmsp-pl-2019-736",
   "orgao_autor": "Aurélio Nomura, Gilberto Natalini",
+  "original": {
+    "texto": "ESTABELECE O REGISTRO DA INSTALAÇÃO DE GERADORES ELÉTRICOS EM BANCO DE DADOS PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS",
+    "titulo": "ESTABELECE O REGISTRO DA INSTALAÇÃO DE GERADORES ELÉTRICOS EM BANCO DE DADOS PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS"
+  },
   "referencia": "PL 736/2019",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "ESTABELECE O REGISTRO DA INSTALAÇÃO DE GERADORES ELÉTRICOS EM BANCO DE DADOS PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS",
+  "texto": "Estabelece o registro da instalação de geradores elétricos em banco de dados público e dá outras providências",
   "tipo": "pl",
-  "titulo": "ESTABELECE O REGISTRO DA INSTALAÇÃO DE GERADORES ELÉTRICOS EM BANCO DE DADOS PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS",
+  "titulo": "Estabelece o registro da instalação de geradores elétricos em banco de dados público e dá outras providências",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0736-2019.pdf",
   "valor": null

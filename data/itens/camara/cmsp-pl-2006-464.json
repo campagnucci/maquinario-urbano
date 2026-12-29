@@ -3,7 +3,16 @@
     "AURÉLIO MIGUEL"
   ],
   "chave_splegis": "220433",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:29:05-03:00",
+    "etiquetas": [],
+    "justificativa": "A lei exige câmeras de estabelecimentos privados, então a tecnologia é só o cenário e o poder público não a usa, compra nem regula.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Propõe obrigar agências bancárias e instituições financeiras da cidade a instalar câmeras de vídeo em volta de suas agências. A regra vale para empresas privadas, e a prefeitura não usa nem compra essas câmeras.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:32-03:00",
   "data": "2006-08-16",
   "desfecho": null,

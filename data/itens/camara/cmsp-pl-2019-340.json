@@ -3,7 +3,16 @@
     "DRA. SANDRA TADEU"
   ],
   "chave_splegis": "351552",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:47:31-03:00",
+    "etiquetas": [],
+    "justificativa": "A tecnologia aparece só como meio de transporte: o projeto não cria, compra nem regula sistemas, dados ou serviços digitais pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que torna obrigatório o uso de capacete e faixa refletiva por quem anda de patinete. Trata de segurança no trânsito e não envolve tecnologia do poder público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-05-15",
   "desfecho": {
@@ -22,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2019-340",
   "orgao_autor": "Dra. Sandra Tadeu",
+  "original": {
+    "texto": "INSTITUI A OBRIGATORIEDADE DO USO DE CAPACETE E FAIXA REFLETIVA QUANDO DO USO DE PATINETES.",
+    "titulo": "INSTITUI A OBRIGATORIEDADE DO USO DE CAPACETE E FAIXA REFLETIVA QUANDO DO USO DE PATINETES."
+  },
   "referencia": "PL 340/2019",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "INSTITUI A OBRIGATORIEDADE DO USO DE CAPACETE E FAIXA REFLETIVA QUANDO DO USO DE PATINETES.",
+  "texto": "Institui a obrigatoriedade do uso de capacete e faixa refletiva quando do uso de patinetes.",
   "tipo": "pl",
-  "titulo": "INSTITUI A OBRIGATORIEDADE DO USO DE CAPACETE E FAIXA REFLETIVA QUANDO DO USO DE PATINETES.",
+  "titulo": "Institui a obrigatoriedade do uso de capacete e faixa refletiva quando do uso de patinetes.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0340-2019.pdf",
   "valor": null

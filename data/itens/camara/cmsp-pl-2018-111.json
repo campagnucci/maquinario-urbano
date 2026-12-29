@@ -3,7 +3,19 @@
     "ISAC FÉLIX"
   ],
   "chave_splegis": "346883",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:58-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade"
+    ],
+    "justificativa": "O projeto muda regras sobre câmeras de vigilância usadas em espaços públicos, o que afeta diretamente a privacidade de quem circula pela cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Projeto que define regras de segurança para instalar câmeras de vigilância em ruas, praças e outros equipamentos públicos de São Paulo. Trata de como essas imagens da população podem ser captadas e usadas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:45-03:00",
   "data": "2018-03-21",
   "desfecho": null,
@@ -19,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2018-111",
   "orgao_autor": "Isac Félix",
+  "original": {
+    "texto": "DISPÕE SOBRE REGRAS DE SEGURNAÇA PARA INSTALAÇÃO DE CÂMERAS DE VIGILÂNCIA ELETRÔNICA EM ESPAÇOS PÚBLICOS E EQUIPAMENTOS URBANOS, NO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE REGRAS DE SEGURNAÇA PARA INSTALAÇÃO DE CÂMERAS DE VIGILÂNCIA ELETRÔNICA EM ESPAÇOS PÚBLICOS E EQUIPAMENTOS URBANOS, NO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 111/2018",
   "status": "sem desfecho registrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE REGRAS DE SEGURNAÇA PARA INSTALAÇÃO DE CÂMERAS DE VIGILÂNCIA ELETRÔNICA EM ESPAÇOS PÚBLICOS E EQUIPAMENTOS URBANOS, NO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre regras de segurnaça para instalação de câmeras de vigilância eletrônica em espaços públicos e equipamentos urbanos, no Município de São Paulo, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE REGRAS DE SEGURNAÇA PARA INSTALAÇÃO DE CÂMERAS DE VIGILÂNCIA ELETRÔNICA EM ESPAÇOS PÚBLICOS E EQUIPAMENTOS URBANOS, NO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre regras de segurnaça para instalação de câmeras de vigilância eletrônica em espaços públicos e equipamentos urbanos, no Município de São Paulo, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0111-2018.pdf",
   "valor": null

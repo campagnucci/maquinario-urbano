@@ -3,7 +3,19 @@
     "PROFESSOR TONINHO VESPOLI"
   ],
   "chave_splegis": "408571",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:48:06-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Cria um serviço digital do poder público voltado ao público, com efeito real, mas limitado, por se tratar de um catálogo informativo.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe a criação de um aplicativo público que reúne as leis federais, estaduais e municipais sobre direitos das pessoas com deficiência. A ideia é facilitar o acesso dessa população a essas informações pelo celular.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-11-09",
   "desfecho": null,

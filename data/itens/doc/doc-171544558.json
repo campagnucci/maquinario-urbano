@@ -1,0 +1,44 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-28T16:32:17-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de conectividade pelo poder público, mas de porte pequeno e com tecnologia de rotina, sem vigilância, dados pessoais ou mudança de serviço ao público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura do Jabaquara contratou por R$ 21,6 mil uma empresa para manter um link de internet dedicado de 100 Mbps, funcionando 24 horas por dia, por 36 meses. O contrato inclui equipamentos, suporte técnico e ferramenta para medir o serviço prestado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-28T16:28:24-03:00",
+  "data": "2026-12-28",
+  "documento": "171544558",
+  "edicao": "Ano 71 / 338 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "software*",
+      "hardware",
+      "suporte tecnico",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171544558",
+  "orgao_autor": "Subprefeitura do Jabaquara",
+  "referencia": "Extrato de Contrato/Nota de empenho (NP) · doc. 171544558 · Subprefeitura do Jabaquara",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Contrato/Nota de empenho (NP)",
+  "texto": "Principal\nNúmero do Contrato\n34/SUB-JA/2026\nContratado(a)\nB R A SERVIÇOS DE COMUNICAÇÃO LTDA\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n32.799.248/0001-50\nData da Assinatura\n22/12/2026\nPrazo do Contrato\n36\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nEXTRATO DE TERMO DE CONTRATO: PROCESSO SEI N° 6042.2026/0002341-3 PREGÃO ELETRÔNICA Nº 05/SUB-JA/2026; OBJETO DO CONTRATO: Contratação de empresa especializada na prestação de serviços de telecomunicações para a implantação, operação, instalação e manutenção de um link de acesso, síncrono, dedicado à internet, na velocidade de 100 Mbps (cem megabits por segundo), com disponibilidade 24 (vinte e quatro) horas por dia, durante 07 (sete) dias da semana, a partir de sua ativação até o término do contrato, a ser instalado na Subprefeitura Jabaquara, com fornecimento dos equipamentos necessários à execução do serviço, suporte técnico e ferramenta para medição do serviço prestado (mão de obra, software e hardware), pelo prazo de 36 (trinta e seis) meses; CNPJ DA CONTRATANTE: 05.659.015/0001-80 CONTRATADA: B R A SERVIÇOS DE COMUNICAÇÃO LTDA - CNPJ DA CONTRATADA: 32.799.248/0001-50; VALOR TOTAL R$ R$ 21.600,00 (vinte e um mil e seiscentos reais).\nData de Publicação\n28/12/2026\nÍntegra do Contrato (Número do Documento SEI)\n171429427",
+  "tipo": "ato",
+  "titulo": "EXTRATO DE TERMO DE CONTRATO: PROCESSO SEI N° 6042.2026/0002341-3 PREGÃO ELETRÔNICA Nº 05/SUB-JA/2026; OBJETO DO CONTRATO: Contratação de empresa especializada na prestação de serviços de telecomunicações para a implantação, operação, instalação e manutenção de um link de acesso, síncrono, dedicado ",
+  "unidade": "Comissão Permanente de Licitação",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?svq8APUmN4MrlUtevnpFlm73XC1y0NNDTRh9Y8kX0edOLUhetdWFqCqmR0XbSKm6j5ett-zlEvzCRbx_QYhCaabTcxzqyYNFBdtaY-IV5T7GftMPZWSSttchFT0McKsV",
+  "url_pdf": null,
+  "valor": null
+}

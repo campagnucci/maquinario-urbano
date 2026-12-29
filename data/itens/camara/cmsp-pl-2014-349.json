@@ -40,7 +40,19 @@
     "RODOLFO DESPACHANTE"
   ],
   "chave_splegis": "309829",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:52:36-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "mobilidade e apps"
+    ],
+    "justificativa": "A proposta altera diretamente as regras de um serviço de plataforma digital e de trabalho por aplicativo que milhares de pessoas usam ou exercem na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto propõe proibir que carros particulares cadastrados em aplicativos façam transporte pago de passageiros na cidade. Se aprovado, mudaria a forma como motoristas trabalham e como as pessoas se deslocam.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:04-03:00",
   "data": "2014-07-24",
   "desfecho": {
@@ -59,12 +71,16 @@
   "historico": true,
   "id": "cmsp-pl-2014-349",
   "orgao_autor": "Wadih Mutran, Ushitaro Kamia, Gilson Barreto, Nelo Rodolfo, Toninho Paiva, Paulo Frange, Dalton Silvano, Calvo, Atílio Francisco, Eliseu Gabriel, Adilson Amadeu, Abou Anni, Aurélio Miguel, Claudinho De Souza, Adolfo Quintas, Noemi Nonato, Quito Formiga, Senival Moura, Alfredinho, Ricardo Teixeira, Netinho De Paula, Edir Sales, Anibal De Freitas Filho, Salomão Pereira, Marquito, Ota, Reis, Vavá, Ricardo Nunes, Ari Friedenbach, Eduardo Tuma, Alessandro Guedes, Jair Tatto, Conte Lopes, Pr. Edemilson Chaves, Valdecir Cabrabom, Jonas Camisa Nova, Rodolfo Despachante",
+  "original": {
+    "texto": "DISPÕE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO SOBRE A PROIBIÇÃO DO USO DE CARROS PARTICULARES CADASTRADOS EM APLICATIVOS PARA O TRANSPORTE REMUNERADO INDIVIDUAL DE PESSOAS E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO SOBRE A PROIBIÇÃO DO USO DE CARROS PARTICULARES CADASTRADOS EM APLICATIVOS PARA O TRANSPORTE REMUNERADO INDIVIDUAL DE PESSOAS E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 349/2014",
   "status": "aprovado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO SOBRE A PROIBIÇÃO DO USO DE CARROS PARTICULARES CADASTRADOS EM APLICATIVOS PARA O TRANSPORTE REMUNERADO INDIVIDUAL DE PESSOAS E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe no âmbito do Município de São Paulo sobre a proibição do uso de carros particulares cadastrados em aplicativos para o transporte remunerado individual de pessoas e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO SOBRE A PROIBIÇÃO DO USO DE CARROS PARTICULARES CADASTRADOS EM APLICATIVOS PARA O TRANSPORTE REMUNERADO INDIVIDUAL DE PESSOAS E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe no âmbito do Município de São Paulo sobre a proibição do uso de carros particulares cadastrados em aplicativos para o transporte remunerado individual de pessoas e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0349-2014.pdf",
   "valor": null

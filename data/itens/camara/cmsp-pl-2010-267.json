@@ -3,7 +3,18 @@
     "DALTON SILVANO"
   ],
   "chave_splegis": "268823",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:25:27-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "O projeto cria obrigação de o poder público instalar câmeras de vigilância na cidade, um efeito real, mas limitado a pontos de táxi.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que a Prefeitura instale câmeras de segurança nos pontos de táxi com mais de cinco vagas. Trata-se de vigilância por câmeras feita pelo poder público em espaços de uso coletivo.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2010-06-10",
   "desfecho": {

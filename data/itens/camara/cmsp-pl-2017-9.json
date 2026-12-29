@@ -4,7 +4,19 @@
     "MARIO COVAS NETO"
   ],
   "chave_splegis": "317920",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:50:21-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Cria um banco de dados genéticos sensíveis da prefeitura sobre pessoas em situação de rua, o que muda o tratamento de dados pessoais em larga escala e pode servir à vigilância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Propõe criar um banco municipal com o perfil genético de pessoas em situação de rua sem documento e de pessoas falecidas como indigentes. Isso cria uma base de dados biológicos sensíveis sobre população vulnerável.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:49-03:00",
   "data": "2017-01-10",
   "desfecho": {
@@ -23,12 +35,16 @@
   "historico": true,
   "id": "cmsp-pl-2017-9",
   "orgao_autor": "Toninho Paiva, Mario Covas Neto",
+  "original": {
+    "texto": "DISPÕE SOBRE A CRIAÇÃO DE BANCO DE DADOS DE ARMAZENAMENTO DE PERFIL GENÉTICO DE PESSOAS EM SITUAÇÃO DE RUA SEM DOCUMENTO DE IDENTIFICAÇÃO E FALECIDAS EM CONDIÇÃO DE INDIGENTE, NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE A CRIAÇÃO DE BANCO DE DADOS DE ARMAZENAMENTO DE PERFIL GENÉTICO DE PESSOAS EM SITUAÇÃO DE RUA SEM DOCUMENTO DE IDENTIFICAÇÃO E FALECIDAS EM CONDIÇÃO DE INDIGENTE, NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 9/2017",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A CRIAÇÃO DE BANCO DE DADOS DE ARMAZENAMENTO DE PERFIL GENÉTICO DE PESSOAS EM SITUAÇÃO DE RUA SEM DOCUMENTO DE IDENTIFICAÇÃO E FALECIDAS EM CONDIÇÃO DE INDIGENTE, NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre a criação de banco de dados de armazenamento de perfil genético de pessoas em situação de rua sem documento de identificação e falecidas em condição de indigente, no âmbito do Município de São Paulo, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A CRIAÇÃO DE BANCO DE DADOS DE ARMAZENAMENTO DE PERFIL GENÉTICO DE PESSOAS EM SITUAÇÃO DE RUA SEM DOCUMENTO DE IDENTIFICAÇÃO E FALECIDAS EM CONDIÇÃO DE INDIGENTE, NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre a criação de banco de dados de armazenamento de perfil genético de pessoas em situação de rua sem documento de identificação e falecidas em condição de indigente, no âmbito do Município de São Paulo, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0009-2017.pdf",
   "valor": null

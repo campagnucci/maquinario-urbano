@@ -3,7 +3,18 @@
     "RICARDO NUNES"
   ],
   "chave_splegis": "395775",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:48:49-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Muda as regras municipais para instalação de infraestrutura de telecomunicações, o que afeta diretamente a conectividade de quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto define como as antenas de telefonia e internet da cidade devem ser licenciadas, incluindo as de pequeno porte e as móveis. Ele pode afetar onde e como essas antenas são instaladas nos bairros.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-06-01",
   "desfecho": {

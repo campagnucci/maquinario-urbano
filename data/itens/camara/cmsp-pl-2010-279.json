@@ -7,7 +7,19 @@
     "FLORIANO PESARO"
   ],
   "chave_splegis": "269078",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:25:25-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura",
+      "governo digital e serviços"
+    ],
+    "justificativa": "A lei regularia o acesso digital de quem vive na cidade, incluindo telecentros públicos, mas tem efeito limitado a um tipo de estabelecimento.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que lan houses, cyber cafés e telecentros tenham pelo menos um computador com programas que leem a tela em voz alta e programas que ampliam o que aparece na tela. Assim, pessoas com deficiência visual teriam acesso mais fácil à internet nesses lugares.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2010-06-17",
   "desfecho": {

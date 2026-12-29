@@ -3,7 +3,18 @@
     "JAIR TATTO"
   ],
   "chave_splegis": "354257",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:52:19-03:00",
+    "etiquetas": [
+      "mobilidade e apps"
+    ],
+    "justificativa": "Propõe um sistema de sensores operado pelo poder público que afeta diretamente como pedestres vulneráveis atravessam as ruas, embora o texto não detalhe coleta de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto propõe instalar sensores nos semáforos da cidade para que o tempo de travessia aumente quando detectarem idosos ou pessoas com deficiência. Ele trata de um equipamento de tecnologia que a prefeitura passaria a usar no espaço público.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-10-09",
   "desfecho": {
@@ -22,12 +33,16 @@
   "historico": true,
   "id": "cmsp-pl-2019-676",
   "orgao_autor": "Jair Tatto",
+  "original": {
+    "texto": "DISPÕE SOBRE A INSTALAÇÃO DE SENSORES NOS SEMÁFOROS DO MUNICÍPIO DE SÃO PAULO PARA AUMENTAR O TEMPO DE TRAVESSIA DOS IDOSOS, PESSOAS COM DEFICIÊNCIA, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE A INSTALAÇÃO DE SENSORES NOS SEMÁFOROS DO MUNICÍPIO DE SÃO PAULO PARA AUMENTAR O TEMPO DE TRAVESSIA DOS IDOSOS, PESSOAS COM DEFICIÊNCIA, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 676/2019",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A INSTALAÇÃO DE SENSORES NOS SEMÁFOROS DO MUNICÍPIO DE SÃO PAULO PARA AUMENTAR O TEMPO DE TRAVESSIA DOS IDOSOS, PESSOAS COM DEFICIÊNCIA, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre a instalação de sensores nos semáforos do Município de São Paulo para aumentar o tempo de travessia dos idosos, pessoas com deficiência, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A INSTALAÇÃO DE SENSORES NOS SEMÁFOROS DO MUNICÍPIO DE SÃO PAULO PARA AUMENTAR O TEMPO DE TRAVESSIA DOS IDOSOS, PESSOAS COM DEFICIÊNCIA, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre a instalação de sensores nos semáforos do Município de São Paulo para aumentar o tempo de travessia dos idosos, pessoas com deficiência, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0676-2019.pdf",
   "valor": null

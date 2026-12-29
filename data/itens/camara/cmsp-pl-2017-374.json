@@ -3,7 +3,18 @@
     "GILBERTO NASCIMENTO"
   ],
   "chave_splegis": "331802",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:49:44-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Cria uma obrigação de câmeras em estabelecimentos privados e dá à GCM acesso às imagens, o que amplia a vigilância da população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto obriga estacionamentos comerciais a instalar câmeras de segurança. Além disso, a Guarda Civil Metropolitana poderá conferir essas imagens sempre que pedir.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:50-03:00",
   "data": "2017-06-06",
   "desfecho": {
@@ -22,12 +33,16 @@
   "historico": true,
   "id": "cmsp-pl-2017-374",
   "orgao_autor": "Gilberto Nascimento",
+  "original": {
+    "texto": "DISPÕE SOBRE A INSTALAÇÃO DE CÂMERAS DE SEGURANÇA EM ESTACIONAMENTOS COMERCIAIS E A CONFERÊNCIA PELA GUARDA CIVIL METROPOLITANA SEMPRE QUE SOLICITADO.",
+    "titulo": "DISPÕE SOBRE A INSTALAÇÃO DE CÂMERAS DE SEGURANÇA EM ESTACIONAMENTOS COMERCIAIS E A CONFERÊNCIA PELA GUARDA CIVIL METROPOLITANA SEMPRE QUE SOLICITADO."
+  },
   "referencia": "PL 374/2017",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A INSTALAÇÃO DE CÂMERAS DE SEGURANÇA EM ESTACIONAMENTOS COMERCIAIS E A CONFERÊNCIA PELA GUARDA CIVIL METROPOLITANA SEMPRE QUE SOLICITADO.",
+  "texto": "Dispõe sobre a instalação de câmeras de segurança em estacionamentos comerciais e a conferência pela Guarda Civil Metropolitana sempre que solicitado.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A INSTALAÇÃO DE CÂMERAS DE SEGURANÇA EM ESTACIONAMENTOS COMERCIAIS E A CONFERÊNCIA PELA GUARDA CIVIL METROPOLITANA SEMPRE QUE SOLICITADO.",
+  "titulo": "Dispõe sobre a instalação de câmeras de segurança em estacionamentos comerciais e a conferência pela Guarda Civil Metropolitana sempre que solicitado.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0374-2017.pdf",
   "valor": null

@@ -3,7 +3,16 @@
     "CONTE LOPES"
   ],
   "chave_splegis": "300934",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:54:08-03:00",
+    "etiquetas": [],
+    "justificativa": "A vigilância é feita por agentes humanos, sem componente tecnológico, então não entra no radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto cria um posto da Guarda Civil Municipal para vigiar e proteger os Clubes da Comunidade. A proposta trata de presença de guardas, sem câmeras, dados ou sistemas digitais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-04-05",
   "desfecho": null,
@@ -18,12 +27,16 @@
   "historico": true,
   "id": "cmsp-pl-2013-198",
   "orgao_autor": "Conte Lopes",
+  "original": {
+    "texto": "DISPÕE SOBRE A INSTITUIÇÃO DE POSTO DA GUARDA CIVIL MUNICIPAL PARA VIGILÂNCIA E PROTEÇÃO DOS \"CLUBES DA COMUNIDADE\".",
+    "titulo": "DISPÕE SOBRE A INSTITUIÇÃO DE POSTO DA GUARDA CIVIL MUNICIPAL PARA VIGILÂNCIA E PROTEÇÃO DOS \"CLUBES DA COMUNIDADE\"."
+  },
   "referencia": "PL 198/2013",
   "status": "1ª votação",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A INSTITUIÇÃO DE POSTO DA GUARDA CIVIL MUNICIPAL PARA VIGILÂNCIA E PROTEÇÃO DOS \"CLUBES DA COMUNIDADE\".",
+  "texto": "Dispõe sobre a instituição de posto da Guarda Civil Municipal para vigilância e proteção dos \"Clubes da Comunidade\".",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A INSTITUIÇÃO DE POSTO DA GUARDA CIVIL MUNICIPAL PARA VIGILÂNCIA E PROTEÇÃO DOS \"CLUBES DA COMUNIDADE\".",
+  "titulo": "Dispõe sobre a instituição de posto da Guarda Civil Municipal para vigilância e proteção dos \"Clubes da Comunidade\".",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0198-2013.pdf",
   "valor": null,

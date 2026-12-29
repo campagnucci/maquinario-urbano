@@ -3,7 +3,18 @@
     "CELSO GIANNAZI"
   ],
   "chave_splegis": "352220",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:52:44-03:00",
+    "etiquetas": [
+      "educação"
+    ],
+    "justificativa": "Está no radar por tratar da tecnologia na educação, mas o efeito prático é limitado à forma de escolha de um professor.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "Propõe que o professor responsável pela informática educativa e o de sala de leitura de cada escola sejam escolhidos pelo Conselho de Escola. A mudança trata de como essas funções são preenchidas, não de novos sistemas ou dados.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-07-04",
   "desfecho": null,
@@ -18,12 +29,16 @@
   "historico": true,
   "id": "cmsp-pl-2019-434",
   "orgao_autor": "Celso Giannazi",
+  "original": {
+    "texto": "GARANTE A ELEIÇÃO PELO CONSELHO DE ESCOLA PARA O PROFESSOR ORIENTADOR INFORMÁTICA EDUCATIVA - POIE E PROFESSOR ORIENTADOR DE SALA DE LEITURA - POSL DE CADA UNIDADE ESCOLAR.",
+    "titulo": "GARANTE A ELEIÇÃO PELO CONSELHO DE ESCOLA PARA O PROFESSOR ORIENTADOR INFORMÁTICA EDUCATIVA - POIE E PROFESSOR ORIENTADOR DE SALA DE LEITURA - POSL DE CADA UNIDADE ESCOLAR."
+  },
   "referencia": "PL 434/2019",
   "status": "sem desfecho registrado",
   "subtipo": "Projeto de Lei",
-  "texto": "GARANTE A ELEIÇÃO PELO CONSELHO DE ESCOLA PARA O PROFESSOR ORIENTADOR INFORMÁTICA EDUCATIVA - POIE E PROFESSOR ORIENTADOR DE SALA DE LEITURA - POSL DE CADA UNIDADE ESCOLAR.",
+  "texto": "Garante a eleição pelo Conselho de Escola para o professor orientador informática educativa - POIE e professor orientador de sala de leitura - POSL de cada unidade escolar.",
   "tipo": "pl",
-  "titulo": "GARANTE A ELEIÇÃO PELO CONSELHO DE ESCOLA PARA O PROFESSOR ORIENTADOR INFORMÁTICA EDUCATIVA - POIE E PROFESSOR ORIENTADOR DE SALA DE LEITURA - POSL DE CADA UNIDADE ESCOLAR.",
+  "titulo": "Garante a eleição pelo Conselho de Escola para o professor orientador informática educativa - POIE e professor orientador de sala de leitura - POSL de cada unidade escolar.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0434-2019.pdf",
   "valor": null

@@ -4,7 +4,19 @@
     "MARLON LUZ"
   ],
   "chave_splegis": "401814",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:48:24-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Muda as regras gerais de como a prefeitura usa tecnologia e presta serviços digitais aos moradores, o que afeta diretamente quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria um estatuto para a administração pública digital da cidade, com regras sobre como a prefeitura deve oferecer serviços pela internet. Ele também define princípios de transparência e eficiência para esses serviços.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-08-24",
   "desfecho": null,

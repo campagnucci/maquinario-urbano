@@ -10,7 +10,18 @@
     "CRIS MONTEIRO"
   ],
   "chave_splegis": "397971",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:48:39-03:00",
+    "etiquetas": [
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Trata de regras para dados abertos e transparência ativa da prefeitura, tema central do observatório, mas com efeito limitado por ser uma consolidação de política de publicação de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Projeto de lei que organiza a política da prefeitura de São Paulo para publicar dados abertos e informações de forma ativa, sem esperar pedidos dos cidadãos. Na prática, pode facilitar o acesso da população a informações sobre gastos e serviços públicos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-06-29",
   "desfecho": {

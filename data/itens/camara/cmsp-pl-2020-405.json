@@ -3,7 +3,16 @@
     "SOUZA SANTOS"
   ],
   "chave_splegis": "359275",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:02-03:00",
+    "etiquetas": [],
+    "justificativa": "Os meios digitais são apenas canais de propaganda, e o projeto não trata de política, uso, compra ou regulação de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que cria uma campanha pública contra a violência doméstica e os abusos contra mulheres, divulgada em ônibus, metrô e plataformas digitais. A tecnologia aparece só como meio de divulgação, sem mudar dados, serviços ou compras da prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-06-29",
   "desfecho": {
@@ -23,12 +32,16 @@
   "historico": true,
   "id": "cmsp-pl-2020-405",
   "orgao_autor": "Souza Santos",
+  "original": {
+    "texto": "DISPÕE SOBRE CAMPANHA INSTITUCIONAL NOS VEÍCULOS DE TRANSPORTE PÚBLICO E PLATAFORMAS DIGITAIS DO MUNICÍPIO DE SÃO PAULO, COM O INTUITO DE CONSCIENTIZAR E COMBATER A VIOLÊNCIA DOMÉSTICA E ABUSOS CONTRA A MULHER E, DÁ OUTRAS PROVIDENCIAS.",
+    "titulo": "DISPÕE SOBRE CAMPANHA INSTITUCIONAL NOS VEÍCULOS DE TRANSPORTE PÚBLICO E PLATAFORMAS DIGITAIS DO MUNICÍPIO DE SÃO PAULO, COM O INTUITO DE CONSCIENTIZAR E COMBATER A VIOLÊNCIA DOMÉSTICA E ABUSOS CONTRA A MULHER E, DÁ OUTRAS PROVIDENCIAS."
+  },
   "referencia": "PL 405/2020",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE CAMPANHA INSTITUCIONAL NOS VEÍCULOS DE TRANSPORTE PÚBLICO E PLATAFORMAS DIGITAIS DO MUNICÍPIO DE SÃO PAULO, COM O INTUITO DE CONSCIENTIZAR E COMBATER A VIOLÊNCIA DOMÉSTICA E ABUSOS CONTRA A MULHER E, DÁ OUTRAS PROVIDENCIAS.",
+  "texto": "Dispõe sobre campanha institucional nos veículos de transporte público e plataformas digitais do município de são paulo, com o intuito de conscientizar e combater a violência doméstica e abusos contra a mulher e, dá outras providencias.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE CAMPANHA INSTITUCIONAL NOS VEÍCULOS DE TRANSPORTE PÚBLICO E PLATAFORMAS DIGITAIS DO MUNICÍPIO DE SÃO PAULO, COM O INTUITO DE CONSCIENTIZAR E COMBATER A VIOLÊNCIA DOMÉSTICA E ABUSOS CONTRA A MULHER E, DÁ OUTRAS PROVIDENCIAS.",
+  "titulo": "Dispõe sobre campanha institucional nos veículos de transporte público e plataformas digitais do município de são paulo, com o intuito de conscientizar e combater a violência doméstica e abusos contra a mulher e, dá outras providencias.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0405-2020.pdf",
   "valor": null

@@ -3,7 +3,16 @@
     "ALFREDINHO"
   ],
   "chave_splegis": "255625",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:27:33-03:00",
+    "etiquetas": [],
+    "justificativa": "A menção ao Bilhete Único é só o nome do benefício de tarifa, e o projeto não cria vigilância, dados pessoais, sistemas nem compras de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto cria meia tarifa para professores nos ônibus municipais de São Paulo, com um bilhete próprio. Trata de benefício de transporte, sem mudar o uso de tecnologia pela prefeitura.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:05-03:00",
   "data": "2009-01-28",
   "desfecho": null,

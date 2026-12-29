@@ -4,7 +4,16 @@
     "CELSO GIANNAZI"
   ],
   "chave_splegis": "356344",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:51:32-03:00",
+    "etiquetas": [],
+    "justificativa": "O texto trata de gratuidade no transporte para categorias de servidores e não envolve tecnologia, dados ou compras do poder público, então a palavra-chave apareceu por acaso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que daria passe livre no transporte coletivo municipal a agentes penitenciários e da Fundação Casa. Trata de benefício de transporte para servidores, sem uso de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-04-02",
   "desfecho": {
@@ -23,12 +32,16 @@
   "historico": true,
   "id": "cmsp-pl-2020-205",
   "orgao_autor": "Juliana Cardoso, Celso Giannazi",
+  "original": {
+    "texto": "INSTITUI O PASSE LIVRE NO TRANSPORTE COLETIVO MUNICIPAL AOS AGENTES DE SEGURANÇA PENITENCIÁRIO, AGENTES DE ESCOLTA E VIGILÂNCIA PENITENCIÁRIA E AGENTES DA FUNDAÇÃO CASA EM FACE DE EXERCEREM ATIVIDADES VINCULADOS A SEGURANÇA PÚBLICA E DE CARÁTER INTERMITENTE E DÁ OUTRAS PROVIDÊNCIAS",
+    "titulo": "INSTITUI O PASSE LIVRE NO TRANSPORTE COLETIVO MUNICIPAL AOS AGENTES DE SEGURANÇA PENITENCIÁRIO, AGENTES DE ESCOLTA E VIGILÂNCIA PENITENCIÁRIA E AGENTES DA FUNDAÇÃO CASA EM FACE DE EXERCEREM ATIVIDADES VINCULADOS A SEGURANÇA PÚBLICA E DE CARÁTER INTERMITENTE E DÁ OUTRAS PROVIDÊNCIAS"
+  },
   "referencia": "PL 205/2020",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "INSTITUI O PASSE LIVRE NO TRANSPORTE COLETIVO MUNICIPAL AOS AGENTES DE SEGURANÇA PENITENCIÁRIO, AGENTES DE ESCOLTA E VIGILÂNCIA PENITENCIÁRIA E AGENTES DA FUNDAÇÃO CASA EM FACE DE EXERCEREM ATIVIDADES VINCULADOS A SEGURANÇA PÚBLICA E DE CARÁTER INTERMITENTE E DÁ OUTRAS PROVIDÊNCIAS",
+  "texto": "Institui o passe livre no transporte coletivo municipal aos agentes de segurança penitenciário, agentes de escolta e vigilância penitenciária e agentes da fundação casa em face de exercerem atividades vinculados a segurança pública e de caráter intermitente e dá outras providências",
   "tipo": "pl",
-  "titulo": "INSTITUI O PASSE LIVRE NO TRANSPORTE COLETIVO MUNICIPAL AOS AGENTES DE SEGURANÇA PENITENCIÁRIO, AGENTES DE ESCOLTA E VIGILÂNCIA PENITENCIÁRIA E AGENTES DA FUNDAÇÃO CASA EM FACE DE EXERCEREM ATIVIDADES VINCULADOS A SEGURANÇA PÚBLICA E DE CARÁTER INTERMITENTE E DÁ OUTRAS PROVIDÊNCIAS",
+  "titulo": "Institui o passe livre no transporte coletivo municipal aos agentes de segurança penitenciário, agentes de escolta e vigilância penitenciária e agentes da fundação casa em face de exercerem atividades vinculados a segurança pública e de caráter intermitente e dá outras providências",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0205-2020.pdf",
   "valor": null

@@ -68,13 +68,13 @@
       "pago_restos": 9655690.03
     },
     "2026": {
-      "empenhado": 60692796.25,
-      "liquidado": 53981680.23,
-      "pago": 49739965.39,
+      "empenhado": 61107950.42,
+      "liquidado": 55011705.22,
+      "pago": 50119780.86,
       "pago_restos": 0.0
     }
   },
-  "atualizado_em": "2026-12-21T06:46:16-03:00",
+  "atualizado_em": "2026-12-28T16:48:33-03:00",
   "cnpj": "07432517000107",
   "contratos": [
     {
@@ -166,7 +166,7 @@
       "aditamentos": 0.0,
       "assinatura": "2024-08-30",
       "empenhado": 4764355.27,
-      "liquidado": 4370274.0,
+      "liquidado": 4561862.25,
       "modalidade": "Inexigibilidade",
       "numero": "134/SMSUB/COGEL/2024",
       "objeto": "Locação de 690 (seiscentos e noventa) equipamentos do tipo tablet e 690 impressoras do tipo portátil pessoal",
@@ -188,7 +188,7 @@
       "numero": "053SMSU2023",
       "objeto": "Contratação de serviços corporativos de infraestrutura de tecnologia da informação e comunicação (TIC), contendo 910 (novecentos e dez) unidades de microcomputadores corporativos, 30 (trinta) workstations e 10 (dez) notebooks – participação ampla, no valor total mensal de R$ 172.900,00 (cento e setenta e dois mil e novecentos reais), perfazendo o valor total para os 48 (quarenta e oito) meses de R$ 8.299.200,00 (oito milhões e duzentos e noventa e nove mil e duzentos reais) nestes termos.",
       "orgao": "Secretaria Municipal de Segurança Urbana",
-      "pago": 5623534.19,
+      "pago": 5811398.99,
       "processo": "6029202300121257",
       "publicacao": "2023-12-27",
       "reajustes": 181796.16,
@@ -239,7 +239,7 @@
       "numero": "013/SMSU/2024",
       "objeto": "A contratação pretendida destina-se à escolha de empresa para prestação de serviços de impressão distribuída, com recursos de reprografia, de digitalização, com disponibilização de equipamentos, sistema de controle, monitoramento e gerenciamento de impressões efetivamente realizadas, manutenção corretiva de software e equipamentos, com substituição de consumíveis, insumos, peças, componentes, kit de manutenção e materiais e fornecimento de suprimentos, inclusive papel, incluindo mão de obra, bem como atendimento de suporte e treinamento aos usuários da Secretaria Municipal de Segurança Urbana.",
       "orgao": "Secretaria Municipal de Segurança Urbana",
-      "pago": 1709313.34,
+      "pago": 1777073.09,
       "processo": "6029202300126445",
       "publicacao": "2024-06-18",
       "reajustes": 70203.12,
@@ -307,7 +307,7 @@
       "numero": "005/SIURB/2023",
       "objeto": "Contratação de empresa especializada para fornecimento de serviços de locação de equipamentos para impressão, cópia e digitalização de documentos e demais periféricos e cabos que possibilitem o uso dos equipamentos. Todos os equipamentos com solução completa de gerenciamento e suporte técnico preventivo e corretivo on-site.",
       "orgao": "Secretaria Municipal de Infraestrutura Urbana e Obras",
-      "pago": 1897032.11,
+      "pago": 1950376.83,
       "processo": "6022202200018855",
       "publicacao": "2023-02-02",
       "reajustes": 53977.57,
@@ -409,7 +409,7 @@
       "numero": "SF nº 57/2021",
       "objeto": "Impressão Corporativa",
       "orgao": "Secretaria Municipal da Fazenda",
-      "pago": 840351.55,
+      "pago": 841561.43,
       "processo": "6017202100240931",
       "publicacao": "2021-08-26",
       "reajustes": 79683.36,
@@ -460,7 +460,7 @@
       "numero": "001/SUB-PI/2024",
       "objeto": "Serviços de locação de computadores e monitores, con fornecimento de softwares, peças de reposição e instalação",
       "orgao": "Subprefeitura Pinheiros",
-      "pago": 650020.33,
+      "pago": 676863.07,
       "processo": "6050202300211269",
       "publicacao": "2024-03-06",
       "reajustes": 0.0,
@@ -511,7 +511,7 @@
       "numero": "13/2026",
       "objeto": "Serviços de locação de equipamentos, multifuncionais para impressão de material gráfico, incluindo fornecimento de equipamentos multifuncionais para impressão de material gráfico, incluindo fornecimento de suprimentos (exceto papel), manutenção e suporte técnico com fornecimento de peças, conforme descrições, condições e quantidades constantes do Anexo I - Termo de Referência - Especificações Técnicas",
       "orgao": "Câmara Municipal de São Paulo",
-      "pago": 26772.47,
+      "pago": 58014.15,
       "processo": "6032025",
       "publicacao": null,
       "reajustes": 0.0,
@@ -528,7 +528,7 @@
       "numero": "06/SUB-MB/2022",
       "objeto": "Contratação de empresa especializada na solução e gestão de serviços de impressão (Outsourcing), através de multifuncionais, incluindo instalação, suporte técnico e manutenção on-site (incluindo peças), além do fornecimento de insumos (toner, cartucho, bastões, cilindros, fusores, etc), exceto papel,",
       "orgao": "Subprefeitura M'Boi Mirim",
-      "pago": 381437.3,
+      "pago": 388276.91,
       "processo": "6045202200011694",
       "publicacao": "2022-06-04",
       "reajustes": 6392.97,
@@ -691,8 +691,8 @@
   "por_acao": [
     {
       "cod": "2171",
-      "empenhado": 47165879.88,
-      "liquidado": 42935600.51,
+      "empenhado": 47581034.05,
+      "liquidado": 43766432.7,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Fundo Municipal de Saúde",
       "pago": 39368798.7
@@ -700,7 +700,7 @@
     {
       "cod": "2818",
       "empenhado": 2282084.13,
-      "liquidado": 1880092.36,
+      "liquidado": 2071680.61,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal das Subprefeituras",
       "pago": 1880092.36
@@ -711,7 +711,7 @@
       "liquidado": 1880114.69,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Secretaria Municipal de Segurança Urbana",
-      "pago": 1692249.89
+      "pago": 1880114.69
     },
     {
       "cod": "2818",
@@ -735,7 +735,7 @@
       "liquidado": 673232.66,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Secretaria Municipal de Segurança Urbana",
-      "pago": 605472.91
+      "pago": 673232.66
     },
     {
       "cod": "2818",
@@ -751,7 +751,7 @@
       "liquidado": 510561.42,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Secretaria Municipal de Infraestrutura Urbana e Obras",
-      "pago": 411792.05
+      "pago": 465136.77
     },
     {
       "cod": "2100",
@@ -772,7 +772,7 @@
     {
       "cod": "2818",
       "empenhado": 470115.52,
-      "liquidado": 360726.5,
+      "liquidado": 368331.05,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Subprefeitura de Guaianases",
       "pago": 360726.5
@@ -783,7 +783,7 @@
       "liquidado": 303104.05,
       "nome": "Manutenção e Operação de Sistemas de Informação e Comunicação",
       "orgao": "Câmara Municipal de São Paulo",
-      "pago": 250604.44
+      "pago": 281846.12
     },
     {
       "cod": "2818",
@@ -807,16 +807,16 @@
       "liquidado": 244223.94,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orgao": "Subprefeitura Pinheiros",
-      "pago": 217381.2
+      "pago": 244223.94
     }
   ],
   "por_fonte": [
     {
       "cod": "00.1.500.9001",
-      "empenhado": 60274241.55,
-      "liquidado": 53635873.92,
+      "empenhado": 60689395.72,
+      "liquidado": 54665898.91,
       "nome": "Recursos não vinculados de Impostos",
-      "pago": 49426318.35
+      "pago": 49804923.94
     },
     {
       "cod": "09.1.501.9001",
@@ -837,7 +837,7 @@
       "empenhado": 34560.75,
       "liquidado": 20955.71,
       "nome": "PMSP-SF/PNAFM III Reembolsos - 22.947-4",
-      "pago": 4016.81
+      "pago": 5226.69
     },
     {
       "cod": "01.2.754.1911",
@@ -850,8 +850,8 @@
   "por_orgao": [
     {
       "cod": "84",
-      "empenhado": 47165879.88,
-      "liquidado": 42935600.51,
+      "empenhado": 47581034.05,
+      "liquidado": 43766432.7,
       "nome": "Fundo Municipal de Saúde",
       "pago": 39368798.7
     },
@@ -860,12 +860,12 @@
       "empenhado": 3088490.7,
       "liquidado": 2553347.35,
       "nome": "Secretaria Municipal de Segurança Urbana",
-      "pago": 2297722.8
+      "pago": 2553347.35
     },
     {
       "cod": "12",
       "empenhado": 2596039.66,
-      "liquidado": 2132636.73,
+      "liquidado": 2324224.98,
       "nome": "Secretaria Municipal das Subprefeituras",
       "pago": 2109933.53
     },
@@ -895,7 +895,7 @@
       "empenhado": 589829.61,
       "liquidado": 510561.42,
       "nome": "Secretaria Municipal de Infraestrutura Urbana e Obras",
-      "pago": 411792.05
+      "pago": 465136.77
     },
     {
       "cod": "29",
@@ -914,7 +914,7 @@
     {
       "cod": "68",
       "empenhado": 470115.52,
-      "liquidado": 360726.5,
+      "liquidado": 368331.05,
       "nome": "Subprefeitura de Guaianases",
       "pago": 360726.5
     },
@@ -923,7 +923,7 @@
       "empenhado": 361846.12,
       "liquidado": 303104.05,
       "nome": "Câmara Municipal de São Paulo",
-      "pago": 250604.44
+      "pago": 281846.12
     },
     {
       "cod": "27",
@@ -937,7 +937,7 @@
       "empenhado": 297907.4,
       "liquidado": 244223.94,
       "nome": "Subprefeitura Pinheiros",
-      "pago": 217381.2
+      "pago": 244223.94
     },
     {
       "cod": "83:83",
@@ -956,15 +956,15 @@
   ],
   "primeiro_empenho": "2026-01-13",
   "tecnologia": {
-    "empenhado": 59479126.13,
-    "empenhos": 98,
-    "liquidado": 53039163.95,
-    "pago": 48902383.25
+    "empenhado": 59894280.3,
+    "empenhos": 99,
+    "liquidado": 54069188.94,
+    "pago": 49282198.72
   },
   "total": {
-    "empenhado": 60692796.25,
-    "empenhos": 125,
-    "liquidado": 53981680.23,
-    "pago": 49739965.39
+    "empenhado": 61107950.42,
+    "empenhos": 126,
+    "liquidado": 55011705.22,
+    "pago": 50119780.86
   }
 }

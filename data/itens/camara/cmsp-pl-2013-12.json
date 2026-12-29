@@ -5,7 +5,18 @@
     "JOÃO ANANIAS"
   ],
   "chave_splegis": "300128",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:23:02-03:00",
+    "etiquetas": [
+      "governo digital e serviços"
+    ],
+    "justificativa": "Define como a participação popular em processos legislativos pode ocorrer por meio digital, o que organiza o acesso da população a um serviço público online.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto cria regras para que a população apresente projetos de lei à Câmara Municipal de São Paulo pela internet, usando a rede mundial de computadores. Assim, a participação popular poderia acontecer por meio digital, e não só presencialmente.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-02-05",
   "desfecho": null,
@@ -20,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2013-12",
   "orgao_autor": "Reis, Professor Toninho Vespoli, João Ananias",
+  "original": {
+    "texto": "REGULAMENTA A INICIATIVA POPULAR POR MEIO DA REDE MUNDIAL DE COMPUTADORES NO MUNICÍPIO DE SÃO PAULO.",
+    "titulo": "REGULAMENTA A INICIATIVA POPULAR POR MEIO DA REDE MUNDIAL DE COMPUTADORES NO MUNICÍPIO DE SÃO PAULO."
+  },
   "referencia": "PL 12/2013",
   "status": "sem desfecho registrado",
   "subtipo": "Projeto de Lei",
-  "texto": "REGULAMENTA A INICIATIVA POPULAR POR MEIO DA REDE MUNDIAL DE COMPUTADORES NO MUNICÍPIO DE SÃO PAULO.",
+  "texto": "Regulamenta a iniciativa popular por meio da rede mundial de computadores no município de São Paulo.",
   "tipo": "pl",
-  "titulo": "REGULAMENTA A INICIATIVA POPULAR POR MEIO DA REDE MUNDIAL DE COMPUTADORES NO MUNICÍPIO DE SÃO PAULO.",
+  "titulo": "Regulamenta a iniciativa popular por meio da rede mundial de computadores no município de São Paulo.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0012-2013.pdf",
   "valor": null

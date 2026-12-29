@@ -3,7 +3,20 @@
     "RICARDO TEIXEIRA"
   ],
   "chave_splegis": "465583",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:45:40-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "dados e privacidade",
+      "educação"
+    ],
+    "justificativa": "Propõe vigilância biométrica de estudantes da rede municipal, o que muda como a prefeitura trata dados pessoais de crianças e adolescentes.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto quer colocar catracas com reconhecimento facial e biometria em todas as escolas municipais, para registrar a entrada de alunos da educação infantil ao 9º ano. Isso significa coletar dados biométricos de crianças e adolescentes em larga escala.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-01-15",
   "desfecho": {

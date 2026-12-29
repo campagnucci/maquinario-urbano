@@ -3,7 +3,19 @@
     "MARQUITO"
   ],
   "chave_splegis": "303608",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:53:19-03:00",
+    "etiquetas": [
+      "governo digital e serviços",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Trata de software do poder público que muda como a cidade fiscaliza e aplica penalidades, o que está no radar de governo digital, embora o texto disponível seja curto e não detalhe o alcance dos dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto propõe que o registro das infrações de trânsito e a aplicação das multas passem a ser feitos por sistema informatizado. Na prática, a forma como a prefeitura registra e cobra infrações de trânsito muda com o uso de software.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:14-03:00",
   "data": "2013-08-27",
   "desfecho": {
@@ -22,12 +34,16 @@
   "historico": true,
   "id": "cmsp-pl-2013-588",
   "orgao_autor": "Marquito",
+  "original": {
+    "texto": "DISPÕE SOBRE A INFORMATIZAÇÃO DO PROCESSO DE REGISTRO E APLICAÇÃO DE PENALIDADES POR INFRAÇÃO DE TRÂNSITO, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE A INFORMATIZAÇÃO DO PROCESSO DE REGISTRO E APLICAÇÃO DE PENALIDADES POR INFRAÇÃO DE TRÂNSITO, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 588/2013",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A INFORMATIZAÇÃO DO PROCESSO DE REGISTRO E APLICAÇÃO DE PENALIDADES POR INFRAÇÃO DE TRÂNSITO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre a informatização do processo de registro e aplicação de penalidades por infração de trânsito, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A INFORMATIZAÇÃO DO PROCESSO DE REGISTRO E APLICAÇÃO DE PENALIDADES POR INFRAÇÃO DE TRÂNSITO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre a informatização do processo de registro e aplicação de penalidades por infração de trânsito, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0588-2013.pdf",
   "valor": null

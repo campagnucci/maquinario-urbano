@@ -3,7 +3,19 @@
     "AURÉLIO MIGUEL"
   ],
   "chave_splegis": "223363",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:28:57-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "dados e privacidade"
+    ],
+    "justificativa": "Regula a instalação de equipamentos digitais no transporte coletivo e o envio de dados de condução a órgãos públicos, o que envolve tratamento de dados sobre motoristas, embora o alcance seja limitado à frota de ônibus.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto obriga os ônibus do transporte coletivo paulistano a enviar os registros do tacógrafo aos órgãos de trânsito e a instalar aparelhos digitais para medir velocidade. Assim, a fiscalização da direção dos motoristas passa a depender de dados digitais coletados nos veículos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:32-03:00",
   "data": "2006-12-12",
   "desfecho": {

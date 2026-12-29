@@ -1,0 +1,40 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-29T06:28:25-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de processo individual de fiscalização contratual, de valor baixo e sem descrição do serviço de tecnologia envolvido, então não muda regras, dados nem serviços para quem vive na cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Controladoria Geral do Município notificou a empresa de tecnologia PRODAM para se defender de uma multa de cerca de R$ 1 mil. A cobrança se refere a um serviço contratado em março de 2025 que não foi executado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-29T06:27:04-03:00",
+  "data": "2026-12-29",
+  "documento": "171379090",
+  "edicao": "Ano 71 / 341 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171379090",
+  "orgao_autor": "Controladoria Geral do Município",
+  "referencia": "Despacho · doc. 171379090 · Controladoria Geral do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Despacho de Notificação\nI - Em face dos elementos constantes do processo administrativo nº 6067.2025/0011623-8, e considerando a necessidade de regularização do ato notificatório anteriormente expedido, com fundamento no art. 156, inciso II, da Lei Federal nº 14.133/2021, bem como nos termos da competência delegada pela Portaria nº 131/CGM-G/2021, TORNO SEM EFEITO o ato de notificação publicado no DOC de 13/02/2026 sob nº 149053387, expedido à empresa EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A, inscrita no CNPJ sob o n.º 43.076.702/0001-61\nII - Em consequência, NOTIFICO a referida empresa para que apresente defesa prévia, caso queira, no prazo de 15 (quinze) dias úteis contados da nova publicação no DOC, uma vez que a notificada está sujeita à pena de multa de 5% (cinco por cento) sobre o valor da parcela do serviço não executada no mês de março de 2025, conforme manifestação de CGM/DLIC (171337433), além do ressarcimento do valor adimplido referente a este serviço inexecutado, que conforme cálculos apurados por CAF/DEOF em doc. SEI 149209604 corresponde ao valor de R$ 989,59 (novecentos e oitenta e nove reais e cinquenta e nove centavos), com fulcro na subcláusula 9.2.3, pelo descumprimento da obrigação prevista na subcláusula 3.1.1, ambas do Contrato nº 16/CGM/2024 (doc.112271170). Dessa forma, o valor apurado da multa de 5% (cinco por cento) é de R$ 49,48 (quarenta e nove reais e quarenta e oito centavos), totalizando o ressarcimento e a multa na quantia total de R$ 1.039,07 (um mil trinta e nove reais e sete centavos).\nIII - Para apresentação de eventual defesa prévia, a notificada deverá enviar e-mail à Divisão de Licitações e Contratos, através do endereço eletrônico dliccgm@prefeitura.sp.gov.br com referência ao processo SEI nº 6067.2025/0011623-8.\nIV - Publique-se.\nSão Paulo, 28/12/2026.",
+  "tipo": "ato",
+  "titulo": "I - Em face dos elementos constantes do processo administrativo nº 6067.2025/0011623-8, e considerando a necessidade de regularização do ato notificatório anteriormente expedido, com fundamento no art. 156, inciso II, da Lei Federal nº 14.133/2021, bem como nos termos da competência delegada pela Po",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?yt47WE4NtV87L3Y4QEPv_vkUYRXK7HXG6vmRq3zpEBRQu8mBJAZoNAoS9q3VQmvOFRUZEtVKujiT2kDDcldG5mVCOjHHktmLDeg_btGABgYaKQIg8Zcw_KyBRFX6onc0",
+  "url_pdf": null,
+  "valor": null
+}

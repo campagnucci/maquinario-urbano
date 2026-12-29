@@ -5,7 +5,19 @@
     "SIDNEY CRUZ"
   ],
   "chave_splegis": "422352",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:47:32-03:00",
+    "etiquetas": [
+      "dados e privacidade",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Cria uma base municipal com dados sensíveis sobre vítimas, o que exige cuidado com privacidade, e prevê divulgação pública periódica, o que envolve transparência.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe criar um banco de dados municipal sobre violência contra a mulher em São Paulo. Os dados seriam divulgados periodicamente para orientar políticas de proteção e inclusão social.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:55-03:00",
   "data": "2022-04-20",
   "desfecho": null,

@@ -3,7 +3,16 @@
     "ALESSANDRO GUEDES"
   ],
   "chave_splegis": "465283",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:45:42-03:00",
+    "etiquetas": [],
+    "justificativa": "É uma premiação simbólica sobre comunicação digital, sem vigilância, dados, compras ou uso de tecnologia pelo poder público, por isso fica fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto cria um prêmio anual da Câmara Municipal para projetos de comunicação digital feitos em bairros de São Paulo. Trata-se de uma homenagem, sem mudança em regras de tecnologia, dados ou serviços públicos.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:46-03:00",
   "data": "2024-01-09",
   "desfecho": {

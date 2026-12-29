@@ -3,7 +3,18 @@
     "FRANCISCO CHAGAS"
   ],
   "chave_splegis": "216086",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:29:26-03:00",
+    "etiquetas": [
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Trata de transparência digital sobre contratações públicas, com efeito real, mas limitado à publicação de informações em vez de vigilância ou tratamento de dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que as empresas públicas da cidade de São Paulo publiquem na internet todas as suas contratações. Com isso, qualquer pessoa poderia consultar com quem o dinheiro público está sendo gasto.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:31-03:00",
   "data": "2006-02-17",
   "desfecho": null,

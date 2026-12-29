@@ -3,7 +3,19 @@
     "RICARDO TEIXEIRA"
   ],
   "chave_splegis": "350092",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:48:15-03:00",
+    "etiquetas": [
+      "trabalho e plataformas",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Cria uma exigência técnica para carros de aplicativo e táxis, com efeito real sobre motoristas e passageiros, mas limitado a um dispositivo de sinalização.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que táxis e carros de aplicativo tenham uma luz de alerta de pânico, usada pelo passageiro ou motorista em caso de perigo. A medida muda o equipamento exigido desses veículos na cidade.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-01-11",
   "desfecho": {
@@ -22,12 +34,16 @@
   "historico": true,
   "id": "cmsp-pl-2019-17",
   "orgao_autor": "Ricardo Teixeira",
+  "original": {
+    "texto": "DISPÕE SOBRE A SINALIZAÇÃO “LUZ DO PÂNICO” NOS TÁXIS E VEÍCULOS QUE REALIZAM O TRANSPORTE INDIVIDUAL DE PASSAGEIROS POR APLICATIVO NA CIDADE DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE A SINALIZAÇÃO “LUZ DO PÂNICO” NOS TÁXIS E VEÍCULOS QUE REALIZAM O TRANSPORTE INDIVIDUAL DE PASSAGEIROS POR APLICATIVO NA CIDADE DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 17/2019",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A SINALIZAÇÃO “LUZ DO PÂNICO” NOS TÁXIS E VEÍCULOS QUE REALIZAM O TRANSPORTE INDIVIDUAL DE PASSAGEIROS POR APLICATIVO NA CIDADE DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre a sinalização “Luz do Pânico” nos táxis e veículos que realizam o transporte individual de passageiros por aplicativo na cidade de São Paulo, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A SINALIZAÇÃO “LUZ DO PÂNICO” NOS TÁXIS E VEÍCULOS QUE REALIZAM O TRANSPORTE INDIVIDUAL DE PASSAGEIROS POR APLICATIVO NA CIDADE DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre a sinalização “Luz do Pânico” nos táxis e veículos que realizam o transporte individual de passageiros por aplicativo na cidade de São Paulo, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0017-2019.pdf",
   "valor": null

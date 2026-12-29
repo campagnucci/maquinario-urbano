@@ -3,7 +3,18 @@
     "AURÉLIO MIGUEL"
   ],
   "chave_splegis": "287317",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:23:58-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública"
+    ],
+    "justificativa": "Regula a instalação e o funcionamento de câmeras que filmam a população em espaços públicos, o que muda diretamente a vigilância sobre quem circula pela cidade.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "Projeto que define regras para instalar, operar e manter câmeras de segurança em ruas, avenidas e outros espaços públicos da cidade de São Paulo. Ele altera a Lei 15.465/2011 para tratar desse tipo de vigilância.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:55-03:00",
   "data": "2011-12-08",
   "desfecho": {

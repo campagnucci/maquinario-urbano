@@ -8,7 +8,16 @@
     "ELAINE DO QUILOMBO PERIFÉRICO"
   ],
   "chave_splegis": "390101",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:49:24-03:00",
+    "etiquetas": [],
+    "justificativa": "Benefício tarifário de transporte sem componente tecnológico, dados ou uso de sistemas pelo poder público, então a palavra-chave aparece por acaso.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Projeto que cria um Bilhete Único especial para trabalhadores desempregados, um benefício de transporte público na cidade. O texto não trata de tecnologia, dados ou sistemas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-03-12",
   "desfecho": null,

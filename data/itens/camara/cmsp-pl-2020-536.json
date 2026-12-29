@@ -5,7 +5,18 @@
     "DANIEL ANNENBERG"
   ],
   "chave_splegis": "364845",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:50:37-03:00",
+    "etiquetas": [
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Entra no radar por tratar de transparência e dados abertos, mas o efeito prático é limitado, pois não envolve sistemas, dados pessoais nem compras de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "O projeto obriga a prefeitura a divulgar dados sobre quanto custam e quanto impactam a economia os deslocamentos feitos por veículos motorizados na cidade. Trata-se de transparência sobre gastos, sem tecnologia central.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:15:03-03:00",
   "data": "2020-08-24",
   "desfecho": null,
@@ -20,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2020-536",
   "orgao_autor": "Eduardo Matarazzo Suplicy, Professor Toninho Vespoli, Daniel Annenberg",
+  "original": {
+    "texto": "DISPÕE SOBRE MEDIDAS DE TRANSPARÊNCIA ATIVA PARA A DIVULGAÇÃO DE INFORMAÇÕES E DADOS SOBRE OS IMPACTOS ECONÔMICOS E CUSTOS ORÇAMENTÁRIOS ASSOCIADOS AOS DESLOCAMENTOS REALIZADOS POR MODOS DE TRANSPORTE MOTORIZADO NO MUNICÍPIO.",
+    "titulo": "DISPÕE SOBRE MEDIDAS DE TRANSPARÊNCIA ATIVA PARA A DIVULGAÇÃO DE INFORMAÇÕES E DADOS SOBRE OS IMPACTOS ECONÔMICOS E CUSTOS ORÇAMENTÁRIOS ASSOCIADOS AOS DESLOCAMENTOS REALIZADOS POR MODOS DE TRANSPORTE MOTORIZADO NO MUNICÍPIO."
+  },
   "referencia": "PL 536/2020",
   "status": "1ª votação",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE MEDIDAS DE TRANSPARÊNCIA ATIVA PARA A DIVULGAÇÃO DE INFORMAÇÕES E DADOS SOBRE OS IMPACTOS ECONÔMICOS E CUSTOS ORÇAMENTÁRIOS ASSOCIADOS AOS DESLOCAMENTOS REALIZADOS POR MODOS DE TRANSPORTE MOTORIZADO NO MUNICÍPIO.",
+  "texto": "Dispõe sobre medidas de transparência ativa para a divulgação de informações e dados sobre os impactos econômicos e custos orçamentários associados aos deslocamentos realizados por modos de transporte motorizado no município.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE MEDIDAS DE TRANSPARÊNCIA ATIVA PARA A DIVULGAÇÃO DE INFORMAÇÕES E DADOS SOBRE OS IMPACTOS ECONÔMICOS E CUSTOS ORÇAMENTÁRIOS ASSOCIADOS AOS DESLOCAMENTOS REALIZADOS POR MODOS DE TRANSPORTE MOTORIZADO NO MUNICÍPIO.",
+  "titulo": "Dispõe sobre medidas de transparência ativa para a divulgação de informações e dados sobre os impactos econômicos e custos orçamentários associados aos deslocamentos realizados por modos de transporte motorizado no município.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0536-2020.pdf",
   "valor": null,

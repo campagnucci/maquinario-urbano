@@ -4,7 +4,19 @@
     "ISAC FÉLIX"
   ],
   "chave_splegis": "354184",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:52:26-03:00",
+    "etiquetas": [
+      "mobilidade e apps",
+      "governo digital e serviços"
+    ],
+    "justificativa": "Trata do acesso a um sistema eletrônico de bilhetagem que atende o público, mas o efeito tecnológico é limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto permite recarregar o Bilhete Único, cartão eletrônico do transporte público, em supermercados, Poupatempo e subprefeituras. Isso facilita o acesso ao serviço, sem depender só dos pontos tradicionais.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-10-08",
   "desfecho": null,
@@ -19,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2019-671",
   "orgao_autor": "Toninho Paiva, Isac Félix",
+  "original": {
+    "texto": "INSERE PARÁGRAFO ÚNICO NA LEI 16.734, DE 1º DE NOVEMBRO DE 2017, PARA FINS DE POSSIBILITAR A RECARGA DO BILHETE ÚNICO EM SUPERMERCADOS, POUPATEMPOS E SUBPREFEITURAS.",
+    "titulo": "INSERE PARÁGRAFO ÚNICO NA LEI 16.734, DE 1º DE NOVEMBRO DE 2017, PARA FINS DE POSSIBILITAR A RECARGA DO BILHETE ÚNICO EM SUPERMERCADOS, POUPATEMPOS E SUBPREFEITURAS."
+  },
   "referencia": "PL 671/2019",
   "status": "1ª votação",
   "subtipo": "Projeto de Lei",
-  "texto": "INSERE PARÁGRAFO ÚNICO NA LEI 16.734, DE 1º DE NOVEMBRO DE 2017, PARA FINS DE POSSIBILITAR A RECARGA DO BILHETE ÚNICO EM SUPERMERCADOS, POUPATEMPOS E SUBPREFEITURAS.",
+  "texto": "Insere parágrafo único na Lei 16.734, de 1º de novembro de 2017, para fins de possibilitar a recarga do Bilhete Único em supermercados, Poupatempos e subprefeituras.",
   "tipo": "pl",
-  "titulo": "INSERE PARÁGRAFO ÚNICO NA LEI 16.734, DE 1º DE NOVEMBRO DE 2017, PARA FINS DE POSSIBILITAR A RECARGA DO BILHETE ÚNICO EM SUPERMERCADOS, POUPATEMPOS E SUBPREFEITURAS.",
+  "titulo": "Insere parágrafo único na Lei 16.734, de 1º de novembro de 2017, para fins de possibilitar a recarga do Bilhete Único em supermercados, Poupatempos e subprefeituras.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0671-2019.pdf",
   "valor": null,

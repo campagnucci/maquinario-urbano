@@ -4,7 +4,18 @@
     "THAMMY MIRANDA"
   ],
   "chave_splegis": "457702",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:46:09-03:00",
+    "etiquetas": [
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "Cria uma obrigação municipal de conectividade para estabelecimentos privados, com efeito real para consumidores, mas limitado a quem adotar o cardápio digital.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Propõe que restaurants e outros comércios que usem cardápio digital ofereçam internet grátis aos clientes. A regra vale só para quem escolher o cardápio digital.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:51-03:00",
   "data": "2023-09-12",
   "desfecho": null,

@@ -3,7 +3,16 @@
     "RICARDO NUNES"
   ],
   "chave_splegis": "353167",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:52:38-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave aparece pelo contexto dos carros de aplicativo, mas a tecnologia é só o cenário e o projeto não regula dados, plataformas nem o uso de sistemas pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto obriga carros de táxi e de aplicativo a levar um suporte para transportar bicicletas. Ele trata de transporte e não de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:39-03:00",
   "data": "2019-08-15",
   "desfecho": {
@@ -22,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2019-503",
   "orgao_autor": "Ricardo Nunes",
+  "original": {
+    "texto": "DISPÕE SOBRE A OBRIGATORIEDADE MANTER NO INTERIOR DOS VEÍCULOS DO TRANSPORTE INDIVIDUAL DE PASSAGEIROS - TÁXI E/OU TRANSPORTE INDIVIDUAL POR APLICATIVO DE UM SUPORTE PARA TRANSPORTE DE BICICLETAS, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE MANTER NO INTERIOR DOS VEÍCULOS DO TRANSPORTE INDIVIDUAL DE PASSAGEIROS - TÁXI E/OU TRANSPORTE INDIVIDUAL POR APLICATIVO DE UM SUPORTE PARA TRANSPORTE DE BICICLETAS, E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 503/2019",
   "status": "encerrado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE A OBRIGATORIEDADE MANTER NO INTERIOR DOS VEÍCULOS DO TRANSPORTE INDIVIDUAL DE PASSAGEIROS - TÁXI E/OU TRANSPORTE INDIVIDUAL POR APLICATIVO DE UM SUPORTE PARA TRANSPORTE DE BICICLETAS, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Dispõe sobre a obrigatoriedade manter no interior dos veículos do transporte individual de passageiros - táxi e/ou transporte individual por aplicativo de um suporte para transporte de bicicletas, e dá outras providências.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE MANTER NO INTERIOR DOS VEÍCULOS DO TRANSPORTE INDIVIDUAL DE PASSAGEIROS - TÁXI E/OU TRANSPORTE INDIVIDUAL POR APLICATIVO DE UM SUPORTE PARA TRANSPORTE DE BICICLETAS, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Dispõe sobre a obrigatoriedade manter no interior dos veículos do transporte individual de passageiros - táxi e/ou transporte individual por aplicativo de um suporte para transporte de bicicletas, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0503-2019.pdf",
   "valor": null

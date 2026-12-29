@@ -3,7 +3,18 @@
     "SANSÃO PEREIRA"
   ],
   "chave_splegis": "380470",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:49:44-03:00",
+    "etiquetas": [
+      "saúde digital"
+    ],
+    "justificativa": "Muda as regras sobre o uso de tecnologia na saúde pública e privada da cidade, afetando diretamente o atendimento a moradores.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "alta",
+    "relevante": true,
+    "resumo": "O projeto cria regras para o atendimento médico a distância (telemedicina) na cidade de São Paulo. Ele define como essa prática pode acontecer, o que pode afetar quem usa serviços de saúde.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-01-20",
   "desfecho": {

@@ -3,7 +3,19 @@
     "DALTON SILVANO"
   ],
   "chave_splegis": "269175",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-27T13:25:17-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Trata de câmeras de vigilância em um serviço de transporte regulado pela prefeitura, o que afeta a privacidade de quem usa táxi, embora o alcance seja limitado a esse serviço.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "Projeto de lei de 2010 que propõe instalar micro câmeras de vigilância em táxis da cidade de São Paulo. A medida filma passageiros e motoristas durante as corridas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2010-06-24",
   "desfecho": {

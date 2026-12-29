@@ -3,7 +3,16 @@
     "PAULO FIORILO"
   ],
   "chave_splegis": "311323",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:52:19-03:00",
+    "etiquetas": [],
+    "justificativa": "Trata de vigilância epidemiológica sanitária, categoria excluída do radar, sem componente tecnológico relevante.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "O projeto trata de procedimentos de vigilância sanitária e epidemiológica para combater o mosquito que transmite dengue e chikungunya. Não envolve tecnologia, dados pessoais nem compras de sistemas.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-02-25",
   "desfecho": {
@@ -22,12 +31,16 @@
   "historico": true,
   "id": "cmsp-pl-2015-51",
   "orgao_autor": "Paulo Fiorilo",
+  "original": {
+    "texto": "DISPÕE SOBRE OS PROCEDIMENTOS A SEREM TOMADOS PARA A ADOÇÃO DE MEDIDAS DE VIGILÂNCIA SANITÁRIA E EPIDEMIOLÓGICA SEMPRE QUE SE VERIFICAR SITUAÇÃO DE IMINENTE PERIGO À SAÚDE PÚBLICA PELA PRESENÇA DO MOSQUITO TRANSMISSOR DA DENGUE E DA FEBRE CHIKUNGUNYA.",
+    "titulo": "DISPÕE SOBRE OS PROCEDIMENTOS A SEREM TOMADOS PARA A ADOÇÃO DE MEDIDAS DE VIGILÂNCIA SANITÁRIA E EPIDEMIOLÓGICA SEMPRE QUE SE VERIFICAR SITUAÇÃO DE IMINENTE PERIGO À SAÚDE PÚBLICA PELA PRESENÇA DO MOSQUITO TRANSMISSOR DA DENGUE E DA FEBRE CHIKUNGUNYA."
+  },
   "referencia": "PL 51/2015",
   "status": "aprovado",
   "subtipo": "Projeto de Lei",
-  "texto": "DISPÕE SOBRE OS PROCEDIMENTOS A SEREM TOMADOS PARA A ADOÇÃO DE MEDIDAS DE VIGILÂNCIA SANITÁRIA E EPIDEMIOLÓGICA SEMPRE QUE SE VERIFICAR SITUAÇÃO DE IMINENTE PERIGO À SAÚDE PÚBLICA PELA PRESENÇA DO MOSQUITO TRANSMISSOR DA DENGUE E DA FEBRE CHIKUNGUNYA.",
+  "texto": "Dispõe sobre os procedimentos a serem tomados para a adoção de medidas de vigilância sanitária e epidemiológica sempre que se verificar situação de iminente perigo à saúde pública pela presença do mosquito transmissor da dengue e da febre chikungunya.",
   "tipo": "pl",
-  "titulo": "DISPÕE SOBRE OS PROCEDIMENTOS A SEREM TOMADOS PARA A ADOÇÃO DE MEDIDAS DE VIGILÂNCIA SANITÁRIA E EPIDEMIOLÓGICA SEMPRE QUE SE VERIFICAR SITUAÇÃO DE IMINENTE PERIGO À SAÚDE PÚBLICA PELA PRESENÇA DO MOSQUITO TRANSMISSOR DA DENGUE E DA FEBRE CHIKUNGUNYA.",
+  "titulo": "Dispõe sobre os procedimentos a serem tomados para a adoção de medidas de vigilância sanitária e epidemiológica sempre que se verificar situação de iminente perigo à saúde pública pela presença do mosquito transmissor da dengue e da febre chikungunya.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0051-2015.pdf",
   "valor": null

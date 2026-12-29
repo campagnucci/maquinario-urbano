@@ -3,7 +3,16 @@
     "PROFESSOR TONINHO VESPOLI"
   ],
   "chave_splegis": "314329",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-26T12:51:03-03:00",
+    "etiquetas": [],
+    "justificativa": "A palavra-chave aparece por acaso: o projeto não envolve câmeras, dados, software nem outra tecnologia usada, comprada ou regulada pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Propõe proibir o uso de cães em segurança, vigilância e guarda na prefeitura de São Paulo. Trata de animais, não de tecnologia.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:59-03:00",
   "data": "2015-12-02",
   "desfecho": null,
@@ -18,12 +27,16 @@
   "historico": true,
   "id": "cmsp-pl-2015-696",
   "orgao_autor": "Professor Toninho Vespoli",
+  "original": {
+    "texto": "PROÍBE A UTILIZAÇÃO DE CÃES PARA FINS DE SEGURANÇA, VIGILÂNCIA E GUARDA, NO ÂMBITO DA ADMINISTRAÇÃO PÚBLICA DO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+    "titulo": "PROÍBE A UTILIZAÇÃO DE CÃES PARA FINS DE SEGURANÇA, VIGILÂNCIA E GUARDA, NO ÂMBITO DA ADMINISTRAÇÃO PÚBLICA DO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS."
+  },
   "referencia": "PL 696/2015",
   "status": "2ª votação",
   "subtipo": "Projeto de Lei",
-  "texto": "PROÍBE A UTILIZAÇÃO DE CÃES PARA FINS DE SEGURANÇA, VIGILÂNCIA E GUARDA, NO ÂMBITO DA ADMINISTRAÇÃO PÚBLICA DO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+  "texto": "Proíbe a utilização de cães para fins de segurança, vigilância e guarda, no âmbito da Administração Pública do Município de São Paulo e dá outras providências.",
   "tipo": "pl",
-  "titulo": "PROÍBE A UTILIZAÇÃO DE CÃES PARA FINS DE SEGURANÇA, VIGILÂNCIA E GUARDA, NO ÂMBITO DA ADMINISTRAÇÃO PÚBLICA DO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS.",
+  "titulo": "Proíbe a utilização de cães para fins de segurança, vigilância e guarda, no âmbito da Administração Pública do Município de São Paulo e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0696-2015.pdf",
   "valor": null,

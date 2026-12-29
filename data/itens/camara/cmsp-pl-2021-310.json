@@ -4,7 +4,19 @@
     "DELEGADO PALUMBO"
   ],
   "chave_splegis": "394851",
-  "classificacao": null,
+  "classificacao": {
+    "em": "2026-12-25T13:48:52-03:00",
+    "etiquetas": [
+      "vigilância e segurança pública",
+      "transparência e dados abertos"
+    ],
+    "justificativa": "Regula equipamentos de fiscalização eletrônica da cidade e cria obrigação de transparência sobre sua localização, por isso não é apenas um radar de trânsito sem componente de dados.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "O projeto define regras técnicas e de fiscalização para os medidores de velocidade (radares) das vias de São Paulo. Ele também obriga a CET a publicar no site a localização de todos os radares e o limite de velocidade de cada um.",
+    "revisado": false
+  },
   "coletado_em": "2026-12-24T14:14:58-03:00",
   "data": "2021-05-18",
   "desfecho": {
