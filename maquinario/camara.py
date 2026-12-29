@@ -64,6 +64,25 @@ def fase_por_eventos(eventos: list[dict]) -> int:
     return fase
 
 
+def fase_por_votacoes(votacoes: list[dict]) -> int:
+    """Fase pelas votações em plenário (maquinario/votacoes.py): 3 depois da 1ª votação; 4 depois da 2ª ou da votação única."""
+    fase = 1
+    for v in votacoes:
+        t = v["texto"].lower()
+        if t.startswith("aprovad"):
+            fase = max(fase, 3 if re.search(r"1[ªa] discuss", t) else 4 if re.search(r"[23][ªa] discuss|discussão única", t) else 1)
+    return fase
+
+
+def atualizar_fase(it: dict) -> None:
+    """Recalcula fase e status com tudo o que se sabe: eventos, votações e desfecho."""
+    it["fase"] = max(fase_por_eventos(it.get("eventos") or []), fase_por_votacoes(it.get("votacoes") or []))
+    if it.get("desfecho"):
+        it["status"] = {"norma": "aprovado", "encerrado": "encerrado"}[it["desfecho"]["situacao"]]
+    elif it.get("eventos") or it.get("votacoes"):
+        it["status"] = FASES[it["fase"] - 1]
+
+
 def _novo_item(sigla: str, numero: int, ano: int, ementa: str, data: str | None) -> dict:
     ref = f"{sigla} {numero}/{ano}"
     return {
@@ -171,8 +190,8 @@ def mesclar(antigo: dict | None, novo: dict) -> dict:
                 base.setdefault("eventos", []).append(e)
         base["coletado_em"] = novo.get("coletado_em", base.get("coletado_em"))
     base["eventos"] = sorted(base.get("eventos", []), key=lambda e: e.get("data") or "")
-    base["fase"] = fase_por_eventos(base["eventos"])
-    base["status"] = FASES[base["fase"] - 1] if base["eventos"] else base.get("status", "protocolado")
+    base.setdefault("status", "protocolado")
+    atualizar_fase(base)
     if base.get("autores"):
         base["orgao_autor"] = ", ".join(a.title() for a in base["autores"])
     if not base.get("data") and base["eventos"]:

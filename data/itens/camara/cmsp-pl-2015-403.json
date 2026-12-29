@@ -22,7 +22,7 @@
   "data": "2015-08-10",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "wi-fi",
@@ -38,12 +38,18 @@
     "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DE INSTALAÇÃO NAS UNIDADES DE ENSINO DA REDE DE ESCOLAS PÚBLICAS MUNICIPAIS, DE SISTEMA DE INTERNET SEM FIO \"WI-FI\" EM SUAS DEPENDÊNCIAS."
   },
   "referencia": "PL 403/2015",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe sobre a obrigatoriedade de instalação nas unidades de ensino da rede de escolas públicas municipais, de sistema de internet sem fio \"Wi-Fi\" em suas dependências.",
   "tipo": "pl",
   "titulo": "Dispõe sobre a obrigatoriedade de instalação nas unidades de ensino da rede de escolas públicas municipais, de sistema de internet sem fio \"Wi-Fi\" em suas dependências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0403-2015.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2015-12-21",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

@@ -13,8 +13,8 @@
     "modelo": "claude-haiku-5-5",
     "relevancia": "alta",
     "relevante": true,
-    "resumo": "O projeto cria a coleta de impressões digitais e outros dados biométricos de bebês e mães em maternidades públicas da cidade, para vinculá-los por meio de um sistema chamado INFANT.ID. Isso envolve dados sensíveis de recém-nascidos e pode ser usado para identificação e controle.",
-    "revisado": false
+    "resumo": "O projeto cria a coleta de impressões digitais e outros dados biométricos de bebês e mães em maternidades públicas e privadas da cidade, para vinculá-los por meio de um sistema chamado INFANT.ID. Isso envolve dados sensíveis de recém-nascidos e pode ser usado para identificação e controle.",
+    "revisado": true
   },
   "coletado_em": "2026-12-12T03:46:28-03:00",
   "data": "2025-05-08",
@@ -44,7 +44,7 @@
       "descricao": "Matéria PL 513/2025: recebida na área SGP21 (enviada da área SGP12)."
     }
   ],
-  "fase": 2,
+  "fase": 3,
   "filtro": {
     "termos": [
       "tecnologia*",
@@ -55,12 +55,18 @@
   "id": "cmsp-pl-2025-513",
   "orgao_autor": "Ana Carolina Oliveira",
   "referencia": "PL 513/2025",
-  "status": "comissões",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe sobre a implantação de tecnologia de coleta biométrica em maternidades públicas do Município de São Paulo, com uso de sistema INFANT.ID, para vinculação da biometria dos recém-nascidos, às das mães, e dá outras providências.",
   "tipo": "pl",
   "titulo": "Dispõe sobre a implantação de tecnologia de coleta biométrica em maternidades públicas do Município de São Paulo, com uso de sistema INFANT.ID, para vinculação da biometria dos recém-nascidos, às das mães, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0513-2025.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2026-12-08",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

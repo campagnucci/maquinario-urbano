@@ -5,12 +5,12 @@
     "etiquetas": [
       "compras de ti"
     ],
-    "justificativa": "Trata de uma compra pública de equipamento tecnológico (drones), que pode gerar imagens da cidade, mas o despacho não detalha o uso nem o valor, então o efeito é limitado.",
+    "justificativa": "A vencedora é uma empresa de serviços tecnológicos, mas o despacho não diz qual é o objeto da licitação, então não dá para saber se há efeito sobre a população.",
     "modelo": "claude-haiku-5-5",
-    "relevancia": "média",
+    "relevancia": "baixa",
     "relevante": true,
-    "resumo": "A Secretaria de Cultura rejeitou um recurso e manteve a vitória da empresa Drone Air no Lote 1 do Edital 90008/2026. O texto não informa para que os drones serão usados nem o valor do contrato.",
-    "revisado": false
+    "resumo": "A Secretaria de Cultura rejeitou um recurso e manteve a empresa Drone Air Comércio e Serviços Tecnológicos como vencedora do Lote 1 do Edital 90008/2026. O despacho não informa o que está sendo contratado nem o valor.",
+    "revisado": true
   },
   "coletado_em": "2026-12-24T16:02:42-03:00",
   "data": "2026-08-19",

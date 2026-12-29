@@ -18,7 +18,7 @@
   "data": "2014-05-20",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "camera*"
@@ -33,12 +33,18 @@
     "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DOS INSTITUTOS DE LONGA PERMANÊNCIA PARA IDOSOS E CONGÊNERES, EM LOCAIS DE ACOLHIMENTOS PÚBLICOS E PRIVADOS INSTALADOS NA CIDADE DE SÃO PAULO, FICAM OBRIGADOS A INSTALAREM SISTEMAS DE GRAVAÇÃO POR CÂMERAS DE VIDEO E DÁ OUTRAS PROVIDÊNCIAS."
   },
   "referencia": "PL 257/2014",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe sobre a obrigatoriedade dos institutos de longa permanência para idosos e congêneres, em locais de acolhimentos públicos e privados instalados na cidade de são paulo, ficam obrigados a instalarem sistemas de gravação por câmeras de video e dá outras providências.",
   "tipo": "pl",
   "titulo": "Dispõe sobre a obrigatoriedade dos institutos de longa permanência para idosos e congêneres, em locais de acolhimentos públicos e privados instalados na cidade de são paulo, ficam obrigados a instalarem sistemas de gravação por câmeras de video e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0257-2014.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2017-04-05",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

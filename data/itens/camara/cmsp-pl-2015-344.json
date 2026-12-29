@@ -20,7 +20,7 @@
   "data": "2015-07-02",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "internet"
@@ -35,12 +35,18 @@
     "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DE AGENDAMENTO DE CONSULTAS E EXAMES ATRAVÉS DE SITE OFICIAL DO EXECUTIVO MUNICIPAL DE SAÚDE NA INTERNET, E DÁ OUTRAS PROVIDÊNCIAS."
   },
   "referencia": "PL 344/2015",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe sobre a obrigatoriedade de agendamento de consultas e exames através de site oficial do Executivo Municipal de Saúde na internet, e dá outras providências.",
   "tipo": "pl",
   "titulo": "Dispõe sobre a obrigatoriedade de agendamento de consultas e exames através de site oficial do Executivo Municipal de Saúde na internet, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0344-2015.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2016-06-21",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

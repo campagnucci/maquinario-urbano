@@ -21,7 +21,7 @@
   "data": "2020-08-24",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "transparencia ativa"
@@ -36,12 +36,18 @@
     "titulo": "DISPÕE SOBRE MEDIDAS DE TRANSPARÊNCIA ATIVA PARA A DIVULGAÇÃO DE INFORMAÇÕES E DADOS SOBRE OS IMPACTOS ECONÔMICOS E CUSTOS ORÇAMENTÁRIOS ASSOCIADOS AOS DESLOCAMENTOS REALIZADOS POR MODOS DE TRANSPORTE MOTORIZADO NO MUNICÍPIO."
   },
   "referencia": "PL 536/2020",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe sobre medidas de transparência ativa para a divulgação de informações e dados sobre os impactos econômicos e custos orçamentários associados aos deslocamentos realizados por modos de transporte motorizado no município.",
   "tipo": "pl",
   "titulo": "Dispõe sobre medidas de transparência ativa para a divulgação de informações e dados sobre os impactos econômicos e custos orçamentários associados aos deslocamentos realizados por modos de transporte motorizado no município.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0536-2020.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2020-11-25",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

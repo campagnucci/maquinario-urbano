@@ -24,6 +24,11 @@
   },
   "coletado_em": "2026-12-05T21:57:18-03:00",
   "data": "2022-06-28",
+  "desfecho": {
+    "data": "2026-12-18",
+    "situacao": "encerrado",
+    "texto": "Arquivado por ilegalidade"
+  },
   "eventos": [
     {
       "data": "2026-11-06T16:39:32",
@@ -53,7 +58,7 @@
   "id": "cmsp-pl-2022-419",
   "orgao_autor": "Professor Toninho Vespoli, Daniel Annenberg, Celso Giannazi, Luana Alves, Professora Silvia Ferraro, Erika Hilton, Elaine Do Quilombo Periférico, Keit Lima",
   "referencia": "PL 419/2022",
-  "status": "comissões",
+  "status": "encerrado",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe sobre a restrição do uso de tecnologias de reconhecimento facial pelo Poder Público no Município de São Paulo.",
   "tipo": "pl",

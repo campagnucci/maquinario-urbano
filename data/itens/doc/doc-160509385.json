@@ -10,8 +10,8 @@
     "modelo": "claude-haiku-5-5",
     "relevancia": "média",
     "relevante": true,
-    "resumo": "A Secretaria de Segurança Urbana fechou um acordo de teste gratuito e de 15 dias com a empresa HBR Aviação para avaliar uma plataforma chamada 'Plataforma de Observação e Controle'. O texto não detalha quais dados ela usaria nem o que ela faria com eles.",
-    "revisado": false
+    "resumo": "A Secretaria de Segurança Urbana fechou um acordo de teste gratuito e de 15 dias com a HBR Aviação, uma empresa de aviação, para avaliar uma plataforma chamada 'Plataforma de Observação e Controle'. O texto não explica o que a plataforma faz nem quais dados usaria.",
+    "revisado": true
   },
   "coletado_em": "2026-12-24T16:09:40-03:00",
   "data": "2026-07-06",

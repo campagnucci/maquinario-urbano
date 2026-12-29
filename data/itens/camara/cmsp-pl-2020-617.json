@@ -21,7 +21,7 @@
   "data": "2020-09-22",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "fibra otica"
@@ -36,12 +36,18 @@
     "titulo": "DISPÕE SOBRE A OBRIGATORIEDADE DE INSTALAÇÃO DE ESTRUTURAS PARA FIBRA ÓTICA NAS EDIFICAÇÕES E CONSTRUÇÕES DO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS."
   },
   "referencia": "PL 617/2020",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe sobre a obrigatoriedade de instalação de estruturas para fibra ótica nas edificações e construções do Município de São Paulo, e dá outras providências.",
   "tipo": "pl",
   "titulo": "Dispõe sobre a obrigatoriedade de instalação de estruturas para fibra ótica nas edificações e construções do Município de São Paulo, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0617-2020.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2020-12-01",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

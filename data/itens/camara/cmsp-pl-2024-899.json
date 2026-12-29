@@ -19,7 +19,7 @@
   "data": "2024-12-18",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "sensor*"
@@ -30,12 +30,18 @@
   "id": "cmsp-pl-2024-899",
   "orgao_autor": "Rute Costa",
   "referencia": "PL 899/2024",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe ao Poder Público, da possibilidade de fornecimento do sensor de glicose e aparelho medidor “FreeStyle Libre” para todas as crianças e adolescentes que possuem diabetes.",
   "tipo": "pl",
   "titulo": "Dispõe ao Poder Público, da possibilidade de fornecimento do sensor de glicose e aparelho medidor “FreeStyle Libre” para todas as crianças e adolescentes que possuem diabetes.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0899-2024.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2025-06-04",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

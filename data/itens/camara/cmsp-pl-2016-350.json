@@ -19,7 +19,7 @@
   "data": "2016-06-29",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "banco de dados"
@@ -34,12 +34,18 @@
     "titulo": "CRIA O BANCO DE OPORTUNIDADES \"JOVEM APRENDIZ\", NO ÂMBITO DO CENTRO DE APOIO AO TRABALHO E EMPREENDEDORISMO - CATE DA SECRETARIA MUNICIPAL DO TRABALHO EMPREENDEDORISMO, DISCIPLINA SUA FORMAÇÃO E CONSULTA A BANCO DE DADOS COM INFORMAÇÕES DE EMPRESAS CADASTRADAS QUE OFERECEM OPORTUNIDADES DE CONTRATAÇÃO AO MENOR APRENDIZ."
   },
   "referencia": "PL 350/2016",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Cria o banco de oportunidades \"Jovem Aprendiz\", no âmbito do Centro de Apoio ao Trabalho e Empreendedorismo - CATE da Secretaria Municipal do Trabalho Empreendedorismo, disciplina sua formação e consulta a banco de dados com informações de empresas cadastradas que oferecem oportunidades de contratação ao menor aprendiz.",
   "tipo": "pl",
   "titulo": "Cria o banco de oportunidades \"Jovem Aprendiz\", no âmbito do Centro de Apoio ao Trabalho e Empreendedorismo - CATE da Secretaria Municipal do Trabalho Empreendedorismo, disciplina sua formação e consulta a banco de dados com informações de empresas cadastradas que oferecem oportunidades de contratação ao menor aprendiz.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0350-2016.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2017-09-19",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

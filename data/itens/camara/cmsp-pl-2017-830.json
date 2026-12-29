@@ -25,7 +25,7 @@
   "data": "2017-11-29",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "cidades inteligentes"
@@ -40,12 +40,18 @@
     "titulo": "DISPÕE SOBRE REGRAS PARA SMART CITIES (CIDADES INTELIGENTES) E DÁ OUTRAS PROVIDÊNCIAS."
   },
   "referencia": "PL 830/2017",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe sobre regras para Smart Cities (Cidades Inteligentes) e dá outras providências.",
   "tipo": "pl",
   "titulo": "Dispõe sobre regras para Smart Cities (Cidades Inteligentes) e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0830-2017.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2018-04-17",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

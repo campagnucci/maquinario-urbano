@@ -37,7 +37,7 @@ from maquinario.common import CONFIG, ESTADO, FUSO_SP, carregar_itens, hoje_sp, 
 sys.path.insert(0, str(RAIZ / "site"))
 import autoria  # noqa: E402  (site/autoria.py)
 import analises as A  # noqa: E402  (site/analises.py)
-from projetos import SEM_MOVIMENTO, andamento, rotulo_local, situacao  # noqa: E402  (site/projetos.py)
+from projetos import NAO_ACOMPANHADO, andamento, rotulo_local, situacao  # noqa: E402  (site/projetos.py)
 
 SITE = ler_json(CONFIG / "site.json", {})
 DESTAQUE = ler_json(CONFIG / "destaque.json", {})
@@ -119,8 +119,8 @@ def sem_caixa_alta(t: str) -> str:
 
 
 def atividade(it: dict) -> str:
-    """Data da movimentação mais recente: apresentação ou último evento de tramitação."""
-    datas = [it.get("data") or ""] + [(ev.get("data") or "")[:10] for ev in it.get("eventos") or []]
+    """Data da movimentação mais recente: apresentação, último evento de tramitação ou votação em plenário."""
+    datas = [it.get("data") or ""] + [(ev.get("data") or "")[:10] for ev in (it.get("eventos") or []) + (it.get("votacoes") or [])]
     return max(datas)
 
 
@@ -417,7 +417,7 @@ def linha_pl(it: dict) -> str:
     return f"""<a class="item item-pl" href="{url_item(it)}" data-rel="{e(nivel_rel(it))}" data-local="{slug_tema(a['local'])}" data-situacao="{situacao(a)}" data-partido="{e('|'.join(map(slug_tema, partidos)))}" data-tema="{e('|'.join(slug_tema(t) for t in etiquetas(it)))}" data-busca="{e(busca)}">
 <span class="pl-que"><span class="pl-num">{e(it.get('referencia'))}</span><span class="item-titulo">{e(chamada(it))}</span>
 <span class="meta">{marca_rel(it)}<span>{autoria_html(it)}</span></span></span>
-<span class="pl-onde"><b>{e(rotulo_local(a))}</b><span>{e(a['ultimo'])}</span><span class="pl-data">{'Apresentado em' if it.get('historico') and not it.get('eventos') and not it.get('desfecho') else 'Último movimento'}: {dmy(a['data'])}</span></span></a>"""
+<span class="pl-onde"><b>{e(rotulo_local(a))}</b><span>{e(a['ultimo'])}</span><span class="pl-data">{'Apresentado em' if it.get('historico') and not it.get('eventos') and not it.get('votacoes') and not it.get('desfecho') else 'Último movimento'}: {dmy(a['data'])}</span></span></a>"""
 
 
 SITUACOES = {"tramitando": "em tramitação", "aprovado": "aprovados", "encerrado": "encerrados", "sem-desfecho": "sem desfecho registrado"}
@@ -445,7 +445,7 @@ def projetos(itens: list[dict], acervo_completo: bool = True) -> str:
     pls = sorted((it for it in itens if it["fonte"] == "camara"), key=lambda it: (andamento(it)["data"], it["id"]), reverse=True)
     grupos = Counter(situacao(andamento(it)) for it in pls)
     locais = Counter(a["local"] for a in map(andamento, pls) if situacao(a) == "tramitando").most_common()
-    locais.sort(key=lambda x: x[0] == SEM_MOVIMENTO)  # as comissões primeiro
+    locais.sort(key=lambda x: x[0] == NAO_ACOMPANHADO)  # as comissões primeiro
     op_sit = "".join(f'<option value="{k}"{" selected" if k == "tramitando" else ""}>{r} ({grupos[k]})</option>' for k, r in SITUACOES.items() if grupos[k])
     indice = "".join(f'<a href="projetos.html?local={slug_tema(n)}#lista"><span>{e(n)}</span><b>{q}</b></a>' for n, q in locais)
     op_local = "".join(f'<option value="{slug_tema(n)}">{e(n)}</option>' for n, _ in locais)
@@ -584,7 +584,8 @@ def ficha(it: dict, todos: list[dict]) -> str:
         fases = "".join(
             f'<div class="{"on" if i < f else ""}"><span class="barra"></span><span class="nome">{e(nome)}</span></div>' for i, nome in enumerate(FASES)
         )
-        evs = list(reversed(it.get("eventos") or []))[:12]
+        votos = [{"data": v["data"], "descricao": f"Plenário: {v['texto'][:1].lower()}{v['texto'][1:]}"} for v in it.get("votacoes") or []]
+        evs = sorted((it.get("eventos") or []) + votos, key=lambda ev: (ev.get("data") or "")[:10])[::-1][:12]  # no mesmo dia, o último registro primeiro
         evs_html = "".join(
             f'<li><span><span class="mono">{dmy(ev.get("data"))}</span><br>{e(ev.get("descricao"))}</span></li>' for ev in evs
         ) or '<li><span>Nenhum evento de tramitação registrado desde que o projeto entrou no radar.</span></li>'
@@ -593,10 +594,10 @@ def ficha(it: dict, todos: list[dict]) -> str:
 <div class="fases" aria-label="fase estimada: {e(FASES[f - 1])}">{fases}</div>
 <ol class="eventos">{evs_html}</ol>
 <p class="aviso">A fase é estimada a partir do texto dos eventos e pode ter atraso em relação à Câmara.</p></section>"""
-        if it.get("historico") and not it.get("eventos"):
+        if it.get("historico") and not it.get("eventos") and not it.get("votacoes"):
             quando = f' em {dmy(a["data"])}' if it.get("desfecho") else ""
-            fim = f"{a['ultimo']}{quando}" if it.get("desfecho") or a["local"] == SEM_MOVIMENTO else rotulo_local(a)
-            tram = f"""<section class="bloco" aria-labelledby="tramit"><h2 id="tramit">{'Tramitação' if a["local"] == SEM_MOVIMENTO else 'Como terminou'}</h2><p><b>{e(fim)}.</b></p>
+            fim = f"{a['ultimo']}{quando}" if it.get("desfecho") or a["local"] == NAO_ACOMPANHADO else rotulo_local(a)
+            tram = f"""<section class="bloco" aria-labelledby="tramit"><h2 id="tramit">{'Tramitação' if a["local"] == NAO_ACOMPANHADO else 'Como terminou'}</h2><p><b>{e(fim)}.</b></p>
 <p class="aviso">Projeto do acervo, anterior à coleta diária. A consulta da Câmara informa só o desfecho, sem os passos da tramitação.</p></section>"""
     elif it.get("texto") and it["fonte"] == "doc":
         tram = f'<section class="bloco" aria-labelledby="obj"><h2 id="obj">Texto da publicação</h2><p class="texto-integral">{e(it["texto"])}</p></section>'

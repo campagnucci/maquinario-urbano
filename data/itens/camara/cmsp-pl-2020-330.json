@@ -21,7 +21,7 @@
   "data": "2020-05-26",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 4,
   "filtro": {
     "termos": [
       "internet",
@@ -37,12 +37,22 @@
     "titulo": "DISPÕE SOBRE O ACESSO À INTERNET BANDA LARGA POR PROFESSORES E ALUNOS DA REDE MUNICIPAL DE EDUCAÇÃO."
   },
   "referencia": "PL 330/2020",
-  "status": "sem desfecho registrado",
+  "status": "2ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe sobre o acesso à internet banda larga por professores e alunos da rede municipal de educação.",
   "tipo": "pl",
   "titulo": "Dispõe sobre o acesso à internet banda larga por professores e alunos da rede municipal de educação.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0330-2020.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2021-12-14",
+      "texto": "Aprovado em 1ª Discussão"
+    },
+    {
+      "data": "2022-12-13",
+      "texto": "Aprovado em 2ª Discussão"
+    }
+  ]
 }

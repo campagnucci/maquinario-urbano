@@ -20,7 +20,7 @@
   "data": "2019-09-11",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "aplicativo*"
@@ -35,12 +35,18 @@
     "titulo": "DISPÕE SOBRE A ATIVIDADE DE MOTOFRETE NO ÂMBITO DO MUNICÍPIO DE SÃO PAULO, INCLUSIVE EM RELAÇÃO ÀS EMPRESAS E PESSOAS JURÍDICAS QUE SE UTILIZAM DE APLICATIVOS PARA ENTREGA DE MERCADORIAS, PRODUTOS, DOCUMENTOS, E-COMMERCES E ALIMENTOS, E DÁ OUTRAS PROVIDÊNCIAS."
   },
   "referencia": "PL 578/2019",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe sobre a atividade de motofrete no âmbito do Município de São Paulo, inclusive em relação às empresas e pessoas jurídicas que se utilizam de aplicativos para entrega de mercadorias, produtos, documentos, e-commerces e alimentos, e dá outras providências.",
   "tipo": "pl",
   "titulo": "Dispõe sobre a atividade de motofrete no âmbito do Município de São Paulo, inclusive em relação às empresas e pessoas jurídicas que se utilizam de aplicativos para entrega de mercadorias, produtos, documentos, e-commerces e alimentos, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0578-2019.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2020-09-09",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

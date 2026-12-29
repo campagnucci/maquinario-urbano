@@ -17,7 +17,7 @@
   "data": "2022-03-31",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "radar*"
@@ -28,12 +28,18 @@
   "id": "cmsp-pl-2022-231",
   "orgao_autor": "Alessandro Guedes",
   "referencia": "PL 231/2022",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Torna obrigatória a identificação dos radares fixos e móveis com as cores luminosas amarelo e preto, no município de São Paulo.",
   "tipo": "pl",
   "titulo": "Torna obrigatória a identificação dos radares fixos e móveis com as cores luminosas amarelo e preto, no município de São Paulo.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0231-2022.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2022-12-07",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

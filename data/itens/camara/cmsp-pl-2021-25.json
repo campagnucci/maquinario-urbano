@@ -29,7 +29,7 @@
   "data": "2021-01-18",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "software*",
@@ -41,12 +41,18 @@
   "id": "cmsp-pl-2021-25",
   "orgao_autor": "Missionário José Olímpio, Juliana Cardoso, Professor Toninho Vespoli, Gilberto Nascimento, Rinaldi Digilio, Elaine Do Quilombo Periférico, Ely Teruel, Sidney Cruz, Faria De Sá, Cris Monteiro",
   "referencia": "PL 25/2021",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Torna obrigatório o fornecimento de tablets com software de comunicação facilitada aos alunos autistas e com paralisia cerebral da Rede Municipal de Educação que tenham comprometimento da fala, e dá outras providências.",
   "tipo": "pl",
   "titulo": "Torna obrigatório o fornecimento de tablets com software de comunicação facilitada aos alunos autistas e com paralisia cerebral da Rede Municipal de Educação que tenham comprometimento da fala, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0025-2021.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2021-12-09",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

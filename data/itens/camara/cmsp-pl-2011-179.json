@@ -20,7 +20,7 @@
   "data": "2011-04-14",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "internet"
@@ -35,12 +35,18 @@
     "titulo": "TRATA DA DISPONIBILIZAÇÃO DOS RECOLHIMENTOS TRIBUTÁRIOS E PREVIDENCIÁRIOS DAS CONCESSIONÁRIAS DO TRANSPORTE COLETIVO PÚBLICO DE PASSAGEIROS NA INTERNET, E DÁ OUTRAS PROVIDÊNCIAS."
   },
   "referencia": "PL 179/2011",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Trata da disponibilização dos recolhimentos tributários e previdenciários das concessionárias do transporte coletivo público de passageiros na internet, e dá outras providências.",
   "tipo": "pl",
   "titulo": "Trata da disponibilização dos recolhimentos tributários e previdenciários das concessionárias do transporte coletivo público de passageiros na internet, e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0179-2011.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2018-04-17",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

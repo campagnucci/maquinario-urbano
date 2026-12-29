@@ -22,6 +22,8 @@ def falso_http(url, params=None, **_):
         return json.loads(arq.read_text()) if arq.exists() else []
     if url.endswith("ProjetoResumoJSON"):
         return {"Ementa": None, "Leitura": "2026-12-02T00:00:00", "Autores": [{"Chave": 1, "Nome": "FULANA DE TAL"}]}
+    if url.endswith(("FasesDeDeliberacaoJSON", "ProjetosEncerradosJSON")):
+        return []
     if "pncp.gov.br" in url:
         return json.loads((FIX / "pncp_pagina.json").read_text()) if params["codigoModalidadeContratacao"] == 6 else None
     raise AssertionError(url)
@@ -99,6 +101,7 @@ class TestColetores(unittest.TestCase):
             mock.patch.object(pipeline, "DADOS", self.tmp),
             mock.patch("maquinario.vereadores.atualizar", return_value=55),
             mock.patch("maquinario.camara.http_json", falso_http),
+            mock.patch("maquinario.votacoes.http_json", falso_http),
             mock.patch("maquinario.pncp.http_json", falso_http),
             mock.patch("maquinario.doc.http_texto", falso_texto),
             mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": ""}),

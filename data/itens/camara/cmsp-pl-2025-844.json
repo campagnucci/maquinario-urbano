@@ -17,7 +17,7 @@
   "data": "2025-07-31",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "digital"
@@ -28,12 +28,18 @@
   "id": "cmsp-pl-2025-844",
   "orgao_autor": "André Santos",
   "referencia": "PL 844/2025",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Altera a Lei nº 14.485, de 19 de julho de 2007, para incluir no Calendário Oficial de Eventos da Cidade de São Paulo a Semana Municipal da Inclusão Digital da Pessoa Idosa, a ser realizada anualmente na primeira semana de outubro.",
   "tipo": "pl",
   "titulo": "Altera a Lei nº 14.485, de 19 de julho de 2007, para incluir no Calendário Oficial de Eventos da Cidade de São Paulo a Semana Municipal da Inclusão Digital da Pessoa Idosa, a ser realizada anualmente na primeira semana de outubro.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0844-2025.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2026-12-09",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

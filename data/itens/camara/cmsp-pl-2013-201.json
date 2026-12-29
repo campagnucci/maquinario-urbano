@@ -20,7 +20,7 @@
   "data": "2013-04-08",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "apps"
@@ -35,12 +35,18 @@
     "titulo": "DISPÕE SOBRE A CRIAÇÃO DO CONCURSO \"SP APPS\", E DÁ OUTRAS PROVIDÊNCIAS."
   },
   "referencia": "PL 201/2013",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe sobre a criação do concurso \"SP Apps\", e dá outras providências.",
   "tipo": "pl",
   "titulo": "Dispõe sobre a criação do concurso \"SP Apps\", e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0201-2013.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2017-04-05",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

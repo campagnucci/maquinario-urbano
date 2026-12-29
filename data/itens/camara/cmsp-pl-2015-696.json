@@ -17,7 +17,7 @@
   "data": "2015-12-02",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 4,
   "filtro": {
     "termos": [
       "vigilancia"
@@ -32,12 +32,22 @@
     "titulo": "PROÍBE A UTILIZAÇÃO DE CÃES PARA FINS DE SEGURANÇA, VIGILÂNCIA E GUARDA, NO ÂMBITO DA ADMINISTRAÇÃO PÚBLICA DO MUNICÍPIO DE SÃO PAULO E DÁ OUTRAS PROVIDÊNCIAS."
   },
   "referencia": "PL 696/2015",
-  "status": "sem desfecho registrado",
+  "status": "2ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Proíbe a utilização de cães para fins de segurança, vigilância e guarda, no âmbito da Administração Pública do Município de São Paulo e dá outras providências.",
   "tipo": "pl",
   "titulo": "Proíbe a utilização de cães para fins de segurança, vigilância e guarda, no âmbito da Administração Pública do Município de São Paulo e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0696-2015.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2016-12-07",
+      "texto": "Aprovado em 1ª Discussão"
+    },
+    {
+      "data": "2019-10-16",
+      "texto": "Aprovado em 2ª Discussão"
+    }
+  ]
 }

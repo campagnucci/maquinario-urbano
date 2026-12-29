@@ -74,7 +74,7 @@ class TestHistorico(unittest.TestCase):
         aberto = {"historico": True, "eventos": [], "desfecho": None, "fase": 1}
         with mock.patch.object(projetos, "hoje_sp", return_value=date(2026, 12, 24)):
             novo, velho = (projetos.andamento({**aberto, "data": d}) for d in ("2025-03-01", "2024-12-31"))
-        self.assertEqual((projetos.situacao(novo), novo["local"]), ("tramitando", "Sem movimento recente"))
+        self.assertEqual((projetos.situacao(novo), novo["local"]), ("tramitando", "Tramitação não acompanhada"))
         self.assertEqual(projetos.situacao(velho), "sem-desfecho")
 
     def test_pagina_separa_o_acervo_do_que_tramita(self):

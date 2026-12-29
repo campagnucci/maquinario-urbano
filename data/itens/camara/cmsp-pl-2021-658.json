@@ -20,7 +20,7 @@
   "data": "2021-09-24",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 4,
   "filtro": {
     "termos": [
       "digital"
@@ -31,12 +31,26 @@
   "id": "cmsp-pl-2021-658",
   "orgao_autor": "Celso Giannazi",
   "referencia": "PL 658/2021",
-  "status": "sem desfecho registrado",
+  "status": "2ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Autoriza o Poder Executivo a criar a carteira de identidade funcional digital (efuncional) dos servidores públicos municipal e dá outras providências.",
   "tipo": "pl",
   "titulo": "Autoriza o Poder Executivo a criar a carteira de identidade funcional digital (efuncional) dos servidores públicos municipal e dá outras providências.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0658-2021.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2022-05-11",
+      "texto": "Aprovado em 1ª Discussão"
+    },
+    {
+      "data": "2023-12-13",
+      "texto": "Aprovado com emendas em 2ª Discussão"
+    },
+    {
+      "data": "2023-12-21",
+      "texto": "Aprovada a redação final em 3ª Discussão"
+    }
+  ]
 }

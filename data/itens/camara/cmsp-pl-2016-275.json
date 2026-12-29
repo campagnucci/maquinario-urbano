@@ -17,7 +17,7 @@
   "data": "2016-05-31",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 3,
   "filtro": {
     "termos": [
       "radar*"
@@ -32,12 +32,18 @@
     "titulo": "DISPÕE SOBRE A PROIBIÇÃO DA INSTALAÇÃO DE RADARES, FISCALIZADORES ELETRÔNICOS E/OU AFERIDORES DE VELOCIDADES A MENOS DE 200 METROS DO INÍCIO DA FAIXA DE MUDANÇA DE VELOCIDADE."
   },
   "referencia": "PL 275/2016",
-  "status": "sem desfecho registrado",
+  "status": "1ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Dispõe sobre a proibição da instalação de radares, fiscalizadores eletrônicos e/ou aferidores de velocidades a menos de 200 metros do início da faixa de mudança de velocidade.",
   "tipo": "pl",
   "titulo": "Dispõe sobre a proibição da instalação de radares, fiscalizadores eletrônicos e/ou aferidores de velocidades a menos de 200 metros do início da faixa de mudança de velocidade.",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0275-2016.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2016-12-07",
+      "texto": "Aprovado em 1ª Discussão"
+    }
+  ]
 }

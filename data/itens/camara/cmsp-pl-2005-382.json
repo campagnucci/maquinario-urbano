@@ -21,7 +21,7 @@
   "data": "2005-06-15",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 4,
   "filtro": {
     "termos": [
       "digital"
@@ -36,12 +36,22 @@
     "titulo": "CRIA O CONSELHO MUNICIPAL DE INCLUSÃO DIGITAL E OS CONSELHOS GESTORES DOS TELECENTROS, E DÁ OUTRAS PROVIDÊNCIAS"
   },
   "referencia": "PL 382/2005",
-  "status": "sem desfecho registrado",
+  "status": "2ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "Cria o Conselho Municipal de Inclusão Digital e os Conselhos Gestores dos Telecentros, e dá outras providências",
   "tipo": "pl",
   "titulo": "Cria o Conselho Municipal de Inclusão Digital e os Conselhos Gestores dos Telecentros, e dá outras providências",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0382-2005.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2005-08-17",
+      "texto": "Aprovado em 1ª Discussão"
+    },
+    {
+      "data": "2005-11-23",
+      "texto": "Aprovado em 2ª Discussão"
+    }
+  ]
 }

@@ -17,7 +17,7 @@
   "data": "2006-08-16",
   "desfecho": null,
   "eventos": [],
-  "fase": 1,
+  "fase": 4,
   "filtro": {
     "termos": [
       "camera*"
@@ -32,12 +32,22 @@
     "titulo": "[VTA07] SOBRE A INSTALAÇÃO DE CÂMERAS DE VÍDEO NO ENTORNO DE TODAS AS AGÊNCIAS BANCÁRIAS E INSTITUIÇOES FINANCEIRAS LOCALIZADAS NO MUNICÍPIO DE SÃO PAULO, E DÁ OUTRAS PROVIDÊNCIAS"
   },
   "referencia": "PL 464/2006",
-  "status": "sem desfecho registrado",
+  "status": "2ª votação",
   "subtipo": "Projeto de Lei",
   "texto": "[VTA07] Sobre a instalação de câmeras de vídeo no entorno de todas as agências bancárias e instituiçoes financeiras localizadas no município de São Paulo, e dá outras providências",
   "tipo": "pl",
   "titulo": "[VTA07] Sobre a instalação de câmeras de vídeo no entorno de todas as agências bancárias e instituiçoes financeiras localizadas no município de São Paulo, e dá outras providências",
   "url_fonte": "https://splegisconsulta.saopaulo.sp.leg.br/",
   "url_pdf": "https://www.saopaulo.sp.leg.br/iah/fulltext/projeto/PL0464-2006.pdf",
-  "valor": null
+  "valor": null,
+  "votacoes": [
+    {
+      "data": "2006-10-31",
+      "texto": "Aprovado em 1ª Discussão"
+    },
+    {
+      "data": "2006-12-26",
+      "texto": "Aprovado em 2ª Discussão"
+    }
+  ]
 }
