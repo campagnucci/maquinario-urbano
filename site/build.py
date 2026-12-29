@@ -585,7 +585,7 @@ def ficha(it: dict, todos: list[dict]) -> str:
             f'<div class="{"on" if i < f else ""}"><span class="barra"></span><span class="nome">{e(nome)}</span></div>' for i, nome in enumerate(FASES)
         )
         votos = [{"data": v["data"], "descricao": f"Plenário: {v['texto'][:1].lower()}{v['texto'][1:]}"} for v in it.get("votacoes") or []]
-        evs = sorted((it.get("eventos") or []) + votos, key=lambda ev: (ev.get("data") or "")[:10], reverse=True)[:12]
+        evs = sorted((it.get("eventos") or []) + votos, key=lambda ev: (ev.get("data") or "")[:10])[::-1][:12]  # no mesmo dia, o último registro primeiro
         evs_html = "".join(
             f'<li><span><span class="mono">{dmy(ev.get("data"))}</span><br>{e(ev.get("descricao"))}</span></li>' for ev in evs
         ) or '<li><span>Nenhum evento de tramitação registrado desde que o projeto entrou no radar.</span></li>'
