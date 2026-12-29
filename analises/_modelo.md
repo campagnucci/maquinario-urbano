@@ -23,4 +23,8 @@ A ficha de todo item citado ganha o bloco "Nossa leitura", com o link para a an�
 cartão no texto aparecem no fim, em "Itens do Radar nesta análise". O campo opcional `itens:` no cabeçalho (ids separados por
 vírgula) liga itens à análise sem citá-los no texto.
 
+O cabeçalho aceita também um desenho do dado, que aparece na página inicial quando a análise é a principal:
+`desenho: 45 + 30` faz 45 pontos pretos e 30 vermelhos (150 no máximo), e `desenho_legenda:` explica quanto vale cada
+ponto. Os dois são opcionais, mas o desenho só aparece com a legenda.
+
 Para ver rascunhos no computador: MOSTRAR_RASCUNHOS=1 python site/build.py

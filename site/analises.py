@@ -9,9 +9,13 @@ Cada arquivo começa com um cabeçalho entre linhas '---':
     autoria: Fernanda Campagnucci
     temas: vigilância e segurança pública, dados e privacidade
     itens: cmsp-pl-2026-422, cmsp-pl-2026-4
+    desenho: 45 + 30
+    desenho_legenda: Cada ponto vale mil câmeras. Em vermelho, as 30 mil a mais.
     rascunho: não
     ---
 
+O campo opcional desenho mostra pontos na página inicial, quando a análise é a principal: os do
+primeiro número em preto e os do segundo em vermelho. Só aparece junto com desenho_legenda.
 No texto, [[id-do-item]] sozinho num parágrafo vira o cartão da ficha do Radar;
 dentro de uma frase vira um link com o número do item (ex.: PL 422/2026).
 Todo item citado assim fica ligado à análise; os que não viraram cartão aparecem numa lista no fim do texto.
@@ -46,6 +50,8 @@ class Analise:
     itens: list[str] = field(default_factory=list)
     rascunho: bool = False
     tempo_leitura: int = 1
+    desenho: tuple[int, int] | None = None  # pontos pretos e vermelhos
+    desenho_legenda: str = ""
 
 
 def _cabecalho(bruto: str) -> tuple[dict, str]:
@@ -62,6 +68,13 @@ def _cabecalho(bruto: str) -> tuple[dict, str]:
 
 def _lista(v: str) -> list[str]:
     return [x.strip() for x in v.strip("[]").split(",") if x.strip()]
+
+
+def _desenho(v: str) -> tuple[int, int] | None:
+    """'45 + 30' vira (45, 30). Vazio, formato errado ou pontos demais: sem desenho."""
+    m = re.fullmatch(r"(\d+)\s*\+\s*(\d+)", v.strip())
+    pontos = (int(m.group(1)), int(m.group(2))) if m else (0, 0)
+    return pontos if 0 < sum(pontos) <= 150 else None
 
 
 def ler(arq: Path) -> Analise:
@@ -83,6 +96,8 @@ def ler(arq: Path) -> Analise:
         itens=itens,
         rascunho=meta.get("rascunho", "").lower() in SIM,
         tempo_leitura=max(1, round(palavras / 200)),
+        desenho=_desenho(meta.get("desenho", "")),
+        desenho_legenda=meta.get("desenho_legenda", ""),
     )
 
 

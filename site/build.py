@@ -489,8 +489,8 @@ def home(itens: list[dict]) -> str:
     # Análises: a de config/destaque.json ("analise": slug) vai primeiro; depois, as mais recentes.
     fixa = next((a for a in ANALISES if a.slug == DESTAQUE.get("analise")), None)
     ult = ([fixa] if fixa else []) + [a for a in ANALISES if a is not fixa]
-    bloco_an = f"""<section class="sec-analises" aria-labelledby="an"><div class="titulo-secao"><h2 id="an">Análises</h2><a href="analises/index.html">Ver todas</a></div>
-<div class="analises-inicio">{"".join(map(bloco_analise, ult[:3]))}</div></section>""" if ult else ""
+    bloco_an = f"""<section class="faixa-cor faixa-analises" aria-labelledby="an"><div class="titulo-secao"><h2 id="an">Análises</h2><a href="analises/index.html">Ver todas</a></div>
+{analises_inicio(ult[:5])}</section>""" if ult else ""
 
     import orcamento  # site/orcamento.py
     bloco_orc = orcamento.painel_inicio(RAIZ / "data" / "orcamento")
@@ -713,10 +713,27 @@ def cartao_analise(a, por_id: dict, nivel: str) -> str:
 <span class="meta"><span>{assinatura(a)}</span>{lidos}</span></a>"""
 
 
-def bloco_analise(a) -> str:
-    """Análise na página inicial: bloco na cor da seção, com mais peso que os itens do Radar."""
-    fina = f'<span class="analise-fina">{e(a.linha_fina)}</span>' if a.linha_fina else ""
-    return f'<a class="analise" href="{url_analise(a, "")}"><span class="analise-titulo">{e(a.titulo)}</span>{fina}<span class="analise-quem">{assinatura(a)}</span></a>'
+def desenho_pontos(a, por_linha: int = 15) -> str:
+    """Desenho do dado da análise: pontos pretos e, na sequência, vermelhos, com a legenda embaixo."""
+    if not a.desenho or not a.desenho_legenda:
+        return ""
+    pretos, vermelhos = a.desenho
+    total = pretos + vermelhos
+    pontos = "".join(f'<circle{"" if n < pretos else " class=novo"} cx="{14 + n % por_linha * 42}" cy="{14 + n // por_linha * 42}" r="13"/>' for n in range(total))
+    altura = (total - 1) // por_linha * 42 + 28
+    return (f'<span class="analise-desenho"><svg viewBox="0 0 {(por_linha - 1) * 42 + 28} {altura}" aria-hidden="true">{pontos}</svg>'
+            f'<span class="analise-quem">{e(a.desenho_legenda)}</span></span>')
+
+
+def analises_inicio(lista: list) -> str:
+    """Análises na página inicial: a primeira como manchete, com o desenho do dado; as outras numa coluna ao lado."""
+    def fina(a): return f'<span class="analise-fina">{e(a.linha_fina)}</span>' if a.linha_fina else ""
+    def titulo_(a): return f'<span class="analise-titulo">{e(a.titulo)}</span>'
+    capa, outras = lista[0], lista[1:]
+    lado = "".join(f'<a class="analise" href="{url_analise(a)}">{titulo_(a)}{fina(a) if len(outras) == 1 else ""}'
+                   f'<span class="analise-quem">{dmy(a.data)} · {a.tempo_leitura}\u00a0min\u00a0de\u00a0leitura</span></a>' for a in outras)
+    return (f'<div class="analises-inicio"><a class="analise analise-capa" href="{url_analise(capa)}">{titulo_(capa)}{fina(capa)}{desenho_pontos(capa)}'
+            f'<span class="analise-quem">{assinatura(capa)}</span></a>{f"<div class=analises-lado>{lado}</div>" if lado else ""}</div>')
 
 
 def indice_analises(lista: list, por_id: dict) -> str:
