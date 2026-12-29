@@ -79,6 +79,18 @@ class TestPaginas(unittest.TestCase):
             build.ANALISES = antes
         self.assertLess(html.index("analises/x.html"), html.index("Últimas do Radar"))
 
+    def test_desenho_so_aparece_na_analise_principal_e_com_legenda(self):
+        def a(slug, **k):
+            return build.A.Analise(slug=slug, titulo=slug, data="2026-12-20", texto_md="", **k)
+        com = a("x", desenho=(45, 30), desenho_legenda="Cada ponto vale mil.")
+        html = build.analises_inicio([com, a("y")])
+        self.assertEqual(html.count("<circle"), 75)
+        self.assertEqual(html.count("class=novo"), 30)
+        self.assertNotIn("<circle", build.analises_inicio([a("y"), com]))
+        self.assertNotIn("<circle", build.analises_inicio([a("x", desenho=(45, 30))]))
+        self.assertEqual(build.A._desenho("45 + 30"), (45, 30))
+        self.assertIsNone(build.A._desenho("muitos"))
+
     def test_analise_nao_repete_no_fim_o_item_mostrado_como_cartao(self):
         a = build.A.Analise(slug="x", titulo="T", data="2026-12-01", texto_md="Veja:\n\n[[a1]]\n\nE também [[b1]].", itens=["a1", "b1"])
         html = build.pagina_analise(a, [a], {"a1": item("a1"), "b1": item("b1")})

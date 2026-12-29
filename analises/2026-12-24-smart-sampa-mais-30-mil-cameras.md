@@ -5,6 +5,8 @@ data: 2026-12-29
 autoria: Fernanda Campagnucci
 temas: vigilância e segurança pública, dados e privacidade
 itens: doc-151480632, doc-154226802, doc-155680222, doc-160897978, doc-161995670, doc-162083050, doc-169408698, doc-167845642, doc-171225528, doc-166091718, doc-163955511, doc-165137980, doc-168192482, doc-169885275, doc-170588650, doc-167476878, doc-170886847, cmsp-pl-2022-419, cmsp-pl-2026-422, doc-171536907
+desenho: 45 + 30
+desenho_legenda: Cada ponto vale mil câmeras. Em vermelho, as 30 mil a mais.
 rascunho: não
 ---
 
@@ -26,7 +28,7 @@ São medidas importantes, que já deveriam ter sido tomadas desde o começo. At�
 
 ## Câmeras privadas
 
-O contrato separa as câmeras em tipos. No anúncio da assinatura, em 2023, a prefeitura havia dito que [o contrato instalaria 20 mil](https://prefeitura.sp.gov.br/w/noticia/prefeito-assina-contrato-para-o-inicio-do-smart-sampa-maior-programa-de-videomonitoramento-da-cidade-com-ate-40-mil-cameras-2) equipamentos com capacidade de ler biometria facial, as chamadas de tipo 1. Esta ampliação de 30 mil vem de câmeras de outros donos, sendo metade de concessionárias (tipo 2) e a outra metade, da iniciativa privada e de câmeras antigas da própria administração (tipo 3).
+O contrato separa as câmeras em tipos. No anúncio da assinatura, em 2023, a prefeitura havia dito que [o contrato instalaria 20 mil](https://prefeitura.sp.gov.br/w/noticia/prefeito-assina-contrato-para-o-inicio-do-smart-sampa-maior-programa-de-videomonitoramento-da-cidade-com-ate-40-mil-cameras-2) equipamentos com capacidade de ler biometria facial, as chamadas de tipo 1. Esta ampliação de 30 mil vem de câmeras de outros donos, sendo metade de concessionárias de serviços públicos (tipo 2, o texto não diz quais) e a outra metade, da iniciativa privada e de câmeras antigas da própria administração (tipo 3).
 
 Com isso, as câmeras integradas passam de 25 mil para 55 mil, quase três em cada quatro do total contratado na gestão do programa. E foram justamente câmeras de parceiros que apareceram abertas no segundo episódio. (Há uma conta que não consegui fechar olhando apenas para as publicações oficiais: a imprensa fala em mais de 58 mil câmeras em outubro, quando o limite contratado era de 45 mil. Não encontrei explicação para a diferença.)
 
