@@ -1,0 +1,39 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-29T06:28:57-03:00",
+    "etiquetas": [],
+    "justificativa": "É um ato de rotina de substituição de cargo, em que a palavra-chave 'tecnologia' aparece apenas no nome da divisão, sem nenhuma política ou compra de tecnologia.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Portaria que designa um servidor para substituir, por duas semanas de férias, o diretor de uma divisão de tecnologia da Secretaria de Segurança Urbana. Trata apenas de escala de pessoal, sem mudança em sistemas ou dados.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-29T06:27:04-03:00",
+  "data": "2026-12-29",
+  "documento": "171537256",
+  "edicao": "Ano 71 / 341 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171537256",
+  "orgao_autor": "Secretaria Municipal de Segurança Urbana",
+  "referencia": "Portaria · doc. 171537256 · Secretaria Municipal de Segurança Urbana",
+  "secao": "Servidores",
+  "status": "Publicado",
+  "subtipo": "Portaria",
+  "texto": "PORTARIA SMSU/CAF/DRH Nº 299 de 23 de dezembro de 2026.\nANA CAROLINA WOLFF, Chefe de Gabinete da Secretaria Municipal de Segurança Urbana, no uso das atribuições que lhe são conferidas por lei,\nRESOLVE:\nDesignar o senhor CARLOS EDUARDO RIBEIRO DE CASTRO RF: 649.054.9, para no período de 04/01/2027 a 16/01/2027, substituir o senhor ESPEDITO MARQUES DE SOUZA RF: 625.084.0 da Divisão de Tecnologia da Informação e Comunicação de Políticas Integradas e Parcerias, no cargo de Diretor I, referência CDA - 04, da Secretaria Municipal de Segurança Urbana, por motivo de férias do titular.\nANA CAROLINA WOLFF\nCHEFE DE GABINETE\nSecretaria Municipal de Segurança Urbana",
+  "tipo": "ato",
+  "titulo": "PORTARIA SMSU/CAF/DRH Nº 299 de 23 de dezembro de 2026.",
+  "unidade": "Setor de Disciplina COP-N",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?aozwcG8yq_RwS1fIqKdFDkQ3uGm_-5mWtG3UzzondbpZQDDXIJEt_3ZoLyI_TMJ74qPgkTWonoC4AUHXrAhVMvk-ykZl-GJrNEDh2Ut6hR8ApypOD3xnfFtW3Nyo3Lna",
+  "url_pdf": null,
+  "valor": null
+}

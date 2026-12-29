@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-29T06:31:57-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "É uma compra de TI do poder público, mas se trata de renovação de sustentação técnica de rotina, sem mudança de regras, vigilância ou uso de dados pessoais.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Prefeitura de São Paulo, pela Secretaria da Fazenda, prorrogou por 12 meses um contrato com a empresa Indra para serviços de suporte de TI, redes e datacenter. O valor estimado é de R$ 7,6 milhões.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-29T06:27:04-03:00",
+  "data": "2026-12-29",
+  "documento": "171605025",
+  "edicao": "Ano 71 / 341 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologic*",
+      "tecnologia da informacao",
+      "datacenter"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171605025",
+  "orgao_autor": "Secretaria Municipal da Fazenda",
+  "referencia": "Outras (NP) · doc. 171605025 · Secretaria Municipal da Fazenda",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Outras (NP)",
+  "texto": "Principal\nEspecificação de Outras\nDespacho Autorizatório - Prorrogação do Prazo de Vigência do Contrato\nSíntese (Texto do Despacho)\n1. Em face dos elementos constantes dos autos do administrativo nº 6017.2023/0033124-8, em especial a solicitação e justificativas sob nºs 165011263 e 171496197, a manifestação quanto a vantajosidade e compatibilidade dos preços (170609254 e 170608858), a documentação demonstrando a regularidade fiscal e que em nome da Contratada não constam pendências no Cadastro Informativo Municipal (170609114 e 171054289), a manifestação da SF/COADM/DIEOF quanto aos recursos para suportar a despesa no presente exercício (171504726) e os Pareceres da Coordenadoria Jurídica sob nºs 171448154 e 171558767, com fundamento no Art. 107 da Lei nº 14.133/2021, obedecidas todas as formalidades legais, AUTORIZO a prorrogação do prazo de vigência do Contrato SF nº 37/2023, firmado com a empresa INDRA BRASIL SOLUÇÕES E SERVIÇOS TECNOLÓGICOS LTDA, CNPJ 01.645.738/0001-79, cujo objeto é a prestação dos serviços de gerência de serviços de TI, suporte ao usuário, redes e sustentação, manutenção e suporte de datacenter e ambiente de Tecnologia da Informação, a serem executados com dedicação exclusiva de mão de obra, por mais 12 (doze) meses, pelo valor total estimado de R$ 7.640.821,50 (sete milhões, seiscentos e quarenta mil, oitocentos e vinte e um reais e cinquenta centavos).2. RATIFICO o empenho dos recursos para suportar a despesa no presente exercício, onerando a dotação nº 17.20.04.126.4002.2818.3.3.90.40.00.08.1.759.1383.0. No exercício seguinte, a despesa onerará a dotação própria.\nAnexo I (Número do Documento SEI)\n171559986\nData de Publicação\n29/12/2026",
+  "tipo": "ato",
+  "titulo": "1. Em face dos elementos constantes dos autos do administrativo nº 6017.2023/0033124-8, em especial a solicitação e justificativas sob nºs 165011263 e 171496197, a manifestação quanto a vantajosidade e compatibilidade dos preços (170609254 e 170608858), a documentação demonstrando a regularidade fis",
+  "unidade": "Coordenadoria Jurídica",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?QJbQvKb93Jlr4x9wq7sNlyjafXKMzS2MtypKTYK0Ee5lwiQXj_PFWrRPYNYp9cd2h4w7X8X0KwqvE9gLhVAGnmGON-3id1DmmuuAwyZEBNjX6AGATPsvgInL3jtTt-hf",
+  "url_pdf": null,
+  "valor": null
+}
