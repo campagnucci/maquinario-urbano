@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-30T06:31:50-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de processo individual de habitação, sem qualquer uso, compra ou regulação de tecnologia pelo poder público.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho da Secretaria de Habitação que inclui um morador específico no auxílio aluguel e na lista de demanda por moradia. Trata de um caso individual, sem tecnologia envolvida.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-30T06:26:07-03:00",
+  "data": "2026-12-30",
+  "documento": "159652750",
+  "edicao": "Ano 71 / 345 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistema de informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-159652750",
+  "orgao_autor": "Secretaria Municipal de Habitação",
+  "referencia": "Despacho Autorizatório · doc. 159652750 · Secretaria Municipal de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Processo SEI nº: 6014.2026/0003387-4\nInteressado: Alos Ferreira da Rocha CPF: 088.***.***-**\nConsiderando as informações constantes nos autos, em especial, as manifestações juntadas em doc. SEI nº 158244959, 158243513 e 159652794, que acolho como razão de decidir e passa a integrar a presente decisão, DETERMINO:\n1. A nova inclusão do munícipe Alos Ferreira da Rocha CPF: 088.***.***-**, no benefício Auxílio Aluguel, com fundamento no art. 2º inciso I, da Portaria SEHAB nº 131/2015;\n2. A inclusão do munícipe descrito acima na lista da demanda por atendimento habitacional definitivo (Demanda Fechada) desta Secretaria, com fundamento no Art. 14 § 4º do Decreto nº 61.282/2022;\n3. A seguir, encaminhe-se para Coordenadoria de Trabalho Social - CTS com a finalidade de adoção das providências pertinentes e, na sequência, encaminhe-se os autos para o Departamento de Planejamento Habitacional - DEPLAN, para que proceda aos registros pertinentes no sistema de informação.",
+  "tipo": "ato",
+  "titulo": "Considerando as informações constantes nos autos, em especial, as manifestações juntadas em doc. SEI nº 158244959, 158243513 e 159652794, que acolho como razão de decidir e passa a integrar a presente decisão, DETERMINO:",
+  "unidade": "Coordenadoria de Trabalho Social - CTS",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?J5hraoHlK_1Z0h1w4vpy40Ad8FLPOQHLnC-ojIkeaep19dIM5TKzxtcCeEqY3lpL678ob6xqWIsUb6QCT_IZA-jj428N5Dbo-tdiQQRAg5m6W2u_ums8dqnG4HJbbxZO",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,41 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-30T06:31:58-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "conectividade e infraestrutura"
+    ],
+    "justificativa": "É compra de serviço de telefonia pela prefeitura, tecnologia de escritório e infraestrutura de rotina, com baixo valor e sem mudança relevante para os moradores, por isso fica no radar só como baixa relevância.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Subprefeitura de Aricanduva, Formosa e Carrão autorizou uma despesa de cerca de R$ 7,9 mil para contratar telefonia fixa para o órgão em 2027. O contrato é com um consórcio formado pela Algar Telecom e pela Método.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-30T06:26:07-03:00",
+  "data": "2026-12-30",
+  "documento": "170062599",
+  "edicao": "Ano 71 / 345 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170062599",
+  "orgao_autor": "Subprefeitura de Aricanduva / Formosa / Carrão",
+  "referencia": "Despacho Autorização · doc. 170062599 · Subprefeitura de Aricanduva / Formosa / Carrão",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorização",
+  "texto": "Interessado: SUB-AF\nAssunto: Emissão de Nota de Empenho para o exercício 2027\nI - DESPACHO:\nNo exercício da competência que me foi legalmente conferida pela Lei 13.399/2002 e os elementos constantes no presente, AUTORIZO a emissão da Nota de Empenho para o exercício 2027, no valor de R$ 7.916,03 (sete mil novecentos e dezesseis reais e três centavos), a favor da empresa CONSÓRCIO ALGAR TELECOM E MÉTODO 90005/2025 - CNPJ nº 61.305.528/0001-63, constituída pelas consorciadas: Algar Telecom S.A. - Líder do Consórcio - CNPJ n° 71.208.516/0119-66 e pela Método Telecomunicações e Comércio Ltda - CNPJ n° 65.295.172/0006-90, objetivando a prestação de Serviço Telefônico Fixo Comutado (STFC), por meio de entroncamentos SIP e serviços de discagem direta a ramal (DDR). A despesa onerará a dotação orçamentária 66.10.15.122.4001.2100.3.3.90.39.00.00.1.500.9001-0. Os documentos notas de reserva, empenho e/ou liquidação serão processadas a partir da abertura do sistema SOF no exercício de 2027.\nII - PUBLIQUE-SE.\nIII - Emitam-se as Notas de Reserva e Empenho.\n(assinado eletronicamente)\nRAFAEL MEIRA\nSubprefeito\nSUB-AF",
+  "tipo": "ato",
+  "titulo": "Emissão de Nota de Empenho para o exercício 2027",
+  "unidade": "Supervisão de Finanças",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3jJaDr6ZwpFLDBE-QxA238CZeZ_9TD3hHv7YssK80frSNtMGZ9oWycfqaAuJ829oihPv7iXZO5gBewlH7YuwyOjVJopkGdbgBTNCsBnobXAcfuoGLF3CqxHSBnm2H3ub",
+  "url_pdf": null,
+  "valor": null
+}

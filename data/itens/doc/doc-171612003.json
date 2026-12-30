@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-30T06:33:21-03:00",
+    "etiquetas": [
+      "ia e algoritmos",
+      "compras de ti"
+    ],
+    "justificativa": "Trata de compra de inteligência artificial pelo poder público municipal, uso com efeito real porém limitado e sem valor divulgado que indique contratação de grande porte.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A São Paulo Turismo vai abrir uma licitação para contratar o Gemini, ferramenta de inteligência artificial do Google, por 12 meses, prorrogáveis. O texto não informa o valor estimado.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-30T06:26:07-03:00",
+  "data": "2026-12-30",
+  "documento": "171612003",
+  "edicao": "Ano 71 / 345 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "inovacao",
+      "inteligencia artificial"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171612003",
+  "orgao_autor": "São Paulo Turismo",
+  "referencia": "Despacho Autorizatório · doc. 171612003 · São Paulo Turismo",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "INTERESSADO: Gerência de Tecnologia, Inovação e Inteligência Artificial\nASSUNTO: Contratação, sob o regime de empreitada por preço unitário, de licenciamento e suporte da solução GEMINI ENTERPRISE (GOOGLE CLOUD) e de crédito de consumo da API GEMINI, por um período de 12 (doze) meses, prorrogáveis, conforme bases, especificações e condições do Edital e seus Anexos\nI - À vista dos elementos contidos no encaminhamento (doc.171611397) do Processo SEI n° 7210.2026/0008001-3, AUTORIZO, baseado nos valores apurados na pesquisa de mercado, a instauração do procedimento licitatório na modalidade Pregão Eletrônico (PE nº 036/26), por meio do sistema eletrônico \"licitaçoes-e2'' sob o número 1106172, a ser conduzido pelo pregoeiro Paulo Rogério de Almeida, com a sessão de lances agendada para o dia 23/01/2027 a partir das 10 horas, para a Contratação, sob o regime de empreitada por preço unitário, de licenciamento e suporte da solução GEMINI ENTERPRISE (GOOGLE CLOUD) e de crédito de consumo da API GEMINI, por um período de 12 (doze) meses, prorrogáveis, conforme bases, especificações e condições do e seus Anexos\nII - PUBLIQUE-SE\n(assinado eletronicamente)\nTHALITA ABDALA ARIS\nDiretor de Gestão e de Relação com Investidores - Interina\nSP-TURIS/DGE",
+  "tipo": "ato",
+  "titulo": "Contratação, sob o regime de empreitada por preço unitário, de licenciamento e suporte da solução GEMINI ENTERPRISE (GOOGLE CLOUD) e de crédito de consumo da API GEMINI, por um período de 12 (doze) meses, prorrogáveis, conforme bases, especificações e condições do Edital e seus Anexos",
+  "unidade": "Comissão Permanente de Licitações",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?_SJ9wZk5gPfcc9Rpv4tCg-qgXwfZdXqU7DjrWG_j6sLJn5Bas5dk1PPyBFyjCbftU9cqH_WNuDpLOV8MauTxMuJMvp36DKCaFkVoWW92na9K0vQaRxTFJ2DL3FFjUkW_",
+  "url_pdf": null,
+  "valor": null
+}

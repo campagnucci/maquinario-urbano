@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-30T06:33:47-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "mobilidade e apps"
+    ],
+    "justificativa": "Contrata um aplicativo de software para uso exclusivo da prefeitura, o que envolve sistema do poder público e possivelmente dados de deslocamento dos servidores, mas com efeito limitado.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A Prefeitura contratou uma cooperativa de taxistas para fornecer corridas de táxi por meio de um aplicativo próprio, usado só pelos servidores municipais. O contrato custa cerca de R$ 328 mil por ano e dura 12 meses.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-30T06:26:07-03:00",
+  "data": "2026-12-30",
+  "documento": "171661325",
+  "edicao": "Ano 71 / 345 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "aplicativo*",
+      "inovacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171661325",
+  "orgao_autor": "Secretaria Municipal de Inovação e Tecnologia",
+  "referencia": "Extrato de Compras (NP) · doc. 171661325 · Secretaria Municipal de Inovação e Tecnologia",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Extrato de Compras (NP)",
+  "texto": "Principal\nNúmero do Contrato\nTERMO DE CONTRATO Nº 28/SMIT/2026\nContratado(a)\nCOOPERATIVA UNIAO SERVIÇOS DOS TAXISTAS AUTONOMOS DE SAO PAULO - USE TAXI\nTipo de Pessoa\nJurídica\nCPF /CNPJ/ RNE\n59.558.411/0001-40\nData da Assinatura\n29/12/2026\nPrazo do Contrato\n12\nTipo do Prazo\nMês\nSíntese (Texto do Despacho)\nPROCESSO ADMINISTRATIVO ELETRONICO N° 6023.2026/0002310-0 EDITAL DE PREGÃO ELETRÔNICO Nº 90018/2025 -COBES | 6013.2025/0002000-7 ATA DE REGISTRO DE PREÇOS Nº 001/SEGES-COBES/2026 OBJETO CONTRATUAL: Prestação de serviços de transporte individual remunerado de passageiros por meio de táxis (veículos providos de taxímetro), incluindo as Categorias Comuns, Comum-Rádio, Especial e Acessível, bem como as demais categorias que por ventura vierem a ser criadas, via aplicativo customizável web e mobile para uso exclusivo da Prefeitura de São Paulo, conforme condições e exigências estabelecidas no Termo de Referência. CONTRATANTE: SECRETARIA MUNICIPAL DE INOVAÇÃO E TECNOLOGIA - SMIT CONTRATADA: COOPERATIVA UNIAO SERVIÇOS DOS TAXISTAS AUTONOMOS DE SAO PAULO - USE TAXI VALOR TOTAL [MENSAL] ESTIMADO: R$ 27.375,95 (vinte e sete mil, trezentos e setenta e cinco reais e noventa e cinco centavos). VALOR TOTAL [ANUAL] ESTIMADO: R$ 328.511,40 (trezentos e vinte e oito mil, quinhentos e onze reais e quarenta centavos). DOTAÇÃO ORÇAMENTARIA Nº 23.10.04.122.4001.2.100.33903300.00.1.500.9001.1 NOTA DE EMPENHO Nº 138.065/2026 [171613564]\nData de Publicação\n30/12/2026\nÍntegra do Contrato (Número do Documento SEI)\n171641480",
+  "tipo": "ato",
+  "titulo": "PROCESSO ADMINISTRATIVO ELETRONICO N° 6023.2026/0002310-0 EDITAL DE PREGÃO ELETRÔNICO Nº 90018/2025 -COBES | 6013.2025/0002000-7 ATA DE REGISTRO DE PREÇOS Nº 001/SEGES-COBES/2026 OBJETO CONTRATUAL: Prestação de serviços de transporte individual remunerado de passageiros por meio de táxis (veículos p",
+  "unidade": "Supervisão de Gestão de Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?qP06yCJfP0FtKniYPGIo0JauDFVroA3rKVQABGfhkQwHp_DOYm9mWkUlyKT56KSAW5b3YiUvYAtBsQQaCTBMp_AXP_LDDUSURVbWy1vI77TwOuwY08d2h6fH-BvS_cnl",
+  "url_pdf": null,
+  "valor": null
+}

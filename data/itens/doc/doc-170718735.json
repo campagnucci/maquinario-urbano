@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-30T06:32:11-03:00",
+    "etiquetas": [],
+    "justificativa": "Despacho individual de auxílio aluguel por decisão judicial, sem tecnologia, dados sistêmicos ou política de tecnologia; a palavra-chave que o trouxe, provavelmente o 'sistema de informação', aparece só como rotina burocrática.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria de Habitação concedeu auxílio aluguel de R$ 400 a um morador removido da Ocupação Viaduto Pacaembu, por determinação judicial. O ato trata de um caso individual de moradia, sem uso de tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-30T06:26:07-03:00",
+  "data": "2026-12-30",
+  "documento": "170718735",
+  "edicao": "Ano 71 / 345 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistema de informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-170718735",
+  "orgao_autor": "Secretaria Municipal de Habitação",
+  "referencia": "Despacho Autorizatório · doc. 170718735 · Secretaria Municipal de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "Processo SEI Nº 6014.2026/0002485-9\nInteressada: Famílias removidas da Ocupação Viaduto Pacaembu\nConsiderando as informações constantes nos autos, em especial, as manifestações juntadas em docs SEI nº:170417549 e 170417660 que acolho como razão de decidir e passa a integrar a presente decisão, DETERMINO:\n1. A concessão do benefício em Auxílio Aluguel no valor de R$ 400,00 (quatrocentos reais) aos munícipes citados abaixo, com base no art. 2º Inciso IV da Portaria nº 131/SEHAB/2015 e por Determinação Judicial constante no SEI 6021.2024/0037800-0:\nN\nNome completo do beneficiário\nCPF do beneficiário\n1\nReginaldo Maximiano\n290.***.***-**\n2. A seguir, encaminhe-se para Coordenadoria de Trabalho Social - CTS com a finalidade de adoção das providências pertinentes e, na sequência, encaminhe-se os autos para o Departamento de Planejamento Habitacional - DEPLAN, para que proceda aos registros pertinentes no sistema de informação.",
+  "tipo": "ato",
+  "titulo": "Considerando as informações constantes nos autos, em especial, as manifestações juntadas em docs SEI nº:170417549 e 170417660 que acolho como razão de decidir e passa a integrar a presente decisão, DETERMINO:",
+  "unidade": "Coordenadoria de Trabalho Social - CTS",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?BqosJqERPAQ59mL1Wsbv8OlFNFKbfwv6GYlEtvbNTxotlza8DCB-Oq1ECrAUd2skJ0Uwmc-9mAwrqFKg_DxHi4-0JD6tKGtl9bBZhGLBfFLxPWeIO307tCRDtFKISDc3",
+  "url_pdf": null,
+  "valor": null
+}

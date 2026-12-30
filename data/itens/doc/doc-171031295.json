@@ -1,0 +1,39 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-30T06:32:13-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho de processo individual de multa, sem política, compra ou uso de tecnologia pelo poder público; a palavra-chave aparece só pelo nome da empresa.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho da Subprefeitura Vila Mariana que confirma uma decisão anterior sobre um recurso contra multa aplicada a uma empresa de telecomunicações. Trata de um processo administrativo individual, sem relação com tecnologia pública.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-30T06:26:07-03:00",
+  "data": "2026-12-30",
+  "documento": "171031295",
+  "edicao": "Ano 71 / 345 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "informatica",
+      "telecomunica*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171031295",
+  "orgao_autor": "Subprefeitura Vila Mariana",
+  "referencia": "Despacho de Retificação · doc. 171031295 · Subprefeitura Vila Mariana",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho de Retificação",
+  "texto": "Despacho de Convalidação\nProcesso nº 6059.2026/0011026-2\nInteressado: VOGEL SOLUÇÕES EM TELECOMUNICAÇÕES E INFORMÁTICA S/A (CNPJ nº 05.872.814/0001-30).\nAssunto: Recurso - Auto de multa.\nDESPACHO:\nI - À vista das manifestações constantes do presente, em especial da Unidade de Autos de Infração (doc SEI nº 170753084), que acolho como razão de decidir, CONVALIDO o Despacho publicado no Diário Oficial de 11/12/2026, constante do processo SEI nº 6059.2026/0011026-2 (doc SEI nº 170619894), ficando mantidas todas as disposições nele contidas.\nII - Publique-se.\nIII - Após encaminhe-se à UNAI para a adoção das providências subsequentes.\nSUBPREFEITO VILA MARIANA",
+  "tipo": "ato",
+  "titulo": "Recurso - Auto de multa.",
+  "unidade": "Supervisão Técnica de Fiscalização",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Og4Op-JioqtX7mOAKB3SYwdaDSExCaCOSABcqBVnfvrySS3iYzoSUAKQ3tAycB6RIlRnUsltAMSxqQaXwkoe-vbbX41SnVk7SOudEyTZeoAPPlAG_ZW_5RWEEdEZtON3",
+  "url_pdf": null,
+  "valor": null
+}

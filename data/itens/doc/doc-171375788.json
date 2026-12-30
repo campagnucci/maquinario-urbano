@@ -1,0 +1,40 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-30T06:32:28-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho individual de notificação e multa sobre um processo específico, sem detalhar qual tecnologia está envolvida nem mudar regras, dados ou serviços para a população.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Controladoria Geral do Município notificou a Prodam por um serviço de tecnologia previsto em contrato que não foi executado. A empresa pode apresentar defesa, e a multa e a retenção somam cerca de R$ 5.500.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-30T06:26:07-03:00",
+  "data": "2026-12-30",
+  "documento": "171375788",
+  "edicao": "Ano 71 / 345 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "tecnologia da informacao",
+      "Prodam"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171375788",
+  "orgao_autor": "Controladoria Geral do Município",
+  "referencia": "Despacho · doc. 171375788 · Controladoria Geral do Município",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "Despacho de Notificação\nI - Em face dos elementos que instruem o processo administrativo nº 6067.2026/0025203-6, em especial, a manifestação de CGM/DLIC (169014503), que acolho, com fundamento no art. 156, inciso II da Lei Federal nº 14.133/2021 e nos termos da competência delegada pela Portaria nº 131/CGM-G/2021, NOTIFICO a EMPRESA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DO MUNICÍPIO DE SÃO PAULO - PRODAM-SP - S.A., inscrita no CNPJ sob o n.º 43.076.702/0001-61, a apresentar defesa prévia, caso queira, no prazo de 15 (quinze) dias úteis contados da publicação em DOC, conforme estabelecido no art. 157 da Lei Federal nº 14.133/2021 e em cumprimento ao art. 145, incisos II e III do Decreto Municipal nº 62.100/2022, uma vez que a notificada está sujeita à pena de retenção pelo descumprimento da subcláusula 3.1.1 do Contrato nº 16/CGM/2024 (166494346) no valor proporcional a R$ 5.224,80 (cinco mil duzentos e vinte e quatro reais e oitenta centavos), correspondente ao serviço não executado e a aplicação de MULTA correspondente a 5% (cinco por cento) da parcela não executada, no valor de R$ 261,24 (duzentos e sessenta e um reais e vinte e quatro centavos), com fulcro na cláusula IX, item 9.2.3 do Contrato 16/CGM/2024 (doc. 166494346).\nII - Para apresentação de eventual defesa prévia a notificada deverá enviar e-mail à Divisão de Licitações e Contratos, através do endereço eletrônico dliccgm@prefeitura.sp.gov.br, com referência ao processo SEI nº 6067.2026/0025203-6.\nIII - Publique-se.\nSão Paulo, 28/12/2026.",
+  "tipo": "ato",
+  "titulo": "I - Em face dos elementos que instruem o processo administrativo nº 6067.2026/0025203-6, em especial, a manifestação de CGM/DLIC (169014503), que acolho, com fundamento no art. 156, inciso II da Lei Federal nº 14.133/2021 e nos termos da competência delegada pela Portaria nº 131/CGM-G/2021, NOTIFICO",
+  "unidade": "Coordenadoria de Administração e Finanças",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?PVtFXp81kdSua15yfJUDwONryRSk9QJfoQxuhXKz6EYvto-eSpdgsT_J_W5Vb1LR4czp6nY7SqMCyvVTucm6tC9DkqZ3uyZqSJ9ZyItIXqFbEaxNtjg6K-tPf0nAwf9E",
+  "url_pdf": null,
+  "valor": null
+}

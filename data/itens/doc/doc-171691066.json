@@ -1,0 +1,42 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-30T06:35:27-03:00",
+    "etiquetas": [
+      "compras de ti"
+    ],
+    "justificativa": "Tira dinheiro de uma linha específica de sistemas e serviços de tecnologia da informação, o que pode afetar a manutenção de sistemas da prefeitura.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "média",
+    "relevante": true,
+    "resumo": "A prefeitura abriu R$ 3,99 milhões em crédito extra para a unidade de administração pagar serviços de terceiros. Quase R$ 1,5 milhão sai da linha de manutenção de sistemas de informação e comunicação.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-30T06:26:07-03:00",
+  "data": "2026-12-30",
+  "documento": "171691066",
+  "edicao": "Ano 71 / 345 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "sistemas de informacao",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171691066",
+  "orgao_autor": "Gabinete do Prefeito",
+  "referencia": "Decreto · doc. 171691066 · Gabinete do Prefeito",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Decreto",
+  "texto": "Decreto nº 65.906, de 29 de dezembro de 2026\nAbre Crédito Adicional Suplementar de R$ 3.996.844,93 de acordo com a Lei nº 18.377, de 29 de dezembro de 2025.\nRICARDO NUNES, Prefeito do Município de São Paulo, usando das atribuições que lhe são conferidas por lei, na conformidade da autorização contida na Lei nº 18.377, de 29 de dezembro de 2025, e visando possibilitar despesas inerentes às atividades das unidades,\nD E C R E T A :\nArtigo 1º - Fica aberto crédito adicional de R$ 3.996.844,93 (três milhões e novecentos e noventa e seis mil e oitocentos e quarenta e quatro reais e noventa e três centavos), suplementar à seguinte dotação do orçamento vigente:\nCODIGO\nNOME\nVALOR\n22.10.15.122.4001.2100\nAdministração da Unidade\n33903900.00.1.500.9001.1\nOutros Serviços de Terceiros - Pessoa Jurídica\n3.996.844,93\n3.996.844,93\nArtigo 2º - A cobertura do crédito de que trata o artigo 1º far-se-á através de recursos provenientes das seguintes dotações:\nCODIGO\nNOME\nVALOR\n22.10.17.512.4014.5013\nIntervenções no Sistema de Drenagem\n44905100.00.1.500.9001.1\nObras e Instalações\n1.100.000,00\n32.10.04.126.4001.2171\nManutenção e Operação de Sistemas de Informação e Comunicação\n33904000.00.1.500.9001.1\nServiços de Tecnologia da Informação e Comunicação - Pessoa Jurídica\n1.496.922,48\n38.10.06.122.4001.2100\nAdministração da Unidade\n31901100.00.1.500.9001.1\nVencimentos e Vantagens Fixas - Pessoal Civil\n1.399.922,45\n3.996.844,93\nArtigo 3º - Este decreto entrará em vigor na data de sua assinatura.\nPREFEITURA DO MUNICÍPIO DE SÃO PAULO, aos 29 de dezembro de 2026, 473º da fundação de São Paulo.\nRICARDO NUNES\nPREFEITO\nCIBELE ALMEIDA MOLINA\nSecretária Municipal de Planejamento e Eficiência\nLUIS FELIPE VIDAL ARELLANO\nSecretário Municipal da Fazenda\nPublicado na Secretaria do Governo Municipal, em 29 de dezembro de 2026.\nDocumento original assinado nº 171690165",
+  "tipo": "ato",
+  "titulo": "Decreto nº 65.906, de 29 de dezembro de 2026",
+  "unidade": "DECRETOS",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?cZ4YdwrMjWQ1M1x5qc2PRMnTnfxuZOZply-6H38R1l36kv_RFBjR-CHznW7ARR2as7mfT2IO0qOj_4565Yp0bCP1ZqfV2KFCqLQwhfJPRQ-CWlBfuCdPl1nHV8Sm0V5Q",
+  "url_pdf": null,
+  "valor": null
+}

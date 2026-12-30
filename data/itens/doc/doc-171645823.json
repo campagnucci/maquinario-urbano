@@ -1,0 +1,43 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-30T06:33:26-03:00",
+    "etiquetas": [
+      "compras de ti",
+      "educação"
+    ],
+    "justificativa": "Trata de compra de software de escritório pelo poder público, mas é licenciamento de rotina, sem componente de dados pessoais, vigilância ou IA, e a licitação fracassou.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": true,
+    "resumo": "A Secretaria Municipal de Educação abriu uma licitação para contratar licenças de programas Microsoft e serviços técnicos associados. Ninguém apresentou proposta aceitável, então a compra foi cancelada.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-30T06:26:07-03:00",
+  "data": "2026-12-30",
+  "documento": "171645823",
+  "edicao": "Ano 71 / 345 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*",
+      "software*",
+      "tecnologia da informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171645823",
+  "orgao_autor": "Secretaria Municipal da Educação",
+  "referencia": "Homologação (NP) · doc. 171645823 · Secretaria Municipal da Educação",
+  "secao": "Negócios",
+  "status": "Publicado",
+  "subtipo": "Homologação (NP)",
+  "texto": "Principal\nSíntese (Texto do Despacho)\nProcesso n.º: 6016.2026/0121147-5 Interessado: SME/COTIC - Coordenadoria de Tecnologia da Informação e Comunicação Assunto: Homologação do processo licitatório - Contratação de empresa especializada na prestação de serviços de LICENCIAMENTO DE PRODUTOS DE SOFTWARES MICROSOFT E SERVIÇOS TÉCNICOS ESPECIALIZADOS ASSOCIADOS, para atendimento às demandas da Secretaria Municipal de Educação da Prefeitura Municipal de São Paulo, conforme condições, quantidades, exigências e especificações estabelecidas no edital. DESPACHO DA COORDENADORA DA SME/COMPS I - À vista dos elementos constantes dos autos, especialmente da Nota Técnica SEI nº 171505665 elaborada pela SME/COMPS/NLIC - Núcleo de Licitação e Contratos, cujas conclusões acolho, e com fundamento no artigo 71, inciso IV, da Lei Federal nº 14.133/2021, no artigo 2º, § 2º, inciso I, do Decreto Municipal nº 62.100/2022, e no artigo 2º, inciso I, da Portaria SME nº 5.318/2020 e alterações posteriores, HOMOLOGO o procedimento licitatório referente ao Pregão Eletrônico nº 160/2026, declarando FRACASSADO o LOTE ÚNICO, destinado à contratação de empresa especializada na prestação de serviços de licenciamento de produtos de software Microsoft e serviços técnicos especializados associados, para atendimento às demandas da Secretaria Municipal de Educação, considerando a inexistência de propostas aptas à contratação, conforme registrado na Ata da Licitação (SEI nº171416058). CINTIA PAES DOS SANTOS ALVES Coordenadora I SME/COMPS\nData de Publicação\n30/12/2026",
+  "tipo": "ato",
+  "titulo": "Processo n.º: 6016.2026/0121147-5 Interessado: SME/COTIC - Coordenadoria de Tecnologia da Informação e Comunicação Assunto: Homologação do processo licitatório - Contratação de empresa especializada na prestação de serviços de LICENCIAMENTO DE PRODUTOS DE SOFTWARES MICROSOFT E SERVIÇOS TÉCNICOS ESPE",
+  "unidade": "Núcleo de Licitação e Contratos",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kXVMUF56bp5OU2W3YFSSTDRvMP9e-hHC5UFrlNDLf2Mm8yPgSV6YzPic_umeYsqHuU-oZ6pJ_hD0OEAmS6kuTp1HjUJCxFifTGr0mkunQ69QAWZFremm5ah2nw0Yyr3E",
+  "url_pdf": null,
+  "valor": null
+}

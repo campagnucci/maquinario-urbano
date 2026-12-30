@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-30T06:32:56-03:00",
+    "etiquetas": [],
+    "justificativa": "Ato de rotina de um processo individual de auxílio habitacional, sem componente de tecnologia, dados abertos ou vigilância, por isso fica fora do radar.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "Despacho da Secretaria de Habitação que concede auxílio mudança de R$ 900 a duas pessoas de um empreendimento habitacional. Trata de atendimento social individual, sem uso de tecnologia.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-30T06:26:07-03:00",
+  "data": "2026-12-30",
+  "documento": "171570800",
+  "edicao": "Ano 71 / 345 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "sistema de informacao"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171570800",
+  "orgao_autor": "Secretaria Municipal de Habitação",
+  "referencia": "Despacho Autorizatório · doc. 171570800 · Secretaria Municipal de Habitação",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho Autorizatório",
+  "texto": "INTERESSADO: Secretaria Municipal de Habitação - SEHAB\nASSUNTO: Auxílio Mudança das Famílias Indicadas para o Empreendimento Jd. Esmeralda - Cond A\nConsiderando as informações constantes nos autos, em especial, as manifestação juntada em doc SEI nº 171090077, que acolho como razão de decidir e passa a integrar a presente decisão, DETERMINO:\n1. A concessão de Atendimento Habitacional Provisório - Verba de Auxílio Mudança, no valor de R$900,00 (novecentos reais), nos termos do Art. 2º, Inciso I e Art. 3º, Inciso III, da Portaria n° 131/SEHAB/2015, aos munícipes listados abaixo;\nN\nNome completo do beneficiário\nCPF do beneficiário\n1\nCharles Santos Silva\n524.308.348-80\n2\nRita Roberta Gomes Teodosio\n115.040.948-75\n2. A seguir, encaminhe-se para Coordenadoria de Trabalho Social - CTS com a finalidade de adoção das providências pertinentes e, na sequência, encaminhe-se os autos para o Departamento de Planejamento Habitacional - DEPLAN, para que proceda aos registros pertinentes no sistema de informação.",
+  "tipo": "ato",
+  "titulo": "Auxílio Mudança das Famílias Indicadas para o Empreendimento Jd. Esmeralda - Cond A",
+  "unidade": "Coordenadoria de Trabalho Social - CTS",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?NdJwl8qTR8EXE2GHOqy1WWnFCyshIMdW1JtPD8jcc_qZNYQFjZpvauppAUDSnLx8JmSzonFRSg8kYsOX6Gjvq-ZvZyCVgx5ppuXVzOkl8TESTVa8XNRGySGA-jHuzHDO",
+  "url_pdf": null,
+  "valor": null
+}

@@ -1,0 +1,38 @@
+{
+  "autores": [],
+  "classificacao": {
+    "em": "2026-12-30T06:33:12-03:00",
+    "etiquetas": [],
+    "justificativa": "É um despacho individual de pagamento por material hospitalar já entregue, com valor pequeno e sem política, dados pessoais ou sistema de tecnologia envolvidos, então a tecnologia citada é só o insumo médico.",
+    "modelo": "claude-haiku-5-5",
+    "relevancia": "baixa",
+    "relevante": false,
+    "resumo": "A Secretaria Municipal da Saúde autoriza o pagamento de R$ 258,25 a uma empresa por cateteres e materiais usados em uma cirurgia de dezembro de 2025. É um pagamento de rotina de uma despesa de exercício anterior.",
+    "revisado": false
+  },
+  "coletado_em": "2026-12-30T06:26:07-03:00",
+  "data": "2026-12-30",
+  "documento": "171606540",
+  "edicao": "Ano 71 / 345 ª Edição",
+  "eventos": [],
+  "fase": null,
+  "filtro": {
+    "termos": [
+      "tecnologia*"
+    ]
+  },
+  "fonte": "doc",
+  "id": "doc-171606540",
+  "orgao_autor": "Secretaria Municipal de Saúde",
+  "referencia": "Despacho · doc. 171606540 · Secretaria Municipal de Saúde",
+  "secao": "Atos do Executivo",
+  "status": "Publicado",
+  "subtipo": "Despacho",
+  "texto": "I. À vista do constante do Processo SEI nº 6018.2025/0142905-4, em especial da manifestação do SMS/CTIC e da Coordenadoria Jurídica desta Pasta, com fundamento no artigo 5º do Decreto nº 57.630/17 e no art. 3º do Decreto nº 57.630, de 2017, combinado com o art. 37 da Lei nº 4.320, de 1964, RECONHEÇO e AUTORIZO, a título de Despesa de Exercicio Anterior, o pagamento em favor da pessoa jurídica de direito privado C.B.S. MEDICO CIENTIFICA LTDA, inscrita no CNPJ sob nº 48.791.685/0001-68, no valor total de R$ 258,25 (duzentos e cinquenta e oito reais e vinte e cinco centavos) (Sei nº 147933660), referente à contratação para o fornecimento de cateter intravenoso alto fluxo com microintrodutor, dotado de tecnologia de navegação e localização de ponta e conjunto para punção vascular teleguiada, com equipamento de ultrassonografia em regime comodato, em consignação permanente (fornecimento I), assim como materiais para paramentação procedimental e inserção, adequada para barreira máxima na ocasião da passagem (inserção) do cateter PICC; e paramentação procedimental adequada e materiais a serem utilizados nos procedimentos de manutenção e troca de curativo de cateter PICC, a serem utilizados nas unidades hospitalares pertencentes à Secretaria Municipal da Saúde de SP, conforme Termo de Contrato nº 077/2024/SMS-1/CONTRATOS (Sei nº 106332108) e Nota Fiscal nº 1536852 (147933660), em cirurgia realizada em 30/12/2025 (Sei nº 148226317).\nII. Publique-se.\nIII. Condiciona-se o pagamento à atualização e validade de toda a documentação jurídico-fiscal da empresa, caso necessário, observando-se a recomendação da Assessoria Jurídica.\nIV. Após, à CFO para as providências de processamento da DEA, atendendo-se aos apontamentos da COJUR/SMS.\nV. Em seguida, para a unidade de origem, para que providencie o relatório de ocorrência necessário à eventual apuração de responsabilidade por possível despesa sem empenho, nos termos do art. 7º da Portaria SMS nº 66/2018.",
+  "tipo": "ato",
+  "titulo": "I. À vista do constante do Processo SEI nº 6018.2025/0142905-4, em especial da manifestação do SMS/CTIC e da Coordenadoria Jurídica desta Pasta, com fundamento no artigo 5º do Decreto nº 57.630/17 e no art. 3º do Decreto nº 57.630, de 2017, combinado com o art. 37 da Lei nº 4.320, de 1964, RECONHEÇO",
+  "unidade": "Divisão Técnica de Licitações,Compras e Serviços",
+  "url_fonte": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZQQZNYHD-QPIy9awGNa4kK9LMBOXFX1SMlDMoCyz6qZhkl3CiYBS0PiXBhOESjEhZAd4SfMskRuMG3Ghi_GgKNshcZW0F37Ccr2Mry1oX9czKecjj_YVGu5s2vHsuAEu",
+  "url_pdf": null,
+  "valor": null
+}
