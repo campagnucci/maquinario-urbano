@@ -5,8 +5,9 @@ data: 2026-12-30
 autoria: Fernanda Campagnucci
 temas: ia e algoritmos, compras de ti
 itens: doc-167522146, doc-154636254, doc-171535655, doc-162200839, doc-171584111, doc-170908962, doc-165654549, doc-169627398, doc-154868437, doc-158840626, doc-155086799, doc-163466177, doc-169077657, doc-156899187, doc-167760267, doc-154178607, doc-150518045, doc-171689993, doc-166915639, doc-151392686, doc-171683731, pncp-49269251000165-1-000067-2026, doc-171535574
-desenho: 15 + 51
-desenho_legenda: Cada ponto vale cerca de dez licenças de IA. Em vermelho, as da Minuta IA, que ajuda a redigir documentos jurídicos.
+desenho: 102 + 31
+desenho_forma: quadrados
+desenho_legenda: Cada quadrado vale cerca de cinco licenças de IA. Em azul forte, as da Minuta IA, que ajuda a redigir documentos jurídicos.
 rascunho: não
 ---
 

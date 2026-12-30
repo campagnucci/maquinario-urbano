@@ -26,5 +26,6 @@ vírgula) liga itens à análise sem citá-los no texto.
 O cabeçalho aceita também um desenho do dado, que aparece na página inicial quando a análise é a principal:
 `desenho: 45 + 30` faz 45 pontos pretos e 30 vermelhos (150 no máximo), e `desenho_legenda:` explica quanto vale cada
 ponto. Os dois são opcionais, mas o desenho só aparece com a legenda.
+Para variar, `desenho_forma: quadrados` troca os pontos por quadrados azuis: fortes os do primeiro número, claros os do segundo.
 
 Para ver rascunhos no computador: MOSTRAR_RASCUNHOS=1 python site/build.py

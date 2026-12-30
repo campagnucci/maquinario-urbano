@@ -100,6 +100,8 @@ main > .faixa-cor:last-child { margin-bottom: calc(clamp(64px, 8vw, 112px) * -1)
 .analise-desenho { display: flex; flex-direction: column; gap: 14px; max-width: 600px; margin-block: 8px; }
 .analise-desenho svg { display: block; width: 100%; height: auto; fill: var(--tinta); }
 .analise-desenho .novo { fill: var(--alta); }
+.analise-desenho.quadrados svg { fill: var(--azul); }
+.analise-desenho.quadrados .novo { fill: var(--azul-medio); }
 .analises-lado .analise { padding: 18px 0; border-bottom: 1px solid #cbc7c1; }
 .analises-lado .analise:first-child { padding-top: 4px; }
 .analises-lado .analise:last-child { border-bottom: 0; }
