@@ -26,13 +26,13 @@
     "ultima_execucao": "2026-12-30T06:25:58-03:00"
   },
   "orcamento": {
-    "chamadas": 378,
+    "chamadas": 379,
     "erro": null,
     "fonte": "api",
     "referencia": "2026-12",
     "status": "ok",
-    "ultima_coleta": "2026-12-29",
-    "ultima_execucao": "2026-12-29T06:33:10-03:00"
+    "ultima_coleta": "2026-12-30",
+    "ultima_execucao": "2026-12-30T06:36:03-03:00"
   },
   "pncp": {
     "atualizados": 1,

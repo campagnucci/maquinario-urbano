@@ -248,31 +248,31 @@
       "parcial_ate_mes": 12,
       "servicos_ti": {
         "congelado": 340704107.81,
-        "empenhado": 1803170037.42,
-        "liquidado": 1556377927.02,
-        "orcado_atualizado": 1999317873.37,
+        "empenhado": 1832634867.0,
+        "liquidado": 1563675561.22,
+        "orcado_atualizado": 1997610494.8,
         "orcado_inicial": 2071258651.0,
-        "pago": 1456674412.08
+        "pago": 1459455579.93
       },
       "smit": {
         "congelado": 53488707.86,
-        "empenhado": 281569031.71,
-        "liquidado": 235624554.27,
+        "empenhado": 284511038.55,
+        "liquidado": 242583769.6,
         "orcado_atualizado": 286742547.09,
         "orcado_inicial": 301245685.0,
-        "pago": 226520562.91
+        "pago": 229334182.43
       },
       "ti": {
         "congelado": 307998757.51,
-        "empenhado": 1985903484.81,
-        "liquidado": 1688102439.76,
-        "orcado_atualizado": 2091156362.83,
+        "empenhado": 2016185153.33,
+        "liquidado": 1698030453.47,
+        "orcado_atualizado": 2084730012.4,
         "orcado_inicial": 2006037170.0,
-        "pago": 1579329775.95
+        "pago": 1582250552.32
       }
     }
   },
-  "atualizado_em": "2026-12-29T06:49:30-03:00",
+  "atualizado_em": "2026-12-30T06:52:33-03:00",
   "deflator": {
     "2015": 1.647668,
     "2016": 1.550191,
