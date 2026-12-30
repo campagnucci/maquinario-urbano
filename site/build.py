@@ -713,15 +713,22 @@ def cartao_analise(a, por_id: dict, nivel: str) -> str:
 <span class="meta"><span>{assinatura(a)}</span>{lidos}</span></a>"""
 
 
-def desenho_pontos(a, por_linha: int = 15) -> str:
-    """Desenho do dado da análise: pontos pretos e, na sequência, vermelhos, com a legenda embaixo."""
+def desenho_dado(a) -> str:
+    """Desenho do dado da análise, com a legenda embaixo: pontos pretos e vermelhos ou quadrados azuis."""
     if not a.desenho or not a.desenho_legenda:
         return ""
-    pretos, vermelhos = a.desenho
-    total = pretos + vermelhos
-    pontos = "".join(f'<circle{"" if n < pretos else " class=novo"} cx="{14 + n % por_linha * 42}" cy="{14 + n // por_linha * 42}" r="13"/>' for n in range(total))
-    altura = (total - 1) // por_linha * 42 + 28
-    return (f'<span class="analise-desenho"><svg viewBox="0 0 {(por_linha - 1) * 42 + 28} {altura}" aria-hidden="true">{pontos}</svg>'
+    primeiros, total = a.desenho[0], sum(a.desenho)
+    quadrados = a.desenho_forma == "quadrados"
+    por_linha, passo, lado = (25, 24, 20) if quadrados else (15, 42, 28)
+
+    def marca(n: int) -> str:
+        x, y = n % por_linha * passo, n // por_linha * passo
+        novo = "" if n < primeiros else " class=novo"
+        return f'<rect{novo} x="{x}" y="{y}" width="{lado}" height="{lado}"/>' if quadrados else f'<circle{novo} cx="{x + 14}" cy="{y + 14}" r="13"/>'
+
+    marcas = "".join(marca(n) for n in range(total))
+    largura, altura = (por_linha - 1) * passo + lado, (total - 1) // por_linha * passo + lado
+    return (f'<span class="analise-desenho{" quadrados" if quadrados else ""}"><svg viewBox="0 0 {largura} {altura}" aria-hidden="true">{marcas}</svg>'
             f'<span class="analise-quem">{e(a.desenho_legenda)}</span></span>')
 
 
@@ -732,7 +739,7 @@ def analises_inicio(lista: list) -> str:
     capa, outras = lista[0], lista[1:]
     lado = "".join(f'<a class="analise" href="{url_analise(a)}">{titulo_(a)}{fina(a) if len(outras) == 1 else ""}'
                    f'<span class="analise-quem">{dmy(a.data)} · {a.tempo_leitura}\u00a0min\u00a0de\u00a0leitura</span></a>' for a in outras)
-    return (f'<div class="analises-inicio"><a class="analise analise-capa" href="{url_analise(capa)}">{titulo_(capa)}{fina(capa)}{desenho_pontos(capa)}'
+    return (f'<div class="analises-inicio"><a class="analise analise-capa" href="{url_analise(capa)}">{titulo_(capa)}{fina(capa)}{desenho_dado(capa)}'
             f'<span class="analise-quem">{assinatura(capa)}</span></a>{f"<div class=analises-lado>{lado}</div>" if lado else ""}</div>')
 
 

@@ -16,6 +16,7 @@ Cada arquivo começa com um cabeçalho entre linhas '---':
 
 O campo opcional desenho mostra pontos na página inicial, quando a análise é a principal: os do
 primeiro número em preto e os do segundo em vermelho. Só aparece junto com desenho_legenda.
+Com desenho_forma: quadrados, são quadrados azuis: fortes os do primeiro número, claros os do segundo.
 No texto, [[id-do-item]] sozinho num parágrafo vira o cartão da ficha do Radar;
 dentro de uma frase vira um link com o número do item (ex.: PL 422/2026).
 Todo item citado assim fica ligado à análise; os que não viraram cartão aparecem numa lista no fim do texto.
@@ -52,6 +53,7 @@ class Analise:
     tempo_leitura: int = 1
     desenho: tuple[int, int] | None = None  # pontos pretos e vermelhos
     desenho_legenda: str = ""
+    desenho_forma: str = ""  # "quadrados" = azul forte e azul claro; vazio = pontos
 
 
 def _cabecalho(bruto: str) -> tuple[dict, str]:
@@ -98,6 +100,7 @@ def ler(arq: Path) -> Analise:
         tempo_leitura=max(1, round(palavras / 200)),
         desenho=_desenho(meta.get("desenho", "")),
         desenho_legenda=meta.get("desenho_legenda", ""),
+        desenho_forma=meta.get("desenho_forma", "").lower(),
     )
 
 

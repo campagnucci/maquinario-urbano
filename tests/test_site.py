@@ -91,6 +91,14 @@ class TestPaginas(unittest.TestCase):
         self.assertEqual(build.A._desenho("45 + 30"), (45, 30))
         self.assertIsNone(build.A._desenho("muitos"))
 
+    def test_desenho_em_quadrados(self):
+        a = build.A.Analise(slug="x", titulo="x", data="2026-12-20", texto_md="", desenho=(102, 31),
+                            desenho_legenda="Cada quadrado vale cinco.", desenho_forma="quadrados")
+        html = build.analises_inicio([a])
+        self.assertEqual(html.count("<rect"), 133)
+        self.assertEqual(html.count("class=novo"), 31)
+        self.assertNotIn("<circle", html)
+
     def test_analise_nao_repete_no_fim_o_item_mostrado_como_cartao(self):
         a = build.A.Analise(slug="x", titulo="T", data="2026-12-01", texto_md="Veja:\n\n[[a1]]\n\nE também [[b1]].", itens=["a1", "b1"])
         html = build.pagina_analise(a, [a], {"a1": item("a1"), "b1": item("b1")})
