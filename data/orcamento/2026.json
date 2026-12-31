@@ -28,7 +28,7 @@
     {
       "cod": "2818",
       "cod_orgao": "16",
-      "empenhado": 224025707.48,
+      "empenhado": 224158131.48,
       "liquidado": 127217993.09,
       "nome": "Aquisição de Materiais, Equipamentos e Serviços de Informação e Comuni",
       "orcado_atualizado": 224355064.37,
@@ -294,8 +294,8 @@
   "credores": [
     {
       "documento": "43076702000161",
-      "empenhado": 722448353.83,
-      "empenhos": 483,
+      "empenhado": 722772053.03,
+      "empenhos": 485,
       "liquidado": 587134642.26,
       "nome": "EMPRESA DE TECNOLOGIA DA INFORMACAO E COMUNICACAO DO MUNICIPIO DE SAO PAULO PRODAMSP SA",
       "orgaos": [
@@ -306,7 +306,7 @@
         },
         {
           "cod": "16",
-          "empenhado": 128629981.67,
+          "empenhado": 128953680.87,
           "nome": "Secretaria Municipal de Educação"
         },
         {
@@ -349,6 +349,7 @@
         "6016202401063600",
         "6016202601047306",
         "6016202601182840",
+        "6016202601494272",
         "6016202601516446",
         "6017202300549510",
         "6017202300549553",
@@ -481,14 +482,14 @@
     },
     {
       "documento": "03590952000109",
-      "empenhado": 182027800.29,
-      "empenhos": 21,
+      "empenhado": 181530659.75,
+      "empenhos": 22,
       "liquidado": 170586065.98,
       "nome": "LIBERTY COMERCIO E SERVICOS LTDA",
       "orgaos": [
         {
           "cod": "84",
-          "empenhado": 182027800.29,
+          "empenhado": 181530659.75,
           "nome": "Fundo Municipal de Saúde"
         }
       ],
@@ -633,14 +634,14 @@
     },
     {
       "documento": "23993897000105",
-      "empenhado": 55260103.27,
-      "empenhos": 17,
+      "empenhado": 56077738.27,
+      "empenhos": 19,
       "liquidado": 54302544.05,
       "nome": "EKAN SOLUCOES E SISTEMAS INTEGRADOS LTDA",
       "orgaos": [
         {
           "cod": "84",
-          "empenhado": 55260103.27,
+          "empenhado": 56077738.27,
           "nome": "Fundo Municipal de Saúde"
         }
       ],
@@ -1672,9 +1673,9 @@
       ]
     }
   ],
-  "data_base": "2026-12-30",
-  "empenhos_tecnologia": 3162,
-  "extraido_em": "2026-12-30T06:52:33-03:00",
+  "data_base": "2026-12-31",
+  "empenhos_tecnologia": 3167,
+  "extraido_em": "2026-12-31T06:45:45-03:00",
   "fonte": "API-SOF v4, Secretaria Municipal da Fazenda",
   "mes": 12,
   "por_orgao": [
@@ -1708,13 +1709,13 @@
       "cod": "16",
       "nome": "Secretaria Municipal de Educação",
       "prodam": {
-        "empenhado": 128629981.67,
+        "empenhado": 128953680.87,
         "liquidado": 74573530.26,
         "pago": 67633631.63
       },
       "servicos_ti": {
         "congelado": 3053018.0,
-        "empenhado": 227069301.21,
+        "empenhado": 227201725.21,
         "liquidado": 148457412.48,
         "orcado_atualizado": 227386742.31,
         "orcado_inicial": 255542138.0,
@@ -1723,7 +1724,7 @@
       "smit": false,
       "ti": {
         "congelado": 8053018.0,
-        "empenhado": 246915009.3,
+        "empenhado": 247047433.3,
         "liquidado": 147070317.9,
         "orcado_atualizado": 247244366.19,
         "orcado_inicial": 263291262.0,
@@ -2082,7 +2083,7 @@
         "liquidado": 5116066.32,
         "orcado_atualizado": 22924088.61,
         "orcado_inicial": 23029936.0,
-        "pago": 5000651.24
+        "pago": 5023271.68
       },
       "smit": false,
       "ti": {
@@ -2091,7 +2092,7 @@
         "liquidado": 5482301.83,
         "orcado_atualizado": 24156665.59,
         "orcado_inicial": 23629897.0,
-        "pago": 5366886.75
+        "pago": 5389507.19
       }
     },
     {
@@ -2238,7 +2239,7 @@
         "liquidado": 6669254.28,
         "orcado_atualizado": 11306019.79,
         "orcado_inicial": 8033549.0,
-        "pago": 6118032.38
+        "pago": 6118311.29
       },
       "smit": false,
       "ti": {
@@ -2247,7 +2248,7 @@
         "liquidado": 6683127.2,
         "orcado_atualizado": 11319892.71,
         "orcado_inicial": 8063549.0,
-        "pago": 6131905.3
+        "pago": 6132184.21
       }
     },
     {
@@ -3441,17 +3442,17 @@
   },
   "totais": {
     "prodam": {
-      "empenhado": 723606637.29,
+      "empenhado": 723930336.49,
       "liquidado": 588038850.72,
       "pago": 552945625.16
     },
     "servicos_ti": {
       "congelado": 340704107.81,
-      "empenhado": 1832634867.0,
+      "empenhado": 1832767291.0,
       "liquidado": 1563675561.22,
       "orcado_atualizado": 1997610494.8,
       "orcado_inicial": 2071258651.0,
-      "pago": 1459455579.93
+      "pago": 1459478479.28
     },
     "smit": {
       "congelado": 53488707.86,
@@ -3463,11 +3464,11 @@
     },
     "ti": {
       "congelado": 307998757.51,
-      "empenhado": 2016185153.33,
+      "empenhado": 2016317577.33,
       "liquidado": 1698030453.47,
       "orcado_atualizado": 2084730012.4,
       "orcado_inicial": 2006037170.0,
-      "pago": 1582250552.32
+      "pago": 1582273451.67
     }
   }
 }
