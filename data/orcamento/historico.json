@@ -270,9 +270,36 @@
         "orcado_inicial": 2006037170.0,
         "pago": 1582273451.67
       }
+    },
+    "2027": {
+      "parcial_ate_mes": 1,
+      "servicos_ti": {
+        "congelado": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "orcado_atualizado": 2268587230.0,
+        "orcado_inicial": 2268587230.0,
+        "pago": 0.0
+      },
+      "smit": {
+        "congelado": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "orcado_atualizado": 308679549.0,
+        "orcado_inicial": 308679549.0,
+        "pago": 0.0
+      },
+      "ti": {
+        "congelado": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "orcado_atualizado": 2406239185.0,
+        "orcado_inicial": 2406239185.0,
+        "pago": 0.0
+      }
     }
   },
-  "atualizado_em": "2026-12-31T06:45:45-03:00",
+  "atualizado_em": "2027-01-01T06:36:25-03:00",
   "deflator": {
     "2015": 1.647668,
     "2016": 1.550191,
@@ -286,6 +313,7 @@
     "2024": 1.042644,
     "2025": 1.0,
     "2026": 1.0,
+    "2027": 1.0,
     "_base": 2025
   },
   "ipca": {
